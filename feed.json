@@ -17,7 +17,13 @@
       "top": false,
       "minor": true,
       "summary": "ウィザーズのアンソニー・デイビスが体調不良のため、日曜（日本時間午前7時開始）のマジック戦の欠場が決まった。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後4時版）で、クエスチョナブルから欠場に変更された。同じ試合ではマジックのパオロ・バンケロの欠場もすでに決まっている。",
-      "summaryEn": "Wizards forward Anthony Davis has been ruled out for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (4 p.m. ET, Nov. 28). Davis was changed from questionable to out in the new edition. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain."
+      "summaryEn": "Wizards forward Anthony Davis has been ruled out for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (4 p.m. ET, Nov. 28). Davis was changed from questionable to out in the new edition. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
     },
     {
       "id": "gh-20261129-bucks-trio-out-thunder",
@@ -761,14 +767,20 @@
       ],
       "headline": "ロブ・ディリングハム、Gリーグでオクパラに殴られて転倒　両者退場に",
       "headlineEn": "Rob Dillingham floored by Felix Okpara punch in G League scuffle",
-      "summary": "Gリーグのキャピタルシティ対ウェストチェスター戦で、ディリングハムに押されたオクパラが右腕を振り回して殴り、ディリングハムは一時倒れた。両チームがもみ合いになり、両選手は退場処分となった。ウェストチェスターが125-104で勝利した。",
-      "summaryEn": "In the G League game between Capital City and Westchester, Felix Okpara swung at Rob Dillingham after being shoved, briefly flooring him. Both teams got tangled up and both players were ejected. Westchester won 125-104.",
+      "summary": "Gリーグのキャピタルシティ対ウェストチェスター戦で、ディリングハムに押されたオクパラが右腕を振り回して殴り、ディリングハムは一時倒れた。両チームがもみ合いになり、両選手は退場処分となった。ウェストチェスターが125-104で勝利した。ウィザーズのブライアン・キーフHCは「選手に求める基準ではない」とコメントし、リーグが対処するとの見通しを示した。",
+      "summaryEn": "In the G League game between Capital City and Westchester, Felix Okpara swung at Rob Dillingham after being shoved, briefly flooring him. Both teams got tangled up and both players were ejected. Westchester won 125-104. Wizards head coach Brian Keefe said it was \"not the standard that we want our players to uphold\" and expects the league to address it.",
       "date": "2026-11-28",
       "ts": "2026-11-28T11:59:27+09:00",
       "sourceName": "theScore",
       "url": "https://www.thescore.com/nba/news/3668494",
       "genre": "ドロドロ",
-      "top": false
+      "top": false,
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
     },
     {
       "id": "gh-20261128-santos-exits-blazers-knee",
@@ -2275,7 +2287,7 @@
       "summaryEn": "A trade market preview for the struggling 6-13 Pacers. Tyrese Haliburton has practiced three times in the past four days and is nearing his return. Per Jake Fischer, Indiana's front office has been actively exploring trade options since opening night in search of roster upgrades. The piece examines potential trade candidates and hypothetical deals ahead of the February deadline."
     }
   ],
-  "updatedAt": "2026-11-29T06:13:11+09:00",
+  "updatedAt": "2026-11-29T06:33:31+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
