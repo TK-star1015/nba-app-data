@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "gh-20261129-gossip-raisman-celtics-courtside",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "アリー・レイズマン、セルティックス戦を観戦　大画面に映り場内沸く",
+      "headlineEn": "Aly Raisman steals the show courtside at Celtics game",
+      "summary": "体操の五輪金メダリスト、アリー・レイズマンがセルティックス対ホークス戦をTDガーデンで観戦した。地元マサチューセッツ出身の英雄が大画面に映ると場内が沸き、敗戦の夜の明るい話題になった。",
+      "summaryEn": "Olympic gymnastics legend Aly Raisman took in the Celtics-Hawks game at TD Garden. When the Massachusetts native appeared on the jumbotron, the crowd erupted, giving Boston fans a bright moment on a tough night.",
+      "date": "2026-11-28",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/general_sports/articles/olympic_gymnast_aly_raisman_completely_stole_the_show_while_sitting_courtside_at_celtics_game/s1_17759_44632670",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261129-knicks-injury-report-hawks",
       "level": "official",
       "teams": [
@@ -2573,7 +2589,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-29T08:42:00+09:00",
+  "updatedAt": "2026-11-29T08:58:31+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
