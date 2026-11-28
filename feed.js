@@ -2079,9 +2079,27 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "ネッツの新人マイケル・ブラウンJr.は、今夜のホーネッツ戦でキャリア初のバック・ツー・バックに出場する見通し。地元記者のブライアン・ルイスが伝えた。",
    "summaryEn": "Nets rookie Mikel Brown Jr. will play his first back-to-back of his career tonight against the Hornets, according to beat writer Brian Lewis."
+  },
+  {
+   "id": "gh-20261129-giddey-questionable-pacers",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ジョシュ・ギディ、右足首の痛みで日曜ペイサーズ戦はクエスチョナブル",
+   "headlineEn": "Josh Giddey questionable for Saturday's game vs. Pacers with right ankle soreness",
+   "date": "2026-11-29",
+   "time": "03:15",
+   "ts": "2026-11-29T03:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブルズのジョシュ・ギディが右足首の痛みのため、日曜（日本時間）のペイサーズ戦はクエスチョナブルとされた。NBA公式インジャリーレポートの11月28日午後1時15分（米東部）版に新たに掲載された。同戦ではノーマン・パウエルが右ハムストリングの故障で欠場することもすでに決まっている。",
+   "summaryEn": "Bulls guard Josh Giddey is listed as questionable for Saturday's game against the Pacers with right ankle soreness. He is a new addition to the NBA's official injury report (1:15 p.m. ET edition, Nov. 28). Norman Powell has already been ruled out for the same game with a right hamstring strain."
   }
  ],
- "updatedAt": "2026-11-29T03:08:00+09:00",
+ "updatedAt": "2026-11-29T03:26:49+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2105,4 +2123,5 @@ window.NBA_FEED = {
   "gh-20261128-yang-hansen-questionable-warriors",
   "gh-20261127-rss-nba-cup-bracket-watch"
  ]
-};
+}
+;
