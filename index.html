@@ -3055,11 +3055,9 @@ function loadPrefs(){
 function artDayKey(n){return Math.floor(+((n&&n.ord)||0));}
 function computeReadMark(abbr){
   var d=0,ids=[];
-  /* 印の計算対象は「そのチームで表示される記事」だけ：お気に入りチームは
-     全件、それ以外は minor でない記事だけ（畳まれる細かい動きは既読・
-     未読の基準に入れない。v46） */
-  var fav=!!favorites[abbr];
-  var list=teamArticles(abbr).filter(function(n){return fav||!n.minor;});
+  /* 印の計算対象はそのチームの全記事（細かい動き＝minor も含む。v50：
+     バッジが minor も数えるようになったため、印にも含めて入室で消えるようにする） */
+  var list=teamArticles(abbr);
   list.forEach(function(n){var k=artDayKey(n); if(k>d)d=k;});
   if(d>0)list.forEach(function(n){if(artDayKey(n)===d)ids.push(String(n.id));});
   return {d:d,ids:ids};
@@ -3079,19 +3077,13 @@ function teamUnreadCount(t){
   var abbr=t[0];
   var fav=!!favorites[abbr];
   if(!readMark[abbr]){
-    /* 印が無いチームは従来どおり t[6] を出すが、お気に入りでないチームでは
-       表示されない minor 記事の分を差し引く（0未満にはしない。v46。
-       t[6] 自体は取り込み時に全記事で加算されるため、ここで調整する） */
-    if(fav)return t[6]||0;
-    var mc=0;
-    teamArticles(abbr).forEach(function(n){if(n.minor)mc++;});
-    return Math.max(0,(t[6]||0)-mc);
+    /* 印が無いチームは従来どおり t[6] を出す（t[6] は取り込み時に全記事で
+       加算される。細かい動き＝minor も含めて数える。v50） */
+    return t[6]||0;
   }
   var c=0;
   teamArticles(abbr).forEach(function(n){
-    /* 数えるのは「表示される記事」だけ（お気に入りでないチームでは
-       minor を数えない。v46） */
-    if(!fav&&n.minor)return;
+    /* 全記事を数える（細かい動き＝minor も含む。v50） */
     if(!articleSeenByTeam(n,abbr))c++;
   });
   return c;
