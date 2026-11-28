@@ -2546,9 +2546,34 @@ window.NBA_FEED = {
       "top": false,
       "summary": "スパーズのケルドン・ジョンソンは左膝の痛みで、月曜のセルティックス戦は出場微妙とされた。金曜のレイカーズ戦には19分出場していた。欠場した場合はハリソン・バーンズがローテーションに復帰する見通し。",
       "summaryEn": "Spurs forward Keldon Johnson is questionable for Sunday's game against the Celtics with left knee soreness. He played 19 minutes in Friday's win over the Lakers. If he sits, Harrison Barnes could re-enter the rotation."
+    },
+    {
+      "id": "gh-20261129-smith-available-pacers",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジェイレン・スミス、体調不良から復帰し日曜ペイサーズ戦に出場可能",
+      "headlineEn": "Jalen Smith available vs. Pacers after illness",
+      "date": "2026-11-29",
+      "time": "08:26",
+      "ts": "2026-11-29T08:26:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズのジェイレン・スミスが体調不良から復帰し、日曜のペイサーズ戦に出場可能となった。金曜にクエスチョナブルからプロバブルへ格上げされており、試合当日に出場可が確定した。センターの時間はニコラス・クラクストンと分け合う見込み。",
+      "summaryEn": "Bulls forward-center Jalen Smith is available for Saturday's game against the Pacers after missing time with an illness. He was upgraded from questionable to probable on Friday, and his availability is now confirmed. He and Nic Claxton will continue to split the center minutes.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/jalen-smith-5169"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-11-29T08:30:00+09:00",
+  "updatedAt": "2026-11-29T08:42:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
