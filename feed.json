@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261129-davis-questionable-magic",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、体調不良で日曜マジック戦はクエスチョナブル",
+      "headlineEn": "Anthony Davis questionable for Saturday's game vs. Magic with illness",
+      "date": "2026-11-29",
+      "time": "05:15",
+      "ts": "2026-11-29T05:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ウィザーズのアンソニー・デイビスが体調不良のため、日曜（日本時間午前7時開始）のマジック戦はクエスチョナブルとされた。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後3時15分版）に新たに掲載された。同じ試合ではマジックのパオロ・バンケロの欠場もすでに決まっている。",
+      "summaryEn": "Wizards forward Anthony Davis is listed as questionable for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (3:15 p.m. ET, Nov. 28). Davis is a new addition to the report. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain."
+    },
+    {
       "id": "gh-20261129-bucks-trio-out-thunder",
       "level": "official",
       "teams": [
@@ -2198,7 +2217,7 @@
       "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope is questionable for the same game with a left hand sprain, per the latest edition of the NBA's official injury report (2:00 p.m. ET, Nov. 28). No timeline was given in the report."
     }
   ],
-  "updatedAt": "2026-11-29T04:44:00+09:00",
+  "updatedAt": "2026-11-29T05:26:14+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
