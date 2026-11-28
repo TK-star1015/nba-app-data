@@ -4204,7 +4204,7 @@ function renderDigest(){
      過去のTOP NEWSへ回した（記事自体はフィード・チーム詳細に残る）
      2026-11-26（TK指摘）：feed.json のマージで対象が17〜18件に膨らみ上限が効いて
      いなかったため、表示側で先頭10件に切り、溢れた分は過去のTOP NEWSへ回すよう変更 */
-  var list=digestCandidates().slice(0,7);
+  var list=digestCandidates().slice(0,5);
   /* 並びは日付＋時刻の新しい順（時間順）。行形式は全件共通（TK指示 2026-11-26）：
      通し番号（01〜）と先頭1件の強調カードは廃止し、1行目を小さいメタ行
      （左に日付、右端に出典リンク）、2行目を見出し（全幅）にする。改行は
@@ -4229,7 +4229,7 @@ bindShareDelegation(document.getElementById("feedCard"));
    完全に同一（articleHTML の3行構成：日付＋チーム略称／見出し／出典＋分類チップ）に統一する */
 function pastTopArticles(){
   /* 現在TOP NEWSに表示中の先頭7件は「過去」ではないので除く */
-  var shown=digestCandidates().slice(0,7);
+  var shown=digestCandidates().slice(0,5);
   return activeArticles().filter(function(n){
     if(n.provisional)return false;
     if(n.cat!=="important")return false;
