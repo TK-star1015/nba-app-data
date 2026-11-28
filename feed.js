@@ -1974,9 +1974,43 @@ window.NBA_FEED = {
    "headlineEn": "Clippers lean sellers; Raptors eyeing center help",
    "summary": "クリッパーズはトレード市場で売り手に回る可能性が高く、ラプターズはセンターの補強を模索しているとジェイク・フィッシャーが報じた。いずれも交渉段階の話で、成立した取引はない。",
    "summaryEn": "The Clippers are increasingly likely to be sellers on the trade market, while the Raptors are searching for a center, per Jake Fischer. Both items are at the discussion stage, with no deal completed."
+  },
+  {
+   "id": "gh-20261128-gossip-doncic-stjean",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチ、アシスタントコーチのハイタッチを無視　口論の動画が拡散",
+   "headlineEn": "Luka Doncic snubs assistant coach's high-five in viral sideline exchange",
+   "summary": "スパーズ戦の第1クォーター終了間際、ルカ・ドンチッチがアシスタントコーチのグレッグ・セント・ジーンのハイタッチを素通りし、振り返って言葉を交わす場面が拡散した。動画は40万回以上再生され、ドンチッチのベンチでの態度に注目が集まっている。",
+   "summaryEn": "At the end of the first quarter against the Spurs, Luka Doncic blew past assistant coach Greg St. Jean's high-five, turned back and exchanged words. The clip has topped 400,000 views, drawing attention to Doncic's sideline demeanor.",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T22:27:50+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/luka_doncic_goes_viral_for_heated_exchange_with_lakers_assistant_coach/s1_17664_44630817",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261128-gossip-wembanyama-we-oui",
+   "level": "gossip",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、「we＝ウィ」ジョークで笑い誘う　シャックいじりも",
+   "headlineEn": "Victor Wembanyama cracks 'we-oui' joke, teases Shaq after Spurs win",
+   "summary": "レイカーズ戦後のNBA on Primeで、ビクター・ウェンバンヤマが「we」を連発したことを指摘され「フランス語を話してるの？」と返し、フランス語の数え歌でスタジオを笑わせた。ドウェイン・ウェイドにシャキール・オニールと比較され「フリースローだけはシャックそっくり」と自虐ジョークも飛ばした。",
+   "summaryEn": "After the Spurs' win over the Lakers, Victor Wembanyama joked on NBA on Prime that 'we' sounds like the French 'oui' and led the crew in counting in French. Compared to Shaquille O'Neal by Dwyane Wade, he quipped that he's just like Shaq 'free-throw-shooting-wise.'",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T17:12:52+09:00",
+   "sourceName": "Eurohoops",
+   "url": "https://www.eurohoops.net/en/nba-news/2042170/victor-wembanyama-talks-luka-doncic-san-antonio-spurs-nba/",
+   "genre": "キラキラ",
+   "top": false
   }
  ],
- "updatedAt": "2026-11-28T23:42:00+09:00",
+ "updatedAt": "2026-11-29T00:03:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2000,4 +2034,5 @@ window.NBA_FEED = {
   "gh-20261128-yang-hansen-questionable-warriors",
   "gh-20261127-rss-nba-cup-bracket-watch"
  ]
-};
+}
+;
