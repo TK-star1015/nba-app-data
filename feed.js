@@ -2221,9 +2221,42 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "シクサーズのドミニク・バーローが腰の故障管理のため、日曜のロケッツ戦を欠場する。金曜のペイサーズ戦では12得点・8リバウンドを記録していた。ケンタビアス・コールドウェル＝ポープは左手の捻挫で同戦はクエスチョナブル。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時版）による。離脱期間についての言及はレポートにない。",
    "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope is questionable for the same game with a left hand sprain, per the latest edition of the NBA's official injury report (2:00 p.m. ET, Nov. 28). No timeline was given in the report."
+  },
+  {
+   "id": "gh-20261129-gossip-bonzi-wells-miller",
+   "level": "gossip",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "ボンジ・ウェルズ、ブラッド・ミラーとの乱闘寸前エピソードを告白",
+   "headlineEn": "Bonzi Wells recalls nearly fighting Brad Miller over locker-room prank",
+   "summary": "マイク・ビビーのポッドキャストで、ボンジ・ウェルズがキングス時代の裏話を披露した。ふざけ合いの最中にブラッド・ミラーが水を顔に吹きかけ、怒ったウェルズはホテルまで追いかけようとしたが、ビビーらが止めに入った。20年以上たった今は笑い話で、ミラーとは友人関係だという。",
+   "summaryEn": "On Mike Bibby’s podcast, Bonzi Wells shared a Kings locker-room story: Brad Miller spat water in his face during horseplay, and a furious Wells went looking for him at the team hotel before Bibby and others stepped in. More than 20 years on, they laugh about it and remain friends.",
+   "date": "2026-11-29",
+   "ts": "2026-11-29T05:14:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/old-school/bonzi-wells-recalls-nearly-fighting-kings-teammate-brad-miller",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
+   "id": "gh-20261129-gossip-ziaire-williams-community",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ザイア・ウィリアムズ、地元LAで感謝祭イベント　クリスマスの慈善企画も予告",
+   "headlineEn": "Ziaire Williams hosts Thanksgiving event for kids back home in LA",
+   "summary": "レイカーズ加入後初めて地元ロサンゼルスで迎える感謝祭。ザイア・ウィリアムズは先週、イングルウッド高校で約150人の子どもたちを招いた感謝祭イベントを開催した。ドラフト以来毎年続ける恒例行事で、クリスマスのプレゼント企画や学校向けの活動も計画中だと明かした。",
+   "summaryEn": "Spending his first Thanksgiving back home in Los Angeles as a Laker, Ziaire Williams hosted about 150 kids at a Thanksgiving event at Inglewood High last week, a tradition he has kept every year since being drafted. He also teased Christmas giveaways and school programs in the works.",
+   "date": "2026-11-28",
+   "sourceName": "New York Post",
+   "url": "https://nypost.com/2026/11/27/sports/lakers-ziaire-williams-community-events-los-angeles/",
+   "genre": "ほのぼの",
+   "top": false
   }
  ],
- "updatedAt": "2026-11-29T05:35:27+09:00",
+ "updatedAt": "2026-11-29T06:00:46+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
