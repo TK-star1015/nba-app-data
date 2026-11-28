@@ -2458,9 +2458,97 @@ window.NBA_FEED = {
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
         }
       ]
+    },
+    {
+      "id": "gh-20261129-giddey-out-pacers",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場",
+      "headlineEn": "Josh Giddey out vs. Pacers Saturday with right ankle soreness",
+      "date": "2026-11-29",
+      "time": "08:15",
+      "ts": "2026-11-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズは日曜のペイサーズ戦に向け、ジョシュ・ギディを右足首の痛みで欠場とした。出場微妙から欠場へ格下げされた。代役先発にはトレ・ジョーンズが見込まれる。",
+      "summaryEn": "The Bulls ruled Josh Giddey out for Saturday's game against the Pacers with right ankle soreness. He was downgraded from questionable to out. Tre Jones is expected to move into the starting lineup."
+    },
+    {
+      "id": "gh-20261129-robinson-questionable-spurs",
+      "level": "official",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ミッチェル・ロビンソン、新型コロナから回復中　月曜スパーズ戦は出場微妙",
+      "headlineEn": "Mitchell Robinson questionable vs. Spurs Sunday as he recovers from COVID",
+      "date": "2026-11-29",
+      "time": "08:15",
+      "ts": "2026-11-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
+        }
+      ],
+      "summary": "セルティックスのミッチェル・ロビンソンは新型コロナからの回復が続いており、ここまで4試合連続で欠場している。月曜のスパーズ戦は出場微妙とされた。先発センターはネミアス・ケタが務めており、欠場が続けばルカ・ガルザらの出場機会が増える見通し。",
+      "summaryEn": "Celtics center Mitchell Robinson is still recovering from COVID, which has sidelined him for Boston's last four games. He is listed as questionable for Sunday's game against the Spurs. Neemias Queta remains the starting center, and Luka Garza would see more minutes if Robinson remains out."
+    },
+    {
+      "id": "gh-20261129-edey-stewart-lakers",
+      "level": "official",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "グリズリーズ、月曜レイカーズ戦はエディが出場困難　スチュワートは出場微妙",
+      "headlineEn": "Edey doubtful vs. Lakers Sunday with left ankle soreness; Stewart questionable",
+      "date": "2026-11-29",
+      "time": "08:15",
+      "ts": "2026-11-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/zach-edey-6263"
+        }
+      ],
+      "summary": "グリズリーズは月曜のレイカーズ戦に向け、ザック・エディを左足首の痛みで出場困難とした。金曜のティンバーウルブズ戦には出場したものの、12分でファウルアウトしていた。アイザイア・スチュワートも右股関節の痛みで出場微妙とされた。金曜は欠場しており、2人がそろって出られない場合は10日契約のローソン・ラバリングが再びローテーション入りする見通し。",
+      "summaryEn": "The Grizzlies listed Zach Edey as doubtful for Sunday's game against the Lakers with left ankle soreness. He played in Friday's win over the Timberwolves but fouled out in 12 minutes. Isaiah Stewart is questionable with right hip soreness after missing Friday's game. If both sit, Lawson Lovering, on a 10-day hardship contract, could see rotation minutes again."
+    },
+    {
+      "id": "gh-20261129-keldon-johnson-questionable-celtics",
+      "level": "official",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケルドン・ジョンソン、左膝の痛みで月曜セルティックス戦は出場微妙",
+      "headlineEn": "Keldon Johnson questionable vs. Celtics Sunday with left knee soreness",
+      "date": "2026-11-29",
+      "time": "08:15",
+      "ts": "2026-11-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズのケルドン・ジョンソンは左膝の痛みで、月曜のセルティックス戦は出場微妙とされた。金曜のレイカーズ戦には19分出場していた。欠場した場合はハリソン・バーンズがローテーションに復帰する見通し。",
+      "summaryEn": "Spurs forward Keldon Johnson is questionable for Sunday's game against the Celtics with left knee soreness. He played 19 minutes in Friday's win over the Lakers. If he sits, Harrison Barnes could re-enter the rotation."
     }
   ],
-  "updatedAt": "2026-11-29T08:20:00+09:00",
+  "updatedAt": "2026-11-29T08:30:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
