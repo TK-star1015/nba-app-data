@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "gh-20261129-heat-trio-available-cavs",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、アンドリュー・ウィギンズ、シモーネ・フォンテッキオが月曜キャブス戦に出場可能へ",
+      "headlineEn": "Giannis Antetokounmpo, Andrew Wiggins and Simone Fontecchio available for Sunday's game at Cavaliers",
+      "date": "2026-11-29",
+      "time": "06:45",
+      "ts": "2026-11-29T06:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのヤニス・アデトクンボ（右鼠径部の腱炎）、アンドリュー・ウィギンズ（右足首のインピンジメント）、シモーネ・フォンテッキオ（両足の痛み）が、月曜（日本時間）のキャバリアーズ戦に向けたNBA公式インジャリーレポート最新版（米東部時間11月28日午後4時45分版）でいずれも出場可能とされた。3人とも負傷を抱えながらの出場となるが、離脱期間についての言及はレポートにない。",
+      "summaryEn": "Heat trio Giannis Antetokounmpo (right groin tendinitis), Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot soreness) are all listed as available for Sunday's game at the Cavaliers, per the latest edition of the NBA's official injury report (4:45 p.m. ET, Nov. 28). All three are playing through injuries, and no timeline was given in the report."
+    },
+    {
       "id": "gh-20261129-davis-questionable-magic",
       "level": "official",
       "teams": [
@@ -2287,7 +2305,7 @@
       "summaryEn": "A trade market preview for the struggling 6-13 Pacers. Tyrese Haliburton has practiced three times in the past four days and is nearing his return. Per Jake Fischer, Indiana's front office has been actively exploring trade options since opening night in search of roster upgrades. The piece examines potential trade candidates and hypothetical deals ahead of the February deadline."
     }
   ],
-  "updatedAt": "2026-11-29T06:33:31+09:00",
+  "updatedAt": "2026-11-29T06:52:30+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
