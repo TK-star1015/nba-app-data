@@ -217,22 +217,28 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261128-adams-questionable-76ers",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "HOU"
    ],
-   "headline": "スティーブン・アダムズ、右膝の痛みで日曜シクサーズ戦はクエスチョナブル",
-   "headlineEn": "Steven Adams questionable for Saturday's game vs. 76ers with right knee pain",
+   "headline": "スティーブン・アダムズ、右膝の痛みで日曜シクサーズ戦を欠場",
+   "headlineEn": "Steven Adams out for Saturday's game vs. 76ers with right knee pain",
    "date": "2026-11-28",
    "time": "07:32",
    "ts": "2026-11-28T07:32:00+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/steven-adams-knee-questionable-vs-philadelphia",
+   "sourceName": "NBA",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_12_30PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "アダムズはふくらはぎの故障で数週間離脱した後、ここ数試合はバックアップセンターとして出場していた。日曜（日本時間）のシクサーズ戦は右膝の痛みでクエスチョナブルとされ、出場できない場合はクリント・カペラの出場時間が増える見通し。",
-   "summaryEn": "Adams has filled in as Houston's backup center in recent games after missing a few weeks with a calf injury. He is questionable for Saturday's game against the 76ers with right knee pain; if he sits, Clint Capela is expected to take on extra minutes."
+   "summary": "ふくらはぎの故障で数週間離脱した後、ここ数試合はバックアップセンターとして出場していたアダムズ。NBA公式インジャリーレポートの11月28日12時30分（米東部）版で、日曜（日本時間）のシクサーズ戦を右膝の痛みで欠場することが決まった。欠場となればクリント・カペラの出場時間が増える見通し。",
+   "summaryEn": "Adams has filled in as Houston's backup center in recent games after missing a few weeks with a calf injury. The NBA's official injury report (12:30 p.m. ET edition, Nov. 28) lists him as out for Saturday's game against the 76ers with right knee pain. With him sidelined, Clint Capela is expected to take on extra minutes.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/steven-adams-knee-questionable-vs-philadelphia"
+    }
+   ]
   },
   {
    "id": "gh-20261128-giannis-available-knicks",
@@ -2018,7 +2024,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-11-29T02:28:10+09:00",
+ "updatedAt": "2026-11-29T02:48:06+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2042,5 +2048,4 @@ window.NBA_FEED = {
   "gh-20261128-yang-hansen-questionable-warriors",
   "gh-20261127-rss-nba-cup-bracket-watch"
  ]
-}
-;
+};
