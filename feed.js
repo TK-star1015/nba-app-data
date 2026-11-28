@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261129-lavine-denies-want-out",
+   "level": "reported",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "ザック・ラビーン、退団希望報道を否定",
+   "headlineEn": "LaVine denies reports he wants out of Kings",
+   "date": "2026-11-29",
+   "time": "07:33",
+   "ts": "2026-11-29T07:33:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/",
+   "category": "トレード",
+   "top": false,
+   "summary": "キングスのザック・ラビーンが、退団を希望しているとの報道を自ら否定した。シカゴ・サンタイムズのジョー・カウリー記者が「これまでで最も不満」と報じたことを受け、ラビーンはSNSで「本人か代理人から聞いた話でなければ偽物だ」と投稿した。ラビーンもサボニスも正式なトレード要求は出していない。",
+   "summaryEn": "Sacramento Kings guard Zach LaVine has denied reports that he wants out. After Chicago Sun-Times reporter Joe Cowley reported LaVine is \"as unhappy as he's ever been,\" LaVine posted that anything not heard from him or his representation is false. Neither LaVine nor Domantas Sabonis has formally requested a trade.",
+   "related": [
+    {
+     "label": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/bulls/2026/11/27/bulls-brass-trade-flexibility-strike-when-time-right"
+    }
+   ]
+  },
+  {
    "id": "gh-20261129-heat-trio-available-cavs",
    "level": "official",
    "teams": [
@@ -600,6 +624,10 @@ window.NBA_FEED = {
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/11/pacific-notes-lavine-brooks-durant-warriors-lendeborg.html"
+    },
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
     }
    ]
   },
@@ -2388,7 +2416,7 @@ window.NBA_FEED = {
    ]
   }
  ],
- "updatedAt": "2026-11-29T07:20:18+09:00",
+ "updatedAt": "2026-11-29T07:43:09+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
