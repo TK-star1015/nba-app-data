@@ -2039,9 +2039,49 @@ window.NBA_FEED = {
    "url": "https://sneakernews.com/2026/11/27/nike-book-2-doomsday/",
    "genre": "キラキラ",
    "top": false
+  },
+  {
+   "id": "gh-20261129-mcbride-pubalgia",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "マクブライド、診断名が左アスレチック・パバルジアに変更　スポーツヘルニアに類似、3試合欠場中も練習は継続",
+   "headlineEn": "McBride's diagnosis changed to left athletic pubalgia, similar to a sports hernia; out three games but still doing on-court work",
+   "date": "2026-11-29",
+   "time": "02:50",
+   "ts": "2026-11-29T02:50:22+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/11/knicks-notes-nba-cup-brunson-deficits-mcbride-shamet.html",
+   "reporter": "Jared Schwartz",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ニックスのマイルズ・マクブライドは、左内転筋の張りとされていた診断名が左アスレチック・パバルジアに変更された。スポーツヘルニアに似た症状で、昨季はスポーツヘルニアの手術後に28試合を欠場している。3試合連続欠場中だが、コートでの練習は続けている。",
+   "summaryEn": "Knicks guard Miles McBride's injury designation has changed from left adductor tightness to left athletic pubalgia, a condition similar to a sports hernia. He missed 28 games last season after sports hernia surgery. He has missed three straight games but is still doing on-court work."
+  },
+  {
+   "id": "gh-20261129-mikel-brown-back-to-back",
+   "level": "reported",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "マイケル・ブラウンJr.、キャリア初のバック・ツー・バック出場へ　今夜のホーネッツ戦で",
+   "headlineEn": "Nets rookie Mikel Brown Jr. cleared for first back-to-back of his career tonight at Hornets",
+   "date": "2026-11-29",
+   "time": "02:55",
+   "ts": "2026-11-29T02:55:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/rumors/",
+   "reporter": "Brian Lewis",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ネッツの新人マイケル・ブラウンJr.は、今夜のホーネッツ戦でキャリア初のバック・ツー・バックに出場する見通し。地元記者のブライアン・ルイスが伝えた。",
+   "summaryEn": "Nets rookie Mikel Brown Jr. will play his first back-to-back of his career tonight against the Hornets, according to beat writer Brian Lewis."
   }
  ],
- "updatedAt": "2026-11-29T03:02:00+09:00",
+ "updatedAt": "2026-11-29T03:08:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
