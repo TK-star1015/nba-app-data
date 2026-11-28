@@ -69,6 +69,112 @@
       "summaryEn": "Grammy-nominated rapper GloRilla watched the Grizzlies beat the Clippers at FedExForum on Thanksgiving eve. The Memphis native's appearance lit up social media."
     },
     {
+      "id": "gh-20261125-fultz-raptors905-scotto-fix",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "フルツ、ラプターズ傘下Gリーグ「Raptors 905」に加入へ",
+      "date": "2026-11-25",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/markelle-fultz-to-join-raptors-g-league-affiliate/92958550007/",
+      "reporter": "Michael Scotto",
+      "category": "契約",
+      "top": false,
+      "headlineEn": "Fultz set to join Raptors 905 in the G League",
+      "summary": "マーケル・フルツがラプターズ傘下のGリーグチーム「Raptors 905」に加入する見通し。NBA復帰に向けた新たな一歩となる。",
+      "summaryEn": "Markelle Fultz is set to join Raptors 905, Toronto's G League affiliate, taking a new step toward an NBA comeback."
+    },
+    {
+      "id": "gh-20261125-lopez-lakers-fischer",
+      "level": "rumor",
+      "teams": [
+        "LAL",
+        "LAC"
+      ],
+      "headline": "Fischer、ロペスはレイカーズにとって「魅力的なターゲット」と見解",
+      "date": "2026-11-25",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-elite-shooter-trade-news-doncic/",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "top": false,
+      "headlineEn": "Fischer: Brook Lopez an \"appealing target\" for Lakers",
+      "summary": "ジェイク・フィッシャーは、ブルック・ロペスがレイカーズにとって魅力的な補強ターゲットになり得るとの見解を示した。現時点で交渉や合意の報道はない。",
+      "summaryEn": "Jake Fischer suggested Brook Lopez could be an attractive target for the Lakers. There are no reports of negotiations or an agreement at this point.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261125-gossip-wembanyama-mr-morality",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ウェンバンヤマ、「Mr. Morality」と呼ばれる　ファンが擁護",
+      "date": "2026-11-25",
+      "sourceName": "ProFootballNetwork",
+      "url": "https://www.profootballnetwork.com/nba/fans-defend-victor-wembanyama-mr-morality/",
+      "top": false,
+      "genre": "舞台裏",
+      "headlineEn": "Fans defend Wembanyama amid \"Mr. Morality\" talk",
+      "summary": "ウェンバンヤマが「Mr. Morality」と呼ばれ、ファンが擁護に回った。言動の端正さが逆に話題になる現象が起きている。",
+      "summaryEn": "Wembanyama being dubbed 'Mr. Morality' sparked fans to defend him online."
+    },
+    {
+      "id": "gh-20261125-gossip-davis-kyshawn-trip",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "WAS"
+      ],
+      "headline": "デイビス、キショーン転倒の真相告白「俺がつまずかせた」",
+      "date": "2026-11-25",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/wizards/onsi/anthony-davis-clears-wizards-teammate-s-name-regarding-viral-blunder-01m887kymefc",
+      "top": false,
+      "genre": "舞台裏",
+      "headlineEn": "Davis admits he tripped Kyshawn George",
+      "summary": "デイビスがキショーン転倒の真相について「俺がつまずかせた」と告白。正直な申告が話題になった。",
+      "summaryEn": "Davis admitted he was the one who tripped Kyshawn, owning up to the play."
+    },
+    {
+      "id": "gh-20261125-gossip-selena-gomez-spurs",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "セレーナ・ゴメスがスパーズ戦を観戦　ウェンバンヤマ「見せつけた」",
+      "date": "2026-11-25",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/onsi/athlete-lifestyle/victor-wembanyama-makes-playful-admission-at-selena-gomezs-spurs-courtside-appearance",
+      "top": false,
+      "genre": "キラキラ",
+      "headlineEn": "Selena Gomez watches Spurs; Wembanyama says he showed off for her",
+      "summary": "セレーナ・ゴメスがスパーズ戦を観戦し、ウェンバンヤマが「見せつけた」とコメント。スター同士の共演が注目された。",
+      "summaryEn": "Selena Gomez attended a Spurs game, and Wembanyama said the team put on a show."
+    },
+    {
+      "id": "gh-20261125-gossip-draymond-bench-kerr",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド、カリー不在の苦境を吐露「ベンチでもいい」",
+      "date": "2026-11-25",
+      "sourceName": "USA Today",
+      "url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/11/26/draymond-green-reveals-role-change-talks-with-steve-kerr/92969546007/",
+      "top": false,
+      "genre": "舞台裏",
+      "headlineEn": "Draymond on Curry-less slump: \"Start me off the bench\"",
+      "summary": "ドレイモンドがカリー不在の苦境を吐露し、「ベンチでもいい」と発言。チーム優先の姿勢を示した。",
+      "summaryEn": "Draymond opened up about the team's struggles without Curry, saying he'd accept a bench role."
+    },
+    {
       "id": "gh-20261124-mcconnell-recall-fix",
       "level": "reported",
       "teams": [
@@ -117,6 +223,39 @@
       "headlineEn": "Kawhi begins individual workouts, out at least one more week",
       "summary": "カワイ・レナードが個人練習を開始した。ただし復帰はまだ先で、少なくともあと1週間は離脱が続く見通しとされる。",
       "summaryEn": "Kawhi Leonard has begun individual workouts, but his return is still a while away, with at least another week of absence expected."
+    },
+    {
+      "id": "gh-20261124-gossip-wembanyama-shunk",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ウェンバンヤマ、ダンクを「シュート」で決める珍プレー　「シャンク」と命名されバズる",
+      "headlineEn": "Wembanyama 'shoots' a dunk from above the rim in viral 'shunk' moment",
+      "summary": "クリッパーズ戦の第4Q、ウェンバンヤマはダンクせずにリングの上からそっとシュートを放って決め、実況が「シャンク」と命名した。右手中指の水ぶくれが理由で「ダンクするたびに痛い」と本人が明かし、スティーブン・アダムズが「パクリ」とからかう一幕もあった。",
+      "summaryEn": "Late in the Clippers game, Wembanyama rose above the rim and gently shot the ball down through the hoop instead of dunking — a play the broadcast dubbed the 'shunk.' He said a blister on his right middle finger made dunking painful, and Steven Adams jokingly called it 'plagiarism.'",
+      "date": "2026-11-24",
+      "ts": "2026-11-24T21:28:04+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/unrealistic_nba_champion_loses_his_mind_over_victor_wembanyamas_new_move_that_was_accused_of_plagiarism/s1_17730_44610899",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261124-gossip-eason-failed-windmill",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "タリ・イーソン、ウィンドミルを盛大に失敗　ロケッツベンチの爆笑反応がバズる",
+      "headlineEn": "Tari Eason botches a windmill dunk as the Rockets bench loses it laughing",
+      "summary": "クリッパーズ戦の第4Q、スティールから独走したタリ・イーソンがウィンドミルに挑んだが、ボールはバックボードに当たって失敗。デュラントやバンブリートらベンチ全員が総立ちで爆笑する様子が「今季一番面白い場面」として拡散された。",
+      "summaryEn": "In the fourth quarter against the Clippers, Tari Eason picked a pocket, broke free and went for a windmill — only to have the ball float off the backboard. The whole Rockets bench, including Durant and VanVleet, erupted in laughter, and the clip spread as the funniest moment of the season so far.",
+      "date": "2026-11-24",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/rockets-bench-reaction-to-tari-easons-epic-failed-dunk-funniest-highlight-of-nba-season",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261126-gossip-doncic-outburst-redick",
