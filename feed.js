@@ -2022,9 +2022,26 @@ window.NBA_FEED = {
    "url": "https://www.eurohoops.net/en/nba-news/2042170/victor-wembanyama-talks-luka-doncic-san-antonio-spurs-nba/",
    "genre": "キラキラ",
    "top": false
+  },
+  {
+   "id": "gh-20261128-gossip-booker-doomsday-pe",
+   "level": "gossip",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "デビン・ブッカー、ドクター・ドゥーム仕様の「Book 2」PEを披露",
+   "headlineEn": "Devin Booker unveils Doctor Doom-inspired Book 2 PE",
+   "summary": "マーベル映画『アベンジャーズ：ドゥームズデイ』の公開を控え、デビン・ブッカーがドクター・ドゥームをイメージしたメタリックグリーンの「Nike Book 2 “Doomsday”」PEをマーベリックス戦で披露した。ハロウィーンにはドゥームとMF DOOMを融合させたマスクも着用しており、今回のシューズはその延長線上にある。現時点ではブッカー専用のPEで、一般発売の予定は発表されていない。",
+   "summaryEn": "Ahead of Marvel's Avengers: Doomsday hitting theaters, Devin Booker debuted a metallic-green, Doctor Doom-inspired \"Nike Book 2 'Doomsday'\" PE in Friday's game against the Mavericks. It follows the mask blending Doctor Doom and MF DOOM he wore on Halloween. For now it is a Booker-only player exclusive, with no retail release announced.",
+   "date": "2026-11-28",
+   "ts": "2026-11-28T12:47:22+09:00",
+   "sourceName": "Sneaker News",
+   "url": "https://sneakernews.com/2026/11/27/nike-book-2-doomsday/",
+   "genre": "キラキラ",
+   "top": false
   }
  ],
- "updatedAt": "2026-11-29T02:48:06+09:00",
+ "updatedAt": "2026-11-29T03:02:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
