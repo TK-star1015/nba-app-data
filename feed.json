@@ -6,18 +6,18 @@
       "teams": [
         "WAS"
       ],
-      "headline": "アンソニー・デイビス、体調不良で日曜マジック戦はクエスチョナブル",
-      "headlineEn": "Anthony Davis questionable for Saturday's game vs. Magic with illness",
+      "headline": "アンソニー・デイビス、体調不良で日曜マジック戦は欠場",
+      "headlineEn": "Anthony Davis out for Saturday's game vs. Magic with illness",
       "date": "2026-11-29",
       "time": "05:15",
       "ts": "2026-11-29T05:15:00+09:00",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_03_15PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ウィザーズのアンソニー・デイビスが体調不良のため、日曜（日本時間午前7時開始）のマジック戦はクエスチョナブルとされた。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後3時15分版）に新たに掲載された。同じ試合ではマジックのパオロ・バンケロの欠場もすでに決まっている。",
-      "summaryEn": "Wizards forward Anthony Davis is listed as questionable for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (3:15 p.m. ET, Nov. 28). Davis is a new addition to the report. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain."
+      "summary": "ウィザーズのアンソニー・デイビスが体調不良のため、日曜（日本時間午前7時開始）のマジック戦の欠場が決まった。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後4時版）で、クエスチョナブルから欠場に変更された。同じ試合ではマジックのパオロ・バンケロの欠場もすでに決まっている。",
+      "summaryEn": "Wizards forward Anthony Davis has been ruled out for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (4 p.m. ET, Nov. 28). Davis was changed from questionable to out in the new edition. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain."
     },
     {
       "id": "gh-20261129-bucks-trio-out-thunder",
@@ -2275,7 +2275,7 @@
       "summaryEn": "A trade market preview for the struggling 6-13 Pacers. Tyrese Haliburton has practiced three times in the past four days and is nearing his return. Per Jake Fischer, Indiana's front office has been actively exploring trade options since opening night in search of roster upgrades. The piece examines potential trade candidates and hypothetical deals ahead of the February deadline."
     }
   ],
-  "updatedAt": "2026-11-29T06:07:55+09:00",
+  "updatedAt": "2026-11-29T06:13:11+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
