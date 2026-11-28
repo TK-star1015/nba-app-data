@@ -859,8 +859,8 @@ window.NBA_FEED = {
    "url": "https://www.celticsblog.com/boston-celtics-news/151088/celtics-injury-report-atlanta-hawks-nba-cup",
    "category": "怪我",
    "top": false,
-   "summary": "ミッチェル・ロビンソンが体調不良のためホークス戦を欠場することになった。クエスチョナブルから格下げされ、4試合連続の欠場となる。ジョー・マズーラHCによれば、欠場の理由は新型コロナウイルスへの感染だという。代役は引き続きニーミアス・ケタが務める。",
-   "summaryEn": "Mitchell Robinson was downgraded from questionable to out against the Hawks due to illness. He will miss a fourth straight game, with Neemias Queta continuing to start in his place. Head coach Joe Mazzulla said Robinson caught COVID, which is what has kept him out.",
+   "summary": "ミッチェル・ロビンソンが体調不良のためホークス戦を欠場することになった。クエスチョナブルから格下げされ、4試合連続の欠場となる。ジョー・マズーラHCによれば、欠場の理由は新型コロナウイルスへの感染だという。代役は引き続きニーミアス・ケタが務める。マズーラHCは金曜、ロビンソンが新型コロナからの回復過程にあり、復帰に向かっていると明かした。",
+   "summaryEn": "Mitchell Robinson was downgraded from questionable to out against the Hawks due to illness. He will miss a fourth straight game, with Neemias Queta continuing to start in his place. Head coach Joe Mazzulla said Robinson caught COVID, which is what has kept him out. Mazzulla said on Friday that Robinson is in the process of coming back from COVID.",
    "related": [
     {
      "label": "Sports Illustrated",
@@ -869,6 +869,10 @@ window.NBA_FEED = {
     {
      "label": "Bluesky",
      "url": "https://bsky.app/profile/johnkaralis.com/post/3n3ddpxq4es2q"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/atlantic-notes-sixers-injuries-lebron-robinson-walter-nets.html"
     }
    ]
   },
@@ -2010,7 +2014,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-11-29T00:03:00+09:00",
+ "updatedAt": "2026-11-29T00:40:35+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2034,5 +2038,4 @@ window.NBA_FEED = {
   "gh-20261128-yang-hansen-questionable-warriors",
   "gh-20261127-rss-nba-cup-bracket-watch"
  ]
-}
-;
+};
