@@ -267,13 +267,13 @@ window.NBA_FEED = {
       "teams": [
         "CHA"
       ],
-      "headline": "カルクブレナー、日曜ネッツ戦に出場可能へ格上げ　グレイソン・アレンは脳震盪プロトコルでプロバブルに",
-      "headlineEn": "Ryan Kalkbrenner available for Saturday's game vs. Nets despite hip soreness; Grayson Allen probable in concussion protocol",
-      "date": "2026-11-28",
-      "time": "07:32",
-      "ts": "2026-11-28T07:32:00+09:00",
+      "headline": "グレイソン・アレンが脳震盪プロトコルをクリアし、日曜ネッツ戦に出場可能へ　カルクブレナーもアベイラブル",
+      "headlineEn": "Grayson Allen cleared from concussion protocol, available for Saturday’s game vs. Nets; Ryan Kalkbrenner also available",
+      "date": "2026-11-29",
+      "time": "07:00",
+      "ts": "2026-11-29T07:00:00+09:00",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_00PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_00PM.pdf",
       "related": [
         {
           "label": "NBC Sports",
@@ -287,8 +287,8 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "カルクブレナーは左股関節の痛みを抱えながらもアベイラブルに格上げされた。アレンは脳震盪プロトコルのため4試合連続で欠場しているが、日曜（日本時間）のネッツ戦はプロバブルに格上げされた。アレンが欠場した場合はシオン・ジェームズが引き続き先発する見通し。",
-      "summaryEn": "Kalkbrenner has been upgraded to available despite left hip soreness. Allen has missed four straight games in the concussion protocol but is probable for Sunday's game against the Nets; Sion James is expected to keep starting if Allen remains out."
+      "summary": "グレイソン・アレンは脳震盪プロトコルをクリアし、アベイラブルに格上げされた。4試合連続で欠場していたが、日曜（日本時間）のネッツ戦に出場できる。ライアン・カルクブレナーも左股関節の痛みを抱えながらアベイラブルを維持している。",
+      "summaryEn": "Grayson Allen has cleared the concussion protocol and been upgraded to available. He has missed four straight games but can play in Saturday’s game against the Nets. Ryan Kalkbrenner remains available despite left hip soreness."
     },
     {
       "id": "gh-20261128-adams-questionable-76ers",
@@ -2329,4 +2329,5 @@ window.NBA_FEED = {
     "gh-20261128-yang-hansen-questionable-warriors",
     "gh-20261127-rss-nba-cup-bracket-watch"
   ]
-};
+}
+;
