@@ -1004,20 +1004,24 @@ window.NBA_FEED = {
    "teams": [
     "DET"
    ],
-   "headline": "カニングハム、右膝でバックス戦欠場　デューレン、ダンカン・ロビンソンも欠場",
-   "headlineEn": "Cunningham, Duren, Duncan Robinson ruled out for Friday vs. Bucks",
+   "headline": "カニングハム、右膝でさらに欠場の見込み　デューレンとダンカン・ロビンソンはGリーグで練習へ",
+   "headlineEn": "Cunningham likely to miss more games with right knee; Duren, Duncan Robinson to practice with G League",
    "date": "2026-11-27",
    "sourceName": "Detroit Free Press",
    "url": "https://www.freep.com/story/sports/nba/pistons/2026/11/26/cade-cunningham-injury-detroit-pistons/92973776007/",
    "reporter": "Omari Sankofa",
    "category": "怪我",
    "top": false,
-   "summary": "ピストンズはケイド・カニングハムが右膝の故障でバックス戦を欠場。ジェイレン・デューレンとダンカン・ロビンソンも欠場し、主力3人を欠いて臨むことになる。",
-   "summaryEn": "The Pistons will be without Cade Cunningham (right knee) against the Bucks, and Jalen Duren and Duncan Robinson are also out, leaving Detroit missing three key players.",
+   "summary": "ピストンズはケイド・カニングハムが右膝の腱炎で2試合連続欠場。ビッカースタッフHCは「しっかり治すことが大事」として、さらに欠場が続く見込みを示した。一方、右ハムストリングを痛めているジェイレン・デューレンと左太ももを痛めているダンカン・ロビンソンは、Gリーグのモーターシティ・クルーズで練習に参加する予定で、復帰に向けた一歩となる。ピストンズは主力3人を欠きながらもNBAカップの東1位を決め、準々決勝でセルティックスと対戦する。",
+   "summaryEn": "The Pistons have been without Cade Cunningham (right knee tendinopathy) for two straight games, and coach J.B. Bickerstaff indicated he will likely miss more games, saying it is important for him to get right. Meanwhile, Jalen Duren (right hamstring strain) and Duncan Robinson (left quad strain) are scheduled to practice with the G League's Motor City Cruise as a step toward returning. Despite missing three starters, Detroit clinched the East's top seed in the NBA Cup and will host the Celtics in the quarterfinals.",
    "related": [
     {
      "label": "Bluesky",
      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n3dbxn7cak26"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/pistons-notes-nba-cup-harkless-cunningham-duren-robinson-thompson.html"
     }
    ]
   },
@@ -2014,7 +2018,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-11-29T00:40:35+09:00",
+ "updatedAt": "2026-11-29T02:28:10+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2038,4 +2042,5 @@ window.NBA_FEED = {
   "gh-20261128-yang-hansen-questionable-warriors",
   "gh-20261127-rss-nba-cup-bracket-watch"
  ]
-};
+}
+;
