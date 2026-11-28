@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "gh-20261129-bucks-trio-out-thunder",
+      "level": "official",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "タイラー・ヒーロー、ハイメ・ハケスJr.、カイル・クーズマが日曜サンダー戦を欠場",
+      "headlineEn": "Tyler Herro, Jaime Jaquez Jr. and Kyle Kuzma out Saturday vs. Thunder",
+      "date": "2026-11-29",
+      "time": "04:30",
+      "ts": "2026-11-29T04:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_30PM.pdf",
+      "category": "怪我",
+      "top": true,
+      "summary": "バックスはタイラー・ヒーロー（右足の炎症・痛み）、ハイメ・ハケスJr.（右足首のインピンジメント）、カイル・クーズマ（左足の炎症・痛み）の主力3人が、日本時間29日のサンダー戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時30分版）によるもので、バックスは前日のピストンズ戦に続く連戦2日目。カスパラス・ヤクチョニスも左足首の腱鞘炎で同戦を欠場し、離脱期間についての言及はレポートにない。",
+      "summaryEn": "The Bucks will be without starters Tyler Herro (right foot inflammation/soreness), Jaime Jaquez Jr. (right ankle impingement) and Kyle Kuzma (left foot inflammation/soreness) for Saturday's game against the Thunder, per the latest edition of the NBA's official injury report (2:30 p.m. ET, Nov. 28). Milwaukee is on the second night of a back-to-back after Friday's loss to the Pistons. Kasparas Jakucionis is also out for the same game with left ankle tenosynovitis, and no timeline was given in the report.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/tyler-herro-among-three-bucks-starters-ruled-out-against-okc/92995719007/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/tyler-herro-foot-out-saturday-vs-thunder"
+        }
+      ]
+    },
+    {
       "id": "gh-20261128-sixers-trio-out-rockets",
       "level": "reported",
       "teams": [
@@ -2170,7 +2198,7 @@
       "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope is questionable for the same game with a left hand sprain, per the latest edition of the NBA's official injury report (2:00 p.m. ET, Nov. 28). No timeline was given in the report."
     }
   ],
-  "updatedAt": "2026-11-29T04:23:30+09:00",
+  "updatedAt": "2026-11-29T04:44:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
