@@ -2281,9 +2281,28 @@
    "top": false,
    "summary": "ケニー・スミスが、レブロンの長寿はハンドチェック廃止で守備が緩くなったおかげだと発言し、ファンの反発を招いた。SNSで議論が広がっている。",
    "summaryEn": "Kenny Smith claimed LeBron's longevity owes to the end of hand-checking, drawing pushback from fans and sparking debate online."
+  },
+  {
+   "id": "gh-20261129-rss-knicks-cup-elimination",
+   "level": "rumor",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックス、NBAカップ敗退が「最善」になる可能性も　故障者続出で休息と楽な日程がプラスに",
+   "headlineEn": "Knicks' NBA Cup exit could turn out for the best amid injury pile-up",
+   "date": "2026-11-29",
+   "time": "17:15",
+   "ts": "2026-11-29T17:15:17+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
+   "category": "分析",
+   "top": false,
+   "provisional": true,
+   "summary": "11月27日のヒート戦（108-105）に敗れ、ニックスはNBAカップのグループステージで敗退。追加される2試合はウィザーズ（12月6日・ホーム）とホーネッツ（12月10日）に決まり、12月3日から11日は2試合だけになる。故障者が多い現状では、勝ち進んで最大3試合のロードゲームが増えるより休息と楽な日程がプラスになるとの見方。日曜のホークス戦はアヌノビーら4人が出場微妙、ドラモンドは欠場する。",
+   "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
   }
  ],
- "updatedAt": "2026-11-29T17:58:00+09:00",
+ "updatedAt": "2026-11-29T17:58:33+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
