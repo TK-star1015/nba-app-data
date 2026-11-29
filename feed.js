@@ -2467,9 +2467,62 @@ window.NBA_FEED = {
       "top": false,
       "summary": "スパーズのトビアス・ハリスは、トレーニングキャンプ中に負った左ふくらはぎの肉離れから回復が進んでおり、12月中のデビューが見込まれている。クリス・ヘインズの報道によると、クリスマス前の復帰を目指して今週から活動量を増やす見込み。ハリスは今夏加入の目玉補強だがまだデビューしておらず、日本時間30日朝のセルティックス戦は欠場が決まっている。",
       "summaryEn": "Spurs forward Tobias Harris is progressing from the left calf strain he suffered in training camp and is expected to make his debut sometime in December. Per Chris Haynes, Harris is set to ramp up his activity this week with hopes of being cleared before Christmas. The Spurs' top summer signing has yet to debut, and he is out for Sunday's game against the Celtics."
+    },
+    {
+      "id": "gh-20261130-gossip-durant-brooks-bridges-audio",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHX"
+      ],
+      "headline": "ケビン・デュラントとサンズ勢の口論、音声解析で暴言の応酬が明らかに",
+      "headlineEn": "Audio breakdown reveals profane Durant–Suns exchange",
+      "summary": "11月25日のロケッツ対サンズ戦終盤、デュラントとディロン・ブルックス、マイルズ・ブリッジズの口論を放送映像から解析した動画が拡散した。記事は非公式の解読であることを明記しつつ、元チームメート同士の確執が新たな章に入ったと伝えている。",
+      "summaryEn": "A video breaking down broadcast footage of the late-game clash between Durant, Dillon Brooks and Miles Bridges in the November 25 Rockets–Suns game has gone viral. The report notes the reading is unofficial, but says the feud between the former teammates has entered a new chapter.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T20:30:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-tryna-be-a-big-bully-audio-reveals-kevin-durant-s-profane-argument-with-phoenix-suns-duo/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-eddie-johnson-draymond-kerr",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "エディ・ジョンソン、カーHCの「グリーンが歴代最高の守備」発言を皮肉る",
+      "headlineEn": "Eddie Johnson mocks Kerr's 'best defender ever' claim for Draymond Green",
+      "summary": "スティーブ・カーHCがドレイモンド・グリーンをロッドマンやピッペン以上と評した発言に、元サンズのエディ・ジョンソンがXで皮肉を込めて反論した。「それならMJやラッセル、ハキームよりも上だ」と投稿し、両者の舌戦が再燃している。",
+      "summaryEn": "After Steve Kerr called Draymond Green the best defender he has ever seen, ahead of Rodman and Pippen, former Sun Eddie Johnson fired back sarcastically on X, saying that would make Green better than MJ, Russell and Hakeem too, reigniting their war of words.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T00:22:34+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/he_is_better_than_mj_eddie_johnson_mocks_draymond_green_again_after_steve_kerrs_controversial_statement/s1_17730_44636017",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-doncic-fan-new-video",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "ルカ・ドンチッチとスパーズファンの騒動、新映像で見方が一転　NBAが調査へ",
+      "headlineEn": "New video flips the Doncic–Spurs fan story as NBA opens review",
+      "summary": "スパーズ戦後にファンに押されたドンチッチだが、新たな映像ではドンチッチが先にファンへ中指を立て、リストバンドを投げていたことが判明した。本人は「いつものファンサービス」と説明し、NBAが経緯の調査に入るという。",
+      "summaryEn": "New footage shows Doncic flipping off the Spurs fan and tossing his wristband toward her before she shoved him. Doncic called it his usual fan gesture, and the NBA is now reviewing the incident.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T21:53:30+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-spurs-fan-twist/",
+      "genre": "ドロドロ",
+      "top": false
     }
   ],
-  "updatedAt": "2026-11-30T02:58:22+09:00",
+  "updatedAt": "2026-11-30T02:59:30+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
