@@ -1,6 +1,31 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-duren-gleague-recall",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "デューレン、Gリーグで練習後にリコール　火曜ナゲッツ戦での復帰目指す",
+      "headlineEn": "Duren recalled after G League practice; Monday vs. Nuggets eyed for return",
+      "date": "2026-11-30",
+      "time": "00:33",
+      "ts": "2026-11-30T00:33:00+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/detroit-pistons/make-final-jalen-duren-call-magic-brief-roster-move/",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズは29日（日本時間）、10月23日に右ハムストリングを痛めて以来欠場中のジェイレン・デューレンをGリーグのモーターシティ・クルーズに派遣し、練習を終えた同日中にリコールした。デューレンは30日（日本時間）のマジック戦も欠場し、17試合連続の欠場となる。次の目標は12月1日（日本時間）のナゲッツ戦で、チームは同戦での復帰を視野に入れている。土曜の派遣にはダンカン・ロビンソンとトル・スミスも含まれていた。",
+      "summaryEn": "The Pistons assigned Jalen Duren, out since injuring his right hamstring on Oct. 23, to the G League's Motor City Cruise for a practice on Saturday and recalled him later the same day. Duren will still miss Sunday's game against the Magic, his 17th straight absence, with Monday's matchup against the Nuggets now the target for his return. Duncan Robinson and Tolu Smith were also part of Saturday's assignment.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703"
+        }
+      ]
+    },
+    {
       "id": "gh-20261129-rss-knicks-cup-elimination",
       "level": "rumor",
       "teams": [
@@ -2270,7 +2295,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T00:04:11+09:00",
+  "updatedAt": "2026-11-30T00:41:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
