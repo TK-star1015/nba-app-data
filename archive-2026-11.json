@@ -2,6 +2,59 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261126-rss-haliburton-nears-return-fix",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ハリバートンが全体練習にフル参加、復帰が近づく",
+      "date": "2026-11-26",
+      "time": "09:11",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/tyrese-haliburton-nears-return-from-hamstring-injury.html",
+      "top": false,
+      "related": [
+        {
+          "label": "Indianapolis Star",
+          "url": "https://www.indystar.com/story/sports/nba/pacers/2026/11/26/tyrese-haliburton-injury-report-pacers-point-guard-gets-bad-news-vs-sixers/92973719007/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/injury-notes-pacers-sixers-knicks-ball-edey.html"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3cjbdmxrs2d"
+        }
+      ],
+      "headlineEn": "Haliburton goes full practice, nearing return",
+      "summary": "タイリース・ハリバートンが全体練習にフル参加し、復帰が近づいている。離脱していた司令塔の戦列復帰が見えてきた。今週2度目となるGリーグでの練習参加を経てNBAに復帰登録されており、復帰は近いとみられている。",
+      "summaryEn": "Tyrese Haliburton fully participated in team practice and is nearing his return, with the Pacers' floor general close to rejoining the lineup. After a second practice assignment with the G League's Noblesville Boom this week, he has been recalled to the NBA and is expected back soon.",
+      "category": "怪我"
+    },
+    {
+      "id": "gh-20261126-rss-embiid-out-heat-illness-fix",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "エンビード、体調不良でヒート戦欠場　2戦連続",
+      "date": "2026-11-26",
+      "time": "05:44",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50596747/76ers-star-joel-embiid-vs-heat-due-illness",
+      "top": false,
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/76ers-rule-out-jaylen-brown-hamstring-list-joel-embiid-illness-as-questionable-for-fridays-game-vs-pacers-225906822.html"
+        }
+      ],
+      "headlineEn": "Embiid (illness) out vs. Heat, second straight game",
+      "summary": "ジョエル・エンビードが体調不良のためヒート戦を欠場する。これで2試合連続の欠場となる。",
+      "summaryEn": "Joel Embiid will miss the Heat game due to illness, his second straight absence."
+    },
+    {
       "id": "gh-20261126-gossip-arenas-eddie-johnson",
       "level": "gossip",
       "teams": [
@@ -379,6 +432,22 @@
       "top": false,
       "summary": "シェイとスローソンの舌戦をリップリーダーが解読して話題に。コート上の言い合いの中身に注目が集まった。",
       "summaryEn": "A lip reader decoded the heated exchange between SGA and Slawson, drawing attention to what was said."
+    },
+    {
+      "id": "gh-20261127-gossip-kenny-smith-hand-checking",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ケニー・スミス、レブロンの長寿は「ハンドチェック廃止のおかげ」　ファン猛反発",
+      "headlineEn": "Kenny Smith credits LeBron's longevity to end of hand-checking, fans hit back",
+      "date": "2026-11-26",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/kenny-smith-lebron-james-hand-checking/",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "ケニー・スミスが、レブロンの長寿はハンドチェック廃止で守備が緩くなったおかげだと発言し、ファンの反発を招いた。SNSで議論が広がっている。",
+      "summaryEn": "Kenny Smith claimed LeBron's longevity owes to the end of hand-checking, drawing pushback from fans and sparking debate online."
     },
     {
       "id": "gh-20261125-fischer-davis-no-rush",
