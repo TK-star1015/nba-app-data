@@ -1969,8 +1969,8 @@ window.NBA_FEED = {
       "teams": [
         "DET"
       ],
-      "headline": "カニングハム、右膝で月曜マジック戦も欠場　デューレンも欠場、ロビンソンは出場困難",
-      "headlineEn": "Cunningham out Sunday vs. Magic with right knee; Duren also out, Robinson doubtful",
+      "headline": "カニングハム、右膝で月曜マジック戦も欠場　デューレンも欠場、ダンカン・ロビンソンは出場困難",
+      "headlineEn": "Cunningham out Sunday vs. Magic with right knee; Duren also out, Duncan Robinson doubtful",
       "date": "2026-11-27",
       "sourceName": "Detroit Free Press",
       "url": "https://www.freep.com/story/sports/nba/pistons/2026/11/26/cade-cunningham-injury-detroit-pistons/92973776007/",
@@ -2349,5 +2349,4 @@ window.NBA_FEED = {
     "gh-20261129-barlow-kcp-rockets",
     "gh-20261129-giddey-questionable-pacers"
   ]
-}
-;
+};
