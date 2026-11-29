@@ -1,6 +1,50 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261129-giddey-out-pacers-fix",
+      "level": "official",
+      "teams": [
+        "CHI",
+        "BOS",
+        "MEM",
+        "SAS"
+      ],
+      "headline": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場　ミッチェル・ロビンソン、新型コロナから回復中　月曜スパーズ戦は出場微妙　グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場微妙　ケルドン・ジョンソン、左膝の痛みで月曜セルティックス戦は出場微妙",
+      "headlineEn": "Josh Giddey out vs. Pacers Saturday with right ankle soreness; Mitchell Robinson questionable vs. Spurs Sunday as he recovers from COVID; Edey out vs. Lakers Sunday with left ankle soreness; Stewart questionable; Keldon Johnson questionable vs. Celtics Sunday with left knee soreness",
+      "date": "2026-11-30",
+      "time": "01:12",
+      "ts": "2026-11-30T01:12:22+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_11_00AM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズは日曜のペイサーズ戦に向け、ジョシュ・ギディを右足首の痛みで欠場とした。出場微妙から欠場へ格下げされた。代役先発にはトレ・ジョーンズが見込まれる。 セルティックスのミッチェル・ロビンソンは新型コロナからの回復が続いており、ここまで4試合連続で欠場している。月曜のスパーズ戦は出場微妙とされた。先発センターはネミアス・ケタが務めており、欠場が続けばルカ・ガルザらの出場機会が増える見通し。 グリズリーズは月曜のレイカーズ戦に向け、ザック・エディを左足首の痛みで欠場とした。出場困難から欠場へ格下げされた。金曜のティンバーウルブズ戦には出場したものの、12分でファウルアウトしていた。アイザイア・スチュワートも右股関節の痛みで出場微妙とされた。金曜は欠場しており、2人がそろって出られない場合は10日契約のローソン・ラバリングが再びローテーション入りする見通し。 スパーズのケルドン・ジョンソンは左膝の痛みで、月曜のセルティックス戦は出場微妙とされた。金曜のレイカーズ戦には19分出場していた。欠場した場合はハリソン・バーンズがローテーションに復帰する見通し。",
+      "summaryEn": "The Bulls ruled Josh Giddey out for Saturday's game against the Pacers with right ankle soreness. He was downgraded from questionable to out. Tre Jones is expected to move into the starting lineup. Celtics center Mitchell Robinson is still recovering from COVID, which has sidelined him for Boston's last four games. He is listed as questionable for Sunday's game against the Spurs. Neemias Queta remains the starting center, and Luka Garza would see more minutes if Robinson remains out. The Grizzlies have ruled Zach Edey out for Sunday's game against the Lakers with left ankle soreness, downgrading him from doubtful. He played in Friday's win over the Timberwolves but fouled out in 12 minutes. Isaiah Stewart is questionable with right hip soreness after missing Friday's game. If both sit, Lawson Lovering, on a 10-day hardship contract, could see rotation minutes again. Spurs forward Keldon Johnson is questionable for Sunday's game against the Celtics with left knee soreness. He played 19 minutes in Friday's win over the Lakers. If he sits, Harrison Barnes could re-enter the rotation.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/zach-edey-6263"
+        }
+      ],
+      "roomHeads": {
+        "CHI": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場",
+        "BOS": "ミッチェル・ロビンソン、新型コロナから回復中　月曜スパーズ戦は出場微妙",
+        "MEM": "グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場微妙",
+        "SAS": "ケルドン・ジョンソン、左膝の痛みで月曜セルティックス戦は出場微妙"
+      },
+      "roomHeadsEn": {
+        "CHI": "Josh Giddey out vs. Pacers Saturday with right ankle soreness",
+        "BOS": "Mitchell Robinson questionable vs. Spurs Sunday as he recovers from COVID",
+        "MEM": "Edey out vs. Lakers Sunday with left ankle soreness; Stewart questionable",
+        "SAS": "Keldon Johnson questionable vs. Celtics Sunday with left knee soreness"
+      }
+    },
+    {
       "id": "gh-20261130-wizards-thibodeau-no-pursuit",
       "level": "rumor",
       "teams": [
@@ -2314,7 +2358,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T00:53:31+09:00",
+  "updatedAt": "2026-11-30T01:12:22+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2338,6 +2382,8 @@ window.NBA_FEED = {
     "gh-20261128-yang-hansen-questionable-warriors",
     "gh-20261127-rss-nba-cup-bracket-watch",
     "gh-20261129-barlow-kcp-rockets",
-    "gh-20261129-giddey-questionable-pacers"
+    "gh-20261129-giddey-questionable-pacers",
+    "gh-20261129-giddey-out-pacers"
   ]
-};
+}
+;
