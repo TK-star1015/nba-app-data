@@ -2627,9 +2627,34 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ジャズのモー・バンバ（体調不良）とスビ・ミハイリュク（左ふくらはぎの肉離れ）が、月曜のサンズ戦は出場微妙とされた。ミハイリュクは金曜のナゲッツ戦で28分出場し18得点を挙げていた。バンバは金曜のナゲッツ戦を体調不良で欠場した。NBA公式インジャリーレポートによる。",
    "summaryEn": "Jazz center Mo Bamba (illness) and wing Svi Mykhailiuk (left calf strain) are listed as questionable for Sunday's game against the Suns, per the NBA's official injury report. Mykhailiuk played 28 minutes and scored 18 points in Friday's loss to the Nuggets, while Bamba missed that game with an illness."
+  },
+  {
+   "id": "gh-20261129-walter-questionable-nuggets",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ジャコビー・ウォルター、右太ももの打撲から月曜ナゲッツ戦は出場微妙",
+   "headlineEn": "Ja'Kobe Walter questionable for Sunday's game vs. Nuggets with right quad contusion",
+   "date": "2026-11-29",
+   "time": "09:32",
+   "ts": "2026-11-29T09:32:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ラプターズのジャコビー・ウォルターが右太ももの打撲で、月曜のナゲッツ戦は出場微妙となった。金曜のネッツ戦で途中退場していた。カワイ・レナードの代役で先発を務めている。",
+   "summaryEn": "Raptors guard Ja'Kobe Walter is questionable for Sunday's game against the Nuggets with a right quad contusion. He left Friday's game against the Nets with the injury. Walter has been starting in place of Kawhi Leonard.",
+   "related": [
+    {
+     "label": "FantasyPros",
+     "url": "https://www.fantasypros.com/nba/news/"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-11-29T09:36:42+09:00",
+ "updatedAt": "2026-11-29T09:54:48+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
