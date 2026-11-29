@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-knicks-injury-report-hawks-fix",
+      "level": "official",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョーダン・クラークソン、マイルズ・マクブライドが月曜ホークス戦は出場見込みへ格上げ　アヌノビー、ハートは出場微妙　ドラモンドは欠場",
+      "headlineEn": "Jordan Clarkson, Miles McBride upgraded to probable vs. Hawks; Anunoby, Hart questionable; Drummond out",
+      "date": "2026-11-30",
+      "time": "02:41",
+      "ts": "2026-11-30T02:41:30+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_30PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ニックスは月曜（日本時間）のホークス戦に向け、ジョーダン・クラークソン（右足底筋膜炎）とマイルズ・マクブライド（左アスレチック・パバルジア）がクエスチョナブルから出場見込みへ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間11月29日午後0時30分版）によるもの。OG・アヌノビー（左ふくらはぎの肉離れ）とジョシュ・ハート（左ふくらはぎの張り）は引き続き出場微妙、アンドレ・ドラモンドは脳震盪で欠場が決まっている。",
+      "summaryEn": "The Knicks upgraded Jordan Clarkson (right plantar fasciitis) and Miles McBride (left athletic pubalgia) from questionable to probable for Sunday's game against the Hawks, per the latest edition of the NBA's official injury report (12:30 p.m. ET, Nov. 29). OG Anunoby (left calf strain) and Josh Hart (left calf tightness) remain questionable. Andre Drummond is out with a concussion."
+    },
+    {
       "id": "gh-20261130-mathurin-out-blazers",
       "level": "official",
       "teams": [
@@ -2402,7 +2421,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T02:21:19+09:00",
+  "updatedAt": "2026-11-30T02:41:30+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2428,6 +2447,7 @@
     "gh-20261129-barlow-kcp-rockets",
     "gh-20261129-giddey-questionable-pacers",
     "gh-20261129-giddey-out-pacers",
-    "gh-20261129-mathurin-questionable-blazers"
+    "gh-20261129-mathurin-questionable-blazers",
+    "gh-20261129-knicks-injury-report-hawks"
   ]
 }
