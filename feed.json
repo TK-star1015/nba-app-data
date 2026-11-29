@@ -1,6 +1,35 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-herro-available-turner-out-spurs",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "タイラー・ヒーロー、火曜スパーズ戦は出場可能へ　マイルズ・ターナーは右膝捻挫で欠場",
+      "headlineEn": "Tyler Herro available for Monday vs. Spurs; Myles Turner out with sprained right knee",
+      "date": "2026-11-30",
+      "time": "07:46",
+      "ts": "2026-11-30T07:46:13+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/tyler-herro-news-available-for-monday-541548",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "バックスのタイラー・ヒーローが右足の痛みから回復し、火曜のスパーズ戦の負傷者リストから外れた。ヒーローは土曜のサンダー戦を欠場していたが、直近5試合は平均29.8得点を挙げている。マイルズ・ターナーは土曜のサンダー戦で右膝を捻挫し、火曜のスパーズ戦は欠場する。",
+      "summaryEn": "Bucks guard Tyler Herro has recovered from right foot soreness and is off the injury report for Monday's game against the Spurs. Herro missed Saturday's game against the Thunder but has averaged 29.8 points over his last five appearances. Myles Turner, who sprained his right knee in Saturday's game against the Thunder, will miss Monday's game against the Spurs.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/myles-turner-injury-ruled-out-monday-541549"
+        },
+        {
+          "label": "X",
+          "url": "https://twitter.com/Bucks/status/2127170356603429021"
+        }
+      ]
+    },
+    {
       "id": "gh-20261130-davis-available-hornets",
       "level": "reported",
       "teams": [
@@ -2510,7 +2539,7 @@
       "summaryEn": "Hornets center Moussa Diabate has recovered from his illness and is off the injury report for Monday's game against the Wizards, clearing him to play. Diabate was scratched from the starting lineup just before Saturday's loss to the Nets with the illness and did not play. With him back, Ryan Kalkbrenner is expected to return to the bench."
     }
   ],
-  "updatedAt": "2026-11-30T07:39:53+09:00",
+  "updatedAt": "2026-11-30T07:52:38+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
