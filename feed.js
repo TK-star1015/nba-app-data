@@ -2252,9 +2252,25 @@ window.NBA_FEED = {
       "headlineEn": "Jaylen Brown exits vs. Heat with hamstring issue",
       "summary": "ジェイレン・ブラウンがハムストリングの再発でヒート戦の途中に退場した。MRIでは新たな損傷や再発は認められず、2連戦の遠征には帯同しない。",
       "summaryEn": "Jaylen Brown exited the Heat game midway after his hamstring flared up again. An MRI showed no new injury or reaggravation, and he did not travel with the team for the two-game trip."
+    },
+    {
+      "id": "gh-20261130-gossip-haliburton-gender-reveal",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、第一子は女の子と発表　ピンクの紙吹雪で性別明かす",
+      "headlineEn": "Tyrese Haliburton reveals first child is a girl in pink-confetti gender reveal",
+      "summary": "11月24日に第一子の妊娠を発表したタイリース・ハリバートン夫妻が性別発表の動画を投稿し、バスケットコートの「BABY HALI」の飾りの前でピンクの紙吹雪を上げて女の子であることを明かした。出産は2027年春の予定で、ケイトリン・クラークは「Fever 2050 let's ride」と反応した。",
+      "summaryEn": "Three days after announcing their first pregnancy, Tyrese Haliburton and his wife Jade shared a gender-reveal video: pink confetti in front of a 'BABY HALI' display on a basketball court announced a baby girl, due in spring 2027. Caitlin Clark joked, 'Fever 2050 let's ride.'",
+      "date": "2026-11-28",
+      "sourceName": "NDTV",
+      "url": "https://sports.ndtv.com/us/nba/fever-2050-let-s-ride-caitlin-clark-s-hilarious-message-after-tyrese-haliburton-reveals-baby-s-gender-12390487",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
-  "updatedAt": "2026-11-29T21:00:57+09:00",
+  "updatedAt": "2026-11-30T00:04:11+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
