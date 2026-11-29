@@ -2419,9 +2419,29 @@
       "url": "https://sports.ndtv.com/us/nba/fever-2050-let-s-ride-caitlin-clark-s-hilarious-message-after-tyrese-haliburton-reveals-baby-s-gender-12390487",
       "genre": "ほのぼの",
       "top": false
+    },
+    {
+      "id": "gh-20261129-harris-december-debut",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "トビアス・ハリス、12月にもスパーズデビューへ　左ふくらはぎ負傷から復帰見込み",
+      "headlineEn": "Tobias Harris could make Spurs debut in December as calf injury heals",
+      "date": "2026-11-29",
+      "time": "22:26",
+      "ts": "2026-11-29T22:26:49+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-vs-celtics-november-29/",
+      "reporter": "Chris Haynes",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズのトビアス・ハリスは、トレーニングキャンプ中に負った左ふくらはぎの肉離れから回復が進んでおり、12月中のデビューが見込まれている。クリス・ヘインズの報道によると、クリスマス前の復帰を目指して今週から活動量を増やす見込み。ハリスは今夏加入の目玉補強だがまだデビューしておらず、日本時間30日朝のセルティックス戦は欠場が決まっている。",
+      "summaryEn": "Spurs forward Tobias Harris is progressing from the left calf strain he suffered in training camp and is expected to make his debut sometime in December. Per Chris Haynes, Harris is set to ramp up his activity this week with hopes of being cleared before Christmas. The Spurs' top summer signing has yet to debut, and he is out for Sunday's game against the Celtics."
     }
   ],
-  "updatedAt": "2026-11-30T02:41:30+09:00",
+  "updatedAt": "2026-11-30T02:50:22+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
