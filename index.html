@@ -82,6 +82,7 @@
   --radius:8px;
   --radius-s:6px;
   --radius-chip:4px;
+  --radius-l:16px;   /* 詳細シートの角丸（従来の16pxリテラルをトークン化。better-ui監査 2026-11-29） */
   /* ===== 土台のシステム設計（第1弾・2026-11-26）=====
      余白・文字・色の「決まった値」はここに集約し、全セクションが
      このトークンだけを参照する。場所ごとの場当たり値は置かない。
@@ -250,6 +251,12 @@ body{
   -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   -webkit-tap-highlight-color:transparent;
 }
+/* テーマ／背景色の切替の瞬間だけ transition を止める（better-motion監査 2026-11-29）：
+   切替で色が変わる要素全員の transition が一斉に走るのを防ぐ。付け外しは
+   applyTheme／applyBg 内の suppressTransitions() が担う。body 自身の
+   background-color .2s（静かに移る意図的設計）は例外として残す */
+html.no-trans *,html.no-trans *::before,html.no-trans *::after{transition:none!important}
+html.no-trans body{transition:background-color .2s ease!important}
 a{color:inherit;touch-action:manipulation}
 button{font-family:inherit;cursor:pointer;min-height:40px;color:inherit;touch-action:manipulation}
 ::selection{background:var(--ink);color:var(--on-accent)}
@@ -261,9 +268,10 @@ button{font-family:inherit;cursor:pointer;min-height:40px;color:inherit;touch-ac
 /* ---------- UIアイコン（Lucide・ISCライセンスのSVGをインライン埋め込み） ----------
    更新／設定／シェブロン／星／チェック／戻る・進む矢印／外部リンク矢印／時計は
    全て Lucide のパスに統一する（外部JSは読み込まない）。寸法は
-   --ic-size／--ic-size-s、線幅は Lucide 標準の2に固定し、色は
-   currentColor で周囲の文字色に追随させる */
-.ic{width:var(--ic-size);height:var(--ic-size);flex:none;display:inline-block;vertical-align:-.18em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+   --ic-size／--ic-size-s、線幅は 2.5（16px表示で実約1.7px。隣接する
+   700ラベルに対して細く見えないよう Lucide 標準の2から太らせた。
+   better-ui監査 2026-11-29）、色は currentColor で周囲の文字色に追随させる */
+.ic{width:var(--ic-size);height:var(--ic-size);flex:none;display:inline-block;vertical-align:-.18em;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .ic-s{width:var(--ic-size-s);height:var(--ic-size-s)}
 /* リンク末尾に付く外部リンク矢印は、文字との間に少しだけ空ける */
 a .ic-s,.detail-see-all .ic-s,.past-top-link .ic-s{margin-left:3px}
@@ -309,9 +317,8 @@ a .ic-s,.detail-see-all .ic-s,.past-top-link .ic-s{margin-left:3px}
   margin-left:auto;flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;
   min-height:34px;padding:3px 8px 4px;border:1px solid var(--line);border-radius:var(--radius-s);
   background:var(--surface);color:var(--muted);
-  transition:color .15s ease,border-color .15s ease,background .15s ease;
+  transition:color .15s ease,border-color .15s ease,background .15s ease,scale .15s ease-out;
 }
-.editor-door:hover{color:var(--ink);border-color:var(--muted)}
 .editor-door:active{background:var(--surface2)}
 .editor-door-sign{
   font-size:var(--fs-chip);font-weight:700;letter-spacing:.1em;line-height:1.25;white-space:nowrap;color:var(--muted);
@@ -338,41 +345,34 @@ body.lang-en .editor-door-sign{font-family:"Barlow Condensed","Barlow Condensed 
 .lang-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 /* 切替チップは小さなピル型で統一し、選択中だけ塗る（非選択は面＋細枠で静かに） */
 .seg{display:flex;background:transparent;border:0;padding:0;gap:6px;flex-wrap:nowrap;min-width:0}
-.seg button{border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);transition:background .15s ease,color .15s ease,border-color .15s ease}
-.seg button:hover{color:var(--ink);border-color:var(--muted)}
+.seg button{border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);transition:background .15s ease,color .15s ease,border-color .15s ease,scale .15s ease-out}
 .seg button.active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.seg button.active:active{background:var(--ink);opacity:.8}
+.seg button.active:active{opacity:.85}
 .refresh-btn{
   display:inline-flex;align-items:center;gap:7px;flex:none;
   min-height:34px;padding:6px 14px;border-radius:var(--radius-s);
   border:1px solid var(--accent);background:var(--accent);color:var(--on-accent);
   font-size:var(--fs-meta);font-weight:700;line-height:1;white-space:nowrap;
-  transition:opacity .15s ease;
+  transition:opacity .15s ease,scale .15s ease-out;
 }
-.refresh-btn:hover{opacity:.85}
 .refresh-btn:disabled{opacity:.65;cursor:wait}
 /* 無効状態の統一：どのボタンも「押せない」ことが見た目で分かるようにする。
    更新ボタンは専用ルール（waitカーソル＋opacity .65）が詳細度で優先される */
 button:disabled{opacity:.55;cursor:not-allowed}
-.btn:disabled:hover{background:var(--surface)}
-.mark-read-btn:disabled:hover{background:transparent}
 .refresh-icon{display:inline-flex;line-height:0}
 /* 設定トグル：テーマ／言語／背景は PC・モバイルとも初期状態では畳み、
    この1ボタンで開閉する（デザイナー指摘 2026-11-27：PCでも常時露出を
    やめ、モバイルと同じ畳める形に統一する）。常時出すのは更新ボタンと
    ステータスだけにする */
-.settings-toggle{display:inline-flex;align-items:center;gap:5px;min-height:var(--tab-h);padding:6px var(--sp-3);border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:var(--fs-small);font-weight:700;line-height:1;white-space:nowrap}
-.settings-toggle:hover{color:var(--ink);border-color:var(--muted)}
+.settings-toggle{display:inline-flex;align-items:center;gap:5px;min-height:var(--tab-h);padding:6px var(--sp-3);border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:var(--fs-small);font-weight:700;line-height:1;white-space:nowrap;transition:scale .15s ease-out}
 .settings-chev{display:inline-flex;line-height:0;transition:transform .15s ease}
 .utility.settings-open .settings-chev{transform:rotate(180deg)}
 /* お知らせボタン：更新と設定の間に置く小さな文字ボタン（設定トグルと同寸）。
    未読のお知らせがある間だけ公式ラベルと同じ赤で塗って目立たせ（TK指示
    2026-11-28：従来の墨色塗りから赤に変更）、シートを開いて既読になると
    通常の静かな見た目に戻る */
-.notices-btn{display:inline-flex;align-items:center;min-height:var(--tab-h);padding:6px var(--sp-3);border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:var(--fs-small);font-weight:700;line-height:1;white-space:nowrap;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
-.notices-btn:hover{color:var(--ink);border-color:var(--muted)}
+.notices-btn{display:inline-flex;align-items:center;min-height:var(--tab-h);padding:6px var(--sp-3);border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:var(--fs-small);font-weight:700;line-height:1;white-space:nowrap;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease,scale .15s ease-out}
 .notices-btn.has-unread{background:var(--c-official);border-color:var(--c-official);color:#fff}
-.notices-btn.has-unread:hover{color:#fff;opacity:.88}
 /* 畳んだ状態ではテーマ／言語／背景・入室音の帯を全幅で隠す
    （従来はモバイル用メディアブロックの中にだけあった指定を全幅へ移す） */
 .utility:not(.settings-open) .theme-bar{display:none}
@@ -428,14 +428,13 @@ button:disabled{opacity:.55;cursor:not-allowed}
    分類色の地（--blue-bg）に替え、ダークテーマでも文字が読めるままにする */
 .transfer-panel textarea::selection{background:var(--blue-bg);color:var(--ink)}
 .transfer-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:var(--sp-2)}
-.transfer-btn{border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h)}
-.transfer-btn:hover{color:var(--ink);border-color:var(--muted)}
+.transfer-btn{border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);transition:scale .15s ease-out}
 .transfer-msg{font-size:var(--fs-meta);color:var(--muted)}
 .transfer-msg.is-error{color:var(--red-tx);font-weight:700}
 .bg-swatches{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 .bg-swatch{
   width:24px;height:24px;min-height:24px;border-radius:50%;flex:none;
-  border:1px solid rgba(127,127,127,.45);padding:0;position:relative;background:var(--surface);
+  border:1px solid rgba(127,127,127,.45);padding:0;position:relative;background:var(--surface);transition:scale .15s ease-out;
 }
 /* 選択リングはスウォッチが乗る帯の面（--surface）と墨色（--ink）で描く。
    ページ地の色（--bg／--page-ink）で描くと、背景色を変えた時にリングが
@@ -482,9 +481,8 @@ button:disabled{opacity:.55;cursor:not-allowed}
   min-height:var(--btn-h);padding:7px 14px;border-radius:var(--radius-s);
   border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);
   font-weight:700;font-size:var(--fs-meta);text-decoration:none;white-space:nowrap;
-  transition:background .15s ease;
+  transition:background .15s ease,scale .15s ease-out;
 }
-.btn:hover{background:var(--surface2)}
 .btn.dark{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .btn.light{background:#fff;color:#171717;border-color:#fff}
 /* 既読ボタンは切替チップ（.seg）と寸法を揃えた小ピルに統一する：
@@ -493,25 +491,36 @@ button:disabled{opacity:.55;cursor:not-allowed}
   display:inline-flex;align-items:center;gap:6px;
   border:1px solid var(--line);background:var(--surface);color:var(--ink);
   border-radius:999px;padding:6px var(--sp-3);font-size:var(--fs-small);font-weight:700;white-space:nowrap;flex:none;min-height:var(--tab-h);line-height:var(--lh-meta);
-  transition:background .15s ease;
+  transition:background .15s ease,scale .15s ease-out;
 }
-.mark-read-btn:hover{background:var(--surface2)}
 .back-map-btn{flex:none}
 
 /* ---------- 押下フィードバック（:active） ----------
    ホバーが無いタッチ環境でも「押せた」ことが即座に分かるよう、
-   主要な押下要素すべてに共通の :active 反応を持たせる（色のみ・動きなし） */
+   主要な押下要素すべてに共通の :active 反応を持たせる。
+   方式は役割で3つに整理する（better-ui監査 2026-11-29）：
+   ・面（--surface 地）の要素は背景色（--surface2 へ）
+   ・墨色の塗り（--accent）の要素は暗転先がパレット内に無いため opacity .85 に統一
+   ・吹き出し／シート内ボタンなど単色面の上の要素は filter brightness に限定
+   ボタン／チップ類の「沈む」反応は下の押下 scale の節が担当する */
 .btn:active{background:var(--surface2)}
 .btn.dark:active{opacity:.85}
-.btn.light:active{opacity:.85}
+.btn.light:active{background:var(--surface2)}
 .mark-read-btn:active{background:var(--surface2)}
-.refresh-btn:active{opacity:.7}
+.refresh-btn:active{opacity:.85}
 .seg button:active{background:var(--line)}
 .team:active{background:var(--surface2)}
 .picker-toggle:active,.picker-row:active{background:var(--surface2)}
 .digest-item:active{background:var(--surface)}
 .news-item:active{background:var(--surface2)}
 .detail-tabs button:active{color:var(--ink)}
+
+/* ---------- 押下 scale（better-motion監査 2026-11-29・TK承認で導入） ----------
+   ボタン／チップ類だけ、押した瞬間に 0.96 へ沈む（150ms・ease-out）。
+   リスト行・カード・吹き出しには付けない（そちらは面の色変化が担当する）。
+   transition 側の scale は各要素の transition 指定に足してある */
+.btn:not(:disabled):active,.mark-read-btn:not(:disabled):active,.refresh-btn:not(:disabled):active,.seg button:not(:disabled):active,.settings-toggle:not(:disabled):active,.notices-btn:not(:disabled):active,.transfer-btn:not(:disabled):active,.editor-date-chip:not(:disabled):active,.editor-door:not(:disabled):active,.filter-toggle:not(:disabled):active,.detail-tabs button:not(:disabled):active,.picker-toggle:not(:disabled):active,.bg-swatch:not(:disabled):active,.gossip-more-btn:not(:disabled):active,.sheet-save:not(:disabled):active,.sheet-nav-btn:not(:disabled):active,.sheet-close:not(:disabled):active,.share-btn:not(:disabled):active,.fav:not(:disabled):active,.room-back:not(:disabled):active,.room-fav:not(:disabled):active{scale:.96}
+.room-minor-toggle:not(:disabled):active .room-minor-pill{scale:.96}
 
 /* ---------- TOP NEWS ---------- */
 .digest{background:var(--surface2);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:var(--sp-8) var(--sp-8) var(--sp-5);margin-top:var(--sp-6)}
@@ -530,17 +539,14 @@ button:disabled{opacity:.55;cursor:not-allowed}
    廃止し、全件を「1行目＝小さいメタ行（左：日付／右端：出典リンク）、
    2行目＝見出し（全幅）」に統一する。並び順は新しい順のまま */
 .digest-item{padding:var(--sp-3) 10px;margin:0 -10px;border-top:1px solid var(--line);border-radius:6px;color:var(--ink);transition:background .15s ease}
-.digest-item:hover{background:var(--surface)}
 .digest-meta{display:flex;justify-content:space-between;align-items:baseline;gap:var(--sp-3);margin-bottom:var(--sp-1)}
 .digest-meta time{font-family:"Barlow Condensed","Barlow Condensed Fallback","Noto Sans JP","Noto Sans JP Fallback",sans-serif;font-size:var(--fs-date);font-weight:600;letter-spacing:.01em;color:var(--muted);white-space:nowrap;flex:none;font-variant-numeric:tabular-nums}
 .digest-src{flex:none;font-size:var(--fs-meta);line-height:var(--lh-meta);text-align:right}
 .digest-item strong{color:var(--ink)}
 .digest-item a{font-weight:700;color:var(--link);text-decoration:none;white-space:nowrap;letter-spacing:0}
-.digest-item a:hover{text-decoration:underline;text-underline-offset:3px}
 .digest-main{font-size:var(--fs-lead);font-weight:700;line-height:var(--lh-headline)}
 .digest-foot{margin-top:var(--sp-2);padding-top:var(--sp-3);border-top:1px solid var(--line);text-align:right}
 .past-top-link{background:none;border:0;color:var(--ink);font-size:var(--fs-meta);font-weight:700;padding:6px 4px;min-height:32px}
-.past-top-link:hover{text-decoration:underline;text-underline-offset:3px}
 
 /* 過去のTOP NEWS：カードは他の全セクションと同一の .news-item 型
    （renderPastTop が articleHTML で描く）ため、専用スタイルは置かない */
@@ -568,8 +574,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .editor-date-nav{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin:0 0 var(--sp-4);padding-bottom:4px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .editor-date-nav::-webkit-scrollbar{height:4px}
 .editor-date-nav::-webkit-scrollbar-thumb{background:var(--line);border-radius:2px}
-.editor-date-chip{flex:none;border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);line-height:var(--lh-meta);font-variant-numeric:tabular-nums;transition:background .15s ease,color .15s ease,border-color .15s ease}
-.editor-date-chip:hover{color:var(--ink);border-color:var(--muted)}
+.editor-date-chip{flex:none;border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);line-height:var(--lh-meta);font-variant-numeric:tabular-nums;transition:background .15s ease,color .15s ease,border-color .15s ease,scale .15s ease-out}
 .editor-date-chip:active{background:var(--surface2)}
 .editor-intro{margin:var(--sp-1) 0 0;color:var(--muted);font-size:var(--fs-sub);line-height:var(--lh-body)}
 .editor-takes{margin-top:var(--sp-2)}
@@ -577,7 +582,6 @@ button:disabled{opacity:.55;cursor:not-allowed}
 .editor-take+.editor-take{border-top:1px solid var(--line)}
 .editor-take-head{margin:0;font-size:var(--fs-headline);font-weight:700;line-height:var(--lh-headline);color:var(--ink)}
 .editor-take-head a{color:var(--link);text-decoration:none}
-.editor-take-head a:hover{text-decoration:underline;text-underline-offset:3px}
 .editor-take-body{margin:2px 0 0;font-size:var(--fs-body);line-height:var(--lh-body);color:var(--ink)}
 .editor-take-meme{display:block;width:100%;height:auto;margin-top:var(--sp-3);border-radius:var(--radius)}
 /* 見解文とスタンプの横並び：スタンプは LINE のスタンプ送信のような
@@ -616,7 +620,6 @@ button:disabled{opacity:.55;cursor:not-allowed}
   padding:16px 8px 12px;text-align:center;position:relative;height:100%;
   display:flex;transition:border-color .15s ease,background .15s ease;
 }
-.team:hover{border-color:var(--ink);background:var(--surface2)}
 .team[hidden]{display:none}
 /* チームアイコンは既読でも色を一切落とさない（TK指示 2026-11-27）：
    実ロゴカラーのベタ塗りをそのまま見せるため、彩度・不透明度での
@@ -675,8 +678,7 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .status-chip.lvl-blue{background:var(--c-rumor)}
 .status-chip.lvl-none{background:var(--surface2);color:var(--muted)}
 .status-chip.static{flex:none}
-.fav{position:absolute;top:1px;left:1px;width:40px;height:40px;min-height:40px;border-radius:50%;border:0;background:transparent;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;z-index:5;padding:0;transition:color .15s ease}
-.fav:hover{color:var(--gold)}
+.fav{position:absolute;top:1px;left:1px;width:40px;height:40px;min-height:40px;border-radius:50%;border:0;background:transparent;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;z-index:5;padding:0;transition:color .15s ease,scale .15s ease-out}
 .fav.on{color:var(--gold)}
 /* お気に入りの星は Lucide の star（線画）。選択中だけ塗って状態を表す */
 .fav.on .ic{fill:currentColor}
@@ -693,7 +695,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .trow-bg{position:absolute;inset:0;display:flex;align-items:center;justify-content:flex-end;gap:5px;padding-right:16px;background:var(--gold);color:#fff;font-size:var(--fs-chip);font-weight:700;letter-spacing:.02em}
 .trow-bg .ic{width:18px;height:18px}
 .trow-front{position:relative;display:flex;align-items:center;background:var(--surface);transition:transform .18s ease}
-.trow:hover .trow-front{background:var(--surface2)}
 .trow-main{flex:1;min-width:0;display:flex;align-items:center;gap:var(--sp-3);padding:var(--sp-3) 2px;border:0;background:none;color:inherit;text-align:left;cursor:pointer}
 .trow-badge{width:48px;height:48px;border-radius:50%;flex:none;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff}
 .trow-badge-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -742,7 +743,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 
 /* ---------- ニュース行（日付→見出し→タグ固定フォーマット） ---------- */
 .news-item{border-top:1px solid var(--line);padding:var(--sp-4) 10px;margin:0 -10px;border-radius:6px;transition:background .15s ease}
-.news-item:hover{background:var(--surface2)}
 .news-item:first-of-type{border-top:0;padding-top:0}
 .news-item.is-flash{outline:2px solid var(--blue-tx);outline-offset:4px;border-radius:4px}
 /* 既読の弱め方は全セクションで1つに統一する（状態のデザイン 第3弾）：
@@ -760,7 +760,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .news-item p{margin:0;color:var(--muted);font-size:var(--fs-sub);line-height:var(--lh-body)}
 .news-meta{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;font-size:var(--fs-newsmeta);color:var(--muted);flex-wrap:wrap}
 .news-meta a{font-weight:700;text-decoration:none;color:var(--link);letter-spacing:0}
-.news-meta a:hover{text-decoration:underline;text-underline-offset:3px}
 .news-tag-end{margin-left:auto;display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 /* ジャンル別ニュースの吹き出し型カード：行の骨格（区切り線・余白・全面幅）は
    .news-item のまま、中だけをトーク文法（アバター＋送信者名＋吹き出し）に替える。
@@ -787,7 +786,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .fb-bubble .room-chip .status-tabs span,.fb-bubble .room-chip .cat-chip,.fb-bubble .room-chip .prov-chip,.fb-bubble .room-chip .tag,.fb-bubble .room-chip .genre-chip,.fb-bubble .room-chip .opinion-chip{font-size:var(--fs-chip)}
 .fb-meta{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-top:var(--sp-2);font-size:var(--fs-newsmeta);color:var(--muted);flex-wrap:wrap}
 .fb-meta a{font-weight:700;text-decoration:none;color:var(--link);letter-spacing:0}
-.fb-meta a:hover{text-decoration:underline;text-underline-offset:3px}
 .fb-time{margin-left:auto;font-size:var(--fs-chip);color:var(--faint);white-space:nowrap;font-variant-numeric:tabular-nums}
 /* 新着表示（TK決定 2026-11-27・T1）：記事の日付が端末の今日と一致する記事に、日付・時刻の
    直前に「NEW」の文字だけを出す。背景・枠・チップ形状は付けず、Barlow Condensed
@@ -802,7 +800,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .rss-meta-right{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
 .rss-reporter{color:var(--muted);font-weight:500}
 .nba-link{font-weight:700;color:var(--link);text-decoration:none}
-.nba-link:hover{text-decoration:underline;text-underline-offset:3px}
 .tag{font-size:var(--fs-chip);font-weight:700;padding:var(--chip-pad);border:1px solid transparent;border-radius:var(--radius-chip);line-height:var(--lh-meta);background:var(--surface2);color:var(--muted)}
 
 /* 分類タグ（確からしさ）：角型・塗り
@@ -873,7 +870,7 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .share-btn{
   flex:none;display:inline-flex;align-items:center;justify-content:center;
   width:30px;height:30px;min-height:30px;padding:0;border:0;border-radius:50%;
-  background:transparent;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent;
+  background:transparent;color:var(--muted);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:scale .15s ease-out;
 }
 .share-btn:active{background:var(--surface2)}
 .digest-src .share-btn{margin-left:2px;vertical-align:middle}
@@ -919,7 +916,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
    広げて内側パディングを 10px にし、テキストの左右位置（＝改行位置）が
    カードの種類でずれないようにする（フラット側は .card の余白と相殺して同位置） */
 .gossip-zone .news-item{background:var(--paper-card);border:1px solid var(--paper-line);border-radius:3px;padding:var(--sp-4) 10px;margin:0 -10px var(--sp-3)}
-.gossip-zone .news-item:hover{background:var(--paper-card);border-color:var(--paper-rule)}
 .gossip-zone .news-item:active{background:var(--paper-card)}
 /* オフコートのカードは本体タップで詳細シートが開く（2026-11-28）。紙面の
    見た目は変えず、タップ可能であることだけカーソルで示す */
@@ -945,8 +941,7 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
    区切り、ボタンは紙カードの地に墨の罫で囲んだ活字風の小ボタンにする
    （色ではなく紙と罫の質感で欄に馴染ませる。寸法は他の切替ボタンと揃えた小さめ） */
 .gossip-more{margin-top:var(--sp-4);padding-top:var(--sp-4);border-top:1px solid var(--paper-line);text-align:center}
-.gossip-more-btn{appearance:none;-webkit-appearance:none;background:var(--paper-card);border:1px solid var(--paper-ink);border-radius:3px;color:var(--paper-ink);font:inherit;font-size:var(--fs-small);font-weight:700;letter-spacing:.08em;padding:7px 20px;min-height:32px;cursor:pointer}
-.gossip-more-btn:hover{background:var(--paper)}
+.gossip-more-btn{appearance:none;-webkit-appearance:none;background:var(--paper-card);border:1px solid var(--paper-ink);border-radius:3px;color:var(--paper-ink);font:inherit;font-size:var(--fs-small);font-weight:700;letter-spacing:.08em;padding:7px 20px;min-height:32px;cursor:pointer;transition:scale .15s ease-out}
 .gossip-more-btn:active{background:var(--paper)}
 .gossip-more-count{font-weight:500;color:var(--paper-muted);letter-spacing:0}
 
@@ -955,9 +950,11 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
    各タブは内容なりの幅の小ピル（12px／高さ30px／nowrap）で横並びにする。
    ラベルが1文字ずつ縦に折れるのは、幅が潰れた状態で改行可能なテキストが
    入るためで、flex:none＋white-space:nowrap で構造的に防ぐ */
-.detail-tabs{display:flex;gap:3px;flex-wrap:nowrap;align-items:center;margin:0 0 var(--sp-4);background:var(--surface2);border-radius:var(--radius-s);padding:3px}
-.detail-tabs button{border:0;background:transparent;padding:6px 10px;border-radius:var(--radius-chip);font-size:var(--fs-small);font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:6px;min-height:var(--tab-h);flex:0 0 auto;white-space:nowrap;transition:background .15s ease,color .15s ease}
-.detail-tabs button.active{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
+/* 入れ子角丸は同心の式に合わせる：内側ボタン4px＋余白3px＝外側7px（better-ui監査 2026-11-29） */
+.detail-tabs{display:flex;gap:3px;flex-wrap:nowrap;align-items:center;margin:0 0 var(--sp-4);background:var(--surface2);border-radius:7px;padding:3px}
+/* 選択中タブの縁は box-shadow でなく border で描く：全ボタンに透明borderを敷いて寸法を不変に保ち、強制カラーモード（影が消える環境）でも選択中の縁が残るようにする（better-ui監査 2026-11-29） */
+.detail-tabs button{border:1px solid transparent;background:transparent;padding:6px 10px;border-radius:var(--radius-chip);font-size:var(--fs-small);font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:6px;min-height:var(--tab-h);flex:0 0 auto;white-space:nowrap;transition:background .15s ease,color .15s ease,scale .15s ease-out}
+.detail-tabs button.active{background:var(--surface);color:var(--ink);border-color:var(--line)}
 .tab-count{font-family:"Barlow Condensed","Barlow Condensed Fallback","Noto Sans JP","Noto Sans JP Fallback",sans-serif;font-size:var(--fs-small);font-weight:700;background:var(--accent);color:var(--on-accent);border-radius:999px;padding:1px 7px;line-height:1.4;flex:none;white-space:nowrap}
 .detail-sec{margin-top:var(--sp-5)}
 /* タブ直後のセクションだけ詰める（:first-of-type では見出し・タブの div が
@@ -967,7 +964,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .detail-sec-head h4{margin:0;font-size:var(--fs-body);font-weight:700;line-height:1.45}
 /* .detail-sec-empty／.detail-empty の寸法は上の空状態の統一ルール側で持つ */
 .detail-see-all,.to-feed-link{background:none;border:0;color:var(--link);font-size:var(--fs-small);font-weight:700;letter-spacing:0;padding:6px;min-height:32px;white-space:nowrap;display:inline-flex;align-items:center}
-.detail-see-all:hover,.to-feed-link:hover{text-decoration:underline;text-underline-offset:3px}
 /* 「最新」タブで3件に絞ったときの「すべて見る」導線は右寄せの1行で出す */
 .detail-more{display:flex;justify-content:flex-end;margin-top:4px}
 .detail-feed-link{flex:none}
@@ -1002,14 +998,14 @@ body.room-open{overflow-x:clip}
 #roomView.room-slide-in{animation:room-slide-in .3s cubic-bezier(.32,.72,.28,1)}
 #roomView.room-slide-out{animation:room-slide-out .26s cubic-bezier(.32,.72,.28,1) forwards}
 .room-head{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 12px;background:var(--room-bar);border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0}
-.room-back{flex:none;width:36px;height:36px;margin-left:-6px;border:0;background:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%}
+.room-back{flex:none;width:36px;height:36px;margin-left:-6px;border:0;background:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
 .room-back:active{background:var(--line)}
 .room-badge{flex:none;width:36px;height:36px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .room-badge img{width:100%;height:100%;object-fit:cover;display:block}
 .room-title{flex:1;min-width:0;margin:0;font-size:var(--fs-h3);font-weight:700;line-height:1.3;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* ヘッダー右端のお気に入り星：そのチームのトグルとして実際に効くものだけを置く。
    見た目は一覧の星（.fav）と揃え、ON は金色＋塗りつぶし */
-.room-fav{flex:none;width:36px;height:36px;margin-right:-6px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%}
+.room-fav{flex:none;width:36px;height:36px;margin-right:-6px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
 .room-fav:active{background:var(--line)}
 .room-fav.on{color:var(--gold)}
 .room-fav.on .ic{fill:currentColor}
@@ -1026,7 +1022,7 @@ body.room-open{overflow-x:clip}
 /* 「細かい動き」の畳み行（v46）：日付ピルと同じトーンの中央ピル型ボタン。
    シェブロンは aria-expanded と連動して開閉の向きを変える */
 .room-minor-toggle{display:block;width:100%;margin:14px 0 6px;padding:0;background:none;border:0;cursor:pointer;font:inherit;-webkit-appearance:none;appearance:none}
-.room-minor-pill{display:inline-flex;align-items:center;gap:7px;background:var(--room-pill);color:#fff;font-size:var(--fs-chip);font-weight:500;line-height:1;padding:6px 12px;border-radius:999px}
+.room-minor-pill{display:inline-flex;align-items:center;gap:7px;background:var(--room-pill);color:#fff;font-size:var(--fs-chip);font-weight:500;line-height:1;padding:6px 12px;border-radius:999px;transition:filter .15s ease,scale .15s ease-out}
 .room-minor-toggle:active .room-minor-pill{filter:brightness(1.12)}
 .room-minor-toggle:focus-visible{outline:2px solid var(--link);outline-offset:2px}
 .room-minor-chev{flex:none;width:7px;height:7px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);transition:transform .2s ease}
@@ -1090,16 +1086,17 @@ body.room-open{overflow-x:clip}
    ダークモードにもそのまま乗る。グラデーション・影の多用はしない */
 .sheet-root{position:fixed;inset:0;z-index:200}
 .sheet-root[hidden]{display:none}
-.sheet-backdrop{position:absolute;inset:0;background:rgba(10,14,20,.48);opacity:0;transition:opacity .22s ease}
-.sheet{position:absolute;left:0;right:0;bottom:0;max-height:88vh;display:flex;flex-direction:column;background:var(--surface);color:var(--ink);border-radius:16px 16px 0 0;transform:translateY(103%);transition:transform .26s ease}
-.sheet-root.open .sheet-backdrop{opacity:1}
-.sheet-root.open .sheet{transform:translateY(0)}
+.sheet-backdrop{position:absolute;inset:0;background:rgba(10,14,20,.48);opacity:0;transition:opacity .15s ease-out}
+/* シートの動きは enter .26s／exit .18s（閉じる方が短い）、easing は ease-out に統一（better-motion監査 2026-11-29） */
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:88vh;display:flex;flex-direction:column;background:var(--surface);color:var(--ink);border-radius:var(--radius-l) var(--radius-l) 0 0;transform:translateY(103%);transition:transform .18s ease-out}
+.sheet-root.open .sheet-backdrop{opacity:1;transition:opacity .22s ease-out}
+.sheet-root.open .sheet{transform:translateY(0);transition:transform .26s ease-out}
 .sheet-root.dragging .sheet,.sheet-root.dragging .sheet-backdrop{transition:none}
 .sheet-grab{flex:none;padding:10px 0 2px;display:flex;justify-content:center;touch-action:none;cursor:grab}
 .sheet-grab span{display:block;width:38px;height:4px;border-radius:2px;background:var(--faint);opacity:.55}
-.sheet-close{position:absolute;top:10px;right:12px;width:34px;height:34px;min-height:34px;border:0;border-radius:50%;background:var(--surface2);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.sheet-close{position:absolute;top:10px;right:12px;width:34px;height:34px;min-height:34px;border:0;border-radius:50%;background:var(--surface2);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:scale .15s ease-out}
 .sheet-close:active{filter:brightness(.94)}
-.sheet-body{overflow-y:auto;padding:6px 20px 14px;-webkit-overflow-scrolling:touch}
+.sheet-body{overflow-y:auto;overscroll-behavior:contain;padding:6px 20px 14px;-webkit-overflow-scrolling:touch}
 .sheet-chiprow{margin:2px 40px 8px 0}
 .sheet-chiprow .room-chip{margin-right:0}
 .sheet-title{margin:0 0 8px;font-size:20px;font-weight:700;line-height:1.5;overflow-wrap:break-word}
@@ -1133,7 +1130,7 @@ body.room-open{overflow-x:clip}
    揃え、保存済みの時だけ塗って状態が分かるようにする */
 .sheet-actions{display:flex;align-items:center;gap:10px}
 .sheet-actions .sheet-read{flex:1 1 auto;width:auto;min-width:0}
-.sheet-save{flex:none;display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:inherit;font-size:var(--fs-small);font-weight:700;white-space:nowrap;cursor:pointer}
+.sheet-save{flex:none;display:inline-flex;align-items:center;gap:5px;min-height:30px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--muted);font:inherit;font-size:var(--fs-small);font-weight:700;white-space:nowrap;cursor:pointer;transition:scale .15s ease-out}
 .sheet-save.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
 .sheet-save.on .ic{fill:currentColor}
 .sheet-save:active{filter:brightness(.94)}
@@ -1143,7 +1140,7 @@ body.room-open{overflow-x:clip}
    添え、はみ出しは省略する。端（先頭／末尾）では無い側のボタンを出さない */
 .sheet-nav{display:flex;gap:8px;margin-top:10px}
 .sheet-nav[hidden]{display:none}
-.sheet-nav-btn{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:6px 10px;background:transparent;border:1px solid var(--line);border-radius:var(--radius-chip);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.sheet-nav-btn{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:1px;padding:6px 10px;background:transparent;border:1px solid var(--line);border-radius:var(--radius-chip);color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:scale .15s ease-out}
 .sheet-nav-btn[hidden]{display:none}
 .sheet-nav-btn:active{background:var(--surface2)}
 .sheet-nav-next{text-align:right;align-items:flex-end}
@@ -1151,8 +1148,8 @@ body.room-open{overflow-x:clip}
 .sheet-nav-title{display:block;max-width:100%;font-size:11px;font-weight:400;line-height:1.35;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(min-width:1025px){
   .sheet-root{display:flex;align-items:center;justify-content:center}
-  .sheet{position:relative;left:auto;right:auto;bottom:auto;width:calc(100% - 48px);max-width:560px;max-height:82vh;border-radius:16px;transform:translateY(14px);opacity:0;transition:transform .22s ease,opacity .22s ease}
-  .sheet-root.open .sheet{transform:translateY(0);opacity:1}
+  .sheet{position:relative;left:auto;right:auto;bottom:auto;width:calc(100% - 48px);max-width:560px;max-height:82vh;border-radius:var(--radius-l);transform:translateY(14px);opacity:0;transition:transform .16s ease-out,opacity .16s ease-out}
+  .sheet-root.open .sheet{transform:translateY(0);opacity:1;transition:transform .22s ease-out,opacity .22s ease-out}
   .sheet-grab{display:none}
   .sheet-foot{padding-bottom:16px}
 }
@@ -1191,15 +1188,13 @@ body.room-open{overflow-x:clip}
   width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
   background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);
   padding:9px var(--sp-3);font-size:var(--fs-meta);font-weight:700;color:var(--ink);min-height:var(--btn-h);
-  transition:background .15s ease;
+  transition:background .15s ease,scale .15s ease-out;
 }
-.picker-toggle:hover{background:var(--surface2)}
 .picker-chev{display:inline-flex;line-height:0;color:var(--muted);transition:transform .2s}
 .picker-toggle[aria-expanded="true"] .picker-chev{transform:rotate(180deg)}
 .insider-picker{margin-top:var(--sp-2);border:1px solid var(--line);border-radius:var(--radius-s);overflow:hidden}
 .picker-row{display:flex;gap:var(--sp-3);align-items:center;width:100%;text-align:left;background:var(--surface);border:0;border-top:1px solid var(--line);padding:10px var(--sp-3);min-height:44px;transition:background .15s ease}
 .picker-row:first-child{border-top:0}
-.picker-row:hover{background:var(--surface2)}
 .picker-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
 .picker-main b{font-size:var(--fs-item);line-height:var(--lh-headline)}
 .picker-sub{font-size:var(--fs-small);color:var(--muted);line-height:var(--lh-meta);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -1223,7 +1218,6 @@ body.room-open{overflow-x:clip}
 .insider-head b{display:block;font-size:var(--fs-headline);line-height:var(--lh-headline)}
 .insider-sub{margin:6px 0 0;font-size:var(--fs-newsmeta);color:var(--muted);line-height:var(--lh-body)}
 .insider-x-link{display:inline-flex;align-items:center;gap:4px;flex:none;min-height:32px;padding:6px 2px 6px 10px;font-size:var(--fs-small);font-weight:700;line-height:1.4;color:var(--link);text-decoration:none;white-space:nowrap}
-.insider-x-link:hover{text-decoration:underline;text-underline-offset:3px}
 /* 顔アイコンの寸法は文脈ごとに2段へ統一する（デザイナー指摘 2026-11-27）：
    標準＝40px丸（一覧行・ポストカード・フィード吹き出し・トークルーム）、
    プロフィール見出し＝48px丸（.insider-head の上書きと選手カード .p-av）。
@@ -1283,7 +1277,6 @@ body.room-open{overflow-x:clip}
    リンク自体に auto を付けると、出典チップ併記のカードでリンクだけが中途半端に
    右へ寄って見出しの左端と揃わなくなる */
 .post-meta a{font-size:var(--fs-small);font-weight:700;color:var(--link);text-decoration:none}
-.post-meta a:hover{text-decoration:underline;text-underline-offset:3px}
 /* .posts-empty の箱の寸法は上の空状態の統一ルール側で持つ。ここは配置だけ */
 .posts-empty{margin-top:var(--sp-3)}
 
@@ -1407,7 +1400,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     padding:var(--sp-3) var(--gutter);margin:0 0 var(--sp-2);
   }
   #feedCard .news-item:first-of-type{padding-top:var(--sp-3)}
-  #feedCard .news-item:hover{background:var(--surface)}
   #feedCard .feed-group{margin:var(--sp-5) 2px 10px}
   #feedCard .feed-group:first-child{margin-top:2px}
   #feedCard .feed-more{border-top:0;margin-top:2px;padding-top:var(--sp-2)}
@@ -1419,7 +1411,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     padding:var(--sp-3) 10px;margin:0 -10px var(--sp-2);
   }
   #detailCard .news-item:first-of-type{padding-top:var(--sp-3)}
-  #detailCard .news-item:hover{background:var(--surface2)}
   /* ゴシップのカードも同じ寸法に揃える（面と枠はゾーン側の指定のまま） */
   .gossip-zone .news-item{padding:var(--sp-3) 10px;margin:0 -10px var(--sp-2)}
   .gossip-zone .news-item:first-of-type{padding-top:var(--sp-3)}
@@ -1575,8 +1566,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   #feedCard .news-item:first-of-type,
   #detailCard .news-item:first-of-type,
   #pastTopList .news-item:first-of-type{border-top:0;padding-top:var(--sp-4)}
-  #feedCard .news-item:hover,
-  #detailCard .news-item:hover{background:var(--surface2)}
   #feedCard .feed-group{margin:var(--sp-5) 0 10px}
   #feedCard .feed-group:first-child{margin-top:2px}
   #feedCard .feed-more{border-top:1px solid var(--line);margin-top:var(--sp-4);padding-top:var(--sp-4)}
@@ -1609,7 +1598,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   }
   .gossip-zone .news-item:first-of-type{border-top:0;padding-top:var(--sp-4)}
   .gossip-zone .gossip-col+.gossip-col .news-item:first-of-type{border-top:1px solid var(--paper-line)}
-  .gossip-zone .news-item:hover{background:transparent;border-color:var(--paper-line)}
   .gossip-zone .news-item:active{background:transparent}
 }
 
@@ -1694,7 +1682,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .filter-above-map{background:var(--surface);margin:0;padding:var(--sp-3) var(--gutter)}
   /* チーム詳細＝グレー：行のホバーと空状態の面は白に反転させ、グレー地に埋もれさせない */
   #detailCard{background:var(--surface2)}
-  #detailCard .news-item:hover{background:var(--surface)}
   #detailCard .empty,#detailCard .detail-sec-empty{background:var(--surface)}
   /* ジャンル別ニュース＝白：種類タブ帯も白地でつないで1つの塊にする */
   .cols>div:first-child .toolbar{background:var(--surface);margin-bottom:0;padding-top:var(--sp-3);padding-bottom:var(--sp-3)}
@@ -1960,11 +1947,10 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
    チップを塗り（.seg の選択中と同じ墨色）、ラベルの後に有効条件数を
    「（n）」で出して、閉じていても絞り込み中だと分かるようにする。
    分類フィルターは常時表示で状態が見えているため、この数には含めない */
-.filter-toggle{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);flex:none;line-height:1;transition:background .15s ease,color .15s ease,border-color .15s ease}
-.filter-toggle:hover{color:var(--ink);border-color:var(--muted)}
-.filter-toggle:active{opacity:.85}
+.filter-toggle{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--surface);padding:6px var(--sp-3);border-radius:999px;font-size:var(--fs-small);font-weight:700;color:var(--muted);white-space:nowrap;min-height:var(--tab-h);flex:none;line-height:1;transition:background .15s ease,color .15s ease,border-color .15s ease,scale .15s ease-out}
+.filter-toggle:active{background:var(--surface2)}
+.filter-toggle.has-active:active{background:var(--accent);opacity:.85}
 .filter-toggle.has-active{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
-.filter-toggle.has-active:hover{color:var(--on-accent)}
 .filter-chev{display:inline-flex;line-height:0;margin-left:4px;transition:transform .15s ease}
 .filter-toggle[aria-expanded="true"] .filter-chev{transform:rotate(180deg)}
 @media (prefers-reduced-motion: reduce){.filter-chev{transition:none}}
@@ -1992,6 +1978,48 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .bg-swatch-default::after{clip-path:none;border-radius:50%;background:linear-gradient(to top left,#171717 50%,transparent 50%)}
   .bg-swatch:hover{border-color:var(--ink)}
   .detail-tabs button:hover{color:var(--ink);background:var(--surface2)}
+  /* 全 :hover はこのブロックに集約する（better-ui監査 2026-11-29）：
+     タッチ環境でタップ後にホバー色が張り付かないよう、素の :hover は置かない。
+     タッチ側の反応は各要素の :active が担当する */
+  .editor-door:hover{color:var(--ink);border-color:var(--muted)}
+  .seg button:hover{color:var(--ink);border-color:var(--muted)}
+  .refresh-btn:hover{opacity:.85}
+  .btn:disabled:hover{background:var(--surface)}
+  .mark-read-btn:disabled:hover{background:transparent}
+  .settings-toggle:hover{color:var(--ink);border-color:var(--muted)}
+  .notices-btn:hover{color:var(--ink);border-color:var(--muted)}
+  .notices-btn.has-unread:hover{color:#fff;opacity:.88}
+  .transfer-btn:hover{color:var(--ink);border-color:var(--muted)}
+  .btn:hover{background:var(--surface2)}
+  .mark-read-btn:hover{background:var(--surface2)}
+  .digest-item:hover{background:var(--surface)}
+  .digest-item a:hover{text-decoration:underline;text-underline-offset:3px}
+  .past-top-link:hover{text-decoration:underline;text-underline-offset:3px}
+  .editor-date-chip:hover{color:var(--ink);border-color:var(--muted)}
+  .editor-take-head a:hover{text-decoration:underline;text-underline-offset:3px}
+  .team:hover{border-color:var(--ink);background:var(--surface2)}
+  .fav:hover{color:var(--gold)}
+  .trow:hover .trow-front{background:var(--surface2)}
+  .news-item:hover{background:var(--surface2)}
+  .news-meta a:hover{text-decoration:underline;text-underline-offset:3px}
+  .fb-meta a:hover{text-decoration:underline;text-underline-offset:3px}
+  .nba-link:hover{text-decoration:underline;text-underline-offset:3px}
+  .gossip-zone .news-item:hover{background:var(--paper-card);border-color:var(--paper-rule)}
+  .gossip-more-btn:hover{background:var(--paper)}
+  .detail-see-all:hover,.to-feed-link:hover{text-decoration:underline;text-underline-offset:3px}
+  .picker-toggle:hover{background:var(--surface2)}
+  .picker-row:hover{background:var(--surface2)}
+  .insider-x-link:hover{text-decoration:underline;text-underline-offset:3px}
+  .post-meta a:hover{text-decoration:underline;text-underline-offset:3px}
+  .filter-toggle:hover{color:var(--ink);border-color:var(--muted)}
+  .filter-toggle.has-active:hover{color:var(--on-accent)}
+  @media(max-width:760px){
+    #feedCard .news-item:hover{background:var(--surface)}
+    #detailCard .news-item:hover{background:var(--surface2)}
+    #feedCard .news-item:hover,#detailCard .news-item:hover{background:var(--surface2)}
+    .gossip-zone .news-item:hover{background:transparent;border-color:var(--paper-line)}
+    #detailCard .news-item:hover{background:var(--surface)}
+  }
   .toolbar{cursor:grab}
   .toolbar .seg,.toolbar .filter-toggle{user-select:none;-webkit-user-select:none}
   .toolbar.drag-scrolling{cursor:grabbing}
@@ -2035,7 +2063,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .teams-list-pane{flex:0 0 400px;min-width:0}
   .teams-panes #roomView{
     flex:1 1 auto;min-width:0;margin-top:0;
-    position:sticky;top:76px;max-height:calc(100dvh - 100px);overflow-y:auto;
+    position:sticky;top:76px;max-height:calc(100dvh - 100px);overflow-y:auto;overscroll-behavior:contain;
   }
   /* ペイン表示では「戻る」導線は置かない（一覧が常に見えているため。
      ヘッダーの星＝お気に入りトグルは残す） */
@@ -3100,7 +3128,16 @@ function rssItemIsRead(item){
   var k=(dt.getFullYear()-2026)*10000+(dt.getMonth()+1)*100+dt.getDate();
   return k<m.d;
 }
+/* テーマ／背景色の切替中だけ <html> に .no-trans を付け、各要素の
+   transition の一斉発火を止める（2フレーム後に外す） */
+function suppressTransitions(){
+  var r=document.documentElement;
+  r.classList.add("no-trans");
+  if(window.requestAnimationFrame)requestAnimationFrame(function(){requestAnimationFrame(function(){r.classList.remove("no-trans");});});
+  else setTimeout(function(){r.classList.remove("no-trans");},50);
+}
 function applyTheme(mode){
+  suppressTransitions();
   themeMode=mode||"light";
   if(themeMode==="auto")document.documentElement.removeAttribute("data-theme");
   else document.documentElement.setAttribute("data-theme",themeMode);
@@ -3135,6 +3172,7 @@ function bgLuminance(hex){
   return 0.299*r+0.587*g+0.114*b;
 }
 function applyBg(){
+  suppressTransitions();
   var root=document.documentElement;
   var ov=document.getElementById("bgOverrideStyle");
   var bodyEl=document.body;
@@ -3188,7 +3226,7 @@ if(bgColorInputEl)bgColorInputEl.addEventListener("input",function(){
 
 function L(){return UI[state.lang];}
 /* UIアイコン（Lucide・ISCライセンス）：必要なパスだけをインラインSVGで持ち、
-   外部JSは読み込まない。寸法・線幅は CSS の .ic（--ic-size 系トークン＋線幅2）で統一する */
+   外部JSは読み込まない。寸法・線幅は CSS の .ic（--ic-size 系トークン＋線幅2.5）で統一する */
 var IC_PATHS={
   check:'<path d="M20 6 9 17l-5-5"/>',
   star:'<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
