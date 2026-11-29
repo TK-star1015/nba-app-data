@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261129-keefe-wizards-fired",
+   "level": "reported",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "ウィザーズがブライアン・キーフHCを解任、アダム・キャポーンが暫定HCに",
+   "headlineEn": "Wizards fire head coach Brian Keefe; Adam Caporn named interim head coach",
+   "date": "2026-11-29",
+   "time": "12:30",
+   "ts": "2026-11-29T12:30:08+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/wizards-fire-head-coach-brian-keefe/93002678007/",
+   "reporter": "Shams Charania",
+   "category": "話題",
+   "top": false,
+   "summary": "ウィザーズがブライアン・キーフHCを解任し、アシスタントコーチのアダム・キャポーンを暫定HCに指名すると、ESPNのシャムズ・シャラニアが報じた。キーフの在任中の戦績は50勝173敗だった。火曜のセルティックス戦で第2クォーター終盤に最大34点差をつけられた大敗が解任の決め手になったと、ニューヨーク・タイムズが伝えている。",
+   "summaryEn": "The Wizards have fired head coach Brian Keefe and will name assistant Adam Caporn interim head coach, ESPN's Shams Charania reports. Keefe went 50-173 during his tenure as Washington's head coach. Tuesday's blowout loss to the Celtics, in which the Wizards trailed by as many as 34 points late in the second quarter, cemented the decision to make a change, according to the New York Times."
+  },
+  {
    "id": "gh-20261129-turner-exits-thunder-knee",
    "level": "reported",
    "teams": [
@@ -2197,7 +2216,7 @@
    "summaryEn": "A lip reader decoded the heated exchange between SGA and Slawson, drawing attention to what was said."
   }
  ],
- "updatedAt": "2026-11-29T12:17:05+09:00",
+ "updatedAt": "2026-11-29T12:39:54+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
