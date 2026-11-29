@@ -5206,15 +5206,20 @@ function fillSheet(it){
   var sumEl=document.getElementById("sheetSummary");
   if(it.detail){sumEl.innerHTML=it.detail;sumEl.hidden=false;}
   else{sumEl.innerHTML="";sumEl.hidden=true;}
-  /* 関連リンクも有効なものが1件以上ある時だけ一覧で出す */
+  /* 関連リンクも有効なものが1件以上ある時だけ一覧で出す。
+     表示ラベルが同じリンクは最初の1件だけ出す（例：Bluesky のポストが
+     2件あると「Bluesky」が2行並んで重複に見えるため）。URL が完全一致
+     する重複も除く。データ側（related）は変えず、表示側だけの規則 */
   var relEl=document.getElementById("sheetRelated"),relHtml="";
   if(it.related){
-    var lis=[];
+    var lis=[],seenLabel={},seenUrl={};
     it.related.forEach(function(r){
       if(!r||typeof r!=="object")return;
       var u=String(r.url||"").trim();
       if(!/^https?:\/\//i.test(u))return;
       var nm=String(r.label||"").trim()||siteNameFromUrl(u);
+      if(seenLabel[nm]||seenUrl[u])return;
+      seenLabel[nm]=1;seenUrl[u]=1;
       lis.push('<li><a href="'+escapeHtml(u)+'" target="_blank" rel="noopener">'+escapeHtml(nm)+ic('ext',1)+'</a></li>');
     });
     if(lis.length)relHtml='<h4>'+escapeHtml(L().sheetRelated)+'</h4><ul>'+lis.join("")+'</ul>';
