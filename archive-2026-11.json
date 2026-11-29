@@ -283,6 +283,104 @@
       "summaryEn": "Amick said on a radio show that the Warriors are not telling rival GMs to keep Draymond Green out of trade conversations. Green picked up his player option for this season and was not offered an extension, and Amick noted expiring contracts are the easiest to move for salary matching. He added Green can still defend at a high level and help another team as a veteran short-term piece."
     },
     {
+      "id": "gh-20261127-gossip-durant-brooks-warning",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHX"
+      ],
+      "headline": "デュラント、ブルックスに警告「先に進むなら俺も準備はできている」",
+      "headlineEn": "Durant warns Brooks: 'If it goes further, I'll be ready for that too'",
+      "date": "2026-11-26",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/rockets/onsi/kevin-durant-discusses-heated-confrontation-with-dillon-brooks-01m8c7sj79v0",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "デュラントが因縁のブルックスに「先に進むなら俺も準備はできている」と警告。両者のビーフはまだ続いているようだ。",
+      "summaryEn": "Durant warned Dillon Brooks that he's ready if Brooks wants to take things further, keeping their feud alive."
+    },
+    {
+      "id": "gh-20261127-gossip-barnes-thanksgiving-cook",
+      "level": "gossip",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、感謝祭ディナーで正直告白「料理はしてない」",
+      "headlineEn": "Scottie Barnes admits he didn't cook Thanksgiving dinner",
+      "date": "2026-11-26",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/nah-i-didnt-cook-the-restaurant-already-had-food/92972134007/",
+      "genre": "舞台裏",
+      "top": false,
+      "summary": "スコッティ・バーンズが感謝祭ディナーについて「料理はしてない」と正直に告白。素直すぎる一言が笑いを誘った。",
+      "summaryEn": "Scottie Barnes honestly admitted he didn't cook any of his Thanksgiving dinner, to fans' amusement."
+    },
+    {
+      "id": "gh-20261127-gossip-durant-ice-cream-sandwich",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "デュラント、感謝祭に「アイスサンド係」を雇うと宣言",
+      "headlineEn": "Durant jokes he will hire an \"ice cream sandwich assistant\" for Thanksgiving",
+      "date": "2026-11-26",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/kevin-durant-pokes-fun-at-steelers-mike-mccarthy-over-ice-cream-sandwiches/",
+      "genre": "キラキラ",
+      "top": false,
+      "summary": "デュラントが感謝祭に「アイスサンド係」を雇うと宣言。独特のユーモアが話題になった。",
+      "summaryEn": "Durant joked he would hire an 'ice cream sandwich guy' for Thanksgiving, in his own unique style."
+    },
+    {
+      "id": "gh-20261127-gossip-doncic-redick-thanksgiving",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ドンチッチ、感謝祭前夜にレディック監督へ心温まるメッセージ",
+      "headlineEn": "Doncic sends a heartfelt Thanksgiving note to coach Redick",
+      "date": "2026-11-26",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-jj-redick/",
+      "genre": "ほのぼの",
+      "top": false,
+      "summary": "ドンチッチが感謝祭前夜にレディック監督へ心温まるメッセージを送った。師弟の良好な関係がうかがえる。",
+      "summaryEn": "Doncic sent a heartwarming message to coach JJ Redick on Thanksgiving eve, showing their close bond."
+    },
+    {
+      "id": "gh-20261126-gossip-williams-thanksgiving-giving",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ザイア・ウィリアムズ、感謝祭の食事支援は6年目　子ども150人と交流",
+      "headlineEn": "Ziaire Williams marks sixth year of Thanksgiving meals for 150 kids",
+      "date": "2026-11-26",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/giving-why-lakers-ziaire-williams-120000392.html",
+      "genre": "ほのぼの",
+      "top": false,
+      "summary": "ザイア・ウィリアムズの感謝祭の食事支援は今年で6年目。子ども150人と交流し、地域への恩返しを続けている。",
+      "summaryEn": "Ziaire Williams held his Thanksgiving meal giveaway for a sixth year, spending time with 150 kids."
+    },
+    {
+      "id": "gh-20261126-gossip-sga-slawson-lipreader",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "IND"
+      ],
+      "headline": "シェイとスローソンが舌戦　リップリーダーが会話を解読",
+      "headlineEn": "SGA trades trash talk with Slawson as lipreader decodes exchange",
+      "date": "2026-11-26",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lipreader-breaks-down-verbal-exchange-between-shai-gilgeous-alexander-and-jalen-slawson",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "シェイとスローソンの舌戦をリップリーダーが解読して話題に。コート上の言い合いの中身に注目が集まった。",
+      "summaryEn": "A lip reader decoded the heated exchange between SGA and Slawson, drawing attention to what was said."
+    },
+    {
       "id": "gh-20261125-fischer-davis-no-rush",
       "level": "rumor",
       "teams": [
