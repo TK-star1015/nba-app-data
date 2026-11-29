@@ -1,37 +1,23 @@
 {
   "articles": [
     {
-      "id": "gh-20261129-gossip-shaq-defends-kenny-smith",
-      "level": "gossip",
+      "id": "gh-20261129-rss-knicks-cup-elimination",
+      "level": "rumor",
       "teams": [
-        "PHI"
+        "NYK"
       ],
-      "headline": "シャキール・オニール、ケニー・スミス擁護で「プレーしたことないならファンでいろ」",
-      "headlineEn": "Shaquille O'Neal defends Kenny Smith: 'U never played, so just be a fan'",
-      "summary": "ケニー・スミスの「レブロンの長寿はハンドチェック廃止のおかげ」という発言に、フィラデルフィアのスポーツ番組司会者DJイーストウッドが「作り話だ」と反論したところ、シャキール・オニールがコメント欄で「プレーしたこともないなら、ただのファンでいろ」と一蹴し、同僚を擁護した。",
-      "summaryEn": "After Philadelphia host DJ Eastwood dismissed Kenny Smith's claim that LeBron James's longevity owes to the end of hand-checking, Shaquille O'Neal jumped into the comments to defend his colleague: \"U never played dude so just be a fan.\"",
+      "headline": "ニックス、NBAカップ敗退が「最善」になる可能性も　故障者続出で休息と楽な日程がプラスに",
+      "headlineEn": "Knicks' NBA Cup exit could turn out for the best amid injury pile-up",
       "date": "2026-11-29",
-      "ts": "2026-11-29T01:54:03+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/u_never_played_dude_shaquille_oneal_fires_back_at_fan_to_defend_kenny_smiths_controversial_lebron_james_take/s1_17730_44631535",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261129-gossip-okpara-suspended-five-games",
-      "level": "gossip",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "フェリックス・オクパラ、Gリーグでの殴打で5試合出場停止に",
-      "headlineEn": "Felix Okpara suspended five games for G League punch",
-      "summary": "ウィザーズのツーウェイ選手フェリックス・オクパラが、Gリーグでロブ・ディリングハムを殴ったとして5試合の出場停止処分を受けた。試合中に押された末の報復で、両者とも退場となっていた。",
-      "summaryEn": "Wizards two-way center Felix Okpara was suspended five games for punching Rob Dillingham in a G League game. The punch came after Dillingham shoved him, and both players were ejected.",
-      "date": "2026-11-29",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/wizards_rookie_felix_okpara_suspended_five_games_for_viral_g_league_punch/s1_17038_44633977",
-      "genre": "ドロドロ",
-      "top": false
+      "time": "17:15",
+      "ts": "2026-11-29T17:15:17+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "11月27日のヒート戦（108-105）に敗れ、ニックスはNBAカップのグループステージで敗退。追加される2試合はウィザーズ（12月6日・ホーム）とホーネッツ（12月10日）に決まり、12月3日から11日は2試合だけになる。故障者が多い現状では、勝ち進んで最大3試合のロードゲームが増えるより休息と楽な日程がプラスになるとの見方。日曜のホークス戦はアヌノビーら4人が出場微妙、ドラモンドは欠場する。",
+      "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
     },
     {
       "id": "gh-20261129-keefe-wizards-fired",
@@ -642,6 +628,39 @@
       "minor": true,
       "summary": "ニックスのマイルズ・マクブライドは、左内転筋の張りとされていた診断名が左アスレチック・パバルジアに変更された。スポーツヘルニアに似た症状で、昨季はスポーツヘルニアの手術後に28試合を欠場している。3試合連続欠場中だが、コートでの練習は続けている。",
       "summaryEn": "Knicks guard Miles McBride's injury designation has changed from left adductor tightness to left athletic pubalgia, a condition similar to a sports hernia. He missed 28 games last season after sports hernia surgery. He has missed three straight games but is still doing on-court work."
+    },
+    {
+      "id": "gh-20261129-gossip-shaq-defends-kenny-smith",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "シャキール・オニール、ケニー・スミス擁護で「プレーしたことないならファンでいろ」",
+      "headlineEn": "Shaquille O'Neal defends Kenny Smith: 'U never played, so just be a fan'",
+      "summary": "ケニー・スミスの「レブロンの長寿はハンドチェック廃止のおかげ」という発言に、フィラデルフィアのスポーツ番組司会者DJイーストウッドが「作り話だ」と反論したところ、シャキール・オニールがコメント欄で「プレーしたこともないなら、ただのファンでいろ」と一蹴し、同僚を擁護した。",
+      "summaryEn": "After Philadelphia host DJ Eastwood dismissed Kenny Smith's claim that LeBron James's longevity owes to the end of hand-checking, Shaquille O'Neal jumped into the comments to defend his colleague: \"U never played dude so just be a fan.\"",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T01:54:03+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/u_never_played_dude_shaquille_oneal_fires_back_at_fan_to_defend_kenny_smiths_controversial_lebron_james_take/s1_17730_44631535",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-okpara-suspended-five-games",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "フェリックス・オクパラ、Gリーグでの殴打で5試合出場停止に",
+      "headlineEn": "Felix Okpara suspended five games for G League punch",
+      "summary": "ウィザーズのツーウェイ選手フェリックス・オクパラが、Gリーグでロブ・ディリングハムを殴ったとして5試合の出場停止処分を受けた。試合中に押された末の報復で、両者とも退場となっていた。",
+      "summaryEn": "Wizards two-way center Felix Okpara was suspended five games for punching Rob Dillingham in a G League game. The punch came after Dillingham shoved him, and both players were ejected.",
+      "date": "2026-11-29",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/wizards_rookie_felix_okpara_suspended_five_games_for_viral_g_league_punch/s1_17038_44633977",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261129-ball-out-kings",
@@ -2233,94 +2252,6 @@
       "headlineEn": "Jaylen Brown exits vs. Heat with hamstring issue",
       "summary": "ジェイレン・ブラウンがハムストリングの再発でヒート戦の途中に退場した。MRIでは新たな損傷や再発は認められず、2連戦の遠征には帯同しない。",
       "summaryEn": "Jaylen Brown exited the Heat game midway after his hamstring flared up again. An MRI showed no new injury or reaggravation, and he did not travel with the team for the two-game trip."
-    },
-    {
-      "id": "gh-20261126-rss-haliburton-nears-return-fix",
-      "level": "reported",
-      "teams": [
-        "IND"
-      ],
-      "headline": "ハリバートンが全体練習にフル参加、復帰が近づく",
-      "date": "2026-11-26",
-      "time": "09:11",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/11/tyrese-haliburton-nears-return-from-hamstring-injury.html",
-      "top": false,
-      "related": [
-        {
-          "label": "Indianapolis Star",
-          "url": "https://www.indystar.com/story/sports/nba/pacers/2026/11/26/tyrese-haliburton-injury-report-pacers-point-guard-gets-bad-news-vs-sixers/92973719007/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/11/injury-notes-pacers-sixers-knicks-ball-edey.html"
-        },
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3cjbdmxrs2d"
-        }
-      ],
-      "headlineEn": "Haliburton goes full practice, nearing return",
-      "summary": "タイリース・ハリバートンが全体練習にフル参加し、復帰が近づいている。離脱していた司令塔の戦列復帰が見えてきた。今週2度目となるGリーグでの練習参加を経てNBAに復帰登録されており、復帰は近いとみられている。",
-      "summaryEn": "Tyrese Haliburton fully participated in team practice and is nearing his return, with the Pacers' floor general close to rejoining the lineup. After a second practice assignment with the G League's Noblesville Boom this week, he has been recalled to the NBA and is expected back soon.",
-      "category": "怪我"
-    },
-    {
-      "id": "gh-20261126-rss-embiid-out-heat-illness-fix",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "エンビード、体調不良でヒート戦欠場　2戦連続",
-      "date": "2026-11-26",
-      "time": "05:44",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50596747/76ers-star-joel-embiid-vs-heat-due-illness",
-      "top": false,
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/article/76ers-rule-out-jaylen-brown-hamstring-list-joel-embiid-illness-as-questionable-for-fridays-game-vs-pacers-225906822.html"
-        }
-      ],
-      "headlineEn": "Embiid (illness) out vs. Heat, second straight game",
-      "summary": "ジョエル・エンビードが体調不良のためヒート戦を欠場する。これで2試合連続の欠場となる。",
-      "summaryEn": "Joel Embiid will miss the Heat game due to illness, his second straight absence."
-    },
-    {
-      "id": "gh-20261127-gossip-kenny-smith-hand-checking",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ケニー・スミス、レブロンの長寿は「ハンドチェック廃止のおかげ」　ファン猛反発",
-      "headlineEn": "Kenny Smith credits LeBron's longevity to end of hand-checking, fans hit back",
-      "date": "2026-11-26",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/kenny-smith-lebron-james-hand-checking/",
-      "genre": "ドロドロ",
-      "top": false,
-      "summary": "ケニー・スミスが、レブロンの長寿はハンドチェック廃止で守備が緩くなったおかげだと発言し、ファンの反発を招いた。SNSで議論が広がっている。",
-      "summaryEn": "Kenny Smith claimed LeBron's longevity owes to the end of hand-checking, drawing pushback from fans and sparking debate online."
-    },
-    {
-      "id": "gh-20261129-rss-knicks-cup-elimination",
-      "level": "rumor",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス、NBAカップ敗退が「最善」になる可能性も　故障者続出で休息と楽な日程がプラスに",
-      "headlineEn": "Knicks' NBA Cup exit could turn out for the best amid injury pile-up",
-      "date": "2026-11-29",
-      "time": "17:15",
-      "ts": "2026-11-29T17:15:17+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
-      "category": "分析",
-      "top": false,
-      "provisional": true,
-      "summary": "11月27日のヒート戦（108-105）に敗れ、ニックスはNBAカップのグループステージで敗退。追加される2試合はウィザーズ（12月6日・ホーム）とホーネッツ（12月10日）に決まり、12月3日から11日は2試合だけになる。故障者が多い現状では、勝ち進んで最大3試合のロードゲームが増えるより休息と楽な日程がプラスになるとの見方。日曜のホークス戦はアヌノビーら4人が出場微妙、ドラモンドは欠場する。",
-      "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
     }
   ],
   "updatedAt": "2026-11-29T21:00:57+09:00",
