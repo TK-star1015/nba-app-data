@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-mathurin-out-blazers",
+      "level": "official",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリン、左足底筋膜炎で月曜ブレイザーズ戦を欠場　9試合連続",
+      "headlineEn": "Bennedict Mathurin out vs. Trail Blazers on Sunday with left plantar fasciitis; ninth straight absence",
+      "date": "2026-11-30",
+      "time": "02:21",
+      "ts": "2026-11-30T02:21:19+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのベネディクト・マサリンが左足底筋膜炎のため、月曜のブレイザーズ戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月29日午後0時15分版）で、出場微妙から欠場へ格下げされた。これで9試合連続の欠場となり、復帰の見通しについてレポートに言及はない。",
+      "summaryEn": "Pelicans guard Bennedict Mathurin will miss Sunday's game against the Trail Blazers with left plantar fasciitis. The latest edition of the NBA's official injury report (12:15 p.m. ET, Nov. 29) downgraded him from questionable to out. It will be his ninth straight absence, and no timeline for his return was given in the report.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/bennedict-mathurin-foot-questionable-vs-por"
+        }
+      ]
+    },
+    {
       "id": "gh-20261130-edey-out-lakers",
       "level": "reported",
       "teams": [
@@ -2377,7 +2402,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T01:20:03+09:00",
+  "updatedAt": "2026-11-30T02:21:19+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2402,6 +2427,7 @@
     "gh-20261127-rss-nba-cup-bracket-watch",
     "gh-20261129-barlow-kcp-rockets",
     "gh-20261129-giddey-questionable-pacers",
-    "gh-20261129-giddey-out-pacers"
+    "gh-20261129-giddey-out-pacers",
+    "gh-20261129-mathurin-questionable-blazers"
   ]
 }
