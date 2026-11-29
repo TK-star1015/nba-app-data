@@ -94,8 +94,8 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "グリズリーズのザック・イーディーが左足首の痛みのため、月曜のレイカーズ戦を欠場する。金曜のティンバーウルブズ戦には12分間出場していたが、NBA公式インジャリーレポートの最新版（米東部時間11月29日午前11時版）で出場微妙から欠場へ変更された。RotoWireは復帰の見込みを12月1日（米国時間）としている。代役候補のアイザイア・スチュワートも右股関節の痛みで出場微妙となっている。",
-   "summaryEn": "Grizzlies center Zach Edey will miss Sunday's game against the Lakers with left ankle soreness. He played 12 minutes in Friday's win over the Timberwolves, but the latest NBA official injury report (11:00 AM ET edition, Nov. 29) has moved him from doubtful to out. RotoWire lists his estimated return as Dec. 1. Isaiah Stewart, the likely fill-in, is also questionable with right hip soreness."
+   "summary": "グリズリーズのザック・イーディーが左足首の痛みのため、月曜のレイカーズ戦を欠場する。金曜のティンバーウルブズ戦には12分間出場していたが、NBA公式インジャリーレポートの最新版（米東部時間11月29日午前11時版）で出場微妙から欠場へ変更された。RotoWireは復帰の見込みを12月1日（米国時間）としている。代役候補のアイザイア・スチュワートは右股関節の痛みがありながら、最新版（米東部時間11月29日午後3時15分版）で出場可能へ格上げされた。",
+   "summaryEn": "Grizzlies center Zach Edey will miss Sunday's game against the Lakers with left ankle soreness. He played 12 minutes in Friday's win over the Timberwolves, but the latest NBA official injury report (11:00 AM ET edition, Nov. 29) has moved him from doubtful to out. RotoWire lists his estimated return as Dec. 1. Isaiah Stewart, the likely fill-in, has been upgraded to available despite right hip soreness, per the latest edition of the injury report (3:15 p.m. ET, Nov. 29)."
   },
   {
    "id": "gh-20261129-giddey-out-pacers-fix",
@@ -106,8 +106,8 @@ window.NBA_FEED = {
     "MEM",
     "SAS"
    ],
-   "headline": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場　ミッチェル・ロビンソン、体調不良で月曜スパーズ戦は欠場　5戦連続　グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場微妙　ケルドン・ジョンソン、左膝の痛みも月曜セルティックス戦は出場可能",
-   "headlineEn": "Josh Giddey out vs. Pacers Saturday with right ankle soreness; Mitchell Robinson out vs. Spurs Sunday with illness, fifth straight absence; Edey out vs. Lakers Sunday with left ankle soreness; Stewart questionable; Keldon Johnson available vs. Celtics Sunday with left knee soreness",
+   "headline": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場　ミッチェル・ロビンソン、体調不良で月曜スパーズ戦は欠場　5戦連続　グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場可能　ケルドン・ジョンソン、左膝の痛みも月曜セルティックス戦は出場可能",
+   "headlineEn": "Josh Giddey out vs. Pacers Saturday with right ankle soreness; Mitchell Robinson out vs. Spurs Sunday with illness, fifth straight absence; Edey out vs. Lakers Sunday with left ankle soreness; Stewart available; Keldon Johnson available vs. Celtics Sunday with left knee soreness",
    "date": "2026-11-30",
    "time": "01:12",
    "ts": "2026-11-30T01:12:22+09:00",
@@ -116,8 +116,8 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ブルズは日曜のペイサーズ戦に向け、ジョシュ・ギディを右足首の痛みで欠場とした。出場微妙から欠場へ格下げされた。代役先発にはトレ・ジョーンズが見込まれる。 セルティックスのミッチェル・ロビンソンは体調不良のため月曜のスパーズ戦の欠場が決まり、5試合連続の欠場となる。新型コロナウイルスからの回復が続いている。先発センターはネミアス・ケタが務めており、欠場が続けばルカ・ガルザらの出場機会が増える見通し。 グリズリーズは月曜のレイカーズ戦に向け、ザック・エディを左足首の痛みで欠場とした。出場困難から欠場へ格下げされた。金曜のティンバーウルブズ戦には出場したものの、12分でファウルアウトしていた。アイザイア・スチュワートも右股関節の痛みで出場微妙とされた。金曜は欠場しており、2人がそろって出られない場合は10日契約のローソン・ラバリングが再びローテーション入りする見通し。 スパーズのケルドン・ジョンソンは左膝の痛みがありながら、月曜のセルティックス戦は出場可能となった。出場微妙から格上げされた。金曜のレイカーズ戦には19分出場していた。",
-   "summaryEn": "The Bulls ruled Josh Giddey out for Saturday's game against the Pacers with right ankle soreness. He was downgraded from questionable to out. Tre Jones is expected to move into the starting lineup. Celtics center Mitchell Robinson has been ruled out for Sunday's game against the Spurs with an illness, his fifth straight absence as he continues to recover from COVID. Neemias Queta remains the starting center, and Luka Garza would see more minutes if Robinson remains out. The Grizzlies have ruled Zach Edey out for Sunday's game against the Lakers with left ankle soreness, downgrading him from doubtful. He played in Friday's win over the Timberwolves but fouled out in 12 minutes. Isaiah Stewart is questionable with right hip soreness after missing Friday's game. If both sit, Lawson Lovering, on a 10-day hardship contract, could see rotation minutes again. Spurs forward Keldon Johnson has been upgraded to available for Sunday's game against the Celtics despite left knee soreness. He played 19 minutes in Friday's win over the Lakers.",
+   "summary": "ブルズは日曜のペイサーズ戦に向け、ジョシュ・ギディを右足首の痛みで欠場とした。出場微妙から欠場へ格下げされた。代役先発にはトレ・ジョーンズが見込まれる。 セルティックスのミッチェル・ロビンソンは体調不良のため月曜のスパーズ戦の欠場が決まり、5試合連続の欠場となる。新型コロナウイルスからの回復が続いている。先発センターはネミアス・ケタが務めており、欠場が続けばルカ・ガルザらの出場機会が増える見通し。 グリズリーズは月曜のレイカーズ戦に向け、ザック・エディを左足首の痛みで欠場とした。出場困難から欠場へ格下げされた。金曜のティンバーウルブズ戦には出場したものの、12分でファウルアウトしていた。アイザイア・スチュワートは右股関節の痛みがありながら、最新版（米東部時間11月29日午後3時15分版）で出場可能へ格上げされた。金曜は欠場していたが、エディの欠場を受けてセンターの穴を埋める見通し。 スパーズのケルドン・ジョンソンは左膝の痛みがありながら、月曜のセルティックス戦は出場可能となった。出場微妙から格上げされた。金曜のレイカーズ戦には19分出場していた。",
+   "summaryEn": "The Bulls ruled Josh Giddey out for Saturday's game against the Pacers with right ankle soreness. He was downgraded from questionable to out. Tre Jones is expected to move into the starting lineup. Celtics center Mitchell Robinson has been ruled out for Sunday's game against the Spurs with an illness, his fifth straight absence as he continues to recover from COVID. Neemias Queta remains the starting center, and Luka Garza would see more minutes if Robinson remains out. The Grizzlies have ruled Zach Edey out for Sunday's game against the Lakers with left ankle soreness, downgrading him from doubtful. He played in Friday's win over the Timberwolves but fouled out in 12 minutes. Isaiah Stewart has been upgraded to available despite right hip soreness, per the latest edition of the NBA's official injury report (3:15 p.m. ET, Nov. 29). Stewart missed Friday's game, but with Edey out he is set to fill in at center. Spurs forward Keldon Johnson has been upgraded to available for Sunday's game against the Celtics despite left knee soreness. He played 19 minutes in Friday's win over the Lakers.",
    "related": [
     {
      "label": "RotoWire",
@@ -131,13 +131,13 @@ window.NBA_FEED = {
    "roomHeads": {
     "CHI": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場",
     "BOS": "ミッチェル・ロビンソン、体調不良で月曜スパーズ戦は欠場",
-    "MEM": "グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場微妙",
+    "MEM": "グリズリーズ、月曜レイカーズ戦はエディが欠場　スチュワートは出場可能",
     "SAS": "ケルドン・ジョンソン、左膝の痛みも月曜セルティックス戦は出場可能"
    },
    "roomHeadsEn": {
     "CHI": "Josh Giddey out vs. Pacers Saturday with right ankle soreness",
     "BOS": "Mitchell Robinson out vs. Spurs Sunday with illness",
-    "MEM": "Edey out vs. Lakers Sunday with left ankle soreness; Stewart questionable",
+    "MEM": "Edey out vs. Lakers Sunday with left ankle soreness; Stewart available",
     "SAS": "Keldon Johnson available vs. Celtics Sunday with left knee soreness"
    }
   },
