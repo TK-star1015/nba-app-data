@@ -1069,8 +1069,8 @@
         "DAL",
         "MEM"
       ],
-      "headline": "カイリー・アービング、左膝の故障管理で土曜サンズ戦を欠場　ザック・イーディー、左足首の痛みから回復し土曜ウルブズ戦に出場可能へ",
-      "headlineEn": "Kyrie Irving out for Friday's game vs. Suns with left knee injury management; Zach Edey available for Friday's game vs. Timberwolves after ankle soreness",
+      "headline": "カイリー・アービング、火曜セルティックス戦での復帰を見込むとHCが明言　土曜サンズ戦は左膝の故障管理で欠場　イーディーは土曜ウルブズ戦に出場可能へ",
+      "headlineEn": "Kyrie Irving expected back Monday vs. Celtics, coach says; missed Friday's game vs. Suns for left knee injury management; Zach Edey available Friday vs. Timberwolves",
       "date": "2026-11-28",
       "time": "10:00",
       "ts": "2026-11-28T10:00:00+09:00",
@@ -1078,16 +1078,22 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_08_00PM.pdf",
       "category": "怪我",
       "top": false,
-      "summary": "マーベリックスのカイリー・アービングが左膝の故障管理のため、土曜のサンズ戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）でクエスチョナブルから欠場へ変更された。離脱期間についての言及はレポートにない。 左足首の痛みで前半のみの出場にとどまっていたグリズリーズのザック・イーディーが、土曜のウルブズ戦に出場可能へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）で、クエスチョナブルからアベイラブルに変更された。",
-      "summaryEn": "Mavericks guard Kyrie Irving will miss Friday's game against the Suns for left knee injury management. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) downgraded him from questionable to out. No timeline was given in the report. Grizzlies center Zach Edey, who played only the first half of the previous game due to left ankle soreness, has been upgraded to available for Friday's game against the Timberwolves. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) moved him from questionable to available.",
+      "summary": "マーベリックスのカイリー・アービングが左膝の故障管理のため、土曜のサンズ戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）でクエスチョナブルから欠場へ変更された。離脱期間についての言及はレポートにない。 左足首の痛みで前半のみの出場にとどまっていたグリズリーズのザック・イーディーが、土曜のウルブズ戦に出場可能へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）で、クエスチョナブルからアベイラブルに変更された。 その後、ダスティ・メイHCはアービングについて、月曜（日本時間火曜）のセルティックス戦での出場を見込んでいると述べた（NBC Sports）。金曜のサンズ戦を休んだことで、試合間はほぼ1週間の休養となる。",
+      "summaryEn": "Mavericks guard Kyrie Irving will miss Friday's game against the Suns for left knee injury management. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) downgraded him from questionable to out. No timeline was given in the report. Grizzlies center Zach Edey, who played only the first half of the previous game due to left ankle soreness, has been upgraded to available for Friday's game against the Timberwolves. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) moved him from questionable to available. Mavericks head coach Dusty May later said he expects Irving to play in Monday's game against the Celtics (NBC Sports). Having sat out Friday's game against the Suns, Irving will have had nearly a week off between games.",
       "roomHeads": {
-        "DAL": "カイリー・アービング、左膝の故障管理で土曜サンズ戦を欠場",
+        "DAL": "カイリー・アービング、火曜セルティックス戦での復帰を見込むとHCが明言　土曜サンズ戦は左膝の故障管理で欠場",
         "MEM": "ザック・イーディー、左足首の痛みから回復し土曜ウルブズ戦に出場可能へ"
       },
       "roomHeadsEn": {
-        "DAL": "Kyrie Irving out for Friday's game vs. Suns with left knee injury management",
+        "DAL": "Kyrie Irving expected back Monday vs. Celtics, coach says; missed Friday's game vs. Suns for left knee injury management",
         "MEM": "Zach Edey available for Friday's game vs. Timberwolves after ankle soreness"
-      }
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/hc-dusty-may-expects-irving-to-play-vs-boston"
+        }
+      ]
     },
     {
       "id": "gh-20261128-stewart-out-wolves",
@@ -2542,7 +2548,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T03:29:55+09:00",
+  "updatedAt": "2026-11-30T04:03:06+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
