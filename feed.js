@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-davis-available-hornets",
+      "level": "reported",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、体調不良から回復　火曜ホーネッツ戦は出場可能へ",
+      "headlineEn": "Anthony Davis available for Monday's game at Hornets after illness",
+      "date": "2026-11-30",
+      "time": "07:21",
+      "ts": "2026-11-30T07:21:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/anthony-davis-3297",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ウィザーズのアンソニー・デイビスが体調不良から回復し、火曜のホーネッツ戦の負傷者リストから外れた。出場可能とみられる。デイビスは日曜のマジック戦を体調不良で欠場していた。",
+      "summaryEn": "Wizards star Anthony Davis has recovered from his illness and is off the injury report for Monday's game at Charlotte, clearing him to play. Davis missed Sunday's game against the Magic with the illness."
+    },
+    {
       "id": "gh-20261130-knicks-injury-report-hawks-fix2",
       "level": "official",
       "teams": [
@@ -2491,7 +2510,7 @@ window.NBA_FEED = {
       "summaryEn": "Hornets center Moussa Diabate has recovered from his illness and is off the injury report for Monday's game against the Wizards, clearing him to play. Diabate was scratched from the starting lineup just before Saturday's loss to the Nets with the illness and did not play. With him back, Ryan Kalkbrenner is expected to return to the bench."
     }
   ],
-  "updatedAt": "2026-11-30T07:22:52+09:00",
+  "updatedAt": "2026-11-30T07:39:53+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2525,5 +2544,4 @@ window.NBA_FEED = {
     "gh-20261129-niederhauser-questionable-warriors",
     "gh-20261129-walter-questionable-nuggets"
   ]
-}
-;
+};
