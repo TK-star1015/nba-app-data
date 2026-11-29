@@ -920,6 +920,8 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 /* オフコートのカードは本体タップで詳細シートが開く（2026-11-28）。紙面の
    見た目は変えず、タップ可能であることだけカーソルで示す */
 .gossip-zone .news-item[data-gossip-sheet-idx]{cursor:pointer}
+.digest-item[data-top-sheet-idx]{cursor:pointer}
+#pastTopList .news-item[data-pasttop-sheet-idx]{cursor:pointer}
 .gossip-zone .news-item:first-of-type{padding-top:16px}
 /* 欄の中の補助文字（日付・紹介文・メタ・相対時刻）は冷たいグレーではなく
    紙に馴染む温かい色に寄せる。本文の見出しは欄の墨色（継承）を使う */
@@ -4007,6 +4009,15 @@ function rssSheetItemFor(item){
    ジャンルチップは genreChip に分け、シート側で並べて出す。要約は
    データ（body）にある時だけシート側で出る（従来どおり） */
 var gossipSheetItems=[];
+/* ===== TOP NEWS／過去のTOP NEWS の記事詳細シート =====
+   TOP NEWS の行と過去のTOP NEWS のカードも、ジャンル別ニュースや
+   オフコートと同じ詳細シートで開く。項目は描画のたびに表示順どおり
+   topSheetItems／pastTopSheetItems へ積み直し、行・カードにはその番号
+   （data-top-sheet-idx／data-pasttop-sheet-idx）を埋める。項目の形は
+   フィードと同じ feedSheetItemFor を使う（チップ・要約・関連リンク・
+   保存・記事を読む、まで既存仕様どおり） */
+var topSheetItems=[];
+var pastTopSheetItems=[];
 function gossipSheetItemFor(n){
   var p=articleDispParts(n);
   var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
@@ -4242,8 +4253,12 @@ function renderDigest(){
      見出しサイズは全件同一（--fs-lead）：先頭1本だけ大きくする強調は
      TK指摘（2026-11-26）で廃止済み */
   var digestEl=document.getElementById("digestList");
+  /* 詳細シート用：表示順どおりにシート項目を積み直し、行にはその番号を埋める */
+  topSheetItems=[];
   var digestChanged=reconcileList(digestEl,list.map(function(n){
-    return {key:"a:"+n.id,html:'<div class="digest-item'+(articleIsRead(n)?' is-read':'')+'"><div class="digest-meta"><time>'+articleNewDotHTML(n)+digestDateTime(n)+'</time><span class="digest-src">'+articleSourceLinksHTML(n,true)+shareBtnHTML(n.title,articleShareURL(n))+'</span></div><div class="digest-main">'+topDigestTitleHTML(n.title)+'</div></div>'};
+    var sheetIdx=topSheetItems.length;
+    topSheetItems.push(feedSheetItemFor(n));
+    return {key:"a:"+n.id,html:'<div class="digest-item'+(articleIsRead(n)?' is-read':'')+'" data-top-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"><div class="digest-meta"><time>'+articleNewDotHTML(n)+digestDateTime(n)+'</time><span class="digest-src">'+articleSourceLinksHTML(n,true)+shareBtnHTML(n.title,articleShareURL(n))+'</span></div><div class="digest-main">'+topDigestTitleHTML(n.title)+'</div></div>'};
   }));
   if(digestChanged)swapIn(digestEl);
 }
@@ -4274,6 +4289,8 @@ function renderPastTop(){
   var el=document.getElementById("pastTopList");
   if(!el)return;
   var list=pastTopArticles();
+  /* 詳細シート用：表示順どおりにシート項目を積み直す（空の時も空にそろえる） */
+  pastTopSheetItems=[];
   if(!list.length){reconcileList(el,[{key:"__empty",html:emptyHTML(L().pastTopEmpty,L().pastTopEmptySub)}]);return;}
   /* 日付ごとに見出し行（.past-date-head）で区切る。リストは新しい順に
      並び済みなので同じ日付は連続する。区切りの基準は表示日付（ts が
@@ -4283,7 +4300,9 @@ function renderPastTop(){
   list.forEach(function(n){
     var key=articleDispDayKey(n);
     if(key!==lastKey){lastKey=key;segs.push({key:"h:"+key,html:'<div class="past-date-head">'+fullDate(n)+'</div>'});}
-    segs.push({key:"a:"+n.id,html:articleHTML(n)});
+    var sheetIdx=pastTopSheetItems.length;
+    pastTopSheetItems.push(feedSheetItemFor(n));
+    segs.push({key:"a:"+n.id,html:articleHTML(n,true,null,' data-pasttop-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"')});
   });
   reconcileList(el,segs);
 }
@@ -5120,6 +5139,20 @@ function openGossipSheet(idx,trigger){
   var it=gossipSheetItems[idx];
   if(it)showArticleSheet(it,trigger,gossipSheetItems,idx);
 }
+function openTopSheet(idx,trigger){
+  var it=topSheetItems[idx];
+  if(it){showArticleSheet(it,trigger,topSheetItems,idx);return;}
+  /* 例外時フォールバック：シート項目が引けない時は従来どおり出典リンクへ直接飛ぶ */
+  var a=(trigger&&trigger.querySelector)?trigger.querySelector("a[href]"):null;
+  if(a)window.open(a.getAttribute("href"),"_blank","noopener");
+}
+function openPastTopSheet(idx,trigger){
+  var it=pastTopSheetItems[idx];
+  if(it){showArticleSheet(it,trigger,pastTopSheetItems,idx);return;}
+  /* 例外時フォールバック：シート項目が引けない時は従来どおり出典リンクへ直接飛ぶ */
+  var a=(trigger&&trigger.querySelector)?trigger.querySelector("a[href]"):null;
+  if(a)window.open(a.getAttribute("href"),"_blank","noopener");
+}
 /* ナビの見出し添え用：項目の見出しHTML（文節の <wbr> や装飾 span 入り）から
    プレーンテキストを取り出す。実体参照は &amp; を最後に復号する
    （先に復号すると &amp;lt; のような二重エスケープが化けるため） */
@@ -5329,6 +5362,51 @@ if(gossipZoneEl){
     if(!t||!t.getAttribute||t.getAttribute("data-gossip-sheet-idx")===null)return;
     e.preventDefault();
     openGossipSheet(parseInt(t.getAttribute("data-gossip-sheet-idx"),10),t);
+  });
+}
+/* TOP NEWS の行タップの受け口：#digestList への委譲なので、差分再描画で
+   行が差し替わっても付け直しは不要。メタ行の出典リンク（<a>）と共有ボタン
+   （<button>）は従来の挙動を優先し、シートは開かない（伝播チェック済みの
+   形：リンク／ボタン上のタップは素通しする） */
+var digestListEl=document.getElementById("digestList");
+if(digestListEl){
+  digestListEl.addEventListener("click",function(e){
+    var t=e.target;
+    if(!t||!t.closest)return;
+    if(t.closest("a,button"))return;
+    var b=t.closest("[data-top-sheet-idx]");
+    if(!b||!digestListEl.contains(b))return;
+    openTopSheet(parseInt(b.getAttribute("data-top-sheet-idx"),10),b);
+  });
+  /* 行は div のため、キーボード（Enter／Space）でも開けるようにする */
+  digestListEl.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"&&e.key!==" ")return;
+    var t=e.target;
+    if(!t||!t.getAttribute||t.getAttribute("data-top-sheet-idx")===null)return;
+    e.preventDefault();
+    openTopSheet(parseInt(t.getAttribute("data-top-sheet-idx"),10),t);
+  });
+}
+/* 過去のTOP NEWS のカードタップの受け口：#pastTopList への委譲。カード内の
+   出典リンク・関連リンク（<a>）は従来どおり直接リンクを優先し、シートは
+   開かない。それ以外のカード本体タップでシートを開き、前後ナビは
+   過去のTOP NEWS のリスト内だけで移動する */
+var pastTopListEl=document.getElementById("pastTopList");
+if(pastTopListEl){
+  pastTopListEl.addEventListener("click",function(e){
+    var t=e.target;
+    if(!t||!t.closest)return;
+    if(t.closest("a,button"))return;
+    var b=t.closest("[data-pasttop-sheet-idx]");
+    if(!b||!pastTopListEl.contains(b))return;
+    openPastTopSheet(parseInt(b.getAttribute("data-pasttop-sheet-idx"),10),b);
+  });
+  pastTopListEl.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"&&e.key!==" ")return;
+    var t=e.target;
+    if(!t||!t.getAttribute||t.getAttribute("data-pasttop-sheet-idx")===null)return;
+    e.preventDefault();
+    openPastTopSheet(parseInt(t.getAttribute("data-pasttop-sheet-idx"),10),t);
   });
 }
 /* 前後ナビのボタン：シートが開いている間だけ意味を持つ（sheetMove 側で
