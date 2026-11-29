@@ -1,6 +1,22 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261129-gossip-okpara-suspended-five-games",
+   "level": "gossip",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "フェリックス・オクパラ、Gリーグでの殴打で5試合出場停止に",
+   "headlineEn": "Felix Okpara suspended five games for G League punch",
+   "summary": "ウィザーズのツーウェイ選手フェリックス・オクパラが、Gリーグでロブ・ディリングハムを殴ったとして5試合の出場停止処分を受けた。試合中に押された末の報復で、両者とも退場となっていた。",
+   "summaryEn": "Wizards two-way center Felix Okpara was suspended five games for punching Rob Dillingham in a G League game. The punch came after Dillingham shoved him, and both players were ejected.",
+   "date": "2026-11-29",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/wizards_rookie_felix_okpara_suspended_five_games_for_viral_g_league_punch/s1_17038_44633977",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261129-keefe-wizards-fired",
    "level": "reported",
    "teams": [
@@ -2267,7 +2283,7 @@ window.NBA_FEED = {
    "summaryEn": "Kenny Smith claimed LeBron's longevity owes to the end of hand-checking, drawing pushback from fans and sparking debate online."
   }
  ],
- "updatedAt": "2026-11-29T17:35:00+09:00",
+ "updatedAt": "2026-11-29T17:58:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
