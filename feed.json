@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-edey-out-lakers",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "ザック・イーディー、左足首の痛みで月曜レイカーズ戦を欠場　復帰は12月2日見込み",
+      "headlineEn": "Zach Edey out Sunday vs. Lakers with ankle soreness; return eyed Dec. 1",
+      "date": "2026-11-30",
+      "time": "01:04",
+      "ts": "2026-11-30T01:04:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/zach-edey-6263",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "グリズリーズのザック・イーディーが左足首の痛みのため、月曜のレイカーズ戦を欠場する。金曜のティンバーウルブズ戦には12分間出場していたが、NBA公式インジャリーレポートの最新版（米東部時間11月29日午前11時版）で出場微妙から欠場へ変更された。RotoWireは復帰の見込みを12月1日（米国時間）としている。代役候補のアイザイア・スチュワートも右股関節の痛みで出場微妙となっている。",
+      "summaryEn": "Grizzlies center Zach Edey will miss Sunday's game against the Lakers with left ankle soreness. He played 12 minutes in Friday's win over the Timberwolves, but the latest NBA official injury report (11:00 AM ET edition, Nov. 29) has moved him from doubtful to out. RotoWire lists his estimated return as Dec. 1. Isaiah Stewart, the likely fill-in, is also questionable with right hip soreness."
+    },
+    {
       "id": "gh-20261129-giddey-out-pacers-fix",
       "level": "official",
       "teams": [
@@ -2358,7 +2377,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T01:12:22+09:00",
+  "updatedAt": "2026-11-30T01:20:03+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
