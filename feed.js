@@ -1,6 +1,34 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-pistons-trio-out-magic-fix",
+      "level": "official",
+      "teams": [
+        "DET",
+        "ORL"
+      ],
+      "headline": "ダンカン・ロビンソン、左太ももの負傷で月曜マジック戦は欠場　アンソニー・ブラックは出場微妙　カニングハム、デューレン、バンケロも欠場",
+      "headlineEn": "Duncan Robinson out Sunday vs. Magic with left quadriceps strain; Anthony Black questionable; Cunningham, Duren, Banchero also out",
+      "date": "2026-11-30",
+      "time": "02:58",
+      "ts": "2026-11-30T02:58:22+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_12_45PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズのダンカン・ロビンソンが左太ももの負傷で、日本時間30日午前8時開始のマジック戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月29日午後0時45分版）で出場困難から欠場へ格下げされ、ケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）も同戦を欠場する。マジックはアンソニー・ブラック（背部の痛み）が出場微妙とされ、ウィザーズ戦の欠場から復帰の可能性が出てきた一方、パオロ・バンケロ（右足首の高位捻挫）、ジョナサン・アイザック（左膝の故障管理）、ケビン・ポーターJr.（復帰に向けた再調整）は引き続き欠場する。",
+      "summaryEn": "Pistons guard Duncan Robinson has been downgraded from doubtful to out for Sunday's game against the Magic (8 a.m. JST Monday) with a left quadriceps strain, per the latest edition of the NBA's official injury report (12:45 p.m. ET, Nov. 29), and Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) are also out for the same game. The Magic list Anthony Black (back soreness) as questionable, giving him a chance to return after missing the Wizards game. Paolo Banchero (right high ankle sprain), Jonathan Isaac (left knee injury management) and Kevin Porter Jr. (return to competition reconditioning) remain out.",
+      "roomHeads": {
+        "DET": "ダンカン・ロビンソン、左太ももの負傷で月曜マジック戦は欠場　カニングハム、デューレンも欠場",
+        "ORL": "アンソニー・ブラックは出場微妙　バンケロ、アイザック、ポーターJr.は欠場"
+      },
+      "roomHeadsEn": {
+        "DET": "Duncan Robinson out vs. Magic with left quadriceps strain; Cunningham, Duren also out",
+        "ORL": "Anthony Black questionable; Banchero, Isaac, Porter Jr. out"
+      }
+    },
+    {
       "id": "gh-20261130-knicks-injury-report-hawks-fix",
       "level": "official",
       "teams": [
@@ -2441,7 +2469,7 @@ window.NBA_FEED = {
       "summaryEn": "Spurs forward Tobias Harris is progressing from the left calf strain he suffered in training camp and is expected to make his debut sometime in December. Per Chris Haynes, Harris is set to ramp up his activity this week with hopes of being cleared before Christmas. The Spurs' top summer signing has yet to debut, and he is out for Sunday's game against the Celtics."
     }
   ],
-  "updatedAt": "2026-11-30T02:50:22+09:00",
+  "updatedAt": "2026-11-30T02:58:22+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2468,6 +2496,7 @@ window.NBA_FEED = {
     "gh-20261129-giddey-questionable-pacers",
     "gh-20261129-giddey-out-pacers",
     "gh-20261129-mathurin-questionable-blazers",
-    "gh-20261129-knicks-injury-report-hawks"
+    "gh-20261129-knicks-injury-report-hawks",
+    "gh-20261127-pistons-trio-out-bucks"
   ]
 };
