@@ -7646,5 +7646,15 @@ syncRoomPane();
 /* アプリを開いた瞬間に自動でRSSから最新情報を読み込む */
 setTimeout(function(){doRefresh();},350);
 </script>
+<script>
+/* 利用者カウンター (Abacus, Cookieなし・申告制カウントのみ): Pages公開ホストでのみ発火 */
+(function(){try{
+if(location.hostname!=="tk-star1015.github.io")return;
+var NS="nbabeat-tkstar1015";
+function hit(k){try{fetch("https://abacus.jasoncameron.dev/hit/"+NS+"/"+k,{keepalive:true}).catch(function(){});}catch(e){}}
+hit("opens");
+try{if(!localStorage.getItem("nbaBeatCounted1")){localStorage.setItem("nbaBeatCounted1","1");hit("devices");}}catch(e){}
+}catch(e){}})();
+</script>
 </body>
 </html>
