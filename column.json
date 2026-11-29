@@ -1,30 +1,12 @@
 {
  "version": 1,
- "updatedAt": "2026-11-29T15:12:49+09:00",
+ "updatedAt": "2026-11-29T15:26:43+09:00",
  "columns": [
   {
    "date": "2026-11-29",
    "intro": "今日のニュースに、管理人が本音でツッコむ。日曜版。",
    "introEn": "Today's news, with the editor's honest, unfiltered takes — Sunday edition.",
    "takes": [
-    {
-     "headline": "ザック・ラビーン、退団希望報道を否定",
-     "headlineEn": "Zach LaVine denies the trade-request report",
-     "take": "カウリー記者の「これまでで最も不満」報道に、本人がSNSで「本人か代理人から聞いた話でなければ偽物だ」と火消し。サボニスも正式な要求はなし。まあ、2勝16敗のチームで「不満はない」と言われても、信じるほうが難しい。否定の速さだけは一流だった。",
-     "takeEn": "After Cowley's report that he's 'as frustrated as he's ever been,' LaVine took to social media to put out the fire: if it didn't come from him or his agent, it's fake. Sabonis hasn't made a formal request either. That said, on a 2-16 team, 'I'm not frustrated' is a tough sell. The denial itself, though, was lightning-fast — elite, even."
-    },
-    {
-     "headline": "マイルズ・ターナー、アサー・トンプソンにボールを投げつける",
-     "headlineEn": "Myles Turner throws the ball at Ausar Thompson",
-     "take": "バックス98-113でピストンズに敗戦、第4Qに小競り合い。ダブルテクニカル、退場なし。負けてるチームのイライラが、ボールに全部出た。投げるくらいなら話せ、と言いたいが、負け試合の第4Qに冷静でいろというほうが無理な話。",
-     "takeEn": "The Bucks lost 113-98 to the Pistons, and in the fourth quarter it boiled over into a scuffle — double technicals, no ejections. All the frustration of a losing team came out in that one throw. You'd like to say 'use your words, not the ball,' but staying calm in the fourth quarter of a loss is easier said than done."
-    },
-    {
-     "headline": "エンビード、レブロン、ブラウン、主力3人がそろって欠場",
-     "headlineEn": "Embiid, LeBron and Brown all sit out",
-     "take": "このチームに一番大事なのは何か。管理人なら「時間」と「健康」と「ディフェンス」と答える。\n\nエンビード、レブロン、ジェイレン・ブラウン。ベテラン3人のロードマネジメントが鍵を握ると言っても過言ではない。今日のロケッツ戦は3人そろって「管理」で欠場。チケットを買ったファンには申し訳ないが、このチームにとって大事なのは11月の1勝より、春に3人がそろって立っていることだ。\n\n東地区で勝率.800（16勝4敗）と圧倒している76ers。ただ、ネットレーティングは+3.2でリーグ10位どまり、他のコンテンダーと比べるとかなり見劣りする点は気になる。クラッチゲームは12勝0敗と接戦を拾いまくっていて、勝ち星が内容に先行している状態だ。\n\nしかし、タレント力は過去最強クラス。3人が健康にそろえば数字は後からついてくる。\n\n問題は、その「そろえば」だ。過去のスターチームでさえ、そこを成功させた例はほとんどない。タレントは金で揃えられても、時間と健康は買えない。",
-     "takeEn": "What matters most for this team? The editor's answer: time, health and defense.\n\nEmbiid, LeBron and Jaylen Brown — it's no exaggeration to say load management for these three veterans holds the key. All three sat out today's Rockets game for 'management.' Apologies to the fans who bought tickets, but for this team, one win in November matters less than having all three standing together in the spring.\n\nThe 76ers are steamrolling the East at .800 (16-4). And yet their net rating is just +3.2, 10th in the league — well behind the other contenders, and that gap is hard to ignore. They're 12-0 in clutch games, hoovering up every close one: the wins are running ahead of the substance.\n\nBut the talent is all-time level. If the three are healthy and together, the numbers will follow.\n\nThe problem is that 'if.' Even past superteams almost never pulled it off. Money can buy talent — it can't buy time or health."
-    },
     {
      "headline": "ブルズ、17点差から逆転勝ち　ホーキンスがクラッチで大活躍",
      "headlineEn": "Bulls rally from 17 down; Hawkins comes up clutch",
