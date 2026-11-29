@@ -2,6 +2,340 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261126-gossip-arenas-eddie-johnson",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "PHX"
+      ],
+      "headline": "アリーナス、ドレイモンド巡る舌戦に参戦　エディ・ジョンソンを一蹴",
+      "headlineEn": "Arenas jumps into Draymond beef, shuts down Eddie Johnson",
+      "date": "2026-11-26",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-its-an-illusion-gilbert-arenas-shuts-down-eddie-johnson-over-his-latest-jab-at-draymond-green/",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "ドレイモンドを巡る舌戦にアリーナスが参戦し、エディ・ジョンソンを一蹴。解説者同士の言い合いが拡大している。",
+      "summaryEn": "Gilbert Arenas jumped into the Draymond debate and fired back at Eddie Johnson, escalating the war of words."
+    },
+    {
+      "id": "gh-20261126-gossip-brooks-durant-beef",
+      "level": "gossip",
+      "teams": [
+        "PHX",
+        "HOU"
+      ],
+      "headline": "ブルックス、デュラントとの口論で退場　因縁のサンズ対ロケッツ",
+      "date": "2026-11-26",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/suns/onsi/dillon-brooks-ejected-kevin-durant-beef-boils-over-phoenix-suns-houston-rockets-clash",
+      "genre": "ドロドロ",
+      "top": false,
+      "headlineEn": "Brooks ejected after spat with Durant in Suns-Rockets clash",
+      "summary": "ブルックスがデュラントとの口論で退場。因縁のサンズ対ロケッツ戦が荒れた展開になった。",
+      "summaryEn": "Brooks was ejected after a heated exchange with Durant in a chippy Suns-Rockets game."
+    },
+    {
+      "id": "gh-20261126-gossip-draymond-praises-eddie-johnson",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "PHX"
+      ],
+      "headline": "ドレイモンド、舌戦のエディ・ジョンソンを称賛「素晴らしいキャリア」",
+      "date": "2026-11-26",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/draymond-green-eddie-johnson-online-beef/",
+      "genre": "ドロドロ",
+      "top": false,
+      "headlineEn": "Draymond praises Eddie Johnson after their X feud",
+      "summary": "ドレイモンドが舌戦相手のエディ・ジョンソンを「素晴らしいキャリア」と称賛。言い合いの末の敬意表明が話題になった。",
+      "summaryEn": "Draymond praised Eddie Johnson's career after their war of words, showing respect."
+    },
+    {
+      "id": "gh-20261126-gossip-holmgren-fur-coat-roast",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "MIN"
+      ],
+      "headline": "ホルムグレン、ベンチの毛皮コートでシャック＆バークリーにいじられる",
+      "date": "2026-11-26",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/chet-holmgren-roasted-by-shaq-barkley/",
+      "genre": "キラキラ",
+      "top": false,
+      "headlineEn": "Holmgren roasted by Shaq and Barkley for fur coat on bench",
+      "summary": "ホルムグレンがベンチで毛皮コート姿を見せ、シャックとバークリーにいじられた。ファッションが思わぬ注目を集めた。",
+      "summaryEn": "Holmgren's fur coat on the bench got roasted by Shaq and Barkley on air."
+    },
+    {
+      "id": "gh-20261126-gossip-stiller-brunson-pumpfake",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "CLE"
+      ],
+      "headline": "ベン・スティラー、ブランソンのフェイク動画を投稿　ミッチェルが宙に浮く",
+      "headlineEn": "Ben Stiller posts slow-mo of Brunson's pump fake that sent Mitchell airborne",
+      "date": "2026-11-26",
+      "sourceName": "ClutchPoints",
+      "url": "https://clutchpoints.com/nba/new-york-knicks/knicks-news-ben-stiller-video-jalen-brunson-pump-fake-donovan-mitchell",
+      "genre": "キラキラ",
+      "top": false,
+      "summary": "ベン・スティラーがブランソンのフェイク動画を投稿し、ミッチェルが宙に浮くシーンが話題に。熱心なニックスファンぶりを見せた。",
+      "summaryEn": "Ben Stiller posted a clip of Brunson's pump fake sending Mitchell flying."
+    },
+    {
+      "id": "gh-20261127-gossip-lillard-thanksgiving-morant",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デイミアン・リラード、感謝祭の料理はジャ・モラントに任せる",
+      "headlineEn": "Lillard trusts Morant with the Thanksgiving dish",
+      "date": "2026-11-26",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/damian-lillard-on-which-teammate-hed-trust-to-bring-a-dish-to-thanksgiving",
+      "genre": "ほのぼの",
+      "top": false,
+      "summary": "デイミアン・リラードが感謝祭の料理はジャ・モラントに任せると発言。意外な人選が笑いを誘った。",
+      "summaryEn": "Damian Lillard joked he'd let Ja Morant handle his Thanksgiving cooking."
+    },
+    {
+      "id": "gh-20261127-gossip-dakota-johnson-og-anunoby",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ダコタ・ジョンソン、OG・アヌノビーを「実在しない」と発言し炎上",
+      "headlineEn": "Dakota Johnson didn't believe OG Anunoby was real, sparking backlash",
+      "date": "2026-11-26",
+      "sourceName": "BuzzFeed",
+      "url": "https://www.buzzfeed.com/leylamohammed/dakota-johnson-og-anunoby-backlash-anne-hathaway",
+      "genre": "キラキラ",
+      "top": false,
+      "summary": "ダコタ・ジョンソンがOG・アヌノビーを「実在しない」と発言し炎上。思わぬ形で名前が拡散した。",
+      "summaryEn": "Dakota Johnson's claim that OG Anunoby 'isn't real' sparked backlash online."
+    },
+    {
+      "id": "gh-20261127-gossip-giannis-rest-jab",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、休養欠場の選手にチクリ「俺は休まない」",
+      "headlineEn": "Giannis takes a jab at players who sit out for rest: 'Not me'",
+      "date": "2026-11-26",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/230353-giannis-antetokounmpo-explains-why-he-refuses-to-sit-out-games",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "ヤニスが休養欠場する選手たちに「俺は休まない」とチクリ。ロードマネジメントへの持論が話題になった。",
+      "summaryEn": "Giannis took a jab at players who sit out, saying he doesn't rest."
+    },
+    {
+      "id": "gh-20261127-gossip-draymond-baron-davis-winner",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド、バロン・デイビスの「全員勝者」論に反論",
+      "headlineEn": "Draymond fires back at Baron Davis over 'everyone's a winner' claim",
+      "date": "2026-11-26",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/draymond-green-fires-back-at-baron-davis-for-saying-every-nba-player-is-winner",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "ドレイモンドがバロン・デイビスの「全員勝者」論に反論。勝敗への考え方の違いが浮き彫りになった。",
+      "summaryEn": "Draymond pushed back on Baron Davis's 'everyone's a winner' take."
+    },
+    {
+      "id": "gh-20261127-gossip-murray-sabotage-post",
+      "level": "gossip",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "デジョンテ・マレー、削除した投稿で「妨害工作は本当」とペリカンズに不満",
+      "headlineEn": "Dejounte Murray deletes 'sabotage is real' post venting at Pelicans",
+      "date": "2026-11-26",
+      "sourceName": "Daily Fox News",
+      "url": "https://dailyfoxnews.com/news/42993/deleted-dejounte-murray-post-raises-eyebrows-as-pelicans-struggles-continue",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "デジョンテ・マレーが削除済みの投稿で「妨害工作は本当」とペリカンズへの不満を漏らした。チームとの関係に注目が集まっている。",
+      "summaryEn": "Dejounte Murray aired frustration with the Pelicans in a since-deleted post claiming sabotage."
+    },
+    {
+      "id": "gh-20261127-gossip-lebron-spoelstra-praise",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "MIA"
+      ],
+      "headline": "レブロン・ジェームズ、古巣のスポールストラ監督を「最高のコーチ」と絶賛　ファンざわつく",
+      "headlineEn": "LeBron calls ex-coach Spoelstra the best he's had, fans react",
+      "date": "2026-11-26",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/shouldve-just-went-to-miami-disrespectful-to-his-current-coach-nba-fans-react-to-lebron-james-praising-erik-spoelstra-after-76ers-heat/",
+      "genre": "舞台裏",
+      "top": false,
+      "summary": "レブロンが古巣のスポールストラ監督を「最高のコーチ」と絶賛し、ファンがざわついた。ヒート時代への敬意を示した形だ。",
+      "summaryEn": "LeBron praised his former coach Erik Spoelstra as the best, stirring up fans."
+    },
+    {
+      "id": "gh-20261127-gossip-vassell-thanksgiving-dinner",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "デビン・バッセル、感謝祭に子ども約200人へ夕食と七面鳥券を贈る",
+      "headlineEn": "Devin Vassell treats about 200 kids to Thanksgiving dinner and turkey vouchers",
+      "date": "2026-11-26",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/spurs/onsi/devin-vassell-raised-to-give-back-now-setting-example-san-antonio-spurs",
+      "genre": "ほのぼの",
+      "top": false,
+      "summary": "デビン・バッセルが感謝祭に子ども約200人へ夕食と七面鳥券を贈った。地域の子どもたちへの支援を続けた。",
+      "summaryEn": "Devin Vassell gave Thanksgiving dinner and turkey vouchers to about 200 kids."
+    },
+    {
+      "id": "gh-20261127-gossip-doncic-thankful-message",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、スパーズ戦前に一言「感謝」　感謝祭の投稿が話題に",
+      "headlineEn": "Luka Doncic posts one-word Thanksgiving message \"Thankful\" ahead of Spurs clash",
+      "date": "2026-11-26",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-thankful-message-lakers-spurs/",
+      "genre": "ほのぼの",
+      "top": false,
+      "summary": "ルカ・ドンチッチがスパーズ戦前に「感謝」と一言投稿し、感謝祭ムードの投稿が話題になった。",
+      "summaryEn": "Doncic's simple 'thankful' post before the Spurs game drew warm reactions on Thanksgiving."
+    },
+    {
+      "id": "gh-20261127-gossip-maxey-lebron-dust-off",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "タイリース・マクシー、レブロン・ジェームズに「疲れてる暇はない」　初トリプルダブルを後押し",
+      "headlineEn": "Tyrese Maxey to LeBron James: \"No time to be tired\" before his first 76ers triple-double",
+      "date": "2026-11-26",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-dust-it-off-then-tyrese-maxey-challenges-lebron-james-as-historic-milestone-headlines-76ers-win-over-heat/",
+      "genre": "舞台裏",
+      "top": false,
+      "summary": "タイリース・マクシーがレブロンに「疲れてる暇はない」と声をかけ、自身初のトリプルダブルを後押ししたエピソードが明かされた。",
+      "summaryEn": "Maxey revealed he told LeBron there's no time to be tired, a moment that fueled his first triple-double."
+    },
+    {
+      "id": "gh-20261128-gossip-clingan-wembanyama-soft",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "SAS"
+      ],
+      "headline": "クリンガン、ウェンバンヤマを「ソフト」呼ばわり　フロッピングと叫んで退場",
+      "headlineEn": "Clingan calls Wembanyama 'soft,' yells 'flopping' before fouling out",
+      "date": "2026-11-26",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/donovan_clingan_caught_calling_victor_wembanyama_soft_and_accusing_him_of_flopping/s1_16751_44625754",
+      "genre": "ドロドロ",
+      "top": false,
+      "summary": "ブレイザーズ対スパーズのNBAカップで、ドノバン・クリンガンはウェンバンヤマとの攻防で6つ目のファウルを取られると、退場直前に「ソフトだ」「フロッピングだ」と叫んだ。試合はブレイザーズが116-111で勝ったが、映像がSNSで拡散され話題になっている。",
+      "summaryEn": "In the Blazers-Spurs NBA Cup game, Donovan Clingan fouled out against Wembanyama and yelled that he was soft and flopping. Portland won 116-111, but the clip went viral."
+    },
+    {
+      "id": "gh-20261128-gossip-cj-mccollum-families-vip",
+      "level": "gossip",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "CJ・マッカラム、地元3家族をピストンズ戦に招待　感謝祭の食料キットも贈る",
+      "headlineEn": "CJ McCollum treats three local families to VIP night at Pistons game, gifts Thanksgiving meal kits",
+      "summary": "CJ・マッカラムが地元の3家族をピストンズ戦に招待し、往復の送迎とスイート席を用意した。試合後には感謝祭の食料キットをサプライズで贈った。",
+      "summaryEn": "CJ McCollum hosted three local families for a VIP experience at the Pistons game, including round-trip transportation and suite tickets, then surprised them with Thanksgiving meal kits to take home.",
+      "date": "2026-11-26",
+      "ts": "2026-11-26T00:34:00+09:00",
+      "sourceName": "Atlanta Hawks (X)",
+      "url": "https://x.com/ATLHawks/status/2125614062675317243",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261126-draymond-green-trade-amick",
+      "level": "rumor",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "アミック：ウォリアーズ、ドレイモンド・グリーンのトレード話を排除せず",
+      "headlineEn": "Amick: Warriors not ruling out including Draymond Green in trade talks",
+      "date": "2026-11-26",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/26/warriors-not-ruling-out-including-draymond-green-in-trade-talks/92970051007/",
+      "reporter": "Sam Amick",
+      "category": "トレード",
+      "top": false,
+      "summary": "アミックがラジオ番組で、ウォリアーズはドレイモンド・グリーンをトレードの話し合いの対象から外していないと明かした。選手オプションを行使した今季について延長は提示されておらず、期限付き契約の選手は数字合わせに使いやすいと指摘した。守備力とベテランとしての価値は依然高く、他チームの短期戦力になり得るとも語った。",
+      "summaryEn": "Amick said on a radio show that the Warriors are not telling rival GMs to keep Draymond Green out of trade conversations. Green picked up his player option for this season and was not offered an extension, and Amick noted expiring contracts are the easiest to move for salary matching. He added Green can still defend at a high level and help another team as a veteran short-term piece."
+    },
+    {
+      "id": "gh-20261125-fischer-davis-no-rush",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、デイビス放出を急がず　本人も移籍要求せず",
+      "headlineEn": "Wizards in no rush to trade Davis; Davis not asking out",
+      "date": "2026-11-25",
+      "time": "21:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/wizards-reportedly-in-no-rush-to-trade-anthony-davis-who-isnt-asking-out/",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "top": false,
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288242/Raptors-Warriors-Hawks-Seen-As-Teams-To-Watch-If-Wizards-Make-Anthony-Davis-Available"
+        },
+        {
+          "label": "Basketball News",
+          "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-insider-reveals-worrying-news-to-washington-wizards-over-anthony-davis-trade/"
+        }
+      ],
+      "summary": "ウィザーズはアンソニー・デイビスの放出を急いでおらず、本人も移籍を要求していないとジェイク・フィッシャーが伝えた。当面は現体制を維持する方向とみられる。",
+      "summaryEn": "The Wizards are in no rush to move Anthony Davis, and Davis himself has not requested a trade, per Jake Fischer. Washington is expected to stay the course for now."
+    },
+    {
+      "id": "gh-20261125-divincenzo-new-year-return",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ドンテ・ディビンチェンゾ、年明け前後の復帰を目標　アキレス腱手術からチーム練習復帰",
+      "headlineEn": "DiVincenzo targeting return around New Year after Achilles surgery; cleared for team activities",
+      "date": "2026-11-25",
+      "time": "05:13",
+      "ts": "2026-11-25T05:13:20+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-24/donte-divincenzo-targeting-new-years-return",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者が報じた。右アキレス腱の手術を受けたドンテ・ディビンチェンゾは、年明け前後の復帰を目標にしているという。ティンバーウルブズによると、ディビンチェンゾはチームでのバスケットボール活動への参加許可を得て、復帰に向けて前進している。",
+      "summaryEn": "ESPN's Shams Charania reports that Donte DiVincenzo, who underwent surgery on his right Achilles tendon, is targeting a return shortly before or after the New Year. The Timberwolves say DiVincenzo has been cleared for team basketball activities and is progressing toward his return.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n334vnjjd22r"
+        }
+      ]
+    },
+    {
       "id": "gh-20261125-gossip-giannis-herro-handshake",
       "level": "gossip",
       "teams": [
@@ -173,6 +507,231 @@
       "headlineEn": "Draymond on Curry-less slump: \"Start me off the bench\"",
       "summary": "ドレイモンドがカリー不在の苦境を吐露し、「ベンチでもいい」と発言。チーム優先の姿勢を示した。",
       "summaryEn": "Draymond opened up about the team's struggles without Curry, saying he'd accept a bench role."
+    },
+    {
+      "id": "gh-20261125-gossip-lebron-binocular-celly",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ハーフコートからのロブで双眼鏡ポーズ",
+      "headlineEn": "LeBron James caps half-court lob with binocular celebration",
+      "date": "2026-11-25",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/dust_it_off_then_tyrese_maxey_challenges_lebron_james_as_historic_milestone_headlines_76ers_win_over_heat/s1_17730_44621766",
+      "genre": "キラキラ",
+      "top": false,
+      "summary": "レブロンがハーフコートからのロブを決め、双眼鏡ポーズでセレブレーション。会場とSNSが沸いた。",
+      "summaryEn": "LeBron threw down a lob from half court and celebrated with a binoculars pose, delighting fans."
+    },
+    {
+      "id": "gh-20261126-gossip-booker-hotel-prank",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "トレバー・ブッカー、ホテルで縛られた仰天イタズラを告白",
+      "headlineEn": "Booker recalls being tied up in wild hotel-room prank",
+      "date": "2026-11-25",
+      "sourceName": "OpenCourt Basketball",
+      "url": "https://www.opencourt-basketball.com/2026/11/25/trevor-booker-reveals-crazy-story-of-how-he-was-tied-up-beaten-in-his-hotel-room-by-gilbert-arenas-nick-young-2/",
+      "genre": "舞台裏",
+      "top": false,
+      "summary": "トレバー・ブッカーが現役時代にホテルで縛られたという仰天イタズラを告白。チーム内のイタズラ文化の一端が明かされた。",
+      "summaryEn": "Trevor Booker revealed a wild hotel prank from his playing days in which he was tied up by teammates."
+    },
+    {
+      "id": "gh-20261126-gossip-yabusele-ring",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ヤブセレ、移籍済みでも優勝リング「もらえるはず」",
+      "headlineEn": "Yabusele expects a championship ring despite Knicks exit",
+      "date": "2026-11-25",
+      "sourceName": "OpenCourt Basketball",
+      "url": "https://www.opencourt-basketball.com/2026/11/25/guerschon-yabusele-expects-nba-championship-ring-from-knicks-despite-frustrating-exit/",
+      "genre": "舞台裏",
+      "top": false,
+      "summary": "ヤブセレが、移籍した今でも優勝リングは「もらえるはず」と語った。古巣のタイトルへの貢献がどう扱われるかが注目される。",
+      "summaryEn": "Yabusele said he still expects to receive a championship ring despite changing teams."
+    },
+    {
+      "id": "gh-20261126-gossip-kuzma-fashion-clapback",
+      "level": "gossip",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "クーズマ、ファッションを笑った元選手らに反撃「もうやめてくれ」",
+      "date": "2026-11-25",
+      "sourceName": "Sportskeeda",
+      "url": "https://opera.sportskeeda.com/basketball/news-hop-d-k-please-kyle-kuzma-fires-no-holds-barred-reply-ex-nba-stars-mocking-fashion-choices",
+      "genre": "ドロドロ",
+      "top": false,
+      "headlineEn": "Kuzma fires back at ex-players mocking his fashion",
+      "summary": "クーズマが、自分のファッションを笑った元選手らに「もうやめてくれ」と反撃。個性的な服装を巡る応酬が続いている。",
+      "summaryEn": "Kuzma clapped back at former players who mocked his fashion, telling them to stop."
+    },
+    {
+      "id": "gh-20261125-gossip-kyrie-irving-shoes-fan",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "カイリー・アービング、カップ戦勝利後に少年ファンへシューズを贈る",
+      "date": "2026-11-25",
+      "sourceName": "NBA Kicks",
+      "url": "https://www.instagram.com/p/DgLKkY9H-iB/",
+      "top": false,
+      "genre": "ほのぼの",
+      "headlineEn": "Kyrie gives his shoes to a young fan after NBA Cup win",
+      "summary": "カイリー・アービングがカップ戦勝利後、少年ファンに自分のシューズを贈った。心温まる場面が話題になった。",
+      "summaryEn": "Kyrie Irving gave his shoes to a young fan after a Cup win, in a heartwarming moment."
+    },
+    {
+      "id": "gh-20261125-gossip-clingan-poster-lebron",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "PHI"
+      ],
+      "headline": "クリンガン、レブロンをポスター化 「LeWashed」がバズる",
+      "date": "2026-11-25",
+      "sourceName": "Sportsnaut",
+      "url": "https://sportsnaut.com/nba/donovan-clingan-posterized-lebron-james",
+      "top": false,
+      "genre": "ドロドロ",
+      "headlineEn": "Clingan posterizes LeBron as \"LeWashed\" trends",
+      "summary": "クリンガンがレブロンをポスター化するダンクを決め、「LeWashed」の言葉がバズった。若手の勢いを象徴する場面になった。",
+      "summaryEn": "Clingan posterized LeBron with a dunk that had 'LeWashed' trending online."
+    },
+    {
+      "id": "gh-20261125-gossip-paul-george-ankle-breaker",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "WAS"
+      ],
+      "headline": "ポール・ジョージ、相手を転倒させるステップバックでバズる",
+      "date": "2026-11-25",
+      "sourceName": "ProFootballNetwork",
+      "url": "https://www.profootballnetwork.com/nba/ankle-breaker-paul-george-stepback-stare-down/",
+      "top": false,
+      "genre": "キラキラ",
+      "headlineEn": "Paul George's step-back sends defender to the floor",
+      "summary": "ポール・ジョージが相手を転倒させるステップバックを披露し、バズった。衰え知らずのスキルが光った。",
+      "summaryEn": "Paul George's ankle-breaking stepback had the internet buzzing."
+    },
+    {
+      "id": "gh-20261125-gossip-rivers-giannis",
+      "level": "gossip",
+      "teams": [
+        "MIL",
+        "MIA"
+      ],
+      "headline": "リバース、ヤニスとの関係は「問題なし」と明かす",
+      "date": "2026-11-25",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/be_honest_doc_rivers_gives_update_on_giannis_antetokounmpo_relationship_after_iq_comments/s1_17664_44616054",
+      "top": false,
+      "genre": "舞台裏",
+      "headlineEn": "Rivers says relationship with Giannis is \"all good\"",
+      "summary": "リバース監督がヤニスとの関係について「問題なし」と明かした。不仲説を否定し、チームの結束を強調した形だ。",
+      "summaryEn": "Doc Rivers said his relationship with Giannis is fine, pushing back on friction rumors."
+    },
+    {
+      "id": "gh-20261125-gossip-brunson-swift",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ブランソン、テイラー・スウィフトを擁護「立派なニックスファン」",
+      "date": "2026-11-25",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-breaks-silence-on-taylor-swift-after-tyler-kolek-called-her-the-fakest-celebrity-of-knicks-fandom/",
+      "top": false,
+      "genre": "キラキラ",
+      "headlineEn": "Brunson defends Taylor Swift as \"a great Knicks fan\"",
+      "summary": "ブランソンがテイラー・スウィフトを「立派なニックスファン」と擁護。意外な組み合わせが話題になった。",
+      "summaryEn": "Brunson defended Taylor Swift as a legit Knicks fan, in a crossover moment fans enjoyed."
+    },
+    {
+      "id": "gh-20261125-gossip-shelton-navarrette",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "シェルトン、ニックス戦で女優ナヴァレットと談笑し話題に",
+      "date": "2026-11-25",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/general_sports/articles/ben_sheltons_nba_courtside_moment_with_inde_navarrette_sparks_rumours_after_trinity_rodman_split/s1_17664_44615395",
+      "top": false,
+      "genre": "キラキラ",
+      "headlineEn": "Ben Shelton chats with actress Madelyn Navarrette at Knicks game",
+      "summary": "テニスのシェルトンがニックス戦で女優ナヴァレットと談笑し、話題に。コートサイドの顔ぶれが注目を集めた。",
+      "summaryEn": "Tennis star Ben Shelton was spotted chatting with actress Navarrette at a Knicks game."
+    },
+    {
+      "category": "トレード",
+      "date": "2026-11-25",
+      "headline": "ジャズ、トレード補強へ市場を積極調査",
+      "id": "gh-20261125-jazz-trade-search-fischer",
+      "level": "rumor",
+      "reporter": "Jake Fischer",
+      "sourceName": "SLC Dunk",
+      "teams": [
+        "UTA"
+      ],
+      "top": false,
+      "url": "https://www.slcdunk.com/jazz-rumors/70904/nba-trade-rumors-trade-coming-for-the-jazz",
+      "headlineEn": "Jazz actively exploring the trade market",
+      "summary": "ジャズがトレードによる補強に向けて市場を積極的に調査していると、ジェイク・フィッシャーが報じた。具体的な合意や成立には至っていない。",
+      "summaryEn": "The Jazz are actively surveying the trade market for reinforcements, per Jake Fischer. No agreement or completed deal has been reached."
+    },
+    {
+      "id": "gh-20261125-nnaji-trade-fischer",
+      "level": "rumor",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ナゲッツ、ジーク・ナジのトレード先を模索　2031年1巡目は温存方針",
+      "date": "2026-11-25",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "top": false,
+      "headlineEn": "Nuggets exploring Zeke Nnaji trade, keeping 2031 first-rounder",
+      "summary": "ナゲッツがジーク・ナジのトレード先を模索しているとの報道。一方で2031年の1巡目指名権は温存する方針とされ、将来の資産は手放さない姿勢も見える。",
+      "summaryEn": "The Nuggets are exploring trade options for Zeke Nnaji, while reportedly planning to hold onto their 2031 first-round pick rather than deal away future assets."
+    },
+    {
+      "id": "gh-20261125-clippers-sellers-fischer",
+      "level": "rumor",
+      "teams": [
+        "LAC",
+        "TOR"
+      ],
+      "headline": "クリッパーズは売り手濃厚、ラプターズはセンター補強を模索",
+      "date": "2026-11-25",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/fischers-latest-clippers-raptors-davis-jazz.html",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "top": false,
+      "related": [
+        {
+          "label": "NY Post",
+          "url": "https://sports.yahoo.com/nba/articles/clippers-interim-gm-given-full-130000542.html"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288219/Clippers-Expecting-Trade-Interest-For-Veteran-Players"
+        }
+      ],
+      "headlineEn": "Clippers lean sellers; Raptors eyeing center help",
+      "summary": "クリッパーズはトレード市場で売り手に回る可能性が高く、ラプターズはセンターの補強を模索しているとジェイク・フィッシャーが報じた。いずれも交渉段階の話で、成立した取引はない。",
+      "summaryEn": "The Clippers are increasingly likely to be sellers on the trade market, while the Raptors are searching for a center, per Jake Fischer. Both items are at the discussion stage, with no deal completed."
     },
     {
       "id": "gh-20261124-mcconnell-recall-fix",
