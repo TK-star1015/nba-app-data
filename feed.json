@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261129-barlow-kcp-rockets-fix",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "バーロー、腰の管理で日曜ロケッツ戦を欠場　コールドウェル＝ポープは左手の捻挫も出場可能へ",
+   "headlineEn": "Dominick Barlow out vs. Rockets with low back injury management; Kentavious Caldwell-Pope available despite left hand sprain",
+   "date": "2026-11-29",
+   "time": "09:30",
+   "ts": "2026-11-29T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "シクサーズのドミニク・バーローが腰の故障管理のため、日曜のロケッツ戦を欠場する。金曜のペイサーズ戦では12得点・8リバウンドを記録していた。ケンタビアス・コールドウェル＝ポープは左手の捻挫で同戦はクエスチョナブルとされていたが、NBA公式インジャリーレポートの最新版（米東部時間11月28日午後7時30分版）で出場可能へ格上げされた。",
+   "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope, who had been questionable for the same game with a left hand sprain, has been upgraded to available, per the latest edition of the NBA's official injury report (7:30 p.m. ET, Nov. 28)."
+  },
+  {
    "id": "gh-20261129-gossip-raisman-celtics-courtside",
    "level": "gossip",
    "teams": [
@@ -2632,6 +2651,7 @@
   "gh-20261127-martin-questionable-nets",
   "gh-20261127-towns-questionable-heat",
   "gh-20261128-yang-hansen-questionable-warriors",
-  "gh-20261127-rss-nba-cup-bracket-watch"
+  "gh-20261127-rss-nba-cup-bracket-watch",
+  "gh-20261129-barlow-kcp-rockets"
  ]
 }
