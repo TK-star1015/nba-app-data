@@ -3431,7 +3431,17 @@ function teamLatestInfo(t){
   /* 見出しは HTML として差し込むため、ここでエスケープして返す。
      feed.json 由来（ghFeed）の見出しは取り込み時（ghConvertArticle）に
      escapeHtml 済みなので二重エスケープを避けてそのまま使う */
-  return {title:latest?(latest.ghFeed?String(latest.title||""):escapeHtml(latest.title)):"",time:timeLabel,key:key,frac:latest?(latest.ord-Math.floor(latest.ord)):0,mins:(latest&&artKey>=staticKey)?latestMin:-1};
+  /* プレビューの見出し：最新記事にこのチーム向けの部屋用見出し
+     （roomHeads）があればそちらを優先する（複数チームまとめ記事で
+     一覧に他チームの節まで出ないようにするため）。エスケープの扱いは
+     通常見出しと同じ規則（ghFeed は取り込み時に escapeHtml 済み） */
+  var prevTitle="";
+  if(latest){
+    var rhHead=(latest.roomHeads&&latest.roomHeads[t[0]])?String(latest.roomHeads[t[0]]):"";
+    if(rhHead)prevTitle=latest.ghFeed?rhHead:escapeHtml(rhHead);
+    else prevTitle=latest.ghFeed?String(latest.title||""):escapeHtml(latest.title);
+  }
+  return {title:prevTitle,time:timeLabel,key:key,frac:latest?(latest.ord-Math.floor(latest.ord)):0,mins:(latest&&artKey>=staticKey)?latestMin:-1};
 }
 /* LINEトーク一覧の1行：左＝丸アイコン、中央＝2行（1行目＝チーム名＋
    右端に時刻、2行目＝最新記事の見出しプレビュー＋右端に未読バッジ）。
@@ -4803,7 +4813,11 @@ function roomFlowItems(abbr){
        ゴシップ（ジャンルチップ表示）とチーム情報は分類が噂ではないため対象外 */
     var rumor=n.cat!=="gossip"&&n.cat!=="teaminfo"&&n.s==="rumor";
     items.push({id:String(n.id||""),day:p.y*10000+p.mo*100+p.d,y:p.y,mo:p.mo,d:p.d,mins:mins,ord:n.ord,
-      chip:cardChipHTML(n),title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
+      chip:cardChipHTML(n),title:phraseHTML(n.title),
+      /* 部屋用見出し：この部屋のチーム向けの節があれば吹き出しだけ
+         それに差し替える。シート（it.title を読む）は全文のまま */
+      roomTitle:(n.roomHeads&&n.roomHeads[abbr])?phraseHTML(n.roomHeads[abbr]):null,
+      url:articlePrimaryUrl(n),time:timeStr,
       summary:roomSummary(n.body,n.title),official:official,rumor:rumor,minor:!!n.minor,
       sender:String(n.src||n.media||""),
       /* 詳細シート用（試作 2026-11-28）：要約はシート向けに長めに取り、
@@ -4904,7 +4918,7 @@ function renderRoom(){
     var sender='<div class="room-sender">'+escapeHtml(senderName)+'</div>';
     /* 吹き出しは見出しだけにする（TK承認 2026-11-27）：グレーの要約文は
        出さない。ジャンル別ニュースのカード側の要約表示は対象外 */
-    var inner=(it.chip?'<span class="room-chip">'+it.chip+'</span>':'')+'<span class="room-text">'+it.title+'</span>';
+    var inner=(it.chip?'<span class="room-chip">'+it.chip+'</span>':'')+'<span class="room-text">'+(it.roomTitle||it.title)+'</span>';
     /* 吹き出しはリンクではなくボタンにする（試作 2026-11-28）：タップで
        詳細シートを開き、外部サイトへの遷移はシート最下部の「記事を読む」
        からだけにする。URL が無い記事もシートは開ける（その場合はシート側で
@@ -7224,6 +7238,22 @@ function fetchGithubFeedJSON(){
 }
 /* feed.json の1件を、既存の記事オブジェクト形式（日英2言語分）に変換する。
    見出し・リンク先名は外部データなので escapeHtml してから保持する。不正な件は null を返す */
+/* 部屋用見出し（roomHeads／roomHeadsEn）の検証：複数チームにまたがる
+   まとめ記事で、トークルームの吹き出しとチーム一覧のプレビューだけを
+   そのチームの節に絞るためのチーム別見出し。{チーム略称: 見出し} の
+   オブジェクトで、その記事の teams に含まれる略称のうち、空でない
+   文字列の値だけを escapeHtml して保持する（見出しと同じ扱い）。
+   対象が無い・不正な場合は null を返し、表示側は従来どおり見出し
+   全文にフォールバックする */
+function ghRoomHeadsMap(m,teams){
+  if(!m||typeof m!=="object"||Array.isArray(m))return null;
+  var out=null;
+  (teams||[]).forEach(function(t){
+    var v=m[t];
+    if(typeof v==="string"&&v.trim()){if(!out)out={};out[t]=escapeHtml(v.trim());}
+  });
+  return out;
+}
 function ghConvertArticle(a,idx){
   if(!a||typeof a!=="object")return null;
   var lv=GH_LEVELS[a.level]; if(!lv)return null;
@@ -7308,8 +7338,13 @@ function ghConvertArticle(a,idx){
     ghFeed:true,
     ghGossip:a.level==="gossip"
   };
-  var ja=Object.assign({},base,{date:mo+"/"+d+"（"+GH_WD_JA[wd]+"）"});
-  var en=Object.assign({},base,{date:GH_MO_EN[mo-1]+" "+d+" ("+GH_WD_EN[wd]+")",title:escapeHtml(headlineEn),body:summaryEn});
+  /* 部屋用見出し：日英それぞれの map を、その言語のコピーの roomHeads
+     として保持する（title／body と同じ「同名プロパティ・言語別の中身」
+     の流儀）。表示側（ルーム吹き出し・一覧プレビュー）は roomHeads が
+     あるチームだけ節に絞り、シート・アーカイブ・検索・TOP NEWS は
+     従来どおり title（全文）を使う */
+  var ja=Object.assign({},base,{date:mo+"/"+d+"（"+GH_WD_JA[wd]+"）",roomHeads:ghRoomHeadsMap(a.roomHeads,teams)});
+  var en=Object.assign({},base,{date:GH_MO_EN[mo-1]+" "+d+" ("+GH_WD_EN[wd]+")",title:escapeHtml(headlineEn),body:summaryEn,roomHeads:ghRoomHeadsMap(a.roomHeadsEn,teams)});
   return {ja:ja,en:en,rawId:base.id,rawUrl:url,rawTitle:headline,color:lv.color,
           dateKey:y*10000+mo*100+d,mapLabel:mo+"月"+d+"日"};
 }
@@ -7423,9 +7458,15 @@ function ghSupplementExisting(c){
      minor:true を持ち既存記事が持たない場合にだけ伝播させる（言語共通の
      値なので両言語へ渡す。v46） */
   var cMinor=c.ja.minor===true;
-  if(!bodyJa&&!bodyEn&&!related&&!cTs&&!cMinor)return false;
+  /* 部屋用見出し（roomHeads）も言語別に補完する：日本語コピーには
+     roomHeads、英語コピーには roomHeadsEn 由来の map だけを渡す
+     （各コピーの roomHeads プロパティには自言語の map が入っている）。
+     既存コピーが既に持っている場合はそちらを残す */
+  var rhJa=(c.ja.roomHeads&&Object.keys(c.ja.roomHeads).length)?c.ja.roomHeads:null;
+  var rhEn=(c.en.roomHeads&&Object.keys(c.en.roomHeads).length)?c.en.roomHeads:null;
+  if(!bodyJa&&!bodyEn&&!related&&!cTs&&!cMinor&&!rhJa&&!rhEn)return false;
   var changed=false;
-  function scan(list,body){
+  function scan(list,body,rh){
     list.forEach(function(n){
       if(!n)return;
       var hit=(String(n.id||"")===c.rawId)
@@ -7436,10 +7477,11 @@ function ghSupplementExisting(c){
       if(related&&!(Array.isArray(n.related)&&n.related.length)){n.related=related;changed=true;}
       if(cTs&&!n.ts){n.ts=cTs;changed=true;}
       if(cMinor&&!n.minor){n.minor=true;changed=true;}
+      if(rh&&!n.roomHeads){n.roomHeads=rh;changed=true;}
     });
   }
-  scan(ARTICLES_JA,bodyJa); scan(GH_GOSSIP_JA,bodyJa);
-  scan(ARTICLES_EN,bodyEn); scan(GH_GOSSIP_EN,bodyEn);
+  scan(ARTICLES_JA,bodyJa,rhJa); scan(GH_GOSSIP_JA,bodyJa,rhJa);
+  scan(ARTICLES_EN,bodyEn,rhEn); scan(GH_GOSSIP_EN,bodyEn,rhEn);
   return changed;
 }
 /* feed.json の記事を組み込み記事へ取り込む。実際に新規追加があった時だけ true を返す
