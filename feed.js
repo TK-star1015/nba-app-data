@@ -115,8 +115,8 @@ window.NBA_FEED = {
     "DET",
     "ORL"
    ],
-   "headline": "ダンカン・ロビンソン、左太ももの負傷で月曜マジック戦は欠場　アンソニー・ブラックは出場微妙　カニングハム、デューレン、バンケロも欠場",
-   "headlineEn": "Duncan Robinson out Sunday vs. Magic with left quadriceps strain; Anthony Black questionable; Cunningham, Duren, Banchero also out",
+   "headline": "ダンカン・ロビンソン、左太ももの負傷で月曜マジック戦は欠場　アンソニー・ブラックは出場可能　カニングハム、デューレン、バンケロも欠場",
+   "headlineEn": "Duncan Robinson out Sunday vs. Magic with left quadriceps strain; Anthony Black available; Cunningham, Duren, Banchero also out",
    "date": "2026-11-30",
    "time": "02:58",
    "ts": "2026-11-30T02:58:22+09:00",
@@ -125,20 +125,28 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ピストンズのダンカン・ロビンソンが左太ももの負傷で、日本時間30日午前8時開始のマジック戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月29日午後0時45分版）で出場困難から欠場へ格下げされ、ケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）も同戦を欠場する。マジックはアンソニー・ブラック（背部の痛み）が出場微妙とされ、ウィザーズ戦の欠場から復帰の可能性が出てきた一方、パオロ・バンケロ（右足首の高位捻挫）、ジョナサン・アイザック（左膝の故障管理）、ケビン・ポーターJr.（復帰に向けた再調整）は引き続き欠場する。",
-   "summaryEn": "Pistons guard Duncan Robinson has been downgraded from doubtful to out for Sunday's game against the Magic (8 a.m. JST Monday) with a left quadriceps strain, per the latest edition of the NBA's official injury report (12:45 p.m. ET, Nov. 29), and Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) are also out for the same game. The Magic list Anthony Black (back soreness) as questionable, giving him a chance to return after missing the Wizards game. Paolo Banchero (right high ankle sprain), Jonathan Isaac (left knee injury management) and Kevin Porter Jr. (return to competition reconditioning) remain out.",
+   "summary": "ピストンズのダンカン・ロビンソンが左太ももの負傷で、日本時間30日午前8時開始のマジック戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月29日午後0時45分版）で出場困難から欠場へ格下げされ、ケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）も同戦を欠場する。マジックのアンソニー・ブラック（背部の痛み）は出場可能となった。ショーン・スウィーニーHCが明かしたもので（オーランド・センティネルのジェイソン・ビード記者）、ウィザーズ戦の欠場から復帰する。一方、パオロ・バンケロ（右足首の高位捻挫）、ジョナサン・アイザック（左膝の故障管理）、ケビン・ポーターJr.（復帰に向けた再調整）は引き続き欠場する。",
+   "summaryEn": "Pistons guard Duncan Robinson has been downgraded from doubtful to out for Sunday's game against the Magic (8 a.m. JST Monday) with a left quadriceps strain, per the latest edition of the NBA's official injury report (12:45 p.m. ET, Nov. 29), and Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) are also out for the same game. Magic guard Anthony Black (back soreness) is available, head coach Sean Sweeney said (via Jason Beede of the Orlando Sentinel), returning after missing the Wizards game. Paolo Banchero (right high ankle sprain), Jonathan Isaac (left knee injury management) and Kevin Porter Jr. (return to competition reconditioning) remain out.",
    "roomHeads": {
     "DET": "ダンカン・ロビンソン、左太ももの負傷で月曜マジック戦は欠場　カニングハム、デューレンも欠場",
-    "ORL": "アンソニー・ブラックは出場微妙　バンケロ、アイザック、ポーターJr.は欠場"
+    "ORL": "アンソニー・ブラックは出場可能　バンケロ、アイザック、ポーターJr.は欠場"
    },
    "roomHeadsEn": {
     "DET": "Duncan Robinson out vs. Magic with left quadriceps strain; Cunningham, Duren also out",
-    "ORL": "Anthony Black questionable; Banchero, Isaac, Porter Jr. out"
+    "ORL": "Anthony Black available; Banchero, Isaac, Porter Jr. out"
    },
    "related": [
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/player/duncan-robinson-4470"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/player/anthony-black-5910"
+    },
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/rumors/"
     }
    ]
   },
@@ -497,8 +505,8 @@ window.NBA_FEED = {
    "teams": [
     "POR"
    ],
-   "headline": "ジャ・モラント、約1か月ぶりの復帰へ　月曜ペリカンズ戦に出場可能",
-   "headlineEn": "Ja Morant available vs. Pelicans for first game in about a month",
+   "headline": "ジャ・モラント、約1か月ぶりの復帰へ　月曜ペリカンズ戦に先発予定",
+   "headlineEn": "Ja Morant to start vs. Pelicans in first game in about a month",
    "date": "2026-11-29",
    "time": "10:05",
    "ts": "2026-11-29T10:05:26+09:00",
@@ -506,8 +514,8 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/ja-morant-cleared-to-play-for-the-first-time-since-october/93009803007/",
    "category": "怪我",
    "top": true,
-   "summary": "ジャ・モラントが左ハムストリングの負傷から、月曜のペリカンズ戦に出場可能となった。ブレイザーズの発表をHoopsHypeが伝えた。10月29日のグリズリーズ戦で左ハムストリングを痛めてから欠場が続いており、出場すれば約1か月ぶりの復帰となる。出場時間に制限がかかる可能性がある。ロバート・ウィリアムズ3世は体調不良で出場微妙となっている。",
-   "summaryEn": "Ja Morant is available for Sunday's game against the Pelicans, the Trail Blazers announced. He has been out since straining his left hamstring in an October 29 loss to the Grizzlies, so playing would be his first game in about a month. His minutes could be restricted if he returns. Robert Williams III is questionable with an illness.",
+   "summary": "ジャ・モラントが左ハムストリングの負傷から、月曜のペリカンズ戦に出場可能となった。ブレイザーズの発表をHoopsHypeが伝えた。10月29日のグリズリーズ戦で左ハムストリングを痛めてから欠場が続いており、出場すれば約1か月ぶりの復帰となる。ミカ・ノリHCによると先発予定で、厳格な出場時間制限は設けないが、無理はさせない方針だという。ロバート・ウィリアムズ3世は体調不良で出場微妙となっている。",
+   "summaryEn": "Ja Morant is available for Sunday's game against the Pelicans, the Trail Blazers announced. He has been out since straining his left hamstring in an October 29 loss to the Grizzlies, so playing would be his first game in about a month. Interim coach Micah Nori said Morant is expected to start, with no hard minutes limit, though the team will be careful not to overextend him. Robert Williams III is questionable with an illness.",
    "related": [
     {
      "label": "Bluesky",
@@ -2396,9 +2404,29 @@ window.NBA_FEED = {
    "url": "https://www.talkbasket.net/230810-trae-young-i-feel-bad-for-fans-who-think-were-the-same-old-wizards",
    "genre": "ドロドロ",
    "top": false
+  },
+  {
+   "id": "gh-20261130-mobley-on-court-work",
+   "level": "reported",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モブリー、回復は「急速」　コンタクト練習はまだ実施せず",
+   "headlineEn": "Evan Mobley recovering 'rapidly'; still no contact work",
+   "date": "2026-11-30",
+   "time": "06:00",
+   "ts": "2026-11-30T06:00:49+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-210049149.html",
+   "reporter": "Tony Pesta",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "キャブスのエバン・モブリー（左足親指の捻挫）がコートでのワークアウトを順調にこなしていると、ケニー・アトキンソンHCが明かした。11月11日のニックス戦で負傷して以来欠場が続いているが、回復は「急速」だという。ただコンタクト練習はまだ行っておらず、具体的な復帰日は示されていない。11月16日の発表では7〜10日での再評価とされていた。",
+   "summaryEn": "Cavaliers forward Evan Mobley (left great toe sprain) is progressing well in on-court work, head coach Kenny Atkinson said. Mobley has been out since injuring his toe on November 11 against the Knicks, but Atkinson called his recovery \"rapid.\" He has not yet done contact work, and no return date was given. The team said on November 16 that he would be re-evaluated in 7 to 10 days."
   }
  ],
- "updatedAt": "2026-11-30T06:33:02+09:00",
+ "updatedAt": "2026-11-30T06:57:27+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
