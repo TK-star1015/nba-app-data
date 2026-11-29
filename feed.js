@@ -32,8 +32,8 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "話題",
    "top": true,
-   "summary": "ウィザーズがブライアン・キーフHCを解任し、アシスタントコーチのアダム・キャポーンを暫定HCに指名すると、ESPNのシャムズ・シャラニアが報じた。キーフの在任中の戦績は50勝173敗だった。火曜のセルティックス戦で第2クォーター終盤に最大34点差をつけられた大敗が解任の決め手になったと、ニューヨーク・タイムズが伝えている。",
-   "summaryEn": "The Wizards have fired head coach Brian Keefe and will name assistant Adam Caporn interim head coach, ESPN's Shams Charania reports. Keefe went 50-173 during his tenure as Washington's head coach. Tuesday's blowout loss to the Celtics, in which the Wizards trailed by as many as 34 points late in the second quarter, cemented the decision to make a change, according to the New York Times.",
+   "summary": "ウィザーズがブライアン・キーフHCを解任し、アシスタントコーチのアダム・キャポーンを暫定HCに指名すると、ESPNのシャムズ・シャラニアが報じた。キーフの在任中の戦績は50勝173敗だった。火曜のセルティックス戦で第2クォーター終盤に最大34点差をつけられた大敗が解任の決め手になったと、ニューヨーク・タイムズが伝えている。またウィザーズは、セルティックス戦とマジック戦でハーフタイムに30点以上の差をつけられ、NBA史上初めて2試合連続でハーフタイム30点差以上を喫したチームになった（ESPNリサーチ）。",
+   "summaryEn": "The Wizards have fired head coach Brian Keefe and will name assistant Adam Caporn interim head coach, ESPN's Shams Charania reports. Keefe went 50-173 during his tenure as Washington's head coach. Tuesday's blowout loss to the Celtics, in which the Wizards trailed by as many as 34 points late in the second quarter, cemented the decision to make a change, according to the New York Times. Washington also became the first team in NBA history to trail by 30-plus points at halftime in consecutive games (ESPN Research).",
    "related": [
     {
      "label": "NBC Sports",
@@ -50,6 +50,10 @@ window.NBA_FEED = {
     {
      "label": "Bluesky",
      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3gcjjj35s2d"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50629103/wizards-fire-head-coach-brian-keefe-sources-say"
     }
    ]
   },
@@ -2302,7 +2306,7 @@ window.NBA_FEED = {
    "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
   }
  ],
- "updatedAt": "2026-11-29T17:58:33+09:00",
+ "updatedAt": "2026-11-29T19:12:51+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
