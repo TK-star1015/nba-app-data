@@ -2,6 +2,174 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261127-rss-nba-cup-bracket-watch",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBAカップ、進出・敗退の行方：土曜全試合の意味",
+      "headlineEn": "NBA Cup bracket watch: Friday's games decide who's in and out",
+      "date": "2026-11-27",
+      "time": "20:08",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-cup-bracket-watch-whos-110816968.html",
+      "category": "分析",
+      "top": false,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/nba-cup-clinching-scenarios-for-fridays-games.html"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-cup-2026-knockout-round-bracket-officially-set-after-final-night-of-group-play-action-052840672.html"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/pistons-sixers-hawks-celtics-advance-to-nba-cup-quarterfinals.html"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/nba-cup-quaterfinals-set-as-grizzlies-blazers-spurs-advance.html"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/nba-cup-bracket-watch-whos-073913609.html"
+        }
+      ],
+      "summary": "NBAカップのグループ突破と敗退の条件を整理した展望記事。土曜の全試合の結果が、各チームの行方を左右する。",
+      "summaryEn": "A breakdown of the NBA Cup group advancement and elimination scenarios, with Friday's full slate of results set to decide each team's fate."
+    },
+    {
+      "id": "gh-20261127-rss-lakers-luka-analysis",
+      "level": "rumor",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ドンチッチ中心に好調のレイカーズは本物か",
+      "headlineEn": "Are the Luka-led Lakers for real?",
+      "date": "2026-11-27",
+      "time": "20:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lights-luka-contagious-chemistry-lakers-110022468.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ドンチッチを中心に好調を維持するレイカーズの強さが本物かどうかを検証する分析記事。序盤戦の手応えと残る課題を整理し、今後の戦いぶりを展望している。",
+      "summaryEn": "An analysis piece examining whether the Lakers' strong start built around Doncic is for real, reviewing the early returns, the remaining questions, and what lies ahead."
+    },
+    {
+      "id": "gh-20261127-edey-ankle-soreness",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "ザック・イーディー、左足首の痛みで前半のみ出場　土曜は出場未定",
+      "headlineEn": "Zach Edey exits with left ankle soreness, questionable for Friday",
+      "date": "2026-11-27",
+      "time": "08:31",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/injury-notes-pacers-sixers-knicks-ball-edey.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
+      "top": false,
+      "summary": "グリズリーズのザック・イーディーが左足首の痛みのため前半のみの出場にとどまった。土曜の試合に出場できるかは未定で、状態を見ながらの判断になる。",
+      "summaryEn": "Grizzlies center Zach Edey played only the first half due to left ankle soreness. His availability for Friday's game is undecided and will depend on how the ankle responds."
+    },
+    {
+      "id": "gh-20261127-wagner-out-raptors",
+      "level": "reported",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "モリッツ・ワグナー、左膝の故障でラプターズ戦欠場",
+      "headlineEn": "Moritz Wagner out vs. Raptors with left knee injury",
+      "date": "2026-11-27",
+      "time": "06:34",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-26/moritz-wagner-knee-ruled-out-friday-vs-toronto",
+      "category": "怪我",
+      "top": false,
+      "related": [
+        {
+          "label": "USA Today",
+          "url": "https://netswire.usatoday.com/story/sports/nba/nets/2026/11/26/nets-mo-wagner-left-knee-out-for-fridays-nba-cup-game-at-raptors/92975563007/"
+        }
+      ],
+      "summary": "モリッツ・ワグナーが左膝の故障でラプターズ戦を欠場する。",
+      "summaryEn": "Moritz Wagner will miss the Raptors game with a left knee injury."
+    },
+    {
+      "id": "gh-20261127-wiggins-probable-knicks",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "アンドリュー・ウィギンズ、右足首捻挫もニックス戦に出場可能へ格上げ",
+      "headlineEn": "Andrew Wiggins upgraded to available vs. Knicks despite sprained right ankle",
+      "date": "2026-11-27",
+      "sourceName": "theScore",
+      "url": "https://www.thescore.com/news/3667383/heats-andrew-wiggins-probable-to-play-friday",
+      "reporter": "Ira Winderman",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのアンドリュー・ウィギンズが右足首の捻挫で土曜のニックス戦はプロバブルとされたが、その後チームの負傷者リストで出場可能へ格上げされた。今季初めて負傷者リストに載ったが、シクサーズ戦では24分プレーしており、まだ今季の欠場はない。",
+      "summaryEn": "Heat forward Andrew Wiggins was initially listed as probable for Friday's game against the Knicks with a sprained right ankle, then upgraded to available on the team's injury report. It is his first appearance on the injury report this season; he played 24 minutes off the bench against the 76ers and has yet to miss a game.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ],
+      "time": "06:10",
+      "ts": "2026-11-27T06:10:03+09:00"
+    },
+    {
+      "id": "gh-20261127-robinson-questionable-hawks",
+      "level": "reported",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ミッチェル・ロビンソン、体調不良でホークス戦欠場　4戦連続",
+      "headlineEn": "Mitchell Robinson out vs. Hawks with illness, fourth straight absence",
+      "date": "2026-11-27",
+      "time": "03:57",
+      "sourceName": "CelticsBlog",
+      "url": "https://www.celticsblog.com/boston-celtics-news/151088/celtics-injury-report-atlanta-hawks-nba-cup",
+      "category": "怪我",
+      "top": false,
+      "summary": "ミッチェル・ロビンソンが体調不良のためホークス戦を欠場することになった。クエスチョナブルから格下げされ、4試合連続の欠場となる。ジョー・マズーラHCによれば、欠場の理由は新型コロナウイルスへの感染だという。代役は引き続きニーミアス・ケタが務める。マズーラHCは金曜、ロビンソンが新型コロナからの回復過程にあり、復帰に向かっていると明かした。",
+      "summaryEn": "Mitchell Robinson was downgraded from questionable to out against the Hawks due to illness. He will miss a fourth straight game, with Neemias Queta continuing to start in his place. Head coach Joe Mazzulla said Robinson caught COVID, which is what has kept him out. Mazzulla said on Friday that Robinson is in the process of coming back from COVID.",
+      "related": [
+        {
+          "label": "Sports Illustrated",
+          "url": "https://www.si.com/nba/celtics/onsi/tatum-celtics-can-clinch-nba-cup-group-vs-rested-hawks-3-keys-injury-report-prediction-01m8eyxzq74b"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/johnkaralis.com/post/3n3ddpxq4es2q"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/atlantic-notes-sixers-injuries-lebron-robinson-walter-nets.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261127-morant-return",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジャ・モラント、来週にも復帰の見通し",
+      "headlineEn": "Ja Morant could return within the next week",
+      "date": "2026-11-27",
+      "time": "03:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/northwest-notes-morant-holiday-filipowski-mitchell.html",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジャ・モラントが来週にも復帰できる見通しとなった。離脱が続いていた主砲の復帰が近づいている。",
+      "summaryEn": "Ja Morant is on track to return as early as next week, with the star guard's comeback from his absence drawing closer."
+    },
+    {
       "id": "gh-20261127-hayes-questionable-nuggets",
       "level": "official",
       "teams": [
@@ -158,6 +326,73 @@
       "top": false,
       "summary": "スパーズのディラン・ハーパーが左股関節の負傷からわずか10日でレイカーズ戦への復帰の可能性が浮上し、レイカーズファンの間でおなじみの冗談が再燃した。「相手はいつもレイカーズ戦で復帰する」「レイカーズの日程には神の治癒力がある」とファンが次々に投稿。ルカ・ドンチッチも昨年3月に同じ都市伝説に言及していた。",
       "summaryEn": "With Spurs guard Dylan Harper possibly returning just 10 days after a hip injury — in time for Friday's game against the Lakers — LA fans revived a long-running joke that injured opponents always get healthy just in time to face their team. 'They always come back for the Lakers,' fans posted, a theory Luka Doncic himself acknowledged last March."
+    },
+    {
+      "id": "gh-20261127-gossip-westbrook-thanksgiving",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ラッセル・ウェストブルック、感謝祭に1,300食超を配布　雨の中14年目の慈善活動",
+      "headlineEn": "Russell Westbrook hands out 1,300+ Thanksgiving meals in the rain in 14th annual giveaway",
+      "summary": "ラッセル・ウェストブルックのWhy Not?財団が、育った南ロサンゼルスのジェシー・オーエンス公園で14年目となる感謝祭の食事配布を実施した。雨の中、1,300食以上の食事や冬物衣料などを困窮する家庭に届けた。9月のチャリティポーカー大会で集めた約91万ドルが活動資金の一部となっている。",
+      "summaryEn": "Russell Westbrook's Why Not? Foundation held its 14th annual Thanksgiving meal distribution at Jesse Owens Park in South LA, where he grew up. In the rain, volunteers handed out more than 1,300 meals plus winter clothing and supplies to families in need. Part of the funding came from the $912,500 raised at September's charity poker night.",
+      "date": "2026-11-27",
+      "ts": "2026-11-27T01:00:00+09:00",
+      "sourceName": "PokerNews",
+      "url": "https://www.pokernews.com/news/2026/11/russell-westbrook-poker-thanksgiving-giveaway-52904.htm",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261127-towns-questionable-heat",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カール＝アンソニー・タウンズ、右腹部打撲でヒート戦はクエスチョナブル",
+      "headlineEn": "Karl-Anthony Towns questionable vs. Heat with right abdominal contusion",
+      "date": "2026-11-27",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-karl-anthony-towns-injury-heat/",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのカール＝アンソニー・タウンズが右腹部の打撲で土曜のヒート戦はクエスチョナブルとされた。午前7時半時点の負傷者リストには載っておらず、午前11時半の更新で追加された。NBAカップの大事な一戦を前に、主力の出場可否は直前の判断になる。",
+      "summaryEn": "Knicks center Karl-Anthony Towns was listed as questionable for Friday's game against the Heat with a right abdominal contusion. He was not on the injury report in the morning update and was added in the 11:30 a.m. ET update. His availability for the key NBA Cup matchup will be a game-time decision."
+    },
+    {
+      "id": "gh-20261127-gossip-teague-sneakers-debate",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ジェフ・ティーグ「最高のシューズはレブロンとMJ」　ファン「コービーこそ」と反論",
+      "headlineEn": "Jeff Teague calls LeBron and MJ shoes the best, fans say Kobe's are better",
+      "date": "2026-11-27",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-nobody-likes-lebron-s-shoe-lol-nba-world-disagrees-with-jeff-teague-his-podcast-crew-for-claiming-lebron-mj-shoes-are-best",
+      "genre": "キラキラ",
+      "top": false,
+      "summary": "ジェフ・ティーグが「最高のバッシュはレブロンとMJのモデル」と語り、ファンからは「コービーこそ」と反論が相次いだ。歴代シューズ談義が盛り上がっている。",
+      "summaryEn": "Jeff Teague named LeBron's and MJ's shoes as the best ever, prompting fans to argue Kobe's line deserves the crown."
+    },
+    {
+      "id": "gh-20261127-martin-questionable-nets",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "アリジャ・マーティン、左膝の痛みでネッツ戦はクエスチョナブル",
+      "headlineEn": "Alijah Martin questionable vs. Nets with left knee soreness",
+      "date": "2026-11-27",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-26/alijah-martin-knee-questionable-friday-vs-nets",
+      "category": "怪我",
+      "top": false,
+      "related": [
+        {
+          "label": "theScore",
+          "url": "https://www.thescore.com/news/3667386/raptors-alijah-martin-listed-as-questionable"
+        }
+      ],
+      "summary": "ラプターズのアリジャ・マーティンが左膝の痛みのため、ネッツ戦の出場がクエスチョナブル（直前まで未定）となった。最終判断は試合直前の状態を見て下される。",
+      "summaryEn": "Raptors guard Alijah Martin is questionable for the Nets game with left knee soreness. A final decision will be made based on how he feels right before tip-off."
     },
     {
       "id": "gh-20261126-kpj-magic-agreement-official",
