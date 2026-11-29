@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-wizards-thibodeau-no-pursuit",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、今季のティボドー招聘は見込みなし",
+      "headlineEn": "Wizards not expected to pursue Tom Thibodeau this season",
+      "date": "2026-11-30",
+      "time": "00:34",
+      "ts": "2026-11-30T00:34:01+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/wizards-not-expected-to-pursue-tom-thibodeau-this-season.html",
+      "reporter": "Josh Robbins",
+      "category": "話題",
+      "top": false,
+      "summary": "キーフHCの解任を受け、ティボドー招聘の可能性が取り沙汰されたが、今季の招聘は見込みなしとジ・アスレチックのジョシュ・ロビンス記者が伝えた。ウィザーズは既にアダム・キャポーンを今季の暫定HCに指名している。ロビンス記者は来季の候補になる可能性についても、残り62試合が「悲惨」な結果にならない限り低いとの見方を示しているが、それは本人の見解であり報道ではないと明記している。",
+      "summaryEn": "The Wizards are not expected to pursue Tom Thibodeau this season, The Athletic's Josh Robbins reports, after Brian Keefe was fired on Saturday. Washington has already named Adam Caporn interim head coach for the rest of 2026/27. Robbins also doubts Thibodeau will emerge as a candidate next offseason unless the final 62 games go \"horrendously\" — a view he stresses is his own opinion, not reporting."
+    },
+    {
       "id": "gh-20261130-duren-gleague-recall",
       "level": "reported",
       "teams": [
@@ -2295,7 +2314,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T00:41:00+09:00",
+  "updatedAt": "2026-11-30T00:53:31+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
