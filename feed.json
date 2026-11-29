@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261130-gafford-questionable-celtics",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ダニエル・ガフォード、右肩のスティンガーで火曜セルティックス戦は出場微妙",
+      "headlineEn": "Daniel Gafford questionable for Monday vs. Celtics with right shoulder stinger",
+      "date": "2026-11-30",
+      "time": "07:52",
+      "ts": "2026-11-30T07:52:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/daniel-gafford-shoulder-questionable-monday",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスのダニエル・ガフォードが右肩のスティンガーのため、月曜（日本時間火曜）のセルティックス戦は出場微妙（クエスチョナブル）となった。土曜のキャバリアーズ戦で肩を痛めて途中退場していた。",
+      "summaryEn": "Mavericks center Daniel Gafford is questionable for Monday's game against the Celtics with a right shoulder stinger. He hurt the shoulder in Saturday's loss to the Cavaliers and left the game early.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261130-herro-available-turner-out-spurs",
       "level": "reported",
       "teams": [
@@ -16,8 +41,8 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "バックスのタイラー・ヒーローが右足の痛みから回復し、火曜のスパーズ戦の負傷者リストから外れた。ヒーローは土曜のサンダー戦を欠場していたが、直近5試合は平均29.8得点を挙げている。マイルズ・ターナーは土曜のサンダー戦で右膝を捻挫し、火曜のスパーズ戦は欠場する。",
-      "summaryEn": "Bucks guard Tyler Herro has recovered from right foot soreness and is off the injury report for Monday's game against the Spurs. Herro missed Saturday's game against the Thunder but has averaged 29.8 points over his last five appearances. Myles Turner, who sprained his right knee in Saturday's game against the Thunder, will miss Monday's game against the Spurs.",
+      "summary": "バックスのタイラー・ヒーローが右足の痛みから回復し、火曜のスパーズ戦の負傷者リストから外れた。ヒーローは土曜のサンダー戦を欠場していたが、直近5試合は平均29.8得点を挙げている。マイルズ・ターナーは土曜のサンダー戦で右膝を捻挫し、火曜のスパーズ戦は欠場する。同じく土曜のサンダー戦を欠場していたハイメ・ハケスJr.（右足首）とカイル・クーズマ（右足）も負傷者リストから外れ、火曜のスパーズ戦に出場可能となった（NBC Sports）。",
+      "summaryEn": "Bucks guard Tyler Herro has recovered from right foot soreness and is off the injury report for Monday's game against the Spurs. Herro missed Saturday's game against the Thunder but has averaged 29.8 points over his last five appearances. Myles Turner, who sprained his right knee in Saturday's game against the Thunder, will miss Monday's game against the Spurs. Jaime Jaquez Jr. (ankle) and Kyle Kuzma (foot), who also missed Saturday's game against the Thunder, are also off the injury report for Monday's game against the Spurs (NBC Sports).",
       "related": [
         {
           "label": "RotoWire",
@@ -26,6 +51,10 @@
         {
           "label": "X",
           "url": "https://twitter.com/Bucks/status/2127170356603429021"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/herro-jaquez-kuzma-removed-from-injury-report"
         }
       ]
     },
@@ -1357,8 +1386,8 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_08_00PM.pdf",
       "category": "怪我",
       "top": false,
-      "summary": "マーベリックスのカイリー・アービングが左膝の故障管理のため、土曜のサンズ戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）でクエスチョナブルから欠場へ変更された。離脱期間についての言及はレポートにない。 左足首の痛みで前半のみの出場にとどまっていたグリズリーズのザック・イーディーが、土曜のウルブズ戦に出場可能へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）で、クエスチョナブルからアベイラブルに変更された。 その後、ダスティ・メイHCはアービングについて、月曜（日本時間火曜）のセルティックス戦での出場を見込んでいると述べた（NBC Sports）。金曜のサンズ戦を休んだことで、試合間はほぼ1週間の休養となる。",
-      "summaryEn": "Mavericks guard Kyrie Irving will miss Friday's game against the Suns for left knee injury management. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) downgraded him from questionable to out. No timeline was given in the report. Grizzlies center Zach Edey, who played only the first half of the previous game due to left ankle soreness, has been upgraded to available for Friday's game against the Timberwolves. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) moved him from questionable to available. Mavericks head coach Dusty May later said he expects Irving to play in Monday's game against the Celtics (NBC Sports). Having sat out Friday's game against the Suns, Irving will have had nearly a week off between games.",
+      "summary": "マーベリックスのカイリー・アービングが左膝の故障管理のため、土曜のサンズ戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）でクエスチョナブルから欠場へ変更された。離脱期間についての言及はレポートにない。 左足首の痛みで前半のみの出場にとどまっていたグリズリーズのザック・イーディーが、土曜のウルブズ戦に出場可能へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間11月27日午後8時版）で、クエスチョナブルからアベイラブルに変更された。 その後、ダスティ・メイHCはアービングについて、月曜（日本時間火曜）のセルティックス戦での出場を見込んでいると述べた（NBC Sports）。金曜のサンズ戦を休んだことで、試合間はほぼ1週間の休養となる。その後、月曜（日本時間火曜）のセルティックス戦の負傷者リストから外れ、出場可能となったことが確認された（RotoWire、NBC Sports。ダラス・モーニングニュースのブラッド・タウンゼンド記者も出場見込みと伝えている）。",
+      "summaryEn": "Mavericks guard Kyrie Irving will miss Friday's game against the Suns for left knee injury management. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) downgraded him from questionable to out. No timeline was given in the report. Grizzlies center Zach Edey, who played only the first half of the previous game due to left ankle soreness, has been upgraded to available for Friday's game against the Timberwolves. The latest edition of the NBA's official injury report (8:00 p.m. ET, Nov. 27) moved him from questionable to available. Mavericks head coach Dusty May later said he expects Irving to play in Monday's game against the Celtics (NBC Sports). Having sat out Friday's game against the Suns, Irving will have had nearly a week off between games. He has since been confirmed available for Monday's game against the Celtics, coming off the injury report (RotoWire, NBC Sports; Brad Townsend of The Dallas Morning News also reports he is expected to play).",
       "roomHeads": {
         "DAL": "カイリー・アービング、火曜セルティックス戦での復帰を見込むとHCが明言　土曜サンズ戦は左膝の故障管理で欠場",
         "MEM": "ザック・イーディー、左足首の痛みから回復し土曜ウルブズ戦に出場可能へ"
@@ -1371,6 +1400,10 @@
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/hc-dusty-may-expects-irving-to-play-vs-boston"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/kyrie-irving-3186"
         }
       ]
     },
@@ -1951,12 +1984,16 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "マーベリックスのケイレブ・マーティンが、土曜のサンズ戦で左足首を捻挫し、後半は出場しなかった。第2クォーターにコート外に着地した際に痛めた。退場までに14分間で5得点・4リバウンド・4アシストを記録。デイ・トゥ・デイの見通しで、次戦セルティックス戦の出場はクエスチョナブルとみられる。",
-      "summaryEn": "Mavericks forward Caleb Martin exited Friday's game against the Suns with a left ankle sprain and did not return for the second half. He landed out of bounds in the second quarter and finished with five points, four rebounds and four assists in 14 minutes. He is considered day-to-day and questionable for Monday's game against the Celtics.",
+      "summary": "マーベリックスのケイレブ・マーティンが、土曜のサンズ戦で左足首を捻挫し、後半は出場しなかった。第2クォーターにコート外に着地した際に痛めた。退場までに14分間で5得点・4リバウンド・4アシストを記録。デイ・トゥ・デイの見通しだったが、月曜（日本時間火曜）のセルティックス戦は出場が疑わしい（ダウトフル）とされた（HoopsHype、NBC Sports）。",
+      "summaryEn": "Mavericks forward Caleb Martin exited Friday's game against the Suns with a left ankle sprain and did not return for the second half. He landed out of bounds in the second quarter and finished with five points, four rebounds and four assists in 14 minutes. He is considered day-to-day, but he has been listed as doubtful for Monday's game against the Celtics (HoopsHype, NBC Sports).",
       "related": [
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/caleb-martin-ankle-will-not-return-vs-suns"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
         }
       ]
     },
@@ -2539,7 +2576,7 @@
       "summaryEn": "Hornets center Moussa Diabate has recovered from his illness and is off the injury report for Monday's game against the Wizards, clearing him to play. Diabate was scratched from the starting lineup just before Saturday's loss to the Nets with the illness and did not play. With him back, Ryan Kalkbrenner is expected to return to the bench."
     }
   ],
-  "updatedAt": "2026-11-30T07:52:38+09:00",
+  "updatedAt": "2026-11-30T08:17:41+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
