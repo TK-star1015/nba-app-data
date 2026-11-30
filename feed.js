@@ -1470,6 +1470,10 @@ window.NBA_FEED = {
         {
           "label": "RotoWire",
           "url": "https://www.rotowire.com/basketball/headlines/myles-turner-injury-out-at-least-six-weeks-with-mcl-sprain-541707"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html"
         }
       ]
     },
@@ -2802,7 +2806,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T04:57:10.481409+09:00",
+  "updatedAt": "2026-12-01T05:12:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2840,4 +2844,5 @@ window.NBA_FEED = {
     "gh-20261129-santos-questionable-clippers",
     "gh-20261129-rss-knicks-cup-elimination"
   ]
-};
+}
+;
