@@ -499,8 +499,8 @@
       "teams": [
         "PHI"
       ],
-      "headline": "ジョエル・エンビードとレブロン・ジェームズ、月曜の練習に参加　グリズリーズ戦の出場見込み",
-      "headlineEn": "Joel Embiid and LeBron James practice Monday, expected to play Tuesday vs. Grizzlies",
+      "headline": "ジョエル・エンビードとレブロン・ジェームズ、水曜グリズリーズ戦に出場可能　負傷者リスト外に",
+      "headlineEn": "Joel Embiid and LeBron James cleared to play Tuesday vs. Grizzlies, off injury report",
       "date": "2026-12-01",
       "time": "02:54",
       "ts": "2026-12-01T02:54:00+09:00",
@@ -510,12 +510,20 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "右足の足底筋膜の管理で週末のロケッツ戦を欠場したジョエル・エンビードと、腰・坐骨神経痛の管理で同じく欠場したレブロン・ジェームズが、日本時間12月1日のチーム練習に参加した。ニック・ナースHCは、2人とも日本時間12月2日（水）のグリズリーズ戦に出場できるとの見通しを示した。",
-      "summaryEn": "Joel Embiid (right foot plantar fascia management) and LeBron James (low back/sciatica management), both out for Saturday's game against the Rockets, participated in the team's practice on Monday. Head coach Nick Nurse said he thinks both will play in Tuesday's game against the Grizzlies.",
+      "summary": "右足の足底筋膜の管理で週末のロケッツ戦を欠場したジョエル・エンビードと、腰・坐骨神経痛の管理で同じく欠場したレブロン・ジェームズが、日本時間12月2日（水）のグリズリーズ戦に向け負傷者リストから外れた。2人とも日本時間12月1日のチーム練習に参加しており、ニック・ナースHCの出場見通しが裏付けられた。",
+      "summaryEn": "Joel Embiid (right foot plantar fascia management) and LeBron James (low back/sciatica management), both out for Saturday's game against the Rockets, have been removed from the injury report ahead of Tuesday's game against the Grizzlies. Both participated in the team's practice on Monday, confirming head coach Nick Nurse's expectation that they would play.",
       "related": [
         {
           "label": "RotoWire",
           "url": "https://www.rotowire.com/basketball/headlines/lebron-james-injury-practices-monday-expected-to-play-tuesday-541669"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/lebron-james-sciatica-removed-from-injury-report"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/joel-embiid-foot-removed-from-injury-report"
         }
       ]
     },
@@ -2673,9 +2681,72 @@
       "url": "https://heavy.com/sports/nba/golden-state-warriors/dave-chappelle-reference-win-clippers/",
       "genre": "キラキラ",
       "top": false
+    },
+    {
+      "id": "gh-20261201-brown-out-grizzlies",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、水曜グリズリーズ戦を欠場　左ハムストリング",
+      "headlineEn": "Jaylen Brown out Tuesday vs. Grizzlies with left hamstring injury",
+      "date": "2026-12-01",
+      "time": "07:15",
+      "ts": "2026-12-01T07:15:01+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/jaylen-brown-hamstring-remains-out-tuesday",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左ハムストリングの負傷で先週末の連戦2試合を欠場したジェイレン・ブラウンは、日本時間12月2日（水）のグリズリーズ戦も欠場する。月曜の練習にも参加しておらず、3試合連続の欠場となる。代役としてケンタビアス・コールドウェル＝ポープの先発継続が見込まれる。",
+      "summaryEn": "Jaylen Brown (left hamstring) will miss Tuesday's game against the Grizzlies (Wednesday JST), his third straight absence after sitting out both legs of last weekend's back-to-back. He also missed Monday's practice. Kentavious Caldwell-Pope is expected to keep starting in his place.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/jaylen-brown-3894"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-stewart-questionable-76ers",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワート、水曜76ers戦は出場微妙　右股関節の違和感",
+      "headlineEn": "Isaiah Stewart questionable for Tuesday vs. 76ers with right hip impingement",
+      "date": "2026-12-01",
+      "time": "07:10",
+      "ts": "2026-12-01T07:10:52+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/isaiah-stewart-hip-questionable-tuesday-vs-phi",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右股関節の違和感を抱えるアイザイア・スチュワートが、日本時間12月2日（水）の76ers戦は出場微妙（クエスチョナブル）とされた。日曜のレイカーズ戦ではベンチから19分出場した。ザック・イーディー（左足首）が同戦も欠場するため、出場できれば同様の起用が見込まれる。",
+      "summaryEn": "Isaiah Stewart is listed as questionable for Tuesday's game against the 76ers (Wednesday JST) with a right hip impingement. He played 19 minutes off the bench in Sunday's loss to the Lakers. With Zach Edey (ankle) also out, Stewart would take on a similar workload if available."
+    },
+    {
+      "id": "gh-20261201-jones-trade-inquiries",
+      "level": "rumor",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "トレイ・ジョーンズに複数のトレード問い合わせ　ブルズは放出も検討",
+      "headlineEn": "Tre Jones drawing multiple trade inquiries as Bulls weigh moving him",
+      "date": "2026-12-01",
+      "time": "07:21",
+      "ts": "2026-12-01T07:21:17+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/bulls-notes-jones-giddey-powell-buzelis-hield-smith.html",
+      "reporter": "Julia Poe",
+      "category": "トレード",
+      "top": false,
+      "summary": "ブルズのトレイ・ジョーンズに今季すでに複数の球団からトレードの問い合わせが届いていると、シカゴ・トリビューンのジュリア・ポーが報じた。ブルズは今季、ノーマン・パウエルらベテランの価値を高めてドラフト指名権と引き換える再建を進めており、ジョーンズの放出も提示内容次第で検討する構えだ。ジョーンズは負傷中のジョシュ・ギディーに代わって先発し、土曜のペイサーズ戦で19得点8アシストを記録した。",
+      "summaryEn": "Tre Jones has already drawn multiple trade inquiries this season, Julia Poe of the Chicago Tribune reports. The Bulls entered the season hoping to build up the value of veterans like Norman Powell to trade for draft assets, and whether they move Jones will depend on the offers. Jones, starting in place of the injured Josh Giddey, had 19 points and eight assists in Saturday's win over Indiana."
     }
   ],
-  "updatedAt": "2026-12-01T07:27:00+09:00",
+  "updatedAt": "2026-12-01T07:37:44+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
