@@ -863,8 +863,8 @@
       "teams": [
         "POR"
       ],
-      "headline": "ジャ・モラント、約1か月ぶりの復帰へ　月曜ペリカンズ戦に先発予定",
-      "headlineEn": "Ja Morant to start vs. Pelicans in first game in about a month",
+      "headline": "ジャ・モラント、約1か月ぶりに復帰　ペリカンズ戦で24得点10アシスト",
+      "headlineEn": "Ja Morant returns after about a month, posts 24 points and 10 assists vs. Pelicans",
       "date": "2026-11-29",
       "time": "10:05",
       "ts": "2026-11-29T10:05:26+09:00",
@@ -872,8 +872,8 @@
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/ja-morant-cleared-to-play-for-the-first-time-since-october/93009803007/",
       "category": "怪我",
       "top": true,
-      "summary": "ジャ・モラントが左ハムストリングの負傷から、月曜のペリカンズ戦に出場可能となった。ブレイザーズの発表をHoopsHypeが伝えた。10月29日のグリズリーズ戦で左ハムストリングを痛めてから欠場が続いており、出場すれば約1か月ぶりの復帰となる。ミカ・ノリHCによると先発予定で、厳格な出場時間制限は設けないが、無理はさせない方針だという。ロバート・ウィリアムズ3世は体調不良で日曜の試合を欠場となった。",
-      "summaryEn": "Ja Morant is available for Sunday's game against the Pelicans, the Trail Blazers announced. He has been out since straining his left hamstring in an October 29 loss to the Grizzlies, so playing would be his first game in about a month. Interim coach Micah Nori said Morant is expected to start, with no hard minutes limit, though the team will be careful not to overextend him. Robert Williams III is out for Sunday's game with an illness.",
+      "summary": "ジャ・モラントが左ハムストリングの負傷から約1か月ぶりに復帰し、ペリカンズ戦に先発して24得点10アシストを記録した。ブレイザーズは112-109で勝利。10月29日のグリズリーズ戦で左ハムストリングを痛めてから欠場が続いていた。ミカ・ノリHCは厳格な出場時間制限を設けない方針だった。ロバート・ウィリアムズ3世は体調不良でこの試合を欠場した。",
+      "summaryEn": "Ja Morant returned after about a month out with a left hamstring injury, starting against the Pelicans and posting 24 points and 10 assists in a 112-109 Blazers win. He had been out since straining his left hamstring in an October 29 loss to the Grizzlies. Interim coach Micah Nori had said there would be no hard minutes limit. Robert Williams III missed the game with an illness.",
       "related": [
         {
           "label": "Bluesky",
@@ -882,6 +882,10 @@
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/robert-williams-illness-out-sunday-vs-pelicans"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3i63qyb3225"
         }
       ]
     },
@@ -2463,7 +2467,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-30T12:23:49+09:00",
+  "updatedAt": "2026-11-30T13:21:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
