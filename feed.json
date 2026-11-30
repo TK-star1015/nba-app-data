@@ -421,7 +421,15 @@
      "label": "HoopsHype",
      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/yanic-konan-niederhauser-right-toe-soreness-is/93000881007/"
     }
-   ]
+   ],
+   "roomHeads": {
+    "NYK": "OG・アヌノビー、左ふくらはぎの肉離れから月曜ホークス戦は出場可能へ　クラークソン、マクブライドも出場可能　ハートは欠場",
+    "LAC": "ヤニック・ニーダーハウザー、右足指の痛みで月曜ウォリアーズ戦を欠場"
+   },
+   "roomHeadsEn": {
+    "NYK": "OG Anunoby available vs. Hawks after calf strain; Clarkson, McBride also available; Hart out",
+    "LAC": "Yanic Konan Niederhauser out vs. Warriors with right toe soreness"
+   }
   },
   {
    "id": "gh-20261130-mobley-on-court-work",
@@ -2402,7 +2410,7 @@
    "top": false
   }
  ],
- "updatedAt": "2026-11-30T18:05:00+09:00",
+ "updatedAt": "2026-11-30T19:33:08+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
