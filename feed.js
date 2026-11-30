@@ -1,6 +1,45 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-harper-return-bucks-start",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディラン・ハーパー、ヒップの負傷から復帰　次戦バックス戦で先発復帰の可能性も",
+      "headlineEn": "Dylan Harper returns from hip injury; could start as soon as Monday vs. Bucks",
+      "date": "2026-11-30",
+      "time": "12:04",
+      "ts": "2026-11-30T12:04:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/southwest-notes-williamson-harris-cisse-harper.html",
+      "reporter": "Jeff McDonald",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのディラン・ハーパーが、ヒップの負傷で4試合欠場した後、日曜のセルティックス戦で復帰した。ベンチスタートながら27分で21得点、5リバウンド、6アシストを記録した。ミッチ・ジョンソンHCは、体の反応次第では次戦のバックス戦から先発に復帰する可能性もあると話している。",
+      "summaryEn": "Spurs guard Dylan Harper returned from a hip injury that sidelined him for four games, coming off the bench in Sunday's win over the Celtics. He had 21 points, five rebounds and six assists in 27 minutes. Head coach Mitch Johnson said Harper could return to the starting five as early as Monday's game against the Bucks, depending on how his body responds."
+    },
+    {
+      "id": "gh-20261130-cisse-gleague-assignment",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ムサ・シセ、Gリーグのテキサス・レジェンズへアサイン",
+      "headlineEn": "Moussa Cisse assigned to G League's Texas Legends",
+      "date": "2026-11-30",
+      "time": "12:04",
+      "ts": "2026-11-30T12:04:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/southwest-notes-williamson-harris-cisse-harper.html",
+      "reporter": "Grant Afseth",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスのムサ・シセが、Gリーグ傘下のテキサス・レジェンズへアサインされた。今季は11試合で計38分の出場にとどまっており、実戦経験を積むための措置となる。ダスティ・メイHCは実戦での出場機会が貴重だと話しており、シセはレジェンズの試合で10得点、10リバウンドを記録した。",
+      "summaryEn": "Mavericks center Moussa Cisse has been assigned to the G League's Texas Legends to get game reps. He has played just 38 minutes over 11 games this season. Head coach Dusty May called the playing time invaluable, and Cisse had 10 points and 10 rebounds in the Legends' loss to Osceola."
+    },
+    {
       "id": "gh-20261130-gossip-kevin-love-mike-love-tribute",
       "level": "gossip",
       "teams": [
@@ -2424,7 +2463,7 @@ window.NBA_FEED = {
       ]
     }
   ],
-  "updatedAt": "2026-11-30T12:00:43+09:00",
+  "updatedAt": "2026-11-30T12:23:49+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
