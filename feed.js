@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-haliburton-return-cavaliers",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、火曜キャバリアーズ戦で復帰へ",
+      "headlineEn": "Tyrese Haliburton to return Tuesday vs. Cavaliers",
+      "date": "2026-12-01",
+      "time": "04:06",
+      "ts": "2026-12-01T04:06:53+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/rumors/",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": true,
+      "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、火曜日のキャバリアーズ戦で復帰する見通しだとシャムズ・シャラニア記者が報じた。ペイサーズのリック・カーライルHCも火曜のクリーブランド戦に出場すると認めており、復帰は確実な情勢だ。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
+      "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. Pacers head coach Rick Carlisle also confirmed Haliburton will play in Cleveland, making the return all but certain. Haliburton is averaging 21.8 points and 9.5 assists through four games this season."
+    },
+    {
       "id": "gh-20261201-adams-available-lakers",
       "level": "official",
       "teams": [
