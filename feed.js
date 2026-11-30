@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-heat-allstar-2028",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート、2028年オールスターの開催地に決定",
+      "headlineEn": "Heat to host 2028 All-Star Weekend",
+      "date": "2026-12-01",
+      "time": "05:19",
+      "ts": "2026-12-01T05:19:22+09:00",
+      "sourceName": "NBA",
+      "url": "https://pr.nba.com/miami-nba-all-star-2028/",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAが正式に発表し、ヒートが2028年のオールスターウィークエンドを開催することになった。最初のイベントは2028年2月18日、オールスターゲームは同20日に行われる。マイアミでの開催は1990年以来。11月9日にはシャムズ・シャラニアが開催決定を先行報道していた。",
+      "summaryEn": "The NBA has officially announced that the Miami Heat will host the 2028 All-Star Weekend. Events begin Feb. 18, 2028, with the All-Star Game on Feb. 20. It will be Miami's first time hosting since 1990. Shams Charania first reported the decision on Nov. 9."
+    },
+    {
+      "id": "gh-20261201-williamson-available-kings",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ザイオン・ウィリアムソン、左太ももの打撲から回復　火曜キングス戦は出場可能へ",
+      "headlineEn": "Zion Williamson available for Monday's game vs. Kings after thigh contusion",
+      "date": "2026-12-01",
+      "time": "05:19",
+      "ts": "2026-12-01T05:19:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/zion-williamson-4777",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左太ももの打撲で月曜のブレイザーズ戦を欠場したザイオン・ウィリアムソンが、火曜のキングス戦に向けた負傷者リストに載っておらず、出場可能となった。",
+      "summaryEn": "Zion Williamson, who missed Sunday's game against the Trail Blazers with a left thigh contusion, is not listed on the injury report for Monday's game against the Kings and is available."
+    },
+    {
       "id": "gh-20261201-lakers-rockets-injury-report",
       "level": "official",
       "teams": [
@@ -2806,7 +2843,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T05:12:00+09:00",
+  "updatedAt": "2026-12-01T05:32:44+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2844,5 +2881,4 @@ window.NBA_FEED = {
     "gh-20261129-santos-questionable-clippers",
     "gh-20261129-rss-knicks-cup-elimination"
   ]
-}
-;
+};
