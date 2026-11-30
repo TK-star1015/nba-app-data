@@ -61,7 +61,13 @@
    "category": "話題",
    "top": false,
    "summary": "ウィザーズのマイケル・ウィンガー社長が、11月18日のトロントでのシュートアラウンドで選手全員を「ソフト」と呼んで批判していたことが、ESPNのシャムズ・シャラニア記者の報道で明らかになった。アンソニー・デイビスとトレイ・ヤングも個別に指摘を受けたという。ウィンガーは自身やフロント、キーフ前HCにも言及した。チームはこの批判の後に3連勝したが、その後セルティックスとマジックに大敗し、キーフHCは土曜に解任された。",
-   "summaryEn": "Wizards president Michael Winger called the entire roster \"soft\" while addressing the team during a Nov. 18 shootaround in Toronto, ESPN's Shams Charania reports. Winger also singled out Anthony Davis and Trae Young individually, while also calling out himself, the front office and former head coach Brian Keefe. Washington won its next three games before blowout losses to Boston and Orlando, and Keefe was fired on Saturday after a 7-13 start."
+   "summaryEn": "Wizards president Michael Winger called the entire roster \"soft\" while addressing the team during a Nov. 18 shootaround in Toronto, ESPN's Shams Charania reports. Winger also singled out Anthony Davis and Trae Young individually, while also calling out himself, the front office and former head coach Brian Keefe. Washington won its next three games before blowout losses to Boston and Orlando, and Keefe was fired on Saturday after a 7-13 start.",
+   "related": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50648045/wiz-pres-called-team-week-keefe-fired"
+    }
+   ]
   },
   {
    "id": "gh-20261201-davis-wizards-meeting-future",
@@ -454,7 +460,7 @@
     "DEN",
     "DET"
    ],
-   "headline": "デマー・デローザン、ジャマール・マレー、アーロン・ゴードン、クリスチャン・ブラウンがピストンズ戦を欠場　カニングハム、デューレンも欠場",
+   "headline": "デローザン、マレー、ゴードン、ブラウンがナゲッツ戦を欠場　カニングハム、デューレンも欠場",
    "headlineEn": "DeRozan, Murray, Gordon, Braun out vs. Pistons; Cunningham, Duren also out",
    "date": "2026-12-01",
    "time": "08:15",
@@ -464,14 +470,14 @@
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "NBA公式インジャリーレポートの最新版（米東部11月30日午後6時15分版）で、日本時間12月1日（火）午前9時開始のピストンズ対ナゲッツ戦の出場状況が更新され、ナゲッツのデマー・デローザン（腰のけいれん）、ジャマール・マレーとアーロン・ゴードン（ともに左膝の故障管理）、クリスチャン・ブラウン（体調不良）の4人が出場微妙から欠場に変更された。ピストンズはケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）、トーリアン・プリンス（右膝の関節鏡手術）が欠場し、ダンカン・ロビンソン（左太もも）、ケビン・ヒュルター（左ふくらはぎの打撲）、ポール・リード（右手首）は引き続き出場微妙。スペンサー・ジョーンズ（左親指の捻挫）も欠場する。",
-   "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Nov. 30) updated the status for Monday's Pistons-Nuggets game, ruling out Denver's DeMar DeRozan (low back spasms), Jamal Murray and Aaron Gordon (both left knee injury management) and Christian Braun (illness) after all four were listed as questionable earlier in the day. For Detroit, Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain) and Taurean Prince (right knee arthroscopy) are out, while Duncan Robinson (left quadriceps strain), Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain) remain questionable. Spencer Jones (left thumb sprain) is also out for Denver.",
+   "summary": "NBA公式インジャリーレポート（米東部11月30日午後1時30分版）で、日本時間12月1日（火）午前9時開始のピストンズ対ナゲッツ戦の出場状況が更新された。ピストンズはケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）、トーリアン・プリンス（右膝の関節鏡手術）が欠場し、ダンカン・ロビンソン（左太もも）、ケビン・ヒュルター（左ふくらはぎの打撲）、ポール・リード（右手首）はクエスチョナブル。ナゲッツはデマー・デローザン（腰のけいれん）、ジャマール・マレーとアーロン・ゴードン（ともに左膝の故障管理）、クリスチャン・ブラウン（体調不良）が試合前に欠場と発表され、スペンサー・ジョーンズ（左親指の捻挫）と合わせて5人が欠場する。",
+   "summaryEn": "The NBA's official injury report (1:30 p.m. ET, Nov. 30) updated the status for Monday's Pistons-Nuggets game. For Detroit, Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain) and Taurean Prince (right knee arthroscopy) are out, while Duncan Robinson (left quadriceps strain), Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain) are questionable. For Denver, DeMar DeRozan (low back spasms), Jamal Murray and Aaron Gordon (both left knee injury management) and Christian Braun (illness) were all ruled out before the game, joining Spencer Jones (left thumb sprain) on the sideline for five Nuggets absences.",
    "roomHeads": {
-    "DEN": "デローザン、マレー、ゴードン、ブラウンは欠場　ジョーンズも欠場",
+    "DEN": "デローザン、マレー、ゴードン、ブラウン、ジョーンズは欠場",
     "DET": "カニングハム、デューレン、プリンスは欠場　ロビンソン、ヒュルター、リードはクエスチョナブル"
    },
    "roomHeadsEn": {
-    "DEN": "DeRozan, Murray, Gordon, Braun out; Jones also out",
+    "DEN": "DeRozan, Murray, Gordon, Braun, Jones out",
     "DET": "Cunningham, Duren, Prince out; Robinson, Huerter, Reed questionable"
    },
    "related": [
@@ -490,6 +496,10 @@
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/headlines/duncan-robinson-injury-questionable-to-face-denver-541682"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/vbenedetto.bsky.social/post/3n3ktnj4dq22k"
     }
    ]
   },
@@ -891,26 +901,30 @@
   },
   {
    "id": "gh-20261130-cam-thomas-jazz",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "UTA"
    ],
-   "headline": "キャム・トーマスがジャズと2年契約へ　トニー・ブラッドリーをウェイブ",
-   "headlineEn": "Cam Thomas signing two-year deal with Jazz; Tony Bradley to be waived",
+   "headline": "キャム・トーマスがジャズと2年契約　正式に発表　トニー・ブラッドリーをウェイブ",
+   "headlineEn": "Cam Thomas officially signs two-year deal with Jazz; Tony Bradley waived",
    "date": "2026-11-30",
    "time": "09:44",
    "ts": "2026-11-30T09:44:58+09:00",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/cam-thomas-returns-to-the-nba-with-utah/93011915007/",
+   "sourceName": "NBA.com",
+   "url": "https://www.nba.com/jazz/news/utah-jazz-sign-cam-thomas",
    "reporter": "Shams Charania",
    "category": "契約",
    "top": false,
-   "summary": "FAガードのキャム・トーマスがユタ・ジャズと2年契約を結ぶ見通しだと、ESPNのシャムズ・シャラニアが報じた。ユスフ・ヌルキッチの復帰に伴いロスターのバランスを調整中で、キャリア平均15得点のスコアラーを補強する。枠を空けるためベテランセンターのトニー・ブラッドリーをウェイブするという。なお、ジェイク・フィッシャー記者の報道では、2年目の2027-28シーズンは無保証だという。",
-   "summaryEn": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, ESPN's Shams Charania reports. With Jusuf Nurkic back in the lineup, the Jazz are balancing the roster by adding the career 15-points-per-game scorer. The team will waive veteran center Tony Bradley to create space. Per Jake Fischer of The Stein Line, the second year of the deal (2027-28) is non-guaranteed.",
+   "summary": "FAガードのキャム・トーマスがユタ・ジャズと2年契約を結び、球団が正式に発表した。ユスフ・ヌルキッチの復帰に伴いロスターのバランスを調整中で、キャリア平均15得点のスコアラーを補強する。枠を空けるためベテランセンターのトニー・ブラッドリーをウェイブしたことも発表した。なお、ジェイク・フィッシャー記者の報道では、2年目の2027-28シーズンは無保証だという。",
+   "summaryEn": "Free agent guard Cam Thomas has officially signed a two-year deal with the Utah Jazz, the team announced. With Jusuf Nurkic back in the lineup, the Jazz are balancing the roster by adding the career 15-points-per-game scorer. The team also announced it has waived veteran center Tony Bradley to create space. Per Jake Fischer of The Stein Line, the second year of the deal (2027-28) is non-guaranteed.",
    "related": [
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/11/jazz-to-sign-cam-thomas-waive-tony-bradley.html"
+    },
+    {
+     "label": "NBA.com",
+     "url": "https://www.nba.com/jazz/news/utah-jazz-waive-tony-bradley"
     }
    ]
   },
@@ -945,8 +959,8 @@
    "teams": [
     "DAL"
    ],
-   "headline": "ダニエル・ガフォード、右肩のスティンガーから火曜セルティックス戦は出場見込みへ",
-   "headlineEn": "Daniel Gafford probable for Monday vs. Celtics with right shoulder stinger",
+   "headline": "ダニエル・ガフォード、右肩のスティンガーから火曜セルティックス戦は出場可能へ",
+   "headlineEn": "Daniel Gafford available for Monday vs. Celtics with right shoulder stinger",
    "date": "2026-11-30",
    "time": "07:52",
    "ts": "2026-11-30T07:52:00+09:00",
@@ -955,8 +969,8 @@
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "マーベリックスのダニエル・ガフォードが右肩のスティンガーのため、出場微妙（クエスチョナブル）から出場見込み（プロバブル）へ格上げされた。NBA公式インジャリーレポートの最新版（米東部11月30日午後1時45分版）での変更で、月曜（日本時間火曜）のセルティックス戦に出場できる見通しとなった。今季は全試合に出場している。",
-   "summaryEn": "Mavericks center Daniel Gafford has been upgraded from questionable to probable for Monday's game against the Celtics with a right shoulder stinger, per the latest edition of the NBA's official injury report (1:45 p.m. ET, Nov. 30). He hurt the shoulder in Saturday's loss to the Cavaliers and left the game early, but now looks set to keep his perfect attendance record this season alive.",
+   "summary": "マーベリックスのダニエル・ガフォードが右肩のスティンガーのため、出場微妙（クエスチョナブル）から出場見込み（プロバブル）を経て出場可能となった。月曜（日本時間火曜）のセルティックス戦に先発センターとして出場する見通し。今季は全試合に出場している。",
+   "summaryEn": "Mavericks center Daniel Gafford has been upgraded from probable to available for Monday's game against the Celtics with a right shoulder stinger. He hurt the shoulder in Saturday's loss to the Cavaliers and left the game early, but now looks set to keep his perfect attendance record this season alive as the starting center.",
    "related": [
     {
      "label": "NBC Sports",
@@ -969,6 +983,10 @@
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/headlines/daniel-gafford-injury-upgraded-to-probable-541698"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/player/daniel-gafford-4824"
     }
    ]
   },
@@ -2840,9 +2858,93 @@
      "url": "https://www.rotowire.com/basketball/headlines"
     }
    ]
+  },
+  {
+   "id": "gh-20261201-ball-out-blazers",
+   "level": "reported",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ラメロ・ボール、左足首の捻挫で水曜ブレイザーズ戦も欠場",
+   "headlineEn": "LaMelo Ball out Tuesday vs. Trail Blazers with left ankle sprain",
+   "date": "2026-12-01",
+   "time": "07:50",
+   "ts": "2026-12-01T07:50:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/player/lamelo-ball-5151",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ホーネッツのラメロ・ボールが左足首の捻挫のため、水曜（日本時間）のブレイザーズ戦を欠場する。11月25日のサンダー戦で負傷して以来、3試合目の欠場となる。代わりにテレンス・シャノンJr.が先発に入っている。",
+   "summaryEn": "Hornets guard LaMelo Ball is out for Tuesday's game against the Trail Blazers with a left ankle sprain, the third game he has missed since spraining the ankle in a November 25 win over the Thunder. Terrence Shannon Jr. has moved into the starting lineup in his place.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261201-duren-gleague-cruise",
+   "level": "rumor",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ジェイレン・デューレン、復帰へ向けGリーグ派遣　クルーズで5対5の練習へ",
+   "headlineEn": "Jalen Duren assigned to G League's Cruise as he ramps up return",
+   "date": "2026-12-01",
+   "time": "07:20",
+   "ts": "2026-12-01T07:20:31+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n3krcpx53s2j",
+   "reporter": "Omari Sankofa II",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "右ハムストリングの負傷で離脱中のジェイレン・デューレンが、復帰に向けGリーグのモーターシティ・クルーズに派遣された。ビッカースタッフHCは、復帰に向けた調整としてスクリメージや5対5の練習で実戦感覚を取り戻させる狙いだと説明した。デューレンは月曜のナゲッツ戦も欠場している。",
+   "summaryEn": "Jalen Duren, sidelined with a right hamstring strain, has been assigned to the Motor City Cruise as he ramps up his return. Head coach J.B. Bickerstaff said the stint is a way to get him scrimmage and five-on-five reps as he works back. Duren also sat out Monday's game against the Nuggets."
+  },
+  {
+   "id": "gh-20261201-rss-cavs-shoppers",
+   "level": "rumor",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "キャブスの選手2人、買い物客の食料品代を全額負担",
+   "headlineEn": "Two Cavaliers surprise shoppers by covering their grocery bills",
+   "date": "2026-12-01",
+   "time": "08:14",
+   "ts": "2026-12-01T08:14:07+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/general/articles/cavs-surprise-shoppers-back-covering-231407142.html",
+   "category": "話題",
+   "provisional": true,
+   "top": false,
+   "summary": "キャバリアーズの選手2人がGiant Eagleの店舗を訪れ、買い物客の食料品代を全額負担するサプライズを行った。地域への恩返しの一環として、買い物客を驚かせた。",
+   "summaryEn": "Two Cleveland Cavaliers players surprised shoppers at a Giant Eagle store by covering the cost of their groceries, a give-back gesture to the community."
+  },
+  {
+   "id": "gh-20261201-edwards-blue-coats",
+   "level": "rumor",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "シクサーズ、ジャスティン・エドワーズをGリーグへ再派遣",
+   "headlineEn": "Sixers reassign Justin Edwards to G League's Blue Coats",
+   "date": "2026-12-01",
+   "time": "08:13",
+   "ts": "2026-12-01T08:13:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/sixers-assigned-justin-edwards-to-the-blue-coats/93025507007/",
+   "reporter": "Austin Krell",
+   "category": "契約",
+   "minor": true,
+   "top": false,
+   "summary": "シクサーズがフォワードのジャスティン・エドワーズをGリーグのデラウェア・ブルーコーツへ派遣した。11月15日に呼び戻されて以降も出場機会に恵まれず、苦戦が続いていた。火曜のグリズリーズ戦は欠場する。",
+   "summaryEn": "The 76ers have assigned forward Justin Edwards to the G League's Delaware Blue Coats. Edwards has struggled for playing time since being recalled in mid-November. He will be unavailable for Tuesday's game against the Grizzlies."
   }
  ],
- "updatedAt": "2026-12-01T08:25:24+09:00",
+ "updatedAt": "2026-12-01T08:44:11+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
