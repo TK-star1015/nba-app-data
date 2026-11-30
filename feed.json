@@ -454,24 +454,24 @@
     "DEN",
     "DET"
    ],
-   "headline": "カニングハム、デューレンはナゲッツ戦を欠場　ゴードン、クリスチャン・ブラウン、デローザンら6人がクエスチョナブル",
-   "headlineEn": "Cunningham, Duren out vs. Nuggets; Gordon, Christian Braun, DeRozan among six questionable",
+   "headline": "デマー・デローザン、ジャマール・マレー、アーロン・ゴードン、クリスチャン・ブラウンがピストンズ戦を欠場　カニングハム、デューレンも欠場",
+   "headlineEn": "DeRozan, Murray, Gordon, Braun out vs. Pistons; Cunningham, Duren also out",
    "date": "2026-12-01",
-   "time": "03:30",
-   "ts": "2026-12-01T03:30:00+09:00",
+   "time": "08:15",
+   "ts": "2026-12-01T08:15:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_30PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_06_15PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "NBA公式インジャリーレポート（米東部11月30日午後1時30分版）で、日本時間12月1日（火）午前9時開始のピストンズ対ナゲッツ戦の出場状況が更新された。ピストンズはケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）、トーリアン・プリンス（右膝の関節鏡手術）が欠場し、ダンカン・ロビンソン（左太もも）、ケビン・ヒュルター（左ふくらはぎの打撲）、ポール・リード（右手首）はクエスチョナブル。ナゲッツはデマー・デローザン（腰のけいれん）、ジャマール・マレーとアーロン・ゴードン（ともに左膝の故障管理）、クリスチャン・ブラウン（体調不良）がクエスチョナブルで、スペンサー・ジョーンズ（左親指の捻挫）は欠場する。",
-   "summaryEn": "The NBA's official injury report (1:30 p.m. ET, Nov. 30) updated the status for Monday's Pistons-Nuggets game. For Detroit, Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain) and Taurean Prince (right knee arthroscopy) are out, while Duncan Robinson (left quadriceps strain), Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain) are questionable. For Denver, DeMar DeRozan (low back spasms), Jamal Murray and Aaron Gordon (both left knee injury management) and Christian Braun (illness) are questionable, and Spencer Jones (left thumb sprain) is out.",
+   "summary": "NBA公式インジャリーレポートの最新版（米東部11月30日午後6時15分版）で、日本時間12月1日（火）午前9時開始のピストンズ対ナゲッツ戦の出場状況が更新され、ナゲッツのデマー・デローザン（腰のけいれん）、ジャマール・マレーとアーロン・ゴードン（ともに左膝の故障管理）、クリスチャン・ブラウン（体調不良）の4人が出場微妙から欠場に変更された。ピストンズはケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）、トーリアン・プリンス（右膝の関節鏡手術）が欠場し、ダンカン・ロビンソン（左太もも）、ケビン・ヒュルター（左ふくらはぎの打撲）、ポール・リード（右手首）は引き続き出場微妙。スペンサー・ジョーンズ（左親指の捻挫）も欠場する。",
+   "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Nov. 30) updated the status for Monday's Pistons-Nuggets game, ruling out Denver's DeMar DeRozan (low back spasms), Jamal Murray and Aaron Gordon (both left knee injury management) and Christian Braun (illness) after all four were listed as questionable earlier in the day. For Detroit, Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain) and Taurean Prince (right knee arthroscopy) are out, while Duncan Robinson (left quadriceps strain), Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain) remain questionable. Spencer Jones (left thumb sprain) is also out for Denver.",
    "roomHeads": {
-    "DEN": "デローザン、マレー、ゴードン、ブラウンはクエスチョナブル　ジョーンズは欠場",
+    "DEN": "デローザン、マレー、ゴードン、ブラウンは欠場　ジョーンズも欠場",
     "DET": "カニングハム、デューレン、プリンスは欠場　ロビンソン、ヒュルター、リードはクエスチョナブル"
    },
    "roomHeadsEn": {
-    "DEN": "DeRozan, Murray, Gordon, Braun questionable; Jones out",
+    "DEN": "DeRozan, Murray, Gordon, Braun out; Jones also out",
     "DET": "Cunningham, Duren, Prince out; Robinson, Huerter, Reed questionable"
    },
    "related": [
@@ -2842,7 +2842,7 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T08:05:25+09:00",
+ "updatedAt": "2026-12-01T08:25:24+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
