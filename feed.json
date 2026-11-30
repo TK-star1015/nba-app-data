@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-antetokounmpo-questionable-hawks",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場微妙　ペレ・ラーソンも左股関節の炎症で出場疑問、ウィギンズとフォンテッキオは出場可能",
+      "headlineEn": "Giannis Antetokounmpo questionable for Tuesday vs. Hawks with left posterior tibialis tightness; Pelle Larsson questionable with left hip inflammation; Wiggins, Fontecchio available",
+      "date": "2026-12-01",
+      "time": "07:27",
+      "ts": "2026-12-01T07:27:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため水曜（日本時間）のホークス戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間11月30日午後5時15分版）によるもので、日曜のキャバリアーズ戦で左アキレス腱の違和感から先発を外れたばかりのアデトクンボに、新たな箇所の不調が記載された。ペレ・ラーソンも左股関節の炎症で出場微妙とされ、アンドリュー・ウィギンズ（右足首のインピンジメント）とシモーネ・フォンテッキオ（両足の炎症・痛み）は出場可能となった。",
+      "summaryEn": "Heat star Giannis Antetokounmpo is listed as questionable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (5:15 p.m. ET, Nov. 30). It is a new issue for Antetokounmpo, who was a late scratch from Sunday's game against the Cavaliers with left Achilles discomfort. Pelle Larsson is also questionable with left hip inflammation, while Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot inflammation/soreness) are available.",
+      "roomHeads": {
+        "MIA": "アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場微妙　ラーソンも出場疑問、ウィギンズとフォンテッキオは出場可能"
+      },
+      "roomHeadsEn": {
+        "MIA": "Antetokounmpo questionable vs. Hawks with left posterior tibialis tightness; Larsson also questionable; Wiggins, Fontecchio available"
+      }
+    },
+    {
       "id": "gh-20261201-mcconnell-questionable-cavaliers",
       "level": "official",
       "teams": [
@@ -2650,7 +2675,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T07:16:51+09:00",
+  "updatedAt": "2026-12-01T07:27:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
