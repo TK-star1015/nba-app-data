@@ -468,23 +468,27 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261130-gafford-questionable-celtics",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "DAL"
    ],
-   "headline": "ダニエル・ガフォード、右肩のスティンガーで火曜セルティックス戦は出場微妙",
-   "headlineEn": "Daniel Gafford questionable for Monday vs. Celtics with right shoulder stinger",
+   "headline": "ダニエル・ガフォード、右肩のスティンガーで火曜セルティックス戦は出場見込みへ",
+   "headlineEn": "Daniel Gafford probable for Monday vs. Celtics with right shoulder stinger",
    "date": "2026-11-30",
    "time": "07:52",
    "ts": "2026-11-30T07:52:00+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/daniel-gafford-shoulder-questionable-monday",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_45PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "マーベリックスのダニエル・ガフォードが右肩のスティンガーのため、月曜（日本時間火曜）のセルティックス戦は出場微妙（クエスチョナブル）となった。土曜のキャバリアーズ戦で肩を痛めて途中退場していた。",
-   "summaryEn": "Mavericks center Daniel Gafford is questionable for Monday's game against the Celtics with a right shoulder stinger. He hurt the shoulder in Saturday's loss to the Cavaliers and left the game early.",
+   "summary": "マーベリックスのダニエル・ガフォードが右肩のスティンガーのため出場微妙とされていた日本時間12月1日（火）のセルティックス戦で、NBA公式インジャリーレポート（米東部11月30日午後1時45分版）によりクエスチョナブルから出場見込みへ格上げされた。土曜のキャバリアーズ戦で肩を痛めて途中退場していた。",
+   "summaryEn": "Mavericks center Daniel Gafford has been upgraded from questionable to probable for Monday's game against the Celtics with a right shoulder stinger, per the NBA's official injury report (1:45 p.m. ET, Nov. 30). He hurt the shoulder in Saturday's loss to the Cavaliers and left the game early.",
    "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/daniel-gafford-shoulder-questionable-monday"
+    },
     {
      "label": "HoopsHype",
      "url": "https://www.hoopshype.com/rumors/"
@@ -2578,7 +2582,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-12-01T03:47:11+09:00",
+ "updatedAt": "2026-12-01T03:58:46+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2616,4 +2620,5 @@ window.NBA_FEED = {
   "gh-20261129-santos-questionable-clippers",
   "gh-20261129-rss-knicks-cup-elimination"
  ]
-};
+}
+;
