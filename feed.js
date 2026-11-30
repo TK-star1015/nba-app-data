@@ -1,6 +1,31 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-santos-available-clippers",
+      "level": "公式",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ギー・サントス、左膝の痛みから月曜クリッパーズ戦は出場可能へ",
+      "headlineEn": "Gui Santos available for Sunday's game vs. Clippers after left knee soreness",
+      "date": "2026-11-30",
+      "time": "09:12",
+      "ts": "2026-11-30T09:12:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-29_07_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ウォリアーズのギー・サントスが、左膝の痛みのため出場微妙とされていた月曜（日本時間）のクリッパーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間11月29日午後7時版）でクエスチョナブルから出場可能へ格上げされた。金曜のブレイザーズ戦では左膝を痛めて途中退場しており、8分間の出場で5得点だった。",
+      "summaryEn": "Warriors forward Gui Santos has been upgraded to available for Sunday's game against the Clippers after being listed as questionable with left knee soreness. The NBA's official injury report (7:00 PM ET edition on Nov. 29) moved him up from questionable. He left Friday's loss to the Trail Blazers early with the knee injury after scoring five points in eight minutes.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/gui-santos-knee-questionable-sunday-vs-lac"
+        }
+      ]
+    },
+    {
       "id": "gh-20261130-gafford-questionable-celtics",
       "level": "reported",
       "teams": [
@@ -2380,7 +2405,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-11-30T09:05:00+09:00",
+  "updatedAt": "2026-11-30T09:12:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2414,6 +2439,7 @@ window.NBA_FEED = {
     "gh-20261129-niederhauser-questionable-warriors",
     "gh-20261129-walter-questionable-nuggets",
     "gh-20261130-gossip-bane-lifts-young",
-    "gh-20261130-gossip-porter-williams-clash"
+    "gh-20261130-gossip-porter-williams-clash",
+    "gh-20261129-santos-questionable-clippers"
   ]
 };
