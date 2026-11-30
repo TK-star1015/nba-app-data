@@ -2,6 +2,167 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261126-rss-reaves-full-practice-spurs-fix",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "リーブス、5試合ぶりに復帰　スパーズ戦に出場可能",
+      "date": "2026-11-28",
+      "time": "04:20",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/622921/austin-reaves-heel-returns-to-lineup-friday.php",
+      "top": false,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-26/austin-reaves-heel-questionable-friday-vs-spurs"
+        },
+        {
+          "label": "theScore",
+          "url": "https://www.thescore.com/nba/news/3668046"
+        },
+        {
+          "label": "Lakers Nation",
+          "url": "https://lakersnation.com/lakers-injury-update-austin-reaves-upgraded-to-available-vs-spurs/"
+        }
+      ],
+      "headlineEn": "Reaves available vs. Spurs, set to return after five-game absence",
+      "summary": "左かかとの打撲で5試合を欠場していたオースティン・リーブスが、土曜のスパーズ戦で出場可能となった。レイカーズの発表をESPNのデイブ・マクメナミンが伝えた。練習にフル参加し、クエスチョナブルを経ての復帰になる。",
+      "summaryEn": "Austin Reaves will return to the lineup for Friday's game against the Spurs after missing five games with a left heel bruise, per the Lakers via ESPN's Dave McMenamin. He was a full participant in practice and had been listed as questionable.",
+      "ts": "2026-11-28T04:20:00+09:00",
+      "reporter": "Dave McMenamin",
+      "category": "怪我"
+    },
+    {
+      "id": "gh-20261128-mathurin-doubtful-clippers",
+      "level": "official",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マサリン、左足底筋膜炎で土曜クリッパーズ戦を欠場　トレンドン・ワトフォード、右足首の捻挫から回復し土曜クリッパーズ戦に出場可能へ",
+      "headlineEn": "Bennedict Mathurin out vs. Clippers on Friday with left plantar fasciitis; Trendon Watford available vs. Clippers on Friday after right ankle sprain",
+      "date": "2026-11-28",
+      "time": "04:01",
+      "ts": "2026-11-28T04:01:35+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-27_08_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペリカンズのベネディクト・マサリンが左足底筋膜炎のため、土曜のクリッパーズ戦を欠場することが決まった。試合前はダウトフルとされていたが、NBA公式インジャリーレポートの最新版でアウトに格下げされた。 ペリカンズのトレンドン・ワトフォードが右足首の捻挫から回復し、土曜のクリッパーズ戦に出場可能となった。NBA公式インジャリーレポートの最新版でプロバブルから出場可能に格上げされた。",
+      "summaryEn": "Pelicans guard Bennedict Mathurin will miss Saturday's game against the Clippers with left plantar fasciitis. He had been listed as doubtful, but the NBA's latest official injury report downgraded him to out. Pelicans forward Trendon Watford is available for Saturday's game against the Clippers after recovering from a right ankle sprain. The NBA's latest official injury report upgraded him from probable to available."
+    },
+    {
+      "id": "gh-20261128-lamelo-ball-out-grizzlies",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、左足首捻挫で土曜グリズリーズ戦を欠場",
+      "date": "2026-11-28",
+      "time": "03:55",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/622908/lamelo-ball-ankle-ruled-out-friday.php",
+      "category": "怪我",
+      "top": false,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/injury-notes-pacers-sixers-knicks-ball-edey.html"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-not-present-at-shootaround-541161"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/timberwolves-g-lamelo-ball-leaves-win-vs-thunder-early-due-to-apparent-ankle-injury-031210964.html"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/injury-notes-ball-lillard-m-wagner-kat-kyrie-more.html"
+        }
+      ],
+      "headlineEn": "LaMelo Ball ruled out vs. Grizzlies with sprained left ankle",
+      "summary": "ラメロ・ボールが木曜のサンダー戦で左足首を捻挫して途中退場し、土曜のグリズリーズ戦は欠場が決まった。マーク・スタインの報道によるもの。土曜のシュートアラウンドにも姿を見せず、アヨ・ドスンムとボーンズ・ハイランドの出場時間が増える見通し。Hoops Rumorsによると、この捻挫で土曜以降の欠場が長引く可能性は低く、次の出場機会は月曜のキングス戦とされている。",
+      "summaryEn": "LaMelo Ball was ruled out for Friday's game against the Grizzlies with a sprained left ankle, Marc Stein reports. Ball exited Wednesday's win over the Thunder early after rolling his ankle and was not present at Friday's shootaround. Ayo Dosunmu and Bones Hyland are expected to see increased minutes. Hoops Rumors notes the sprain is not expected to linger beyond Friday, with Sunday's game against the Kings as the next opportunity to play.",
+      "ts": "2026-11-28T03:55:34+09:00",
+      "reporter": "Marc Stein"
+    },
+    {
+      "id": "gh-20261127-bronny-gleague-assignment",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ブロニー・ジェームズ、Gリーグのコーチェラ・バレーへアサイン　スパーズ戦は欠場",
+      "headlineEn": "Bronny James assigned to G League's Coachella Valley Lakers, out vs. Spurs",
+      "date": "2026-11-28",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/los-angeles-lakers/lakers-announce-bronny-james-g-league-move-before-spurs-game",
+      "category": "話題",
+      "top": false,
+      "summary": "レイカーズがガードのブロニー・ジェームズをGリーグ傘下のコーチェラ・バレー・レイカーズへアサインしたと発表した。土曜のスパーズ戦には帯同せず、育成目的の再アサインとなる。コーチェラ・バレーの次の試合は11月29日と12月3日。",
+      "summaryEn": "The Lakers assigned guard Bronny James to their G League affiliate, the Coachella Valley Lakers, the team announced. He will miss Friday's game against the Spurs on the developmental assignment. Coachella Valley's next games are Nov. 29 and Dec. 3.",
+      "time": "02:42",
+      "ts": "2026-11-28T02:42:00+09:00"
+    },
+    {
+      "id": "gh-20261128-drummond-out",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ドラモンドが脳震盪プロトコル入りでヒート戦を欠場へ",
+      "headlineEn": "Drummond out vs. Heat after entering concussion protocol",
+      "date": "2026-11-28",
+      "time": "01:53",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/knicks-notes-dadiet-nickel-clarkson-drummond-alvarado.html",
+      "reporter": "James L. Edwards III",
+      "category": "怪我",
+      "summary": "ニックスの控えセンター、アンドレ・ドラモンドが脳震盪プロトコルに入り、土曜のヒート戦（NBAカップ）を欠場することになった。当初はクエスチョナブルとされていたが、OUTに格下げされた。The Athleticのジェームズ・L・エドワーズ3世が伝えた。",
+      "top": false,
+      "summaryEn": "Knicks backup center Andre Drummond entered the concussion protocol and will miss Friday's NBA Cup game against the Heat. He was initially listed as questionable before being downgraded to out, per James L. Edwards III of The Athletic."
+    },
+    {
+      "id": "gh-20261128-lavine-sabonis-want-out-kings",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、キングスに「これまでで最も不満」　サボニスも退団希望",
+      "headlineEn": "LaVine 'as unhappy as he's ever been' with Kings; Sabonis also wants out",
+      "date": "2026-11-28",
+      "time": "01:47",
+      "ts": "2026-11-28T01:47:09+09:00",
+      "sourceName": "Chicago Sun-Times",
+      "url": "https://chicago.suntimes.com/bulls/2026/11/27/bulls-brass-trade-flexibility-strike-when-time-right",
+      "reporter": "Joe Cowley",
+      "category": "トレード",
+      "top": false,
+      "summary": "シカゴ・サンタイムズのジョー・カウリー記者が、NBA関係者の話として報じた。ラビーンはキングスでの現状に「これまでで最も不満」を抱えつつも、ロッカールームを保とうとしているとされる。今季限りの最大契約（約4,900万ドル）で、プレーオフチームへの移籍を希望し、必要ならベンチからの出場も受け入れる意向だとされる。サボニスも正式なトレード要求は出していないが、リーグ内では両者とも移籍を望んでいることが知られている、と記事は伝えている。キングスは現在2勝16敗。なおラビーン本人は11月29日、この報道をSNSで否定している。サボニス本人はサクラメント・ビー紙に対し、憶測に気を取られずプレーに集中する姿勢を示し、「今はここにいる。ベストを尽くす」と話している。その後、Hoops Wireはラビーンがバイアウト交渉にも前向きとみられると報じたが、合意が近い兆候はないとしている。",
+      "summaryEn": "Chicago Sun-Times reporter Joe Cowley reports, citing an NBA source, that Zach LaVine is \"as unhappy as he's ever been\" in Sacramento while still trying to keep the locker room together. LaVine is in the final year of his max contract (just under $49 million) and hopes to land on a playoff team, willing to come off the bench if needed. Domantas Sabonis has also not made a formal trade request, but it is known league-wide that both want a change of address. The Kings are 2-16. LaVine himself denied the report on social media on Nov. 29. Sabonis himself told the Sacramento Bee he is blocking out the speculation to focus on playing, saying, \"I'm here right now, so I'm going to go out there and do my best.\" Hoops Wire later reported LaVine is believed to be open to negotiating a buyout, though there is no indication an agreement is close.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/pacific-notes-lavine-brooks-durant-warriors-lendeborg.html"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
+        },
+        {
+          "label": "Global Sports Archive",
+          "url": "https://globalsportsarchive.com/news-article/basketball/sacramento-kings:-domantas-sabonis-attempts-to-block-out-trade-rumors/169884/"
+        },
+        {
+          "label": "Hoops Wire",
+          "url": "https://hoopswire.com/kings-zach-lavine-open-to-contract-buyout-sources-say/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261128-santos-exits-blazers-knee",
       "level": "reported",
       "teams": [
@@ -346,6 +507,24 @@
           "url": "https://www.hoopshype.com/rumors/"
         }
       ]
+    },
+    {
+      "id": "gh-20261128-gossip-blakely-tatum-shade",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "PHI"
+      ],
+      "headline": "「テイタムはもっといい選手が必要、ブラウンは今の戦力でやれた」番記者が辛口比較",
+      "headlineEn": "\"Tatum needs better players around him; Brown made it work with this roster,\" insider says in blunt comparison",
+      "summary": "セルティックス番記者のシェロッド・ブレイクリが、ジェイソン・テイタムとジェイレン・ブラウンを比較し「今のチームは要らない選手の寄せ集めでできたトランスフォーマー。ブラウンはそれでもやれたが、テイタムが偉大になるには周りにもっといい選手が必要だ」と辛口の評価を下した。ブラウンを放出してポール・ジョージを獲得したセルティックスは12勝7敗と苦戦している。",
+      "summaryEn": "Celtics insider Sherrod Blakely compared Jayson Tatum and Jaylen Brown, calling the current roster \"the Transformer that was made out of bits and pieces of sh*t that people didn't want\" and saying that while Brown could work with it, \"Tatum needs better players around him to be a great player.\" Boston, which moved on from Brown to land Paul George, sits at 12-7.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T20:40:01+09:00",
+      "sourceName": "NESN",
+      "url": "https://nesn.com/boston-celtics/news/celtics-insider-shade-jayson-tatum-jaylen-brown-reason/d2cade9cef9e725928422ba3",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261127-rss-nba-cup-bracket-watch",
