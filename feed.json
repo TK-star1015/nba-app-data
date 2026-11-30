@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "gh-20261130-gossip-wemby-teammate-free-throws",
+   "level": "gossip",
+   "teams": [
+    "SAS",
+    "BOS"
+   ],
+   "headline": "ウェンバンヤマ、味方と衝突してフリースロー獲得　判定めぐりファン真っ二つ",
+   "headlineEn": "Wembanyama gets free throws after colliding with his own teammate as fans split",
+   "summary": "セルティックス戦でビクター・ウェンバンヤマが味方のカーター・ブライアントと空中で衝突しながらフリースローを獲得し、映像が拡散してファンが真っ二つに。スター待遇だと批判する声がある一方、ベイラー・シャイアマンがブライアントを押したと擁護する声もある。",
+   "summaryEn": "Victor Wembanyama drew two free throws after colliding mid-air with teammate Carter Bryant, and the clip split fans online. Critics cried superstar treatment, while others argued Baylor Scheierman pushed Bryant into him.",
+   "date": "2026-11-30",
+   "sourceName": "Pro Football Network",
+   "url": "https://www.profootballnetwork.com/nba/nba-fans-react-victor-wembanyama-free-throws-colliding-teammate/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261130-gossip-mccain-tate-mcrae",
+   "level": "gossip",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジャレッド・マケイン、テイト・マクレーに「デートに行きたい」と公開アプローチ",
+   "headlineEn": "Jared McCain shoots his shot at Tate McRae: 'I'd love to take you on a date'",
+   "summary": "サンダーの人気ガード、ジャレッド・マケインが動画で歌手テイト・マクレーに「デートに行きたい」と公開でアプローチした。動画は11月29日にXで拡散し、テイト・マクレーからの返答はまだないという。",
+   "summaryEn": "Thunder guard Jared McCain publicly asked pop star Tate McRae out in a video shared on X on Nov. 29, saying he'd love to take her on a date. McRae has yet to respond.",
+   "date": "2026-11-30",
+   "ts": "2026-11-30T14:26:54+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jared-mccain-tate-mcrae-date/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "id": "gh-20261130-sixers-roster-spot",
    "level": "rumor",
    "teams": [
@@ -2368,7 +2402,7 @@
    "top": false
   }
  ],
- "updatedAt": "2026-11-30T17:57:12+09:00",
+ "updatedAt": "2026-11-30T18:05:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
