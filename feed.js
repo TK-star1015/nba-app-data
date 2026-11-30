@@ -27,7 +27,7 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261130-santos-available-clippers",
-   "level": "公式",
+   "level": "official",
    "teams": [
     "GSW"
    ],
@@ -2474,7 +2474,7 @@ window.NBA_FEED = {
    "time": "10:28",
    "ts": "2026-11-30T10:28:00+09:00",
    "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/spencer-jones-thumb-will-not-return-sunday",
    "reporter": "Bennett Durando",
    "category": "怪我",
    "minor": true,
