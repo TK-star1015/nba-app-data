@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-wembanyama-out-bucks",
+      "level": "official",
+      "teams": [
+        "SAS",
+        "MIL"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、腰の管理で火曜バックス戦を欠場　ディラン・ハーパーもヒップの管理で欠場",
+      "headlineEn": "Victor Wembanyama out Monday vs. Bucks with low back management; Dylan Harper also out with hip management",
+      "date": "2026-12-01",
+      "time": "04:15",
+      "ts": "2026-12-01T04:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15PM.pdf",
+      "category": "怪我",
+      "top": true,
+      "summary": "スパーズのビクター・ウェンバンヤマが腰の管理のため、日本時間12月1日（火）のバックス戦を欠場する。NBA公式インジャリーレポートの最新版（米東部11月30日午後2時15分版）によるもので、日曜のセルティックス戦で40得点、10リバウンド、7ブロックを記録した直後の欠場となる。同じく日曜のセルティックス戦でヒップの負傷から復帰したばかりのディラン・ハーパーも、左ヒップ外旋筋の管理で同戦を欠場する。ケルドン・ジョンソンは左膝の痛みで出場疑問、トビアス・ハリスは左ふくらはぎの肉離れで引き続き欠場し、ジェイデン・クエインタンスも右膝の手術で欠場する。バックスはマイルズ・ターナーの負傷が右膝内側側副靱帯（MCL）の捻挫と判明して引き続き欠場し、ハイメ・ハケスJr.は右足首のインピンジメントで出場疑問、カスパラス・ヤクチョニスは左足首の腱鞘炎で欠場する。",
+      "summaryEn": "Spurs star Victor Wembanyama will miss Monday's game against the Bucks with low back management, per the latest edition of the NBA's official injury report (2:15 p.m. ET, Nov. 30). He had 40 points, 10 rebounds and seven blocks in Sunday's win over the Celtics. Dylan Harper, who returned from a hip injury in that same game, is also out with left hip external rotator management. Keldon Johnson is questionable with left knee soreness, Tobias Harris remains out with a left calf strain, and Jayden Quaintance is out following right knee surgery. For Milwaukee, Myles Turner's knee injury was specified as a right MCL sprain and he remains out, Jaime Jaquez Jr. is questionable with right ankle impingement, and Kasparas Jakucionis is out with left ankle tenosynovitis.",
+      "roomHeads": {
+        "SAS": "ウェンバンヤマ、腰の管理で欠場　ハーパーもヒップの管理で欠場",
+        "MIL": "ターナーは右膝MCL捻挫で欠場　ハケスJr.は出場疑問"
+      },
+      "roomHeadsEn": {
+        "SAS": "Wembanyama out with low back management; Harper also out",
+        "MIL": "Turner out with right MCL sprain; Jaquez questionable"
+      },
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/myles-turner-injury-ruled-out-monday-541549"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/southwest-notes-williamson-harris-cisse-harper.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261201-haliburton-return-cavaliers",
       "level": "reported",
       "teams": [
@@ -607,8 +644,8 @@ window.NBA_FEED = {
       "teams": [
         "MIL"
       ],
-      "headline": "タイラー・ヒーロー、火曜スパーズ戦は出場可能へ　マイルズ・ターナーは右膝捻挫で欠場",
-      "headlineEn": "Tyler Herro available for Monday vs. Spurs; Myles Turner out with sprained right knee",
+      "headline": "タイラー・ヒーロー、火曜スパーズ戦は出場可能へ　マイルズ・ターナーは右膝MCL捻挫で欠場",
+      "headlineEn": "Tyler Herro available for Monday vs. Spurs; Myles Turner out with right MCL sprain",
       "date": "2026-11-30",
       "time": "07:46",
       "ts": "2026-11-30T07:46:13+09:00",
@@ -617,8 +654,8 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "バックスのタイラー・ヒーローが右足の痛みから回復し、火曜のスパーズ戦の負傷者リストから外れた。ヒーローは土曜のサンダー戦を欠場していたが、直近5試合は平均29.8得点を挙げている。マイルズ・ターナーは土曜のサンダー戦で右膝を捻挫し、火曜のスパーズ戦は欠場する。同じく土曜のサンダー戦を欠場していたハイメ・ハケスJr.（右足首）とカイル・クーズマ（右足）、カスパラス・ヤクチョニス（左足首）も負傷者リストから外れ、火曜のスパーズ戦に出場可能となった（NBC Sports）。",
-      "summaryEn": "Bucks guard Tyler Herro has recovered from right foot soreness and is off the injury report for Monday's game against the Spurs. Herro missed Saturday's game against the Thunder but has averaged 29.8 points over his last five appearances. Myles Turner, who sprained his right knee in Saturday's game against the Thunder, will miss Monday's game against the Spurs. Jaime Jaquez Jr. (ankle), Kyle Kuzma (foot) and Kasparas Jakucionis (ankle), who also missed Saturday's game against the Thunder, are also off the injury report for Monday's game against the Spurs (NBC Sports).",
+      "summary": "バックスのタイラー・ヒーローが右足の痛みから回復し、火曜のスパーズ戦の負傷者リストから外れた。ヒーローは土曜のサンダー戦を欠場していたが、直近5試合は平均29.8得点を挙げている。マイルズ・ターナーは土曜のサンダー戦で右膝を負傷し、火曜のスパーズ戦は欠場する。ターナーの負傷は右膝内側側副靱帯（MCL）の捻挫と判明した。土曜のサンダー戦を欠場していたハイメ・ハケスJr.は右足首のインピンジメントで出場疑問、カスパラス・ヤクチョニスは左足首の腱鞘炎で欠場する（NBA公式インジャリーレポート最新版）。カイル・クーズマ（右足）は負傷者リストから外れ、火曜のスパーズ戦に出場可能となった（NBC Sports）。",
+      "summaryEn": "Bucks guard Tyler Herro has recovered from right foot soreness and is off the injury report for Monday's game against the Spurs. Herro missed Saturday's game against the Thunder but has averaged 29.8 points over his last five appearances. Myles Turner, who hurt his right knee in Saturday's game against the Thunder, will miss Monday's game against the Spurs. Turner's injury was specified as a right MCL sprain. Jaime Jaquez Jr., who also missed Saturday's game, is questionable with right ankle impingement, and Kasparas Jakucionis is out with left ankle tenosynovitis, per the latest edition of the NBA's official injury report. Kyle Kuzma (foot) is off the injury report and available for Monday's game (NBC Sports).",
       "related": [
         {
           "label": "RotoWire",
@@ -635,6 +672,10 @@ window.NBA_FEED = {
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/jakucionis-ankle-absent-from-injury-report"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15PM.pdf"
         }
       ]
     },
@@ -2692,7 +2733,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T04:16:00+09:00",
+  "updatedAt": "2026-12-01T04:29:30+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
