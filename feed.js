@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-pelicans-kings-injury-report",
+      "level": "official",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ペリカンズ、トレイ・マーフィーら3人がキングス戦欠場　マサリンは出場見込みへ",
+      "headlineEn": "Pelicans rule out Murphy, Jones and Missi vs. Kings; Mathurin probable",
+      "date": "2026-12-01",
+      "time": "05:30",
+      "ts": "2026-12-01T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_30PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのトレイ・マーフィー3世（両膝の膝蓋腱炎）、ハーバート・ジョーンズ（右膝腱炎）、イブ・ミッシ（左膝の痛み）が、月曜（日本時間火曜）のキングス戦を欠場する。左足底筋膜炎で9試合連続欠場中のベネディクト・マサリンは出場見込みに格上げされた。NBA公式インジャリーレポート（米東部時間11月30日午後3時30分版）による。",
+      "summaryEn": "Trey Murphy III (bilateral patellar tendinopathy), Herbert Jones (right knee tendinitis) and Yves Missi (left knee soreness) are out for the Pelicans' game at the Kings on Monday (Tuesday JST). Bennedict Mathurin (left plantar fasciitis) has been upgraded to probable after nine straight absences, per the NBA's official injury report (3:30 p.m. ET, Nov. 30)."
+    },
+    {
       "id": "gh-20261201-heat-allstar-2028",
       "level": "official",
       "teams": [
@@ -166,8 +185,8 @@ window.NBA_FEED = {
       "teams": [
         "CHI"
       ],
-      "headline": "ノーマン・パウエル、月曜の練習に不参加　右ハムストリングの軽い肉離れ",
-      "headlineEn": "Norman Powell misses Monday practice with mild right hamstring strain",
+      "headline": "ノーマン・パウエル、火曜ニックス戦を欠場へ　右ハムストリングの肉離れ",
+      "headlineEn": "Norman Powell ruled out for Tuesday vs. Knicks with right hamstring strain",
       "date": "2026-12-01",
       "time": "03:48",
       "ts": "2026-12-01T03:48:54+09:00",
@@ -177,8 +196,14 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ブルズのノーマン・パウエルが軽い右ハムストリングの肉離れのため、月曜の練習に参加しなかった。回復傾向にあるものの、火曜（日本時間水曜）のニックス戦を欠場すれば5試合連続の欠場となる。シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が報じた。",
-      "summaryEn": "Bulls wing Norman Powell did not participate in Monday's practice due to a mild right hamstring strain. He is \"getting better,\" but if he sits out Tuesday's game against the Knicks (Wednesday JST), it would be his fifth straight absence. K.C. Johnson of Chicago Sports Network reported the update."
+      "summary": "ブルズのノーマン・パウエルが右ハムストリングの肉離れのため、火曜（日本時間水曜）のニックス戦を欠場する。月曜の練習にも参加しておらず、欠場すれば5試合連続となる。NBA公式インジャリーレポートでも欠場と記載された。",
+      "summaryEn": "Bulls wing Norman Powell will miss Tuesday's game against the Knicks (Wednesday JST) with a right hamstring strain. He also sat out Monday's practice, and the absence would be his fifth straight. The NBA's official injury report also lists him as out.",
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_30PM.pdf"
+        }
+      ]
     },
     {
       "id": "gh-20261201-giddey-practices-monday",
@@ -186,8 +211,8 @@ window.NBA_FEED = {
       "teams": [
         "CHI"
       ],
-      "headline": "ジョシュ・ギディ、月曜の練習に参加　右足首の痛みから復帰へ前進",
-      "headlineEn": "Josh Giddey practices Monday, trending toward return from ankle soreness",
+      "headline": "ジョシュ・ギディ、火曜ニックス戦は出場見込み　右足首の痛みから復帰へ",
+      "headlineEn": "Josh Giddey probable for Tuesday vs. Knicks as ankle improves",
       "date": "2026-12-01",
       "time": "03:42",
       "ts": "2026-12-01T03:42:32+09:00",
@@ -197,8 +222,14 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "右足首の痛みで土曜のペイサーズ戦を欠場したブルズのジョシュ・ギディが、月曜の練習に参加した。火曜（日本時間水曜）のホームでのニックス戦に向け、復帰へ前進している。シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が報じた。",
-      "summaryEn": "Bulls guard Josh Giddey, out for Saturday's win over the Pacers with right ankle soreness, participated in Monday's practice. He is trending toward a return for Tuesday's home game against the Knicks (Wednesday JST). K.C. Johnson of Chicago Sports Network reported the update."
+      "summary": "右足首の痛みで土曜のペイサーズ戦を欠場したブルズのジョシュ・ギディが、火曜（日本時間水曜）のホームでのニックス戦に向け出場見込みとなった。月曜の練習に参加し、復帰へ前進している。NBA公式インジャリーレポートでも出場見込みと記載された。",
+      "summaryEn": "Bulls guard Josh Giddey, out for Saturday's win over the Pacers with right ankle soreness, is listed as probable for Tuesday's home game against the Knicks (Wednesday JST). He participated in Monday's practice, trending toward a return, and the NBA's official injury report also lists him as probable.",
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_03_30PM.pdf"
+        }
+      ]
     },
     {
       "id": "gh-20261201-nuggets-pistons-injury-report",
@@ -2377,7 +2408,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T05:32:44+09:00",
+  "updatedAt": "2026-12-01T05:52:38+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
