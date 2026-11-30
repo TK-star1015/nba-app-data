@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261130-rss-lakers-spurs-playoff-lesson",
+      "level": "rumor",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "レイカーズ、スパーズから学んだプレーオフの教訓　共演者の重要性",
+      "headlineEn": "Lakers learn a playoff lesson from the Spurs: Why co-stars matter",
+      "date": "2026-11-30",
+      "time": "12:50",
+      "ts": "2026-11-30T12:50:36+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50619806/lakers-spurs-luka-wemby-playoff-lesson-mvp",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "NBAカップでスパーズに敗れたレイカーズ。ルカ・ドンチッチ擁するレイカーズとビクター・ウェンバンヤマ擁するスパーズの対戦は、プレーオフさながらの激しさだった。ESPNがこの一戦から、優勝争いにおける共演者の重要性を分析した。",
+      "summaryEn": "The Lakers fell to the Spurs in the NBA Cup. The clash between Luka Doncic’s Lakers and Victor Wembanyama’s Spurs carried playoff-like intensity. ESPN breaks down what the game says about the importance of co-stars in a title chase."
+    },
+    {
       "id": "gh-20261130-harper-return-bucks-start",
       "level": "reported",
       "teams": [
@@ -2467,7 +2487,7 @@ window.NBA_FEED = {
       ]
     }
   ],
-  "updatedAt": "2026-11-30T13:21:00+09:00",
+  "updatedAt": "2026-11-30T13:35:14+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
