@@ -4320,6 +4320,15 @@ function renderPastTop(){
 }
 /* 別ページ風の画面遷移：通常画面（.wrap の他要素）を隠して専用ビューだけを出し、
    先頭へスクロールする。戻るボタンで表示を戻し、元のスクロール位置に復帰する */
+/* 画面遷移専用の即時スクロール：html の scroll-behavior:smooth を一時的に
+   切り、滑らずその場で位置を合わせる（戻る時の復帰が滑る問題の対策。
+   ページ内アンカー等の通常の滑らかスクロールは対象外で従来どおり） */
+function instantScrollTo(y){
+  var de=document.documentElement, prev=de.style.scrollBehavior;
+  de.style.scrollBehavior="auto";
+  window.scrollTo(0,y);
+  de.style.scrollBehavior=prev;
+}
 var pastTopScrollY=0;
 function openPastTop(){
   renderPastTop();
@@ -4331,7 +4340,7 @@ function openPastTop(){
   });
   document.getElementById("pastTopView").hidden=false;
   swapIn(document.getElementById("pastTopView"));
-  window.scrollTo(0,0);
+  instantScrollTo(0);
   /* 画面が切り替わったことをフォーカス位置でも伝える（開くボタンは非表示になるため） */
   var bb=document.getElementById("pastTopBackBtn");
   if(bb){try{bb.focus({preventScroll:true});}catch(e){bb.focus();}}
@@ -4340,7 +4349,7 @@ function closePastTop(){
   var wrap=document.querySelector(".wrap");
   if(wrap)Array.prototype.forEach.call(wrap.children,function(el){el.style.display="";});
   document.getElementById("pastTopView").hidden=true;
-  window.scrollTo(0,pastTopScrollY);
+  instantScrollTo(pastTopScrollY);
   var ob=document.getElementById("pastTopOpenBtn");
   if(ob){try{ob.focus({preventScroll:true});}catch(e){}}
 }
@@ -4693,7 +4702,7 @@ function openEditor(){
   });
   document.getElementById("editorView").hidden=false;
   swapIn(document.getElementById("editorView"));
-  window.scrollTo(0,0);
+  instantScrollTo(0);
   var bb=document.getElementById("editorBackBtn");
   if(bb){try{bb.focus({preventScroll:true});}catch(e){bb.focus();}}
 }
@@ -4701,7 +4710,7 @@ function closeEditor(){
   var wrap=document.querySelector(".wrap");
   if(wrap)Array.prototype.forEach.call(wrap.children,function(el){el.style.display="";});
   document.getElementById("editorView").hidden=true;
-  window.scrollTo(0,editorScrollY);
+  instantScrollTo(editorScrollY);
   var ob=document.getElementById("editorDoorBtn");
   if(ob){try{ob.focus({preventScroll:true});}catch(e){}}
 }
@@ -5062,7 +5071,7 @@ function selectTeam(abbr,open,markRead){
     if(markRead){try{renderFeed();}catch(e){} try{renderDigest();}catch(e){} try{renderPastTop();}catch(e){}}
     /* 入室時は最新（最下部）にスクロールした状態で開く。レイアウト確定後の
        次フレームでもう一度最下部へ合わせる */
-    var toBottom=function(){window.scrollTo(0,document.documentElement.scrollHeight);};
+    var toBottom=function(){instantScrollTo(document.documentElement.scrollHeight);};
     toBottom();
     if(window.requestAnimationFrame)requestAnimationFrame(toBottom);
     var bb=document.getElementById("roomBackBtn");
@@ -5105,7 +5114,7 @@ function finishCloseRoom(){
   roomOpen=false;
   roomNewCount=0;
   document.body.classList.remove("room-open");
-  window.scrollTo(0,roomScrollY);
+  instantScrollTo(roomScrollY);
   var row=document.querySelector('#teamList [data-team="'+roomAbbr+'"]');
   if(row){try{row.focus({preventScroll:true});}catch(e){}}
 }
