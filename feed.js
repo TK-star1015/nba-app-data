@@ -16,8 +16,14 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "契約",
    "top": true,
-   "summary": "FAガードのキャム・トーマスがユタ・ジャズと2年契約を結ぶ見通しだと、ESPNのシャムズ・シャラニアが報じた。ユスフ・ヌルキッチの復帰に伴いロスターのバランスを調整中で、キャリア平均15得点のスコアラーを補強する。枠を空けるためベテランセンターのトニー・ブラッドリーをウェイブするという。",
-   "summaryEn": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, ESPN's Shams Charania reports. With Jusuf Nurkic back in the lineup, the Jazz are balancing the roster by adding the career 15-points-per-game scorer. The team will waive veteran center Tony Bradley to create space."
+   "summary": "FAガードのキャム・トーマスがユタ・ジャズと2年契約を結ぶ見通しだと、ESPNのシャムズ・シャラニアが報じた。ユスフ・ヌルキッチの復帰に伴いロスターのバランスを調整中で、キャリア平均15得点のスコアラーを補強する。枠を空けるためベテランセンターのトニー・ブラッドリーをウェイブするという。なお、ジェイク・フィッシャー記者の報道では、2年目の2027-28シーズンは無保証だという。",
+   "summaryEn": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, ESPN's Shams Charania reports. With Jusuf Nurkic back in the lineup, the Jazz are balancing the roster by adding the career 15-points-per-game scorer. The team will waive veteran center Tony Bradley to create space. Per Jake Fischer of The Stein Line, the second year of the deal (2027-28) is non-guaranteed.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/jazz-to-sign-cam-thomas-waive-tony-bradley.html"
+    }
+   ]
   },
   {
    "id": "gh-20261130-santos-available-clippers",
@@ -1578,8 +1584,8 @@ window.NBA_FEED = {
    "teams": [
     "GSW"
    ],
-   "headline": "カリー、少なくともあと3試合欠場へ　12月3日（木）に再評価",
-   "headlineEn": "Curry out at least three more games; re-evaluation set for next Wednesday",
+   "headline": "カリー、復帰目標は12月8日（火）ペリカンズ戦か12月11日（金）ナゲッツ戦",
+   "headlineEn": "Curry targets Dec. 7 or Dec. 10 return; calls dates realistic",
    "date": "2026-11-28",
    "time": "09:42",
    "ts": "2026-11-28T09:42:00+09:00",
@@ -1588,8 +1594,14 @@ window.NBA_FEED = {
    "reporter": "Anthony Slater",
    "category": "怪我",
    "top": true,
-   "summary": "ウォリアーズがステフィン・カリーを少なくともあと3試合欠場とすると発表した。右腹斜筋断裂のリハビリ中で、現在は個人でのコートワークを行い順調に回復しているという。ジャズ戦後の水曜（日本時間12月3日）に再評価される予定。",
-   "summaryEn": "The Warriors have ruled Stephen Curry out for at least three more games as he rehabs a torn oblique. He is doing individual court work and making progress. He will be re-evaluated again next Wednesday after the Jazz game."
+   "summary": "ウォリアーズがステフィン・カリーを少なくともあと3試合欠場とすると発表した。右腹斜筋断裂のリハビリ中で、現在は個人でのコートワークを行い順調に回復しているという。カリー本人は、12月8日（火）のペリカンズ戦か12月11日（金）のナゲッツ戦での復帰を現実的な目標だと語った。ジャズ戦後の水曜（日本時間12月3日）に再評価される予定。",
+   "summaryEn": "The Warriors have ruled Stephen Curry out for at least three more games as he rehabs a torn oblique. He is doing individual court work and making progress. Curry himself said that returning Dec. 7 at New Orleans or Dec. 10 at home against Denver is a realistic target. He will be re-evaluated again next Wednesday after the Jazz game.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/curry-dec-7-or-dec-10-realistic-target-dates"
+    }
+   ]
   },
   {
    "id": "gh-20261128-embiid-available-pacers",
@@ -2477,7 +2489,7 @@ window.NBA_FEED = {
    ]
   }
  ],
- "updatedAt": "2026-11-30T10:37:17+09:00",
+ "updatedAt": "2026-11-30T10:48:13+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
