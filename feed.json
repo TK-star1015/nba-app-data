@@ -44,8 +44,8 @@
         "LAL",
         "HOU"
       ],
-      "headline": "クロフォード、左膝過伸展でレイカーズ戦を欠場　ブロニー・ジェームズはGリーグへ",
-      "headlineEn": "Crawford out vs. Lakers with hyperextended knee; Bronny James to G League",
+      "headline": "クロフォード、左膝過伸展でレイカーズ戦を欠場　ブロニー・ジェームズはGリーグへ　アダムズは出場可能へ",
+      "headlineEn": "Crawford out vs. Lakers with hyperextended knee; Bronny James to G League; Adams available",
       "date": "2026-12-01",
       "time": "04:00",
       "ts": "2026-12-01T04:00:00+09:00",
@@ -54,16 +54,22 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部11月30日午後2時版）で、日本時間12月1日（火）午前9時30分開始のレイカーズ対ロケッツ戦の出場状況が更新された。ロケッツのアイザイア・クロフォードは左膝の過伸展で欠場し、レイカーズのブロニー・ジェームズはGリーグへ派遣された。クエンティン・グリムスは右指に添え木をしながら出場可能となった。",
-      "summaryEn": "The NBA official injury report (2:00 PM ET, Nov. 30) updated the status for the Lakers-Rockets game, tipping off at 9:30 AM JST on Tuesday, Dec. 1. Rockets forward Isaiah Crawford is out with a hyperextended left knee, and Lakers guard Bronny James is out on G League assignment. Quentin Grimes is available while wearing a splint on his right finger.",
+      "summary": "NBA公式インジャリーレポート（米東部11月30日午後2時版）で、日本時間12月1日（火）午前9時30分開始のレイカーズ対ロケッツ戦の出場状況が更新された。ロケッツのアイザイア・クロフォードは左膝の過伸展で欠場し、レイカーズのブロニー・ジェームズはGリーグへ派遣された。クエンティン・グリムスは右指に添え木をしながら出場可能となった。スティーブン・アダムズは右膝の痛みを抱えながら出場可能となった。",
+      "summaryEn": "The NBA official injury report (2:00 PM ET, Nov. 30) updated the status for the Lakers-Rockets game, tipping off at 9:30 AM JST on Tuesday, Dec. 1. Rockets forward Isaiah Crawford is out with a hyperextended left knee, and Lakers guard Bronny James is out on G League assignment. Quentin Grimes is available while wearing a splint on his right finger. Steven Adams is available while dealing with right knee pain.",
       "roomHeads": {
         "LAL": "ブロニー・ジェームズはGリーグへ　グリムスは出場可能",
-        "HOU": "クロフォード、左膝過伸展で欠場"
+        "HOU": "クロフォード、左膝過伸展で欠場　アダムズは出場可能"
       },
       "roomHeadsEn": {
         "LAL": "Bronny James to G League; Grimes available",
-        "HOU": "Crawford out with hyperextended knee"
-      }
+        "HOU": "Crawford out with hyperextended knee; Adams available"
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/steven-adams-knee-questionable-vs-philadelphia"
+        }
+      ]
     },
     {
       "id": "gh-20261201-george-rest-robinson-questionable-mavericks",
@@ -137,7 +143,7 @@
       "time": "04:06",
       "ts": "2026-12-01T04:06:53+09:00",
       "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/rumors/",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/tyrese-haliburton-set-to-return-on-tuesday-against-cavaliers/93021698007/",
       "reporter": "Shams Charania",
       "category": "怪我",
       "top": true,
@@ -151,31 +157,6 @@
         {
           "label": "RotoWire",
           "url": "https://www.rotowire.com/basketball/headlines/tyrese-haliburton-news-will-play-tuesday-541706"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261201-adams-available-lakers",
-      "level": "official",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "スティーブン・アダムズ、右膝の痛みも火曜レイカーズ戦に出場可能へ",
-      "headlineEn": "Steven Adams available for Monday vs. Lakers despite right knee pain",
-      "date": "2026-12-01",
-      "time": "04:00",
-      "ts": "2026-12-01T04:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "日曜のシクサーズ戦を右膝の痛みで欠場したロケッツのスティーブン・アダムズが、NBA公式インジャリーレポート（米東部11月30日午後2時版）で日本時間12月1日（火）のレイカーズ戦に出場可能とされた。右膝蓋大腿部の痛みを抱えながらの出場となり、復帰でクリント・カペラの負担は軽減される見通し。",
-      "summaryEn": "Rockets center Steven Adams has been upgraded from out to available for Monday's game against the Lakers, per the NBA's official injury report (2 p.m. ET, Nov. 30). Adams missed Saturday's game against the 76ers with right patellofemoral pain and will play through the injury. His return should ease the load on Clint Capela.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/steven-adams-knee-questionable-vs-philadelphia"
         }
       ]
     },
@@ -748,7 +729,7 @@
       "time": "07:46",
       "ts": "2026-11-30T07:46:13+09:00",
       "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/tyler-herro-news-available-for-monday-541548",
+      "url": "https://www.rotowire.com/basketball/headlines/tyler-herro-news-off-injury-report-for-monday-541548",
       "category": "怪我",
       "minor": true,
       "top": false,
