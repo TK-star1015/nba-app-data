@@ -631,7 +631,7 @@ window.NBA_FEED = {
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/cam-thomas-returns-to-the-nba-with-utah/93011915007/",
       "reporter": "Shams Charania",
       "category": "契約",
-      "top": true,
+      "top": false,
       "summary": "FAガードのキャム・トーマスがユタ・ジャズと2年契約を結ぶ見通しだと、ESPNのシャムズ・シャラニアが報じた。ユスフ・ヌルキッチの復帰に伴いロスターのバランスを調整中で、キャリア平均15得点のスコアラーを補強する。枠を空けるためベテランセンターのトニー・ブラッドリーをウェイブするという。なお、ジェイク・フィッシャー記者の報道では、2年目の2027-28シーズンは無保証だという。",
       "summaryEn": "Free agent guard Cam Thomas is signing a two-year deal with the Utah Jazz, ESPN's Shams Charania reports. With Jusuf Nurkic back in the lineup, the Jazz are balancing the roster by adding the career 15-points-per-game scorer. The team will waive veteran center Tony Bradley to create space. Per Jake Fischer of The Stein Line, the second year of the deal (2027-28) is non-guaranteed.",
       "related": [
@@ -1455,7 +1455,7 @@ window.NBA_FEED = {
       "sourceName": "NBC Sports",
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday",
       "category": "怪我",
-      "top": false,
+      "top": true,
       "summary": "バックスの先発センター、マイルズ・ターナーが日曜のサンダー戦で右膝を負傷し、第3クォーター残り9分弱でロッカーへ下がってそのまま復帰しなかった。バックスはMRI検査の結果、右膝内側側副靱帯（MCL）の捻挫と発表し、ターナーは少なくとも6週間離脱して6週間後に再評価を受ける。ターナーが離脱すればケルエル・ウェアが先発センターを務める見込み。",
       "summaryEn": "Bucks starting center Myles Turner injured his right knee in Sunday's game against the Thunder, leaving with just under nine minutes left in the third quarter and not returning. The Bucks announced Monday that an MRI confirmed a sprained right MCL, and Turner will be sidelined for at least six weeks before being re-evaluated. If Turner misses time, Kel'el Ware is expected to start at center.",
       "related": [
@@ -1935,7 +1935,7 @@ window.NBA_FEED = {
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_30PM.pdf",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "バックスはタイラー・ヒーロー（右足の炎症・痛み）、ハイメ・ハケスJr.（右足首のインピンジメント）、カイル・クーズマ（左足の炎症・痛み）の主力3人が、日本時間29日のサンダー戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時30分版）によるもので、バックスは前日のピストンズ戦に続く連戦2日目。カスパラス・ヤクチョニスも左足首の腱鞘炎で同戦を欠場し、離脱期間についての言及はレポートにない。",
       "summaryEn": "The Bucks will be without starters Tyler Herro (right foot inflammation/soreness), Jaime Jaquez Jr. (right ankle impingement) and Kyle Kuzma (left foot inflammation/soreness) for Saturday's game against the Thunder, per the latest edition of the NBA's official injury report (2:30 p.m. ET, Nov. 28). Milwaukee is on the second night of a back-to-back after Friday's loss to the Pistons. Kasparas Jakucionis is also out for the same game with left ankle tenosynovitis, and no timeline was given in the report.",
       "related": [
@@ -2489,7 +2489,7 @@ window.NBA_FEED = {
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/27/warriors-rule-out-stephen-curry-for-at-least-three-more-games/92986773007/",
       "reporter": "Anthony Slater",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ウォリアーズがステフィン・カリーを少なくともあと3試合欠場とすると発表した。右腹斜筋断裂のリハビリ中で、現在は個人でのコートワークを行い順調に回復しているという。カリー本人は、12月8日（火）のペリカンズ戦か12月11日（金）のナゲッツ戦での復帰を現実的な目標だと語った。ジャズ戦後の水曜（日本時間12月3日）に再評価される予定。",
       "summaryEn": "The Warriors have ruled Stephen Curry out for at least three more games as he rehabs a torn oblique. He is doing individual court work and making progress. Curry himself said that returning Dec. 7 at New Orleans or Dec. 10 at home against Denver is a realistic target. He will be re-evaluated again next Wednesday after the Jazz game.",
       "related": [
@@ -2802,7 +2802,7 @@ window.NBA_FEED = {
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T04:49:12+09:00",
+  "updatedAt": "2026-12-01T04:57:10.481409+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
