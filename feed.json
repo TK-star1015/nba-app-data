@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-brown-no-practice-monday",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、練習に不参加　左ハムストリング",
+      "headlineEn": "Jaylen Brown misses Monday practice with left hamstring injury",
+      "date": "2026-12-01",
+      "time": "02:38",
+      "ts": "2026-12-01T02:38:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-doesnt-practice-monday-541661",
+      "reporter": "Ky Carlin",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左ハムストリングの負傷で先週末のペイサーズ戦とロケッツ戦を欠場したジェイレン・ブラウンは、日本時間12月1日のチーム練習にも参加しなかった。MRIでは新たな損傷や再発は確認されていないが、次戦のグリズリーズ戦への出場はまだ決まっておらず、復帰時期の発表もない。",
+      "summaryEn": "Jaylen Brown, sidelined with a left hamstring injury for the weekend's games against the Pacers and Rockets, also missed the team's practice on Monday. An MRI showed no new injury or re-aggravation, but his status for the next game against the Grizzlies remains undecided, and no return timeline has been announced."
+    },
+    {
       "id": "gh-20261201-diawara-gleague-westchester",
       "level": "reported",
       "teams": [
@@ -2450,7 +2470,7 @@
       "summaryEn": "Damian Lillard will miss Friday's game against the Warriors with right calf tightness. Hoops Rumors reported it in its Friday injury notes."
     }
   ],
-  "updatedAt": "2026-12-01T02:34:25+09:00",
+  "updatedAt": "2026-12-01T03:00:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
