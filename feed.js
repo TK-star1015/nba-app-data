@@ -156,7 +156,15 @@ window.NBA_FEED = {
    "category": "怪我",
    "top": false,
    "summary": "スパーズのディラン・ハーパーが、ヒップの負傷で4試合欠場した後、日曜のセルティックス戦で復帰した。ベンチスタートながら27分で21得点、5リバウンド、6アシストを記録した。ミッチ・ジョンソンHCは、体の反応次第では次戦のバックス戦から先発に復帰する可能性もあると話している。 マーベリックスのムサ・シセが、Gリーグ傘下のテキサス・レジェンズへアサインされた。今季は11試合で計38分の出場にとどまっており、実戦経験を積むための措置となる。ダスティ・メイHCは実戦での出場機会が貴重だと話しており、シセはレジェンズの試合で10得点、10リバウンドを記録した。",
-   "summaryEn": "Spurs guard Dylan Harper returned from a hip injury that sidelined him for four games, coming off the bench in Sunday's win over the Celtics. He had 21 points, five rebounds and six assists in 27 minutes. Head coach Mitch Johnson said Harper could return to the starting five as early as Monday's game against the Bucks, depending on how his body responds. Mavericks center Moussa Cisse has been assigned to the G League's Texas Legends to get game reps. He has played just 38 minutes over 11 games this season. Head coach Dusty May called the playing time invaluable, and Cisse had 10 points and 10 rebounds in the Legends' loss to Osceola."
+   "summaryEn": "Spurs guard Dylan Harper returned from a hip injury that sidelined him for four games, coming off the bench in Sunday's win over the Celtics. He had 21 points, five rebounds and six assists in 27 minutes. Head coach Mitch Johnson said Harper could return to the starting five as early as Monday's game against the Bucks, depending on how his body responds. Mavericks center Moussa Cisse has been assigned to the G League's Texas Legends to get game reps. He has played just 38 minutes over 11 games this season. Head coach Dusty May called the playing time invaluable, and Cisse had 10 points and 10 rebounds in the Legends' loss to Osceola.",
+   "roomHeads": {
+    "SAS": "ディラン・ハーパー、ヒップの負傷から復帰",
+    "DAL": "ムサ・シセはGリーグへアサイン"
+   },
+   "roomHeadsEn": {
+    "SAS": "Dylan Harper returns from hip injury",
+    "DAL": "Moussa Cisse assigned to G League"
+   }
   },
   {
    "id": "gh-20261130-jones-exits-raptors-thumb",
@@ -2410,7 +2418,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-11-30T19:33:08+09:00",
+ "updatedAt": "2026-11-30T19:33:37+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
