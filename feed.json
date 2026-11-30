@@ -1,6 +1,70 @@
 {
  "articles": [
   {
+   "id": "gh-20261130-sixers-roster-spot",
+   "level": "rumor",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "シクサーズ、最後のロースター枠の補充を急がず",
+   "headlineEn": "Sixers in no rush to fill final roster spot",
+   "date": "2026-11-30",
+   "time": "15:10",
+   "ts": "2026-11-30T15:10:43+09:00",
+   "sourceName": "RealGM",
+   "url": "https://basketball.realgm.com/wiretap/288284/Sixers-Not-Rushing-To-Fill-Final-Roster-Spot",
+   "reporter": "Marc Stein / Jake Fischer",
+   "category": "契約",
+   "top": false,
+   "minor": true,
+   "summary": "スタインとフィッシャーの報道によると、シクサーズは最後のロースター枠の補充を急いでいないという。プレシーズンにアリエル・フクポルティがアキレス腱を断裂したため、フロントコートの補強が想定される。12月4日からは日割りミニマム契約での補強が可能になる。",
+   "summaryEn": "According to Marc Stein and Jake Fischer, the 76ers are in no hurry to fill their final roster spot. The team would presumably look for frontcourt depth after Ariel Hukporti tore his Achilles in the preseason. The Sixers will be able to sign a pro-rated minimum contract on December 4."
+  },
+  {
+   "id": "gh-20261130-lavine-kings-willing-trade",
+   "level": "rumor",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "キングス、ラビーン放出に前向きとの見方　各球団が想定",
+   "headlineEn": "Kings believed to be willing to trade LaVine",
+   "date": "2026-11-30",
+   "time": "15:06",
+   "ts": "2026-11-30T15:06:19+09:00",
+   "sourceName": "RealGM",
+   "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine",
+   "reporter": "Marc Stein / Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "スタインとフィッシャーの報道によると、リーグ内の各球団はキングスがザック・ラビーンの放出に応じる姿勢だと想定して動いているという。ラビーンは週末、退団を希望しているとの報道を自ら否定したばかり。ラビーンは今季限りの契約で、今季年俸は4,890万ドル。今季は平均20.3得点、3.8リバウンドを記録している。",
+   "summaryEn": "According to Marc Stein and Jake Fischer, teams around the league are operating under the assumption that the Kings are willing to deal Zach LaVine. LaVine shot down reports over the weekend that he was unhappy in Sacramento and looking to be dealt. He is in the final year of his contract, making $48.9 million this season, and is averaging 20.3 points and 3.8 rebounds.",
+   "related": [
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261130-jenkins-bucks-role",
+   "level": "rumor",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "バックスがサラリーキャップ違反で処分ならジェンキンスHCの発言力拡大へ",
+   "headlineEn": "Jenkins to gain bigger voice in Bucks if team is punished over cap circumvention",
+   "date": "2026-11-30",
+   "time": "15:00",
+   "ts": "2026-11-30T15:00:47+09:00",
+   "sourceName": "RealGM",
+   "url": "https://basketball.realgm.com/wiretap/288282/Taylor-Jenkins-To-Take-Larger-Role-Within-Bucks-If-They-Get-Punished-For-Circumventing-Salary-Cap",
+   "reporter": "Marc Stein / Jake Fischer",
+   "category": "話題",
+   "top": false,
+   "summary": "スタインとフィッシャーの報道によると、バックスがサラリーキャップの迂回で処分を受けた場合、テイラー・ジェンキンスHCが球団内で「非常に大きな発言力」を持つことになるという。リーグは今夏に結ばれたゲイリー・トレントJr.の4年6,400万ドル契約を巡る経緯を調査中で、今月初めにはバックスやトレント側への処分が見込まれると報じられた。ジェンキンスHCは2026年4月に6年契約を結んだばかり。",
+   "summaryEn": "According to Marc Stein and Jake Fischer, Bucks head coach Taylor Jenkins would be given a \"very loud voice\" within the organization if the team is punished for circumventing the salary cap. The league is investigating the circumstances around Gary Trent Jr.'s four-year, $64 million deal signed last summer; earlier this month it was reported the Bucks and/or Trent's Klutch representatives are expected to be punished. Jenkins signed a six-year deal with Milwaukee in April 2026."
+  },
+  {
    "id": "gh-20261130-gossip-nori-morant-note",
    "level": "gossip",
    "teams": [
@@ -1175,6 +1239,10 @@
     {
      "label": "RealGM",
      "url": "https://basketball.realgm.com/wiretap/288269/Zach-LaVine-Shoots-Down-Report-Hes-Unhappy-In-Sacramento"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine"
     }
    ]
   },
@@ -2542,7 +2610,7 @@
    ]
   }
  ],
- "updatedAt": "2026-11-30T15:05:00+09:00",
+ "updatedAt": "2026-11-30T15:25:52+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
