@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-11-28T03:58:00+09:00",
+ "updatedAt": "2026-11-30T10:20:12+09:00",
  "notices": [
+  {
+   "id": "n20261130-favorites",
+   "date": "2026-11-30",
+   "title": "お気に入り登録で情報が増えます",
+   "titleEn": "Favorites show you more",
+   "body": "チームをお気に入りに追加すると、そのチームの部屋では、練習参加や出場ステータスの小さな変化など、細かい動きも含めて情報が表示されます。追加していないチームの部屋では、報道ベースの主要な情報のみが表示されます。好きなチームは、ぜひお気に入りに追加してください。",
+   "bodyEn": "Add a team to your favorites and its room will show everything, including small updates like practice participation and minor status changes. Rooms for teams you haven't added show only the main, reported-level news. Be sure to favorite the teams you follow."
+  },
   {
    "id": "n20261128-update-restart",
    "date": "2026-11-28",
