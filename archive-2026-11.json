@@ -2,6 +2,129 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261128-santos-exits-blazers-knee",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ギー・サントス、左膝の痛みで土曜ブレイザーズ戦を途中退場",
+      "headlineEn": "Gui Santos exits Saturday's game vs. Blazers with left knee soreness",
+      "date": "2026-11-28",
+      "sourceName": "DraftKings Network",
+      "url": "https://dknetwork.draftkings.com/2026/11/27/what-happened-to-gui-santos-live-injury-updates-for-warriors-vs-trail-blazers-on-friday-11-27-26/",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ギー・サントスが土曜のブレイザーズ戦で左膝の痛みのため途中退場し、そのまま復帰しなかった。チームのPRが試合中に欠場継続を発表した。退場までに8分間で5得点・2リバウンド・1スティール。サントスは今季ここまで左膝の腱炎に悩まされており、同じ箇所の再発となる。次戦以降の出場可否はまだ発表されていない。",
+      "summaryEn": "Gui Santos exited Saturday's game against the Trail Blazers with left knee soreness and did not return, with the team PR announcing during the game that he was done for the night. He had five points, two rebounds and a steal in eight minutes before leaving. Santos has battled left knee tendinitis all season, making this a recurrence of the same issue. His status for upcoming games has not been announced yet.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/gui-santos-will-not-return-due-to-knee-soreness"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261128-gossip-doncic-stjean",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、アシスタントコーチのハイタッチを無視　口論の動画が拡散",
+      "headlineEn": "Luka Doncic snubs assistant coach's high-five in viral sideline exchange",
+      "summary": "スパーズ戦の第1クォーター終了間際、ルカ・ドンチッチがアシスタントコーチのグレッグ・セント・ジーンのハイタッチを素通りし、振り返って言葉を交わす場面が拡散した。動画は40万回以上再生され、ドンチッチのベンチでの態度に注目が集まっている。",
+      "summaryEn": "At the end of the first quarter against the Spurs, Luka Doncic blew past assistant coach Greg St. Jean's high-five, turned back and exchanged words. The clip has topped 400,000 views, drawing attention to Doncic's sideline demeanor.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T22:27:50+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/luka_doncic_goes_viral_for_heated_exchange_with_lakers_assistant_coach/s1_17664_44630817",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-wembanyama-we-oui",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、「we＝ウィ」ジョークで笑い誘う　シャックいじりも",
+      "headlineEn": "Victor Wembanyama cracks 'we-oui' joke, teases Shaq after Spurs win",
+      "summary": "レイカーズ戦後のNBA on Primeで、ビクター・ウェンバンヤマが「we」を連発したことを指摘され「フランス語を話してるの？」と返し、フランス語の数え歌でスタジオを笑わせた。ドウェイン・ウェイドにシャキール・オニールと比較され「フリースローだけはシャックそっくり」と自虐ジョークも飛ばした。",
+      "summaryEn": "After the Spurs' win over the Lakers, Victor Wembanyama joked on NBA on Prime that 'we' sounds like the French 'oui' and led the crew in counting in French. Compared to Shaquille O'Neal by Dwyane Wade, he quipped that he's just like Shaq 'free-throw-shooting-wise.'",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T17:12:52+09:00",
+      "sourceName": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2042170/victor-wembanyama-talks-luka-doncic-san-antonio-spurs-nba/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-booker-doomsday-pe",
+      "level": "gossip",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デビン・ブッカー、ドクター・ドゥーム仕様の「Book 2」PEを披露",
+      "headlineEn": "Devin Booker unveils Doctor Doom-inspired Book 2 PE",
+      "summary": "マーベル映画『アベンジャーズ：ドゥームズデイ』の公開を控え、デビン・ブッカーがドクター・ドゥームをイメージしたメタリックグリーンの「Nike Book 2 “Doomsday”」PEをマーベリックス戦で披露した。ハロウィーンにはドゥームとMF DOOMを融合させたマスクも着用しており、今回のシューズはその延長線上にある。現時点ではブッカー専用のPEで、一般発売の予定は発表されていない。",
+      "summaryEn": "Ahead of Marvel's Avengers: Doomsday hitting theaters, Devin Booker debuted a metallic-green, Doctor Doom-inspired \"Nike Book 2 'Doomsday'\" PE in Friday's game against the Mavericks. It follows the mask blending Doctor Doom and MF DOOM he wore on Halloween. For now it is a Booker-only player exclusive, with no retail release announced.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T12:47:22+09:00",
+      "sourceName": "Sneaker News",
+      "url": "https://sneakernews.com/2026/11/27/nike-book-2-doomsday/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-ziaire-williams-community",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ザイア・ウィリアムズ、地元LAで感謝祭イベント　クリスマスの慈善企画も予告",
+      "headlineEn": "Ziaire Williams hosts Thanksgiving event for kids back home in LA",
+      "summary": "レイカーズ加入後初めて地元ロサンゼルスで迎える感謝祭。ザイア・ウィリアムズは先週、イングルウッド高校で約150人の子どもたちを招いた感謝祭イベントを開催した。ドラフト以来毎年続ける恒例行事で、クリスマスのプレゼント企画や学校向けの活動も計画中だと明かした。",
+      "summaryEn": "Spending his first Thanksgiving back home in Los Angeles as a Laker, Ziaire Williams hosted about 150 kids at a Thanksgiving event at Inglewood High last week, a tradition he has kept every year since being drafted. He also teased Christmas giveaways and school programs in the works.",
+      "date": "2026-11-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/27/sports/lakers-ziaire-williams-community-events-los-angeles/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-hart-lebron-golf",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ケビン・ハート、ゴルフ舌戦でレブロンに宣戦布告「ゴルフ場では俺がキング」",
+      "headlineEn": "Kevin Hart fires back at LeBron James in golf trash talk: \"I'll be your king on the course\"",
+      "summary": "レブロン・ジェームズが「ハートにゴルフで勝てると思う人は助けが必要」とInstagramに投稿したのに対し、ケビン・ハートは金曜日に「ゴルフ場では『キング』の称号は通用しない。俺がお前のキングになる」と返信した。2人はYouTubeでのゴルフ対決を計画している。",
+      "summaryEn": "After LeBron James posted that anyone who thinks Kevin Hart can beat him at golf \"needs help,\" Hart fired back on Friday, saying the \"King\" nickname doesn't apply on the golf course — \"I will be your KING.\" The pair are planning a YouTube golf showdown.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T23:45:18+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/general_sports/articles/i_will_be_your_king_kevin_hart_calls_out_big_head_lebron_james_over_golf_rivalry/s1_17664_44631069",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-haliburton-gender-reveal",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、第一子は女の子と発表　ピンクの紙吹雪で性別明かす",
+      "headlineEn": "Tyrese Haliburton reveals first child is a girl in pink-confetti gender reveal",
+      "summary": "11月24日に第一子の妊娠を発表したタイリース・ハリバートン夫妻が性別発表の動画を投稿し、バスケットコートの「BABY HALI」の飾りの前でピンクの紙吹雪を上げて女の子であることを明かした。出産は2027年春の予定で、ケイトリン・クラークは「Fever 2050 let's ride」と反応した。",
+      "summaryEn": "Three days after announcing their first pregnancy, Tyrese Haliburton and his wife Jade shared a gender-reveal video: pink confetti in front of a 'BABY HALI' display on a basketball court announced a baby girl, due in spring 2027. Caitlin Clark joked, 'Fever 2050 let's ride.'",
+      "date": "2026-11-28",
+      "sourceName": "NDTV",
+      "url": "https://sports.ndtv.com/us/nba/fever-2050-let-s-ride-caitlin-clark-s-hilarious-message-after-tyrese-haliburton-reveals-baby-s-gender-12390487",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261127-rss-nba-cup-bracket-watch",
       "level": "rumor",
       "teams": [],
