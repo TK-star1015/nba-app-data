@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-adams-available-lakers",
+      "level": "official",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "スティーブン・アダムズ、右膝の痛みも火曜レイカーズ戦に出場可能へ",
+      "headlineEn": "Steven Adams available for Monday vs. Lakers despite right knee pain",
+      "date": "2026-12-01",
+      "time": "04:00",
+      "ts": "2026-12-01T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "日曜のシクサーズ戦を右膝の痛みで欠場したロケッツのスティーブン・アダムズが、NBA公式インジャリーレポート（米東部11月30日午後2時版）で日本時間12月1日（火）のレイカーズ戦に出場可能とされた。右膝蓋大腿部の痛みを抱えながらの出場となり、復帰でクリント・カペラの負担は軽減される見通し。",
+      "summaryEn": "Rockets center Steven Adams has been upgraded from out to available for Monday's game against the Lakers, per the NBA's official injury report (2 p.m. ET, Nov. 30). Adams missed Saturday's game against the 76ers with right patellofemoral pain and will play through the injury. His return should ease the load on Clint Capela.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/steven-adams-knee-questionable-vs-philadelphia"
+        }
+      ]
+    },
+    {
       "id": "gh-20261201-powell-no-practice-monday",
       "level": "reported",
       "teams": [
@@ -2648,7 +2673,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T04:13:07+09:00",
+  "updatedAt": "2026-12-01T04:16:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
