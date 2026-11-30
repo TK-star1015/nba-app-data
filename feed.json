@@ -2449,9 +2449,35 @@
    "top": false,
    "summary": "ブレイザーズのデニ・アブディヤが、月曜のペリカンズ戦で前半のみの出場にとどまった。地元記者のショーン・ハイキンによると、後半開始前のウォームアップで膝の状態を試したが全速で走ることができず、ロッカールームへ戻った。アブディヤは今季平均25.2得点でチームトップの成績を残している。",
    "summaryEn": "Trail Blazers forward Deni Avdija was limited to the first half of Sunday's game against the Pelicans. According to beat writer Sean Highkin, Avdija came out for second-half warmups to test his knee but could not run at full speed and walked back to the locker room. He leads Portland at 25.2 points per game this season."
+  },
+  {
+   "id": "gh-20261130-jones-exits-raptors-thumb",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "スペンサー・ジョーンズ、左手親指捻挫で月曜ラプターズ戦を途中退場",
+   "headlineEn": "Spencer Jones exits Sunday's game vs. Raptors with sprained left thumb",
+   "date": "2026-11-30",
+   "time": "10:28",
+   "ts": "2026-11-30T10:28:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "reporter": "Bennett Durando",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ナゲッツのスペンサー・ジョーンズが、月曜のラプターズ戦で左手親指を捻挫し、途中退場した。ベンチから11分間の出場で無得点に終わった。デンバー・ポストのベネット・デュランド記者が伝えた。",
+   "summaryEn": "Nuggets forward Spencer Jones exited Sunday's game against the Raptors with a sprained left thumb and did not return. Jones played 11 minutes off the bench and went scoreless before leaving, The Denver Post's Bennett Durando reports.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-11-30T10:35:19+09:00",
+ "updatedAt": "2026-11-30T10:37:17+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
