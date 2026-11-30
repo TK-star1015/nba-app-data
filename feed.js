@@ -938,6 +938,41 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261130-gossip-hawks-troll-knicks-many-men",
+      "level": "gossip",
+      "teams": [
+        "ATL",
+        "NYK"
+      ],
+      "headline": "ホークス、MSGでニックスを煽る　ロッカーに響いた「Many Men」",
+      "headlineEn": "Hawks Troll Knicks at MSG With Locker-Room \"Many Men\"",
+      "summary": "ホークスが王者ニックスを132-108で粉砕したあと、ビジターロッカーで50セントの「Many Men」を大音量で流し、記者会見場まで聞こえるほどだったとNYデイリーニュースが報じた。昨季プレーオフで2勝1敗から逆転負けした借りを返すかのような煽りだった。",
+      "summaryEn": "After routing the champion Knicks 132-108, the Hawks blasted 50 Cent's \"Many Men\" in the visitors' locker room so loud it could be heard from the press conference room, per the New York Daily News — payback for blowing a 2-1 lead in last season's playoffs.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T20:15:54+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-hawks-embarrassing-loss/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-lendeborg-bettors-social-media",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、SNS削除の理由は「ギャンブラーからの罵声」",
+      "headlineEn": "Yaxel Lendeborg Says Bettors Drove Him Off Social Media",
+      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグがSFクロニクル紙に、SNSを削除した理由を明かした。「昔はコメントを読むのが面白かったけど、今はただの文句ばかり。ほとんどがギャンブラー」と語り、賭けに絡む罵声が選手を追い詰めている現実を吐露した。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg told the SF Chronicle why he deleted his social media: \"It used to be funny to read. Now it's just a bunch of complaining. The majority of it is bettors.\" His honest words show how gambling-fueled abuse is wearing players down.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T11:42:59+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-bettors-delete-social-media/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261129-harris-december-debut",
       "level": "reported",
       "teams": [
@@ -2352,7 +2387,7 @@ window.NBA_FEED = {
       "summaryEn": "Damian Lillard will miss Friday's game against the Warriors with right calf tightness. Hoops Rumors reported it in its Friday injury notes."
     }
   ],
-  "updatedAt": "2026-11-30T23:35:00+09:00",
+  "updatedAt": "2026-12-01T00:00:23+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2390,4 +2425,5 @@ window.NBA_FEED = {
     "gh-20261129-santos-questionable-clippers",
     "gh-20261129-rss-knicks-cup-elimination"
   ]
-};
+}
+;
