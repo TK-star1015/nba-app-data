@@ -2406,9 +2406,60 @@ window.NBA_FEED = {
       "url": "https://www.talkbasket.net/230810-trae-young-i-feel-bad-for-fans-who-think-were-the-same-old-wizards",
       "genre": "ドロドロ",
       "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-vanessa-bryant-lebron-memorial",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ヴァネッサ・ブライアント、レブロンの追悼式欠席めぐる臆測を一蹴「私をゴシップに巻き込むな」",
+      "headlineEn": "Vanessa Bryant shuts down claim about LeBron and Kobe memorial: 'Leave me out of your gossip'",
+      "summary": "2020年のコービー・ブライアントとジアナの追悼式にレブロン・ジェームズを招きたくなかったというポッドキャストでの主張に対し、ヴァネッサ・ブライアントがInstagramで反論した。「招待した。欠席は本人の判断」とし、「私をゴシップに巻き込むな」と締めくくった。",
+      "summaryEn": "Vanessa Bryant pushed back on a podcast claim that she didn't want LeBron James at the 2020 memorial for Kobe and Gianna Bryant. In an Instagram Story she said she invited him and his absence was his own choice, adding: 'Leave me out of your gossip.'",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T14:29:44+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/leave-me-out-of-your-gossip-vanessa-bryant-shuts-down-2020-kobe-and-gianna-bryant-memorial-claim-involving-lebron-james-12394993",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-cousins-doncic-punishment",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "デマーカス・カズンズ、ドンチッチのファン騒動でNBAの対応を批判「俺なら処分されていた」",
+      "headlineEn": "DeMarcus Cousins calls out NBA over Doncic fan incident: 'If that was me, I'd be punished'",
+      "summary": "スパーズ戦でルカ・ドンチッチが観客にリストバンドを投げた騒動をめぐり、デマーカス・カズンズが番組「Run It Back」でNBAの対応を批判した。「自分やドレイモンド・グリーンなら処分されていた」とし、リーグの処分基準の一貫性を疑問視した。",
+      "summaryEn": "DeMarcus Cousins criticized the NBA's handling of Luka Doncic's wristband exchange with a Spurs fan, saying he or Draymond Green would have been punished. On 'Run It Back' he questioned the league's consistency on discipline.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T03:28:04+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/i_got_fined_and_suspended_ex_nba_all_star_calls_out_nbas_preferential_treatment_for_luka_doncic_after_fan_incident/s1_17730_44642092",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-warriors-game-blouses",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "LAC"
+      ],
+      "headline": "ウォリアーズ、逆転勝利をチャペルの名ゼリフで祝う「GAME, BLOUSES」",
+      "headlineEn": "Warriors celebrate comeback win with Dave Chappelle's 'GAME, BLOUSES'",
+      "summary": "クリッパーズに16点差を逆転し、ギ・サントスのブザービーターで勝利したウォリアーズが、公式Instagramでチャペル・ショーの名ゼリフ「GAME, BLOUSES」を引用して勝利を祝った。サントスは決勝プレーについて「カーHCの指示通りではなかった」とも明かしている。",
+      "summaryEn": "After Gui Santos's buzzer-beater capped a 16-point comeback over the Clippers, the Warriors celebrated on Instagram with Dave Chappelle's famous 'GAME, BLOUSES' line. Santos also revealed the winning play wasn't the one coach Steve Kerr drew up.",
+      "date": "2026-11-30",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/dave-chappelle-reference-win-clippers/",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
-  "updatedAt": "2026-12-01T05:52:38+09:00",
+  "updatedAt": "2026-12-01T06:00:17+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
