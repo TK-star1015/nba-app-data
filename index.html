@@ -995,10 +995,18 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
    遷移中・表示中は横方向のはみ出しでページが横スクロールしないよう地を抑える
    （overflow:clip はスクロールコンテナを作らないため sticky ヘッダーは維持される） */
 body.room-open{overflow-x:clip}
-@keyframes room-slide-in{from{transform:translateX(100%)}to{transform:translateX(0)}}
-@keyframes room-slide-out{from{transform:translateX(0)}to{transform:translateX(100%)}}
-#roomView.room-slide-in{animation:room-slide-in .3s cubic-bezier(.32,.72,.28,1)}
-#roomView.room-slide-out{animation:room-slide-out .26s cubic-bezier(.32,.72,.28,1) forwards}
+/* 開閉は base 状態（閉＝右の画面外）⇔ .room-shown（開）を transition で
+   行き来させる（開 .3s／閉 .26s、どちらも ease-out 系）。keyframes 方式と
+   違い、開いている途中で戻しても transition が現在位置からそのまま反転
+   するためカクつかない。スライドはモバイル側だけの話なので transform と
+   transition は 1024px 以下にだけ付け、PC の2ペイン表示には一切付けない */
+@media(max-width:1024px){
+  #roomView{transform:translateX(100%);transition:transform .26s cubic-bezier(.32,.72,.28,1)}
+  #roomView.room-shown{transform:translateX(0);transition-duration:.3s}
+}
+@media (prefers-reduced-motion: reduce){
+  #roomView{transition:none}
+}
 .room-head{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 12px;background:var(--room-bar);border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0}
 .room-back{flex:none;width:36px;height:36px;margin-left:-6px;border:0;background:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
 .room-back:active{background:var(--line)}
@@ -5035,8 +5043,9 @@ function selectTeam(abbr,open,markRead){
          最新（最下部）に合わせる。画面遷移・スライド・入室音は出さない */
       roomPane=true;
       var roomElD=document.getElementById("roomView");
+      cancelRoomClose(roomElD);
       roomElD.hidden=false;
-      roomElD.classList.remove("room-slide-in","room-slide-out");
+      roomElD.classList.remove("room-shown");
       renderGrid();
       if(markRead){try{renderFeed();}catch(e){} try{renderDigest();}catch(e){} try{renderPastTop();}catch(e){}}
       var toPaneBottom=function(){roomElD.scrollTop=roomElD.scrollHeight;};
@@ -5058,11 +5067,16 @@ function selectTeam(abbr,open,markRead){
       el.style.display="none";
     });
     var roomEl=document.getElementById("roomView");
+    /* 閉じる途中で別の部屋を開いた場合は、進行中の閉じ処理（タイマーと
+       transitionend 待ち）を取り消してから開く */
+    cancelRoomClose(roomEl);
     roomEl.hidden=false;
     roomOpen=true;
-    /* 入室は右からスライドイン（LINEの画面遷移）。入室音もタップを起点に鳴らす */
-    roomEl.classList.remove("room-slide-out");
-    roomEl.classList.add("room-slide-in");
+    /* 入室は右からスライドイン（LINEの画面遷移）。base 状態（画面外）の
+       レイアウトを一度確定させてから .room-shown を付け、transition で
+       滑らかに開く。入室音もタップを起点に鳴らす */
+    void roomEl.offsetWidth;
+    roomEl.classList.add("room-shown");
     document.body.classList.add("room-open");
     playRoomSound();
     renderGrid();
@@ -5084,27 +5098,43 @@ function selectTeam(abbr,open,markRead){
   if((roomOpen||roomPane)&&roomAbbr===abbr)renderRoom();
 }
 /* 戻る：ルームを右へスライドアウトさせてから通常画面を戻し、一覧の元の
-   スクロール位置に復帰する（LINEの退室感）。モーション抑制設定の時は
-   アニメーションを待たず即座に戻す。二重実行は roomClosing で防ぐ */
+   スクロール位置に復帰する（LINEの退室感）。閉じは .room-shown を外す
+   だけ（base 状態への transition が現在位置から反転して滑らかに閉じる）
+   で、後始末は transitionend か保険のタイマーで確実に完了させる。
+   モーション抑制設定の時はアニメーションを待たず即座に戻す。
+   二重実行は roomClosing で防ぐ */
 var roomClosing=false;
+var roomCloseTimer=null;
+var roomCloseEndHandler=null;
+/* 進行中の閉じ処理を取り消す（閉じる途中で開き直した時・画面幅が境界を
+   またいで表示モードが切り替わった時に、遅れてきた後始末が表示中の
+   ルームを隠してしまわないようにするため） */
+function cancelRoomClose(roomEl){
+  if(roomCloseTimer){clearTimeout(roomCloseTimer);roomCloseTimer=null;}
+  if(roomCloseEndHandler&&roomEl){roomEl.removeEventListener("transitionend",roomCloseEndHandler);roomCloseEndHandler=null;}
+  roomClosing=false;
+}
 function closeRoom(){
   if(!roomOpen||roomClosing)return;
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if(reduce){finishCloseRoom();return;}
   roomClosing=true;
   var roomEl=document.getElementById("roomView");
-  roomEl.classList.remove("room-slide-in");
-  roomEl.classList.add("room-slide-out");
-  var done=false;
-  var finish=function(){if(done)return;done=true;roomEl.removeEventListener("animationend",onEnd);finishCloseRoom();};
-  var onEnd=function(e){if(e.target===roomEl)finish();};
-  roomEl.addEventListener("animationend",onEnd);
-  setTimeout(finish,320);
+  roomEl.classList.remove("room-shown");
+  var finish=function(){
+    if(!roomClosing)return;
+    cancelRoomClose(roomEl);
+    finishCloseRoom();
+  };
+  roomCloseEndHandler=function(e){if(e.target===roomEl&&e.propertyName==="transform")finish();};
+  roomEl.addEventListener("transitionend",roomCloseEndHandler);
+  roomCloseTimer=setTimeout(finish,340);
 }
 function finishCloseRoom(){
-  roomClosing=false;
-  var roomEl=document.getElementById("roomView");
-  roomEl.classList.remove("room-slide-out","room-slide-in");
+  var roomEl0=document.getElementById("roomView");
+  cancelRoomClose(roomEl0);
+  var roomEl=roomEl0;
+  roomEl.classList.remove("room-shown");
   var wrap=document.querySelector(".wrap");
   if(wrap)Array.prototype.forEach.call(wrap.children,function(el){el.style.display="";});
   /* 入室時に隠した一覧ペイン（.teams-panes の中）も戻す */
@@ -5525,7 +5555,8 @@ function syncRoomPane(){
       if(wrap)Array.prototype.forEach.call(wrap.children,function(el){el.style.display="";});
       var lp=document.querySelector(".teams-panes .teams-list-pane");
       if(lp)lp.style.display="";
-      roomEl.classList.remove("room-slide-in","room-slide-out");
+      cancelRoomClose(roomEl);
+      roomEl.classList.remove("room-shown");
       document.body.classList.remove("room-open");
       roomOpen=false;
       roomNewCount=0;
@@ -5660,6 +5691,63 @@ function feedSearchEnsure(){
   FEED_ARTICLE_PAIR._jaLen=ARTICLES_JA.length;
   FEED_ARTICLE_PAIR._enLen=ARTICLES_EN.length;
 }
+/* ===== 検索の正規化と選手名辞書（2026-11-29 TK承認）=====
+   照合はクエリ側・記事側の両方を同じ規則で正規化してから部分一致させる：
+   ・ラテン文字は小文字化し、ダイアクリティカルマークを除く（Dončić→doncic。
+     NFD 分解で結合文字を落とし、日本語の濁点は NFC で元どおりに戻す）
+   ・区切り（空白・「・」・「＝」・ピリオド・ハイフン・引用符）は除去して
+     連結する（「ルカドンチッチ」でも「ルカ・ドンチッチ」の記事に当たる） */
+function feedNormText(s){
+  return String(s||"")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g,"").normalize("NFC")
+    .toLowerCase()
+    .replace(/[\s・=＝.．\-‐'’]+/g,"");
+}
+/* 英名⇔カタカナ名の対応表（選手名表記ルールの辞書）。クエリが辞書の
+   形（フルネーム／姓のみ／名のみ、英名・カタカナ名のどちら）と結び付いたら、
+   その選手の形を照合候補に加える（英語名でカタカナ記事が、カタカナ名で
+   EN 見出し・要約がヒットする）。結び付きの判定規則は feedTokenNeedles 側 */
+var PLAYER_NAME_DICT=[
+["Giannis Antetokounmpo","ヤニス・アデトクンボ"],["OG Anunoby","OG・アヌノビー"],["LaMelo Ball","ラメロ・ボール"],["Charles Barkley","チャールズ・バークリー"],["Dillon Brooks","ディロン・ブルックス"],["Jaylen Brown","ジェイレン・ブラウン"],["Mikel Brown Jr.","ミケル・ブラウンJr."],["Jalen Brunson","ジェイレン・ブランソン"],["Jimmy Butler","ジミー・バトラー"],["Trevor Booker","トレバー・ブッカー"],["Cade Cunningham","ケイド・カニングハム"],["Donovan Clingan","ドノバン・クリンガン"],["Nique Clifford","ニーク・クリフォード"],["Stephen Curry","ステフィン・カリー"],["Anthony Davis","アンソニー・デイビス"],["Moussa Diabaté","ムサ・ディアバテ"],["Luka Dončić","ルカ・ドンチッチ"],["Kevin Durant","ケビン・デュラント"],["Joel Embiid","ジョエル・エンビード"],["Markelle Fultz","マーケル・フルツ"],["Paul George","ポール・ジョージ"],["Draymond Green","ドレイモンド・グリーン"],["Rui Hachimura","八村塁"],["Tyrese Haliburton","タイリース・ハリバートン"],["Tyler Herro","タイラー・ヒーロー"],["Chet Holmgren","チェット・ホルムグレン"],["Kyrie Irving","カイリー・アービング"],["Allen Iverson","アレン・アイバーソン"],["GG Jackson","GGジャクソン"],["Jaime Jaquez Jr.","ハイメ・ハケスJr."],["Kasparas Jakucionis","カスパラス・ヤクチョニス"],["LeBron James","レブロン・ジェームズ"],["Eddie Johnson","エディ・ジョンソン"],["Kyle Kuzma","カイル・クーズマ"],["Kawhi Leonard","カワイ・レナード"],["Brook Lopez","ブルック・ロペス"],["Zeke Nnaji","ジーク・ナジ"],["Shaquille O'Neal","シャキール・オニール"],["Kevin Porter Jr.","ケビン・ポーターJr."],["Julius Randle","ジュリアス・ランドル"],["Austin Reaves","オースティン・リーブス"],["Jayson Tatum","ジェイソン・テイタム"],["Victor Wembanyama","ビクター・ウェンバンヤマ"],["Caleb Wilson","ケイレブ・ウィルソン"],["Guerschon Yabusele","ゲルション・ヤブセレ"],["Yang Hansen","ヤン・ハンセン"],["Paolo Banchero","パオロ・バンケロ"],["Donte DiVincenzo","ドンテ・ディビンチェンゾ"],["Jalen Duren","ジェイレン・デューレン"],["Anthony Edwards","アンソニー・エドワーズ"],["Cooper Flagg","クーパー・フラッグ"],["Jared McCain","ジャレッド・マケイン"],["CJ McCollum","CJ・マッカラム"],["T.J. McConnell","T.J.・マコネル"],["Jaden McDaniels","ジェイデン・マクダニエルズ"],["Ja Morant","ジャ・モラント"],["Dejounte Murray","デジョンテ・マレー"],["Jamal Murray","ジャマール・マレー"],["Keegan Murray","キーガン・マレー"],["Asa Newell","エイサ・ニューウェル"],["Mason Plumlee","メイソン・プラムリー"],["Kristaps Porziņģis","クリスタプス・ポルジンギス"],["Alex Sarr","アレックス・サール"],["Nikola Topić","ニコラ・トピッチ"],["Karl-Anthony Towns","カール＝アンソニー・タウンズ"],["Cason Wallace","ケイソン・ウォレス"],["Russell Westbrook","ラッセル・ウェストブルック"],["Coby White","コービー・ホワイト"],["Jalen Williams","ジェイレン・ウィリアムズ"],["Devin Booker","デビン・ブッカー"],["De'Aaron Fox","ディアロン・フォックス"],["Shai Gilgeous-Alexander","シェイ・ギルジャス＝アレクサンダー"],["James Harden","ジェームズ・ハーデン"],["Nikola Jokić","ニコラ・ヨキッチ"],["Damian Lillard","デイミアン・リラード"],["Evan Mobley","エバン・モーブリー"],["Chris Paul","クリス・ポール"],["Domantas Sabonis","ドマンタス・サボニス"],["Alperen Şengün","アルペレン・シェングン"],["Pascal Siakam","パスカル・シアカム"],["Klay Thompson","クレイ・トンプソン"],["Ausar Thompson","アサー・トンプソン"],["Franz Wagner","フランツ・ワグナー"],["Moritz Wagner","モリッツ・ワグナー"],["Jacoby Walter","ジャコビー・ウォルター"],["Zion Williamson","ザイオン・ウィリアムソン"],["Trae Young","トレイ・ヤング"],["JJ Redick","JJ・レディック"],["Doc Rivers","ドック・リバース"]
+];
+/* 辞書の索引：各選手について、正規化済みの全ての形（両言語のフルネームと
+   区切りごとの部分）を forms に持つ。英名は空白・ピリオド・ハイフンで、
+   カタカナ名は「・」「＝」で割って姓・名の部分も形に含める */
+var PLAYER_NAME_INDEX=PLAYER_NAME_DICT.map(function(pair){
+  var forms=[];
+  /* 1文字の形（T.J. の T と J 等）は索引に入れない：相互の部分一致で
+     あらゆる英名クエリに誤爆するため */
+  function addForm(f){f=feedNormText(f);if(f.length>=2&&forms.indexOf(f)<0)forms.push(f);}
+  addForm(pair[0]); addForm(pair[1]);
+  pair[0].split(/[\s.\-]+/).forEach(addForm);
+  pair[1].split(/[・＝=]/).forEach(addForm);
+  return {forms:forms};
+});
+var feedNeedleCache={};
+/* クエリ1語ぶんの照合候補（needles）：その語自体に加え、辞書で結び付く
+   選手の形。結び付きの判定は「完全一致」「クエリが辞書の形の一部」
+   「3文字以上の辞書の形がクエリの一部」のいずれか。2文字の形（Ja、
+   OG、ジャ等）は完全一致の時だけ結び付け、候補（needles）にも使わない
+   ——「James」が「ja」を含むせいで Morant に誤爆したり、候補「ジャ」が
+   「ジャズ」の記事に当たったりするのを防ぐためで、2文字名の選手は
+   フルネームの形で記事に当たる。結果は語ごとに覚える */
+function feedTokenNeedles(tok){
+  var cached=feedNeedleCache[tok];
+  if(cached)return cached;
+  var needles=[tok];
+  if(tok.length>=2){
+    PLAYER_NAME_INDEX.forEach(function(e){
+      var hit=false;
+      for(var i=0;i<e.forms.length;i++){
+        var f=e.forms[i];
+        if(f===tok||f.indexOf(tok)>=0||(f.length>=3&&tok.indexOf(f)>=0)){hit=true;break;}
+      }
+      if(hit)e.forms.forEach(function(f){if(f.length>=3&&needles.indexOf(f)<0)needles.push(f);});
+    });
+  }
+  feedNeedleCache[tok]=needles;
+  return needles;
+}
 function feedHaystack(title,body,src,teams){
   var parts=[title||"",body||"",src||""];
   (teams||[]).forEach(function(abbr){
@@ -5668,7 +5756,7 @@ function feedHaystack(title,body,src,teams){
     if(t){parts.push(t[1]);parts.push(t[2]);}
     if(TEAM_FULL_EN[abbr])parts.push(TEAM_FULL_EN[abbr]);
   });
-  return parts.join(" ").toLowerCase();
+  return feedNormText(parts.join(" "));
 }
 function feedArticleHaystack(n){
   var h=feedHaystack(n.title,n.body,n.src,n.teams);
@@ -5691,10 +5779,17 @@ function gossipSearchHaystack(n){
   return h;
 }
 function feedQueryTokens(){
-  return feedQuery.trim().toLowerCase().split(/\s+/).filter(function(t){return !!t;});
+  /* 空白（全角含む）区切りは従来どおり AND 条件。各語は記事側と同じ
+     正規化を通し、正規化で空になる語（区切りだけの入力）は落とす */
+  return feedQuery.trim().split(/\s+/).map(function(t){return feedNormText(t);}).filter(function(t){return !!t;});
 }
 function feedMatchesTokens(h,toks){
-  return toks.every(function(tok){return h.indexOf(tok)>=0;});
+  /* 1語の照合は、その語自体か辞書で結び付く別表記のどれかが記事側の
+     正規化テキストに含まれれば一致とする */
+  return toks.every(function(tok){
+    var needles=feedTokenNeedles(tok);
+    return needles.some(function(nd){return h.indexOf(nd)>=0;});
+  });
 }
 /* ===== 期間フィルター（ジャンル別ニュース）=====
    すべて／今日／3日間／1週間。判定はすべて JST の暦日で行う：
@@ -6102,13 +6197,22 @@ function updateFeedSuggest(){
   var toks=feedSearchInput.value.split(/\s+/);
   var partial=(toks[toks.length-1]||"").trim();
   if(partial.length<1){hideFeedSuggest();return;}
-  var q=partial.toLowerCase();
+  /* 候補の照合も検索本体と同じ正規化＋選手名辞書で行う（「ルカドンチッチ」
+     のような区切りなし入力や「Doncic」のような英名入力でも、掲載中の
+     カタカナ名・英名の候補が出るようにする） */
+  var q=feedNormText(partial);
+  if(!q){hideFeedSuggest();return;}
+  var needles=feedTokenNeedles(q);
   var scored=[];
   feedSuggestCandidates().forEach(function(c){
-    var lc=c.name.toLowerCase();
-    if(lc===q)return;
-    var idx=lc.indexOf(q);
-    if(idx<0)return;
+    var nn=feedNormText(c.name);
+    if(nn===q)return;
+    var idx=nn.indexOf(q);
+    var hit=idx>=0;
+    if(!hit)for(var i=0;i<needles.length;i++){
+      if(needles[i]!==q&&nn.indexOf(needles[i])>=0){hit=true;break;}
+    }
+    if(!hit)return;
     scored.push({name:c.name,count:c.count,prefix:idx===0?0:1});
   });
   /* 先頭一致を優先し、同順位では登場回数の多い名前から出す。最大5件 */
