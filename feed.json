@@ -1,6 +1,69 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-miller-questionable-knicks",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "レナード・ミラー、ハムストリングで火曜ニックス戦は出場微妙",
+      "headlineEn": "Leonard Miller questionable for Tuesday's game vs. Knicks with hamstring injury",
+      "date": "2026-12-01",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ティンバーウルブズのレナード・ミラーがハムストリングの痛みのため、火曜（日本時間水曜）のニックス戦は出場微妙（クエスチョナブル）とされた。11月18日以来出場がなく、復帰すれば約2週間ぶりの出場となる。出場しても出場時間は限られるとみられる。",
+      "summaryEn": "Timberwolves forward Leonard Miller is listed as questionable for Tuesday's game against the Knicks (Wednesday JST) with a hamstring injury. He has not played since November 18, so a return would be his first appearance in about two weeks, though his minutes would likely be limited."
+    },
+    {
+      "id": "gh-20261201-lavine-out-pelicans",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、右膝の痛みで火曜ペリカンズ戦も欠場　3試合連続",
+      "headlineEn": "Zach LaVine ruled out for Monday's game vs. Pelicans, third straight absence",
+      "date": "2026-12-01",
+      "time": "06:05",
+      "ts": "2026-12-01T06:05:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右膝の痛みで欠場が続くキングスのザック・ラビーンが、月曜（日本時間火曜）のペリカンズ戦も欠場することが決まり、欠場は3試合連続となる。代役として新人のエマニュエル・シャープが先発に入っている。",
+      "summaryEn": "Kings guard Zach LaVine will miss Monday's game against the Pelicans (Tuesday JST) with right knee soreness, his third straight absence. Rookie Emanuel Sharp has moved into the starting lineup in his place.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-rss-players-of-week",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIA",
+        "SAS"
+      ],
+      "headline": "アデトクンボとウェンバンヤマが第6週の週間最優秀選手に選出",
+      "headlineEn": "Antetokounmpo, Wembanyama named Players of the Week for Week 6",
+      "date": "2026-12-01",
+      "time": "06:02",
+      "ts": "2026-12-01T06:02:54+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/antetokounmpo-wemabanyama-named-players-of-the-week.html",
+      "reporter": "Rory Maher",
+      "category": "話題",
+      "top": false,
+      "summary": "リーグは第6週の週間最優秀選手に、東のヤニス・アデトクンボ（ヒート）と西のビクター・ウェンバンヤマ（スパーズ）を選んだと発表した。アデトクンボは3試合で平均30.0得点15.3リバウンド、ウェンバンヤマは平均36.3得点14.0リバウンドを記録した。両選手とも今季2度目の受賞となった。",
+      "summaryEn": "The NBA has named Miami's Giannis Antetokounmpo (East) and San Antonio's Victor Wembanyama (West) as Players of the Week for Week 6. Antetokounmpo averaged 30.0 points and 15.3 rebounds in three games, while Wembanyama averaged 36.3 points and 14.0 rebounds. It is the second weekly honor of the season for both players."
+    },
+    {
       "id": "gh-20261201-pelicans-kings-injury-report",
       "level": "official",
       "teams": [
@@ -2459,7 +2522,7 @@
       "top": false
     }
   ],
-  "updatedAt": "2026-12-01T06:00:17+09:00",
+  "updatedAt": "2026-12-01T06:15:57+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
