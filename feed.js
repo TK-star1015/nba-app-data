@@ -1,6 +1,52 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261201-nuggets-pistons-injury-report",
+   "level": "official",
+   "teams": [
+    "DEN",
+    "DET"
+   ],
+   "headline": "カニングハム、デューレンはナゲッツ戦を欠場　ゴードン、クリスチャン・ブラウン、デローザンら6人がクエスチョナブル",
+   "headlineEn": "Cunningham, Duren out vs. Nuggets; Gordon, Christian Braun, DeRozan among six questionable",
+   "date": "2026-12-01",
+   "time": "03:30",
+   "ts": "2026-12-01T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_01_30PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "NBA公式インジャリーレポート（米東部11月30日午後1時30分版）で、日本時間12月1日（火）午前9時開始のピストンズ対ナゲッツ戦の出場状況が更新された。ピストンズはケイド・カニングハム（右膝の腱炎）とジェイレン・デューレン（右ハムストリング）、トーリアン・プリンス（右膝の関節鏡手術）が欠場し、ダンカン・ロビンソン（左太もも）、ケビン・ヒュルター（左ふくらはぎの打撲）、ポール・リード（右手首）はクエスチョナブル。ナゲッツはデマー・デローザン（腰のけいれん）、ジャマール・マレーとアーロン・ゴードン（ともに左膝の故障管理）、クリスチャン・ブラウン（体調不良）がクエスチョナブルで、スペンサー・ジョーンズ（左親指の捻挫）は欠場する。",
+   "summaryEn": "The NBA's official injury report (1:30 p.m. ET, Nov. 30) updated the status for Monday's Pistons-Nuggets game. For Detroit, Cade Cunningham (right knee tendinopathy), Jalen Duren (right hamstring strain) and Taurean Prince (right knee arthroscopy) are out, while Duncan Robinson (left quadriceps strain), Kevin Huerter (left calf contusion) and Paul Reed (right wrist sprain) are questionable. For Denver, DeMar DeRozan (low back spasms), Jamal Murray and Aaron Gordon (both left knee injury management) and Christian Braun (illness) are questionable, and Spencer Jones (left thumb sprain) is out.",
+   "roomHeads": {
+    "DEN": "デローザン、マレー、ゴードン、ブラウンはクエスチョナブル　ジョーンズは欠場",
+    "DET": "カニングハム、デューレン、プリンスは欠場　ロビンソン、ヒュルター、リードはクエスチョナブル"
+   },
+   "roomHeadsEn": {
+    "DEN": "DeRozan, Murray, Gordon, Braun questionable; Jones out",
+    "DET": "Cunningham, Duren, Prince out; Robinson, Huerter, Reed questionable"
+   },
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/cade-cunningham-injury-remains-sidelined-monday-541679"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/demar-derozan-injury-questionable-monday-541685"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/jamal-murray-injury-left-knee-injury-management-541683"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/duncan-robinson-injury-questionable-to-face-denver-541682"
+    }
+   ]
+  },
+  {
    "id": "gh-20261201-embiid-lebron-practice-tuesday",
    "level": "reported",
    "teams": [
@@ -598,8 +644,8 @@ window.NBA_FEED = {
    "teams": [
     "CLE"
    ],
-   "headline": "エバン・モブリー、回復は「急速」　コンタクト練習はまだ実施せず",
-   "headlineEn": "Evan Mobley recovering 'rapidly'; still no contact work",
+   "headline": "エバン・モブリー、フル練習に復帰　1〜2週間での復帰見通し",
+   "headlineEn": "Evan Mobley cleared for full activities; return expected in 1-2 weeks",
    "date": "2026-11-30",
    "time": "06:00",
    "ts": "2026-11-30T06:00:49+09:00",
@@ -609,8 +655,22 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "キャブスのエバン・モブリー（左足親指の捻挫）がコートでのワークアウトを順調にこなしていると、ケニー・アトキンソンHCが明かした。11月11日のニックス戦で負傷して以来欠場が続いているが、回復は「急速」だという。ただコンタクト練習はまだ行っておらず、具体的な復帰日は示されていない。11月16日の発表では7〜10日での再評価とされていた。",
-   "summaryEn": "Cavaliers forward Evan Mobley (left great toe sprain) is progressing well in on-court work, head coach Kenny Atkinson said. Mobley has been out since injuring his toe on November 11 against the Knicks, but Atkinson called his recovery \"rapid.\" He has not yet done contact work, and no return date was given. The team said on November 16 that he would be re-evaluated in 7 to 10 days."
+   "summary": "キャブスのエバン・モブリー（左足親指の捻挫）はフル練習への参加が許可され、今後1〜2週間での復帰を目指すとチームが発表した。11月11日のニックス戦で負傷して以来8試合を欠場しているが、ケニー・アトキンソンHCは回復を「急速」と評していた。再評価を経ての許可で、具体的な復帰見通しが初めて示された。",
+   "summaryEn": "Cavaliers forward Evan Mobley (left great toe sprain) has been cleared for full basketball activities, the team announced, and is expected to progress toward a return over the next one to two weeks. Mobley has missed eight games since injuring his toe on November 11 against the Knicks, though head coach Kenny Atkinson called his recovery \"rapid.\" The clearance follows his re-evaluation and is the first concrete return timeline.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/cavs-evan-mobley-toe-expected-to-return-in-1-2-weeks.html"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/evan-mobley-injury-cleared-for-full-basketball-activities-541676"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/cavs/status/2127463243966722219"
+    }
+   ]
   },
   {
    "id": "gh-20261130-bamba-mykhailiuk-suns-fix",
@@ -2518,7 +2578,7 @@ window.NBA_FEED = {
    "top": false
   }
  ],
- "updatedAt": "2026-12-01T03:20:34+09:00",
+ "updatedAt": "2026-12-01T03:47:11+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
