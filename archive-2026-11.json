@@ -125,6 +125,229 @@
       "top": false
     },
     {
+      "id": "gh-20261129-gossip-raisman-celtics-courtside",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "アリー・レイズマン、セルティックス戦を観戦　大画面に映り場内沸く",
+      "headlineEn": "Aly Raisman steals the show courtside at Celtics game",
+      "summary": "体操の五輪金メダリスト、アリー・レイズマンがセルティックス対ホークス戦をTDガーデンで観戦した。地元マサチューセッツ出身の英雄が大画面に映ると場内が沸き、敗戦の夜の明るい話題になった。",
+      "summaryEn": "Olympic gymnastics legend Aly Raisman took in the Celtics-Hawks game at TD Garden. When the Massachusetts native appeared on the jumbotron, the crowd erupted, giving Boston fans a bright moment on a tough night.",
+      "date": "2026-11-28",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/general_sports/articles/olympic_gymnast_aly_raisman_completely_stole_the_show_while_sitting_courtside_at_celtics_game/s1_17759_44632670",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-rose-mj-goat",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "IND"
+      ],
+      "headline": "ジェイレン・ローズ、レブロン活躍中に「MJこそGOAT」投稿　ファンからツッコミ殺到",
+      "headlineEn": "Jalen Rose tweets 'MJ is the GOAT' as LeBron cooks Pacers, fans react",
+      "summary": "シクサーズがペイサーズに111-87で快勝した金曜の夜、レブロン・ジェームズが21得点の活躍を見せる中、元ペイサーズのジェイレン・ローズがXに「マイケル・ジョーダンこそGOAT」と投稿した。古巣を打ち破るレブロンの活躍の最中だっただけに、ファンからはタイミングへのツッコミが殺到した。",
+      "summaryEn": "As LeBron James dropped 21 points in the 76ers' 111-87 win over the Pacers on Friday night, former Pacer Jalen Rose posted on X that Michael Jordan is the GOAT. With LeBron torching his old team, fans piled on the timing of the post.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T19:34:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/jalen-rose-sparks-backlash-with-michael-jordan-tweet-while-lebron-james-dominates-the-pacers",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-turner-thompson-ball",
+      "level": "gossip",
+      "teams": [
+        "MIL",
+        "DET"
+      ],
+      "headline": "マイルズ・ターナー、アサー・トンプソンにボールを投げつける　ピストンズ戦で小競り合い",
+      "headlineEn": "Myles Turner throws ball at Ausar Thompson in heated Pistons exchange",
+      "summary": "バックスがピストンズに98-113で敗れた土曜の試合、第4クォーターにマイルズ・ターナーとアサー・トンプソンが小競り合いになった。トンプソンがターナーの腕を払いのけると、ターナーはボールを投げつけ、審判とコーチが仲裁に入った。両者にテクニカルファウルが出たが退場はなく、動画はSNSで拡散された。",
+      "summaryEn": "In the fourth quarter of the Bucks' 113-98 loss to the Pistons on Friday, Myles Turner and Ausar Thompson got into a heated exchange. After Thompson shoved Turner's arm away, Turner threw the basketball at him, prompting officials and coaches to step in. Both were hit with technicals but stayed in the game, and video of the moment went viral.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T14:05:28+09:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/bucks-myles-turner-throws-ball-at-pistons-ausar-thompson-in-heated-exchange/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-niederhauser-exits-pelicans-toe",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ニーダーハウザー、右足指の負傷で土曜ペリカンズ戦を途中退場",
+      "headlineEn": "Yanic Konan Niederhauser exits Pelicans game with right toe injury",
+      "date": "2026-11-28",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/yanic-konan-niederhauser-toe-will-not-return",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズのヤニック・コナン・ニーダーハウザーが、土曜のペリカンズ戦で右足指を負傷し、そのまま復帰しなかった。ベンチから10分間の出場で2得点・1ブロックを記録した。3月に右足のリスフラン関節を負傷して昨季を終え、今季は復帰したばかりの5試合目の出場で、週末にさらに検査を受ける見通し。",
+      "summaryEn": "Clippers center Yanic Konan Niederhauser exited Friday's game against the Pelicans with a right toe injury and did not return. He had two points and a block in 10 minutes off the bench. It was only his fifth appearance of the season after a Lisfranc injury in his right foot ended last season early, and he will be evaluated further over the weekend."
+    },
+    {
+      "id": "gh-20261128-caleb-martin-exits-suns-ankle",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ケイレブ・マーティン、左足首の捻挫で土曜サンズ戦を途中退場　デイ・トゥ・デイ",
+      "headlineEn": "Caleb Martin exits Suns game with left ankle sprain, day-to-day",
+      "date": "2026-11-28",
+      "sourceName": "DallasHoopsJournal",
+      "reporter": "Grant Afseth",
+      "url": "https://dallassportsjournal.com/dallas-mavericks-rule-out-caleb-martin-with-left-ankle-sprain-vs-phoenix-suns/",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのケイレブ・マーティンが、土曜のサンズ戦で左足首を捻挫し、後半は出場しなかった。第2クォーターにコート外に着地した際に痛めた。退場までに14分間で5得点・4リバウンド・4アシストを記録。デイ・トゥ・デイの見通しだったが、月曜（日本時間火曜）のセルティックス戦は出場が疑わしい（ダウトフル）とされた（HoopsHype、NBC Sports）。",
+      "summaryEn": "Mavericks forward Caleb Martin exited Friday's game against the Suns with a left ankle sprain and did not return for the second half. He landed out of bounds in the second quarter and finished with five points, four rebounds and four assists in 14 minutes. He is considered day-to-day, but he has been listed as doubtful for Monday's game against the Celtics (HoopsHype, NBC Sports).",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/caleb-martin-ankle-will-not-return-vs-suns"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261128-walter-out-nets",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ジャコビー・ウォルター、右太もも打撲でネッツ戦途中退場",
+      "headlineEn": "Ja'Kobe Walter exits Nets game with right quad contusion",
+      "date": "2026-11-28",
+      "sourceName": "Sportsnet",
+      "url": "https://www.sportsnet.ca/nba/article/raptors-jakobe-walter-exits-vs-nets-with-quad-injury/",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのジャコビー・ウォルターが、土曜のネッツ戦の第3クォーターに右太ももの打撲で途中退場し、そのまま欠場となった。ネッツのデイロン・シャープのスクリーンで倒れ、メディカルスタッフの確認を受けた後にロッカールームへ下がった。退場までに3得点・3リバウンド・3アシストを記録。今季はカワイ・レナードの離脱を受けて先発15試合を含む17試合に出場し、平均12.1得点としている。公式の負傷者リストでは、月曜のナゲッツ戦はクエスチョナブルとされた。",
+      "summaryEn": "Raptors guard Ja'Kobe Walter exited Friday's game against the Nets with a right quad contusion and was ruled out for the rest of the game. He went down on a hard screen from Day'Ron Sharpe in the third quarter and headed to the locker room after being checked by the medical staff. Walter, who has started 15 games while Kawhi Leonard is sidelined, is averaging 12.1 points in 17 games this season. He is listed as questionable for Sunday's game against the Nuggets on the official injury report.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261128-lovering-grizzlies-10day",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "グリズリーズ、ローソン・ラブリングと10日間契約へ",
+      "headlineEn": "Grizzlies to sign Lawson Lovering to a 10-day hardship deal",
+      "date": "2026-11-28",
+      "sourceName": "Threads",
+      "url": "https://www.threads.com/@shams/post/DgP9FCfBzPt",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/grizzlies-sign-lawson-lovering-to-10-day-hardship-deal.html"
+        }
+      ],
+      "summary": "グリズリーズがセンターのローソン・ラブリングと、負傷者特例による10日間契約を結ぶ見通しだとシャムズ・カラニアが報じた。ラブリングにとっては、2月に続いて今季2度目のメンフィスとの10日間契約になる。",
+      "summaryEn": "The Grizzlies are set to sign center Lawson Lovering to a 10-day contract via the hardship exception, per Shams Charania. It would be Lovering's second 10-day deal with Memphis this season, following one in February."
+    },
+    {
+      "id": "gh-20261128-gossip-lendeborg-tiktok-bark",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボーグ、恋人のTikTokに吠えて反応　15時間で20万回再生",
+      "headlineEn": "Yaxel Lendeborg barks at girlfriend's TikTok, racks up 200K views in 15 hours",
+      "summary": "恋人タカラ・フォアマンが投稿したTikTokは、化粧台の前でレンデボーグとビデオ通話する様子を収めたもの。レンデボーグは画面越しに吠えて反応し、動画はXでも拡散され約15時間で20万回以上再生された。",
+      "summaryEn": "Girlfriend Tacarra Foreman's TikTok showed her on FaceTime with Lendeborg from her vanity. He barked at her through the screen in approval, and the clip spread on X, passing 200,000 views in about 15 hours.",
+      "date": "2026-11-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/27/sports/yaxel-lendeborg-barks-girlfriend-tacarra-thirst-trap/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-durant-rodgers-goat",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、ロジャースを「GOAT」と推し　ファンからツッコミ殺到",
+      "headlineEn": "Kevin Durant calls Aaron Rodgers his GOAT, fans roast him in replies",
+      "summary": "デュラントはスティーラーズを解雇されたアーロン・ロジャースについて「俺のGOAT、レイブンズでキャリアを終えられるか？」と投稿。「4度のMVPで王者」と擁護したが、ファンからは「ステフやレブロンには及ばない」などのツッコミが相次いだ。",
+      "summaryEn": "Durant tweeted about Aaron Rodgers — released by the Steelers on Wednesday — asking whether his \"GOAT\" could finish his career as a Raven. He defended the pick as \"a 4x MVP and a champ,\" but fans piled on, saying he is nowhere near Steph or LeBron.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T09:46:32+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-both-immensely-talented-diva-cry-babies-you-nowhere-near-steph-bron-nba-fans-torch-kevin-durant-for-backing-his-aaron-rodgers-comparison",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261128-gossip-doncic-spurs-fan-shove",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "ルカ・ドンチッチ、敗戦直後にスパーズファンと騒動　押されて警備員が出動",
+      "headlineEn": "Luka Doncic in postgame scuffle with Spurs fan after Lakers' collapse",
+      "summary": "20点リードを失いスパーズに99-96で敗れた直後、ドンチッチはコートサイドの女性ファンにリストバンドを投げ、取り戻そうとしたところ男性ファンに押された。チームメートのジャレッド・バンダービルトが止めに入り、警備員が介入して男性ファンは退場となった。NBAはリーグの標準手続きとして映像を精査すると報じられ、処分の有無はまだ決まっていない。",
+      "summaryEn": "Moments after the Lakers blew a 20-point lead in a 99-96 loss to the Spurs, Doncic tossed his wristband at a courtside fan, then was shoved by her male companion as he went to retrieve it. Teammate Jarred Vanderbilt stepped in, security intervened, and the fan was ejected. The NBA will review the footage as part of its standard process, with no decision yet on any discipline.",
+      "date": "2026-11-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/28/sports/spurs-fan-shoves-luka-doncic-in-wild-exchange-after-lakers-star-flings-headband-in-frustration/",
+      "genre": "ドロドロ",
+      "top": false,
+      "related": [
+        {
+          "label": "New York Post",
+          "url": "https://nypost.com/2026/11/28/sports/nba-review-fan-shoving-luka-doncic-lakers-spurs/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261128-gossip-dillingham-okpara-punch",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "WAS"
+      ],
+      "headline": "ロブ・ディリングハム、Gリーグでオクパラに殴られて転倒　両者退場に",
+      "headlineEn": "Rob Dillingham floored by Felix Okpara punch in G League scuffle",
+      "summary": "Gリーグのキャピタルシティ対ウェストチェスター戦で、ディリングハムに押されたオクパラが右腕を振り回して殴り、ディリングハムは一時倒れた。両チームがもみ合いになり、両選手は退場処分となった。ウェストチェスターが125-104で勝利した。ウィザーズのブライアン・キーフHCは「選手に求める基準ではない」とコメントし、リーグが対処するとの見通しを示した。",
+      "summaryEn": "In the G League game between Capital City and Westchester, Felix Okpara swung at Rob Dillingham after being shoved, briefly flooring him. Both teams got tangled up and both players were ejected. Westchester won 125-104. Wizards head coach Brian Keefe said it was \"not the standard that we want our players to uphold\" and expects the league to address it.",
+      "date": "2026-11-28",
+      "ts": "2026-11-28T11:59:27+09:00",
+      "sourceName": "theScore",
+      "url": "https://www.thescore.com/nba/news/3668494",
+      "genre": "ドロドロ",
+      "top": false,
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261127-rss-nba-cup-bracket-watch",
       "level": "rumor",
       "teams": [],
