@@ -519,7 +519,7 @@ button:disabled{opacity:.55;cursor:not-allowed}
    ボタン／チップ類だけ、押した瞬間に 0.96 へ沈む（150ms・ease-out）。
    リスト行・カード・吹き出しには付けない（そちらは面の色変化が担当する）。
    transition 側の scale は各要素の transition 指定に足してある */
-.btn:not(:disabled):active,.mark-read-btn:not(:disabled):active,.refresh-btn:not(:disabled):active,.seg button:not(:disabled):active,.settings-toggle:not(:disabled):active,.notices-btn:not(:disabled):active,.transfer-btn:not(:disabled):active,.editor-date-chip:not(:disabled):active,.editor-door:not(:disabled):active,.filter-toggle:not(:disabled):active,.detail-tabs button:not(:disabled):active,.picker-toggle:not(:disabled):active,.bg-swatch:not(:disabled):active,.gossip-more-btn:not(:disabled):active,.sheet-save:not(:disabled):active,.sheet-nav-btn:not(:disabled):active,.sheet-close:not(:disabled):active,.share-btn:not(:disabled):active,.fav:not(:disabled):active,.room-back:not(:disabled):active,.room-fav:not(:disabled):active{scale:.96}
+.btn:not(:disabled):active,.mark-read-btn:not(:disabled):active,.refresh-btn:not(:disabled):active,.seg button:not(:disabled):active,.settings-toggle:not(:disabled):active,.notices-btn:not(:disabled):active,.transfer-btn:not(:disabled):active,.editor-date-chip:not(:disabled):active,.editor-door:not(:disabled):active,.filter-toggle:not(:disabled):active,.detail-tabs button:not(:disabled):active,.picker-toggle:not(:disabled):active,.bg-swatch:not(:disabled):active,.gossip-more-btn:not(:disabled):active,.feature-more-btn:not(:disabled):active,.sheet-save:not(:disabled):active,.sheet-nav-btn:not(:disabled):active,.sheet-close:not(:disabled):active,.share-btn:not(:disabled):active,.fav:not(:disabled):active,.room-back:not(:disabled):active,.room-fav:not(:disabled):active{scale:.96}
 .room-minor-toggle:not(:disabled):active .room-minor-pill{scale:.96}
 
 /* ---------- TOP NEWS ---------- */
@@ -714,6 +714,41 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .trow-unread{flex:none;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--line-green);color:#fff;font-size:var(--fs-chip);font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}
 /* 行内の星は絶対配置ではなく右端の通常フローに置く（行タップと干渉しない） */
 .trow .fav{position:static;flex:none;width:36px;height:36px;min-height:36px;margin-left:2px}
+/* ===== 選手専用トークルーム（2026-11-30 TK承認）=====
+   TEAMS一覧の上部に置く「選手」セクション。見出し＋＋ボタンだけの
+   小さな帯で、ルーム行はチーム行（.trow）と同形にする。選手アイコンは
+   色分けが無いため無地＋人影画像（.player-badge）で統一する */
+.player-rooms{border-bottom:1px solid var(--line);padding:2px 0 6px;margin-bottom:2px}
+.player-rooms-head{display:flex;align-items:center;gap:var(--sp-2);padding:4px 2px 2px}
+.player-rooms-title{flex:1;font-size:var(--fs-sub);font-weight:700;letter-spacing:.04em;color:var(--muted)}
+.player-add-btn{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:scale .15s ease-out}
+.player-add-btn .ic{width:16px;height:16px}
+.player-add-btn:not(:disabled):active{scale:.96}
+.player-rooms-guide{margin:2px 2px 6px;font-size:var(--fs-chip);line-height:1.5;color:var(--faint)}
+.trow-badge.player-badge{background:var(--surface2);color:var(--muted)}
+.trow-badge.player-badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+/* 選手ピッカー（選手を選ぶシート）：検索欄＋候補行 */
+.picker-search{display:flex;align-items:center;gap:7px;background:var(--surface2);border-radius:10px;padding:0 12px;min-height:36px;color:var(--muted);margin:10px 0 6px}
+.picker-search:focus-within{color:var(--ink)}
+.picker-search .ic{flex:none;width:16px;height:16px}
+.picker-search input{flex:1;min-width:0;border:0;background:transparent;outline:none;font:inherit;font-size:var(--fs-sub);color:var(--ink);min-height:34px;padding:0}
+.picker-search input::placeholder{color:var(--muted)}
+.picker-sec{font-size:var(--fs-chip);font-weight:700;letter-spacing:.04em;color:var(--faint);margin:10px 0 2px}
+.picker-item{display:flex;align-items:center;gap:var(--sp-3);width:100%;padding:10px 2px;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;text-align:left;cursor:pointer}
+.picker-item:last-child{border-bottom:0}
+.picker-item:not(:disabled):active{scale:.99}
+.picker-item-badge{width:40px;height:40px;border-radius:50%;flex:none;position:relative;overflow:hidden;background:var(--surface2)}
+.picker-item-badge img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.picker-item-mid{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.picker-item-name{font-size:var(--fs-headline);font-weight:600;line-height:1.35;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker-item-sub{font-size:var(--fs-chip);line-height:1.3;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.picker-empty{padding:14px 2px;font-size:var(--fs-sub);color:var(--muted)}
+/* 選手ルームの削除ボタン（ルームヘッダー。チームルームでは出さない）。
+   1回目のタップで確認状態（赤い文字ボタン）に変わり、2回目で削除する */
+.room-del{flex:none;height:36px;min-width:36px;margin-right:-6px;padding:0 8px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:999px;font:inherit;font-size:var(--fs-chip);font-weight:700;transition:scale .15s ease-out}
+.room-del .ic{width:18px;height:18px}
+.room-del:not(:disabled):active{scale:.96}
+.room-del.confirm{color:#fff;background:var(--c-official,#d9232e);padding:0 12px}
 /* チーム検索：LINE のトーク一覧にあるグレーの検索欄。TEAMS見出しの下・
    選択タブの上に置き、チーム名（日英・略称）で30行をその場で絞り込む */
 .team-search{display:flex;align-items:center;gap:7px;background:var(--surface2);border-radius:10px;padding:0 12px;min-height:36px;color:var(--muted);margin:0 0 10px}
@@ -817,6 +852,9 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .cat-important{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 .cat-rumor{color:var(--c-rumor-tx);border-color:var(--c-rumor)}
 .cat-gossip{color:var(--paper-ink);border-color:var(--paper-ink);background:var(--paper-card)}
+/* 特集チップ：読み物コーナーの出自を示す。詳細シートと検索結果の
+   吹き出しで使い、雑誌の欄名のように墨色の活字で静かに出す */
+.cat-feature{color:var(--ink);border-color:var(--ink);background:var(--surface)}
 /* オフコートのジャンルチップ：タブロイド紙面のスタンプ風。紙色の地に
    墨文字＋墨の太枠、二重線の内枠で「押印」の質感を出す。色は使わない。
    寸法は全チップ共通仕様（11px／700／3px 9px）に揃え、角だけ紙面らしく
@@ -946,6 +984,32 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .gossip-more-btn{appearance:none;-webkit-appearance:none;background:var(--paper-card);border:1px solid var(--paper-ink);border-radius:3px;color:var(--paper-ink);font:inherit;font-size:var(--fs-small);font-weight:700;letter-spacing:.08em;padding:7px 20px;min-height:32px;cursor:pointer;transition:scale .15s ease-out}
 .gossip-more-btn:active{background:var(--paper)}
 .gossip-more-count{font-weight:500;color:var(--paper-muted);letter-spacing:0}
+
+/* ---------- 特集欄（雑誌風・読み物専用ゾーン） ----------
+   ロングインタビューやカバーストーリー等の読み物だけを置く独立ブロック。
+   オフコートの紙面様式とは別に、通常セクションの地の上で「雑誌の特集欄」
+   として見せる：太罫の題字行、出典＋日付のメタ行、見出し、要約まで
+   カードに出す。色は使わず罫と活字の強弱で面を作る */
+.feature-zone{margin-top:var(--sp-zone)}
+.feature-head{display:flex;align-items:baseline;gap:var(--sp-3);flex-wrap:wrap;margin:2px 0 0;padding-bottom:10px;border-bottom:3px solid var(--line-strong)}
+.sec-en-feature{font-family:"Barlow Condensed","Barlow Condensed Fallback","Noto Sans JP","Noto Sans JP Fallback",sans-serif;font-size:26px;font-weight:700;letter-spacing:.09em;line-height:1;color:var(--ink)}
+.feature-corner-title{font-size:var(--fs-sec);font-weight:700;color:var(--ink);letter-spacing:.14em}
+/* カードは枠で囲まず、細罫で区切る雑誌の記事一覧の形にする。
+   本体タップで詳細シートが開くため、タップ可能であることはカーソルで示す */
+.feature-item{padding:var(--sp-5) 2px;border-bottom:1px solid var(--line);cursor:pointer}
+.feature-item.is-read h4{color:var(--muted)}
+.feature-meta{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:var(--fs-small);line-height:var(--lh-meta);color:var(--muted)}
+.feature-src{font-weight:700;color:var(--ink)}
+.feature-item h4{margin:6px 0 0;font-size:17px;font-weight:700;line-height:1.5;color:var(--ink);overflow-wrap:break-word}
+.feature-summary{margin:6px 0 0;font-size:13.5px;line-height:1.7;color:var(--muted);overflow-wrap:break-word}
+/* 管理人の一言感想（任意フィールド note）：要約より一段小さい文字で、
+   色は通常テキスト寄りに控えめに出す。「管理人」ラベルだけ太字にする */
+.feature-note{margin:6px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink);overflow-wrap:break-word}
+.feature-note .note-by{font-weight:700}
+.feature-more{margin-top:var(--sp-4);text-align:center}
+.feature-more-btn{appearance:none;-webkit-appearance:none;background:var(--surface);border:1px solid var(--ink);border-radius:3px;color:var(--ink);font:inherit;font-size:var(--fs-small);font-weight:700;letter-spacing:.08em;padding:7px 20px;min-height:32px;cursor:pointer;transition:scale .15s ease-out}
+.feature-more-btn:active{background:var(--surface2)}
+.feature-more-count{font-weight:500;color:var(--muted);letter-spacing:0}
 
 /* ---------- チーム詳細 ---------- */
 /* タブ行は横1列に固定する：折り返し（wrap）と均等割り（flex:1）は使わず、
@@ -1119,6 +1183,10 @@ body.room-open{overflow-x:clip}
    行数クランプは付けず、4〜5行を超えても切り捨てない（本文側の上限は
    roomSummary のシート用 600 字）。ライト／ダークとも --muted が追従する */
 .sheet-summary{margin:0;font-size:var(--fs-sub);line-height:var(--lh-body);color:var(--muted);overflow-wrap:break-word}
+/* 管理人の一言感想（特集記事の任意フィールド note）：要約の下に小さく出す。
+   特集以外の記事のシートでは項目自体が渡らないため表示されない */
+.sheet-note{margin:8px 0 0;font-size:12.5px;line-height:1.6;color:var(--ink);overflow-wrap:break-word}
+.sheet-note .note-by{font-weight:700}
 /* お知らせシートの一覧：1件ごとに日付・見出し・本文を積む。本文は記事要約と
    同じ様式（薄グレー・13px・行間1.7・切り捨てなし）でそのまま読めるようにする */
 .notice-item{padding:14px 0;border-bottom:1px solid var(--line)}
@@ -1127,6 +1195,12 @@ body.room-open{overflow-x:clip}
 .notice-date{margin:0 0 4px;font-size:var(--fs-meta);line-height:var(--lh-meta);color:var(--muted);font-variant-numeric:tabular-nums}
 .notice-head{margin:0 0 6px;font-size:15px;font-weight:700;line-height:1.55;color:var(--ink);overflow-wrap:break-word}
 .notice-body{margin:0;font-size:13px;line-height:1.7;color:var(--muted);overflow-wrap:break-word;white-space:pre-wrap}
+  /* 文字サイズ3段階（2026-12-01 TK採用・提案17）：本文系テキストだけに効く。
+     標準は無指定（従来どおり）。見出し・チップ・時刻には効かせない */
+  html[data-fontsize="small"] .sheet-summary,html[data-fontsize="small"] .notice-body,html[data-fontsize="small"] .editor-intro{font-size:12px}
+  html[data-fontsize="small"] .editor-take-body{font-size:13px}
+  html[data-fontsize="large"] .sheet-summary,html[data-fontsize="large"] .notice-body,html[data-fontsize="large"] .editor-intro{font-size:14.5px}
+  html[data-fontsize="large"] .editor-take-body{font-size:15.5px}
 .notice-empty{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
 .sheet-related{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
 .sheet-related h4{margin:0 0 4px;font-size:var(--fs-small);font-weight:700;color:var(--muted)}
@@ -1304,7 +1378,7 @@ body.room-open{overflow-x:clip}
    マストヘッドはセーフエリア分（env(safe-area-inset-top)）だけ背が高くなるため、
    余白も同じ分を加算する。加算しないとノッチ付き端末で先頭カードの見出しが
    ヘッダーの下に隠れる（html の scroll-padding-top と同値に揃える） */
-.card,.voice-reporter,.news-item,.section-head,.gossip-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
+.card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
 body.lang-en .sec-en{display:none}
 body.lang-en .kicker-ja{display:none}
 body.lang-en .section-head h2{font-size:var(--fs-h3)}
@@ -1442,7 +1516,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   /* 固定マストヘッドが細くなる分、アンカー先の余白も詰めて止まり位置を揃える
      （セーフエリア分はデスクトップ側と同様に加算し、見出しが隠れないようにする） */
   html{scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
-  .card,.voice-reporter,.news-item,.section-head,.gossip-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+  .card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
   .wrap{padding:0 16px calc(48px + env(safe-area-inset-bottom,0px))}
   .masthead{margin:0 -16px;padding:calc(9px + env(safe-area-inset-top,0px)) 16px 9px}
   .masthead-title{font-size:20px;gap:9px}
@@ -1611,6 +1685,9 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .gossip-zone .news-item:first-of-type{border-top:0;padding-top:var(--sp-4)}
   .gossip-zone .gossip-col+.gossip-col .news-item:first-of-type{border-top:1px solid var(--paper-line)}
   .gossip-zone .news-item:active{background:transparent}
+
+  /* 特集：画面端まで敷くレイアウトでは左右に本文の余白を持たせる */
+  .feature-zone{padding-left:var(--gutter);padding-right:var(--gutter)}
 }
 
 /* ============================================================
@@ -2018,6 +2095,8 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .nba-link:hover{text-decoration:underline;text-underline-offset:3px}
   .gossip-zone .news-item:hover{background:var(--paper-card);border-color:var(--paper-rule)}
   .gossip-more-btn:hover{background:var(--paper)}
+  .feature-item:hover h4{text-decoration:underline;text-underline-offset:3px}
+  .feature-more-btn:hover{background:var(--surface2)}
   .detail-see-all:hover,.to-feed-link:hover{text-decoration:underline;text-underline-offset:3px}
   .picker-toggle:hover{background:var(--surface2)}
   .picker-row:hover{background:var(--surface2)}
@@ -2085,6 +2164,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   /* 右ペインで開いているチームの行は、一覧側でも地色で示す
      （ホバーと同じ --surface2。新しい色は足さない） */
   #teamList .trow.is-active .trow-front{background:var(--surface2)}
+  #playerRoomList .trow.is-active .trow-front{background:var(--surface2)}
 
   /* --- 2) ジャンル別ニュース 2カラム --- */
   #feedCard{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--sp-6);align-items:start}
@@ -2215,6 +2295,16 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     </div>
   </div>
 
+  <!-- 文字サイズ：本文系テキストの3段階（小・標準・大）。端末に保存される -->
+  <div class="bg-bar sound-bar">
+    <span class="lang-label" data-i18n="fontSizeLabel">文字サイズ</span>
+    <div class="seg" id="fontSizeSeg" role="group" data-i18n-aria="fontSizeLabel" aria-label="文字サイズ">
+      <button data-fontsize="small" data-i18n="fontSizeSmall">小</button>
+      <button class="active" data-fontsize="normal" data-i18n="fontSizeNormal">標準</button>
+      <button data-fontsize="large" data-i18n="fontSizeLarge">大</button>
+    </div>
+  </div>
+
   <!-- 設定の移行：ホーム画面アプリとSafariでは保存領域が別で設定が引き継がれないため、
        設定一式を1つのコードに書き出し／読み込みできるようにする（設定パネルの一番下） -->
   <div class="bg-bar transfer-bar">
@@ -2289,6 +2379,19 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     <!-- LINEのトーク一覧形式：1チーム1行（アイコン＋チーム名＋最新見出し／
          時刻＋未読バッジ）。並び順・ピン留めは renderGrid 側で制御し、
          カンファレンス見出し分けはしない -->
+    <!-- 選手専用トークルーム（2026-11-30 TK承認）：TEAMS一覧の上部に置く
+         「選手」セクション。＋ボタンからピッカーで選手を選ぶと、その選手の
+         ルームが作られる（選手ごとに1部屋、複数可）。中身は
+         renderPlayerRooms が入れる。フォロー0人の時は見出し＋＋ボタンと
+         短い案内だけを出す -->
+    <div class="player-rooms" id="playerRooms">
+      <div class="player-rooms-head">
+        <span class="player-rooms-title" data-i18n="playersH">選手</span>
+        <button type="button" class="player-add-btn" id="playerAddBtn" data-i18n-title="pickerTitle" title="選手を選ぶ" data-i18n-aria="pickerTitle" aria-label="選手を選ぶ"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14"/><path d="M5 12h14"/></svg></button>
+      </div>
+      <div class="player-room-list" id="playerRoomList"></div>
+      <p class="player-rooms-guide" id="playerRoomsGuide" data-i18n="playersGuide">＋ボタンから、好きな選手のルームを作れます。</p>
+    </div>
     <div class="team-list" id="teamList"></div>
     <div class="empty" id="teamListEmpty" hidden><span class="empty-main" id="teamEmptyMain" data-i18n="gridEmpty">条件に合うチームがありません。</span><span class="empty-sub" id="teamEmptySub" data-i18n="gridEmptySub">フィルターを変えてみてください。</span></div>
   </div>
@@ -2313,6 +2416,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
       <span class="room-badge" id="roomBadge"></span>
       <h2 class="room-title" id="roomTitle"></h2>
       <button class="room-fav" id="roomFavBtn" type="button" data-i18n-title="favTitle" title="お気に入り" aria-label="お気に入り"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></button>
+      <button class="room-del" id="roomDelBtn" type="button" hidden data-i18n-title="roomDelete" title="この選手のルームを削除" aria-label="この選手のルームを削除"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span class="room-del-label" hidden></span></button>
       <div class="room-hint"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="m10 14 11-11"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span data-i18n="roomTapHint">吹き出しをタップで詳細を表示</span></div>
     </div>
     <div class="room-body" id="roomBody"></div>
@@ -2334,6 +2438,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
         <h3 class="sheet-title" id="sheetTitle"></h3>
         <p class="sheet-meta" id="sheetMeta"></p>
         <p class="sheet-summary" id="sheetSummary" hidden></p>
+        <p class="sheet-note" id="sheetNote" hidden></p>
         <div class="sheet-related" id="sheetRelated" hidden></div>
       </div>
       <div class="sheet-foot" id="sheetFoot" hidden>
@@ -2361,6 +2466,24 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
       <div class="sheet-body" id="noticeSheetBody">
         <h3 class="sheet-title" id="noticeSheetTitle" data-i18n="noticesTitle">お知らせ</h3>
         <div id="noticeList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 選手ピッカー（2026-11-30）：「選手」セクションの＋ボタンから開く。
+       お知らせシートと同じ仕組み（モバイル＝ボトムシート／PC＝中央
+       ダイアログ、×・背景タップ・Escで閉じる）。検索欄と候補一覧は
+       renderPlayerPicker が入れる。選手を選ぶとその場でルームが作られる -->
+  <div class="sheet-root" id="playerPickerRoot" hidden>
+    <div class="sheet-backdrop" id="playerPickerBackdrop"></div>
+    <div class="sheet" id="playerPickerSheet" role="dialog" aria-modal="true" aria-labelledby="playerPickerTitle">
+      <div class="sheet-grab" id="playerPickerGrab" aria-hidden="true"><span></span></div>
+      <button class="sheet-close" id="playerPickerClose" type="button" data-i18n-aria="ariaSheetClose" aria-label="閉じる"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div class="sheet-body" id="playerPickerBody">
+        <h3 class="sheet-title" id="playerPickerTitle" data-i18n="pickerTitle">選手を選ぶ</h3>
+        <label class="picker-search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" id="playerPickerInput" data-i18n-ph="pickerSearchPh" placeholder="選手名で検索" data-i18n-aria="pickerTitle" aria-label="選手を選ぶ" autocomplete="off"></label>
+        <div class="picker-sec" id="playerPickerSec" data-i18n="pickerRecent">最近の記事に出てくる選手</div>
+        <div id="playerPickerList"></div>
       </div>
     </div>
   </div>
@@ -2413,6 +2536,11 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
           <button data-period="7d" data-i18n="pDays7">1週間</button>
         </div>
       </div>
+      <!-- チームフィルター：選んだチームの記事だけに絞る（通常記事＋オフコートが対象。
+           チップは JS が TEAMS から生成する。開くたびに「全チーム」から始める） -->
+      <div class="toolbar" style="margin-top:0;margin-bottom:8px">
+        <div class="seg" id="feedTeamSeg"></div>
+      </div>
       <!-- お気に入りフィルター：お気に入り登録チームの記事だけに絞るトグル（種類・分類・期間・検索と併用できる。開くたびにOFFから始める） -->
       <div class="toolbar" style="margin-top:0">
         <div class="seg" id="favSeg">
@@ -2428,6 +2556,10 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 
       <!-- ゴシップコーナー：フィードカードの外に置く完全分離ゾーン（中身は renderFeed が入れる） -->
       <section class="gossip-zone" id="gossipZone" hidden data-i18n-aria="gossipCorner" aria-label="オフコート"></section>
+
+      <!-- 特集コーナー：読み物専用の分離ゾーン。オフコートの下・速報ソースの上に置き、
+           中身は renderFeed が入れる。feature 記事が0件の時はセクション自体を出さない -->
+      <section class="feature-zone" id="featureZone" hidden data-i18n-aria="featureCorner" aria-label="特集"></section>
     </div>
 
     <!-- インサイダー：.side-col はモバイル並べ替え（JS の DOM 移動）で
@@ -2508,11 +2640,13 @@ var UI={
   tlM1T:"11月", tlM1B:"噂 — サンズがデジョンテ・マレーに関心（Haynes報道）",
   tlM2T:"11月", tlM2B:"噂のまま — ジェイレン・グリーン⇔デジョンテ・マレーの協議も取り沙汰（Amick）",
   tlM3T:"今後", tlM3B:"今後 — 速報があれば報道へ", tlM3P:"進展があればここに追加。",
-  feedH:"ニュースアーカイブと検索", filterToggle:"絞り込み", feedSearchPh:"見出し・選手名・チーム名で検索",
+  feedH:"ニュースアーカイブと検索", filterToggle:"絞り込み", feedSearchPh:"見出し・選手名・チーム名で検索", feedTeamAll:"全チーム",
   cAll:"すべて", cImportant:"公式", cRumor:"噂", cGossip:"ゴシップ", cTeamInfo:"チーム情報・記事",
   gossipCorner:"オフコート",
   gossipNote:"コート内外の話題。話半分でどうぞ。",
   gossipMore:"過去の記事を見る",
+  featureCorner:"特集",
+  noteByline:"管理人",
   tAll:"全種類", tTrade:"トレード", tContract:"契約", tInjury:"怪我", tAnalysis:"分析", tBuzz:"話題",
   pAll:"すべて", pToday:"今日", pDays3:"3日間", pDays7:"1週間", favOnly:"お気に入りチームのみ",
   insH:"速報ソース",
@@ -2539,10 +2673,14 @@ var UI={
   detailLatestEmpty:"いま表示できる最新情報はありません。", detailLatestEmptySub:"「すべて」タブで過去の記事が見られます。",
   detailSeeAll:"すべて見る", inFeed:"フィードで見る",
   roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日",
+  playersH:"選手", playersGuide:"＋ボタンから、好きな選手のルームを作れます。",
+  pickerTitle:"選手を選ぶ", pickerSearchPh:"選手名で検索", pickerRecent:"最近の記事に出てくる選手", pickerAll:"選手一覧", pickerEmpty:"見つかりませんでした",
+  roomDelete:"この選手のルームを削除", roomDeleteConfirm:"削除する",
+  playerRoomEmpty:"この選手の記事はまだありません", playerRoomEmptySub:"新しい報道が出たらここに追加されます。",
   readArticle:"記事を読む", sheetRelated:"関連リンク", ariaSheetClose:"閉じる",
   sheetPrev:"前の記事", sheetNext:"次の記事",
   saveArticle:"保存", savedArticle:"保存済み", savedChip:"保存", savedEmpty:"保存した記事はまだありません",
-  teamSearchPh:"チーム名で検索", soundLabel:"入室音", swipeFav:"お気に入り",
+  teamSearchPh:"チーム名で検索", soundLabel:"入室音", fontSizeLabel:"文字サイズ", fontSizeSmall:"小", fontSizeNormal:"標準", fontSizeLarge:"大", swipeFav:"お気に入り",
   transferLabel:"設定の移行", prefsExport:"書き出し", prefsImport:"読み込み", prefsCopy:"コピー", prefsApply:"このコードで復元", prefsCodePh:"設定コード",
   transferNote:"ホーム画面アプリとSafariでは設定が別々に保存されます。片方でコードを書き出し、もう片方で読み込むと、お気に入り・既読・テーマなどを引き継げます。",
   prefsExported:"コードを表示しました", prefsCopied:"コピーしました", prefsRestored:"設定を復元しました", prefsInvalid:"コードが正しくありません", prefsEmpty:"コードを貼り付けてください",
@@ -2582,11 +2720,13 @@ var UI={
   tlM1T:"Nov", tlM1B:"Rumor — Suns register interest in Murray (Haynes)",
   tlM2T:"Nov", tlM2B:"Still a rumor — Green-for-Murray talks also mentioned (Amick)",
   tlM3T:"Next", tlM3B:"Next — Reported if an insider breaks it as fact", tlM3P:"Updates will be added here.",
-  feedH:"News Archive & Search", filterToggle:"Filter", feedSearchPh:"Search headlines, players, teams",
+  feedH:"News Archive & Search", filterToggle:"Filter", feedSearchPh:"Search headlines, players, teams", feedTeamAll:"All teams",
   cAll:"All", cImportant:"Official", cRumor:"Rumors", cGossip:"Gossip", cTeamInfo:"Team News & Articles",
   gossipCorner:"OFF THE COURT",
   gossipNote:"On- and off-court chatter — take it lightly.",
   gossipMore:"See past stories",
+  featureCorner:"FEATURES",
+  noteByline:"Editor",
   tAll:"All types", tTrade:"Trade", tContract:"Contract", tInjury:"Injury", tAnalysis:"Analysis", tBuzz:"Buzz",
   pAll:"All", pToday:"Today", pDays3:"3 days", pDays7:"1 week", favOnly:"Favorite teams only",
   insH:"Breaking Sources",
@@ -2613,10 +2753,14 @@ var UI={
   detailLatestEmpty:"No latest updates to show right now.", detailLatestEmptySub:"See past stories in the All tab.",
   detailSeeAll:"See all", inFeed:"View in feed",
   roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday",
+  playersH:"Players", playersGuide:"Use + to create a room for a favorite player.",
+  pickerTitle:"Choose a player", pickerSearchPh:"Search players", pickerRecent:"Players in recent articles", pickerAll:"All players", pickerEmpty:"No players found",
+  roomDelete:"Delete this player's room", roomDeleteConfirm:"Delete",
+  playerRoomEmpty:"No articles for this player yet", playerRoomEmptySub:"New reporting will appear here.",
   readArticle:"Read article", sheetRelated:"Related links", ariaSheetClose:"Close",
   sheetPrev:"Previous article", sheetNext:"Next article",
   saveArticle:"Save", savedArticle:"Saved", savedChip:"Saved", savedEmpty:"No saved articles yet",
-  teamSearchPh:"Search teams", soundLabel:"Room sound", swipeFav:"Favorite",
+  teamSearchPh:"Search teams", soundLabel:"Room sound", fontSizeLabel:"Text size", fontSizeSmall:"Small", fontSizeNormal:"Standard", fontSizeLarge:"Large", swipeFav:"Favorite",
   transferLabel:"Transfer settings", prefsExport:"Export", prefsImport:"Import", prefsCopy:"Copy", prefsApply:"Restore from this code", prefsCodePh:"Settings code",
   transferNote:"The home-screen app and Safari store settings separately. Export a code in one and import it in the other to carry over favorites, read state, theme and more.",
   prefsExported:"Code ready — copy it", prefsCopied:"Copied", prefsRestored:"Settings restored", prefsInvalid:"That code isn't valid", prefsEmpty:"Paste a code first",
@@ -2625,7 +2769,7 @@ var UI={
  }
 };
 var TYPE_LABEL={ja:{"トレード":"トレード","契約":"契約","怪我":"怪我","分析":"分析","話題":"話題"},en:{"トレード":"Trade","契約":"Contract","怪我":"Injury","分析":"Analysis","話題":"Buzz"}};
-var CAT_LABEL={ja:{important:"公式",rumor:"噂",gossip:"ゴシップ",teaminfo:"チーム情報・記事"},en:{important:"Official",rumor:"Rumor",gossip:"Gossip",teaminfo:"Team News"}};
+var CAT_LABEL={ja:{important:"公式",rumor:"噂",gossip:"ゴシップ",teaminfo:"チーム情報・記事",feature:"特集"},en:{important:"Official",rumor:"Rumor",gossip:"Gossip",teaminfo:"Team News",feature:"FEATURE"}};
 var CERT_LABEL={ja:{confirmed:"公式",almost:"報道",rumor:"噂"},en:{confirmed:"Official",almost:"Reported",rumor:"Rumor"}};
 /* ゴシップのジャンル（4種）：キーは feed.json の genre フィールド／組み込みデータで使う
    日本語名そのもの。表示ラベルだけを言語で切り替える（ゴシップコーナー専用で、
@@ -3033,10 +3177,15 @@ var savedSet={};
    （"YYYY-MM-DD|id"）。これより新しいお知らせがあれば未読として
    お知らせボタンの色を変える。prefs に保持し、設定コードにも含める */
 var noticesSeen="";
+/* 選手専用トークルームのフォロー選手（2026-11-30）：[{id,en,ja}] の配列。
+   id は英名を feedNormText で正規化した安定した識別子で、ルームのキー
+   （"P:"+id）・既読印（readMark/readSet）のキーにもそのまま使う。
+   prefs の fplayers として端末に保持し、設定コードにも含める */
+var followPlayers=[];
 /* お気に入り・フィルター・言語・テーマ・既読を端末に保存して次回も引き継ぐ */
 var STORE_KEY="nbaHubV1Prefs";
 function savePrefs(){
-  try{localStorage.setItem(STORE_KEY,JSON.stringify({fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen}));}catch(e){}
+  try{localStorage.setItem(STORE_KEY,JSON.stringify({fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fplayers:followPlayers,fontsize:fontSizeChoice}));}catch(e){}
 }
 function loadPrefs(){
   try{
@@ -3059,6 +3208,7 @@ function loadPrefs(){
     if(p.theme)themeMode=p.theme;
     if(typeof p.bg==="string")bgChoice=p.bg.toLowerCase();
     if(typeof p.sound==="boolean")roomSoundOn=p.sound;
+    if(p.fontsize==="small"||p.fontsize==="normal"||p.fontsize==="large")fontSizeChoice=p.fontsize;
     if(p.read&&p.read.forEach)p.read.forEach(function(a){readSet[a]=true;});
     if(p.readMark&&typeof p.readMark==="object"){
       Object.keys(p.readMark).forEach(function(a){
@@ -3071,6 +3221,16 @@ function loadPrefs(){
     if(Array.isArray(p.saved))p.saved.forEach(function(id){if(typeof id==="string"&&id)savedSet[id]=1;});
     /* お知らせの既読印：無い旧データでは空（＝全件未読）のままにする */
     if(typeof p.noticesSeen==="string")noticesSeen=p.noticesSeen;
+    /* フォロー選手：無い旧データでは空のまま。id・英名・カタカナ名が
+       そろった要素だけを取り込み、id の重複は落とす */
+    if(Array.isArray(p.fplayers)){
+      var seenFp={};
+      p.fplayers.forEach(function(fp){
+        if(fp&&typeof fp.id==="string"&&fp.id&&typeof fp.en==="string"&&fp.en&&typeof fp.ja==="string"&&fp.ja&&!seenFp[fp.id]){
+          seenFp[fp.id]=1; followPlayers.push({id:fp.id,en:fp.en,ja:fp.ja});
+        }
+      });
+    }
     /* 旧形式（チーム単位の既読フラグのみで、読んだ時点の印が無い）からの
        移行：既読フラグのあるチームには「現時点で取り込み済みの記事まで
        読んだ」という印を付ける。この後に届く記事（起動後の feed.json
@@ -3128,6 +3288,27 @@ function teamUnreadCount(t){
   });
   return c;
 }
+/* ルーム内の「ここから新しい記事」区切り専用の未読件数：区切りは主要
+   アイテムの流れの中にだけ引くため、畳まれる minor はここでは数えない
+   （バッジ側の teamUnreadCount とは別基準。お気に入りチームは minor も
+   主要の流れに出るため全件が対象になる。v46 の流儀を区切り側にだけ残す） */
+function teamRoomNewCount(t){
+  var abbr=t[0];
+  var fav=!!favorites[abbr];
+  if(fav)return teamUnreadCount(t);
+  if(!readMark[abbr]){
+    var mc=0;
+    teamArticles(abbr).forEach(function(n){if(n.minor)mc++;});
+    return Math.max(0,(t[6]||0)-mc);
+  }
+  var c=0;
+  teamArticles(abbr).forEach(function(n){
+    if(n.minor)return;
+    if(!articleSeenByTeam(n,abbr))c++;
+  });
+  return c;
+}
+
 /* RSS（仮分類）の既読判定も同じ印で見る：印の日付より前の記事だけを
    既読扱いにする（同日分は、ルームを開いた後に届いた可能性を残すため
    未読のままにする） */
@@ -3275,7 +3456,68 @@ function readLabel(){return state.lang==="en"?"Read":"既読";}
 function activeArticles(){return state.lang==="en"?ARTICLES_EN:ARTICLES_JA;}
 /* チーム詳細の対象記事：ゴシップは専用コーナーだけに出すため、ここでは常に除外する
    （組み込みゴシップが詳細の最新情報・過去記事・件数に混ざる漏れの根本対策） */
-function teamArticles(abbr){return activeArticles().filter(function(n){return n.cat!=="gossip"&&n.teams.indexOf(abbr)>=0;});}
+function teamArticles(abbr){
+  /* 選手ルームのキー（"P:"+選手id）が来たら、その選手の記事を返す。
+     既読印（computeReadMark 等）は abbr をキーとして共通で使うため、
+     ここで分岐させることでチーム側の仕組みをそのまま流用できる */
+  if(isPlayerRoomKey(abbr))return playerArticles(playerByKey(abbr));
+  return activeArticles().filter(function(n){return n.cat!=="gossip"&&n.cat!=="feature"&&n.teams.indexOf(abbr)>=0;});
+}
+/* ===== 選手専用トークルーム（2026-11-30 TK承認）=====
+   選手の識別は表記表の辞書（PLAYER_NAME_DICT）のペアを正とし、id は
+   英名の正規化形。マッチングは検索（feedTokenNeedles）より厳しく、
+   フルネーム（カタカナ名／英名）の形だけを見る：姓だけ・名だけの
+   部分形では当てない（同名・類似名の選手を取り違えないため） */
+function playerIdFromPair(pair){return feedNormText(pair[0]);}
+function playerKey(p){return "P:"+p.id;}
+function isPlayerRoomKey(k){return typeof k==="string"&&k.indexOf("P:")===0;}
+function playerByKey(key){
+  if(!isPlayerRoomKey(key))return null;
+  var id=key.slice(2);
+  for(var i=0;i<followPlayers.length;i++)if(followPlayers[i].id===id)return followPlayers[i];
+  return null;
+}
+function playerDispName(p){return state.lang==="en"?p.en:p.ja;}
+/* 記事がその選手のものか：見出し（表示言語＋対向言語の同 id 記事）と
+   部屋用見出し（roomHeads／roomHeadsEn の全チーム分）に、選手の
+   フルネーム（英名・カタカナ名のどちらか）が含まれるかで判定する。
+   判定テキストは検索と同じ正規化（feedNormText）を通す */
+function articleMatchesPlayer(n,p){
+  if(!n||!p)return false;
+  var forms=[feedNormText(p.en),feedNormText(p.ja)];
+  var texts=[];
+  function collect(a){
+    if(!a)return;
+    texts.push(a.title||"");
+    [a.roomHeads,a.roomHeadsEn].forEach(function(rh){
+      if(rh&&typeof rh==="object")Object.keys(rh).forEach(function(k){if(typeof rh[k]==="string")texts.push(rh[k]);});
+    });
+  }
+  collect(n);
+  /* 対向言語の同 id 記事（英名見出し⇔カタカナ見出しの相互引き） */
+  if(typeof FEED_ARTICLE_PAIR!=="undefined"&&FEED_ARTICLE_PAIR&&FEED_ARTICLE_PAIR[n.id]){
+    var pair=FEED_ARTICLE_PAIR[n.id];
+    collect(pair.ja); collect(pair.en);
+  }
+  var h=feedNormText(texts.join(" "));
+  return forms.some(function(f){return f.length>=3&&h.indexOf(f)>=0;});
+}
+function playerArticles(p){
+  if(!p)return [];
+  if(typeof feedSearchEnsure==="function")feedSearchEnsure();
+  return activeArticles().filter(function(n){return n.cat!=="gossip"&&n.cat!=="feature"&&articleMatchesPlayer(n,p);});
+}
+/* 選手ルームの未読件数：チームと同じ LINE 方式（最後に読んだ印より
+   後の記事だけを数え、minor も含める）。印が無い（未入室）選手は
+   記事の全件を未読として数える */
+function playerUnreadCount(p){
+  var key=playerKey(p);
+  var arts=playerArticles(p);
+  if(!readMark[key])return arts.length;
+  var c=0;
+  arts.forEach(function(n){if(!articleSeenByTeam(n,key))c++;});
+  return c;
+}
 /* チームの「最新情報」を返す：ゴシップを除く全記事から ord 最大のものを
    最新記事とし、静的ラベル（t[7]）の日付と突き合わせて新しい方を採用する。
    時刻ラベルは LINE のトーク一覧規則：今日＝時刻（午前/午後、時刻データが
@@ -3553,6 +3795,82 @@ function renderGrid(){
   document.querySelectorAll("[data-team]").forEach(function(b){if(b._clickBound)return;b._clickBound=1;b.addEventListener("click",function(){if(Date.now()<swipeSuppressUntil)return;selectTeam(b.getAttribute("data-team"),true,true);});});
   document.querySelectorAll("[data-fav]").forEach(function(b){if(b._clickBound)return;b._clickBound=1;b.addEventListener("click",function(e){e.stopPropagation();if(Date.now()<swipeSuppressUntil)return;var k=b.getAttribute("data-fav");favorites[k]=!favorites[k];savePrefs();renderGrid();/* 「お気に入りチームのみ」がONの間はフィードの対象も追随させる */renderFeed();});});
   bindTeamSwipe();
+  /* 選手ルーム一覧も同じタイミングで描き直す（記事の取り込み・既読化・
+     言語切替のいずれでも renderGrid が呼ばれるため、ここに寄せると
+     選手側のプレビュー・バッジが常に最新にそろう） */
+  renderPlayerRooms();
+}
+/* 選手ルーム行の最新記事情報：チームの teamLatestInfo と同じ規則
+   （表示用の日付・時刻で最新を選び、LINE式の時刻ラベルと見出し
+   プレビューを返す）。選手ルームでは minor も含めて選ぶ（ルーム内で
+   全部表示するため、プレビューも同じ対象でそろえる） */
+function playerLatestInfo(p){
+  var arts=playerArticles(p);
+  var latest=null,latestKey=-1,latestMin=-1;
+  arts.forEach(function(n){
+    var dp=articleDispParts(n);
+    var k=dp.y*10000+dp.mo*100+dp.d;
+    var mins=dp.hasTime?(dp.hh*60+dp.mm):-1;
+    if(!latest||k>latestKey||(k===latestKey&&(mins>latestMin||(mins===latestMin&&n.ord>latest.ord)))){
+      latest=n; latestKey=k; latestMin=mins;
+    }
+  });
+  if(!latest)return null;
+  var disp=articleDispParts(latest);
+  var ltStr=disp.hasTime?hhmm24(disp.hh,disp.mm):null;
+  return {title:latest.ghFeed?String(latest.title||""):escapeHtml(latest.title),
+    time:lineListTimeLabel(disp.y,disp.mo,disp.d,ltStr),
+    key:disp.y*10000+disp.mo*100+disp.d,frac:latest.ord-Math.floor(latest.ord),mins:latestMin};
+}
+/* 選手ルームの一覧行：チーム行（teamRowHTML）と同形（丸アイコン＋
+   名前／時刻＋最新見出しプレビュー／未読バッジ）。アイコンは無地＋
+   人影、星（お気に入り）とスワイプ背面は付けない */
+function playerRowHTML(p,info){
+  var key=playerKey(p);
+  var unread=playerUnreadCount(p);
+  var isRead=unread===0&&(!!readMark[key]||!!readSet[key]);
+  var name=escapeHtml(playerDispName(p));
+  var line1='<span class="trow-line1"><span class="trow-name">'+name+'</span>'
+    +(info?'<span class="trow-time">'+info.time+'</span>':'')
+    +'</span>';
+  var line2=((info&&info.title)||unread>0)
+    ?'<span class="trow-line2"><span class="trow-prev">'+(info&&info.title?info.title:'')+'</span>'
+      +(unread>0?'<span class="trow-unread" role="img" aria-label="'+unreadLabel(unread)+'">'+unread+'</span>':'')
+      +'</span>'
+    :'';
+  return '<div class="trow'+(unread>0?' has-unread':'')+(isRead?' is-read':'')+'" data-pabbr="'+key+'">'
+    +'<div class="trow-front">'
+    +'<button class="trow-main" data-player="'+key+'"><span class="trow-badge player-badge"><img class="trow-badge-img" src="assets/icons/people-insider-breaking.png" alt="" loading="lazy" onerror="this.remove()"></span>'
+    +'<span class="trow-mid">'+line1+line2+'</span></button></div></div>';
+}
+/* 「選手」セクションの描画：フォロー中の選手を最新記事の新しい順に
+   並べる（記事の無い選手は末尾、フォロー順）。0人の時は案内文だけ */
+function renderPlayerRooms(){
+  var listEl=document.getElementById("playerRoomList");
+  if(!listEl)return;
+  var guide=document.getElementById("playerRoomsGuide");
+  if(guide)guide.hidden=followPlayers.length>0;
+  var rows=followPlayers.map(function(p){return {p:p,info:playerLatestInfo(p)};});
+  rows.sort(function(a,b){
+    var ka=a.info?a.info.key:0, kb=b.info?b.info.key:0;
+    if(kb!==ka)return kb-ka;
+    var ma=a.info?a.info.mins:-1, mb=b.info?b.info.mins:-1;
+    if(ma>=0&&mb>=0&&ma!==mb)return mb-ma;
+    var ra=a.info?a.info.frac:0, rb=b.info?b.info.frac:0;
+    return rb-ra;
+  });
+  reconcileList(listEl,rows.map(function(r){return {key:"p:"+r.p.id,html:playerRowHTML(r.p,r.info)};}));
+  /* PC 2ペイン表示中は、右ペインで開いている選手ルームの行を選択中として示す */
+  var prevAct=listEl.querySelector(".trow.is-active");
+  if(prevAct)prevAct.classList.remove("is-active");
+  if(roomPane&&roomAbbr&&isPlayerRoomKey(roomAbbr)){
+    var actRow=listEl.querySelector('.trow[data-pabbr="'+roomAbbr+'"]');
+    if(actRow)actRow.classList.add("is-active");
+  }
+  listEl.querySelectorAll("[data-player]").forEach(function(b){
+    if(b._clickBound)return; b._clickBound=1;
+    b.addEventListener("click",function(){if(Date.now()<swipeSuppressUntil)return;selectTeam(b.getAttribute("data-player"),true,true);});
+  });
 }
 /* 横スワイプでお気に入りの付け外し（LINEのスワイプ操作の借用）：行を左へ
    52px以上滑らせて離すと背面のアクションが実行される。縦方向の動きが勝つ間は
@@ -3632,7 +3950,7 @@ function articleSourceLinksHTML(n,short){
    対象はフィードとチーム詳細のカードのみ：TOP NEWS（renderDigest は
    このヘルパーを通らない）とオフコート（ゴシップはここで除外）は対象外 */
 function relatedLinksHTML(n){
-  if(!n||n.cat==="gossip"||!Array.isArray(n.related)||!n.related.length)return '';
+  if(!n||n.cat==="gossip"||n.cat==="feature"||!Array.isArray(n.related)||!n.related.length)return '';
   var links=[];
   n.related.forEach(function(r){
     if(!r||typeof r!=="object")return;
@@ -3681,6 +3999,7 @@ function cardChipHTML(n){
     var gg=gossipGenreOf(n);
     return gg?'<span class="genre-chip">'+GOSSIP_GENRE_LABEL[state.lang][gg]+'</span>':'';
   }
+  if(n.cat==="feature")return '<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>';
   if(n.cat==="teaminfo")return '<span class="cat-chip cat-teaminfo">'+CAT_LABEL[state.lang].teaminfo+'</span>';
   /* feed.json の "provisional": true 記事は確定分類と混同させない：破線の（仮）チップで出す。
      TOP NEWS には renderDigest／pastTopArticles 側で常に対象外にしている */
@@ -4076,6 +4395,63 @@ function feedGossipBubbleHTML(n){
     +feedAvatarHTML(n)
     +'<div class="fb-main">'+feedSenderHTML(n)
     +'<div class="fb-bubble" data-feed-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"><h4><span class="room-chip">'+chips+'</span>'+phraseHTML(n.title)+'</h4>'
+    +'<div class="fb-meta"><span class="fb-links">'+articleSourceLinksHTML(n,false)+relatedLinksHTML(n)+'</span><span class="fb-time">'+feedTimeLabel(n)+'</span></div>'
+    +'</div></div></div>';
+}
+/* 管理人の一言感想の書き出し（特集カードと詳細シートで共用）：
+   「管理人：本文」／EN は「Editor: 本文」の形にする */
+function noteBylineHTML(){
+  return '<span class="note-by">'+escapeHtml(L().noteByline)+'</span>'+(state.lang==="en"?": ":"：");
+}
+/* ===== 特集の記事詳細シート（2026-11-28）=====
+   特集のカードもオフコートと同じ詳細シートで開く。項目は描画のたびに
+   表示順（fList の並び＝新しい順）どおり featureSheetItems へ積み直し、
+   カードにはその番号（data-feature-sheet-idx）を埋める。シートのチップは
+   「特集」チップのみ。管理人の一言感想（note）はシート項目にも載せ、
+   fillSheet 側で要約の下に出す（note を持たない記事・特集以外の記事では
+   出ない）。EN 版コピーの note には noteEn が入るため、noteEn が無い記事は
+   英語モードで感想行自体が出ない（summaryEn と同じ扱い） */
+var featureSheetItems=[];
+function featureSheetItemFor(n){
+  var p=articleDispParts(n);
+  var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+  return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
+    chip:'<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>',
+    title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
+    detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
+    note:String(n.note||""),
+    related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
+}
+/* 特集のカード（雑誌風）：メタ行（出典名＋日付。当日記事は NEW）、見出し、
+   要約、管理人の一言感想（ある時だけ）の順にカード上へ出す。オフコートの
+   カードと違い要約もカードに出すのが読み物コーナーの作り。
+   本体タップで詳細シートが開くようシート項目の番号
+   （data-feature-sheet-idx）を持たせ、受け口は #featureZone への委譲 */
+function featureArticleHTML(n,sheetIdx){
+  var sumText=roomSummary(n.body,n.title,300);
+  return '<article class="feature-item'+(articleIsRead(n)?' is-read':'')+'" id="feature-art-'+n.id+'" data-feature-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog">'
+    +'<div class="feature-meta">'+articleNewDotHTML(n)+'<span class="feature-src">'+String(n.media||n.src||"")+'</span><span class="feature-date">'+fullDate(n)+'</span></div>'
+    +'<h4>'+phraseHTML(n.title)+'</h4>'
+    +(sumText?'<p class="feature-summary">'+sumText+'</p>':'')
+    +(n.note?'<p class="feature-note">'+noteBylineHTML()+escapeHtml(n.note)+'</p>':'')
+    +'</article>';
+}
+/* 検索／保存フィルターでフィードに出す特集のカード（gossip の扱いに倣う）：
+   骨格はニュースの吹き出し型カードと同じにし、見出しのチップだけを
+   「特集」チップにして出自を区別する。シート項目は特集と同じ
+   featureSheetItemFor で作り、フィード側のシート列（feedSheetItems）に
+   積むため、タップでは通常の受け口（data-feed-sheet-idx）で特集用の
+   シート表示が開く。NEW 表示と共有ボタンはオフコートのカードに合わせて
+   付けない。id は特集ゾーン側のカード（feature-art-<id>）と重ならない
+   接頭辞にする */
+function feedFeatureBubbleHTML(n){
+  var sheetIdx=feedSheetItems.length;
+  var it=featureSheetItemFor(n);
+  feedSheetItems.push(it);
+  return '<div class="news-item fb-item'+(articleIsRead(n)?' is-read':'')+'" id="feed-fart-'+n.id+'">'
+    +feedAvatarHTML(n)
+    +'<div class="fb-main">'+feedSenderHTML(n)
+    +'<div class="fb-bubble" data-feed-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"><h4><span class="room-chip">'+it.chip+'</span>'+phraseHTML(n.title)+'</h4>'
     +'<div class="fb-meta"><span class="fb-links">'+articleSourceLinksHTML(n,false)+relatedLinksHTML(n)+'</span><span class="fb-time">'+feedTimeLabel(n)+'</span></div>'
     +'</div></div></div>';
 }
@@ -4502,6 +4878,7 @@ function refreshGithubColumn(){
     });
   });
   chain.then(function(arr){
+    saveColumnCache(arr);
     var converted=[];
     arr.forEach(function(raw){var e=ghConvertColumnEntry(raw); if(e)converted.push(e);});
     GH_COLUMN=converted;
@@ -4869,15 +5246,31 @@ function roomDateLabel(y,mo,d){
 }
 function renderRoom(){
   var abbr=roomAbbr||state.selected;
-  var t=TEAMS.filter(function(x){return x[0]===abbr;})[0];
-  if(!t)return;
+  /* 選手ルーム（キー "P:"+選手id）の時はチーム entry の代わりに選手を
+     引き、タイトル・バッジ・ヘッダーボタンを選手用に切り替える */
+  var pl=isPlayerRoomKey(abbr)?playerByKey(abbr):null;
+  var t=pl?null:TEAMS.filter(function(x){return x[0]===abbr;})[0];
+  if(!pl&&!t)return;
   var titleEl=document.getElementById("roomTitle");
-  if(titleEl)titleEl.textContent=teamName(t);
+  if(titleEl)titleEl.textContent=pl?playerDispName(pl):teamName(t);
   var badge=document.getElementById("roomBadge");
-  if(badge&&badge._abbr!==abbr){badge._abbr=abbr;badge.style.background=t[4];badge.innerHTML='<img src="assets/icons/team-'+abbr.toLowerCase()+'.png" alt="" onerror="this.remove()">';}
-  /* ヘッダー右端の星はこのチームのお気に入りトグル：状態を毎回同期する */
+  if(badge&&badge._abbr!==abbr){
+    badge._abbr=abbr;
+    if(pl){badge.style.background="var(--surface2)";badge.innerHTML='<img src="assets/icons/people-insider-breaking.png" alt="" onerror="this.remove()">';}
+    else{badge.style.background=t[4];badge.innerHTML='<img src="assets/icons/team-'+abbr.toLowerCase()+'.png" alt="" onerror="this.remove()">';}
+  }
+  /* ヘッダー右端の星はこのチームのお気に入りトグル：状態を毎回同期する。
+     選手ルームでは星を出さず、代わりにルーム削除ボタンを出す */
   var favBtn=document.getElementById("roomFavBtn");
-  if(favBtn){var isFav=!!favorites[abbr];favBtn.classList.toggle("on",isFav);favBtn.setAttribute("aria-pressed",isFav?"true":"false");}
+  if(favBtn){
+    favBtn.hidden=!!pl;
+    if(!pl){var isFav=!!favorites[abbr];favBtn.classList.toggle("on",isFav);favBtn.setAttribute("aria-pressed",isFav?"true":"false");}
+  }
+  var delBtn=document.getElementById("roomDelBtn");
+  if(delBtn){
+    delBtn.hidden=!pl;
+    if(pl)resetRoomDelBtn();
+  }
   var body=document.getElementById("roomBody");
   if(!body)return;
   var items=roomFlowItems(abbr);
@@ -4890,14 +5283,16 @@ function renderRoom(){
      roomMinorSheetItems＋data-sheet-minor-idx（前後ナビは開いた元の
      リストの中でだけ移動する） */
   var minorItems=items.filter(function(it){return it.minor;});
-  var foldMinor=!favorites[abbr]&&minorItems.length>0;
+  /* 選手ルームはフォローして追っている選手の部屋なので、お気に入り
+     チームの部屋と同じく minor も畳まず全部表示する */
+  var foldMinor=!pl&&!favorites[abbr]&&minorItems.length>0;
   var mainItems=foldMinor?items.filter(function(it){return !it.minor;}):items;
   roomSheetItems=mainItems;
   roomMinorSheetItems=foldMinor?minorItems:[];
   if(!items.length){
     /* 記事がないチーム：空白にせず、専用の空表示で分かりやすく伝える */
     roomAnimate=false;
-    reconcileList(body,[{key:"__empty",html:emptyHTML(L().detailEmpty,L().detailEmptySub)}]);
+    reconcileList(body,[{key:"__empty",html:emptyHTML(pl?L().playerRoomEmpty:L().detailEmpty,pl?L().playerRoomEmptySub:L().detailEmptySub)}]);
     return;
   }
   /* 「ここから新しい記事」の境界：入室時点で未読だった件数ぶんを末尾
@@ -4929,11 +5324,13 @@ function renderRoom(){
        吹き出しの真上（右寄せは右ライン揃え）で統一する */
     var icon=own
       ?'<span class="room-avatar"><img src="data:image/png;base64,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" alt="" loading="lazy" onerror="this.remove()"></span>'
-      :'<span class="room-avatar" style="background:'+t[4]+'"><img src="assets/icons/team-'+abbr.toLowerCase()+'.png" alt="" loading="lazy" onerror="this.remove()"></span>';
+      :(pl
+        ?'<span class="room-avatar"><img src="assets/icons/people-insider-breaking.png" alt="" loading="lazy" onerror="this.remove()"></span>'
+        :'<span class="room-avatar" style="background:'+t[4]+'"><img src="assets/icons/team-'+abbr.toLowerCase()+'.png" alt="" loading="lazy" onerror="this.remove()"></span>');
     /* 送信者名は全吹き出しの上に小さなグレーで出す：左はチーム名、
        右はインサイダー名（記事の発信者。特定できなければ総称）。
        分類チップは見出しの先頭に同じ行で付け、吹き出しを1段低くする */
-    var senderName=own?(it.sender||(state.lang==="en"?"Insider":"インサイダー")):teamName(t);
+    var senderName=own?(it.sender||(state.lang==="en"?"Insider":"インサイダー")):(pl?playerDispName(pl):teamName(t));
     var sender='<div class="room-sender">'+escapeHtml(senderName)+'</div>';
     /* 吹き出しは見出しだけにする（TK承認 2026-11-27）：グレーの要約文は
        出さない。ジャンル別ニュースのカード側の要約表示は対象外 */
@@ -5020,8 +5417,11 @@ function playRoomSound(){
    退避し、「ここから新しい記事」の境界位置を決める */
 function selectTeam(abbr,open,markRead){
   state.selected=abbr;
-  var t=TEAMS.filter(function(x){return x[0]===abbr;})[0];
-  if(!t)return;
+  /* 選手ルーム（キー "P:"+選手id）も同じ入室処理で扱う：チーム entry の
+     代わりにフォロー選手を引き、既読印・区切り件数は選手側の基準で決める */
+  var pl=isPlayerRoomKey(abbr)?playerByKey(abbr):null;
+  var t=pl?null:TEAMS.filter(function(x){return x[0]===abbr;})[0];
+  if(!pl&&!t)return;
   if(open){
     roomAbbr=abbr;
     /* 「細かい動き」の畳みは部屋を開き直すたびに閉じた状態から始める
@@ -5030,10 +5430,10 @@ function selectTeam(abbr,open,markRead){
     /* 区切り位置は「前回読んだ後に届いた件数」で決める（2回目以降の
        入室でも新しい記事の直前に区切りが出る）。既読化は、現時点までの
        記事を読んだものとして印（readMark）を進める */
-    roomNewCount=(markRead&&t[5]!=="none")?teamUnreadCount(t):0;
+    roomNewCount=(markRead&&(pl||t[5]!=="none"))?(pl?playerUnreadCount(pl):teamRoomNewCount(t)):0;
     if(markRead){
-      t[6]=0;
-      if(t[5]!=="none"){markTeamRead(abbr);savePrefs();}
+      if(t)t[6]=0;
+      if(pl||t[5]!=="none"){markTeamRead(abbr);savePrefs();}
     }
     roomAnimate=true;
     renderRoom();
@@ -5145,7 +5545,7 @@ function finishCloseRoom(){
   roomNewCount=0;
   document.body.classList.remove("room-open");
   instantScrollTo(roomScrollY);
-  var row=document.querySelector('#teamList [data-team="'+roomAbbr+'"]');
+  var row=document.querySelector('#teamList [data-team="'+roomAbbr+'"], #playerRoomList [data-player="'+roomAbbr+'"]');
   if(row){try{row.focus({preventScroll:true});}catch(e){}}
 }
 document.getElementById("roomBackBtn").addEventListener("click",closeRoom);
@@ -5193,6 +5593,10 @@ function openFeedSheet(idx,trigger){
 function openGossipSheet(idx,trigger){
   var it=gossipSheetItems[idx];
   if(it)showArticleSheet(it,trigger,gossipSheetItems,idx);
+}
+function openFeatureSheet(idx,trigger){
+  var it=featureSheetItems[idx];
+  if(it)showArticleSheet(it,trigger,featureSheetItems,idx);
 }
 function openTopSheet(idx,trigger){
   var it=topSheetItems[idx];
@@ -5261,6 +5665,14 @@ function fillSheet(it){
   var sumEl=document.getElementById("sheetSummary");
   if(it.detail){sumEl.innerHTML=it.detail;sumEl.hidden=false;}
   else{sumEl.innerHTML="";sumEl.hidden=true;}
+  /* 管理人の一言感想（特集記事の note）は要約の下に出す。note を持つのは
+     特集のシート項目だけで、他の記事（ルーム／フィード／オフコート）では
+     常に隠れる。要約が無い特集でも note 単独で出せるよう独立に判定する */
+  var noteEl=document.getElementById("sheetNote");
+  if(noteEl){
+    if(it.note){noteEl.innerHTML=noteBylineHTML()+escapeHtml(it.note);noteEl.hidden=false;}
+    else{noteEl.innerHTML="";noteEl.hidden=true;}
+  }
   /* 関連リンクも有効なものが1件以上ある時だけ一覧で出す。
      表示ラベルが同じリンクは最初の1件だけ出す（例：Bluesky のポストが
      2件あると「Bluesky」が2行並んで重複に見えるため）。URL が完全一致
@@ -5424,6 +5836,26 @@ if(gossipZoneEl){
     openGossipSheet(parseInt(t.getAttribute("data-gossip-sheet-idx"),10),t);
   });
 }
+/* 特集のカードタップの受け口：オフコートと同じく #featureZone への委譲。
+   「もっと見る」ボタン（<button>）上のタップは素通しする */
+var featureZoneEl=document.getElementById("featureZone");
+if(featureZoneEl){
+  featureZoneEl.addEventListener("click",function(e){
+    var t=e.target;
+    if(!t||!t.closest)return;
+    if(t.closest("a,button"))return;
+    var b=t.closest("[data-feature-sheet-idx]");
+    if(!b||!featureZoneEl.contains(b))return;
+    openFeatureSheet(parseInt(b.getAttribute("data-feature-sheet-idx"),10),b);
+  });
+  featureZoneEl.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"&&e.key!==" ")return;
+    var t=e.target;
+    if(!t||!t.getAttribute||t.getAttribute("data-feature-sheet-idx")===null)return;
+    e.preventDefault();
+    openFeatureSheet(parseInt(t.getAttribute("data-feature-sheet-idx"),10),t);
+  });
+}
 /* TOP NEWS の行タップの受け口：#digestList への委譲なので、差分再描画で
    行が差し替わっても付け直しは不要。メタ行の出典リンク（<a>）と共有ボタン
    （<button>）は従来の挙動を優先し、シートは開かない（伝播チェック済みの
@@ -5530,9 +5962,174 @@ document.addEventListener("keydown",function(e){
 /* ヘッダー右端の星：開いているチームのお気に入りをその場で付け外しする。
    一覧の星・フィードのお気に入り絞り込みとも同じ保存先で連動する */
 document.getElementById("roomFavBtn").addEventListener("click",function(){
-  if(!roomAbbr)return;
+  if(!roomAbbr||isPlayerRoomKey(roomAbbr))return;
   favorites[roomAbbr]=!favorites[roomAbbr];
   savePrefs(); renderRoom(); renderGrid(); renderFeed();
+});
+/* ===== 選手ピッカーと選手ルームの追加・削除（2026-11-30）=====
+   候補は表記表の辞書（PLAYER_NAME_DICT）が正。検索は検索機能と同じ
+   正規化＋辞書引き（feedTokenNeedles）で日英どちらでも引ける。
+   既にルーム作成済みの選手は候補に出さない */
+var playerPickerHideTimer=null;
+var playerPickerPrevOverflow="";
+var playerPickerReturnFocus=null;
+function dictPlayerObj(idx){var pair=PLAYER_NAME_DICT[idx];return {id:playerIdFromPair(pair),en:pair[0],ja:pair[1]};}
+function isFollowedId(id){return followPlayers.some(function(p){return p.id===id;});}
+/* 最近の記事に出てくる選手：辞書の選手のうち現在の記事に1件以上
+   マッチする選手を、最新記事の新しい順で返す */
+function recentDictPlayers(){
+  var out=[];
+  PLAYER_NAME_DICT.forEach(function(pair,idx){
+    var p=dictPlayerObj(idx);
+    if(isFollowedId(p.id))return;
+    var arts=playerArticles(p);
+    if(!arts.length)return;
+    var mx=0; arts.forEach(function(n){if(n.ord>mx)mx=n.ord;});
+    out.push({p:p,ord:mx});
+  });
+  out.sort(function(a,b){return b.ord-a.ord;});
+  return out.map(function(r){return r.p;});
+}
+/* 検索クエリに合う辞書の選手（作成済みは除く）。照合は選手の全ての
+   形（PLAYER_NAME_INDEX の forms）に対して、クエリ側の照合候補
+   （needles）のいずれかが部分一致するかで判定する */
+function searchDictPlayers(q){
+  var toks=String(q||"").trim().split(/\s+/).map(function(t){return feedNormText(t);}).filter(function(t){return !!t;});
+  if(!toks.length)return [];
+  var out=[];
+  PLAYER_NAME_DICT.forEach(function(pair,idx){
+    var p=dictPlayerObj(idx);
+    if(isFollowedId(p.id))return;
+    var forms=PLAYER_NAME_INDEX[idx].forms;
+    var ok=toks.every(function(tok){
+      var needles=feedTokenNeedles(tok);
+      return needles.some(function(nd){
+        if(nd.length<3)return false;
+        return forms.some(function(f){return f.indexOf(nd)>=0||(f.length>=3&&nd.indexOf(f)>=0);});
+      });
+    });
+    if(ok)out.push(p);
+  });
+  return out;
+}
+function pickerItemHTML(p){
+  var name=state.lang==="en"?p.en:p.ja;
+  var sub=state.lang==="en"?p.ja:p.en;
+  return '<button type="button" class="picker-item" data-pick="'+escapeHtml(p.id)+'">'
+    +'<span class="picker-item-badge"><img src="assets/icons/people-insider-breaking.png" alt="" loading="lazy" onerror="this.remove()"></span>'
+    +'<span class="picker-item-mid"><span class="picker-item-name">'+escapeHtml(name)+'</span>'
+    +'<span class="picker-item-sub">'+escapeHtml(sub)+'</span></span></button>';
+}
+function renderPlayerPicker(){
+  var input=document.getElementById("playerPickerInput");
+  var q=input?input.value:"";
+  var sec=document.getElementById("playerPickerSec");
+  var list=document.getElementById("playerPickerList");
+  if(!list)return;
+  var searching=!!String(q||"").trim();
+  var cand=searching?searchDictPlayers(q):recentDictPlayers();
+  if(sec)sec.textContent=searching?L().pickerAll:L().pickerRecent;
+  list.innerHTML=cand.length?cand.map(pickerItemHTML).join(""):'<div class="picker-empty">'+escapeHtml(L().pickerEmpty)+'</div>';
+  list.querySelectorAll("[data-pick]").forEach(function(b){
+    b.addEventListener("click",function(){addPlayerRoom(b.getAttribute("data-pick"));});
+  });
+}
+function openPlayerPicker(trigger){
+  var root=document.getElementById("playerPickerRoot");
+  if(!root)return;
+  if(playerPickerHideTimer){clearTimeout(playerPickerHideTimer);playerPickerHideTimer=null;}
+  var input=document.getElementById("playerPickerInput");
+  if(input)input.value="";
+  renderPlayerPicker();
+  playerPickerReturnFocus=trigger||null;
+  playerPickerPrevOverflow=document.body.style.overflow;
+  document.body.style.overflow="hidden";
+  root.style.display="";
+  root.hidden=false;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){root.classList.add("open");});});
+  if(input){try{input.focus({preventScroll:true});}catch(e){}}
+}
+function closePlayerPicker(){
+  var root=document.getElementById("playerPickerRoot");
+  if(!root||root.hidden)return;
+  var sheet=document.getElementById("playerPickerSheet");
+  if(sheet&&sheet.style.transform){sheet.style.transform="";void sheet.offsetWidth;}
+  root.classList.remove("dragging");
+  root.classList.remove("open");
+  document.body.style.overflow=playerPickerPrevOverflow;
+  if(playerPickerHideTimer)clearTimeout(playerPickerHideTimer);
+  playerPickerHideTimer=setTimeout(function(){root.hidden=true;playerPickerHideTimer=null;},240);
+  if(playerPickerReturnFocus){try{playerPickerReturnFocus.focus({preventScroll:true});}catch(e){} playerPickerReturnFocus=null;}
+}
+/* 選手を選んだら、その場でルームを作って開く。作った直後の入室では
+   既読印を現在まで進めておき、「ここから新しい記事」の区切りが初回
+   から出ないようにする（2回目以降の入室は通常の LINE 方式） */
+function addPlayerRoom(id){
+  var p=null;
+  for(var i=0;i<PLAYER_NAME_DICT.length;i++){var o=dictPlayerObj(i); if(o.id===id){p=o;break;}}
+  if(!p||isFollowedId(id))return;
+  followPlayers.push(p);
+  markTeamRead(playerKey(p));
+  savePrefs();
+  closePlayerPicker();
+  renderPlayerRooms();
+  selectTeam(playerKey(p),true,true);
+}
+/* 選手ルームの削除：ヘッダーの削除ボタンを2段階にする（1回目で
+   確認状態になり、2回目で削除。3秒で確認状態は自動で戻る） */
+var roomDelTimer=null;
+function resetRoomDelBtn(){
+  var b=document.getElementById("roomDelBtn");
+  if(!b)return;
+  if(roomDelTimer){clearTimeout(roomDelTimer);roomDelTimer=null;}
+  b.classList.remove("confirm");
+  var lbl=b.querySelector(".room-del-label");
+  if(lbl){lbl.textContent="";lbl.hidden=true;}
+  var svg=b.querySelector(".ic");
+  if(svg)svg.style.display="";
+}
+function deletePlayerRoom(key){
+  var p=playerByKey(key);
+  if(!p)return;
+  followPlayers=followPlayers.filter(function(x){return x.id!==p.id;});
+  delete readMark[key];
+  delete readSet[key];
+  savePrefs();
+  resetRoomDelBtn();
+  renderPlayerRooms();
+  renderGrid();
+  if(roomOpen){closeRoom();}
+  else if(roomPane){
+    /* PCペインで開いていた部屋が消えたら、先頭チームの部屋に戻す */
+    roomAbbr=TEAMS[0][0];
+    state.selected=roomAbbr;
+    renderRoom();
+    renderGrid();
+  }
+}
+var playerAddBtn=document.getElementById("playerAddBtn");
+if(playerAddBtn)playerAddBtn.addEventListener("click",function(){openPlayerPicker(playerAddBtn);});
+var playerPickerCloseBtn=document.getElementById("playerPickerClose");
+if(playerPickerCloseBtn)playerPickerCloseBtn.addEventListener("click",closePlayerPicker);
+var playerPickerBackdrop=document.getElementById("playerPickerBackdrop");
+if(playerPickerBackdrop)playerPickerBackdrop.addEventListener("click",closePlayerPicker);
+var playerPickerInputEl=document.getElementById("playerPickerInput");
+if(playerPickerInputEl)playerPickerInputEl.addEventListener("input",renderPlayerPicker);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closePlayerPicker();});
+var roomDelBtnEl=document.getElementById("roomDelBtn");
+if(roomDelBtnEl)roomDelBtnEl.addEventListener("click",function(){
+  if(!roomAbbr||!isPlayerRoomKey(roomAbbr))return;
+  if(!roomDelBtnEl.classList.contains("confirm")){
+    roomDelBtnEl.classList.add("confirm");
+    var lbl=roomDelBtnEl.querySelector(".room-del-label");
+    if(lbl){lbl.textContent=L().roomDeleteConfirm;lbl.hidden=false;}
+    var svg=roomDelBtnEl.querySelector(".ic");
+    if(svg)svg.style.display="none";
+    if(roomDelTimer)clearTimeout(roomDelTimer);
+    roomDelTimer=setTimeout(resetRoomDelBtn,3000);
+    return;
+  }
+  deletePlayerRoom(roomAbbr);
 });
 /* ===== PC 2ペイン（TEAMS・PC最適化 2026-11-27）=====
    広い画面（1025px以上）ではトークルームを TEAMS の右ペインに常時表示し、
@@ -5590,7 +6187,8 @@ if(DESKTOP_MQ){
    ため廃止した（CSS 側の order／display:contents 指定も撤去済み）。
    ・.cols（ジャンル別ニュース列）ごと TEAMS（.teams-panes）の直後へ
    ・オフコート（#gossipZone）を .cols の直後へ
-   ・速報ソース列（.side-col）をオフコートの直後へ
+   ・特集（#featureZone）をオフコートの直後へ
+   ・速報ソース列（.side-col）を特集の直後へ
    PC（1025px以上）では元の配置にそのまま戻し、右サイドバーの
    2カラム表示を維持する。元の親と次の兄弟は初回の移動時に記録し、
    復元はその記録どおりに行う（記録した兄弟要素自体は移動しない
@@ -5603,27 +6201,33 @@ function applySectionOrder(){
   var wrap=document.querySelector(".wrap");
   var cols=document.querySelector(".cols");
   var gossip=document.getElementById("gossipZone");
+  var feature=document.getElementById("featureZone");
   var side=document.querySelector(".side-col");
   var panes=document.querySelector(".teams-panes");
   var mapHead=document.getElementById("mapHead");
-  if(!wrap||!cols||!gossip||!side||!panes||!mapHead)return;
+  if(!wrap||!cols||!gossip||!feature||!side||!panes||!mapHead)return;
   if(SECTION_MQ.matches){
     if(sectionMoved)return;
     if(!sectionHome){
       sectionHome={
         cols:{p:cols.parentNode,n:cols.nextSibling},
         gossip:{p:gossip.parentNode,n:gossip.nextSibling},
+        feature:{p:feature.parentNode,n:feature.nextSibling},
         side:{p:side.parentNode,n:side.nextSibling}
       };
     }
     wrap.insertBefore(cols,panes.nextSibling);
     wrap.insertBefore(gossip,cols.nextSibling);
-    wrap.insertBefore(side,gossip.nextSibling);
+    wrap.insertBefore(feature,gossip.nextSibling);
+    wrap.insertBefore(side,feature.nextSibling);
     sectionMoved=true;
   }else{
     if(!sectionMoved||!sectionHome)return;
     sectionHome.cols.p.insertBefore(cols,sectionHome.cols.n);
     sectionHome.side.p.insertBefore(side,sectionHome.side.n);
+    /* オフコートの元の次の兄弟は特集ゾーンなので、特集を先に戻してから
+       オフコートをその直前へ戻す（元の並び＝オフコート→特集を復元する） */
+    if(sectionHome.feature)sectionHome.feature.p.insertBefore(feature,sectionHome.feature.n);
     sectionHome.gossip.p.insertBefore(gossip,sectionHome.gossip.n);
     sectionMoved=false;
   }
@@ -5652,6 +6256,9 @@ var feedSwapArmed=false;
 var GOSSIP_SHOW_MAX=5; /* オフコートの初期表示は最新5件まで（TK指示 2026-11-26） */
 var GOSSIP_PAGE=10; /* 「過去の記事を見る」1回で開く件数（フィードの「もっと見る」と同じ刻み） */
 var gossipShown=GOSSIP_SHOW_MAX; /* オフコートの現在の表示件数（種類フィルター切替で初期値に戻る） */
+var FEATURE_SHOW_MAX=5; /* 特集の初期表示は最新5件まで */
+var FEATURE_PAGE=5; /* 特集の「もっと見る」1回で開く件数（5件刻み） */
+var featureShown=FEATURE_SHOW_MAX; /* 特集の現在の表示件数（種類フィルター切替で初期値に戻る） */
 var feedOrderIds=[]; /* 現在の絞り込みでの表示順の記事id一覧（RSS新着は null）。詳細→フィード導線で未表示の記事を展開する判定に使う */
 /* ===== 検索（ジャンル別ニュース）=====
    見出し・選手名・チーム名で絞る追加の絞り込みで、種類・分類・期間と併用できる。
@@ -5671,6 +6278,10 @@ var feedFavOnly=false;
    絞り込みで、ON／OFF の状態自体は保存しない（開くたびに OFF から始める）。
    保存した記事の id 集合（savedSet）の方は prefs に保存される */
 var feedSavedOnly=false;
+/* チームフィルター（ジャンル別ニュース）：選んだチームの記事だけに絞る。
+   通常フィードにもオフコート（検索時等の混入分）にも効かせる追加の絞り込みで、
+   保存はしない（開くたびに「全チーム」から始める。期間・検索と同じ扱い） */
+var feedTeam="all";
 /* 記事リストの折りたたみ（TK決定 2026-11-28）：ニュースアーカイブと検索の
    記事リストは初期状態では表示せず、検索・フィルター（保存含む）が有効な
    間か、このトグルで手動で開いた時だけ出す。どちらの状態も保存しない
@@ -5778,6 +6389,17 @@ function gossipSearchHaystack(n){
   }
   return h;
 }
+/* 特集記事の検索用テキスト：ゴシップと同じく、対向言語の保持先
+   （GH_FEATURE_JA／EN）から同 id を引いて両言語の見出し・要約を
+   照合対象に含める */
+function featureSearchHaystack(n){
+  var h=feedArticleHaystack(n);
+  var others=(state.lang==="en"?GH_FEATURE_JA:GH_FEATURE_EN)||[];
+  for(var i=0;i<others.length;i++){
+    if(others[i]&&others[i].id===n.id&&others[i]!==n){h+=" "+feedHaystack(others[i].title,others[i].body,others[i].src,others[i].teams);break;}
+  }
+  return h;
+}
 function feedQueryTokens(){
   /* 空白（全角含む）区切りは従来どおり AND 条件。各語は記事側と同じ
      正規化を通し、正規化で空になる語（区切りだけの入力）は落とす */
@@ -5831,21 +6453,28 @@ function renderFeed(){
      期間・お気に入り・保存のいずれかが有効な間は自動で開き、それ以外は
      手動で開いた（feedListOpen）時だけ出す。条件の並びが変わったら
      「手動で閉じた」印（feedListClosed）は解除し、条件側の状態に戻す */
-  var condSig=[feedQuery,state.level,state.type,state.period,feedFavOnly?1:0,feedSavedOnly?1:0].join("|");
+  var condSig=[feedQuery,state.level,state.type,state.period,feedFavOnly?1:0,feedSavedOnly?1:0,feedTeam].join("|");
   if(condSig!==feedCondSig){feedCondSig=condSig;feedListClosed=false;}
-  var condActive=fqToks.length>0||state.level!=="all"||state.type!=="all"||state.period!=="all"||feedFavOnly||feedSavedOnly;
+  var condActive=fqToks.length>0||state.level!=="all"||state.type!=="all"||state.period!=="all"||feedFavOnly||feedSavedOnly||feedTeam!=="all";
   var listVisible=!feedListClosed&&(feedListOpen||condActive);
   /* 分類フィルター（公式／報道／噂）は通常フィード側にだけ効かせる。
      オフコート（ゴシップ）は独立ゾーンなので、分類で絞っても消えないよう all から作る */
   /* 期間フィルターも通常フィード側（この feedList と RSS新着）にだけ効かせる。
      ゴシップは all から別に作るため、期間で絞ってもオフコートは消えない */
-  var feedList=all.filter(function(n){return (state.level==="all"||n.s===state.level)&&inPeriod(articleDayNumber(n))&&(!feedFavOnly||(n.teams||[]).some(function(t){return !!favorites[t];}))&&(!feedSavedOnly||!!savedSet[n.id])&&(!fqToks.length||feedMatchesTokens(feedArticleHaystack(n),fqToks));});
+  var feedList=all.filter(function(n){return (state.level==="all"||n.s===state.level)&&inPeriod(articleDayNumber(n))&&(!feedFavOnly||(n.teams||[]).some(function(t){return !!favorites[t];}))&&(!feedSavedOnly||!!savedSet[n.id])&&(feedTeam==="all"||(n.teams||[]).indexOf(feedTeam)>=0)&&(!fqToks.length||feedMatchesTokens(feedArticleHaystack(n),fqToks));});
   /* ゴシップの母集団（オフコートの表示と、検索／保存フィルターでの
      フィード混入で共用する）：組み込みゴシップ＋ GH ゴシップのマージ。
      ゾーン側の表示は従来どおりこの全件から作る */
   var gPool=[];
   if(state.cat==="all"||state.cat==="gossip"){
     gPool=mergedGossipArticles(all.filter(function(n){return n.cat==="gossip";}).sort(cmpArticleNewFirst));
+  }
+  /* 特集の母集団（特集ゾーンの表示と、検索／保存フィルターでのフィード
+     混入で共用する）：組み込み特集＋ GH 特集のマージ。ゾーン側の表示は
+     この全件から作る。分類が「すべて」の時だけ対象にする（ゴシップと同型） */
+  var fPool=[];
+  if(state.cat==="all"){
+    fPool=mergedFeatureArticles(all.filter(function(n){return n.cat==="feature";}).sort(cmpArticleNewFirst));
   }
   /* 表示順どおりに「記事HTML＋記事id」をフラットな項目列へ組み立てる。
      RSSで取得できた新着は、仮分類チップ付きでフィード先頭へ「新着（仮分類）」として出す。
@@ -5869,6 +6498,8 @@ function renderFeed(){
     if(state.period!=="all")visibleLive=visibleLive.filter(function(it){return !!it.pubDate&&inPeriod(jstDayNumber(it.pubDate));});
     /* お気に入りフィルターが掛かっている時は、お気に入りチームに紐づいた新着だけを出す（チーム未判定の新着は落とす） */
     if(feedFavOnly)visibleLive=visibleLive.filter(function(it){return !!it.teamAbbr&&!!favorites[it.teamAbbr];});
+    /* チームフィルターが掛かっている時は、そのチームに紐づいた新着だけを出す */
+    if(feedTeam!=="all")visibleLive=visibleLive.filter(function(it){return it.teamAbbr===feedTeam;});
     /* 検索が掛かっている時は、見出し・記者名・チーム名が一致する新着だけを出す */
     if(fqToks.length)visibleLive=visibleLive.filter(function(it){return feedMatchesTokens(feedHaystack(it.title,"",it.reporter||"",it.teamAbbr?[it.teamAbbr]:[]),fqToks);});
     if(visibleLive.length){
@@ -5897,22 +6528,40 @@ function renderFeed(){
      含めない（ゴシップは分類・種類のどれでもないため）。期間・お気に入りは
      従来どおりゴシップには効かせない。検索していない通常表示では混ぜない */
   var gossipHits=[];
-  if(state.level==="all"&&state.type==="all"&&(fqToks.length||feedSavedOnly)){
+  if(state.level==="all"&&state.type==="all"&&(fqToks.length||feedSavedOnly||feedTeam!=="all")){
     var feedIds={};
     feedList.forEach(function(n){feedIds[n.id]=1;});
     gossipHits=gPool.filter(function(n){
       if(feedIds[n.id])return false;
       if(feedSavedOnly&&!savedSet[n.id])return false;
+      if(feedTeam!=="all"&&(n.teams||[]).indexOf(feedTeam)<0)return false;
       if(fqToks.length&&!feedMatchesTokens(gossipSearchHaystack(n),fqToks))return false;
       return true;
     });
   }
   var gossipHitIds={};
   gossipHits.forEach(function(n){gossipHitIds[n.id]=1;});
-  /* ニュースとゴシップのヒットは新しい順（ord 降順）に混ぜて一列で出す。
-     ゴシップはチップで区別できる専用カード（feedGossipBubbleHTML）で描く */
-  sortedFeed.filter(function(n){return !n.provisional;}).concat(gossipHits).sort(cmpArticleNewFirst).forEach(function(n){
+  /* 特集もゴシップと同じ条件で検索／保存のヒットに含める（分類＝すべて・
+     種類フィルターなしの時だけ。通常表示では混ぜない） */
+  var featureHits=[];
+  if(state.level==="all"&&state.type==="all"&&(fqToks.length||feedSavedOnly||feedTeam!=="all")){
+    var feedIdsF={};
+    feedList.forEach(function(n){feedIdsF[n.id]=1;});
+    featureHits=fPool.filter(function(n){
+      if(feedIdsF[n.id]||gossipHitIds[n.id])return false;
+      if(feedSavedOnly&&!savedSet[n.id])return false;
+      if(feedTeam!=="all"&&(n.teams||[]).indexOf(feedTeam)<0)return false;
+      if(fqToks.length&&!feedMatchesTokens(featureSearchHaystack(n),fqToks))return false;
+      return true;
+    });
+  }
+  var featureHitIds={};
+  featureHits.forEach(function(n){featureHitIds[n.id]=1;});
+  /* ニュースとゴシップ・特集のヒットは新しい順（ord 降順）に混ぜて一列で出す。
+     ゴシップ・特集はチップで区別できる専用カードで描く */
+  sortedFeed.filter(function(n){return !n.provisional;}).concat(gossipHits).concat(featureHits).sort(cmpArticleNewFirst).forEach(function(n){
     if(gossipHitIds[n.id])entries.push({key:"g:"+n.id,html:feedGossipBubbleHTML(n),id:n.id});
+    else if(featureHitIds[n.id])entries.push({key:"f:"+n.id,html:feedFeatureBubbleHTML(n),id:n.id});
     else entries.push({key:"a:"+n.id,html:feedBubbleHTML(n),id:n.id});
   });
   feedOrderIds=entries.map(function(e){return e.id;});
@@ -5975,6 +6624,43 @@ function renderFeed(){
       gz.hidden=true;
     }
   }
+  /* 特集も通常フィードから分離し、専用ゾーン（#featureZone：オフコートの
+     直下）にだけ描く（TOP NEWS・通常一覧・トークルームには混ぜない）。
+     独立フロー：組み込み特集＋ feed.json 由来の GH 特集（通常記事には
+     入っていない専用保持先）をマージし、重複を除いて新しい順に並べる。
+     feature 記事が0件の時はセクション自体を出さない */
+  var fList=fPool;
+  var fz=document.getElementById("featureZone");
+  var fzChanged=false;
+  /* 詳細シート用の特集項目はこの描画で積み直す（表示順＝fItems の並び
+     どおり。カードに埋めた番号と常に一致させる） */
+  featureSheetItems=[];
+  if(fz){
+    if(fList.length){
+      var fHead='<div class="feature-head"><span class="sec-en sec-en-feature" aria-hidden="true">FEATURES</span><span class="feature-corner-title">'+L().featureCorner+'</span></div>';
+      /* 表示は新しい順の先頭 featureShown 件（初期5件。「もっと見る」で
+         5件ずつ増える。fList は ord 降順に並び済み） */
+      var fItems=fList.slice(0,featureShown);
+      featureSheetItems=fItems.map(featureSheetItemFor);
+      var fHasMore=fList.length>fItems.length;
+      var fSegs=[{key:"__fhead",html:fHead}];
+      fItems.forEach(function(n,i){fSegs.push({key:"f:"+n.id,html:featureArticleHTML(n,i)});});
+      /* まだ古い記事が残っている時だけ、最下部に「もっと見る」を出す。
+         全件表示で消える */
+      if(fHasMore){
+        fSegs.push({key:"__fmore",html:'<div class="feature-more"><button type="button" class="feature-more-btn" id="featureMoreBtn">'+L().feedMore+' <span class="feature-more-count">'+L().feedMoreLeft.replace("{n}",fList.length-fItems.length)+'</span></button></div>'});
+      }
+      fzChanged=reconcileList(fz,fSegs);
+      if(fHasMore){
+        var fmb=document.getElementById("featureMoreBtn");
+        if(fmb&&!fmb._bound){fmb._bound=1;fmb.addEventListener("click",function(){featureShown+=FEATURE_PAGE;renderFeed();});}
+      }
+      fz.hidden=false;
+    }else{
+      fzChanged=reconcileList(fz,[]);
+      fz.hidden=true;
+    }
+  }
   var fc=document.getElementById("feedCard");
   /* 表示分（先頭 shown 件）をキー付き断片としてそろえる：変わっていない
      記事のノードは再利用し、追加・変更・削除があった断片だけを差し替える */
@@ -6029,6 +6715,7 @@ function renderFeed(){
        （内容が同じ再描画では光らせない＝静かな更新） */
     if(fcChanged&&fc.style.display!=="none")swapIn(fc);
     if(gzChanged&&gz&&!gz.hidden)swapIn(gz);
+    if(fzChanged&&fz&&!fz.hidden)swapIn(fz);
   }
 }
 function renderInsiders(){
@@ -6117,11 +6804,31 @@ function syncSeg(id,attr,val){
 seg("langSeg","data-lang",function(v){applyLang(v);savePrefs();});
 seg("themeSeg","data-theme-mode",function(v){applyTheme(v);});
 seg("soundSeg","data-sound",function(v){roomSoundOn=(v==="on");savePrefs();if(roomSoundOn)playRoomSound();});
+/* 文字サイズ3段階（2026-12-01 TK採用・提案17）：本文系テキスト
+   （詳細シートの要約・お知らせ本文・見解ページの本文）だけに効く。
+   html の data-fontsize 属性で切り替え、prefs に保存して次回復元する */
+var fontSizeChoice="normal";
+function applyFontSize(){
+  if(fontSizeChoice==="small"||fontSizeChoice==="large")document.documentElement.setAttribute("data-fontsize",fontSizeChoice);
+  else document.documentElement.removeAttribute("data-fontsize");
+  syncSeg("fontSizeSeg","data-fontsize",fontSizeChoice);
+}
+seg("fontSizeSeg","data-fontsize",function(v){fontSizeChoice=v;applyFontSize();savePrefs();});
 seg("teamTabSeg","data-teamtab",function(v){state.teamTab=v;savePrefs();renderGrid();swapIn(document.getElementById("mapPanel"));});
-seg("typeSeg","data-type",function(v){state.type=v;savePrefs();feedShown=FEED_PAGE;gossipShown=GOSSIP_SHOW_MAX;feedSwapArmed=true;renderFeed();syncFeedFilterToggle();});
+seg("typeSeg","data-type",function(v){state.type=v;savePrefs();feedShown=FEED_PAGE;gossipShown=GOSSIP_SHOW_MAX;featureShown=FEATURE_SHOW_MAX;feedSwapArmed=true;renderFeed();syncFeedFilterToggle();});
 seg("levelSeg","data-level",function(v){state.level=v;savePrefs();feedShown=FEED_PAGE;feedSwapArmed=true;renderFeed();});
 /* 期間フィルターは保存しない（開くたびに「すべて」から始めるため、savePrefs には含めない） */
 seg("periodSeg","data-period",function(v){state.period=v;feedShown=FEED_PAGE;feedSwapArmed=true;renderFeed();syncFeedFilterToggle();});
+/* チームフィルターのチップは TEAMS（略称）から生成する（「全チーム」＋30チーム）。
+   チームフィルターは保存しない（開くたびに「全チーム」から始めるため、savePrefs には含めない） */
+(function(){
+  var segEl=document.getElementById("feedTeamSeg");
+  if(!segEl)return;
+  var html='<button type="button" class="active" data-feedteam="all" data-i18n="feedTeamAll">全チーム</button>';
+  TEAMS.forEach(function(t){html+='<button type="button" data-feedteam="'+t[0]+'">'+t[0]+"</button>";});
+  segEl.innerHTML=html;
+})();
+seg("feedTeamSeg","data-feedteam",function(v){feedTeam=v;feedShown=FEED_PAGE;feedSwapArmed=true;renderFeed();syncFeedFilterToggle();});
 /* ジャンル別ニュースの検索欄：入力のたびに絞り込み、空欄に戻せば通常表示に戻る。
    検索文字列は保存しない（開くたびに空欄から始める。期間フィルターと同じ扱い） */
 var feedSearchInput=document.getElementById("feedSearchInput");
@@ -6319,6 +7026,7 @@ function feedActiveFilterCount(){
   if(state.type!=="all")n++;
   if(state.period!=="all")n++;
   if(feedFavOnly)n++;
+  if(feedTeam!=="all")n++;
   if(feedQuery.trim())n++;
   return n;
 }
@@ -6362,7 +7070,7 @@ if(settingsToggleBtn){
    背景色・入室音）を1つのコードにして手渡しできるようにする。
    コードの中身は保存形式 nbaHubV1Prefs と同じ形のJSONを Base64 化したもの */
 function prefsSnapshot(){
-  return {fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen};
+  return {fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fontsize:fontSizeChoice};
 }
 function encodePrefsCode(){
   return "NBABEAT1."+btoa(unescape(encodeURIComponent(JSON.stringify(prefsSnapshot()))));
@@ -6422,6 +7130,7 @@ if(prefsApplyBtn)prefsApplyBtn.addEventListener("click",function(){
   readMark={};
   savedSet={};
   noticesSeen="";
+  followPlayers=[];
   loadPrefs();
   if(typeof syncNoticesBtn==="function")syncNoticesBtn();
   state.cat="all";
@@ -6432,6 +7141,7 @@ if(prefsApplyBtn)prefsApplyBtn.addEventListener("click",function(){
   syncSeg("typeSeg","data-type",state.type);
   syncSeg("levelSeg","data-level",state.level);
   syncSeg("soundSeg","data-sound",roomSoundOn?"on":"off");
+  applyFontSize();
   applyLang(state.lang);
   prefsMsg("prefsRestored",false);
 });
@@ -7268,7 +7978,7 @@ function doRefresh(){
 /* ===== v76：GitHub方式 — 最新データファイル（feed.json）の取り込み =====
    アプリを開いた時と「↻ 更新」のたびに、GitHub上の feed.json を取得して
    組み込みスナップショットに重ねて表示する（巡回が書き込む最新データ置き場）。
-   形式：{"version":1,"updatedAt":"ISO日時","articles":[{id, level:"official"|"reported"|"rumor"|"gossip",
+   形式：{"version":1,"updatedAt":"ISO日時","articles":[{id, level:"official"|"reported"|"rumor"|"gossip"|"feature",
    teams:["IND"]のような略称の配列, headline:短い見出し, date:"2026-11-24",
    sourceName:リンク先名, url:リンク先URL, reporter:記者名（任意）, category:種類（任意）, top:true/false（任意）,
    genre:ゴシップのジャンル名（任意・ゴシップ用："ドロドロ"|"舞台裏"|"キラキラ"|"ほのぼの"）}]}
@@ -7287,6 +7997,11 @@ function doRefresh(){
    id／URL／見出しの重複を除いて、新しい順（ord 降順）に並べる。
    カード形式は既存のゴシップ記事と同一（feedArticleHTML の3行カード）で、
    カードには分類チップを付けず、紙面風のジャンルチップだけを出す。
+   【特集も独立フロー】level:"feature" の記事も通常記事には絶対に混ぜない。
+   専用の保持先（GH_FEATURE_JA／EN）にだけ入れ、表示先は特集コーナーと
+   全体検索／保存フィルターでのフィード混入のみとする。記事フィールドは
+   ゴシップと同系に加え、任意の note（管理人の一言感想・日本語）と
+   noteEn（英語版）を持ち、特集カードと詳細シートの要約の下に出す。
    取得に失敗した場合はエラー表示を出さず、組み込みスナップショットのまま表示する。
    既存のRSS取得（5フィード）と仮分類の仕組みには一切触らない。
    取得先：raw.githubusercontent.com を主とし、失敗時は jsDelivr のCDNコピーを予備として試す。
@@ -7305,7 +8020,10 @@ var GH_LEVELS={
  rumor:{s:"rumor",cat:"rumor",color:"blue"},
  /* ゴシップ：ステータスは噂相当だが分類は gossip 専用。color は "none" にし、
     更新マップのステータスには使わない（マップ反映自体も merge 側で除外する） */
- gossip:{s:"rumor",cat:"gossip",color:"none"}
+ gossip:{s:"rumor",cat:"gossip",color:"none"},
+ /* 特集：ゴシップと同じく独立フロー。ステータスは噂相当だが分類は feature
+    専用。color は "none" にし、更新マップにも反映しない（merge 側で除外） */
+ feature:{s:"rumor",cat:"feature",color:"none"}
 };
 /* ゴシップ専用の保持先（独立フロー）：feed.json の level:"gossip" は通常記事の
    ARTICLES_JA／EN には入れず、ここにだけ入れる。表示はゴシップコーナーのみ */
@@ -7326,6 +8044,29 @@ function mergedGossipArticles(builtin){
   }
   (builtin||[]).forEach(push);
   ghGossipArticles().filter(function(n){return state.type==="all"||n.type===state.type;}).forEach(push);
+  return out.sort(cmpArticleNewFirst);
+}
+/* 特集専用の保持先（独立フロー）：feed.json の level:"feature" は通常記事の
+   ARTICLES_JA／EN には入れず、ここにだけ入れる。表示は特集コーナーと、
+   全体検索／保存フィルターでのフィード混入のみ。通常のニュース一覧・
+   TOP NEWS・トークルームには一切混ぜない（ゴシップと同じ分離） */
+var GH_FEATURE_JA=[];
+var GH_FEATURE_EN=[];
+function ghFeatureArticles(){return state.lang==="en"?GH_FEATURE_EN:GH_FEATURE_JA;}
+/* 特集コーナー用に、組み込み特集記事と GH 特集をマージする。
+   重複（id／URL／見出し）は除外し、新しい順（ord 降順）に並べる。
+   GH 特集にもゴシップと同じく種類フィルタ（state.type）を効かせる */
+function mergedFeatureArticles(builtin){
+  var seenId={},seenUrl={},seenTitle={};
+  var out=[];
+  function push(n){
+    if(!n)return;
+    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
+    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    out.push(n);
+  }
+  (builtin||[]).forEach(push);
+  ghFeatureArticles().filter(function(n){return state.type==="all"||n.type===state.type;}).forEach(push);
   return out.sort(cmpArticleNewFirst);
 }
 var GH_WD_JA=["日","月","火","水","木","金","土"];
@@ -7422,6 +8163,13 @@ function ghConvertArticle(a,idx){
      空にし、シート側で要約欄自体を出さない（日本語モードは従来どおり） */
   var summary=(typeof a.summary==="string")?a.summary.trim():"";
   var summaryEn=(typeof a.summaryEn==="string")?a.summaryEn.trim():"";
+  /* 管理人の一言感想（特集記事の任意フィールド note／noteEn）：要約と同じく
+     生テキストのまま保持し、表示側（特集カード／詳細シート）で escapeHtml
+     して出す。JA 版コピーには note、EN 版コピーには noteEn だけを入れ、
+     noteEn が無い記事は英語モードで感想行自体が出ない（summaryEn と同じ
+     扱い）。表示するのは特集の表示側だけで、他の level では参照しない */
+  var noteText=(typeof a.note==="string")?a.note.trim():"";
+  var noteEnText=(typeof a.noteEn==="string")?a.noteEn.trim():"";
   var base={
     id:String(a.id||("gh-"+dm[1]+dm[2]+dm[3]+"-"+idx)),
     cat:lv.cat,s:lv.s,teams:teams,type:type,
@@ -7451,15 +8199,16 @@ function ghConvertArticle(a,idx){
        ルーム側でお気に入り連動に使う（v46） */
     minor:a.minor===true,
     ghFeed:true,
-    ghGossip:a.level==="gossip"
+    ghGossip:a.level==="gossip",
+    ghFeature:a.level==="feature"
   };
   /* 部屋用見出し：日英それぞれの map を、その言語のコピーの roomHeads
      として保持する（title／body と同じ「同名プロパティ・言語別の中身」
      の流儀）。表示側（ルーム吹き出し・一覧プレビュー）は roomHeads が
      あるチームだけ節に絞り、シート・アーカイブ・検索・TOP NEWS は
      従来どおり title（全文）を使う */
-  var ja=Object.assign({},base,{date:mo+"/"+d+"（"+GH_WD_JA[wd]+"）",roomHeads:ghRoomHeadsMap(a.roomHeads,teams)});
-  var en=Object.assign({},base,{date:GH_MO_EN[mo-1]+" "+d+" ("+GH_WD_EN[wd]+")",title:escapeHtml(headlineEn),body:summaryEn,roomHeads:ghRoomHeadsMap(a.roomHeadsEn,teams)});
+  var ja=Object.assign({},base,{date:mo+"/"+d+"（"+GH_WD_JA[wd]+"）",note:noteText,roomHeads:ghRoomHeadsMap(a.roomHeads,teams)});
+  var en=Object.assign({},base,{date:GH_MO_EN[mo-1]+" "+d+" ("+GH_WD_EN[wd]+")",title:escapeHtml(headlineEn),body:summaryEn,note:noteEnText,roomHeads:ghRoomHeadsMap(a.roomHeadsEn,teams)});
   return {ja:ja,en:en,rawId:base.id,rawUrl:url,rawTitle:headline,color:lv.color,
           dateKey:y*10000+mo*100+d,mapLabel:mo+"月"+d+"日"};
 }
@@ -7478,7 +8227,7 @@ function syncTeamStatusFromArticles(){
   var sColor={rumor:"blue",almost:"orange",confirmed:"red"};
   var best={};
   ARTICLES_JA.forEach(function(n){
-    if(n.cat==="gossip")return;
+    if(n.cat==="gossip"||n.cat==="feature")return;
     /* minor 記事は対象から外す：チームの静的状態（分類・最終更新日）は
        主要記事基準にそろえる（v46） */
     if(n.minor)return;
@@ -7544,6 +8293,8 @@ function applyRetractedIds(list){
   if(dropRetractedFrom(ARTICLES_EN))removed=true;
   if(dropRetractedFrom(GH_GOSSIP_JA))removed=true;
   if(dropRetractedFrom(GH_GOSSIP_EN))removed=true;
+  if(dropRetractedFrom(GH_FEATURE_JA))removed=true;
+  if(dropRetractedFrom(GH_FEATURE_EN))removed=true;
   return removed;
 }
 /* ===== 重複記事の要約・関連リンク補完（2026-11-28 不具合修正） =====
@@ -7564,6 +8315,10 @@ function ghSupplementExisting(c){
      混ざるのを防ぐ。関連リンクは言語共通なので従来どおり補完する） */
   var bodyJa=String(c.ja.body||"").trim();
   var bodyEn=String(c.en.body||"").trim();
+  /* 管理人の一言感想（note／noteEn）も要約と同じ方式で補完する：
+     日本語コピーには note、英語コピーには noteEn だけを渡す */
+  var noteJa=String(c.ja.note||"").trim();
+  var noteEn=String(c.en.note||"").trim();
   var related=(Array.isArray(c.ja.related)&&c.ja.related.length)?c.ja.related:null;
   /* ts（公開日時のタイムスタンプ）も要約・関連リンクと同じ補完対象にする：
      ts の無い古いコピーが先勝ちしても、後から来たコピーの ts で
@@ -7579,9 +8334,9 @@ function ghSupplementExisting(c){
      既存コピーが既に持っている場合はそちらを残す */
   var rhJa=(c.ja.roomHeads&&Object.keys(c.ja.roomHeads).length)?c.ja.roomHeads:null;
   var rhEn=(c.en.roomHeads&&Object.keys(c.en.roomHeads).length)?c.en.roomHeads:null;
-  if(!bodyJa&&!bodyEn&&!related&&!cTs&&!cMinor&&!rhJa&&!rhEn)return false;
+  if(!bodyJa&&!bodyEn&&!noteJa&&!noteEn&&!related&&!cTs&&!cMinor&&!rhJa&&!rhEn)return false;
   var changed=false;
-  function scan(list,body,rh){
+  function scan(list,body,note,rh){
     list.forEach(function(n){
       if(!n)return;
       var hit=(String(n.id||"")===c.rawId)
@@ -7589,14 +8344,15 @@ function ghSupplementExisting(c){
         ||(n.title&&(n.title===c.rawTitle||n.title===c.ja.title||n.title===c.en.title));
       if(!hit)return;
       if(body&&!String(n.body||"").trim()){n.body=body;changed=true;}
+      if(note&&!String(n.note||"").trim()){n.note=note;changed=true;}
       if(related&&!(Array.isArray(n.related)&&n.related.length)){n.related=related;changed=true;}
       if(cTs&&!n.ts){n.ts=cTs;changed=true;}
       if(cMinor&&!n.minor){n.minor=true;changed=true;}
       if(rh&&!n.roomHeads){n.roomHeads=rh;changed=true;}
     });
   }
-  scan(ARTICLES_JA,bodyJa,rhJa); scan(GH_GOSSIP_JA,bodyJa,rhJa);
-  scan(ARTICLES_EN,bodyEn,rhEn); scan(GH_GOSSIP_EN,bodyEn,rhEn);
+  scan(ARTICLES_JA,bodyJa,noteJa,rhJa); scan(GH_GOSSIP_JA,bodyJa,noteJa,rhJa); scan(GH_FEATURE_JA,bodyJa,noteJa,rhJa);
+  scan(ARTICLES_EN,bodyEn,noteEn,rhEn); scan(GH_GOSSIP_EN,bodyEn,noteEn,rhEn); scan(GH_FEATURE_EN,bodyEn,noteEn,rhEn);
   return changed;
 }
 /* feed.json の記事を組み込み記事へ取り込む。実際に新規追加があった時だけ true を返す
@@ -7612,8 +8368,10 @@ function mergeGithubFeed(data){
      （組み込みゴシップは通常記事側に cat:"gossip" として入っている） */
   ARTICLES_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
   GH_GOSSIP_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
+  GH_FEATURE_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
   var added=[];
   var gossipAdded=false;
+  var featureAdded=false;
   var supplemented=false;
   data.articles.forEach(function(a,idx){
     var c=ghConvertArticle(a,idx); if(!c)return;
@@ -7635,11 +8393,19 @@ function mergeGithubFeed(data){
       gossipAdded=true;
       return;
     }
+    if(c.ja.ghFeature){
+      /* 特集も独立フロー：通常記事には入れず専用保持先へだけ入れる。
+         更新マップ（未読・ステータス・最終更新）にも反映しない */
+      GH_FEATURE_JA.push(c.ja);
+      GH_FEATURE_EN.push(c.en);
+      featureAdded=true;
+      return;
+    }
     ARTICLES_JA.push(c.ja);
     ARTICLES_EN.push(c.en);
     added.push(c);
   });
-  if(!added.length)return gossipAdded||retractedRemoved||supplemented;
+  if(!added.length)return gossipAdded||featureAdded||retractedRemoved||supplemented;
   var rank={none:0,blue:1,orange:2,red:3};
   var perTeam={};
   added.forEach(function(c){
@@ -7668,10 +8434,22 @@ function mergeGithubFeed(data){
    戻り値は「feed.json を取得できたか」を resolve する Promise で、doRefresh が
    更新成否の判定に使う：RSS と feed.json のどちらか一方でも取れれば成功扱いにし、
    赤い「更新できませんでした」は両方とも失敗した時だけ出す（2026-11-27 TK承認） */
+/* ===== 再訪時即時表示（2026-12-01 TK採用・提案16）=====
+   前回取得した feed.json／column.json を localStorage にキャッシュし、
+   起動時はまずキャッシュを取り込んで即時描画し、その裏で最新の取得が
+   成功したら差し替える。取得失敗（圏外など）でもキャッシュ分は表示
+   されたまま読める。Service Worker は使わない（単一ファイル配布） */
+var FEED_CACHE_KEY="nbaBeatFeedCacheV1";
+var COLUMN_CACHE_KEY="nbaBeatColumnCacheV1";
+function saveFeedCache(data){try{if(data&&Array.isArray(data.articles))localStorage.setItem(FEED_CACHE_KEY,JSON.stringify(data));}catch(e){}}
+function saveColumnCache(arr){try{if(Array.isArray(arr))localStorage.setItem(COLUMN_CACHE_KEY,JSON.stringify(arr));}catch(e){}}
+function loadFeedCache(){try{var raw=localStorage.getItem(FEED_CACHE_KEY);if(!raw)return null;var d=JSON.parse(raw);return (d&&Array.isArray(d.articles))?d:null;}catch(e){return null;}}
+function loadColumnCache(){try{var raw=localStorage.getItem(COLUMN_CACHE_KEY);if(!raw)return null;var a=JSON.parse(raw);return Array.isArray(a)?a:null;}catch(e){return null;}}
 function refreshGithubFeed(){
   var fetched=false;
   return fetchGithubFeedJSON().then(function(data){
     fetched=true;
+    saveFeedCache(data);
     /* 取得成功時だけ updatedAt（JST）を保持する。失敗時はこの関数自体が呼ばれないため表示は変わらない。
        新規記事がなくても鮮度表示は更新する */
     if(data&&data.updatedAt){
@@ -7733,6 +8511,22 @@ if(refreshBtnEl)refreshBtnEl.addEventListener("click",function(){doRefresh();});
 var BAKED_GH_FEED={"version":1,"updatedAt":"2026-11-26T14:58:33+09:00","articles":[{"id":"gh-20261126-anunoby-calf-strain","level":"reported","teams":["NYK"],"headline":"アヌノビー、左ふくらはぎの肉離れ　3戦連続欠場もデイ・トゥ・デイ","date":"2026-11-26","time":"12:46","sourceName":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/11/knicks-notes-nba-cup-brown-anunoby-towns-thibodeau-jent.html","category":"怪我","top":true,"headlineEn":"Anunoby day-to-day with a left calf strain, to miss a third straight game"},{"id":"gh-20261126-rss-lamelo-ball-ankle-injury","level":"reported","teams":["MIN"],"headline":"ラメロ・ボール、足首負傷でサンダー戦を途中退場","date":"2026-11-26","time":"12:07","sourceName":"Yahoo Sports","url":"https://sports.yahoo.com/nba/breaking-news/article/timberwolves-g-lamelo-ball-leaves-win-vs-thunder-early-due-to-apparent-ankle-injury-031210964.html","category":"怪我","top":true,"headlineEn":"LaMelo Ball exits game vs. Thunder with an ankle injury"},{"id":"gh-20261126-gossip-doncic-outburst-redick","level":"gossip","teams":["LAL"],"headline":"ドンチッチの味方への暴言がバズる　レディック監督が擁護","date":"2026-11-23","sourceName":"Heavy","url":"https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-mamu/","genre":"ドロドロ","top":false,"headlineEn":"Doncic's heated words to a teammate go viral; Redick defends him"},{"id":"gh-20261126-gossip-kuzma-fashion-clapback","level":"gossip","teams":["MIL"],"headline":"クーズマ、ファッションを笑った元選手らに反撃「もうやめてくれ」","date":"2026-11-25","sourceName":"Sportskeeda","url":"https://opera.sportskeeda.com/basketball/news-hop-d-k-please-kyle-kuzma-fires-no-holds-barred-reply-ex-nba-stars-mocking-fashion-choices","genre":"ドロドロ","top":false,"headlineEn":"Kuzma fires back at ex-players who mocked his fashion: 'Give it a rest'"},{"id":"gh-20261126-gossip-iverson-turkey-giveaway","level":"gossip","teams":[],"headline":"アイバーソン、地元で七面鳥配布　感謝祭に263羽と食料を寄付","date":"2026-11-21","sourceName":"Parade","url":"https://parade.com/celebrities/allen-iverson-thanksgiving-turkey-giveaway-virginia-hometown","genre":"ほのぼの","top":false,"headlineEn":"Iverson gives back in his hometown, donating 263 turkeys and food for Thanksgiving"},{"id":"gh-20261125-gossip-kyrie-irving-shoes-fan","level":"gossip","teams":["DAL"],"headline":"カイリー・アービング、NBAカップ勝利後に少年ファンへシューズをプレゼント","date":"2026-11-25","sourceName":"ClutchPoints","url":"https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-kyrie-irving-fan-gift-nba-cup-win-nuggets","top":false,"genre":"ほのぼの","headlineEn":"Kyrie Irving gifts his shoes to a young fan after NBA Cup win"},{"id":"gh-20261125-gossip-clingan-poster-lebron","level":"gossip","teams":["POR","PHI"],"headline":"クリンガン、レブロンをポスター化 「LeWashed」がバズる","date":"2026-11-25","sourceName":"Sportsnaut","url":"https://sportsnaut.com/nba/donovan-clingan-posterized-lebron-james","top":false,"genre":"ドロドロ","headlineEn":"Clingan posterizes LeBron as 'LeWashed' goes viral"},{"id":"gh-20261123-gossip-butler-tatum-friday-spoof","level":"gossip","teams":["GSW","BOS"],"headline":"バトラー、テイタムをAI動画「フライデー」でからかう","date":"2026-11-23","sourceName":"NY Post","url":"https://nypost.com/2026/11/23/sports/jimmy-butler-trolls-jayson-tatum-after-warriors-beat-celtics/","top":false,"genre":"ドロドロ","headlineEn":"Butler trolls Tatum with an AI 'Friday' video"},{"id":"gh-20261125-gossip-paul-george-ankle-breaker","level":"gossip","teams":["BOS","WAS"],"headline":"ポール・ジョージ、相手を転倒させるステップバックでバズる","date":"2026-11-25","sourceName":"ProFootballNetwork","url":"https://www.profootballnetwork.com/nba/ankle-breaker-paul-george-stepback-stare-down/","top":false,"genre":"キラキラ","headlineEn":"Paul George's ankle-breaking stepback goes viral"},{"id":"gh-20261122-gossip-draymond-eddie-johnson","level":"gossip","teams":["GSW","PHX"],"headline":"ドレイモンドと解説者エディ・ジョンソン、Xで舌戦が白熱","date":"2026-11-22","sourceName":"azcentral","url":"https://www.azcentral.com/story/sports/nba/suns/2026/11/22/beef-between-draymond-green-eddie-johnson-reaching-new-levels/92692811007/","top":false,"genre":"ドロドロ","headlineEn":"Draymond and analyst Eddie Johnson trade barbs on X"},{"id":"gh-20261123-gossip-gg-jackson-community-assist","level":"gossip","teams":["MEM"],"headline":"GGジャクソン、10月のNBAコミュニティ賞を受賞","date":"2026-11-23","sourceName":"EIN Presswire","url":"https://www.einpresswire.com/article/958620399/memphis-grizzlies-gg-jackson-ii-named-nba-cares-bob-lanier-community-assist-award-october-winner","top":false,"genre":"ほのぼの","headlineEn":"GG Jackson wins October's NBA Community Assist Award"},{"id":"gh-20261125-gossip-rivers-giannis","level":"gossip","teams":["MIL","MIA"],"headline":"リバース、ヤニスとの関係は「問題なし」と明かす","date":"2026-11-25","sourceName":"Yardbarker","url":"https://www.yardbarker.com/nba/articles/be_honest_doc_rivers_gives_update_on_giannis_antetokounmpo_relationship_after_iq_comments/s1_17664_44616054","top":false,"genre":"舞台裏","headlineEn":"Rivers says his relationship with Giannis is 'all good'"},{"id":"gh-20261125-gossip-brunson-swift","level":"gossip","teams":["NYK"],"headline":"ブランソン、テイラー・スウィフトを擁護「立派なニックスファン」","date":"2026-11-25","sourceName":"EssentiallySports","url":"https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-breaks-silence-on-taylor-swift-after-tyler-kolek-called-her-the-fakest-celebrity-of-knicks-fandom/","top":false,"genre":"キラキラ","headlineEn":"Brunson defends Taylor Swift: 'a real Knicks fan'"},{"id":"gh-20261125-gossip-shelton-navarrette","level":"gossip","teams":["NYK"],"headline":"シェルトン、ニックス戦で女優ナヴァレットと談笑し話題に","date":"2026-11-25","sourceName":"Yardbarker","url":"https://www.yardbarker.com/general_sports/articles/ben_sheltons_nba_courtside_moment_with_inde_navarrette_sparks_rumours_after_trinity_rodman_split/s1_17664_44615395","top":false,"genre":"キラキラ","headlineEn":"Shelton chats with actress Inde Navarrette at a Knicks game, sparking buzz"},{"category":"トレード","date":"2026-11-25","headline":"ジャズ、トレード補強へ市場を積極調査","id":"gh-20261125-jazz-trade-search-fischer","level":"rumor","reporter":"Jake Fischer","sourceName":"SLC Dunk","teams":["UTA"],"top":false,"url":"https://www.slcdunk.com/jazz-rumors/70904/nba-trade-rumors-trade-coming-for-the-jazz","headlineEn":"Jazz actively exploring the trade market"},{"id":"gh-20261125-nnaji-trade-fischer","level":"rumor","teams":["DEN"],"headline":"ナゲッツ、ジーク・ナジのトレード先を模索　2031年1巡目は温存方針","date":"2026-11-25","sourceName":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html","reporter":"Jake Fischer","category":"トレード","top":false,"headlineEn":"Nuggets shopping Nnaji; 2031 first-rounder off the table"},{"id":"gh-20261124-kawhi-workouts-scotto","level":"reported","teams":["TOR"],"headline":"カワイ、個人練習を開始　少なくともあと1週間は離脱","date":"2026-11-24","sourceName":"Basketball News","url":"https://www.basketballnews.com/news/basketballnews-nba-active-news-toronto-raptors-get-major-kawhi-leonard-injury-update-after-concerning-one-seven-run-in-his-absence/","reporter":"Michael Scotto","category":"怪我","top":true,"headlineEn":"Kawhi begins individual workouts, out at least another week"},{"id":"gh-20261125-clippers-sellers-fischer","level":"rumor","teams":["LAC","TOR"],"headline":"クリッパーズは売り手濃厚、ラプターズはセンター補強を模索","date":"2026-11-25","sourceName":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/11/fischers-latest-clippers-raptors-davis-jazz.html","reporter":"Jake Fischer","category":"トレード","top":false,"headlineEn":"Clippers likely sellers; Raptors exploring center help"},{"id":"gh-20261125-fultz-raptors905-scotto","level":"reported","teams":["TOR"],"headline":"フルツ、ラプターズ傘下のGリーグチーム「Raptors 905」に加入へ","date":"2026-11-25","sourceName":"HoopsHype","url":"https://www.hoopshype.com/story/sports/nba/rumors/2026/11/25/markelle-fultz-to-join-raptors-g-league-affiliate/92958550007/","reporter":"Michael Scotto","category":"契約","top":true,"headlineEn":"Fultz set to join Raptors' G League affiliate Raptors 905"},{"id":"gh-20261125-kpj-magic-agreement-shams","level":"reported","teams":["ORL"],"headline":"ケビン・ポーターJr.、マジックと正式契約","date":"2026-11-26","sourceName":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/11/magic-to-sign-kevin-porter-jr.html","reporter":"Shams Charania","category":"契約","top":true,"time":"13:08","headlineEn":"Kevin Porter Jr. officially signs with the Magic"},{"id":"gh-20261125-lopez-lakers-fischer","level":"rumor","teams":["LAL","LAC"],"headline":"Fischer、ロペスはレイカーズにとって「魅力的なターゲット」と見解","date":"2026-11-25","sourceName":"Heavy","url":"https://heavy.com/sports/nba/los-angeles-lakers/lakers-elite-shooter-trade-news-doncic/","reporter":"Jake Fischer","category":"トレード","top":false,"headlineEn":"Fischer: Lopez an 'intriguing target' for the Lakers"},{"id":"gh-20261126-rss-embiid-out-heat-illness","level":"reported","category":"怪我","teams":["PHI"],"headline":"エンビード、体調不良でヒート戦欠場　2戦連続","date":"2026-11-26","time":"05:44","sourceName":"ESPN","url":"https://www.espn.com/nba/story/_/id/50596747/76ers-star-joel-embiid-vs-heat-due-illness","top":true,"headlineEn":"Embiid out vs. Heat with an illness, his second straight absence"},{"id":"gh-20261125-gossip-wembanyama-mr-morality","level":"gossip","teams":["SAS"],"headline":"ウェンバンヤマ、「Mr. Morality」と呼ばれる　ファンが擁護","date":"2026-11-25","sourceName":"ProFootballNetwork","url":"https://www.profootballnetwork.com/nba/fans-defend-victor-wembanyama-mr-morality/","top":false,"genre":"舞台裏","headlineEn":"Wembanyama dubbed 'Mr. Morality' as fans rally to his defense"},{"id":"gh-20261125-gossip-davis-kyshawn-trip","level":"gossip","teams":["BOS","WAS"],"headline":"アンソニー・デイビス、キショーン転倒の真相告白「俺がつまずかせた」","date":"2026-11-25","sourceName":"Sports Illustrated","url":"https://www.si.com/nba/wizards/onsi/anthony-davis-clears-wizards-teammate-s-name-regarding-viral-blunder-01m887kymefc","top":false,"genre":"舞台裏","headlineEn":"Davis owns up to Kyshawn's fall: 'I tripped him'"},{"id":"gh-20261125-gossip-selena-gomez-spurs","level":"gossip","teams":["SAS"],"headline":"セレーナ・ゴメス、スパーズ戦を観戦　ウェンバンヤマ「セレーナのために見せつけた」","date":"2026-11-25","sourceName":"Sports Illustrated","url":"https://www.si.com/onsi/athlete-lifestyle/victor-wembanyama-makes-playful-admission-at-selena-gomezs-spurs-courtside-appearance","top":false,"genre":"キラキラ","headlineEn":"Selena Gomez watches the Spurs; Wembanyama: 'I showed out for Selena'"},{"id":"gh-20261126-rss-reaves-full-practice-spurs","level":"reported","category":"怪我","teams":["LAL"],"headline":"リーブス、フル練習に復帰　スパーズ戦出場は未定","date":"2026-11-26","time":"06:57","sourceName":"ESPN","url":"https://www.espn.com/nba/story/_/id/50597465/austin-reaves-rejoins-lakers-full-practice-tbd-face-spurs","top":true,"headlineEn":"Reaves returns to full practice; status vs. Spurs still TBD"},{"id":"gh-20261125-gossip-draymond-bench-kerr","level":"gossip","teams":["GSW"],"headline":"ドレイモンド、カリー不在の苦境を吐露「ベンチでもいい」","date":"2026-11-25","sourceName":"ClutchPoints","url":"https://clutchpoints.com/nba/golden-state-warriors/warriors-news-draymond-green-tells-steve-kerr-open-bench-role-without-stephen-curry","top":false,"genre":"舞台裏","headlineEn":"Draymond on the Curry-less struggle: 'I'm fine coming off the bench'"},{"id":"gh-20261125-gossip-giannis-herro-handshake","level":"gossip","teams":["MIA","MIL"],"headline":"ヤニスとヒーロー、古巣相手に握手なし　ドレイモンド「衝撃」","date":"2026-11-25","sourceName":"Yardbarker","url":"https://www.yardbarker.com/nba/articles/even_warriors_draymond_green_is_shocked_by_giannis_stiffing_ex_bucks_teammates_bam_adebayo_vs_tyler_herro_beef/s1_17113_44618521","top":false,"genre":"ドロドロ","headlineEn":"No handshake between Giannis and Herro against their former team; Draymond 'shocked'"},{"id":"gh-20261123-gossip-randle-turkey-drive","level":"gossip","teams":["BKN"],"headline":"ランドル、感謝祭に七面鳥400羽を配布　地元ブルックリンへ恩返し","date":"2026-11-23","sourceName":"Athlon Sports","url":"https://athlonsports.com/nba/brooklyn-nets/nets-julius-randle-sends-powerful-message-ahead-of-thanksgiving","top":false,"genre":"ほのぼの","headlineEn":"Randle gives back to Brooklyn, handing out 400 turkeys for Thanksgiving"},{"id":"gh-20261126-rss-haliburton-nears-return","level":"reported","category":"怪我","teams":["IND"],"headline":"ハリバートンが全体練習にフル参加、復帰が近づく","date":"2026-11-26","time":"09:11","sourceName":"Hoops Rumors","url":"https://www.hoopsrumors.com/2026/11/tyrese-haliburton-nears-return-from-hamstring-injury.html","top":true,"headlineEn":"Haliburton takes part in full practice as his return nears"},{"id":"gh-20261126-rss-brown-exits-heat-hamstring","level":"reported","category":"怪我","teams":["PHI"],"headline":"ジェイレン・ブラウン、ハムストリング再発でヒート戦を途中退場","date":"2026-11-26","time":"09:24","sourceName":"ESPN","url":"https://www.espn.com/nba/story/_/id/50599296/76ers-jaylen-brown-exits-recurrence-hamstring-issue","top":true,"headlineEn":"Brown exits Heat game as hamstring trouble flares up again"},{"id":"gh-20261126-gossip-brooks-durant-beef","level":"gossip","teams":["PHX","HOU"],"headline":"ブルックス、デュラントとの口論で退場　因縁のサンズ対ロケッツ","date":"2026-11-26","sourceName":"Sports Illustrated","url":"https://www.si.com/nba/suns/onsi/dillon-brooks-ejected-kevin-durant-beef-boils-over-phoenix-suns-houston-rockets-clash","genre":"ドロドロ","top":false,"headlineEn":"Brooks ejected after a war of words with Durant in a heated Suns-Rockets clash"},{"id":"gh-20261126-gossip-draymond-praises-eddie-johnson","level":"gossip","teams":["GSW","PHX"],"headline":"ドレイモンド、舌戦のエディ・ジョンソンを称賛「素晴らしいキャリア」","date":"2026-11-26","sourceName":"Heavy","url":"https://heavy.com/sports/nba/golden-state-warriors/draymond-green-eddie-johnson-online-beef/","genre":"ドロドロ","top":false,"headlineEn":"Draymond praises Eddie Johnson after their feud: 'A great career'"},{"id":"gh-20261126-gossip-holmgren-fur-coat-roast","level":"gossip","teams":["OKC","MIN"],"headline":"ホルムグレン、ベンチの毛皮コートでシャック＆バークリーにいじられる","date":"2026-11-26","sourceName":"Heavy","url":"https://heavy.com/sports/nba/oklahoma-city-thunder/chet-holmgren-roasted-by-shaq-barkley/","genre":"キラキラ","top":false,"headlineEn":"Holmgren's fur coat on the bench draws jokes from Shaq and Barkley"}]};
 try{mergeGithubFeed(BAKED_GH_FEED);}catch(e){}
 try{syncTeamStatusFromArticles();}catch(e){}
+/* 再訪時即時表示：前回取得した feed.json／column.json のキャッシュが
+   あれば起動直後に取り込んで初期表示に含める（最新は直後の自動更新で
+   差し替わる。取得に失敗してもキャッシュ分は表示されたままになる） */
+try{
+  var cachedFeed=loadFeedCache();
+  if(cachedFeed){
+    if(cachedFeed.updatedAt){var cp=new Date(cachedFeed.updatedAt);if(!isNaN(cp.getTime()))githubUpdatedAt=cp;}
+    if(mergeGithubFeed(cachedFeed))syncTeamStatusFromArticles();
+  }
+  var cachedColumn=loadColumnCache();
+  if(cachedColumn){
+    var convCache=[];
+    cachedColumn.forEach(function(raw){var e=ghConvertColumnEntry(raw);if(e)convCache.push(e);});
+    if(convCache.length)GH_COLUMN=convCache;
+  }
+}catch(e){}
 /* 保存済みの設定を復元してから初期表示 */
 loadPrefs();
 /* お知らせの既読印（noticesSeen）が読み込めたので、ボタンの色を正しい
@@ -7749,6 +8543,7 @@ syncSeg("teamTabSeg","data-teamtab",state.teamTab);
 syncSeg("typeSeg","data-type",state.type);
 syncSeg("levelSeg","data-level",state.level);
 syncSeg("soundSeg","data-sound",roomSoundOn?"on":"off");
+  applyFontSize();
 applyLang(state.lang);
 /* PC幅では TEAMS の右ペインに選択中チームのルームを最初から出す
    （モバイル幅では何もしない。syncRoomPane 側で幅判定する） */
