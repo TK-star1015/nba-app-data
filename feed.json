@@ -361,15 +361,15 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_02_15PM.pdf",
       "category": "怪我",
       "top": true,
-      "summary": "スパーズのビクター・ウェンバンヤマが腰の管理のため、日本時間12月1日（火）のバックス戦を欠場する。NBA公式インジャリーレポートの最新版（米東部11月30日午後2時15分版）によるもので、日曜のセルティックス戦で40得点、10リバウンド、7ブロックを記録した直後の欠場となる。同じく日曜のセルティックス戦でヒップの負傷から復帰したばかりのディラン・ハーパーも、左ヒップ外旋筋の管理で同戦を欠場する。ケルドン・ジョンソンは左膝の痛みがありながら出場可能へ格上げされた。トビアス・ハリスは左ふくらはぎの肉離れで引き続き欠場し、ジェイデン・クエインタンスも右膝の手術で欠場する。バックスはマイルズ・ターナーの負傷が右膝内側側副靱帯（MCL）の捻挫で、少なくとも6週間の離脱と判明し、ハイメ・ハケスJr.は右足首のインピンジメントで出場疑問、カスパラス・ヤクチョニスは左足首の腱鞘炎で欠場する。",
-      "summaryEn": "Spurs star Victor Wembanyama will miss Monday's game against the Bucks with low back management, per the latest edition of the NBA's official injury report (2:15 p.m. ET, Nov. 30). He had 40 points, 10 rebounds and seven blocks in Sunday's win over the Celtics. Dylan Harper, who returned from a hip injury in that same game, is also out with left hip external rotator management. Keldon Johnson was upgraded to available despite left knee soreness. Tobias Harris remains out with a left calf strain, and Jayden Quaintance is out following right knee surgery. For Milwaukee, Myles Turner was diagnosed with a sprained right MCL and will miss at least six weeks, Jaime Jaquez Jr. is questionable with right ankle impingement, and Kasparas Jakucionis is out with left ankle tenosynovitis.",
+      "summary": "スパーズのビクター・ウェンバンヤマが腰の管理のため、日本時間12月1日（火）のバックス戦を欠場する。NBA公式インジャリーレポートの最新版（米東部11月30日午後2時15分版）によるもので、日曜のセルティックス戦で40得点、10リバウンド、7ブロックを記録した直後の欠場となる。同じく日曜のセルティックス戦でヒップの負傷から復帰したばかりのディラン・ハーパーも、左ヒップ外旋筋の管理で同戦を欠場する。ケルドン・ジョンソンは左膝の痛みがありながら出場可能へ格上げされた。トビアス・ハリスは左ふくらはぎの肉離れで引き続き欠場し、ジェイデン・クエインタンスも右膝の手術で欠場する。バックスはマイルズ・ターナーの負傷が右膝内側側副靱帯（MCL）の捻挫で、少なくとも6週間の離脱と判明し、ハイメ・ハケスJr.は右足首のインピンジメントで欠場となった（米東部時間11月30日午後7時15分版で格下げ）。カスパラス・ヤクチョニスは左足首の腱鞘炎で欠場する。",
+      "summaryEn": "Spurs star Victor Wembanyama will miss Monday's game against the Bucks with low back management, per the latest edition of the NBA's official injury report (2:15 p.m. ET, Nov. 30). He had 40 points, 10 rebounds and seven blocks in Sunday's win over the Celtics. Dylan Harper, who returned from a hip injury in that same game, is also out with left hip external rotator management. Keldon Johnson was upgraded to available despite left knee soreness. Tobias Harris remains out with a left calf strain, and Jayden Quaintance is out following right knee surgery. For Milwaukee, Myles Turner was diagnosed with a sprained right MCL and will miss at least six weeks, Jaime Jaquez Jr. is out with right ankle impingement (downgraded in the 7:15 p.m. edition), and Kasparas Jakucionis is out with left ankle tenosynovitis.",
       "roomHeads": {
         "SAS": "ウェンバンヤマ、腰の管理で欠場　ハーパーもヒップの管理で欠場",
-        "MIL": "ターナーは右膝MCL捻挫で欠場　ハケスJr.は出場疑問"
+        "MIL": "ターナーは右膝MCL捻挫で欠場　ハケスJr.も欠場"
       },
       "roomHeadsEn": {
         "SAS": "Wembanyama out with low back management; Harper also out",
-        "MIL": "Turner out with right MCL sprain; Jaquez questionable"
+        "MIL": "Turner out with right MCL sprain; Jaquez also out"
       },
       "related": [
         {
@@ -387,6 +387,10 @@
         {
           "label": "NBA公式レポート",
           "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_00PM.pdf"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_15PM.pdf"
         }
       ]
     },
@@ -962,12 +966,16 @@
       "reporter": "Sean Highkin",
       "category": "怪我",
       "top": false,
-      "summary": "ブレイザーズのデニ・アブディヤが、月曜のペリカンズ戦で前半のみの出場にとどまった。地元記者のショーン・ハイキンによると、後半開始前のウォームアップで状態を試したが全速で走ることができず、ロッカールームへ戻った。試合後、ノリHCは右太ももの打撲（膝が太ももに当たった接触によるもの）と明かし、今後数日で再評価すると説明した。重症度はまだ不明で、アブディヤは今季平均25.2得点でチームトップの成績を残している。",
-      "summaryEn": "Trail Blazers forward Deni Avdija was limited to the first half of Sunday's game against the Pelicans. According to beat writer Sean Highkin, Avdija came out for second-half warmups to test it but could not run at full speed and walked back to the locker room. After the game, head coach Micah Nori said it was a right quad contusion — a knee to the thigh — and that Avdija will be re-evaluated in the coming days, with the severity still unknown. He leads Portland at 25.2 points per game this season.",
+      "summary": "ブレイザーズのデニ・アブディヤが、月曜のペリカンズ戦で前半のみの出場にとどまった。地元記者のショーン・ハイキンによると、後半開始前のウォームアップで状態を試したが全速で走ることができず、ロッカールームへ戻った。試合後、ノリHCは右太ももの打撲（膝が太ももに当たった接触によるもの）と明かし、今後数日で再評価すると説明した。重症度はまだ不明で、アブディヤは今季平均25.2得点でチームトップの成績を残している。なおアブディヤは、NBA公式インジャリーレポートの最新版（米東部時間11月30日午後7時15分版）で、水曜（日本時間）のティンバーウルブズ戦に向け出場疑問（クエスチョナブル）とされた。",
+      "summaryEn": "Trail Blazers forward Deni Avdija was limited to the first half of Sunday's game against the Pelicans. According to beat writer Sean Highkin, Avdija came out for second-half warmups to test it but could not run at full speed and walked back to the locker room. After the game, head coach Micah Nori said it was a right quad contusion — a knee to the thigh — and that Avdija will be re-evaluated in the coming days, with the severity still unknown. He leads Portland at 25.2 points per game this season. Avdija is listed as questionable for Tuesday's game against the Timberwolves (Wednesday JST) with the same right quad contusion, per the latest edition of the NBA's official injury report (7:15 p.m. ET, Nov. 30).",
       "related": [
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/nori-deni-avdija-thigh-to-be-re-evaluated"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_15PM.pdf"
         }
       ]
     },
@@ -3059,7 +3067,7 @@
       "summaryEn": "NBA commissioner Adam Silver told ESPN in Miami he is open-minded about shortening games to reduce star-player injuries, noting the NBA is the only 48-minute game in the world, while cautioning that shorter games may not cut stars' minutes. He said there is no immediate plan to shorten the 82-game season. He also announced the 2028 All-Star Game will be held in Miami on Feb. 20, 2028."
     }
   ],
-  "updatedAt": "2026-12-01T09:12:37+09:00",
+  "updatedAt": "2026-12-01T09:25:10+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
