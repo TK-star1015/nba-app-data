@@ -1,6 +1,38 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-omier-plantar-fascia-tear",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ノーチャド・オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ",
+      "headlineEn": "Norchad Omier out 3-6 weeks with partial plantar fascia tear in left foot",
+      "date": "2026-12-02",
+      "time": "04:07",
+      "ts": "2026-12-02T04:07:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
+      "reporter": "Luke Adams",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "キャバリアーズはツーウェイ選手ノーチャド・オミエールが左足の足底筋膜を部分断裂したと発表。11月28日にGリーグのクリーブランド・チャージでプレー中に受傷し、3〜6週間の離脱見込みとなった。",
+      "summaryEn": "The Cavaliers announced two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks.",
+      "roomHeads": {
+        "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
+      },
+      "roomHeadsEn": {
+        "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
+      },
+      "related": [
+        {
+          "label": "Cavaliers (X)",
+          "url": "https://x.com/cavs/status/2127837409333195101"
+        }
+      ]
+    },
+    {
       "id": "gh-20261202-raptors-rockets-injury-report",
       "level": "official",
       "teams": [
@@ -77,21 +109,29 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261201-gossip-wagner-fan-exchange",
-      "level": "gossip",
+      "id": "gh-20261202-antetokounmpo-probable-hawks",
+      "level": "official",
       "teams": [
-        "ORL",
-        "DET"
+        "MIA"
       ],
-      "headline": "フランツ・ワグナー、ファンの罵声に反論「金を払って俺を見に来てる」",
-      "headlineEn": "Franz Wagner fires back at heckling fan: \"You pay to watch me\"",
-      "summary": "ピストンズ戦でコートサイドのファンから「家族の恥だ」「アイスクリーム屋みたいな顔だ」などと罵声を浴びたワグナー。「金を払って俺を見に来てるんだ」と切り返し、ファンの「アイスクリーム屋」発言には「お前こそ通ってるだろ」と返して映像が拡散された。試合では31得点でマジックの108-101の勝利に貢献した。",
-      "summaryEn": "During the Magic's game in Detroit, a courtside fan hurled insults at Franz Wagner — \"You're a disappointment to your family… You look like you own an ice cream truck.\" Wagner fired back, \"You pay to watch me,\" and answered the ice-cream-truck line with \"You look like you go there.\" The clip went viral; Wagner finished with 31 points in Orlando's 108-101 win.",
-      "date": "2026-12-01",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/you-pay-to-watch-me-franz-wagner-gets-into-heated-exchange-with-courtside-pistons-fan/",
-      "genre": "ドロドロ",
-      "top": false
+      "headline": "ヤニス・アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り",
+      "headlineEn": "Giannis Antetokounmpo upgraded to probable for Tuesday vs. Hawks with left posterior tibialis tightness",
+      "date": "2026-12-02",
+      "time": "03:00",
+      "ts": "2026-12-02T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため出場微妙とされていた水曜（日本時間）のホークス戦で、出場可能見込み（プロバブル）へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後1時版）によるもので、前版では出場微妙とされていた。",
+      "summaryEn": "Heat star Giannis Antetokounmpo has been upgraded to probable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (1:00 p.m. ET, Dec. 1). He had previously been listed as questionable.",
+      "roomHeads": {
+        "MIA": "アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り"
+      },
+      "roomHeadsEn": {
+        "MIA": "Antetokounmpo upgraded to probable vs. Hawks with left posterior tibialis tightness"
+      }
     },
     {
       "id": "gh-20261202-giddey-available-knicks",
@@ -139,60 +179,6 @@ window.NBA_FEED = {
       "summaryEn": "Kings center Maxime Raynaud, who has yet to make his season debut while recovering from a right patellar subluxation, appears to be nearing his return. He was temporarily assigned to the G League to practice on Monday, the second time in the past week, per James Ham of The Kings Beat, as relayed by Hoops Rumors."
     },
     {
-      "id": "gh-20261201-knicks-white-house-no-visit",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス選手たちがホワイトハウス訪問を見送りへ",
-      "headlineEn": "Knicks players decide against White House visit",
-      "date": "2026-12-01",
-      "time": "04:09",
-      "ts": "2026-12-01T04:09:36+09:00",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/11/30/sports/knicks-players-decide-against-white-house-championship-visit/",
-      "reporter": "Stefan Bondy",
-      "category": "話題",
-      "top": false,
-      "summary": "2025-26シーズンの優勝を記念するホワイトハウス訪問について、ニックスの選手たちが訪問を見送ることを決めたとNYポストが報じた。オーナーのジェームズ・ドーラン氏は6月に訪問すると発表していたが、選手たちには事前に相談がなかったという。マイク・ブラウンHCは9月のキャンプ時点で「まだ決まっていない」と話していた。",
-      "summaryEn": "The Knicks players have decided against visiting the White House to commemorate their 2025-26 championship, the New York Post reported. Owner James Dolan announced the trip in June, but the players had not been consulted beforehand. Head coach Mike Brown said at training camp in September that the visit was still undecided."
-    },
-    {
-      "id": "gh-20261201-riley-giannis-bam-top-five",
-      "level": "reported",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ライリー「ヤニスは世界トップ5、バムもNBAトップ5」",
-      "headlineEn": "Riley: Giannis among world's top five, Bam among NBA's top five",
-      "date": "2026-12-01",
-      "time": "22:50",
-      "ts": "2026-12-01T22:50:59+09:00",
-      "sourceName": "TalkBasket",
-      "url": "https://www.talkbasket.net/231329-pat-riley-says-giannis-and-bam-are-among-nbas-top-five",
-      "category": "話題",
-      "top": false,
-      "summary": "ヒートのパット・ライリー球団社長がヤニス・アデトクンボの獲得について語り、ヤニスを「世界でトップ5の選手の1人」、バム・アデバヨを「NBAのトップ5の1人」と評価した。大きな代償を払ってヤニスを獲得したが、アデバヨとのコンビがチームの土台になるとの見方を示した。あわせて球団のスター中心のチーム作りの歴史や、ドウェイン・ウェイドを「球団史上最高の選手」と評したことにも触れた。",
-      "summaryEn": "Heat president Pat Riley said Giannis Antetokounmpo is \"one of the top maybe five players in the world\" and called Bam Adebayo one of the top five players in the NBA. Riley said Miami paid a significant price to acquire Antetokounmpo but believes pairing him with Adebayo gives the franchise a foundation to build around. He also reflected on the franchise's star-led roster building and called Dwyane Wade \"probably the greatest player in the history of the franchise.\""
-    },
-    {
-      "id": "gh-20261201-gossip-miller-fan-dm",
-      "level": "gossip",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "ブランドン・ミラー、DMでファンと舌戦「200Mと20ドル。口出すな」",
-      "headlineEn": "Brandon Miller fires back at fan in DMs: '$200M… $20. Be a fan'",
-      "summary": "ネッツ戦で1of14の4得点に終わったミラーに、賭けに負けたファンがDMで「ホーネッツを出ていけ」と直訴。ミラーは札束の写真とともに「2億ドルと20ドルじゃ話にならない。ファンでいろ」と返し、やり取りがSNSで拡散された。",
-      "summaryEn": "After a 1-of-14, four-point night against the Nets, Brandon Miller got a DM from a bettor telling him to 'leave the Hornets.' Miller fired back with a photo of a man counting cash — '$200M… $20. Be a fan' — and the exchange went viral.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T20:50:00+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-leave-the-hornets-two-hundred-and-nine-m-nba-star-brandon-miller-goes-back-and-forth-with-charlotte-hornets-fan-who-delivered-stern-warning/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261201-feature-curry-expanding-range",
       "level": "feature",
       "teams": [
@@ -225,6 +211,24 @@ window.NBA_FEED = {
       "sourceName": "Boardroom",
       "url": "https://boardroom.tv/josh-harris-david-blitzer-hbse-2026-influence-list-magazine/",
       "top": false
+    },
+    {
+      "id": "gh-20261201-riley-giannis-bam-top-five",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ライリー「ヤニスは世界トップ5、バムもNBAトップ5」",
+      "headlineEn": "Riley: Giannis among world's top five, Bam among NBA's top five",
+      "date": "2026-12-01",
+      "time": "22:50",
+      "ts": "2026-12-01T22:50:59+09:00",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/231329-pat-riley-says-giannis-and-bam-are-among-nbas-top-five",
+      "category": "話題",
+      "top": false,
+      "summary": "ヒートのパット・ライリー球団社長がヤニス・アデトクンボの獲得について語り、ヤニスを「世界でトップ5の選手の1人」、バム・アデバヨを「NBAのトップ5の1人」と評価した。大きな代償を払ってヤニスを獲得したが、アデバヨとのコンビがチームの土台になるとの見方を示した。あわせて球団のスター中心のチーム作りの歴史や、ドウェイン・ウェイドを「球団史上最高の選手」と評したことにも触れた。",
+      "summaryEn": "Heat president Pat Riley said Giannis Antetokounmpo is \"one of the top maybe five players in the world\" and called Bam Adebayo one of the top five players in the NBA. Riley said Miami paid a significant price to acquire Antetokounmpo but believes pairing him with Adebayo gives the franchise a foundation to build around. He also reflected on the franchise's star-led roster building and called Dwyane Wade \"probably the greatest player in the history of the franchise.\""
     },
     {
       "id": "gh-20261201-rss-waiver-order-2026-27",
@@ -1003,6 +1007,25 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261201-knicks-white-house-no-visit",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス選手たちがホワイトハウス訪問を見送りへ",
+      "headlineEn": "Knicks players decide against White House visit",
+      "date": "2026-12-01",
+      "time": "04:09",
+      "ts": "2026-12-01T04:09:36+09:00",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/30/sports/knicks-players-decide-against-white-house-championship-visit/",
+      "reporter": "Stefan Bondy",
+      "category": "話題",
+      "top": false,
+      "summary": "2025-26シーズンの優勝を記念するホワイトハウス訪問について、ニックスの選手たちが訪問を見送ることを決めたとNYポストが報じた。オーナーのジェームズ・ドーラン氏は6月に訪問すると発表していたが、選手たちには事前に相談がなかったという。マイク・ブラウンHCは9月のキャンプ時点で「まだ決まっていない」と話していた。",
+      "summaryEn": "The Knicks players have decided against visiting the White House to commemorate their 2025-26 championship, the New York Post reported. Owner James Dolan announced the trip in June, but the players had not been consulted beforehand. Head coach Mike Brown said at training camp in September that the visit was still undecided."
+    },
+    {
       "id": "gh-20261201-haliburton-return-cavaliers",
       "level": "reported",
       "teams": [
@@ -1213,6 +1236,40 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ESPNのブライアン・ウィンドホースト記者が、ポッドキャスト「The Hoop Collective」で、アンソニー・デイビスはウィザーズに契約をめぐって圧力をかけない見通しだと伝えた。デイビスはシーズン当初の姿勢どおりプレーに専念し、球団主導に任せるという。デイビスは2027-28シーズンに6200万ドルのプレーヤーオプションを持つ。マクマホン記者は、延長契約を用意する移籍先が現時点でないことが背景にあるとの見方を示した。",
       "summaryEn": "ESPN's Brian Windhorst said on The Hoop Collective podcast that Anthony Davis will not apply pressure to the Wizards over his contract, sticking with his start-of-season approach of continuing to play and letting the team lead. Davis holds a $62 million player option for 2027-28. Tim MacMahon suggested the patience reflects that Davis and Klutch do not currently have a landing spot with an extension in place."
+    },
+    {
+      "id": "gh-20261201-gossip-wagner-fan-exchange",
+      "level": "gossip",
+      "teams": [
+        "ORL",
+        "DET"
+      ],
+      "headline": "フランツ・ワグナー、ファンの罵声に反論「金を払って俺を見に来てる」",
+      "headlineEn": "Franz Wagner fires back at heckling fan: \"You pay to watch me\"",
+      "summary": "ピストンズ戦でコートサイドのファンから「家族の恥だ」「アイスクリーム屋みたいな顔だ」などと罵声を浴びたワグナー。「金を払って俺を見に来てるんだ」と切り返し、ファンの「アイスクリーム屋」発言には「お前こそ通ってるだろ」と返して映像が拡散された。試合では31得点でマジックの108-101の勝利に貢献した。",
+      "summaryEn": "During the Magic's game in Detroit, a courtside fan hurled insults at Franz Wagner — \"You're a disappointment to your family… You look like you own an ice cream truck.\" Wagner fired back, \"You pay to watch me,\" and answered the ice-cream-truck line with \"You look like you go there.\" The clip went viral; Wagner finished with 31 points in Orlando's 108-101 win.",
+      "date": "2026-12-01",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/you-pay-to-watch-me-franz-wagner-gets-into-heated-exchange-with-courtside-pistons-fan/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-miller-fan-dm",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ブランドン・ミラー、DMでファンと舌戦「200Mと20ドル。口出すな」",
+      "headlineEn": "Brandon Miller fires back at fan in DMs: '$200M… $20. Be a fan'",
+      "summary": "ネッツ戦で1of14の4得点に終わったミラーに、賭けに負けたファンがDMで「ホーネッツを出ていけ」と直訴。ミラーは札束の写真とともに「2億ドルと20ドルじゃ話にならない。ファンでいろ」と返し、やり取りがSNSで拡散された。",
+      "summaryEn": "After a 1-of-14, four-point night against the Nets, Brandon Miller got a DM from a bettor telling him to 'leave the Hornets.' Miller fired back with a photo of a man counting cash — '$200M… $20. Be a fan' — and the exchange went viral.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T20:50:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-leave-the-hornets-two-hundred-and-nine-m-nba-star-brandon-miller-goes-back-and-forth-with-charlotte-hornets-fan-who-delivered-stern-warning/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261201-gossip-shumpert-harden-iverson",
@@ -2350,160 +2407,6 @@ window.NBA_FEED = {
       "summaryEn": "Grizzlies center Zach Edey will miss Sunday's game against the Lakers with left ankle soreness. He played 12 minutes in Friday's win over the Timberwolves, but the latest NBA official injury report (11:00 AM ET edition, Nov. 29) has moved him from doubtful to out. RotoWire lists his estimated return as Dec. 1. Isaiah Stewart, the likely fill-in, has been upgraded to available despite right hip soreness, per the latest edition of the injury report (3:15 p.m. ET, Nov. 29)."
     },
     {
-      "id": "gh-20261130-wizards-thibodeau-no-pursuit",
-      "level": "rumor",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィザーズ、今季のティボドー招聘は見込みなし",
-      "headlineEn": "Wizards not expected to pursue Tom Thibodeau this season",
-      "date": "2026-11-30",
-      "time": "00:34",
-      "ts": "2026-11-30T00:34:01+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/11/wizards-not-expected-to-pursue-tom-thibodeau-this-season.html",
-      "reporter": "Josh Robbins",
-      "category": "話題",
-      "top": false,
-      "summary": "キーフHCの解任を受け、ティボドー招聘の可能性が取り沙汰されたが、今季の招聘は見込みなしとジ・アスレチックのジョシュ・ロビンス記者が伝えた。ウィザーズは既にアダム・キャポーンを今季の暫定HCに指名している。ロビンス記者は来季の候補になる可能性についても、残り62試合が「悲惨」な結果にならない限り低いとの見方を示しているが、それは本人の見解であり報道ではないと明記している。",
-      "summaryEn": "The Wizards are not expected to pursue Tom Thibodeau this season, The Athletic's Josh Robbins reports, after Brian Keefe was fired on Saturday. Washington has already named Adam Caporn interim head coach for the rest of 2026/27. Robbins also doubts Thibodeau will emerge as a candidate next offseason unless the final 62 games go \"horrendously\" — a view he stresses is his own opinion, not reporting.",
-      "related": [
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288276/Wizards-Unlikely-To-Pursue-Tom-Thibodeau-This-Season"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261130-duren-gleague-recall",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "デューレン、Gリーグで練習後にリコール　火曜ナゲッツ戦での復帰目指す",
-      "headlineEn": "Duren recalled after G League practice; Monday vs. Nuggets eyed for return",
-      "date": "2026-11-30",
-      "time": "00:33",
-      "ts": "2026-11-30T00:33:00+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/detroit-pistons/make-final-jalen-duren-call-magic-brief-roster-move/",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ピストンズは29日（日本時間）、10月23日に右ハムストリングを痛めて以来欠場中のジェイレン・デューレンをGリーグのモーターシティ・クルーズに派遣し、練習を終えた同日中にリコールした。デューレンは30日（日本時間）のマジック戦も欠場し、17試合連続の欠場となる。次の目標は12月1日（日本時間）のナゲッツ戦で、チームは同戦での復帰を視野に入れている。土曜の派遣にはダンカン・ロビンソンとトル・スミスも含まれていた。",
-      "summaryEn": "The Pistons assigned Jalen Duren, out since injuring his right hamstring on Oct. 23, to the G League's Motor City Cruise for a practice on Saturday and recalled him later the same day. Duren will still miss Sunday's game against the Magic, his 17th straight absence, with Monday's matchup against the Nuggets now the target for his return. Duncan Robinson and Tolu Smith were also part of Saturday's assignment.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261201-gossip-mitchell-jacquemus-msg",
-      "level": "gossip",
-      "teams": [
-        "CLE",
-        "NYK"
-      ],
-      "headline": "ドノバン・ミッチェル、MSGでジャクムスの秋冬コーデを披露",
-      "headlineEn": "Donovan Mitchell wears Jacquemus fall/winter look at MSG",
-      "summary": "キャバリアーズのドノバン・ミッチェルが、ニックスとのNBAカップ戦でマディソン・スクエア・ガーデンに登場。フランスの高級ブランド、ジャクムスの2026年秋冬コレクションのジャケットとレザーパンツを合わせた装いで注目を集めた。",
-      "summaryEn": "Cavaliers guard Donovan Mitchell arrived at Madison Square Garden for the NBA Cup game against the Knicks wearing a Jacquemus Fall/Winter 2026 look, pairing the Havana jacket with matching leather pants.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T07:23:13+09:00",
-      "sourceName": "D.M. Fashion Book",
-      "url": "https://dmfashionbook.com/donovan-mitchell-steps-out-in-jacquemus-fw26-at-msg/page/2/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-luka-fan-leave-luka-alone",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "MEM"
-      ],
-      "headline": "“ルカにちょっかい出すな”　グリズリーズファンが野次を制止しSNSで話題",
-      "headlineEn": "Grizzlies fan shuts down heckler with 'Leave Luka alone'",
-      "summary": "レイカーズがグリズリーズに103-95で勝利した試合で、観客席のグリズリーズファンがルカ・ドンチッチを野次る別の客に「ルカにちょっかい出すな」と声をかけた映像が拡散した。ドンチッチは38得点で試合を締め、ファンからは「これが影響力」といった声が上がっている。",
-      "summaryEn": "During the Lakers' 103-95 win over the Grizzlies, a clip went viral of a Memphis fan telling another spectator to 'leave Luka alone' instead of heckling Luka Doncic. Doncic closed the game with 38 points, and fans online called the moment proof of his pull on opposing crowds.",
-      "date": "2026-11-30",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/grizzlies-fan-steps-luka-doncic/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-tatum-bryant-advice",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "SAS"
-      ],
-      "headline": "ジェイソン・テイタムの若手への助言にファン総ツッコミ　「まず自分が聞け」",
-      "headlineEn": "Fans roast Jayson Tatum for advising Carter Bryant amid Celtics' slide",
-      "summary": "スパーズに126-105で敗れ、直近7試合で1勝6敗となったセルティックス。試合後にジェイソン・テイタムがカーター・ブライアントに助言する姿が映ると、ファンから「まず自分がその助言を聞け」などとツッコミが相次いだ。",
-      "summaryEn": "After the Celtics' 126-105 loss to the Spurs — their sixth defeat in seven games — Jayson Tatum was seen offering postgame advice to Carter Bryant, and fans piled on with jokes like 'bro needs to take his own advice.'",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T18:01:41+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-bro-needs-to-take-his-own-advice-nba-fans-mock-jayson-tatum-for-giving-advice-carter-bryant-amid-celtics-1-6-run",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-wemby-teammate-free-throws",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "BOS"
-      ],
-      "headline": "ウェンバンヤマ、味方と衝突してフリースロー獲得　判定めぐりファン真っ二つ",
-      "headlineEn": "Wembanyama gets free throws after colliding with his own teammate as fans split",
-      "summary": "セルティックス戦でビクター・ウェンバンヤマが味方のカーター・ブライアントと空中で衝突しながらフリースローを獲得し、映像が拡散してファンが真っ二つに。スター待遇だと批判する声がある一方、ベイラー・シャイアマンがブライアントを押したと擁護する声もある。",
-      "summaryEn": "Victor Wembanyama drew two free throws after colliding mid-air with teammate Carter Bryant, and the clip split fans online. Critics cried superstar treatment, while others argued Baylor Scheierman pushed Bryant into him.",
-      "date": "2026-11-30",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/nba-fans-react-victor-wembanyama-free-throws-colliding-teammate/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-mccain-tate-mcrae",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジャレッド・マケイン、テイト・マクレーに「デートに行きたい」と公開アプローチ",
-      "headlineEn": "Jared McCain shoots his shot at Tate McRae: 'I'd love to take you on a date'",
-      "summary": "サンダーの人気ガード、ジャレッド・マケインが動画で歌手テイト・マクレーに「デートに行きたい」と公開でアプローチした。動画は11月29日にXで拡散し、テイト・マクレーからの返答はまだないという。",
-      "summaryEn": "Thunder guard Jared McCain publicly asked pop star Tate McRae out in a video shared on X on Nov. 29, saying he'd love to take her on a date. McRae has yet to respond.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T14:26:54+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jared-mccain-tate-mcrae-date/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-nori-morant-note",
-      "level": "gossip",
-      "teams": [
-        "POR",
-        "NOP"
-      ],
-      "headline": "「JA — 多すぎ！」　復帰戦で9ターンオーバーのモラントへ、ノリHCが笑顔のメモ",
-      "headlineEn": "\"JA — Too Many!\" Coach Nori leaves Morant a smiling note over his nine turnovers",
-      "summary": "約1か月ぶりに復帰し24得点10アシストを挙げたジャ・モラントだが、ターンオーバーは9回。試合後、マイカ・ノリHCがスタッツ表の「9」を丸で囲み「JA — 多すぎ！」と笑顔マーク付きのメモを残すと、モラントは爆笑し、ターンオーバーは受け入れられないと認めた。",
-      "summaryEn": "In his return, Ja Morant posted 24 points and 10 assists — but also nine turnovers. After the game, coach Micah Nori circled the \"9\" on the stat sheet and left a note reading \"JA — Too Many!\" with a smiley face; Morant burst out laughing and agreed the turnovers were unacceptable.",
-      "date": "2026-11-30",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/trailblazers/onsi/observations-from-the-blazers-win-against-the-pelicans",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261129-keefe-wizards-fired",
       "level": "reported",
       "teams": [
@@ -2687,63 +2590,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261202-antetokounmpo-probable-hawks",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り",
-      "headlineEn": "Giannis Antetokounmpo upgraded to probable for Tuesday vs. Hawks with left posterior tibialis tightness",
-      "date": "2026-12-02",
-      "time": "03:00",
-      "ts": "2026-12-02T03:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため出場微妙とされていた水曜（日本時間）のホークス戦で、出場可能見込み（プロバブル）へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後1時版）によるもので、前版では出場微妙とされていた。",
-      "summaryEn": "Heat star Giannis Antetokounmpo has been upgraded to probable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (1:00 p.m. ET, Dec. 1). He had previously been listed as questionable.",
-      "roomHeads": {
-        "MIA": "アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り"
-      },
-      "roomHeadsEn": {
-        "MIA": "Antetokounmpo upgraded to probable vs. Hawks with left posterior tibialis tightness"
-      }
-    },
-    {
-      "id": "gh-20261202-omier-plantar-fascia-tear",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ノーチャド・オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ",
-      "headlineEn": "Norchad Omier out 3-6 weeks with partial plantar fascia tear in left foot",
-      "date": "2026-12-02",
-      "time": "04:07",
-      "ts": "2026-12-02T04:07:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
-      "reporter": "Luke Adams",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "キャバリアーズはツーウェイ選手ノーチャド・オミエールが左足の足底筋膜を部分断裂したと発表。11月28日にGリーグのクリーブランド・チャージでプレー中に受傷し、3〜6週間の離脱見込みとなった。",
-      "summaryEn": "The Cavaliers announced two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks.",
-      "roomHeads": {
-        "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
-      },
-      "roomHeadsEn": {
-        "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
-      },
-      "related": [
-        {
-          "label": "Cavaliers (X)",
-          "url": "https://x.com/cavs/status/2127837409333195101"
-        }
-      ]
     }
   ],
   "updatedAt": "2026-12-02T05:10:00+09:00",
