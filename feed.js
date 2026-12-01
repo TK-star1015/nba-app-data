@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261201-mathurin-available-kings",
+   "level": "official",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ペリカンズ、トレイ・マーフィーら3人がキングス戦欠場　マサリンは9試合ぶりに出場可能へ",
+   "headlineEn": "Pelicans rule out Murphy, Jones and Missi vs. Kings; Mathurin available after nine-game absence",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "ts": "2026-12-01T11:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_09_00PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ペリカンズのベネディクト・マサリンが、左足底筋膜炎で9試合連続欠場していたが、日本時間12月1日（火）正午開始のキングス戦は出場可能となった。NBA公式インジャリーレポートの最新版（米東部時間11月30日午後9時版）で、出場見込みから出場可能へ格上げされた。トレイ・マーフィー3世（両膝の膝蓋腱炎）、ハーバート・ジョーンズ（右膝腱炎）、イブ・ミッシ（左膝の痛み）は同戦を欠場する。",
+   "summaryEn": "Pelicans guard Bennedict Mathurin has been upgraded to available for Monday's game against the Kings, tipping off at noon JST on Tuesday, Dec. 1, after missing nine straight games with left plantar fasciitis, per the latest edition of the NBA's official injury report (9 p.m. ET, Nov. 30). He had previously been listed as probable. Trey Murphy III (bilateral patellar tendinopathy), Herbert Jones (right knee tendinitis) and Yves Missi (left knee soreness) are out for the game.",
+   "roomHeads": {
+    "NOP": "マサリンは9試合ぶりに出場可能　マーフィーら3人は欠場"
+   },
+   "roomHeadsEn": {
+    "NOP": "Mathurin available after nine-game absence; Murphy, Jones, Missi out"
+   }
+  },
+  {
    "id": "gh-20261201-rss-silver-expansion-vegas-seattle",
    "level": "rumor",
    "teams": [],
@@ -3237,7 +3262,7 @@ window.NBA_FEED = {
    ]
   }
  ],
- "updatedAt": "2026-12-01T10:47:53+09:00",
+ "updatedAt": "2026-12-01T11:09:39+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -3274,7 +3299,8 @@ window.NBA_FEED = {
   "gh-20261130-gossip-porter-williams-clash",
   "gh-20261129-santos-questionable-clippers",
   "gh-20261129-rss-knicks-cup-elimination",
-  "gh-20261129-gossip-okpara-suspended-five-games"
+  "gh-20261129-gossip-okpara-suspended-five-games",
+  "gh-20261201-pelicans-kings-injury-report"
  ]
 }
 ;
