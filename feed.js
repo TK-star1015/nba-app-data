@@ -3117,10 +3117,20 @@ window.NBA_FEED = {
    "roomHeadsEn": {
     "MIN": "Edwards, Ball, DiVincenzo, Clark out",
     "POR": "Lillard, Sharpe, Krejci, Yang out; Avdija, Williams, Youngblood questionable"
-   }
+   },
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/player/damian-lillard-3304"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-01T09:27:27+09:00",
+ "updatedAt": "2026-12-01T09:37:48+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
