@@ -1,6 +1,39 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-gossip-silver-fireworks-scare",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "シルバー総裁、特大花火にビビる　オールスター発表の瞬間がバズる",
+      "headlineEn": "Silver jumps as fireworks crash his All-Star announcement",
+      "summary": "2028年オールスターのマイアミ開催を発表する壇上で、会場名を口にした瞬間に両脇で特大の花火が炸裂し、アダム・シルバー総裁が飛び上がった。総裁は「Holy cow」と笑ってかわし、動画はSNSで拡散してミーム化している。",
+      "summaryEn": "As Adam Silver announced Miami as the 2028 All-Star host, huge pyrotechnics erupted beside the stage the moment he said the venue's name, making the commissioner jump. He laughed it off — \"Holy cow\" — and the clip is now spreading online as a meme.",
+      "date": "2026-12-01",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/adam-silver-all-star-heat-scare-announcement",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-hezonja-thomas-groceries",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ヘゾニャとトーマス、買い物客の会計を全額負担　今週2度目の善行",
+      "headlineEn": "Hezonja and Thomas pick up shoppers' grocery bills in Cleveland",
+      "summary": "キャバリアーズのマリオ・ヘゾニャとメリーク・トーマスがクリーブランドのスーパーに現れ、レジに並ぶ買い物客の会計を全額負担した。ヘゾニャはブラックフライデーにも背番号と同じ33匹の犬の里親費用を負担しており、今週2度目の善行となった。",
+      "summaryEn": "Cavaliers' Mario Hezonja and Meleek Thomas surprised shoppers at a Cleveland supermarket, covering their full grocery bills at the checkout. It was Hezonja's second good deed of the week — on Black Friday he covered adoption fees for 33 dogs, matching his jersey number.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T08:14:07+09:00",
+      "sourceName": "Fear The Sword",
+      "url": "https://www.fearthesword.com/cavs-features-profiles/54987/cavs-surprise-shoppers-give-back-by-covering-the-bill",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261201-antetokounmpo-questionable-hawks",
       "level": "official",
       "teams": [
@@ -2969,7 +3002,7 @@ window.NBA_FEED = {
       ]
     }
   ],
-  "updatedAt": "2026-12-01T08:55:30+09:00",
+  "updatedAt": "2026-12-01T09:00:23+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -3007,4 +3040,5 @@ window.NBA_FEED = {
     "gh-20261129-santos-questionable-clippers",
     "gh-20261129-rss-knicks-cup-elimination"
   ]
-};
+}
+;
