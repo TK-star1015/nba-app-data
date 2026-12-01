@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-01T21:36:00+09:00",
+ "updatedAt": "2026-12-01T21:40:00+09:00",
  "notices": [
   {
    "id": "n20261201-japanese-watch",
    "date": "2026-12-01",
    "title": "八村塁・河村勇輝の日本メディア情報を追加しました",
    "titleEn": "Japanese coverage of Rui Hachimura and Yuki Kawamura added",
-   "body": "八村塁と河村勇輝の2人については、日本のメディアの記事も集めるようになりました。試合や近況のニュースに加えて、雑誌やテレビの出演情報もオフコートに載せていきます。河村勇輝は選手ルームも作れるようになりました。ホーム画面に追加して使っている方は、表示が古いままのときはアプリを一度閉じて開き直してください。",
-   "bodyEn": "We now also collect Japanese media coverage for Rui Hachimura and Yuki Kawamura — game and status news, plus magazine and TV appearance info in OFF THE COURT. You can now create a player room for Yuki Kawamura, too. If you use the app from your home screen and things look out of date, please close and reopen the app."
+   "body": "八村塁と河村勇輝も、他の選手と同じように専用ルームを作れるようになりました。日本のメディアの記事も集めていくので、試合のニュースから雑誌・テレビの出演情報まで、2人の動きをルームで追えます。ホーム画面に追加して使っている方は、表示が古いままのときはアプリを一度閉じて開き直してください。",
+   "bodyEn": "You can now create dedicated rooms for Rui Hachimura and Yuki Kawamura, just like other players. We'll be collecting their Japanese media coverage too, so you can follow both players in their rooms — from game news to magazine and TV appearances. If you use the app from your home screen and things look out of date, please close and reopen the app."
   },
   {
    "id": "n20261201-features-rooms",
