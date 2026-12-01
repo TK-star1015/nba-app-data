@@ -2479,8 +2479,8 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/",
    "category": "トレード",
    "top": false,
-   "summary": "キングスのザック・ラビーンが、退団を希望しているとの報道を自ら否定した。シカゴ・サンタイムズのジョー・カウリー記者が「これまでで最も不満」と報じたことを受け、ラビーンはSNSで「本人か代理人から聞いた話でなければ偽物だ」と投稿した。ラビーンもサボニスも正式なトレード要求は出していない。その後、マーク・スタイン記者とジェイク・フィッシャー記者は、対戦チームが「キングスは条件が合えばラビーン放出にかなり前向き」と見ていると報じた。ただし今季4890万ドルの給与が大きく、トレードもバイアウトも成立は難しいとされる。",
-   "summaryEn": "Sacramento Kings guard Zach LaVine has denied reports that he wants out. After Chicago Sun-Times reporter Joe Cowley reported LaVine is \"as unhappy as he's ever been,\" LaVine posted that anything not heard from him or his representation is false. Neither LaVine nor Domantas Sabonis has formally requested a trade. Marc Stein and Jake Fischer later reported that rival teams believe the Kings are quite willing to trade LaVine for a decent offer, though his $48.9 million salary makes both a trade and a buyout difficult to construct.",
+   "summary": "キングスのザック・ラビーンが、退団を希望しているとの報道を自ら否定した。シカゴ・サンタイムズのジョー・カウリー記者が「これまでで最も不満」と報じたことを受け、ラビーンはSNSで「本人か代理人から聞いた話でなければ偽物だ」と投稿した。ラビーンもサボニスも正式なトレード要求は出していない。その後、マーク・スタイン記者とジェイク・フィッシャー記者は、対戦チームが「キングスは条件が合えばラビーン放出にかなり前向き」と見ていると報じた。ただし今季4890万ドルの給与が大きく、トレードもバイアウトも成立は難しいとされる。サボニスについても、Heavyのデベニー記者が「ボール支配型の新人アクフJr.との共演に乗り気でなく、キングスも残す気がない」と報じたが、キングス関係者はSactown Sports 1140の取材に「真実から最も遠い。2人はよく話し合っている」と反論し、フィッシャー記者も化学反応の憶測は「大げさ」としている。",
+   "summaryEn": "Sacramento Kings guard Zach LaVine has denied reports that he wants out. After Chicago Sun-Times reporter Joe Cowley reported LaVine is \"as unhappy as he's ever been,\" LaVine posted that anything not heard from him or his representation is false. Neither LaVine nor Domantas Sabonis has formally requested a trade. Marc Stein and Jake Fischer later reported that rival teams believe the Kings are quite willing to trade LaVine for a decent offer, though his $48.9 million salary makes both a trade and a buyout difficult to construct. As for Sabonis, Heavy's Sean Deveney reported he is not enthused about playing with ball-dominant rookie Darius Acuff Jr. and that the Kings have no interest in keeping him, but a Kings source told Sactown Sports 1140 that could \"not be farther from the truth\" and that the two are in great communication; Jake Fischer also called the chemistry speculation \"overblown.\"",
    "related": [
     {
      "label": "Chicago Sun-Times",
@@ -2505,11 +2505,16 @@ window.NBA_FEED = {
     {
      "label": "Heavy",
      "url": "https://heavy.com/sports/nba/sacramento-kings/bad-news-for-zach-lavine-suitors/"
+    },
+    {
+     "label": "Hoops Rumors（サボニス反論）",
+     "url": "https://www.hoopsrumors.com/2026/11/community-shootaround-domantas-sabonis-future.html"
     }
-   ]
+   ],
+   "pin": true
   }
  ],
- "updatedAt": "2026-12-01T13:32:51+09:00",
+ "updatedAt": "2026-12-01T14:18:14+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
