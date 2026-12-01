@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261202-alexander-walker-available-heat",
+   "level": "reported",
+   "teams": [
+    "ATL"
+   ],
+   "headline": "アレクサンダー＝ウォーカー、体調不良から回復し水曜ヒート戦に出場可能へ",
+   "headlineEn": "Alexander-Walker available for Tuesday vs. Heat after illness",
+   "date": "2026-12-02",
+   "time": "07:55",
+   "ts": "2026-12-02T07:55:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ホークスのニキール・アレクサンダー＝ウォーカーが、体調不良から回復し水曜（日本時間）のヒート戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月1日午後5時45分版）では出場微妙（クエスチョナブル）とされていたが、試合当日の判断で出場へ格上げされた。",
+   "summaryEn": "Hawks guard Nickeil Alexander-Walker is available for Tuesday's game against the Heat (Wednesday JST) after dealing with an illness. He had been listed as questionable on the NBA's official injury report (5:45 p.m. ET edition on Dec. 1), but was upgraded to available on game day."
+  },
+  {
    "id": "gh-20261202-mcconnell-available-cavaliers",
    "level": "reported",
    "teams": [
@@ -2748,7 +2767,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T07:52:28+09:00",
+ "updatedAt": "2026-12-02T07:59:30+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
