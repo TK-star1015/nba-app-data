@@ -1,6 +1,23 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261201-gossip-wagner-fan-exchange",
+   "level": "gossip",
+   "teams": [
+    "ORL",
+    "DET"
+   ],
+   "headline": "フランツ・ワグナー、ファンの罵声に反論「金を払って俺を見に来てる」",
+   "headlineEn": "Franz Wagner fires back at heckling fan: \"You pay to watch me\"",
+   "summary": "ピストンズ戦でコートサイドのファンから「家族の恥だ」「アイスクリーム屋みたいな顔だ」などと罵声を浴びたワグナー。「金を払って俺を見に来てるんだ」と切り返し、ファンの「アイスクリーム屋」発言には「お前こそ通ってるだろ」と返して映像が拡散された。試合では31得点でマジックの108-101の勝利に貢献した。",
+   "summaryEn": "During the Magic's game in Detroit, a courtside fan hurled insults at Franz Wagner — \"You're a disappointment to your family… You look like you own an ice cream truck.\" Wagner fired back, \"You pay to watch me,\" and answered the ice-cream-truck line with \"You look like you go there.\" The clip went viral; Wagner finished with 31 points in Orlando's 108-101 win.",
+   "date": "2026-12-01",
+   "sourceName": "HITC",
+   "url": "https://www.hitc.com/you-pay-to-watch-me-franz-wagner-gets-into-heated-exchange-with-courtside-pistons-fan/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261202-giddey-available-knicks",
    "level": "official",
    "teams": [
@@ -2640,7 +2657,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T02:40:41+09:00",
+ "updatedAt": "2026-12-02T02:58:19+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
