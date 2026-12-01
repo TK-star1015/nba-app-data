@@ -2,6 +2,79 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261130-gossip-vanessa-bryant-lebron-memorial",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ヴァネッサ・ブライアント、レブロンの追悼式欠席めぐる臆測を一蹴「私をゴシップに巻き込むな」",
+      "headlineEn": "Vanessa Bryant shuts down claim about LeBron and Kobe memorial: 'Leave me out of your gossip'",
+      "summary": "2020年のコービー・ブライアントとジアナの追悼式にレブロン・ジェームズを招きたくなかったというポッドキャストでの主張に対し、ヴァネッサ・ブライアントがInstagramで反論した。「招待した。欠席は本人の判断」とし、「私をゴシップに巻き込むな」と締めくくった。",
+      "summaryEn": "Vanessa Bryant pushed back on a podcast claim that she didn't want LeBron James at the 2020 memorial for Kobe and Gianna Bryant. In an Instagram Story she said she invited him and his absence was his own choice, adding: 'Leave me out of your gossip.'",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T14:29:44+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/leave-me-out-of-your-gossip-vanessa-bryant-shuts-down-2020-kobe-and-gianna-bryant-memorial-claim-involving-lebron-james-12394993",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-warriors-game-blouses",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "LAC"
+      ],
+      "headline": "ウォリアーズ、逆転勝利をチャペルの名ゼリフで祝う「GAME, BLOUSES」",
+      "headlineEn": "Warriors celebrate comeback win with Dave Chappelle's 'GAME, BLOUSES'",
+      "summary": "クリッパーズに16点差を逆転し、ギ・サントスのブザービーターで勝利したウォリアーズが、公式Instagramでチャペル・ショーの名ゼリフ「GAME, BLOUSES」を引用して勝利を祝った。サントスは決勝プレーについて「カーHCの指示通りではなかった」とも明かしている。",
+      "summaryEn": "After Gui Santos's buzzer-beater capped a 16-point comeback over the Clippers, the Warriors celebrated on Instagram with Dave Chappelle's famous 'GAME, BLOUSES' line. Santos also revealed the winning play wasn't the one coach Steve Kerr drew up.",
+      "date": "2026-11-30",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/dave-chappelle-reference-win-clippers/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-harris-december-debut",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "トビアス・ハリス、12月にもスパーズデビューへ　左ふくらはぎ負傷から復帰見込み",
+      "headlineEn": "Tobias Harris could make Spurs debut in December as calf injury heals",
+      "date": "2026-11-29",
+      "time": "22:26",
+      "ts": "2026-11-29T22:26:49+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-vs-celtics-november-29/",
+      "reporter": "Chris Haynes",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズのトビアス・ハリスは、トレーニングキャンプ中に負った左ふくらはぎの肉離れから回復が進んでおり、12月中のデビューが見込まれている。クリス・ヘインズの報道によると、クリスマス前の復帰を目指して今週から活動量を増やす見込み。ハリスは今夏加入の目玉補強だがまだデビューしておらず、日本時間30日朝のセルティックス戦は欠場が決まっている。",
+      "summaryEn": "Spurs forward Tobias Harris is progressing from the left calf strain he suffered in training camp and is expected to make his debut sometime in December. Per Chris Haynes, Harris is set to ramp up his activity this week with hopes of being cleared before Christmas. The Spurs' top summer signing has yet to debut, and he is out for Sunday's game against the Celtics."
+    },
+    {
+      "id": "gh-20261129-rss-knicks-cup-elimination",
+      "level": "rumor",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、NBAカップ敗退が「最善」になる可能性も　故障者続出で休息と楽な日程がプラスに",
+      "headlineEn": "Knicks' NBA Cup exit could turn out for the best amid injury pile-up",
+      "date": "2026-11-29",
+      "time": "17:15",
+      "ts": "2026-11-29T17:15:17+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "11月27日のヒート戦（108-105）に敗れ、ニックスはNBAカップのグループステージで敗退。追加される2試合はウィザーズ（12月6日・ホーム）とホーネッツ（12月10日）に決まり、12月3日から11日は2試合だけになる。故障者が多い現状では、勝ち進んで最大3試合のロードゲームが増えるより休息と楽な日程がプラスになるとの見方。日曜のホークス戦はアヌノビーら4人が出場微妙、ドラモンドは欠場する。",
+      "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
+    },
+    {
       "id": "gh-20261129-turner-exits-thunder-knee",
       "level": "reported",
       "teams": [
