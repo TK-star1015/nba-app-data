@@ -1193,6 +1193,10 @@ body.room-open{overflow-x:clip}
    特集以外の記事のシートでは項目自体が渡らないため表示されない */
 .sheet-note{margin:10px 0 0;padding:9px 11px;background:var(--paper);border-left:3px solid var(--c-official);border-radius:3px;font-size:12.5px;line-height:1.65;color:var(--paper-ink);overflow-wrap:break-word}
 .sheet-note .note-by{font-weight:700}
+/* YouTube埋め込み（2026-12-01 v67）：16:9 の箱に公式プレーヤーを差す。
+   角丸は控えめに6px、背景は黒（読み込み中も帯として自然に見える） */
+.sheet-video{margin:12px 0 0;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
+.sheet-video iframe{width:100%;height:100%;border:0;display:block}
 /* お知らせシートの一覧：1件ごとに日付・見出し・本文を積む。本文は記事要約と
    同じ様式（薄グレー・13px・行間1.7・切り捨てなし）でそのまま読めるようにする */
 .notice-item{padding:14px 0;border-bottom:1px solid var(--line)}
@@ -2445,6 +2449,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
         <p class="sheet-meta" id="sheetMeta"></p>
         <p class="sheet-summary" id="sheetSummary" hidden></p>
         <p class="sheet-note" id="sheetNote" hidden></p>
+        <div class="sheet-video" id="sheetVideo" hidden></div>
         <div class="sheet-related" id="sheetRelated" hidden></div>
       </div>
       <div class="sheet-foot" id="sheetFoot" hidden>
@@ -4362,6 +4367,7 @@ function feedSheetItemFor(n){
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
     chip:cardChipHTML(n),title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
+    videoId:(n&&n.videoId)?n.videoId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 function rssSheetItemFor(item){
@@ -4398,6 +4404,7 @@ function gossipSheetItemFor(n){
     genreChip:gg?'<span class="genre-chip">'+GOSSIP_GENRE_LABEL[state.lang][gg]+'</span>':'',
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
+    videoId:(n&&n.videoId)?n.videoId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 function feedBubbleHTML(n){
@@ -4452,6 +4459,7 @@ function featureSheetItemFor(n){
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
     note:String(n.note||""),
+    videoId:(n&&n.videoId)?n.videoId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 /* 特集のカード（雑誌風）：メタ行（出典名＋日付。当日記事は NEW）、見出し、
@@ -5252,6 +5260,7 @@ function roomFlowItems(abbr){
          出典名は media（sourceName）を優先。関連リンクは生データを渡し、
          シート側で有効なものだけ一覧化する */
       detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
+      videoId:(n&&n.videoId)?n.videoId:"",
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
   /* 特集の部屋配信（2026-12-01 TK指示）：該当チームの特集記事も吹き出しに
@@ -5269,6 +5278,7 @@ function roomFlowItems(abbr){
       sender:String(n.src||n.media||""),
       detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
       note:String(n.note||""),
+      videoId:(n&&n.videoId)?n.videoId:"",
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
   rssItemsForTeam(abbr).forEach(function(it){
@@ -5722,6 +5732,15 @@ function fillSheet(it){
     if(it.note){noteEl.innerHTML=noteBylineHTML()+escapeHtml(it.note);noteEl.hidden=false;}
     else{noteEl.innerHTML="";noteEl.hidden=true;}
   }
+  /* YouTube埋め込み（v67）：videoId を持つ記事だけ、要約・感想の下に
+     公式プレーヤーを出す。fillSheet は開く時と前後ナビのたびに呼ばれる
+     ため、ここで毎回中身を作り直すことで、動画の無い記事への移動時に
+     再生が残らない。videoId は取り込み時に形式検証済みの値だけが来る */
+  var vidEl=document.getElementById("sheetVideo");
+  if(vidEl){
+    if(it.videoId){vidEl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+it.videoId+'" title="YouTube video player" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';vidEl.hidden=false;}
+    else{vidEl.innerHTML="";vidEl.hidden=true;}
+  }
   /* 関連リンクも有効なものが1件以上ある時だけ一覧で出す。
      表示ラベルが同じリンクは最初の1件だけ出す（例：Bluesky のポストが
      2件あると「Bluesky」が2行並んで重複に見えるため）。URL が完全一致
@@ -5806,6 +5825,9 @@ function closeArticleSheet(){
   if(sheet&&sheet.style.transform){sheet.style.transform="";void sheet.offsetWidth;}
   root.classList.remove("dragging");
   root.classList.remove("open");
+  /* 閉じる時は埋め込み動画を止める（iframe を外す。v67） */
+  var sv=document.getElementById("sheetVideo");
+  if(sv){sv.innerHTML="";sv.hidden=true;}
   document.body.style.overflow=sheetPrevOverflow;
   if(sheetHideTimer)clearTimeout(sheetHideTimer);
   sheetHideTimer=setTimeout(function(){root.hidden=true;sheetHideTimer=null;},240);
@@ -8160,6 +8182,15 @@ function ghRoomHeadsMap(m,teams){
   });
   return out;
 }
+/* YouTube動画IDの抽出（2026-12-01 v67）：feed.json の任意フィールド video
+   （YouTubeのURL）から動画IDだけを取り出す。watch／youtu.be／embed／
+   shorts／live の各形式に対応し、ID形式（11文字）が合わない値は捨てる
+   （推測で埋め込みを作らないための入口検証） */
+function ghYouTubeId(u){
+  if(typeof u!=="string")return "";
+  var m=u.match(/(?:youtube\.com\/(?:watch\?[^#]*v=|embed\/|shorts\/|live\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+  return m?m[1]:"";
+}
 function ghConvertArticle(a,idx){
   if(!a||typeof a!=="object")return null;
   var lv=GH_LEVELS[a.level]; if(!lv)return null;
@@ -8248,6 +8279,9 @@ function ghConvertArticle(a,idx){
        など）に付く印。内蔵記事は持たない（＝主要扱い）。表示はトーク
        ルーム側でお気に入り連動に使う（v46） */
     minor:a.minor===true,
+    /* YouTube動画（任意フィールド video）：IDだけを保持し、詳細シートで
+       公式埋め込みプレーヤーを出す。video が無い記事は "" で従来どおり */
+    videoId:ghYouTubeId(a.video),
     ghFeed:true,
     ghGossip:a.level==="gossip",
     ghFeature:a.level==="feature"
