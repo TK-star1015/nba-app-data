@@ -1,6 +1,105 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261202-castle-out-raptors",
+   "level": "reported",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ステフォン・キャッスル、股関節の負傷で木曜ラプターズ戦を欠場",
+   "headlineEn": "Stephon Castle out Wednesday vs. Raptors with hip injury",
+   "date": "2026-12-02",
+   "time": "08:05",
+   "ts": "2026-12-02T08:05:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "スパーズのステフォン・キャッスルが、股関節の負傷のため木曜（日本時間）のラプターズ戦を欠場する。NBCスポーツが報じた。キャッスルは左股関節屈筋の肉離れで離脱が続いている。",
+   "summaryEn": "Spurs guard Stephon Castle has been ruled out for Wednesday's game against the Raptors with a hip injury, NBC Sports reports. Castle has been sidelined with a left hip flexor strain."
+  },
+  {
+   "id": "gh-20261202-thybulle-questionable-pelicans",
+   "level": "reported",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "マティス・サイブル、背中のけいれんで木曜ペリカンズ戦は出場微妙へ",
+   "headlineEn": "Matisse Thybulle questionable for Wednesday at Pelicans with back spasms",
+   "date": "2026-12-02",
+   "time": "08:02",
+   "ts": "2026-12-02T08:02:48+09:00",
+   "sourceName": "Bluesky",
+   "reporter": "Law Murray",
+   "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n3ne5avax224",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "レイカーズのマティス・サイブルが、背中のけいれんのため木曜（日本時間）のペリカンズ戦は出場微妙（クエスチョナブル）とされた。地元記者のロー・マリーが報じた。サイブルは今季ここまで21試合すべてに先発出場している唯一のレイカーズ選手。NBA公式インジャリーレポート（米東部12月1日午後6時版）にも新たに掲載された。",
+   "summaryEn": "Lakers wing Matisse Thybulle is questionable for Wednesday's game at New Orleans with back spasms, beat writer Law Murray reports. Thybulle is the only Laker to start all 21 games this season. He is also a new addition to the NBA's official injury report (6:00 p.m. ET, Dec. 1)."
+  },
+  {
+   "id": "gh-20261202-isaac-return-outlook",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ジョナサン・アイザック、今季中の出場を見込む　復帰時期は未定",
+   "headlineEn": "Jonathan Isaac expected to play at some point this season, return timing unclear",
+   "date": "2026-12-02",
+   "time": "07:40",
+   "ts": "2026-12-02T07:40:46+09:00",
+   "sourceName": "Bluesky",
+   "reporter": "Jason Beede",
+   "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3ncvtvttc24",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "マジックのジョナサン・アイザックについて、本人とジェフ・ウェルトマン球団社長が、今季中にプレーできる見込みだと語った。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。復帰の具体的な時期はまだ未定とされている。",
+   "summaryEn": "Magic forward Jonathan Isaac and Orlando president of basketball operations Jeff Weltman both expect Isaac to be able to play at some point this season, Orlando Sentinel beat writer Jason Beede reports. The timing of his return remains unclear."
+  },
+  {
+   "id": "gh-20261202-cunningham-questionable-grizzlies",
+   "level": "reported",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ケイド・カニングハム、木曜グリズリーズ戦は出場微妙へ　右膝腱炎で4試合欠場中",
+   "headlineEn": "Cade Cunningham questionable for Wednesday vs. Grizzlies with knee tendinopathy",
+   "date": "2026-12-02",
+   "time": "07:28",
+   "ts": "2026-12-02T07:28:03+09:00",
+   "sourceName": "Bluesky",
+   "reporter": "Omari Sankofa II",
+   "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n3nc74ixi22x",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ピストンズのケイド・カニングハムが、右膝の腱炎のため木曜（日本時間）のグリズリーズ戦は出場微妙（クエスチョナブル）とされた。地元記者のオマリ・サンカーファ2世が報じた。カニングハムはここまで4試合を欠場しており、出場微妙への格上げは復帰への前進となる。ジェイレン・デューレンは引き続き欠場し、ケビン・ヒュルターとポール・リードも出場微妙とされている。",
+   "summaryEn": "Pistons star Cade Cunningham has been upgraded to questionable for Wednesday's home game against the Grizzlies with right knee tendinopathy, Detroit beat writer Omari Sankofa II reports. Cunningham has missed the last four games, so the upgrade is a step toward his return. Jalen Duren remains out, while Kevin Huerter and Paul Reed are also questionable."
+  },
+  {
+   "id": "gh-20261202-kpj-available-debut-mavericks",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ケビン・ポーターJr.、木曜マーベリックス戦でマジックデビューへ　負傷者リスト外に",
+   "headlineEn": "Kevin Porter Jr. available to make Magic debut Wednesday at Dallas",
+   "date": "2026-12-02",
+   "time": "06:50",
+   "ts": "2026-12-02T06:50:13+09:00",
+   "sourceName": "Bluesky",
+   "reporter": "Jason Beede",
+   "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3na3hwsus2v",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "マジックの新加入ガード、ケビン・ポーターJr.が木曜（日本時間）のマーベリックス戦の負傷者リストに載っておらず、デビュー戦に出場可能となった。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。ポーターJr.はマジックと2年契約を結んだばかり。パオロ・バンケロ、ノア・ペンダ、ジョナサン・アイザックは引き続き欠場する。",
+   "summaryEn": "New Magic guard Kevin Porter Jr. is not on Orlando's injury report for Wednesday's game at Dallas and will be available to make his debut against the Mavericks, Orlando Sentinel beat writer Jason Beede reports. Porter Jr. just signed a two-year deal with the Magic. Paolo Banchero, Noah Penda and Jonathan Isaac remain out."
+  },
+  {
    "id": "gh-20261202-alexander-walker-available-heat",
    "level": "reported",
    "teams": [
@@ -70,26 +169,36 @@ window.NBA_FEED = {
     "CLE",
     "IND"
    ],
-   "headline": "ジェームズ・ハーデン、体調不良で水曜ペイサーズ戦はクエスチョナブル",
-   "headlineEn": "James Harden questionable for Tuesday vs. Pacers with illness",
+   "headline": "ジェームズ・ハーデン、体調不良で水曜ペイサーズ戦は欠場へ",
+   "headlineEn": "James Harden out Tuesday vs. Pacers with illness",
    "date": "2026-12-02",
    "time": "07:07",
    "ts": "2026-12-02T07:07:57+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "キャバリアーズのジェームズ・ハーデンが体調不良のため、水曜（日本時間）のペイサーズ戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後5時版）で新たに掲載された。　試合は日本時間12月2日（水）午前9時開始。同じレポートではエバン・モーブリーが左足親指の捻挫で欠場、ペイサーズのタイリース・ハリバートンは左ハムストリングの肉離れから出場見込み（プロバブル）とされている。",
-   "summaryEn": "Cavaliers guard James Harden is listed as questionable for Tuesday's game against the Pacers (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (5:00 p.m. ET, Dec. 1). He is a new addition to the report.　The game tips off at 9:00 AM JST on Wednesday, Dec. 2. The same report lists Evan Mobley as out with a left great toe sprain, while the Pacers' Tyrese Haliburton is probable as he returns from a left hamstring strain.",
+   "summary": "キャバリアーズのジェームズ・ハーデンが体調不良のため、水曜（日本時間）のペイサーズ戦を欠場することになった。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後6時版）で出場微妙（クエスチョナブル）から欠場へ格下げされた。試合は日本時間12月2日（水）午前9時開始。同じレポートではエバン・モーブリーが左足親指の捻挫で欠場、ペイサーズのタイリース・ハリバートンは左ハムストリングの肉離れから出場可能へ格上げされている。",
+   "summaryEn": "Cavaliers guard James Harden has been ruled out for Tuesday's game against the Pacers (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (6:00 p.m. ET, Dec. 1), which downgraded him from questionable to out. The game tips off at 9:00 AM JST on Wednesday, Dec. 2. The same report lists Evan Mobley as out with a left great toe sprain, while the Pacers' Tyrese Haliburton has been upgraded to available as he returns from a left hamstring strain.",
    "roomHeads": {
-    "CLE": "ハーデン、体調不良で水曜ペイサーズ戦はクエスチョナブル　モーブリーは欠場",
-    "IND": "ハリバートンは出場見込み　マコネルは出場微妙"
+    "CLE": "ハーデンは体調不良で欠場へ　モーブリーも欠場",
+    "IND": "ハリバートン、マコネルともに出場可能へ"
    },
    "roomHeadsEn": {
-    "CLE": "Harden questionable vs. Pacers with illness; Mobley out",
-    "IND": "Haliburton probable; McConnell questionable"
-   }
+    "CLE": "Harden out with illness; Mobley out",
+    "IND": "Haliburton, McConnell both available"
+   },
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+    }
+   ]
   },
   {
    "id": "gh-20261202-rookies-of-month",
@@ -595,7 +704,7 @@ window.NBA_FEED = {
    "id": "gh-20261201-jaquez-out-spurs",
    "level": "reported",
    "teams": [
-    "MIA"
+    "MIL"
    ],
    "headline": "ハイメ・ハケスJr.、右足首の不調で火曜スパーズ戦を欠場",
    "headlineEn": "Jaime Jaquez Jr. out Monday vs. Spurs with ankle issue",
@@ -1212,8 +1321,8 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": true,
-   "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、水曜日のキャバリアーズ戦で復帰する見通しだとシャムズ・シャラニア記者が報じた。ペイサーズのリック・カーライルHCも水曜のクリーブランド戦に出場すると認めており、復帰は確実な情勢だ。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
-   "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. Pacers head coach Rick Carlisle also confirmed Haliburton will play in Cleveland, making the return all but certain. Haliburton is averaging 21.8 points and 9.5 assists through four games this season.",
+   "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、水曜日のキャバリアーズ戦で復帰する。シャムズ・シャラニア記者の報道に加え、NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）でも出場見込み（プロバブル）から出場可能へ格上げされた。ペイサーズのリック・カーライルHCも出場を認めている。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
+   "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. The NBA's official injury report (6:00 p.m. ET, Dec. 1) has also upgraded him from probable to available, and Pacers head coach Rick Carlisle has confirmed he will play. Haliburton is averaging 21.8 points and 9.5 assists through four games this season.",
    "related": [
     {
      "label": "Hoops Rumors",
@@ -1226,6 +1335,10 @@ window.NBA_FEED = {
     {
      "label": "NBA公式レポート",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_00PM.pdf"
+    },
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf"
     }
    ]
   },
@@ -2767,7 +2880,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T07:59:30+09:00",
+ "updatedAt": "2026-12-02T08:10:17+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2809,4 +2922,5 @@ window.NBA_FEED = {
   "gh-20261201-giddey-practices-monday",
   "gh-20261202-antetokounmpo-probable-hawks"
  ]
-};
+}
+;
