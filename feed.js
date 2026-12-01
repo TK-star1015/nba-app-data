@@ -2524,9 +2524,24 @@ window.NBA_FEED = {
     }
    ],
    "pin": true
+  },
+  {
+   "id": "gh-20261123-feature-lamelo-hello",
+   "level": "feature",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ラメロ・ボール、全員の名前で挨拶する男　ミネソタのスタッフが語る「見てもらえた」感覚",
+   "headlineEn": "LaMelo Ball says hello: remembering every staffer's name in Minnesota",
+   "summary": "ミネソタに移籍したラメロ・ボールが、施設内のスタッフ全員の名前を覚え、名前で挨拶して回る姿が話題になっている。チームシェフのマギー・ヴォジェは「見てもらえた、認めてもらえた気がする」と語る。本人は「学生時代から誰にでも話しかける性分」と意に介していない。",
+   "summaryEn": "After his move to Minnesota, LaMelo Ball has endeared himself by learning the names of everyone in the building and greeting them by name. Team chef Maggie Voje says it makes you feel seen and appreciated. Ball shrugs it off: he has always talked to everybody, since his school days.",
+   "date": "2026-11-23",
+   "sourceName": "The Athletic",
+   "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta",
+   "top": false
   }
  ],
- "updatedAt": "2026-12-01T17:57:01+09:00",
+ "updatedAt": "2026-12-01T18:10:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
