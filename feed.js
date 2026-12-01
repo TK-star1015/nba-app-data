@@ -2645,9 +2645,25 @@ window.NBA_FEED = {
    "url": "https://www.ntv.co.jp/going/articles/134hpbzlvjdpqt3ggy8.html",
    "genre": "キラキラ",
    "top": false
+  },
+  {
+   "id": "gh-20261201-rss-waiver-order-2026-27",
+   "level": "reported",
+   "teams": [],
+   "headline": "ウェイバー請求の優先順位、今季成績ベースに切り替わり　最下位キングスが最優先",
+   "headlineEn": "Waiver order now based on 2026/27 records; Kings hold top priority",
+   "date": "2026-12-01",
+   "time": "22:47",
+   "ts": "2026-12-01T22:47:37+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/nba-waiver-order-now-based-on-2026-27-records.html",
+   "category": "話題",
+   "top": false,
+   "summary": "12月1日から、NBAのウェイバー請求の優先順位は今季の成績で決まるようになった。これまでは昨季の成績が基準だった。最優先は2勝18敗のキングスで、バックス、ジャズ、クリッパーズ、ネッツが続く。同じ選手を複数チームが請求した場合、今季の順位が下のチームが獲得できる。",
+   "summaryEn": "As of December 1, the NBA's waiver priority order is now determined by teams' current-season records rather than last season's results. The 2-18 Kings hold the top priority, followed by the Bucks, Jazz, Clippers and Nets. If multiple teams claim the same player, the team lower in this season's standings gets him."
   }
  ],
- "updatedAt": "2026-12-01T21:47:00+09:00",
+ "updatedAt": "2026-12-01T23:07:23+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
