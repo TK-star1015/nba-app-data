@@ -3172,9 +3172,28 @@ window.NBA_FEED = {
      "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152"
     }
    ]
+  },
+  {
+   "id": "gh-20261201-clarkson-questionable-bulls",
+   "level": "official",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジョーダン・クラークソン、左足底筋膜炎で水曜ブルズ戦は出場微妙",
+   "headlineEn": "Jordan Clarkson questionable for Tuesday's game at Bulls with left plantar fasciitis",
+   "date": "2026-12-01",
+   "time": "10:30",
+   "ts": "2026-12-01T10:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_08_30PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "NBA公式インジャリーレポート（米東部11月30日午後8時30分版）で、ニックスのジョーダン・クラークソンが左足底筋膜炎のため、日本時間12月2日（水）のブルズ戦で出場微妙とされた。クラークソンは前日のホークス戦では出場可能とされていたが、ブルズ戦のレポートで新たに出場微妙として掲載された。",
+   "summaryEn": "The NBA's official injury report (8:30 p.m. ET, Nov. 30) lists Knicks guard Jordan Clarkson as questionable for Tuesday's game at Chicago with left plantar fasciitis, tipping off Wednesday, Dec. 2 in JST. Clarkson had been listed as available for Monday's game against the Hawks, but he appears as questionable in the report for the Bulls game."
   }
  ],
- "updatedAt": "2026-12-01T10:10:00+09:00",
+ "updatedAt": "2026-12-01T10:40:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
