@@ -1,6 +1,24 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261201-rss-silver-expansion-vegas-seattle",
+   "level": "rumor",
+   "teams": [],
+   "headline": "シルバー総裁、ラスベガスとシアトルへの拡張に注力　メキシコシティは5年以内はなし",
+   "headlineEn": "Silver: NBA 'very focused' on expansion to Las Vegas, Seattle",
+   "date": "2026-12-01",
+   "time": "10:36",
+   "ts": "2026-12-01T10:36:34+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/11/silver-nba-very-focused-on-expanding-to-vegas-seattle.html",
+   "reporter": "Rory Maher",
+   "category": "話題",
+   "top": false,
+   "provisional": true,
+   "summary": "マイアミでの2028年オールスター開催発表の会見後、シルバー総裁がESPNの取材に対し、リーグはラスベガスとシアトルへの拡張に「非常に注力している」と語った。メキシコシティについては「今後5年以内に実現する可能性は低い」とし、次の拡張フェーズの対象外との見方を示した。具体的な拡張時期は示されていない。",
+   "summaryEn": "After announcing Miami as host of the 2028 All-Star Weekend, commissioner Adam Silver told ESPN the league is 'very focused' on expanding to Las Vegas and Seattle. He added that Mexico City is unlikely to happen within the next five years and is not part of the next phase of expansion. No specific timeline for expansion was given."
+  },
+  {
    "id": "gh-20261201-clarkson-questionable-bulls",
    "level": "official",
    "teams": [
@@ -3199,7 +3217,7 @@ window.NBA_FEED = {
    ]
   }
  ],
- "updatedAt": "2026-12-01T10:40:18+09:00",
+ "updatedAt": "2026-12-01T10:47:53+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
