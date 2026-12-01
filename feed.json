@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-feature-curry-expanding-range",
+      "level": "feature",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "カリーが語る慈善活動と新たなビジネス展開",
+      "headlineEn": "Curry on charity work and his expanding business ventures",
+      "summary": "ステフィン・カリーがBoardroomのインタビューで、オークランドでの慈善活動とコート外のビジネス展開について語った。妻アイーシャとのEat. Learn. Play.財団は設立以来1億ドル以上を投じ、3500万食の食事を提供してきたという。ウォリアーズとの2年1億1600万ドルの延長契約や、リーニンとの10年4億ドルの新パートナーシップ、ゴルフでの取り組みにも触れている。",
+      "summaryEn": "Stephen Curry spoke to Boardroom about his charity work in Oakland and his business ventures beyond the court. His Eat. Learn. Play. Foundation with wife Ayesha has invested more than $100 million and provided 35 million meals since 2019. He also discussed his two-year, $116 million Warriors extension, a new 10-year, $400 million Li-Ning partnership, and his growing work in golf.",
+      "date": "2026-12-01",
+      "time": "23:18",
+      "ts": "2026-12-01T23:18:47+09:00",
+      "sourceName": "Boardroom",
+      "url": "https://boardroom.tv/stephen-curry-2026-influence-list-magazine/",
+      "top": false
+    },
+    {
       "id": "gh-20261201-feature-harris-blitzer-long-game",
       "level": "feature",
       "teams": [
@@ -2680,7 +2697,7 @@
       "summaryEn": "As of December 1, the NBA's waiver priority order is now determined by teams' current-season records rather than last season's results. The 2-18 Kings hold the top priority, followed by the Bucks, Jazz, Clippers and Nets. If multiple teams claim the same player, the team lower in this season's standings gets him."
     }
   ],
-  "updatedAt": "2026-12-01T23:19:51+09:00",
+  "updatedAt": "2026-12-01T23:25:51+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
