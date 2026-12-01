@@ -455,15 +455,15 @@ window.NBA_FEED = {
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "NBA公式インジャリーレポート（米東部11月30日午後7時15分版）で、日本時間12月2日（水）のティンバーウルブズ対ブレイザーズ戦の出場状況が更新された。ブレイザーズはデイミアン・リラード（右ふくらはぎの痛み）とヤン・ハンセン（左足首の捻挫）が欠場し、デニ・アブディヤ（右太ももの打撲）は出場微妙。シャープ（8月の右膝半月板手術）とクレチ（11月4日の左足首骨折）は長期離脱が続いている。ウルブズはアンソニー・エドワーズ（10月の右膝関節鏡手術）、ドンテ・ディビンチェンゾ（右アキレス腱手術）、ラメロ・ボール（左足首の捻挫）が欠場する。",
-   "summaryEn": "The NBA's official injury report (7:15 p.m. ET, Nov. 30) updated the status for Tuesday's Timberwolves-Blazers game. For Portland, Damian Lillard (right calf soreness) and Yang Hansen (left ankle sprain) are out, and Deni Avdija (right quadriceps contusion) is questionable. Shaedon Sharpe (right meniscus surgery in August) and Vit Krejci (left ankle fracture on Nov. 4) remain out long-term. For Minnesota, Anthony Edwards (right knee arthroscopy in October), Donte DiVincenzo (right Achilles surgery) and LaMelo Ball (left ankle sprain) are out.",
+   "summary": "NBA公式インジャリーレポート（米東部11月30日午後7時15分版）で、日本時間12月2日（水）のティンバーウルブズ対ブレイザーズ戦の出場状況が更新された。ブレイザーズはデイミアン・リラード（右ふくらはぎの痛み）とヤン・ハンセン（左足首の捻挫）が欠場し、デニ・アブディヤ（右太ももの打撲）は出場微妙。シャープ（8月の右膝半月板手術）とクレチ（11月4日の左足首骨折）は長期離脱が続いている。ウルブズはアンソニー・エドワーズ（10月の右膝関節鏡手術）、ドンテ・ディビンチェンゾ（右アキレス腱手術）、ラメロ・ボール（左足首の捻挫）が欠場する。　その後の公式レポート（米東部12月1日午後4時版）で、ロバート・ウィリアムズ3世が胃腸の不調のため出場微妙から欠場へ格下げされた。アブディヤは引き続き出場微妙となっている。",
+   "summaryEn": "The NBA's official injury report (7:15 p.m. ET, Nov. 30) updated the status for Tuesday's Timberwolves-Blazers game. For Portland, Damian Lillard (right calf soreness) and Yang Hansen (left ankle sprain) are out, and Deni Avdija (right quadriceps contusion) is questionable. Shaedon Sharpe (right meniscus surgery in August) and Vit Krejci (left ankle fracture on Nov. 4) remain out long-term. For Minnesota, Anthony Edwards (right knee arthroscopy in October), Donte DiVincenzo (right Achilles surgery) and LaMelo Ball (left ankle sprain) are out. In a later edition of the official report (4:00 p.m. ET, Dec. 1), Portland downgraded Robert Williams III from questionable to out with a gastrointestinal illness. Deni Avdija remains questionable.",
    "roomHeads": {
     "MIN": "エドワーズ、ボール、ディビンチェンゾ、クラークは欠場",
-    "POR": "リラード、シャープ、クレチ、ヤンは欠場　アブディヤら3人は出場微妙"
+    "POR": "リラード、シャープ、クレチ、ヤン、ウィリアムズが欠場　アブディヤら2人は出場微妙"
    },
    "roomHeadsEn": {
     "MIN": "Edwards, Ball, DiVincenzo, Clark out",
-    "POR": "Lillard, Sharpe, Krejci, Yang out; Avdija, Williams, Youngblood questionable"
+    "POR": "Lillard, Sharpe, Krejci, Yang, Williams out; Avdija, Youngblood questionable"
    },
    "related": [
     {
@@ -473,6 +473,10 @@ window.NBA_FEED = {
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/player/deni-avdija-5152"
+    },
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_04_00PM.pdf"
     }
    ]
   },
@@ -2648,7 +2652,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T05:59:54+09:00",
+ "updatedAt": "2026-12-02T06:07:11+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2690,4 +2694,5 @@ window.NBA_FEED = {
   "gh-20261201-giddey-practices-monday",
   "gh-20261202-antetokounmpo-probable-hawks"
  ]
-};
+}
+;
