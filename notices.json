@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-11-30T10:20:12+09:00",
+ "updatedAt": "2026-12-01T21:00:00+09:00",
  "notices": [
+  {
+   "id": "n20261201-features-rooms",
+   "date": "2026-12-01",
+   "title": "特集コーナーが始まりました",
+   "titleEn": "The FEATURES corner is live",
+   "body": "読み物記事を集めた「特集」コーナーを追加しました。選手のロングインタビューや舞台裏の特集を、管理人の一言つきで載せていきます。特集記事は、該当するチームのトークルームにも配信されます。あわせて、好きな選手ごとのルームを作れる機能と、文字サイズの切り替えも追加しました。",
+   "bodyEn": "We've added FEATURES, a corner for long-form stories — player interviews and behind-the-scenes features, each with a short note from the editor. Feature stories are also delivered to the talk room of the team they cover. You can now also create a room for each of your favorite players, and switch the text size in settings."
+  },
   {
    "id": "n20261130-favorites",
    "date": "2026-11-30",
