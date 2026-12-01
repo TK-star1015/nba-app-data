@@ -3257,7 +3257,7 @@ function computeReadMark(abbr){
   var d=0,ids=[];
   /* 印の計算対象はそのチームの全記事（細かい動き＝minor も含む。v50：
      バッジが minor も数えるようになったため、印にも含めて入室で消えるようにする） */
-  var list=teamArticles(abbr);
+  var list=teamArticles(abbr).concat(roomFeatureArticles(abbr));
   list.forEach(function(n){var k=artDayKey(n); if(k>d)d=k;});
   if(d>0)list.forEach(function(n){if(artDayKey(n)===d)ids.push(String(n.id));});
   return {d:d,ids:ids};
@@ -3278,12 +3278,16 @@ function teamUnreadCount(t){
   var fav=!!favorites[abbr];
   if(!readMark[abbr]){
     /* 印が無いチームは従来どおり t[6] を出す（t[6] は取り込み時に全記事で
-       加算される。細かい動き＝minor も含めて数える。v50） */
-    return t[6]||0;
+       加算される。細かい動き＝minor も含めて数える。v50）。
+       特集の部屋配信分は t[6] に含まれないため別に加える */
+    return (t[6]||0)+roomFeatureArticles(abbr).length;
   }
   var c=0;
   teamArticles(abbr).forEach(function(n){
     /* 全記事を数える（細かい動き＝minor も含む。v50） */
+    if(!articleSeenByTeam(n,abbr))c++;
+  });
+  roomFeatureArticles(abbr).forEach(function(n){
     if(!articleSeenByTeam(n,abbr))c++;
   });
   return c;
@@ -3299,11 +3303,14 @@ function teamRoomNewCount(t){
   if(!readMark[abbr]){
     var mc=0;
     teamArticles(abbr).forEach(function(n){if(n.minor)mc++;});
-    return Math.max(0,(t[6]||0)-mc);
+    return Math.max(0,(t[6]||0)+roomFeatureArticles(abbr).length-mc);
   }
   var c=0;
   teamArticles(abbr).forEach(function(n){
     if(n.minor)return;
+    if(!articleSeenByTeam(n,abbr))c++;
+  });
+  roomFeatureArticles(abbr).forEach(function(n){
     if(!articleSeenByTeam(n,abbr))c++;
   });
   return c;
@@ -3462,6 +3469,25 @@ function teamArticles(abbr){
      ここで分岐させることでチーム側の仕組みをそのまま流用できる */
   if(isPlayerRoomKey(abbr))return playerArticles(playerByKey(abbr));
   return activeArticles().filter(function(n){return n.cat!=="gossip"&&n.cat!=="feature"&&n.teams.indexOf(abbr)>=0;});
+}
+/* 特集記事のうち、そのチームのトークルームへ配信する分（2026-12-01 TK指示）。
+   特集は通常記事の流れには混ぜないが、該当チームの部屋には吹き出しを出す。
+   母集団は特集ゾーンと同じ（組み込み特集＋GH特集のマージ、重複除き）。
+   種類フィルター（state.type）は部屋には効かせないため、mergedFeatureArticles
+   の GH 側フィルタを通さずに同じ重複除きをここで行う。
+   選手ルームには配信しない（特集は選手ルームの対象外） */
+function roomFeatureArticles(abbr){
+  if(isPlayerRoomKey(abbr))return [];
+  var seenId={},seenUrl={},seenTitle={},out=[];
+  function push(n){
+    if(!n)return;
+    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
+    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    out.push(n);
+  }
+  activeArticles().filter(function(n){return n.cat==="feature";}).forEach(push);
+  ghFeatureArticles().forEach(push);
+  return out.filter(function(n){return (n.teams||[]).indexOf(abbr)>=0;});
 }
 /* ===== 選手専用トークルーム（2026-11-30 TK承認）=====
    選手の識別は表記表の辞書（PLAYER_NAME_DICT）のペアを正とし、id は
@@ -5222,6 +5248,23 @@ function roomFlowItems(abbr){
       detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
+  /* 特集の部屋配信（2026-12-01 TK指示）：該当チームの特集記事も吹き出しに
+     する。チップは「特集」、シートには要約と管理人の一言感想（note）を載せ、
+     特集ゾーンのシートと同じ中身にする。噂様式（右寄せ）にはしない */
+  roomFeatureArticles(abbr).forEach(function(n){
+    var p=articleDispParts(n);
+    var mins=p.hasTime?(p.hh*60+p.mm):-1;
+    var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+    items.push({id:String(n.id||""),day:p.y*10000+p.mo*100+p.d,y:p.y,mo:p.mo,d:p.d,mins:mins,ord:n.ord,
+      chip:'<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>',
+      title:phraseHTML(n.title),roomTitle:null,
+      url:articlePrimaryUrl(n),time:timeStr,
+      summary:roomSummary(n.body,n.title),official:false,rumor:false,minor:false,
+      sender:String(n.src||n.media||""),
+      detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
+      note:String(n.note||""),
+      related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
+  });
   rssItemsForTeam(abbr).forEach(function(it){
     var dt=(it.pubDate&&!isNaN(it.pubDate.getTime()))?it.pubDate:null;
     /* RSS新着も ts 相当：pubDate を表示タイムゾーンへ変換して日付・時刻を作る */
@@ -6625,7 +6668,8 @@ function renderFeed(){
     }
   }
   /* 特集も通常フィードから分離し、専用ゾーン（#featureZone：オフコートの
-     直下）にだけ描く（TOP NEWS・通常一覧・トークルームには混ぜない）。
+     直下）に描く（TOP NEWS・通常一覧には混ぜない）。トークルームへは
+     該当チームの部屋にだけ配信する（roomFeatureArticles、2026-12-01 TK指示）。
      独立フロー：組み込み特集＋ feed.json 由来の GH 特集（通常記事には
      入っていない専用保持先）をマージし、重複を除いて新しい順に並べる。
      feature 記事が0件の時はセクション自体を出さない */
