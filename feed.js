@@ -2680,9 +2680,34 @@ window.NBA_FEED = {
    "top": false,
    "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
+  },
+  {
+   "id": "gh-20261202-antetokounmpo-probable-hawks",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ヤニス・アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り",
+   "headlineEn": "Giannis Antetokounmpo upgraded to probable for Tuesday vs. Hawks with left posterior tibialis tightness",
+   "date": "2026-12-02",
+   "time": "03:00",
+   "ts": "2026-12-02T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため出場微妙とされていた水曜（日本時間）のホークス戦で、出場可能見込み（プロバブル）へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後1時版）によるもので、前版では出場微妙とされていた。",
+   "summaryEn": "Heat star Giannis Antetokounmpo has been upgraded to probable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (1:00 p.m. ET, Dec. 1). He had previously been listed as questionable.",
+   "roomHeads": {
+    "MIA": "アデトクンボ、水曜ホークス戦は出場可能見込みへ格上げ　左後脛骨筋の張り"
+   },
+   "roomHeadsEn": {
+    "MIA": "Antetokounmpo upgraded to probable vs. Hawks with left posterior tibialis tightness"
+   }
   }
  ],
- "updatedAt": "2026-12-02T03:09:02+09:00",
+ "updatedAt": "2026-12-02T03:13:13+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2723,5 +2748,4 @@ window.NBA_FEED = {
   "gh-20261201-pelicans-kings-injury-report",
   "gh-20261201-giddey-practices-monday"
  ]
-}
-;
+};
