@@ -2538,10 +2538,12 @@ window.NBA_FEED = {
    "date": "2026-11-23",
    "sourceName": "The Athletic",
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta",
-   "top": false
+   "top": false,
+   "note": "建物の中の全員の名前を覚えている。用務員から編成本部長まで。本人は「昔から無意識にやってる」そうで、ずるい才能である。\n\nシェフの「見てもらえた気がする」が、この話の全部だと思う。スターに名前で呼ばれたら、そりゃ仕事に身が入る。ミネソタは試合に勝つ前に、建物ごとラメロの味方を手に入れた。",
+   "noteEn": "He knows the name of everyone in the building, from the janitors to the head of basketball operations — and he says he's always done it without even thinking. An unfair talent.\n\nThe chef's line says it all: it makes you feel seen. When a star calls you by your name, you work harder. Minnesota got the whole building on LaMelo's side before he even won them a game."
   }
  ],
- "updatedAt": "2026-12-01T18:10:00+09:00",
+ "updatedAt": "2026-12-01T18:20:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
