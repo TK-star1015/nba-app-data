@@ -2523,9 +2523,27 @@ window.NBA_FEED = {
       "note": "建物の中の全員の名前を覚えている。用務員から編成本部長まで。本人は「昔から無意識にやってる」そうで、ずるい才能である。\n\nシェフの「見てもらえた気がする」が、この話の全部だと思う。スターに名前で呼ばれたら、そりゃ仕事に身が入る。ミネソタは試合に勝つ前に、建物ごとラメロの味方を手に入れた。",
       "noteEn": "He knows the name of everyone in the building, from the janitors to the head of basketball operations — and he says he's always done it without even thinking. An unfair talent.\n\nThe chef's line says it all: it makes you feel seen. When a star calls you by your name, you work harder. Minnesota got the whole building on LaMelo's side before he even won them a game.",
       "pin": true
+    },
+    {
+      "id": "gh-20261117-feature-tatum-cover",
+      "level": "feature",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+      "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+      "date": "2026-11-17",
+      "time": "01:02",
+      "ts": "2026-11-17T01:02:14+09:00",
+      "sourceName": "Boardroom",
+      "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+      "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ",
+      "top": false,
+      "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+      "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-01T23:44:08+09:00",
+  "updatedAt": "2026-12-01T23:49:27+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
