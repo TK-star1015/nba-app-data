@@ -5473,10 +5473,10 @@ function selectTeam(abbr,open,markRead){
     /* 区切り位置は「前回読んだ後に届いた件数」で決める（2回目以降の
        入室でも新しい記事の直前に区切りが出る）。既読化は、現時点までの
        記事を読んだものとして印（readMark）を進める */
-    roomNewCount=(markRead&&(pl||t[5]!=="none"))?(pl?playerUnreadCount(pl):teamRoomNewCount(t)):0;
+    roomNewCount=markRead?(pl?playerUnreadCount(pl):teamRoomNewCount(t)):0;
     if(markRead){
       if(t)t[6]=0;
-      if(pl||t[5]!=="none"){markTeamRead(abbr);savePrefs();}
+      markTeamRead(abbr);savePrefs();
     }
     roomAnimate=true;
     renderRoom();
@@ -7298,7 +7298,7 @@ document.getElementById("insiderPickerList").addEventListener("click",function(e
   pickReporter(b.getAttribute("data-handle"));
 });
 document.getElementById("markAllRead").addEventListener("click",function(){
-  TEAMS.forEach(function(t){if(t[5]!=="none"){markTeamRead(t[0]);t[6]=0;}});
+  TEAMS.forEach(function(t){markTeamRead(t[0]);t[6]=0;});
   savePrefs();renderGrid();
   /* 「すべて既読」も同じ弱め方を全セクションへ伝播させる */
   try{renderFeed();}catch(e){}
