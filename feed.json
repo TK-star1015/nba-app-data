@@ -1211,7 +1211,7 @@
   },
   {
    "id": "gh-20261201-stewart-questionable-76ers",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "MEM"
    ],
@@ -1220,17 +1220,21 @@
    "date": "2026-12-01",
    "time": "07:10",
    "ts": "2026-12-01T07:10:52+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_30PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "右股関節の違和感で出場微妙とされていたアイザイア・スチュワートが、日本時間12月2日（水）の76ers戦に出場可能となった。日曜のレイカーズ戦ではベンチから19分出場し14得点・7リバウンドを記録した。ザック・イーディーは左足首の痛みで同戦を欠場し、2試合連続の欠場となるため、同様の起用が見込まれる。",
-   "summaryEn": "Isaiah Stewart is available for Tuesday's game against the 76ers (Wednesday JST) after being listed as questionable with a right hip impingement. He played 19 minutes off the bench in Sunday's loss to the Lakers, scoring 14 points with seven rebounds. With Zach Edey also out for a second straight game with soreness in his surgically repaired left ankle, Stewart is in line for a similar workload.",
+   "summary": "右股関節の違和感で出場微妙とされていたアイザイア・スチュワートが、日本時間12月2日（水）の76ers戦に出場可能となった。NBA公式インジャリーレポートの最新版（米東部12月1日午後6時30分版）でも出場可能と記載された。日曜のレイカーズ戦ではベンチから19分出場し14得点・7リバウンドを記録した。ザック・イーディーは左足首の痛みで同戦を欠場し、2試合連続の欠場となるため、同様の起用が見込まれる。",
+   "summaryEn": "Isaiah Stewart is available for Tuesday's game against the 76ers (Wednesday JST) after being listed as questionable with a right hip impingement. The NBA's official injury report (6:30 p.m. ET, Dec. 1) also lists him as available. He played 19 minutes off the bench in Sunday's loss to the Lakers, scoring 14 points with seven rebounds. With Zach Edey also out for a second straight game with soreness in his surgically repaired left ankle, Stewart is in line for a similar workload.",
    "related": [
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/11/injury-notes-pistons-nuggets-avdija-ball-curry-more.html"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
     }
    ]
   },
@@ -1486,8 +1490,8 @@
    "teams": [
     "IND"
    ],
-   "headline": "タイリース・ハリバートン、水曜キャバリアーズ戦で復帰へ",
-   "headlineEn": "Tyrese Haliburton to return Tuesday vs. Cavaliers",
+   "headline": "タイリース・ハリバートン、水曜キャバリアーズ戦に先発で復帰へ",
+   "headlineEn": "Tyrese Haliburton to start in return Tuesday vs. Cavaliers",
    "date": "2026-12-01",
    "time": "04:06",
    "ts": "2026-12-01T04:06:53+09:00",
@@ -1496,8 +1500,8 @@
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": true,
-   "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、水曜日のキャバリアーズ戦で復帰する。シャムズ・シャラニア記者の報道に加え、NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）でも出場見込み（プロバブル）から出場可能へ格上げされた。ペイサーズのリック・カーライルHCも出場を認めている。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
-   "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. The NBA's official injury report (6:00 p.m. ET, Dec. 1) has also upgraded him from probable to available, and Pacers head coach Rick Carlisle has confirmed he will play. Haliburton is averaging 21.8 points and 9.5 assists through four games this season.",
+   "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、水曜日のキャバリアーズ戦で先発として復帰する。シャムズ・シャラニア記者の報道に加え、NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）でも出場見込み（プロバブル）から出場可能へ格上げされた。ペイサーズのリック・カーライルHCも出場を認めている。先発はハリバートン、ネムハード、ネスミス、シアカム、ズバッツの5人で、ケリー・ウーブレイJr.はベンチに回る。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
+   "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return as a starter in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. The NBA's official injury report (6:00 p.m. ET, Dec. 1) has also upgraded him from probable to available, and Pacers head coach Rick Carlisle has confirmed he will play. The starters will be Haliburton, Andrew Nembhard, Aaron Nesmith, Pascal Siakam and Ivica Zubac, with Kelly Oubre Jr. moving to the bench. Haliburton is averaging 21.8 points and 9.5 assists through four games this season.",
    "related": [
     {
      "label": "Hoops Rumors",
@@ -1514,6 +1518,10 @@
     {
      "label": "NBA公式レポート",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
     }
    ]
   },
@@ -3061,7 +3069,7 @@
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T08:36:44+09:00",
+ "updatedAt": "2026-12-02T08:44:52+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
