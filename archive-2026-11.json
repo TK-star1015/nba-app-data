@@ -2,6 +2,56 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261130-wizards-thibodeau-no-pursuit",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、今季のティボドー招聘は見込みなし",
+      "headlineEn": "Wizards not expected to pursue Tom Thibodeau this season",
+      "date": "2026-11-30",
+      "time": "00:34",
+      "ts": "2026-11-30T00:34:01+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/wizards-not-expected-to-pursue-tom-thibodeau-this-season.html",
+      "reporter": "Josh Robbins",
+      "category": "話題",
+      "top": false,
+      "summary": "キーフHCの解任を受け、ティボドー招聘の可能性が取り沙汰されたが、今季の招聘は見込みなしとジ・アスレチックのジョシュ・ロビンス記者が伝えた。ウィザーズは既にアダム・キャポーンを今季の暫定HCに指名している。ロビンス記者は来季の候補になる可能性についても、残り62試合が「悲惨」な結果にならない限り低いとの見方を示しているが、それは本人の見解であり報道ではないと明記している。",
+      "summaryEn": "The Wizards are not expected to pursue Tom Thibodeau this season, The Athletic's Josh Robbins reports, after Brian Keefe was fired on Saturday. Washington has already named Adam Caporn interim head coach for the rest of 2026/27. Robbins also doubts Thibodeau will emerge as a candidate next offseason unless the final 62 games go \"horrendously\" — a view he stresses is his own opinion, not reporting.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288276/Wizards-Unlikely-To-Pursue-Tom-Thibodeau-This-Season"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261130-duren-gleague-recall",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "デューレン、Gリーグで練習後にリコール　火曜ナゲッツ戦での復帰目指す",
+      "headlineEn": "Duren recalled after G League practice; Monday vs. Nuggets eyed for return",
+      "date": "2026-11-30",
+      "time": "00:33",
+      "ts": "2026-11-30T00:33:00+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/detroit-pistons/make-final-jalen-duren-call-magic-brief-roster-move/",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズは29日（日本時間）、10月23日に右ハムストリングを痛めて以来欠場中のジェイレン・デューレンをGリーグのモーターシティ・クルーズに派遣し、練習を終えた同日中にリコールした。デューレンは30日（日本時間）のマジック戦も欠場し、17試合連続の欠場となる。次の目標は12月1日（日本時間）のナゲッツ戦で、チームは同戦での復帰を視野に入れている。土曜の派遣にはダンカン・ロビンソンとトル・スミスも含まれていた。",
+      "summaryEn": "The Pistons assigned Jalen Duren, out since injuring his right hamstring on Oct. 23, to the G League's Motor City Cruise for a practice on Saturday and recalled him later the same day. Duren will still miss Sunday's game against the Magic, his 17th straight absence, with Monday's matchup against the Nuggets now the target for his return. Duncan Robinson and Tolu Smith were also part of Saturday's assignment.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/jalen-duren-5703"
+        }
+      ]
+    },
+    {
       "id": "gh-20261130-gossip-vanessa-bryant-lebron-memorial",
       "level": "gossip",
       "teams": [
@@ -189,6 +239,110 @@
       "ts": "2026-11-30T22:44:46+09:00",
       "sourceName": "EssentiallySports",
       "url": "https://www.essentiallysports.com/nba-active-basketball-news-lebron-james-and-lakers-teammates-react-to-luka-doncics-heart-aching-message-to-three-year-old-daughter-amid-custody-battle/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-mitchell-jacquemus-msg",
+      "level": "gossip",
+      "teams": [
+        "CLE",
+        "NYK"
+      ],
+      "headline": "ドノバン・ミッチェル、MSGでジャクムスの秋冬コーデを披露",
+      "headlineEn": "Donovan Mitchell wears Jacquemus fall/winter look at MSG",
+      "summary": "キャバリアーズのドノバン・ミッチェルが、ニックスとのNBAカップ戦でマディソン・スクエア・ガーデンに登場。フランスの高級ブランド、ジャクムスの2026年秋冬コレクションのジャケットとレザーパンツを合わせた装いで注目を集めた。",
+      "summaryEn": "Cavaliers guard Donovan Mitchell arrived at Madison Square Garden for the NBA Cup game against the Knicks wearing a Jacquemus Fall/Winter 2026 look, pairing the Havana jacket with matching leather pants.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T07:23:13+09:00",
+      "sourceName": "D.M. Fashion Book",
+      "url": "https://dmfashionbook.com/donovan-mitchell-steps-out-in-jacquemus-fw26-at-msg/page/2/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-luka-fan-leave-luka-alone",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "MEM"
+      ],
+      "headline": "“ルカにちょっかい出すな”　グリズリーズファンが野次を制止しSNSで話題",
+      "headlineEn": "Grizzlies fan shuts down heckler with 'Leave Luka alone'",
+      "summary": "レイカーズがグリズリーズに103-95で勝利した試合で、観客席のグリズリーズファンがルカ・ドンチッチを野次る別の客に「ルカにちょっかい出すな」と声をかけた映像が拡散した。ドンチッチは38得点で試合を締め、ファンからは「これが影響力」といった声が上がっている。",
+      "summaryEn": "During the Lakers' 103-95 win over the Grizzlies, a clip went viral of a Memphis fan telling another spectator to 'leave Luka alone' instead of heckling Luka Doncic. Doncic closed the game with 38 points, and fans online called the moment proof of his pull on opposing crowds.",
+      "date": "2026-11-30",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/grizzlies-fan-steps-luka-doncic/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-tatum-bryant-advice",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "SAS"
+      ],
+      "headline": "ジェイソン・テイタムの若手への助言にファン総ツッコミ　「まず自分が聞け」",
+      "headlineEn": "Fans roast Jayson Tatum for advising Carter Bryant amid Celtics' slide",
+      "summary": "スパーズに126-105で敗れ、直近7試合で1勝6敗となったセルティックス。試合後にジェイソン・テイタムがカーター・ブライアントに助言する姿が映ると、ファンから「まず自分がその助言を聞け」などとツッコミが相次いだ。",
+      "summaryEn": "After the Celtics' 126-105 loss to the Spurs — their sixth defeat in seven games — Jayson Tatum was seen offering postgame advice to Carter Bryant, and fans piled on with jokes like 'bro needs to take his own advice.'",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T18:01:41+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-bro-needs-to-take-his-own-advice-nba-fans-mock-jayson-tatum-for-giving-advice-carter-bryant-amid-celtics-1-6-run",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-wemby-teammate-free-throws",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "BOS"
+      ],
+      "headline": "ウェンバンヤマ、味方と衝突してフリースロー獲得　判定めぐりファン真っ二つ",
+      "headlineEn": "Wembanyama gets free throws after colliding with his own teammate as fans split",
+      "summary": "セルティックス戦でビクター・ウェンバンヤマが味方のカーター・ブライアントと空中で衝突しながらフリースローを獲得し、映像が拡散してファンが真っ二つに。スター待遇だと批判する声がある一方、ベイラー・シャイアマンがブライアントを押したと擁護する声もある。",
+      "summaryEn": "Victor Wembanyama drew two free throws after colliding mid-air with teammate Carter Bryant, and the clip split fans online. Critics cried superstar treatment, while others argued Baylor Scheierman pushed Bryant into him.",
+      "date": "2026-11-30",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/nba-fans-react-victor-wembanyama-free-throws-colliding-teammate/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-mccain-tate-mcrae",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジャレッド・マケイン、テイト・マクレーに「デートに行きたい」と公開アプローチ",
+      "headlineEn": "Jared McCain shoots his shot at Tate McRae: 'I'd love to take you on a date'",
+      "summary": "サンダーの人気ガード、ジャレッド・マケインが動画で歌手テイト・マクレーに「デートに行きたい」と公開でアプローチした。動画は11月29日にXで拡散し、テイト・マクレーからの返答はまだないという。",
+      "summaryEn": "Thunder guard Jared McCain publicly asked pop star Tate McRae out in a video shared on X on Nov. 29, saying he'd love to take her on a date. McRae has yet to respond.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T14:26:54+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jared-mccain-tate-mcrae-date/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-nori-morant-note",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "NOP"
+      ],
+      "headline": "「JA — 多すぎ！」　復帰戦で9ターンオーバーのモラントへ、ノリHCが笑顔のメモ",
+      "headlineEn": "\"JA — Too Many!\" Coach Nori leaves Morant a smiling note over his nine turnovers",
+      "summary": "約1か月ぶりに復帰し24得点10アシストを挙げたジャ・モラントだが、ターンオーバーは9回。試合後、マイカ・ノリHCがスタッツ表の「9」を丸で囲み「JA — 多すぎ！」と笑顔マーク付きのメモを残すと、モラントは爆笑し、ターンオーバーは受け入れられないと認めた。",
+      "summaryEn": "In his return, Ja Morant posted 24 points and 10 assists — but also nine turnovers. After the game, coach Micah Nori circled the \"9\" on the stat sheet and left a note reading \"JA — Too Many!\" with a smiley face; Morant burst out laughing and agreed the turnovers were unacceptable.",
+      "date": "2026-11-30",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/trailblazers/onsi/observations-from-the-blazers-win-against-the-pelicans",
       "genre": "ほのぼの",
       "top": false
     },
