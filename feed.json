@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "gh-20261201-jazz-warriors-injury-report",
+   "level": "official",
+   "teams": [
+    "UTA",
+    "GSW"
+   ],
+   "headline": "ジャズのジャクソンJr.とマルカネン、水曜ウォリアーズ戦を欠場　カリー、バトラーらも欠場へ",
+   "headlineEn": "Jackson Jr., Markkanen out for Jazz vs. Warriors on Tuesday; Curry, Butler also out",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "ts": "2026-12-01T10:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_08_00PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "NBA公式インジャリーレポート（米東部11月30日午後8時版）で、日本時間12月2日（水）正午開始のウォリアーズ対ジャズ戦の出場状況が更新された。ジャズはジャレン・ジャクソンJr.（右膝内側側副靱帯＝MCL断裂、10月26日の受傷から6〜8週間の離脱見込み）とラウリ・マルカネン（右手骨折、少なくとも1か月の離脱見込み）、スビ・ミハイリュク（左ふくらはぎの肉離れ）が欠場する。ウォリアーズはステフィン・カリー（右腹斜筋断裂）、ジミー・バトラー（右膝前十字靱帯の修復手術）、モーゼス・ムーディー（左膝蓋腱の修復手術）、クリスタプス・ポルジンギス（チーム離脱中）が欠場し、ブランディン・ポジェムスキー（左膝の打撲）、デアンソニー・メルトン（右足首の痛み）、ギー・サントス（左膝の痛み）は出場微妙とされた。",
+   "summaryEn": "The NBA's official injury report (8:00 p.m. ET, Nov. 30) updated the status for Tuesday's Warriors-Jazz game, tipping off at noon JST on Wednesday, Dec. 2. For Utah, Jaren Jackson Jr. (torn right MCL, expected out six to eight weeks after injuring his knee on Oct. 26), Lauri Markkanen (right hand fracture, out at least one month) and Svi Mykhailiuk (left calf strain) are out. Golden State will be without Stephen Curry (right oblique tear), Jimmy Butler (right ACL repair/surgery), Moses Moody (left patellar tendon repair/surgery) and Kristaps Porzingis (not with team), while Brandin Podziemski (left knee contusion), De'Anthony Melton (right ankle soreness) and Gui Santos (left knee soreness) are questionable.",
+   "roomHeads": {
+    "UTA": "ジャクソンJr.とマルカネン、ミハイリュクが欠場",
+    "GSW": "カリー、バトラー、ムーディー、ポルジンギスが欠場　ポジェムスキーら3人は出場微妙"
+   },
+   "roomHeadsEn": {
+    "UTA": "Jackson Jr., Markkanen, Mykhailiuk out",
+    "GSW": "Curry, Butler, Moody, Porzingis out; Podziemski, Melton, Santos questionable"
+   },
+   "related": [
+    {
+     "label": "Sports Illustrated",
+     "url": "https://www.si.com/nba/jazz/onsi/utah-jazz-add-1-new-absence-to-injury-report-vs-phoenix-suns"
+    }
+   ]
+  },
+  {
    "id": "gh-20261201-gossip-silver-fireworks-scare",
    "level": "gossip",
    "teams": [
@@ -3140,7 +3174,7 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T09:48:59+09:00",
+ "updatedAt": "2026-12-01T10:10:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
