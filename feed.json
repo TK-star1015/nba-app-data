@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261202-mcconnell-available-cavaliers",
+   "level": "reported",
+   "teams": [
+    "IND"
+   ],
+   "headline": "マコネル、水曜キャバリアーズ戦に出場可能　カーライルHCが明言",
+   "headlineEn": "McConnell available for Tuesday vs. Cavaliers, Carlisle confirms",
+   "date": "2026-12-02",
+   "time": "07:46",
+   "ts": "2026-12-02T07:46:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ペイサーズのT.J.マコネルが、水曜（日本時間）のキャバリアーズ戦に出場可能となった。カーライルHCが火曜（米国時間）に明言した。左ハムストリングの管理でNBA公式インジャリーレポートでは出場微妙（クエスチョナブル）とされていたが、試合当日の判断で出場へ格上げされた。タイリース・ハリバートンも同戦で復帰見込みとされている。",
+   "summaryEn": "Pacers guard T.J. McConnell is available for Tuesday's game against the Cavaliers (Wednesday JST), head coach Rick Carlisle confirmed Tuesday. McConnell had been listed as questionable on the NBA's official injury report with left hamstring injury management, but was upgraded to available on game day. Tyrese Haliburton is also probable to return in the same game."
+  },
+  {
    "id": "gh-20261202-kpj-contract-details",
    "level": "reported",
    "teams": [
@@ -2729,7 +2748,7 @@
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T07:50:53+09:00",
+ "updatedAt": "2026-12-02T07:52:28+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
