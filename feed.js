@@ -2541,9 +2541,28 @@ window.NBA_FEED = {
    "top": false,
    "note": "建物の中の全員の名前を覚えている。用務員から編成本部長まで。本人は「昔から無意識にやってる」そうで、ずるい才能である。\n\nシェフの「見てもらえた気がする」が、この話の全部だと思う。スターに名前で呼ばれたら、そりゃ仕事に身が入る。ミネソタは試合に勝つ前に、建物ごとラメロの味方を手に入れた。",
    "noteEn": "He knows the name of everyone in the building, from the janitors to the head of basketball operations — and he says he's always done it without even thinking. An unfair talent.\n\nThe chef's line says it all: it makes you feel seen. When a star calls you by your name, you work harder. Minnesota got the whole building on LaMelo's side before he even won them a game."
+  },
+  {
+   "id": "gh-20261201-kings-sabonis-monk-bench",
+   "level": "reported",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "キングス、サボニス7分半・モンク出場なし　クリスティーHCがベンチ起用を説明",
+   "headlineEn": "Kings bench Sabonis after 7:30, sit Monk in loss to Pelicans; Christie explains decision",
+   "date": "2026-12-01",
+   "time": "16:18",
+   "ts": "2026-12-01T16:18:17+09:00",
+   "sourceName": "NBC Sports Bay Area",
+   "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/doug-christie-domantas-sabonis-malik-monk/1984617/",
+   "category": "話題",
+   "minor": true,
+   "top": false,
+   "summary": "ペリカンズ戦でサボニスが7分30秒の出場にとどまり、モンクは今季初の出場なしとなった。クリスティーHCは「ローテーションの問題で、守備が必要だった」と説明した。キングスは2勝18敗で、サボニスとモンクはともにトレード候補として名前が挙がっている。",
+   "summaryEn": "Domantas Sabonis played just 7:30 and Malik Monk did not play at all — his first DNP of the season — in the Kings' loss to the Pelicans. Head coach Doug Christie called it a rotation decision made for defense. Sacramento is 2-18, and both Sabonis and Monk have been mentioned as trade candidates."
   }
  ],
- "updatedAt": "2026-12-01T18:20:00+09:00",
+ "updatedAt": "2026-12-01T20:49:55+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
