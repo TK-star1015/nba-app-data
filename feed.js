@@ -2520,8 +2520,6 @@ window.NBA_FEED = {
       "sourceName": "The Athletic",
       "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta",
       "top": false,
-      "note": "建物の中の全員の名前を覚えている。用務員から編成本部長まで。本人は「昔から無意識にやってる」そうで、ずるい才能である。\n\nシェフの「見てもらえた気がする」が、この話の全部だと思う。スターに名前で呼ばれたら、そりゃ仕事に身が入る。ミネソタは試合に勝つ前に、建物ごとラメロの味方を手に入れた。",
-      "noteEn": "He knows the name of everyone in the building, from the janitors to the head of basketball operations — and he says he's always done it without even thinking. An unfair talent.\n\nThe chef's line says it all: it makes you feel seen. When a star calls you by your name, you work harder. Minnesota got the whole building on LaMelo's side before he even won them a game.",
       "pin": true
     },
     {
@@ -2543,7 +2541,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-01T23:49:27+09:00",
+  "updatedAt": "2026-12-01T23:51:09+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
