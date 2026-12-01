@@ -332,8 +332,8 @@
    "teams": [
     "BOS"
    ],
-   "headline": "ポール・ジョージ、休養で火曜マーベリックス戦を欠場　ミッチェル・ロビンソンは体調不良も出場疑問へ",
-   "headlineEn": "Paul George out Monday at Mavericks for rest; Mitchell Robinson questionable with illness",
+   "headline": "ポール・ジョージ、休養で火曜マーベリックス戦を欠場　ミッチェル・ロビンソンは体調不良から復帰し出場可能へ",
+   "headlineEn": "Paul George out Monday at Mavericks for rest; Mitchell Robinson available after five-game absence",
    "date": "2026-12-01",
    "time": "04:30",
    "ts": "2026-12-01T04:30:00+09:00",
@@ -342,8 +342,14 @@
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "セルティックスのポール・ジョージが、休養のため月曜（日本時間火曜）のマーベリックス戦を欠場する。NBA公式インジャリーレポートの最新版（米東部11月30日午後2時30分版）での掲載で、セルティックスは前日のスパーズ戦に続く連戦2日目となる。ミッチェル・ロビンソンは体調不良で出場疑問（クエスチョナブル）とされ、5試合連続欠場からの復帰の可能性が出てきた。",
-   "summaryEn": "Celtics star Paul George will miss Monday's game at the Mavericks for rest, per the latest edition of the NBA's official injury report (2:30 p.m. ET, Nov. 30). Boston is on the second night of a back-to-back after Sunday's game at San Antonio. Mitchell Robinson is listed as questionable with an illness, raising the possibility he returns after missing five straight games."
+   "summary": "セルティックスのポール・ジョージが、休養のため月曜（日本時間火曜）のマーベリックス戦を欠場する。NBA公式インジャリーレポートの最新版（米東部11月30日午後2時30分版）での掲載で、セルティックスは前日のスパーズ戦に続く連戦2日目となる。ミッチェル・ロビンソンは体調不良で出場疑問（クエスチョナブル）とされていたが、米東部11月30日午後7時30分版のレポートで出場可能へ格上げされ、5試合連続欠場からの復帰となる。",
+   "summaryEn": "Celtics star Paul George will miss Monday's game at the Mavericks for rest, per the latest edition of the NBA's official injury report (2:30 p.m. ET, Nov. 30). Boston is on the second night of a back-to-back after Sunday's game at San Antonio. Mitchell Robinson, who had been listed as questionable with an illness, was upgraded to available in the 7:30 p.m. ET edition of the report, clearing him to return after missing five straight games.",
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_07_30PM.pdf"
+    }
+   ]
   },
   {
    "id": "gh-20261201-wembanyama-out-bucks",
@@ -3130,7 +3136,7 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T09:37:48+09:00",
+ "updatedAt": "2026-12-01T09:44:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
