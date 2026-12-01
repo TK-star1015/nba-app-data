@@ -2789,23 +2789,29 @@ window.NBA_FEED = {
    "date": "2026-12-02",
    "time": "04:07",
    "ts": "2026-12-02T04:07:00+09:00",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/rumors/",
-   "reporter": "Ethan Sands",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
+   "reporter": "Luke Adams",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "キャバリアーズのツーウェイ選手ノーチャド・オミエールが、11月28日にGリーグのクリーブランド・チャージでプレー中に左足の足底筋膜を部分断裂し、3〜6週間の離脱見込みとなった。イーサン・サンズ記者の報道による。",
-   "summaryEn": "Cavaliers two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks, per Ethan Sands.",
+   "summary": "キャバリアーズはツーウェイ選手ノーチャド・オミエールが左足の足底筋膜を部分断裂したと発表。11月28日にGリーグのクリーブランド・チャージでプレー中に受傷し、3〜6週間の離脱見込みとなった。",
+   "summaryEn": "The Cavaliers announced two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks.",
    "roomHeads": {
     "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
    },
    "roomHeadsEn": {
     "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
-   }
+   },
+   "related": [
+    {
+     "label": "Cavaliers (X)",
+     "url": "https://x.com/cavs/status/2127837409333195101"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-02T04:19:40+09:00",
+ "updatedAt": "2026-12-02T05:10:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
