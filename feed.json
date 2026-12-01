@@ -2777,9 +2777,35 @@
    "roomHeadsEn": {
     "MIA": "Antetokounmpo upgraded to probable vs. Hawks with left posterior tibialis tightness"
    }
+  },
+  {
+   "id": "gh-20261202-omier-plantar-fascia-tear",
+   "level": "reported",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ノーチャド・オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ",
+   "headlineEn": "Norchad Omier out 3-6 weeks with partial plantar fascia tear in left foot",
+   "date": "2026-12-02",
+   "time": "04:07",
+   "ts": "2026-12-02T04:07:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/rumors/",
+   "reporter": "Ethan Sands",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "キャバリアーズのツーウェイ選手ノーチャド・オミエールが、11月28日にGリーグのクリーブランド・チャージでプレー中に左足の足底筋膜を部分断裂し、3〜6週間の離脱見込みとなった。イーサン・サンズ記者の報道による。",
+   "summaryEn": "Cavaliers two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks, per Ethan Sands.",
+   "roomHeads": {
+    "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
+   },
+   "roomHeadsEn": {
+    "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
+   }
   }
  ],
- "updatedAt": "2026-12-02T04:14:51+09:00",
+ "updatedAt": "2026-12-02T04:19:40+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
