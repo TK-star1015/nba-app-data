@@ -1,92 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261201-gossip-butler-ai-movie",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジミー・バトラー、AI映画パロディで若手の決勝点を祝福　1時間で3.9万いいね",
-      "headlineEn": "Jimmy Butler turns Lendeborg-Santos winner into AI movie parody",
-      "summary": "膝の負傷で離脱中のジミー・バトラーが、ヤクセル・レンデボルグからギ・サントスへの決勝点を題材にしたAI映画パロディをInstagramに投稿した。2002年のディズニー映画「ダブル・ティームド」をウォリアーズ仕様にアレンジしたもので、1時間で3万9000件以上のいいねを集めた。",
-      "summaryEn": "Sidelined with a knee injury, Jimmy Butler posted an AI movie parody on Instagram celebrating Yaxel Lendeborg's game-winning feed to Gui Santos. The 2002 Disney film \"Double Teamed\" reimagined with Warriors players, it drew over 39,000 likes within an hour.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T09:38:00+09:00",
-      "sourceName": "Philstar",
-      "url": "https://www.philstar.com/sports/2026/12/01/2573868/warriors-butler-grips-social-media-ai-movies",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-birthday-shoes",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、誕生日の少女ファンに試合中のシューズをプレゼント",
-      "headlineEn": "Luka Doncic gives his game shoes to young fan for her birthday",
-      "summary": "ロケッツ戦の第1クオーター終了後、誕生日を祝ってほしいと書いたサインを掲げた少女ファンに、ドンチッチが履いていたシューズをスタッフ経由でプレゼントした。第2クオーター残り5分55秒に復帰。敗戦の夜の心温まる一幕となった。",
-      "summaryEn": "After the first quarter against the Rockets, Doncic handed his game shoes via a staff member to a young fan holding a birthday sign. He returned to the game with 5:55 left in the second quarter — a heartwarming moment on a losing night.",
-      "date": "2026-12-01",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/11/30/sports/luka-doncic-surprises-lakers-fan-with-birthday-shoe-giveaway/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-nembhard-brothers-donation",
-      "level": "gossip",
-      "teams": [
-        "IND",
-        "DEN"
-      ],
-      "headline": "アンドリュー＆ライアン・ネムハード兄弟、トロントの慈善団体に7万5000ドルを寄付",
-      "headlineEn": "Nembhard brothers donate $75,000 to Toronto youth charity",
-      "summary": "ネムハード・ファミリー財団が主導し、カナディアン・タイヤとNBPAの支援も受けて、トロントの慈善団体レイアップに7万5000ドルを寄付した。無料のバスケットボールプログラムで2030年までに若者3500人の支援を目指す。ギビング・チューズデーに合わせた発表。",
-      "summaryEn": "Led by the Nembhard Family Foundation, with support from Canadian Tire and the NBPA, the brothers donated $75,000 to Toronto charity Lay-Up. Its free basketball programs aim to reach 3,500 young people by 2030, announced for Giving Tuesday.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T03:32:00+09:00",
-      "sourceName": "Newswire.ca",
-      "url": "https://www.newswire.ca/news-releases/canadian-nba-brothers-andrew-and-ryan-nembhard-lead-75-000-usd-donation-to-toronto-charity-lay-up-in-time-for-giving-tuesday-880480288.html",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-eye-roll-coach",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ドンチッチ、アシスタントコーチの話中に目を回す　映像がバズる",
-      "headlineEn": "Cameras catch Doncic rolling his eyes as Lakers assistant coach speaks",
-      "summary": "ロケッツ戦の最中、アシスタントコーチが話す横でドンチッチが目を回す様子がカメラに捉えられ、SNSで拡散した。相手はヘッドコーチのレディックではなく、コーチはドンチッチの反応に気づいていなかったという。",
-      "summaryEn": "Cameras caught Luka Doncic rolling his eyes while a Lakers assistant coach spoke during the Rockets game, and the clip quickly went viral. The coach was an assistant, not head coach JJ Redick, and reportedly did not notice Doncic's reaction.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T11:42:01+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-rolling-eyes-lakers-coach/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-daniels-doncic-victim",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "SAS"
-      ],
-      "headline": "元スパーズ王者ダニエルズ、ドンチッチを批判「被害者ぶるな、ミスを認めろ」",
-      "headlineEn": "Ex-Spurs champ Daniels rips Doncic: 'Stop playing the victim, own the mistake'",
-      "summary": "元スパーズの優勝メンバー、アントニオ・ダニエルズがラジオ番組でドンチッチのファン騒動後の説明を批判した。「被害者を演じるのはやめろ。ミスを犯したのだから認めて前に進め」と、リストバンド投げを「いつもの癖」とした言い分に異議を唱えた。",
-      "summaryEn": "Former Spurs champion Antonio Daniels criticized Luka Doncic's account of the fan incident on SiriusXM NBA Radio, telling him to 'stop playing the victim' and own the mistake instead of framing the wristband toss as a routine postgame habit.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T10:57:43+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-playing-the-victim-san-antonio-spurs-champion-antonio-daniels-takes-issue-with-luka-doncic-over-controversial-headband-incident/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261201-mathurin-available-kings",
       "level": "official",
       "teams": [
@@ -1083,6 +997,92 @@
       "summaryEn": "ESPN's Brian Windhorst said on The Hoop Collective podcast that Anthony Davis will not apply pressure to the Wizards over his contract, sticking with his start-of-season approach of continuing to play and letting the team lead. Davis holds a $62 million player option for 2027-28. Tim MacMahon suggested the patience reflects that Davis and Klutch do not currently have a landing spot with an extension in place."
     },
     {
+      "id": "gh-20261201-gossip-butler-ai-movie",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラー、AI映画パロディで若手の決勝点を祝福　1時間で3.9万いいね",
+      "headlineEn": "Jimmy Butler turns Lendeborg-Santos winner into AI movie parody",
+      "summary": "膝の負傷で離脱中のジミー・バトラーが、ヤクセル・レンデボルグからギ・サントスへの決勝点を題材にしたAI映画パロディをInstagramに投稿した。2002年のディズニー映画「ダブル・ティームド」をウォリアーズ仕様にアレンジしたもので、1時間で3万9000件以上のいいねを集めた。",
+      "summaryEn": "Sidelined with a knee injury, Jimmy Butler posted an AI movie parody on Instagram celebrating Yaxel Lendeborg's game-winning feed to Gui Santos. The 2002 Disney film \"Double Teamed\" reimagined with Warriors players, it drew over 39,000 likes within an hour.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T09:38:00+09:00",
+      "sourceName": "Philstar",
+      "url": "https://www.philstar.com/sports/2026/12/01/2573868/warriors-butler-grips-social-media-ai-movies",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-doncic-birthday-shoes",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、誕生日の少女ファンに試合中のシューズをプレゼント",
+      "headlineEn": "Luka Doncic gives his game shoes to young fan for her birthday",
+      "summary": "ロケッツ戦の第1クオーター終了後、誕生日を祝ってほしいと書いたサインを掲げた少女ファンに、ドンチッチが履いていたシューズをスタッフ経由でプレゼントした。第2クオーター残り5分55秒に復帰。敗戦の夜の心温まる一幕となった。",
+      "summaryEn": "After the first quarter against the Rockets, Doncic handed his game shoes via a staff member to a young fan holding a birthday sign. He returned to the game with 5:55 left in the second quarter — a heartwarming moment on a losing night.",
+      "date": "2026-12-01",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/30/sports/luka-doncic-surprises-lakers-fan-with-birthday-shoe-giveaway/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-nembhard-brothers-donation",
+      "level": "gossip",
+      "teams": [
+        "IND",
+        "DEN"
+      ],
+      "headline": "アンドリュー＆ライアン・ネムハード兄弟、トロントの慈善団体に7万5000ドルを寄付",
+      "headlineEn": "Nembhard brothers donate $75,000 to Toronto youth charity",
+      "summary": "ネムハード・ファミリー財団が主導し、カナディアン・タイヤとNBPAの支援も受けて、トロントの慈善団体レイアップに7万5000ドルを寄付した。無料のバスケットボールプログラムで2030年までに若者3500人の支援を目指す。ギビング・チューズデーに合わせた発表。",
+      "summaryEn": "Led by the Nembhard Family Foundation, with support from Canadian Tire and the NBPA, the brothers donated $75,000 to Toronto charity Lay-Up. Its free basketball programs aim to reach 3,500 young people by 2030, announced for Giving Tuesday.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T03:32:00+09:00",
+      "sourceName": "Newswire.ca",
+      "url": "https://www.newswire.ca/news-releases/canadian-nba-brothers-andrew-and-ryan-nembhard-lead-75-000-usd-donation-to-toronto-charity-lay-up-in-time-for-giving-tuesday-880480288.html",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-doncic-eye-roll-coach",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ドンチッチ、アシスタントコーチの話中に目を回す　映像がバズる",
+      "headlineEn": "Cameras catch Doncic rolling his eyes as Lakers assistant coach speaks",
+      "summary": "ロケッツ戦の最中、アシスタントコーチが話す横でドンチッチが目を回す様子がカメラに捉えられ、SNSで拡散した。相手はヘッドコーチのレディックではなく、コーチはドンチッチの反応に気づいていなかったという。",
+      "summaryEn": "Cameras caught Luka Doncic rolling his eyes while a Lakers assistant coach spoke during the Rockets game, and the clip quickly went viral. The coach was an assistant, not head coach JJ Redick, and reportedly did not notice Doncic's reaction.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T11:42:01+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-rolling-eyes-lakers-coach/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-daniels-doncic-victim",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "元スパーズ王者ダニエルズ、ドンチッチを批判「被害者ぶるな、ミスを認めろ」",
+      "headlineEn": "Ex-Spurs champ Daniels rips Doncic: 'Stop playing the victim, own the mistake'",
+      "summary": "元スパーズの優勝メンバー、アントニオ・ダニエルズがラジオ番組でドンチッチのファン騒動後の説明を批判した。「被害者を演じるのはやめろ。ミスを犯したのだから認めて前に進め」と、リストバンド投げを「いつもの癖」とした言い分に異議を唱えた。",
+      "summaryEn": "Former Spurs champion Antonio Daniels criticized Luka Doncic's account of the fan incident on SiriusXM NBA Radio, telling him to 'stop playing the victim' and own the mistake instead of framing the wristband toss as a routine postgame habit.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T10:57:43+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-playing-the-victim-san-antonio-spurs-champion-antonio-daniels-takes-issue-with-luka-doncic-over-controversial-headband-incident/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261201-gossip-silver-fireworks-scare",
       "level": "gossip",
       "teams": [
@@ -1285,6 +1285,28 @@
         "GSW": "Gui Santos questionable for Tuesday vs. Jazz with left knee soreness",
         "PHI": "Dean Wade out Tuesday vs. Grizzlies with left hamstring injury"
       }
+    },
+    {
+      "id": "gh-20261201-gossip-nori-daughter-words",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ブレイザーズのノリHC、娘ミアの指令で会見に「隠しワード」を仕込む",
+      "headlineEn": "Blazers HC Nori slips daughter Mia's secret words into his pressers",
+      "summary": "ブレイザーズのマイカ・ノリHCの娘ミアが、試合後の会見で使う言葉を毎回指定するのが親子の約束事。11月は「not my first rodeo」「pickle」、感謝祭前は「gobble」、NBAカップの会見では本人が調べたという「cattywampus」まで、ノリHCは受け答えの中に自然に紛れ込ませてきた。チーム公式がテキストのやり取り付きのまとめ動画を公開した。",
+      "summaryEn": "Blazers head coach Micah Nori has a running deal with his daughter Mia: she picks a word he has to slip into his postgame press conference. November's assignments ranged from 'not my first rodeo' and 'pickle' to 'gobble' before Thanksgiving and 'cattywampus' — which she had to look up herself — during the NBA Cup. The team posted a compilation video including their text exchange.",
+      "date": "2026-12-01",
+      "sourceName": "Instagram（ブレイザーズ公式）",
+      "url": "https://www.instagram.com/reel/DgYz3ZaM5yh/",
+      "related": [
+        {
+          "label": "Threads（ブレイザーズ公式）",
+          "url": "https://www.threads.com/@trailblazers/post/DgY0gudgLkW"
+        }
+      ],
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261130-cisse-trade-expectation",
@@ -2336,79 +2358,6 @@
       "top": false
     },
     {
-      "id": "gh-20261130-gossip-vanessa-bryant-lebron-memorial",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ヴァネッサ・ブライアント、レブロンの追悼式欠席めぐる臆測を一蹴「私をゴシップに巻き込むな」",
-      "headlineEn": "Vanessa Bryant shuts down claim about LeBron and Kobe memorial: 'Leave me out of your gossip'",
-      "summary": "2020年のコービー・ブライアントとジアナの追悼式にレブロン・ジェームズを招きたくなかったというポッドキャストでの主張に対し、ヴァネッサ・ブライアントがInstagramで反論した。「招待した。欠席は本人の判断」とし、「私をゴシップに巻き込むな」と締めくくった。",
-      "summaryEn": "Vanessa Bryant pushed back on a podcast claim that she didn't want LeBron James at the 2020 memorial for Kobe and Gianna Bryant. In an Instagram Story she said she invited him and his absence was his own choice, adding: 'Leave me out of your gossip.'",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T14:29:44+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/leave-me-out-of-your-gossip-vanessa-bryant-shuts-down-2020-kobe-and-gianna-bryant-memorial-claim-involving-lebron-james-12394993",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-warriors-game-blouses",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "LAC"
-      ],
-      "headline": "ウォリアーズ、逆転勝利をチャペルの名ゼリフで祝う「GAME, BLOUSES」",
-      "headlineEn": "Warriors celebrate comeback win with Dave Chappelle's 'GAME, BLOUSES'",
-      "summary": "クリッパーズに16点差を逆転し、ギ・サントスのブザービーターで勝利したウォリアーズが、公式Instagramでチャペル・ショーの名ゼリフ「GAME, BLOUSES」を引用して勝利を祝った。サントスは決勝プレーについて「カーHCの指示通りではなかった」とも明かしている。",
-      "summaryEn": "After Gui Santos's buzzer-beater capped a 16-point comeback over the Clippers, the Warriors celebrated on Instagram with Dave Chappelle's famous 'GAME, BLOUSES' line. Santos also revealed the winning play wasn't the one coach Steve Kerr drew up.",
-      "date": "2026-11-30",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/dave-chappelle-reference-win-clippers/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261129-harris-december-debut",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "トビアス・ハリス、12月にもスパーズデビューへ　左ふくらはぎ負傷から復帰見込み",
-      "headlineEn": "Tobias Harris could make Spurs debut in December as calf injury heals",
-      "date": "2026-11-29",
-      "time": "22:26",
-      "ts": "2026-11-29T22:26:49+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/san-antonio-spurs/injury-report-vs-celtics-november-29/",
-      "reporter": "Chris Haynes",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "スパーズのトビアス・ハリスは、トレーニングキャンプ中に負った左ふくらはぎの肉離れから回復が進んでおり、12月中のデビューが見込まれている。クリス・ヘインズの報道によると、クリスマス前の復帰を目指して今週から活動量を増やす見込み。ハリスは今夏加入の目玉補強だがまだデビューしておらず、日本時間30日朝のセルティックス戦は欠場が決まっている。",
-      "summaryEn": "Spurs forward Tobias Harris is progressing from the left calf strain he suffered in training camp and is expected to make his debut sometime in December. Per Chris Haynes, Harris is set to ramp up his activity this week with hopes of being cleared before Christmas. The Spurs' top summer signing has yet to debut, and he is out for Sunday's game against the Celtics."
-    },
-    {
-      "id": "gh-20261129-rss-knicks-cup-elimination",
-      "level": "rumor",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス、NBAカップ敗退が「最善」になる可能性も　故障者続出で休息と楽な日程がプラスに",
-      "headlineEn": "Knicks' NBA Cup exit could turn out for the best amid injury pile-up",
-      "date": "2026-11-29",
-      "time": "17:15",
-      "ts": "2026-11-29T17:15:17+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/why-nba-cup-elimination-may-081517391.html",
-      "category": "分析",
-      "top": false,
-      "provisional": true,
-      "summary": "11月27日のヒート戦（108-105）に敗れ、ニックスはNBAカップのグループステージで敗退。追加される2試合はウィザーズ（12月6日・ホーム）とホーネッツ（12月10日）に決まり、12月3日から11日は2試合だけになる。故障者が多い現状では、勝ち進んで最大3試合のロードゲームが増えるより休息と楽な日程がプラスになるとの見方。日曜のホークス戦はアヌノビーら4人が出場微妙、ドラモンドは欠場する。",
-      "summaryEn": "After losing 108-105 to the Heat on November 27, the Knicks were eliminated from the NBA Cup group stage. Their two added games are set against the Wizards (December 6, at home) and the Hornets (December 10), leaving just two games from December 3 to 11. With injuries piling up, the rest and the lighter schedule could be a plus over advancing and adding up to three road games. For Sunday's game against the Hawks, Anunoby and three others are questionable and Drummond is out."
-    },
-    {
       "id": "gh-20261129-keefe-wizards-fired",
       "level": "reported",
       "teams": [
@@ -2492,28 +2441,6 @@
           "url": "https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261201-gossip-nori-daughter-words",
-      "level": "gossip",
-      "teams": [
-        "POR"
-      ],
-      "headline": "ブレイザーズのノリHC、娘ミアの指令で会見に「隠しワード」を仕込む",
-      "headlineEn": "Blazers HC Nori slips daughter Mia's secret words into his pressers",
-      "summary": "ブレイザーズのマイカ・ノリHCの娘ミアが、試合後の会見で使う言葉を毎回指定するのが親子の約束事。11月は「not my first rodeo」「pickle」、感謝祭前は「gobble」、NBAカップの会見では本人が調べたという「cattywampus」まで、ノリHCは受け答えの中に自然に紛れ込ませてきた。チーム公式がテキストのやり取り付きのまとめ動画を公開した。",
-      "summaryEn": "Blazers head coach Micah Nori has a running deal with his daughter Mia: she picks a word he has to slip into his postgame press conference. November's assignments ranged from 'not my first rodeo' and 'pickle' to 'gobble' before Thanksgiving and 'cattywampus' — which she had to look up herself — during the NBA Cup. The team posted a compilation video including their text exchange.",
-      "date": "2026-12-01",
-      "sourceName": "Instagram（ブレイザーズ公式）",
-      "url": "https://www.instagram.com/reel/DgYz3ZaM5yh/",
-      "related": [
-        {
-          "label": "Threads（ブレイザーズ公式）",
-          "url": "https://www.threads.com/@trailblazers/post/DgY0gudgLkW"
-        }
-      ],
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261129-lavine-denies-want-out",
