@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "gh-20261201-gossip-doncic-eye-roll-coach",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ドンチッチ、アシスタントコーチの話中に目を回す　映像がバズる",
+      "headlineEn": "Cameras catch Doncic rolling his eyes as Lakers assistant coach speaks",
+      "summary": "ロケッツ戦の最中、アシスタントコーチが話す横でドンチッチが目を回す様子がカメラに捉えられ、SNSで拡散した。相手はヘッドコーチのレディックではなく、コーチはドンチッチの反応に気づいていなかったという。",
+      "summaryEn": "Cameras caught Luka Doncic rolling his eyes while a Lakers assistant coach spoke during the Rockets game, and the clip quickly went viral. The coach was an assistant, not head coach JJ Redick, and reportedly did not notice Doncic's reaction.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T11:42:01+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-rolling-eyes-lakers-coach/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-daniels-doncic-victim",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "元スパーズ王者ダニエルズ、ドンチッチを批判「被害者ぶるな、ミスを認めろ」",
+      "headlineEn": "Ex-Spurs champ Daniels rips Doncic: 'Stop playing the victim, own the mistake'",
+      "summary": "元スパーズの優勝メンバー、アントニオ・ダニエルズがラジオ番組でドンチッチのファン騒動後の説明を批判した。「被害者を演じるのはやめろ。ミスを犯したのだから認めて前に進め」と、リストバンド投げを「いつもの癖」とした言い分に異議を唱えた。",
+      "summaryEn": "Former Spurs champion Antonio Daniels criticized Luka Doncic's account of the fan incident on SiriusXM NBA Radio, telling him to 'stop playing the victim' and own the mistake instead of framing the wristband toss as a routine postgame habit.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T10:57:43+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-playing-the-victim-san-antonio-spurs-champion-antonio-daniels-takes-issue-with-luka-doncic-over-controversial-headband-incident/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261201-mathurin-available-kings",
       "level": "official",
       "teams": [
@@ -2414,7 +2449,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T11:56:21+09:00",
+  "updatedAt": "2026-12-01T11:59:20+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
