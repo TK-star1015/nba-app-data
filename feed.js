@@ -2629,9 +2629,25 @@ window.NBA_FEED = {
    "genre": "キラキラ",
    "pin": true,
    "top": false
+  },
+  {
+   "id": "gh-20261129-gossip-hachimura-going",
+   "level": "gossip",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "八村塁、日テレ「Going!」で上田晋也と対談　移籍秘話を明かす",
+   "headlineEn": "Rui Hachimura talks Clippers move with Shinya Ueda on NTV's 'Going!'",
+   "summary": "八村塁が11月29日放送の日本テレビ系「Going! Sports&News」に出演し、上田晋也と対談した。開幕前に語ったというクリッパーズ移籍の秘話や、今季全試合スタメンでリバウンドが絶好調な理由が取り上げられた。",
+   "summaryEn": "Rui Hachimura appeared on NTV's 'Going! Sports&News' on November 29 for a sit-down with Shinya Ueda, sharing the story behind his move to the Clippers and why his rebounding has taken off as an every-game starter this season.",
+   "date": "2026-11-29",
+   "sourceName": "日本テレビ",
+   "url": "https://www.ntv.co.jp/going/articles/134hpbzlvjdpqt3ggy8.html",
+   "genre": "キラキラ",
+   "top": false
   }
  ],
- "updatedAt": "2026-12-01T21:31:00+09:00",
+ "updatedAt": "2026-12-01T21:47:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
