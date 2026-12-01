@@ -35,89 +35,39 @@
       "top": false
     },
     {
-      "id": "gh-20261201-gossip-shumpert-harden-iverson",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "イマン・シャンパート、ハーデンとアイバーソンの扱いの差に異議「ジェームズの擁護はどこに」",
-      "headlineEn": "Iman Shumpert calls out double standard on James Harden vs. Allen Iverson: 'Where's the defense for James?'",
-      "summary": "元NBA選手のイマン・シャンパートが『Gil's Arena』出演時の発言で話題に。ともに無冠のスターであるジェームズ・ハーデンとアレン・アイバーソンへの評価の差を指摘し、「ハーデンを負け犬呼ばわりするなら、なぜアイバーソンは擁護されるのか」と問いかけた。リチャード・ジェファーソンやカーメロ・アンソニーらから反論も出ている。",
-      "summaryEn": "Former NBA guard Iman Shumpert went viral after questioning the double standard between ringless stars James Harden and Allen Iverson, asking why Harden is called a loser while Iverson is celebrated. Richard Jefferson and Carmelo Anthony were among those pushing back.",
+      "id": "gh-20261201-rss-waiver-order-2026-27",
+      "level": "reported",
+      "teams": [],
+      "headline": "ウェイバー請求の優先順位、今季成績ベースに切り替わり　最下位キングスが最優先",
+      "headlineEn": "Waiver order now based on 2026/27 records; Kings hold top priority",
       "date": "2026-12-01",
-      "ts": "2026-12-01T14:23:29+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/wheres_the_defense_for_james_iman_shumpert_calls_out_double_standard_between_allen_iverson_and_james_harden/s1_17730_44644928",
-      "genre": "ドロドロ",
-      "top": false
+      "time": "22:47",
+      "ts": "2026-12-01T22:47:37+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nba-waiver-order-now-based-on-2026-27-records.html",
+      "category": "話題",
+      "top": false,
+      "summary": "12月1日から、NBAのウェイバー請求の優先順位は今季の成績で決まるようになった。これまでは昨季の成績が基準だった。最優先は2勝18敗のキングスで、バックス、ジャズ、クリッパーズ、ネッツが続く。同じ選手を複数チームが請求した場合、今季の順位が下のチームが獲得できる。",
+      "summaryEn": "As of December 1, the NBA's waiver priority order is now determined by teams' current-season records rather than last season's results. The 2-18 Kings hold the top priority, followed by the Bucks, Jazz, Clippers and Nets. If multiple teams claim the same player, the team lower in this season's standings gets him."
     },
     {
-      "id": "gh-20261201-gossip-cardwell-shimmy-airball",
-      "level": "gossip",
+      "id": "gh-20261201-kings-sabonis-monk-bench",
+      "level": "reported",
       "teams": [
         "SAC"
       ],
-      "headline": "ディラン・カードウェル、決めてシムミーで大はしゃぎ　直後のフリースローはエアボール",
-      "headlineEn": "Dylan Cardwell shimmies after and-1, then airballs the free throw",
-      "summary": "キングスがペリカンズに敗れた11月30日の試合で、ディラン・カードウェルがアンドワンを決めてシムミーで大はしゃぎしたが、直後のフリースローはエアボールに。試合後は「楽しさを取り戻したい」と語り、2勝18敗の苦境でも前を向く姿勢を見せた。",
-      "summaryEn": "In the Kings' loss to the Pelicans on Nov. 30, Dylan Cardwell celebrated an and-1 with a shimmy, then airballed the ensuing free throw. After the game he said he wants to bring the joy back to his game despite Sacramento's 2-18 record.",
+      "headline": "キングス、サボニス7分半・モンク出場なし　クリスティーHCがベンチ起用を説明",
+      "headlineEn": "Kings bench Sabonis after 7:30, sit Monk in loss to Pelicans; Christie explains decision",
       "date": "2026-12-01",
-      "sourceName": "NBC Sports California",
-      "url": "https://www.youtube.com/watch?v=TJglMz668No",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-mitchell-jacquemus-msg",
-      "level": "gossip",
-      "teams": [
-        "CLE",
-        "NYK"
-      ],
-      "headline": "ドノバン・ミッチェル、MSGでジャクムスの秋冬コーデを披露",
-      "headlineEn": "Donovan Mitchell wears Jacquemus fall/winter look at MSG",
-      "summary": "キャバリアーズのドノバン・ミッチェルが、ニックスとのNBAカップ戦でマディソン・スクエア・ガーデンに登場。フランスの高級ブランド、ジャクムスの2026年秋冬コレクションのジャケットとレザーパンツを合わせた装いで注目を集めた。",
-      "summaryEn": "Cavaliers guard Donovan Mitchell arrived at Madison Square Garden for the NBA Cup game against the Knicks wearing a Jacquemus Fall/Winter 2026 look, pairing the Havana jacket with matching leather pants.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T07:23:13+09:00",
-      "sourceName": "D.M. Fashion Book",
-      "url": "https://dmfashionbook.com/donovan-mitchell-steps-out-in-jacquemus-fw26-at-msg/page/2/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-niang-defends-green",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジョージズ・ニアン、ドレイモンド・グリーンを熱烈擁護「抜きの方が強いなんて嘘だ」",
-      "headlineEn": "Georges Niang fiercely defends Draymond Green: 'Better without him? That's false'",
-      "summary": "練習後の会見で「グリーン抜きの方がチームは強い」との声を問われたニアンが「嘘だ」と一蹴。9度のオールディフェンシブ選出を挙げ、数字に表れない守備の存在感を熱弁した。",
-      "summaryEn": "Asked after practice about claims the Warriors are better without Green, Niang shot it down as 'false', citing Green's nine All-Defensive selections and the defensive presence that never shows up in the box score.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T09:56:42+09:00",
-      "sourceName": "Golden State of Mind",
-      "url": "https://www.goldenstateofmind.com/warriors-news/113837/georges-niang-defends-draymond-green-from-online-criticism",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-fan-ban-defense",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、自分を押したファンの出禁に反対「たった一度の出来事」",
-      "headlineEn": "Luka Doncic opposed banning the fan who shoved him: 'It was just one moment'",
-      "summary": "ロケッツ戦後、ドンチッチがスパーズ戦で自分を押したファンの出禁処分に反対した理由を説明。「たった一度の出来事。ファンとの特別な関係を大切にしたい」と語り、処分は見送られた。",
-      "summaryEn": "After the Rockets game, Doncic explained why he opposed banning the Spurs fan who shoved him: 'It was just one moment. I have a special relationship with the fans.' No discipline followed.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T14:00:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/luka-doncic-explains-why-he-didnt-want-the-spurs-fan-who-pushed-him-banned",
-      "genre": "ほのぼの",
-      "top": false
+      "time": "16:18",
+      "ts": "2026-12-01T16:18:17+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/doug-christie-domantas-sabonis-malik-monk/1984617/",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズ戦でサボニスが7分30秒の出場にとどまり、モンクは今季初の出場なしとなった。クリスティーHCは「ローテーションの問題で、守備が必要だった」と説明した。キングスは2勝18敗で、サボニスとモンクはともにトレード候補として名前が挙がっている。",
+      "summaryEn": "Domantas Sabonis played just 7:30 and Malik Monk did not play at all — his first DNP of the season — in the Kings' loss to the Pelicans. Head coach Doug Christie called it a rotation decision made for defense. Sacramento is 2-18, and both Sabonis and Monk have been mentioned as trade candidates."
     },
     {
       "id": "gh-20261201-mathurin-available-kings",
@@ -1115,6 +1065,73 @@
       "top": false,
       "summary": "ESPNのブライアン・ウィンドホースト記者が、ポッドキャスト「The Hoop Collective」で、アンソニー・デイビスはウィザーズに契約をめぐって圧力をかけない見通しだと伝えた。デイビスはシーズン当初の姿勢どおりプレーに専念し、球団主導に任せるという。デイビスは2027-28シーズンに6200万ドルのプレーヤーオプションを持つ。マクマホン記者は、延長契約を用意する移籍先が現時点でないことが背景にあるとの見方を示した。",
       "summaryEn": "ESPN's Brian Windhorst said on The Hoop Collective podcast that Anthony Davis will not apply pressure to the Wizards over his contract, sticking with his start-of-season approach of continuing to play and letting the team lead. Davis holds a $62 million player option for 2027-28. Tim MacMahon suggested the patience reflects that Davis and Klutch do not currently have a landing spot with an extension in place."
+    },
+    {
+      "id": "gh-20261201-gossip-shumpert-harden-iverson",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "イマン・シャンパート、ハーデンとアイバーソンの扱いの差に異議「ジェームズの擁護はどこに」",
+      "headlineEn": "Iman Shumpert calls out double standard on James Harden vs. Allen Iverson: 'Where's the defense for James?'",
+      "summary": "元NBA選手のイマン・シャンパートが『Gil's Arena』出演時の発言で話題に。ともに無冠のスターであるジェームズ・ハーデンとアレン・アイバーソンへの評価の差を指摘し、「ハーデンを負け犬呼ばわりするなら、なぜアイバーソンは擁護されるのか」と問いかけた。リチャード・ジェファーソンやカーメロ・アンソニーらから反論も出ている。",
+      "summaryEn": "Former NBA guard Iman Shumpert went viral after questioning the double standard between ringless stars James Harden and Allen Iverson, asking why Harden is called a loser while Iverson is celebrated. Richard Jefferson and Carmelo Anthony were among those pushing back.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T14:23:29+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/wheres_the_defense_for_james_iman_shumpert_calls_out_double_standard_between_allen_iverson_and_james_harden/s1_17730_44644928",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-cardwell-shimmy-airball",
+      "level": "gossip",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ディラン・カードウェル、決めてシムミーで大はしゃぎ　直後のフリースローはエアボール",
+      "headlineEn": "Dylan Cardwell shimmies after and-1, then airballs the free throw",
+      "summary": "キングスがペリカンズに敗れた11月30日の試合で、ディラン・カードウェルがアンドワンを決めてシムミーで大はしゃぎしたが、直後のフリースローはエアボールに。試合後は「楽しさを取り戻したい」と語り、2勝18敗の苦境でも前を向く姿勢を見せた。",
+      "summaryEn": "In the Kings' loss to the Pelicans on Nov. 30, Dylan Cardwell celebrated an and-1 with a shimmy, then airballed the ensuing free throw. After the game he said he wants to bring the joy back to his game despite Sacramento's 2-18 record.",
+      "date": "2026-12-01",
+      "sourceName": "NBC Sports California",
+      "url": "https://www.youtube.com/watch?v=TJglMz668No",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-niang-defends-green",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジョージズ・ニアン、ドレイモンド・グリーンを熱烈擁護「抜きの方が強いなんて嘘だ」",
+      "headlineEn": "Georges Niang fiercely defends Draymond Green: 'Better without him? That's false'",
+      "summary": "練習後の会見で「グリーン抜きの方がチームは強い」との声を問われたニアンが「嘘だ」と一蹴。9度のオールディフェンシブ選出を挙げ、数字に表れない守備の存在感を熱弁した。",
+      "summaryEn": "Asked after practice about claims the Warriors are better without Green, Niang shot it down as 'false', citing Green's nine All-Defensive selections and the defensive presence that never shows up in the box score.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T09:56:42+09:00",
+      "sourceName": "Golden State of Mind",
+      "url": "https://www.goldenstateofmind.com/warriors-news/113837/georges-niang-defends-draymond-green-from-online-criticism",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-doncic-fan-ban-defense",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、自分を押したファンの出禁に反対「たった一度の出来事」",
+      "headlineEn": "Luka Doncic opposed banning the fan who shoved him: 'It was just one moment'",
+      "summary": "ロケッツ戦後、ドンチッチがスパーズ戦で自分を押したファンの出禁処分に反対した理由を説明。「たった一度の出来事。ファンとの特別な関係を大切にしたい」と語り、処分は見送られた。",
+      "summaryEn": "After the Rockets game, Doncic explained why he opposed banning the Spurs fan who shoved him: 'It was just one moment. I have a special relationship with the fans.' No discipline followed.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T14:00:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/luka-doncic-explains-why-he-didnt-want-the-spurs-fan-who-pushed-him-banned",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261201-gossip-butler-ai-movie",
@@ -2235,6 +2252,24 @@
       ]
     },
     {
+      "id": "gh-20261201-gossip-mitchell-jacquemus-msg",
+      "level": "gossip",
+      "teams": [
+        "CLE",
+        "NYK"
+      ],
+      "headline": "ドノバン・ミッチェル、MSGでジャクムスの秋冬コーデを披露",
+      "headlineEn": "Donovan Mitchell wears Jacquemus fall/winter look at MSG",
+      "summary": "キャバリアーズのドノバン・ミッチェルが、ニックスとのNBAカップ戦でマディソン・スクエア・ガーデンに登場。フランスの高級ブランド、ジャクムスの2026年秋冬コレクションのジャケットとレザーパンツを合わせた装いで注目を集めた。",
+      "summaryEn": "Cavaliers guard Donovan Mitchell arrived at Madison Square Garden for the NBA Cup game against the Knicks wearing a Jacquemus Fall/Winter 2026 look, pairing the Havana jacket with matching leather pants.",
+      "date": "2026-11-30",
+      "ts": "2026-11-30T07:23:13+09:00",
+      "sourceName": "D.M. Fashion Book",
+      "url": "https://dmfashionbook.com/donovan-mitchell-steps-out-in-jacquemus-fw26-at-msg/page/2/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261130-gossip-luka-fan-leave-luka-alone",
       "level": "gossip",
       "teams": [
@@ -2317,163 +2352,6 @@
       "date": "2026-11-30",
       "sourceName": "Sports Illustrated",
       "url": "https://www.si.com/nba/trailblazers/onsi/observations-from-the-blazers-win-against-the-pelicans",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-kevin-love-mike-love-tribute",
-      "level": "gossip",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ケビン・ラブ、叔父マイク・ラブの死去を悼む　「僕らの子ども時代に魔法をくれた」",
-      "headlineEn": "Kevin Love mourns uncle Mike Love: \"You brought our childhood magic\"",
-      "summary": "ビーチ・ボーイズの共同創設者マイク・ラブが11月28日に85歳で死去した。甥のケビン・ラブは29日にインスタグラムで追悼し、「子ども時代の魔法と時代を超えた音楽への愛をくれた。寂しくなるよ、叔父さん」とつづった。",
-      "summaryEn": "Beach Boys co-founder Mike Love died on Nov. 28 at 85. His nephew Kevin Love paid tribute on Instagram on Nov. 29, writing: \"You brought our childhood magic and a love for timeless music. You will be missed Uncle Mike.\"",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T06:12:00+09:00",
-      "sourceName": "Parade",
-      "url": "https://parade.com/news/nba-player-kevin-love-plays-tribute-to-his-late-uncle-mike-love",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-giannis-bench-spoelstra",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、ベンチスタートは自らの申し出　スポールストラHCが明かす",
-      "headlineEn": "Giannis asked to come off the bench himself, Spoelstra reveals",
-      "summary": "左アキレス腱の違和感で先発を外れたヤニス・アデトクンボは、試合前にスポールストラHCへ「大丈夫。もう少し温めたいだけ」と自ら申し出ていた。途中出場で36得点を挙げ、ヒートのベンチからの最多得点記録を更新した。",
-      "summaryEn": "Giannis Antetokounmpo, sidelined from the starting lineup with left Achilles discomfort, told coach Erik Spoelstra before the game: \"Coach, I'm fine! I just want to warm up a little more.\" He then scored 36 points off the bench, a Heat franchise record.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T10:11:13+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/erik-spoelstra-explains-unusual-decision-to-bring-giannis-antetokounmpo-off-the-bench",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-brooks-lbj-block-jersey",
-      "level": "gossip",
-      "teams": [
-        "PHX",
-        "PHI"
-      ],
-      "headline": "ディロン・ブルックス、レブロンのユニフォームに「LBJブロック」とサイン　因縁にまた一刺し",
-      "headlineEn": "Dillon Brooks signs LeBron jersey with \"LBJ Block\" in latest jab at feud",
-      "summary": "ファンからレブロン・ジェームズのユニフォームにサインを求められたディロン・ブルックスは、署名の下に「LBJブロック」と書き込んだ。3年前から続く因縁の最新章で、両者は12月30日（レブロンの42歳の誕生日）に対戦する。",
-      "summaryEn": "Asked by a fan to sign a LeBron James jersey, Dillon Brooks added \"LBJ Block\" beneath his autograph — the latest jab in their three-year feud. The two meet again on Dec. 30, LeBron's 42nd birthday.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T00:05:00+09:00",
-      "sourceName": "Lindy's Sports",
-      "url": "https://lindyssports.com/nba/dillon-brooks-signs-lebron-james-jersey-lbj-block",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-eddie-johnson-draymond-kerr",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "エディ・ジョンソン、カーHCの「グリーンが歴代最高の守備」発言を皮肉る",
-      "headlineEn": "Eddie Johnson mocks Kerr's 'best defender ever' claim for Draymond Green",
-      "summary": "スティーブ・カーHCがドレイモンド・グリーンをロッドマンやピッペン以上と評した発言に、元サンズのエディ・ジョンソンがXで皮肉を込めて反論した。「それならMJやラッセル、ハキームよりも上だ」と投稿し、両者の舌戦が再燃している。",
-      "summaryEn": "After Steve Kerr called Draymond Green the best defender he has ever seen, ahead of Rodman and Pippen, former Sun Eddie Johnson fired back sarcastically on X, saying that would make Green better than MJ, Russell and Hakeem too, reigniting their war of words.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T00:22:34+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/he_is_better_than_mj_eddie_johnson_mocks_draymond_green_again_after_steve_kerrs_controversial_statement/s1_17730_44636017",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-clark-individual-work",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジェイレン・クラーク、ハムストリングから個人ワークアウトを開始　10日後に再評価",
-      "headlineEn": "Jaylen Clark cleared for individual work as hamstring heals; re-evaluated in 10 days",
-      "date": "2026-11-30",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/clark-hamstring-cleared-for-individual-work",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ティンバーウルブズのジェイレン・クラークが右ハムストリングの負傷からの回復で個人ワークアウトを開始した。11月15日の負傷から約2週間ぶりの復帰に向けた一歩で、10日後に再評価される。少なくともあと5試合は欠場する見込みで、ボーンズ・ハイランドが引き続きベンチの出場時間を担う。",
-      "summaryEn": "Timberwolves guard Jaylen Clark has been cleared for individual on-court work as he recovers from a right hamstring strain suffered on Nov. 15, a first step back after about two weeks out. He will be re-evaluated in 10 days and is expected to miss at least five more games, with Bones Hyland continuing to take on extra minutes off the bench."
-    },
-    {
-      "id": "gh-20261130-gossip-porter-williams-clash",
-      "level": "gossip",
-      "teams": [
-        "BKN",
-        "CHA"
-      ],
-      "headline": "マイケル・ポーターJr.とグラント・ウィリアムズが激突　両者にテクニカルファウル",
-      "headlineEn": "Michael Porter Jr. and Grant Williams clash under the basket, both hit with technicals",
-      "summary": "ネッツ対ホーネッツ戦の第3クオーター、バスケット下でポーターJr.とウィリアムズが絡み合い、床に倒れ込む騒動に。審判が介入し両者にテクニカルファウルが科されたが、退場者は出なかった。",
-      "summaryEn": "In the third quarter against the Hornets, Porter Jr. and Williams got tangled under the basket and tumbled to the floor before officials stepped in. Both received technical fouls, but neither was ejected.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T04:51:36+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/michael-porter-jr-and-grant-williams-clash-as-nba-game-turns-heated-12393889",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-hawks-troll-knicks-many-men",
-      "level": "gossip",
-      "teams": [
-        "ATL",
-        "NYK"
-      ],
-      "headline": "ホークス、MSGでニックスを煽る　ロッカーに響いた「Many Men」",
-      "headlineEn": "Hawks Troll Knicks at MSG With Locker-Room \"Many Men\"",
-      "summary": "ホークスが王者ニックスを132-108で粉砕したあと、ビジターロッカーで50セントの「Many Men」を大音量で流し、記者会見場まで聞こえるほどだったとNYデイリーニュースが報じた。昨季プレーオフで2勝1敗から逆転負けした借りを返すかのような煽りだった。",
-      "summaryEn": "After routing the champion Knicks 132-108, the Hawks blasted 50 Cent's \"Many Men\" in the visitors' locker room so loud it could be heard from the press conference room, per the New York Daily News — payback for blowing a 2-1 lead in last season's playoffs.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T20:15:54+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-hawks-embarrassing-loss/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-lendeborg-bettors-social-media",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ヤクセル・レンデボルグ、SNS削除の理由は「ギャンブラーからの罵声」",
-      "headlineEn": "Yaxel Lendeborg Says Bettors Drove Him Off Social Media",
-      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグがSFクロニクル紙に、SNSを削除した理由を明かした。「昔はコメントを読むのが面白かったけど、今はただの文句ばかり。ほとんどがギャンブラー」と語り、賭けに絡む罵声が選手を追い詰めている現実を吐露した。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg told the SF Chronicle why he deleted his social media: \"It used to be funny to read. Now it's just a bunch of complaining. The majority of it is bettors.\" His honest words show how gambling-fueled abuse is wearing players down.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T11:42:59+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-bettors-delete-social-media/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261130-gossip-doncic-daughter-birthday",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "PHI"
-      ],
-      "headline": "ドンチッチ、長女の3歳の誕生日に切ないメッセージ　レブロンがハートで反応",
-      "headlineEn": "Doncic's emotional birthday message for his 3-year-old daughter draws hearts from LeBron",
-      "summary": "11月30日に3歳を迎えた長女ガブリエラへ、ルカ・ドンチッチがインスタグラムで誕生日メッセージを投稿。「抱きしめて、ろうそくの火を吹き消す姿を見たい」とつづり、約3か月会えていないことも明かした。元チームメートのレブロン・ジェームズがハートの絵文字6つで反応した。",
-      "summaryEn": "Luka Doncic posted a birthday message on Instagram for his elder daughter Gabriela, who turned three on November 30, writing that all he wants is to hug her and watch her blow out the candles — and revealing it has been almost three months since he last held her. Former Lakers teammate LeBron James responded with six heart emojis.",
-      "date": "2026-11-30",
-      "ts": "2026-11-30T22:44:46+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-lebron-james-and-lakers-teammates-react-to-luka-doncics-heart-aching-message-to-three-year-old-daughter-amid-custody-battle/",
       "genre": "ほのぼの",
       "top": false
     },
@@ -2612,42 +2490,6 @@
       "pin": true
     },
     {
-      "id": "gh-20261123-feature-lamelo-hello",
-      "level": "feature",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、全員の名前で挨拶する男　ミネソタのスタッフが語る「見てもらえた」感覚",
-      "headlineEn": "LaMelo Ball says hello: remembering every staffer's name in Minnesota",
-      "summary": "ミネソタに移籍したラメロ・ボールが、施設内のスタッフ全員の名前を覚え、名前で挨拶して回る姿が話題になっている。チームシェフのマギー・ヴォジェは「見てもらえた、認めてもらえた気がする」と語る。本人は「学生時代から誰にでも話しかける性分」と意に介していない。",
-      "summaryEn": "After his move to Minnesota, LaMelo Ball has endeared himself by learning the names of everyone in the building and greeting them by name. Team chef Maggie Voje says it makes you feel seen and appreciated. Ball shrugs it off: he has always talked to everybody, since his school days.",
-      "date": "2026-11-23",
-      "sourceName": "The Athletic",
-      "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta",
-      "top": false,
-      "note": "建物の中の全員の名前を覚えている。用務員から編成本部長まで。本人は「昔から無意識にやってる」そうで、ずるい才能である。\n\nシェフの「見てもらえた気がする」が、この話の全部だと思う。スターに名前で呼ばれたら、そりゃ仕事に身が入る。ミネソタは試合に勝つ前に、建物ごとラメロの味方を手に入れた。",
-      "noteEn": "He knows the name of everyone in the building, from the janitors to the head of basketball operations — and he says he's always done it without even thinking. An unfair talent.\n\nThe chef's line says it all: it makes you feel seen. When a star calls you by your name, you work harder. Minnesota got the whole building on LaMelo's side before he even won them a game."
-    },
-    {
-      "id": "gh-20261201-kings-sabonis-monk-bench",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス、サボニス7分半・モンク出場なし　クリスティーHCがベンチ起用を説明",
-      "headlineEn": "Kings bench Sabonis after 7:30, sit Monk in loss to Pelicans; Christie explains decision",
-      "date": "2026-12-01",
-      "time": "16:18",
-      "ts": "2026-12-01T16:18:17+09:00",
-      "sourceName": "NBC Sports Bay Area",
-      "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/doug-christie-domantas-sabonis-malik-monk/1984617/",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "ペリカンズ戦でサボニスが7分30秒の出場にとどまり、モンクは今季初の出場なしとなった。クリスティーHCは「ローテーションの問題で、守備が必要だった」と説明した。キングスは2勝18敗で、サボニスとモンクはともにトレード候補として名前が挙がっている。",
-      "summaryEn": "Domantas Sabonis played just 7:30 and Malik Monk did not play at all — his first DNP of the season — in the Kings' loss to the Pelicans. Head coach Doug Christie called it a rotation decision made for defense. Sacramento is 2-18, and both Sabonis and Monk have been mentioned as trade candidates."
-    },
-    {
       "id": "gh-20261125-gossip-hachimura-sports-king",
       "level": "gossip",
       "teams": [
@@ -2663,38 +2505,6 @@
       "genre": "キラキラ",
       "pin": true,
       "top": false
-    },
-    {
-      "id": "gh-20261129-gossip-hachimura-going",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁、日テレ「Going!」で上田晋也と対談　移籍秘話を明かす",
-      "headlineEn": "Rui Hachimura talks Clippers move with Shinya Ueda on NTV's 'Going!'",
-      "summary": "八村塁が11月29日放送の日本テレビ系「Going! Sports&News」に出演し、上田晋也と対談した。開幕前に語ったというクリッパーズ移籍の秘話や、今季全試合スタメンでリバウンドが絶好調な理由が取り上げられた。",
-      "summaryEn": "Rui Hachimura appeared on NTV's 'Going! Sports&News' on November 29 for a sit-down with Shinya Ueda, sharing the story behind his move to the Clippers and why his rebounding has taken off as an every-game starter this season.",
-      "date": "2026-11-29",
-      "sourceName": "日本テレビ",
-      "url": "https://www.ntv.co.jp/going/articles/134hpbzlvjdpqt3ggy8.html",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-rss-waiver-order-2026-27",
-      "level": "reported",
-      "teams": [],
-      "headline": "ウェイバー請求の優先順位、今季成績ベースに切り替わり　最下位キングスが最優先",
-      "headlineEn": "Waiver order now based on 2026/27 records; Kings hold top priority",
-      "date": "2026-12-01",
-      "time": "22:47",
-      "ts": "2026-12-01T22:47:37+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nba-waiver-order-now-based-on-2026-27-records.html",
-      "category": "話題",
-      "top": false,
-      "summary": "12月1日から、NBAのウェイバー請求の優先順位は今季の成績で決まるようになった。これまでは昨季の成績が基準だった。最優先は2勝18敗のキングスで、バックス、ジャズ、クリッパーズ、ネッツが続く。同じ選手を複数チームが請求した場合、今季の順位が下のチームが獲得できる。",
-      "summaryEn": "As of December 1, the NBA's waiver priority order is now determined by teams' current-season records rather than last season's results. The 2-18 Kings hold the top priority, followed by the Bucks, Jazz, Clippers and Nets. If multiple teams claim the same player, the team lower in this season's standings gets him."
     }
   ],
   "updatedAt": "2026-12-01T23:25:51+09:00",
