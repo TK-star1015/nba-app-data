@@ -2,6 +2,639 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261129-turner-exits-thunder-knee",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "マイルズ・ターナー、右膝MCL損傷で少なくとも6週間離脱へ",
+      "headlineEn": "Myles Turner out at least six weeks with sprained right MCL",
+      "date": "2026-11-29",
+      "time": "11:33",
+      "ts": "2026-11-29T11:33:22+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/myles-turner-knee-will-not-return-saturday",
+      "category": "怪我",
+      "top": true,
+      "summary": "バックスの先発センター、マイルズ・ターナーが日曜のサンダー戦で右膝を負傷し、第3クォーター残り9分弱でロッカーへ下がってそのまま復帰しなかった。バックスはMRI検査の結果、右膝内側側副靱帯（MCL）の捻挫と発表し、ターナーは少なくとも6週間離脱して6週間後に再評価を受ける。ターナーが離脱すればケルエル・ウェアが先発センターを務める見込み。",
+      "summaryEn": "Bucks starting center Myles Turner injured his right knee in Sunday's game against the Thunder, leaving with just under nine minutes left in the third quarter and not returning. The Bucks announced Monday that an MRI confirmed a sprained right MCL, and Turner will be sidelined for at least six weeks before being re-evaluated. If Turner misses time, Kel'el Ware is expected to start at center.",
+      "related": [
+        {
+          "label": "Milwaukee Journal Sentinel",
+          "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/11/28/milwaukee-bucks-center-myles-turner-leaves-oklahoma-city-thunder-game-early-with-knee-injury/92964254007/"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/myles-turner-out-at-least-six-weeks-with-mcl-sprain/93021564007/"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/myles-turner-injury-out-at-least-six-weeks-with-mcl-sprain-541707"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/myles-turner-out-at-least-six-weeks-with-sprained-mcl.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-lavine-questionable-timberwolves",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、右膝の痛みで月曜ティンバーウルブズ戦は欠場",
+      "headlineEn": "Zach LaVine ruled out for Sunday's game vs. Timberwolves with right knee soreness",
+      "date": "2026-11-29",
+      "time": "10:30",
+      "ts": "2026-11-29T10:30:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右膝の痛みで水曜のウォリアーズ戦を欠場したザック・ラビーンが、月曜のティンバーウルブズ戦も欠場することが決まった。古巣との対戦での復帰は見送りとなった。水曜は新人のエマニュエル・シャープが先発に入った。",
+      "summaryEn": "Zach LaVine, who missed Wednesday's game against the Warriors with right knee soreness, has been ruled out for Sunday's game against the Timberwolves. His return against his former team will have to wait. Rookie Emanuel Sharp started in his place on Wednesday.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-gobert-questionable-kings",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ルディ・ゴベール、右足の痛みも月曜キングス戦に出場可能へ",
+      "headlineEn": "Rudy Gobert available for Sunday's game vs. Kings despite sore right foot",
+      "date": "2026-11-29",
+      "time": "10:20",
+      "ts": "2026-11-29T10:20:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/rudy-gobert-3440",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右足の炎症・痛みで出場微妙とされていたルディ・ゴベールが、月曜のキングス戦に出場可能になったと、デゼレット・ニュースのサラ・トッド記者が伝えた。ゴベールは直近の試合で13得点、6アシスト、5リバウンドを記録している。",
+      "summaryEn": "Rudy Gobert, listed as questionable with inflammation and soreness in his right foot, will be available for Sunday's game against the Kings, Deseret News' Sarah Todd reports. Gobert posted 13 points, six assists and five rebounds in his last outing.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/rudy-gobert-foot-questionable-sunday-vs-kings"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/rudy-gobert-will-be-available-for-the-wolves-tonight/93011909007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261130-yang-hansen-out-pelicans",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ヤン・ハンセン、左足首の捻挫で月曜ペリカンズ戦も欠場",
+      "headlineEn": "Yang Hansen out vs. Pelicans on Sunday with left ankle sprain",
+      "date": "2026-11-29",
+      "time": "10:10",
+      "ts": "2026-11-29T10:10:03+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/yang-hansen-ankle-remains-out-sunday-vs-nor",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブレイザーズのヤン・ハンセンが左足首の捻挫のため、月曜のペリカンズ戦も欠場することになった。土曜のウォリアーズ戦に続く欠場で、今季は控えのビッグマンとして限られた出場にとどまっている。",
+      "summaryEn": "Trail Blazers center Yang Hansen will miss Sunday's game against the Pelicans with a left ankle sprain, his second straight absence after also sitting out Saturday's game against the Warriors. Hansen has played only a limited role in Portland's rotation this season, sitting behind Donovan Clingan and Robert Williams III in the pecking order."
+    },
+    {
+      "id": "gh-20261129-morant-questionable-pelicans",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジャ・モラント、約1か月ぶりに復帰　ペリカンズ戦で24得点10アシスト",
+      "headlineEn": "Ja Morant returns after about a month, posts 24 points and 10 assists vs. Pelicans",
+      "date": "2026-11-29",
+      "time": "10:05",
+      "ts": "2026-11-29T10:05:26+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/ja-morant-cleared-to-play-for-the-first-time-since-october/93009803007/",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジャ・モラントが左ハムストリングの負傷から約1か月ぶりに復帰し、ペリカンズ戦に先発して24得点10アシストを記録した。ブレイザーズは112-109で勝利。10月29日のグリズリーズ戦で左ハムストリングを痛めてから欠場が続いていた。ミカ・ノリHCは厳格な出場時間制限を設けない方針だった。ロバート・ウィリアムズ3世は体調不良でこの試合を欠場した。",
+      "summaryEn": "Ja Morant returned after about a month out with a left hamstring injury, starting against the Pelicans and posting 24 points and 10 assists in a 112-109 Blazers win. He had been out since straining his left hamstring in an October 29 loss to the Grizzlies. Interim coach Micah Nori had said there would be no hard minutes limit. Robert Williams III missed the game with an illness.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/highkin.bsky.social/post/3n3g257q3cs2t"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-29/robert-williams-illness-out-sunday-vs-pelicans"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3i63qyb3225"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-lillard-out-pelicans",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デイミアン・リラード、右ふくらはぎの痛みで月曜ペリカンズ戦も欠場（デイ・トゥ・デイ）",
+      "headlineEn": "Damian Lillard out vs. Pelicans on Sunday with sore right calf (day-to-day)",
+      "date": "2026-11-29",
+      "time": "10:03",
+      "ts": "2026-11-29T10:03:21+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/damian-lillard-calf-remains-out-sunday-vs-nor",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "デイミアン・リラードが右ふくらはぎの痛みのため、月曜のペリカンズ戦も欠場する。金曜のウォリアーズ戦に続いて2試合連続の欠場となる。ヘッドコーチのマイカ・ノリはデイ・トゥ・デイの状態だと説明している。先発には引き続きジュルー・ホリデーが入る見込み。",
+      "summaryEn": "Damian Lillard will miss Sunday's game against the Pelicans with a sore right calf, his second straight absence. Head coach Micah Nori described the injury as day-to-day. Jrue Holiday is expected to keep starting in his place.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/damian-lillard-3304"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-walter-questionable-nuggets",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ジャコビー・ウォルター、右太ももの打撲から月曜ナゲッツ戦は出場微妙",
+      "headlineEn": "Ja'Kobe Walter questionable for Sunday's game vs. Nuggets with right quad contusion",
+      "date": "2026-11-29",
+      "time": "09:32",
+      "ts": "2026-11-29T09:32:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/jakobe-walter-6261",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのジャコビー・ウォルターが右太ももの打撲で、月曜のナゲッツ戦は出場微妙となった。金曜のネッツ戦で途中退場していた。カワイ・レナードの代役で先発を務めている。",
+      "summaryEn": "Raptors guard Ja'Kobe Walter is questionable for Sunday's game against the Nuggets with a right quad contusion. He left Friday's game against the Nets with the injury. Walter has been starting in place of Kawhi Leonard.",
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-barlow-kcp-rockets-fix",
+      "level": "official",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "バーロー、腰の管理で日曜ロケッツ戦を欠場　コールドウェル＝ポープは左手の捻挫も出場可能へ",
+      "headlineEn": "Dominick Barlow out vs. Rockets with low back injury management; Kentavious Caldwell-Pope available despite left hand sprain",
+      "date": "2026-11-29",
+      "time": "09:30",
+      "ts": "2026-11-29T09:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_30PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "シクサーズのドミニク・バーローが腰の故障管理のため、日曜のロケッツ戦を欠場する。金曜のペイサーズ戦では12得点・8リバウンドを記録していた。ケンタビアス・コールドウェル＝ポープは左手の捻挫で同戦はクエスチョナブルとされていたが、NBA公式インジャリーレポートの最新版（米東部時間11月28日午後7時30分版）で出場可能へ格上げされた。",
+      "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope, who had been questionable for the same game with a left hand sprain, has been upgraded to available, per the latest edition of the NBA's official injury report (7:30 p.m. ET, Nov. 28)."
+    },
+    {
+      "id": "gh-20261129-smith-available-pacers",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジェイレン・スミス、体調不良から復帰し日曜ペイサーズ戦に出場可能",
+      "headlineEn": "Jalen Smith available vs. Pacers after illness",
+      "date": "2026-11-29",
+      "time": "08:26",
+      "ts": "2026-11-29T08:26:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/jalen-smith-illness-available-saturday-vs-ind",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズのジェイレン・スミスが体調不良から復帰し、日曜のペイサーズ戦に出場可能となった。金曜にクエスチョナブルからプロバブルへ格上げされており、試合当日に出場可が確定した。センターの時間はニコラス・クラクストンと分け合う見込み。",
+      "summaryEn": "Bulls forward-center Jalen Smith is available for Saturday's game against the Pacers after missing time with an illness. He was upgraded from questionable to probable on Friday, and his availability is now confirmed. He and Nic Claxton will continue to split the center minutes.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/jalen-smith-5169"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-giddey-out-pacers",
+      "level": "official",
+      "teams": [
+        "CHI",
+        "BOS",
+        "MEM",
+        "SAS"
+      ],
+      "headline": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場　ミッチェル・ロビンソン、新型コロナから回復中　月曜スパーズ戦は出場微妙　グリズリーズ、月曜レイカーズ戦はエディが出場困難　スチュワートは出場微妙　ケルドン・ジョンソン、左膝の痛みで月曜セルティックス戦は出場微妙",
+      "headlineEn": "Josh Giddey out vs. Pacers Saturday with right ankle soreness; Mitchell Robinson questionable vs. Spurs Sunday as he recovers from COVID; Edey doubtful vs. Lakers Sunday with left ankle soreness; Stewart questionable; Keldon Johnson questionable vs. Celtics Sunday with left knee soreness",
+      "date": "2026-11-29",
+      "time": "08:15",
+      "ts": "2026-11-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズは日曜のペイサーズ戦に向け、ジョシュ・ギディを右足首の痛みで欠場とした。出場微妙から欠場へ格下げされた。代役先発にはトレ・ジョーンズが見込まれる。 セルティックスのミッチェル・ロビンソンは新型コロナからの回復が続いており、ここまで4試合連続で欠場している。月曜のスパーズ戦は出場微妙とされた。先発センターはネミアス・ケタが務めており、欠場が続けばルカ・ガルザらの出場機会が増える見通し。 グリズリーズは月曜のレイカーズ戦に向け、ザック・エディを左足首の痛みで出場困難とした。金曜のティンバーウルブズ戦には出場したものの、12分でファウルアウトしていた。アイザイア・スチュワートも右股関節の痛みで出場微妙とされた。金曜は欠場しており、2人がそろって出られない場合は10日契約のローソン・ラバリングが再びローテーション入りする見通し。 スパーズのケルドン・ジョンソンは左膝の痛みで、月曜のセルティックス戦は出場微妙とされた。金曜のレイカーズ戦には19分出場していた。欠場した場合はハリソン・バーンズがローテーションに復帰する見通し。",
+      "summaryEn": "The Bulls ruled Josh Giddey out for Saturday's game against the Pacers with right ankle soreness. He was downgraded from questionable to out. Tre Jones is expected to move into the starting lineup. Celtics center Mitchell Robinson is still recovering from COVID, which has sidelined him for Boston's last four games. He is listed as questionable for Sunday's game against the Spurs. Neemias Queta remains the starting center, and Luka Garza would see more minutes if Robinson remains out. The Grizzlies listed Zach Edey as doubtful for Sunday's game against the Lakers with left ankle soreness. He played in Friday's win over the Timberwolves but fouled out in 12 minutes. Isaiah Stewart is questionable with right hip soreness after missing Friday's game. If both sit, Lawson Lovering, on a 10-day hardship contract, could see rotation minutes again. Spurs forward Keldon Johnson is questionable for Sunday's game against the Celtics with left knee soreness. He played 19 minutes in Friday's win over the Lakers. If he sits, Harrison Barnes could re-enter the rotation.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/mitchell-robinson-4426"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/zach-edey-6263"
+        }
+      ],
+      "roomHeads": {
+        "CHI": "ジョシュ・ギディ、右足首痛で日曜ペイサーズ戦を欠場",
+        "BOS": "ミッチェル・ロビンソン、新型コロナから回復中　月曜スパーズ戦は出場微妙",
+        "MEM": "グリズリーズ、月曜レイカーズ戦はエディが出場困難　スチュワートは出場微妙",
+        "SAS": "ケルドン・ジョンソン、左膝の痛みで月曜セルティックス戦は出場微妙"
+      },
+      "roomHeadsEn": {
+        "CHI": "Josh Giddey out vs. Pacers Saturday with right ankle soreness",
+        "BOS": "Mitchell Robinson questionable vs. Spurs Sunday as he recovers from COVID",
+        "MEM": "Edey doubtful vs. Lakers Sunday with left ankle soreness; Stewart questionable",
+        "SAS": "Keldon Johnson questionable vs. Celtics Sunday with left knee soreness"
+      }
+    },
+    {
+      "id": "gh-20261129-diabate-questionable-nets",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ムサ・ディアバテ、体調不良で日曜ネッツ戦を欠場",
+      "headlineEn": "Moussa Diabate out for Saturday's game vs. Nets with illness",
+      "date": "2026-11-29",
+      "time": "07:51",
+      "ts": "2026-11-29T07:51:00+09:00",
+      "sourceName": "X",
+      "url": "https://x.com/HornetsPR/status/2126810250367955069",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ホーネッツは日曜のネッツ戦に向け、センターのムサ・ディアバテが体調不良で出場微妙と発表していたが、試合直前に欠場へ格下げされた。代わりにライアン・カルクブレナーが先発する。ディアバテは11月上旬に右大腿四頭筋の腱障害で2試合を欠場し、12日に復帰していた。",
+      "summaryEn": "The Hornets listed center Moussa Diabate as questionable for Saturday's game against the Nets with an illness, then downgraded him to out shortly before tip-off. Ryan Kalkbrenner will start in his place. Diabate missed two games earlier in November with a right quadriceps injury before returning on Nov. 12.",
+      "related": [
+        {
+          "label": "Sports Illustrated",
+          "url": "https://www.si.com/nba/hornets/onsi/hornets-announce-starting-lineup-for-an-early-season-must-win-against-the-nets"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-knicks-injury-report-hawks",
+      "level": "official",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、月曜ホークス戦はアヌノビーら4人が出場微妙　ドラモンドは欠場",
+      "headlineEn": "Anunoby, Hart, McBride, Clarkson questionable vs. Hawks; Drummond out",
+      "date": "2026-11-29",
+      "time": "07:45",
+      "ts": "2026-11-29T07:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_45PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ニックスは月曜のホークス戦に向け、OG・アヌノビー（左ふくらはぎの肉離れ）、ジョシュ・ハート（左ふくらはぎの張り）、ジョーダン・クラークソン（右足底筋膜炎）、マイルズ・マクブライド（左アスレチック・パバルジア）の4人が出場微妙とされた。土曜のヒート戦を欠場したアヌノビーは4試合連続の欠場からの復帰がかかる。アンドレ・ドラモンドは脳震盪で欠場が決まった。",
+      "summaryEn": "The Knicks listed OG Anunoby (left calf strain), Josh Hart (left calf tightness), Jordan Clarkson (right plantar fasciitis) and Miles McBride (left athletic pubalgia) as questionable for Sunday’s game against the Hawks. Anunoby missed Saturday’s game against the Heat, so Sunday would end a four-game absence. Andre Drummond is out with a concussion."
+    },
+    {
+      "id": "gh-20261129-lavine-denies-want-out",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、退団希望報道を否定",
+      "headlineEn": "LaVine denies reports he wants out of Kings",
+      "date": "2026-11-29",
+      "time": "07:33",
+      "ts": "2026-11-29T07:33:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/",
+      "category": "トレード",
+      "top": false,
+      "summary": "キングスのザック・ラビーンが、退団を希望しているとの報道を自ら否定した。シカゴ・サンタイムズのジョー・カウリー記者が「これまでで最も不満」と報じたことを受け、ラビーンはSNSで「本人か代理人から聞いた話でなければ偽物だ」と投稿した。ラビーンもサボニスも正式なトレード要求は出していない。",
+      "summaryEn": "Sacramento Kings guard Zach LaVine has denied reports that he wants out. After Chicago Sun-Times reporter Joe Cowley reported LaVine is \"as unhappy as he's ever been,\" LaVine posted that anything not heard from him or his representation is false. Neither LaVine nor Domantas Sabonis has formally requested a trade.",
+      "related": [
+        {
+          "label": "Chicago Sun-Times",
+          "url": "https://chicago.suntimes.com/bulls/2026/11/27/bulls-brass-trade-flexibility-strike-when-time-right"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288269/Zach-LaVine-Shoots-Down-Report-Hes-Unhappy-In-Sacramento"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine"
+        },
+        {
+          "label": "Global Sports Archive",
+          "url": "https://globalsportsarchive.com/news-article/basketball/sacramento-kings:-domantas-sabonis-attempts-to-block-out-trade-rumors/169884/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261128-hornets-kalkbrenner-allen-nets",
+      "level": "official",
+      "teams": [
+        "CHA",
+        "ATL",
+        "TOR"
+      ],
+      "headline": "グレイソン・アレンが脳震盪プロトコルをクリアし、日曜ネッツ戦に出場可能へ　カルクブレナーもアベイラブル　ジョック・ランデール、右足親指の捻挫で月曜ニックス戦は欠場　イマニュエル・クイックリー、右足の痛みも月曜ナゲッツ戦に出場可能へ　コリン・マリー＝ボイルズも左膝の骨挫傷から出場可能へ",
+      "headlineEn": "Grayson Allen cleared from concussion protocol, available for Saturday’s game vs. Nets; Ryan Kalkbrenner also available; Jock Landale out Sunday vs. Knicks with sprained right big toe; Immanuel Quickley available Sunday vs. Nuggets despite sore right foot; Collin Murray-Boyles available Sunday vs. Nuggets after left knee bone bruise",
+      "date": "2026-11-29",
+      "time": "07:00",
+      "ts": "2026-11-29T07:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_05_00PM.pdf",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/ryan-kalkbrenner-hip-probable-vs-brooklyn"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/grayson-allen-concussion-questionable-vs-nets"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ],
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "グレイソン・アレンは脳震盪プロトコルをクリアし、アベイラブルに格上げされた。4試合連続で欠場していたが、日曜（日本時間）のネッツ戦に出場できる。ライアン・カルクブレナーも左股関節の痛みを抱えながらアベイラブルを維持している。 ホークスのジョック・ランデールは右足親指の捻挫で、月曜のニックス戦を欠場する。公式の負傷者リストで欠場とされた。ランデールの不在時はズビー・エジオフォーが引き続き控えセンターを務める見通し。 ラプターズのイマニュエル・クイックリーは右足の痛みを抱えながらも、月曜のナゲッツ戦に出場可能となった（NBCスポーツ）。土曜のネッツ戦では38分プレーした後の訴えだったが、出場できる見通しとなった。 ラプターズのコリン・マリー＝ボイルズも左膝の打撲・骨挫傷から、月曜のナゲッツ戦に出場可能となった（TSNのジョシュ・ルーエンバーグ報道）。土曜のネッツ戦ではベンチから19得点を挙げていた。ジェイコビー・ウォルターも出場可能となっている。",
+      "summaryEn": "Grayson Allen has cleared the concussion protocol and been upgraded to available. He has missed four straight games but can play in Saturday’s game against the Nets. Ryan Kalkbrenner remains available despite left hip soreness. Hawks center Jock Landale is out for Sunday's game against the Knicks with a sprained right big toe, per the official injury report. Zuby Ejiofor is expected to continue filling the backup center role. Raptors guard Immanuel Quickley is available for Sunday's game against the Nuggets despite soreness in his right foot, per NBC Sports, after playing 38 minutes in Friday's win over the Nets. Raptors forward Collin Murray-Boyles is also available for Sunday's game against the Nuggets after a left knee contusion and bone bruise, per TSN's Josh Lewenberg. He scored 19 points off the bench in Friday's win over the Nets. Ja'Kobe Walter is available as well.",
+      "roomHeads": {
+        "CHA": "グレイソン・アレンが脳震盪プロトコルをクリアし、日曜ネッツ戦に出場可能へ　カルクブレナーもアベイラブル",
+        "ATL": "ジョック・ランデール、右足親指の捻挫で月曜ニックス戦は欠場",
+        "TOR": "イマニュエル・クイックリー、右足の痛みも月曜ナゲッツ戦に出場可能へ　コリン・マリー＝ボイルズも左膝の骨挫傷から出場可能へ"
+      },
+      "roomHeadsEn": {
+        "CHA": "Grayson Allen cleared from concussion protocol, available for Saturday’s game vs. Nets; Ryan Kalkbrenner also available",
+        "ATL": "Jock Landale out Sunday vs. Knicks with sprained right big toe",
+        "TOR": "Immanuel Quickley available Sunday vs. Nuggets despite sore right foot; Collin Murray-Boyles available Sunday vs. Nuggets after left knee bone bruise"
+      }
+    },
+    {
+      "id": "gh-20261129-heat-trio-available-cavs",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、左アキレス腱の違和感でキャブス戦の先発を外れるも第1Qから出場　ウィギンズ、フォンテッキオは出場可能",
+      "headlineEn": "Giannis Antetokounmpo a late scratch with left Achilles discomfort but plays vs. Cavaliers; Wiggins, Fontecchio available",
+      "date": "2026-11-29",
+      "time": "06:45",
+      "ts": "2026-11-29T06:45:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-questionable-to-play-sunday-541516",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのヤニス・アデトクンボは、月曜（日本時間）のキャバリアーズ戦で左アキレス腱の違和感のため先発メンバーから外れ、出場微妙とされた。公式インジャリーレポートでは右鼠径部の腱炎で出場可能とされていたが、試合直前にアキレス腱の違和感が出た。代わりにボビー・ポーティスが先発に入ったが、アデトクンボは第1クォーター途中から出場し、2015年以来初めてベンチからの出場となった。アンドリュー・ウィギンズ（右足首）とシモーネ・フォンテッキオ（両足の痛み）は出場可能のまま。",
+      "summaryEn": "Heat star Giannis Antetokounmpo was a late scratch from the starting lineup for Sunday’s game at the Cavaliers with left Achilles discomfort and listed as questionable, despite being listed as available on the official injury report with right groin tendinitis. Bobby Portis started in his place, but Antetokounmpo checked in during the first quarter — his first appearance off the bench since 2015 — and is playing. Andrew Wiggins (right ankle) and Simone Fontecchio (bilateral foot soreness) remain available.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/giannis-antetokounmpo-dealing-with-achilles-discomfort-not-starting-against-cavs/93009294007/"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_45PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-rss-pacers-trade-preview",
+      "level": "rumor",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ペイサーズ、トレードでの補強を模索か　ハリバートン復帰間近",
+      "headlineEn": "Pacers exploring trade options as Haliburton nears return",
+      "date": "2026-11-29",
+      "time": "05:57",
+      "ts": "2026-11-29T05:57:33+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/trade-market-preview-indiana-pacers.html",
+      "category": "トレード",
+      "top": false,
+      "provisional": true,
+      "summary": "6勝13敗と苦戦するペイサーズのトレード市場プレビュー。タイリース・ハリバートンは過去4日で3度の練習をこなし、復帰が近づいている。ジェイク・フィッシャー記者の報道によると、球団フロントは開幕以降、ロスター補強に向けたトレードの選択肢を積極的に検討しているという。2月の期限を前に、放出候補と想定されるトレード案を検証する内容。",
+      "summaryEn": "A trade market preview for the struggling 6-13 Pacers. Tyrese Haliburton has practiced three times in the past four days and is nearing his return. Per Jake Fischer, Indiana's front office has been actively exploring trade options since opening night in search of roster upgrades. The piece examines potential trade candidates and hypothetical deals ahead of the February deadline."
+    },
+    {
+      "id": "gh-20261129-davis-questionable-magic",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、体調不良で日曜マジック戦は欠場",
+      "headlineEn": "Anthony Davis out for Saturday's game vs. Magic with illness",
+      "date": "2026-11-29",
+      "time": "05:15",
+      "ts": "2026-11-29T05:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_04_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ウィザーズのアンソニー・デイビスが体調不良のため、日曜（日本時間午前7時開始）のマジック戦の欠場が決まった。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後4時版）で、クエスチョナブルから欠場に変更された。同じ試合ではマジックのパオロ・バンケロの欠場もすでに決まっている。",
+      "summaryEn": "Wizards forward Anthony Davis has been ruled out for Saturday's game against the Magic with an illness, per the latest edition of the NBA's official injury report (4 p.m. ET, Nov. 28). Davis was changed from questionable to out in the new edition. Magic star Paolo Banchero has already been ruled out for the same game with a right high ankle sprain.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-bucks-trio-out-thunder",
+      "level": "official",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "タイラー・ヒーロー、ハイメ・ハケスJr.、カイル・クーズマが日曜サンダー戦を欠場",
+      "headlineEn": "Tyler Herro, Jaime Jaquez Jr. and Kyle Kuzma out Saturday vs. Thunder",
+      "date": "2026-11-29",
+      "time": "04:30",
+      "ts": "2026-11-29T04:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスはタイラー・ヒーロー（右足の炎症・痛み）、ハイメ・ハケスJr.（右足首のインピンジメント）、カイル・クーズマ（左足の炎症・痛み）の主力3人が、日本時間29日のサンダー戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時30分版）によるもので、バックスは前日のピストンズ戦に続く連戦2日目。カスパラス・ヤクチョニスも左足首の腱鞘炎で同戦を欠場し、離脱期間についての言及はレポートにない。",
+      "summaryEn": "The Bucks will be without starters Tyler Herro (right foot inflammation/soreness), Jaime Jaquez Jr. (right ankle impingement) and Kyle Kuzma (left foot inflammation/soreness) for Saturday's game against the Thunder, per the latest edition of the NBA's official injury report (2:30 p.m. ET, Nov. 28). Milwaukee is on the second night of a back-to-back after Friday's loss to the Pistons. Kasparas Jakucionis is also out for the same game with left ankle tenosynovitis, and no timeline was given in the report.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/tyler-herro-among-three-bucks-starters-ruled-out-against-okc/92995719007/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/tyler-herro-foot-out-saturday-vs-thunder"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-mcconnell-questionable-bulls",
+      "level": "official",
+      "teams": [
+        "IND"
+      ],
+      "headline": "マコネル、日曜ブルズ戦はクエスチョナブルに格上げ　クエントン・ジャクソンは私的理由で欠場",
+      "headlineEn": "T.J. McConnell upgraded to questionable vs. Bulls; Quenton Jackson out for personal reasons",
+      "date": "2026-11-29",
+      "time": "04:00",
+      "ts": "2026-11-29T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ペイサーズのT.J.・マコネルが左ハムストリングの故障管理のため、日曜のブルズ戦はクエスチョナブルに格上げされた。金曜のシクサーズ戦は欠場していた。クエントン・ジャクソンは私的理由で同戦を欠場する。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時版）による。離脱期間についての言及はレポートにない。",
+      "summaryEn": "Pacers guard T.J. McConnell has been upgraded to questionable for Sunday's game against the Bulls with left hamstring injury management. He missed Friday's game against the 76ers. Quenton Jackson is out for the same game for personal reasons, per the latest edition of the NBA's official injury report (2:00 p.m. ET, Nov. 28). No timeline was given in the report."
+    },
+    {
+      "id": "gh-20261129-barlow-kcp-rockets",
+      "level": "official",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "バーロー、腰の管理で日曜ロケッツ戦を欠場　コールドウェル＝ポープは左手の捻挫でクエスチョナブル",
+      "headlineEn": "Dominick Barlow out vs. Rockets with low back injury management; Kentavious Caldwell-Pope questionable with left hand sprain",
+      "date": "2026-11-29",
+      "time": "04:00",
+      "ts": "2026-11-29T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_02_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "シクサーズのドミニク・バーローが腰の故障管理のため、日曜のロケッツ戦を欠場する。金曜のペイサーズ戦では12得点・8リバウンドを記録していた。ケンタビアス・コールドウェル＝ポープは左手の捻挫で同戦はクエスチョナブル。NBA公式インジャリーレポートの最新版（米東部時間11月28日午後2時版）による。離脱期間についての言及はレポートにない。",
+      "summaryEn": "76ers forward Dominick Barlow will miss Sunday's game against the Rockets with low back injury management. He had 12 points and eight rebounds in Friday's win over the Pacers. Kentavious Caldwell-Pope is questionable for the same game with a left hand sprain, per the latest edition of the NBA's official injury report (2:00 p.m. ET, Nov. 28). No timeline was given in the report."
+    },
+    {
+      "id": "gh-20261129-giddey-questionable-pacers",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、右足首の痛みで日曜ペイサーズ戦はクエスチョナブル",
+      "headlineEn": "Josh Giddey questionable for Saturday's game vs. Pacers with right ankle soreness",
+      "date": "2026-11-29",
+      "time": "03:15",
+      "ts": "2026-11-29T03:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ブルズのジョシュ・ギディが右足首の痛みのため、日曜（日本時間）のペイサーズ戦はクエスチョナブルとされた。NBA公式インジャリーレポートの11月28日午後1時15分（米東部）版に新たに掲載された。同じ試合ではノア・エッセンゲ（右親指捻挫）とジェイレン・スミス（体調不良）がプロバブルとされている。同戦ではノーマン・パウエルが右ハムストリングの故障で欠場することもすでに決まっている。",
+      "summaryEn": "Bulls guard Josh Giddey is listed as questionable for Saturday's game against the Pacers with right ankle soreness. He is a new addition to the NBA's official injury report (1:15 p.m. ET edition, Nov. 28). Noa Essengue (right thumb sprain) and Jalen Smith (gastrointestinal illness) are listed as probable for the same game. Norman Powell has already been ruled out for the same game with a right hamstring strain."
+    },
+    {
+      "id": "gh-20261129-nets-out-hornets",
+      "level": "official",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "モリッツ・ワグナー、左膝の故障管理でホーネッツ戦も欠場　Gリーグ組3人もアウト",
+      "headlineEn": "Moritz Wagner out vs. Hornets with knee injury management; three G League players also out",
+      "date": "2026-11-29",
+      "time": "03:00",
+      "ts": "2026-11-29T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_01_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "モリッツ・ワグナーが左膝の故障管理のため、ホーネッツ戦も欠場する。ワグナーは前日のラプターズ戦も左膝の故障で欠場していた。あわせてGリーグ所属のタイラー・ビロドー、ジョシュア・ジェファーソン、ドレイク・パウエルの3人もアサインのため欠場する。",
+      "summaryEn": "Moritz Wagner will miss the Hornets game for left knee injury management, his second straight absence with the knee issue. Tyler Bilodeau, Joshua Jefferson and Drake Powell are also out on G League assignment."
+    },
+    {
+      "id": "gh-20261129-mikel-brown-back-to-back",
+      "level": "reported",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "ミケル・ブラウンJr.、キャリア初のバック・ツー・バック出場へ　今夜のホーネッツ戦で",
+      "headlineEn": "Nets rookie Mikel Brown Jr. cleared for first back-to-back of his career tonight at Hornets",
+      "date": "2026-11-29",
+      "time": "02:55",
+      "ts": "2026-11-29T02:55:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/mikel-brown-cleared-to-play-back-to-back-games/92994318007/",
+      "reporter": "Brian Lewis",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ネッツの新人ミケル・ブラウンJr.は、今夜のホーネッツ戦でキャリア初のバック・ツー・バックに出場する見通し。地元記者のブライアン・ルイスが伝えた。",
+      "summaryEn": "Nets rookie Mikel Brown Jr. will play his first back-to-back of his career tonight against the Hornets, according to beat writer Brian Lewis.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-now-freed-070653975.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-mcbride-pubalgia",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マクブライド、診断名が左アスレチック・パバルジアに変更　スポーツヘルニアに類似、3試合欠場中も練習は継続",
+      "headlineEn": "McBride's diagnosis changed to left athletic pubalgia, similar to a sports hernia; out three games but still doing on-court work",
+      "date": "2026-11-29",
+      "time": "02:50",
+      "ts": "2026-11-29T02:50:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/11/knicks-notes-nba-cup-brunson-deficits-mcbride-shamet.html",
+      "reporter": "Jared Schwartz",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ニックスのマイルズ・マクブライドは、左内転筋の張りとされていた診断名が左アスレチック・パバルジアに変更された。スポーツヘルニアに似た症状で、昨季はスポーツヘルニアの手術後に28試合を欠場している。3試合連続欠場中だが、コートでの練習は続けている。",
+      "summaryEn": "Knicks guard Miles McBride's injury designation has changed from left adductor tightness to left athletic pubalgia, a condition similar to a sports hernia. He missed 28 games last season after sports hernia surgery. He has missed three straight games but is still doing on-court work."
+    },
+    {
       "id": "gh-20261130-gossip-bane-lifts-young",
       "level": "gossip",
       "teams": [
@@ -34,6 +667,272 @@
       "sourceName": "EssentiallySports",
       "url": "https://www.essentiallysports.com/nba-active-basketball-news-thats-on-them-trae-young-responds-to-wizards-fans-criticizing-their-own-team-after-defeat-to-magic/",
       "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-shaq-defends-kenny-smith",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "シャキール・オニール、ケニー・スミス擁護で「プレーしたことないならファンでいろ」",
+      "headlineEn": "Shaquille O'Neal defends Kenny Smith: 'U never played, so just be a fan'",
+      "summary": "ケニー・スミスの「レブロンの長寿はハンドチェック廃止のおかげ」という発言に、フィラデルフィアのスポーツ番組司会者DJイーストウッドが「作り話だ」と反論したところ、シャキール・オニールがコメント欄で「プレーしたこともないなら、ただのファンでいろ」と一蹴し、同僚を擁護した。",
+      "summaryEn": "After Philadelphia host DJ Eastwood dismissed Kenny Smith's claim that LeBron James's longevity owes to the end of hand-checking, Shaquille O'Neal jumped into the comments to defend his colleague: \"U never played dude so just be a fan.\"",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T01:54:03+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/u_never_played_dude_shaquille_oneal_fires_back_at_fan_to_defend_kenny_smiths_controversial_lebron_james_take/s1_17730_44631535",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-okpara-suspended-five-games",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "フェリックス・オクパラ、Gリーグでの殴打で5試合出場停止に",
+      "headlineEn": "Felix Okpara suspended five games for G League punch",
+      "summary": "ウィザーズのツーウェイ選手フェリックス・オクパラが、Gリーグでロブ・ディリングハムを殴ったとして5試合の出場停止処分を受けた。試合中に押された末の報復で、両者とも退場となっていた。",
+      "summaryEn": "Wizards two-way center Felix Okpara was suspended five games for punching Rob Dillingham in a G League game. The punch came after Dillingham shoved him, and both players were ejected.",
+      "date": "2026-11-29",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/wizards_rookie_felix_okpara_suspended_five_games_for_viral_g_league_punch/s1_17038_44633977",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-ball-out-kings",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、左足首の捻挫で月曜キングス戦も欠場",
+      "headlineEn": "LaMelo Ball out for Sunday's game vs. Kings with sprained left ankle",
+      "date": "2026-11-29",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/lamelo-ball-ankle-remains-out-sunday-vs-kings",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "水曜のサンダー戦で左足首を捻挫したラメロ・ボールが、金曜のグリズリーズ戦に続いて月曜のキングス戦も欠場する。先発はテレンス・シャノンJr.が務める見通し。",
+      "summaryEn": "LaMelo Ball, who sprained his left ankle in Wednesday's win over the Thunder, will miss Sunday's game against the Kings after also sitting out Friday's game against the Grizzlies. Terrence Shannon Jr. is expected to start in his place.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-mathurin-questionable-blazers",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリン、左足底筋膜炎から月曜ブレイザーズ戦は出場微妙",
+      "headlineEn": "Bennedict Mathurin questionable for Sunday's game vs. Trail Blazers with left plantar fasciitis",
+      "date": "2026-11-29",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/bennedict-mathurin-foot-questionable-vs-por",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ベネディクト・マサリンが左足の足底筋膜炎から、月曜のブレイザーズ戦は出場微妙となった。8試合連続で欠場しており、出場すれば約2週間ぶりの復帰となる。金曜のクリッパーズ戦は欠場が決まっていた。",
+      "summaryEn": "Bennedict Mathurin is questionable for Sunday's game against the Trail Blazers with left plantar fasciitis. He has missed eight straight games, so playing would be his first appearance in about two weeks. He was ruled out for Friday's game against the Clippers.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/pelicans-have-upgraded-bennedict-mathurin-left/93000906007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-santos-questionable-clippers",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ギー・サントス、左膝の痛みから月曜クリッパーズ戦は出場微妙",
+      "headlineEn": "Gui Santos questionable for Sunday's game vs. Clippers with left knee soreness",
+      "date": "2026-11-29",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/gui-santos-knee-questionable-sunday-vs-lac",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ギー・サントスが左膝の痛みのため、月曜のクリッパーズ戦は出場微妙となった。金曜のブレイザーズ戦で左膝を痛めて途中退場しており、8分間の出場で5得点だった。",
+      "summaryEn": "Gui Santos is questionable for Sunday's game against the Clippers with left knee soreness. He left Friday's game against the Trail Blazers with the knee injury after just eight minutes, scoring five points.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/the-warriors-have-listed-gui-santos-left-knee/93000884007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-niederhauser-questionable-warriors",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ヤニック・ニーダーハウザー、右足指の痛みで月曜ウォリアーズ戦を欠場　長期化の見込みなし",
+      "headlineEn": "Yanic Konan Niederhauser ruled out for Sunday's game at Warriors with right toe injury",
+      "date": "2026-11-29",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/yanic-konan-niederhauser-toe-questionable-sunday",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右足指の負傷のため出場微妙とされていたヤニック・ニーダーハウザーが、月曜のウォリアーズ戦を欠場すると、ESPNのオーム・ヤングミサク記者が伝えた。金曜のペリカンズ戦で右足指を痛めて途中退場していた。タイ・ルーHCは長期離脱につながるものではないとの見通しを示した。",
+      "summaryEn": "Yanic Konan Niederhauser, listed as questionable with a right toe injury, has been ruled out for Sunday's game at the Warriors, ESPN's Ohm Youngmisuk reports. He left Friday's game against the Pelicans with the injury. Head coach Ty Lue said it is not expected to keep him out for an extended time.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/yanic-konan-niederhauser-right-toe-soreness-is/93000881007/"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/29/ty-lue-said-yanic-konan-niederhausers-right-toe/93011908007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261129-gossip-bonzi-wells-miller",
+      "level": "gossip",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ボンジ・ウェルズ、ブラッド・ミラーとの乱闘寸前エピソードを告白",
+      "headlineEn": "Bonzi Wells recalls nearly fighting Brad Miller over locker-room prank",
+      "summary": "マイク・ビビーのポッドキャストで、ボンジ・ウェルズがキングス時代の裏話を披露した。ふざけ合いの最中にブラッド・ミラーが水を顔に吹きかけ、怒ったウェルズはホテルまで追いかけようとしたが、ビビーらが止めに入った。20年以上たった今は笑い話で、ミラーとは友人関係だという。",
+      "summaryEn": "On Mike Bibby’s podcast, Bonzi Wells shared a Kings locker-room story: Brad Miller spat water in his face during horseplay, and a furious Wells went looking for him at the team hotel before Bibby and others stepped in. More than 20 years on, they laugh about it and remain friends.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T05:14:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/old-school/bonzi-wells-recalls-nearly-fighting-kings-teammate-brad-miller",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-bamba-mykhailiuk-questionable-suns",
+      "level": "official",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "モー・バンバ、スビ・ミハイリュクが月曜サンズ戦は出場微妙",
+      "headlineEn": "Mo Bamba, Svi Mykhailiuk questionable Sunday vs. Suns",
+      "date": "2026-11-29",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-28_07_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ジャズのモー・バンバ（体調不良）とスビ・ミハイリュク（左ふくらはぎの肉離れ）が、月曜のサンズ戦は出場微妙とされた。ミハイリュクは金曜のナゲッツ戦で28分出場し18得点を挙げていた。バンバは金曜のナゲッツ戦を体調不良で欠場した。NBA公式インジャリーレポートによる。",
+      "summaryEn": "Jazz center Mo Bamba (illness) and wing Svi Mykhailiuk (left calf strain) are listed as questionable for Sunday's game against the Suns, per the NBA's official injury report. Mykhailiuk played 28 minutes and scored 18 points in Friday's loss to the Nuggets, while Bamba missed that game with an illness."
+    },
+    {
+      "id": "gh-20261129-gossip-bane-young-lift",
+      "level": "gossip",
+      "teams": [
+        "ORL",
+        "WAS"
+      ],
+      "headline": "デズモンド・ベイン、トレイ・ヤングを抱え上げる珍場面　ファン爆笑「ほぼいじめ」",
+      "headlineEn": "Desmond Bane lifts Trae Young off the floor in bizarre scramble as fans crack up",
+      "summary": "マジック対ウィザーズ戦の第3Q、ルーズボールの奪い合いでベインがボールを離さず、ヤングをそのまま持ち上げた。両者にテクニカルファウル。映像はXで拡散し、そばで笑うフランツ・ワグナーの姿も話題になった。",
+      "summaryEn": "In the third quarter against the Wizards, Bane refused to let go of a loose ball and lifted Young clean off the floor. Both were hit with technicals, and the clip went viral on X — as did Franz Wagner grinning nearby.",
+      "date": "2026-11-29",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/lowkey-bullying-franz-wagner-smiling-nba-desmond-bane-trae-young/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-porter-williams-wwe",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "CHA"
+      ],
+      "headline": "マイケル・ポーターJr.とグラント・ウィリアムズがもみ合い　ファン「WWE状態」と大喜利",
+      "headlineEn": "Michael Porter Jr. and Grant Williams tangle as fans turn scrap into WWE jokes",
+      "summary": "ネッツ対ホーネッツ戦の第3Q、ポーターJr.とウィリアムズが絡み合って倒れ込み、両者にテクニカルファウル。映像が拡散すると、ファンはDDTやRKOなどプロレス技になぞらえて大喜利状態になった。退場者はなく、両者とも第4Qに復帰した。",
+      "summaryEn": "In the third quarter against the Hornets, Porter Jr. and Williams got tangled up and tumbled to the floor, earning double technicals. Fans online turned the clip into a wrestling joke fest, comparing it to a DDT and an RKO. Neither was ejected, and both returned in the fourth quarter.",
+      "date": "2026-11-29",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/porter-williams-scuffle-fans-react/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-lebron-ryan-clark",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ライアン・クラークの動画を絶賛「最高だ！」　ファンも便乗",
+      "headlineEn": "LeBron James hails Ryan Clark's viral video: \"Absolutely amazing!\"",
+      "summary": "元NFL選手ライアン・クラークがベアーズのケイレブ・ウィリアムズを称える動画を投稿すると、レブロン・ジェームズが「最高だ！どんどん行け！」とXで反応した。ファンからは「キングのお墨付き」との声が上がった。",
+      "summaryEn": "After former NFL star Ryan Clark posted a video celebrating Bears QB Caleb Williams, LeBron James replied on X, \"This is absolutely amazing bro! Keep going UP!\" Fans chimed in with \"Stamped by the King.\"",
+      "date": "2026-11-29",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/lebron-james-ryan-clark-fans-react/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-durant-brooks-bridges-audio",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHX"
+      ],
+      "headline": "ケビン・デュラントとサンズ勢の口論、音声解析で暴言の応酬が明らかに",
+      "headlineEn": "Audio breakdown reveals profane Durant–Suns exchange",
+      "summary": "11月25日のロケッツ対サンズ戦終盤、デュラントとディロン・ブルックス、マイルズ・ブリッジズの口論を放送映像から解析した動画が拡散した。記事は非公式の解読であることを明記しつつ、元チームメート同士の確執が新たな章に入ったと伝えている。",
+      "summaryEn": "A video breaking down broadcast footage of the late-game clash between Durant, Dillon Brooks and Miles Bridges in the November 25 Rockets–Suns game has gone viral. The report notes the reading is unofficial, but says the feud between the former teammates has entered a new chapter.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T20:30:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-tryna-be-a-big-bully-audio-reveals-kevin-durant-s-profane-argument-with-phoenix-suns-duo/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261130-gossip-doncic-fan-new-video",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "SAS"
+      ],
+      "headline": "ルカ・ドンチッチとスパーズファンの騒動、新映像で見方が一転　NBAが調査へ",
+      "headlineEn": "New video flips the Doncic–Spurs fan story as NBA opens review",
+      "summary": "スパーズ戦後にファンに押されたドンチッチだが、新たな映像ではドンチッチが先にファンへ中指を立て、リストバンドを投げていたことが判明した。本人は「いつものファンサービス」と説明し、NBAが経緯の調査に入るという。",
+      "summaryEn": "New footage shows Doncic flipping off the Spurs fan and tossing his wristband toward her before she shoved him. Doncic called it his usual fan gesture, and the NBA is now reviewing the incident.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T21:53:30+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-luka-doncic-spurs-fan-twist/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261129-gossip-young-same-old-wizards",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "トレイ・ヤング、ファンの「昔のウィザーズ」呼ばわりに反論",
+      "headlineEn": "Trae Young fires back at 'same old Wizards' label from frustrated fans",
+      "summary": "マジックに116-91で大敗し、ホームのファンからブーイングを浴びたウィザーズ。試合後、トレイ・ヤングは「昔のウィザーズと同じ」という声に「それはファンの見方だ」と反論し、新チームには時間が必要だと訴えた。",
+      "summaryEn": "After the Wizards fell 116-91 to the Magic amid home boos, Trae Young pushed back on fans calling them the 'same old Wizards,' saying that's their perception and the new group needs time to come together.",
+      "date": "2026-11-29",
+      "ts": "2026-11-29T22:45:02+09:00",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/230810-trae-young-i-feel-bad-for-fans-who-think-were-the-same-old-wizards",
+      "genre": "ドロドロ",
       "top": false
     },
     {
