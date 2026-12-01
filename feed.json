@@ -309,7 +309,7 @@
     },
     {
       "id": "gh-20261201-edwards-blue-coats",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "PHI"
       ],
@@ -473,7 +473,7 @@
     },
     {
       "id": "gh-20261201-duren-gleague-cruise",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "DET"
       ],
@@ -635,8 +635,7 @@
     },
     {
       "id": "gh-20261201-rss-players-of-week",
-      "level": "rumor",
-      "provisional": true,
+      "level": "reported",
       "teams": [
         "MIA",
         "SAS"
@@ -2415,7 +2414,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-01T11:49:06+09:00",
+  "updatedAt": "2026-12-01T11:56:21+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
