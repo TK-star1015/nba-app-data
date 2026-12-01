@@ -62,7 +62,7 @@
   },
   {
    "id": "gh-20261201-rss-silver-expansion-vegas-seattle",
-   "level": "rumor",
+   "level": "reported",
    "teams": [],
    "headline": "シルバー総裁、ラスベガスとシアトルへの拡張に注力　メキシコシティは5年以内はなし",
    "headlineEn": "Silver: NBA 'very focused' on expansion to Las Vegas, Seattle",
@@ -74,7 +74,6 @@
    "reporter": "Rory Maher",
    "category": "話題",
    "top": false,
-   "provisional": true,
    "summary": "マイアミでの2028年オールスター開催発表の会見後、シルバー総裁がESPNの取材に対し、リーグはラスベガスとシアトルへの拡張に「非常に注力している」と語った。メキシコシティについては「今後5年以内に実現する可能性は低い」とし、次の拡張フェーズの対象外との見方を示した。具体的な拡張時期は示されていない。",
    "summaryEn": "After announcing Miami as host of the 2028 All-Star Weekend, commissioner Adam Silver told ESPN the league is 'very focused' on expanding to Las Vegas and Seattle. He added that Mexico City is unlikely to happen within the next five years and is not part of the next phase of expansion. No specific timeline for expansion was given."
   },
@@ -241,7 +240,7 @@
   },
   {
    "id": "gh-20261201-rss-silver-shortening-games",
-   "level": "rumor",
+   "level": "reported",
    "teams": [],
    "headline": "シルバー総裁、怪我防止へ試合時間の短縮に前向き　82試合制の短縮は否定",
    "headlineEn": "Silver 'open-minded' about shortening games to limit injuries; no plan to cut 82-game season",
@@ -253,7 +252,6 @@
    "reporter": "Cameron Wolfe",
    "category": "話題",
    "top": false,
-   "provisional": true,
    "summary": "マイアミでアダム・シルバー総裁がESPNに対し、スター選手の負傷を減らす目的でNBAの試合時間の短縮に前向きだと述べた。NBAは世界で唯一48分制のバスケットボールだとしつつ、短縮してもスターの出場時間が減るとは限らないとして慎重に検討する姿勢を示した。82試合制の短縮については直ちに計画はないとした。あわせて2028年のオールスターを2月20日にマイアミで開催すると発表した。",
    "summaryEn": "NBA commissioner Adam Silver told ESPN in Miami he is open-minded about shortening games to reduce star-player injuries, noting the NBA is the only 48-minute game in the world, while cautioning that shorter games may not cut stars' minutes. He said there is no immediate plan to shorten the 82-game season. He also announced the 2028 All-Star Game will be held in Miami on Feb. 20, 2028."
   },
@@ -325,7 +323,7 @@
   },
   {
    "id": "gh-20261201-rss-cavs-shoppers",
-   "level": "rumor",
+   "level": "reported",
    "teams": [
     "CLE"
    ],
@@ -337,7 +335,6 @@
    "sourceName": "Yahoo Sports",
    "url": "https://sports.yahoo.com/general/articles/cavs-surprise-shoppers-back-covering-231407142.html",
    "category": "話題",
-   "provisional": true,
    "top": false,
    "summary": "キャバリアーズの選手2人がGiant Eagleの店舗を訪れ、買い物客の食料品代を全額負担するサプライズを行った。地域への恩返しの一環として、買い物客を驚かせた。",
    "summaryEn": "Two Cleveland Cavaliers players surprised shoppers at a Giant Eagle store by covering the cost of their groceries, a give-back gesture to the community."
@@ -1261,8 +1258,7 @@
   },
   {
    "id": "gh-20261130-rss-smart-lakers-disappointed",
-   "level": "rumor",
-   "provisional": true,
+   "level": "reported",
    "teams": [
     "LAL",
     "HOU"
@@ -1282,8 +1278,7 @@
   },
   {
    "id": "gh-20261130-rss-doncic-simpsons-cameo",
-   "level": "rumor",
-   "provisional": true,
+   "level": "reported",
    "teams": [
     "LAL"
    ],
@@ -1382,8 +1377,7 @@
   },
   {
    "id": "gh-20261130-rss-lakers-doncic-trash-talk",
-   "level": "rumor",
-   "provisional": true,
+   "level": "reported",
    "teams": [
     "LAL",
     "MEM"
@@ -2515,7 +2509,7 @@
    ]
   }
  ],
- "updatedAt": "2026-12-01T13:29:28+09:00",
+ "updatedAt": "2026-12-01T13:32:51+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
