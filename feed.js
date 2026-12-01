@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261201-knicks-white-house-no-visit",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス選手たちがホワイトハウス訪問を見送りへ",
+      "headlineEn": "Knicks players decide against White House visit",
+      "date": "2026-12-01",
+      "time": "04:09",
+      "ts": "2026-12-01T04:09:36+09:00",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/11/30/sports/knicks-players-decide-against-white-house-championship-visit/",
+      "reporter": "Stefan Bondy",
+      "category": "話題",
+      "top": false,
+      "summary": "2025-26シーズンの優勝を記念するホワイトハウス訪問について、ニックスの選手たちが訪問を見送ることを決めたとNYポストが報じた。オーナーのジェームズ・ドーラン氏は6月に訪問すると発表していたが、選手たちには事前に相談がなかったという。マイク・ブラウンHCは9月のキャンプ時点で「まだ決まっていない」と話していた。",
+      "summaryEn": "The Knicks players have decided against visiting the White House to commemorate their 2025-26 championship, the New York Post reported. Owner James Dolan announced the trip in June, but the players had not been consulted beforehand. Head coach Mike Brown said at training camp in September that the visit was still undecided."
+    },
+    {
       "id": "gh-20261201-riley-giannis-bam-top-five",
       "level": "reported",
       "teams": [
@@ -2576,7 +2595,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T00:58:00+09:00",
+  "updatedAt": "2026-12-02T01:08:29+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
