@@ -2469,9 +2469,53 @@
    ],
    "genre": "ほのぼの",
    "top": false
+  },
+  {
+   "id": "gh-20261129-lavine-denies-want-out",
+   "level": "reported",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "ザック・ラビーン、退団希望報道を否定　キングスは放出に前向きとの見方も",
+   "headlineEn": "LaVine denies wanting out; Kings believed quite willing to trade him",
+   "date": "2026-11-29",
+   "time": "07:33",
+   "ts": "2026-11-29T07:33:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/",
+   "category": "トレード",
+   "top": false,
+   "summary": "キングスのザック・ラビーンが、退団を希望しているとの報道を自ら否定した。シカゴ・サンタイムズのジョー・カウリー記者が「これまでで最も不満」と報じたことを受け、ラビーンはSNSで「本人か代理人から聞いた話でなければ偽物だ」と投稿した。ラビーンもサボニスも正式なトレード要求は出していない。その後、マーク・スタイン記者とジェイク・フィッシャー記者は、対戦チームが「キングスは条件が合えばラビーン放出にかなり前向き」と見ていると報じた。ただし今季4890万ドルの給与が大きく、トレードもバイアウトも成立は難しいとされる。",
+   "summaryEn": "Sacramento Kings guard Zach LaVine has denied reports that he wants out. After Chicago Sun-Times reporter Joe Cowley reported LaVine is \"as unhappy as he's ever been,\" LaVine posted that anything not heard from him or his representation is false. Neither LaVine nor Domantas Sabonis has formally requested a trade. Marc Stein and Jake Fischer later reported that rival teams believe the Kings are quite willing to trade LaVine for a decent offer, though his $48.9 million salary makes both a trade and a buyout difficult to construct.",
+   "related": [
+    {
+     "label": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/bulls/2026/11/27/bulls-brass-trade-flexibility-strike-when-time-right"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288269/Zach-LaVine-Shoots-Down-Report-Hes-Unhappy-In-Sacramento"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288283/Kings-Believed-To-Be-Willing-To-Trade-Zach-LaVine"
+    },
+    {
+     "label": "Global Sports Archive",
+     "url": "https://globalsportsarchive.com/news-article/basketball/sacramento-kings:-domantas-sabonis-attempts-to-block-out-trade-rumors/169884/"
+    },
+    {
+     "label": "Heavy",
+     "url": "https://heavy.com/sports/nba/sacramento-kings/bad-news-for-zach-lavine-suitors/"
+    }
+   ]
   }
  ],
- "updatedAt": "2026-12-01T12:34:19+09:00",
+ "updatedAt": "2026-12-01T13:29:28+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
