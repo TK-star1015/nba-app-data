@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261202-giddey-available-knicks",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ジョシュ・ギディ、水曜ニックス戦に出場可能へ　右足首の痛みから復帰",
+   "headlineEn": "Josh Giddey available for Tuesday vs. Knicks after ankle soreness",
+   "date": "2026-12-02",
+   "time": "02:15",
+   "ts": "2026-12-02T02:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_15PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "右足首の痛みでペイサーズ戦を欠場したブルズのジョシュ・ギディが、日本時間12月2日（水）のホームでのニックス戦で出場可能となった。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後0時15分版）で、出場見込みから出場可能へ格上げされた。練習にも参加しており、1試合の欠場で復帰する。",
+   "summaryEn": "Bulls guard Josh Giddey, out for Saturday's game against the Pacers with right ankle soreness, has been upgraded to available for Tuesday's home game against the Knicks (Wednesday JST), per the latest edition of the NBA's official injury report (12:15 p.m. ET, Dec. 1). He had previously been listed as probable after practicing on Monday, and returns after missing one game.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/player/josh-giddey-5366"
+    }
+   ]
+  },
+  {
    "id": "gh-20261202-raynaud-nearing-return",
    "level": "reported",
    "teams": [
@@ -2615,7 +2640,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T01:29:39+09:00",
+ "updatedAt": "2026-12-02T02:40:41+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2653,6 +2678,7 @@ window.NBA_FEED = {
   "gh-20261129-santos-questionable-clippers",
   "gh-20261129-rss-knicks-cup-elimination",
   "gh-20261129-gossip-okpara-suspended-five-games",
-  "gh-20261201-pelicans-kings-injury-report"
+  "gh-20261201-pelicans-kings-injury-report",
+  "gh-20261201-giddey-practices-monday"
  ]
 };
