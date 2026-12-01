@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261202-alexander-walker-questionable-heat",
+   "level": "official",
+   "teams": [
+    "ATL"
+   ],
+   "headline": "ニキール・アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル",
+   "headlineEn": "Nickeil Alexander-Walker questionable for Tuesday at Heat with illness",
+   "date": "2026-12-02",
+   "time": "03:00",
+   "ts": "2026-12-02T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ホークスのニキール・アレクサンダー＝ウォーカーが体調不良のため、水曜（日本時間）のヒート戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後1時版）で新たに掲載された。",
+   "summaryEn": "Hawks guard Nickeil Alexander-Walker is listed as questionable for Tuesday's game at the Heat (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (1:00 p.m. ET, Dec. 1). He is a new addition to the report.",
+   "roomHeads": {
+    "ATL": "アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル"
+   },
+   "roomHeadsEn": {
+    "ATL": "Alexander-Walker questionable at Heat with illness"
+   }
+  },
+  {
    "id": "gh-20261201-gossip-wagner-fan-exchange",
    "level": "gossip",
    "teams": [
@@ -616,23 +641,23 @@ window.NBA_FEED = {
    "teams": [
     "MIA"
    ],
-   "headline": "ヤニス・アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場微妙　ペレ・ラーソンも左股関節の炎症で出場疑問、ウィギンズとフォンテッキオは出場可能",
-   "headlineEn": "Giannis Antetokounmpo questionable for Tuesday vs. Hawks with left posterior tibialis tightness; Pelle Larsson questionable with left hip inflammation; Wiggins, Fontecchio available",
+   "headline": "ヤニス・アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場見込みに格上げ　ペレ・ラーソンも左股関節の炎症でクエスチョナブル、ウィギンズとフォンテッキオは出場可能",
+   "headlineEn": "Giannis Antetokounmpo upgraded to probable for Tuesday vs. Hawks with left posterior tibialis tightness; Pelle Larsson questionable with left hip inflammation; Wiggins, Fontecchio available",
    "date": "2026-12-01",
    "time": "07:27",
    "ts": "2026-12-01T07:27:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_15PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_01_00PM.pdf",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため水曜（日本時間）のホークス戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間11月30日午後5時15分版）によるもので、日曜のキャバリアーズ戦で左アキレス腱の違和感から先発を外れたばかりのアデトクンボに、新たな箇所の不調が記載された。ペレ・ラーソンも左股関節の炎症で出場微妙とされ、アンドリュー・ウィギンズ（右足首のインピンジメント）とシモーネ・フォンテッキオ（両足の炎症・痛み）は出場可能となった。",
-   "summaryEn": "Heat star Giannis Antetokounmpo is listed as questionable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (5:15 p.m. ET, Nov. 30). It is a new issue for Antetokounmpo, who was a late scratch from Sunday's game against the Cavaliers with left Achilles discomfort. Pelle Larsson is also questionable with left hip inflammation, while Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot inflammation/soreness) are available.",
+   "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため水曜（日本時間）のホークス戦は出場見込み（プロバブル）に格上げされた（NBA公式インジャリーレポート最新版＝米東部時間12月1日午後1時版、前版では出場微妙）。日曜のキャバリアーズ戦で左アキレス腱の違和感から先発を外れたばかりのアデトクンボに、新たな箇所の不調が記載された。ペレ・ラーソンも左股関節の炎症で出場微妙とされ、アンドリュー・ウィギンズ（右足首のインピンジメント）とシモーネ・フォンテッキオ（両足の炎症・痛み）は出場可能となった。",
+   "summaryEn": "Heat star Giannis Antetokounmpo has been upgraded to probable for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (1:00 p.m. ET, Dec. 1); he was listed as questionable in the previous edition. It is a new issue for Antetokounmpo, who was a late scratch from Sunday's game against the Cavaliers with left Achilles discomfort. Pelle Larsson is also questionable with left hip inflammation, while Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot inflammation/soreness) are available.",
    "roomHeads": {
-    "MIA": "アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場微妙　ラーソンも出場疑問、ウィギンズとフォンテッキオは出場可能"
+    "MIA": "アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場見込みに格上げ　ラーソンもクエスチョナブル、ウィギンズとフォンテッキオは出場可能"
    },
    "roomHeadsEn": {
-    "MIA": "Antetokounmpo questionable vs. Hawks with left posterior tibialis tightness; Larsson also questionable; Wiggins, Fontecchio available"
+    "MIA": "Antetokounmpo upgraded to probable vs. Hawks with left posterior tibialis tightness; Larsson also questionable; Wiggins, Fontecchio available"
    }
   },
   {
@@ -2657,7 +2682,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T02:58:19+09:00",
+ "updatedAt": "2026-12-02T03:09:02+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2698,4 +2723,5 @@ window.NBA_FEED = {
   "gh-20261201-pelicans-kings-injury-report",
   "gh-20261201-giddey-practices-monday"
  ]
-};
+}
+;
