@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-rss-jokic-nuggets",
+      "level": "reported",
+      "provisional": true,
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ヨキッチと低迷ナゲッツ、今夏の去就が焦点に",
+      "headlineEn": "Jokic and the struggling Nuggets face questions over his summer future",
+      "summary": "2023年の王者ナゲッツは、オフシーズンに大きな動きがなかったこともありスロースタートに苦しんでいる。ヨキッチは今夏に契約のオプトアウトを選べる可能性があり、その去就が焦点になっている。",
+      "summaryEn": "The 2023 champion Nuggets are off to a slow start after a quiet offseason. Jokic could opt out of his contract this summer, putting his future in focus.",
+      "date": "2026-12-02",
+      "time": "21:25",
+      "ts": "2026-12-02T21:25:59+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
+      "category": "分析",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-rss-power-rankings",
+      "level": "reported",
+      "provisional": true,
+      "headline": "ESPNパワーランキング更新、30チームの課題を分析",
+      "headlineEn": "ESPN updates Power Rankings, examining all 30 teams' weaknesses",
+      "summary": "ESPNが30チームのパワーランキングを更新した。インサイダー陣が各チームの課題を分析している。",
+      "summaryEn": "ESPN has updated its 30-team Power Rankings. The network's insiders examine what's plaguing each team.",
+      "date": "2026-12-02",
+      "time": "21:25",
+      "ts": "2026-12-02T21:25:13+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
+      "category": "分析",
+      "top": false
+    },
+    {
       "id": "gh-20261202-gossip-curry-williams-seat",
       "level": "gossip",
       "teams": [
@@ -2622,7 +2657,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T20:57:45+09:00",
+  "updatedAt": "2026-12-02T21:57:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
