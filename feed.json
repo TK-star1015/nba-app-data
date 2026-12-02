@@ -22,6 +22,44 @@
       "top": false
     },
     {
+      "id": "gh-20261202-rss-acuff-jordan",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "新人ダリウス・アカフ、20試合でジョーダン以来の数字",
+      "headlineEn": "Rookie Darius Acuff Jr. posting numbers not seen since Jordan",
+      "date": "2026-12-02",
+      "time": "22:18",
+      "ts": "2026-12-02T22:18:36+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "キングスの新人ポイントガード、ダリウス・アカフがデビューから20試合でマイケル・ジョーダン以来となる数字を記録している。ルーキーながら歴史的なスタートを切ったアカフの活躍を伝える記事。",
+      "summaryEn": "Kings rookie point guard Darius Acuff Jr. is putting up numbers through his first 20 games not seen since Michael Jordan. A look at the rookie's historic start to his NBA career."
+    },
+    {
+      "id": "gh-20261202-rss-lendeborg-curry",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "新人レンデボルグ、カリー不在でNBAを学ぶ",
+      "headlineEn": "Rookie Lendeborg learning NBA life without Curry",
+      "date": "2026-12-02",
+      "time": "22:18",
+      "ts": "2026-12-02T22:18:14+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "ウォリアーズの新人ヤクセル・レンデボルグが、ステフィン・カリー不在の期間にNBAでの生活を学んだと語る。カリーの復帰を前に、スター不在のチームで得た経験を振り返る記事。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg says he has learned what NBA life is like without Stephen Curry, and is ready for the star's return after experiencing the team without him."
+    },
+    {
       "id": "gh-20261202-rss-jokic-nuggets",
       "level": "reported",
       "provisional": true,
@@ -61,106 +99,6 @@
           "url": "https://sports.yahoo.com/nba/articles/nba-week-6-power-rankings-124732774.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261202-gossip-curry-williams-seat",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、ベンチ席をブランドン・ウィリアムズに譲る",
-      "headlineEn": "Stephen Curry gives up his bench seat for Brandon Williams",
-      "summary": "ジャズ戦で欠場中のカリーは、コートから戻って座る場所がなかったブランドン・ウィリアムズに自分のベンチ席を譲り、立ち上がって手助けした。動画が拡散され、ファンからは「だからカリーが愛される」と称賛の声が上がった。",
-      "summaryEn": "Sidelined for the Jazz game, Curry stood up and offered his bench seat to Brandon Williams, who had come off the court with nowhere to sit. The clip went viral, with fans praising Curry as the reason 'we love Steph.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T18:37:21+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-this-why-we-love-steph-curry-warriors-fans-praise-star-for-not-letting-brandon-williams-sit-on-the-floor",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-ayesha-curry-oxtail",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "アイーシャ・カリー、留守を問うファンに「家でオックステールを作っている」",
-      "headlineEn": "Ayesha Curry has perfect reply to fan asking where she is",
-      "summary": "クリッパーズ戦の前、ステフィン・カリーが3人の子どもを連れてアリーナ入りする動画がNBAのインスタグラムに投稿された。妻の姿が見えないことを問うコメントに、アイーシャは「家で赤ちゃんと一緒にいて、家族のためにオックステールを作っている」と返した。",
-      "summaryEn": "Ahead of the Clippers game, the NBA posted a video of Stephen Curry arriving at the arena with three of his children. When a commenter asked where his wife was, Ayesha replied she was 'at home with the baby and making oxtail so my family can eat well when they get home.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T15:58:31+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-ayesha-curry-has-perfect-response-troll-questioning-her-absence-steph-curry-makes-game-day-entrance-with-kids",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-miller-fan-dm",
-      "level": "gossip",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "ブランドン・ミラー、DMの罵倒に「2億ドルと20ドル」で反論",
-      "headlineEn": "Brandon Miller claps back at heckling fan: '$200M vs. $20'",
-      "summary": "ネッツ戦で1本中14本の不振に終わったミラーのDMに、ファンが「ホーネッツを去れ」と罵倒のメッセージを送った。ミラーは「君には僕のできることはできない」と返し、「2億ドルと20ドル。僕の会話には入れない」と締めくくった。",
-      "summaryEn": "After Miller shot 1-of-14 in the loss to the Nets, a fan DM'd him telling him to 'leave the Hornets.' Miller fired back — 'You could never do what I do' — and closed with '200Ms… 20 dollars. You not in my convo, gang. Be a fan.'",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T16:57:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/brandon-miller-flexed-his-209-m-contract-after-a-fan-called-him-out",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-eddie-johnson-arenas-homework",
-      "level": "gossip",
-      "teams": [],
-      "headline": "エディ・ジョンソン、アリーナスに反論「宿題をしてこい」",
-      "headlineEn": "Eddie Johnson fires back at Gilbert Arenas: 'Do your homework'",
-      "summary": "ドレイモンド・グリーンの殿堂入りをめぐる論争から、アリーナスがジョンソンを「オフェンスでは自分のレベルにない」と発言。ジョンソンはXで反論し、アリーナスの通算フィールドゴール成功率42%とプレーオフ成績を持ち出して「宿題をしてこい」と返した。",
-      "summaryEn": "After Gilbert Arenas said Eddie Johnson 'wasn't on his level offensively' in the Draymond Green Hall of Fame debate, Johnson fired back on X, citing Arenas's career 42% field-goal shooting and playoff record and telling him to 'do your homework.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T14:33:21+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/do-your-homework-nba-legend-eddie-johnson-fires-back-at-viral-clip-from-gil-s-arena-12405456",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-spencer-bottle-fan",
-      "level": "gossip",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "キャム・スペンサー、蹴ったボトルがファンに直撃　すぐさま謝罪",
-      "headlineEn": "Cam Spencer's kicked bottle hits fan after loss; apologizes at once",
-      "summary": "76ers戦の敗戦後、ロッカールームへ向かう途中で苛立ったスペンサーが蹴ったボトルが、スタンドのファンに当たった。気づいたスペンサーはすぐさま両手を挙げて謝罪した。",
-      "summaryEn": "After the Grizzlies' loss to the 76ers, a frustrated Cam Spencer kicked a bottle on his way to the locker room and it struck a fan in the stands. Realizing what happened, Spencer immediately raised both hands to apologize.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T13:34:54+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/memphis-grizzlies/guard-hits-fan-with-bottle/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-cavs-fan-half-court-10000",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "キャブズのファン、ハーフコートショットを決め1万ドル獲得",
-      "headlineEn": "Cavs fan sinks half-court shot to win $10,000",
-      "summary": "ペイサーズ戦のブレイク中、ファンがハーフコートから放ったシュートがバックボード経由で決まり、賞金1万ドルを獲得した。会場は大歓声に包まれ、ネットでは「キャブズと契約すべき」との声も上がった。",
-      "summaryEn": "During a break in the Cavs' game against the Pacers, a fan sank a half-court shot off the glass to win $10,000. The arena erupted, and fans online joked the Cavs should sign him.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T12:38:07+09:00",
-      "sourceName": "Cavs Nation",
-      "url": "https://cavsnation.com/news/cavs-news-fan-brings-house-down-wild-bank-shot-win-10000",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261202-josh-green-exits-warriors-ankle",
@@ -1040,6 +978,89 @@
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
         }
       ]
+    },
+    {
+      "id": "gh-20261202-gossip-curry-williams-seat",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、ベンチ席をブランドン・ウィリアムズに譲る",
+      "headlineEn": "Stephen Curry gives up his bench seat for Brandon Williams",
+      "summary": "ジャズ戦で欠場中のカリーは、コートから戻って座る場所がなかったブランドン・ウィリアムズに自分のベンチ席を譲り、立ち上がって手助けした。動画が拡散され、ファンからは「だからカリーが愛される」と称賛の声が上がった。",
+      "summaryEn": "Sidelined for the Jazz game, Curry stood up and offered his bench seat to Brandon Williams, who had come off the court with nowhere to sit. The clip went viral, with fans praising Curry as the reason 'we love Steph.'",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T18:37:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-this-why-we-love-steph-curry-warriors-fans-praise-star-for-not-letting-brandon-williams-sit-on-the-floor",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-ayesha-curry-oxtail",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "アイーシャ・カリー、留守を問うファンに「家でオックステールを作っている」",
+      "headlineEn": "Ayesha Curry has perfect reply to fan asking where she is",
+      "summary": "クリッパーズ戦の前、ステフィン・カリーが3人の子どもを連れてアリーナ入りする動画がNBAのインスタグラムに投稿された。妻の姿が見えないことを問うコメントに、アイーシャは「家で赤ちゃんと一緒にいて、家族のためにオックステールを作っている」と返した。",
+      "summaryEn": "Ahead of the Clippers game, the NBA posted a video of Stephen Curry arriving at the arena with three of his children. When a commenter asked where his wife was, Ayesha replied she was 'at home with the baby and making oxtail so my family can eat well when they get home.'",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T15:58:31+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-ayesha-curry-has-perfect-response-troll-questioning-her-absence-steph-curry-makes-game-day-entrance-with-kids",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-eddie-johnson-arenas-homework",
+      "level": "gossip",
+      "teams": [],
+      "headline": "エディ・ジョンソン、アリーナスに反論「宿題をしてこい」",
+      "headlineEn": "Eddie Johnson fires back at Gilbert Arenas: 'Do your homework'",
+      "summary": "ドレイモンド・グリーンの殿堂入りをめぐる論争から、アリーナスがジョンソンを「オフェンスでは自分のレベルにない」と発言。ジョンソンはXで反論し、アリーナスの通算フィールドゴール成功率42%とプレーオフ成績を持ち出して「宿題をしてこい」と返した。",
+      "summaryEn": "After Gilbert Arenas said Eddie Johnson 'wasn't on his level offensively' in the Draymond Green Hall of Fame debate, Johnson fired back on X, citing Arenas's career 42% field-goal shooting and playoff record and telling him to 'do your homework.'",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T14:33:21+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/do-your-homework-nba-legend-eddie-johnson-fires-back-at-viral-clip-from-gil-s-arena-12405456",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-spencer-bottle-fan",
+      "level": "gossip",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャム・スペンサー、蹴ったボトルがファンに直撃　すぐさま謝罪",
+      "headlineEn": "Cam Spencer's kicked bottle hits fan after loss; apologizes at once",
+      "summary": "76ers戦の敗戦後、ロッカールームへ向かう途中で苛立ったスペンサーが蹴ったボトルが、スタンドのファンに当たった。気づいたスペンサーはすぐさま両手を挙げて謝罪した。",
+      "summaryEn": "After the Grizzlies' loss to the 76ers, a frustrated Cam Spencer kicked a bottle on his way to the locker room and it struck a fan in the stands. Realizing what happened, Spencer immediately raised both hands to apologize.",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T13:34:54+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/memphis-grizzlies/guard-hits-fan-with-bottle/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-cavs-fan-half-court-10000",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャブズのファン、ハーフコートショットを決め1万ドル獲得",
+      "headlineEn": "Cavs fan sinks half-court shot to win $10,000",
+      "summary": "ペイサーズ戦のブレイク中、ファンがハーフコートから放ったシュートがバックボード経由で決まり、賞金1万ドルを獲得した。会場は大歓声に包まれ、ネットでは「キャブズと契約すべき」との声も上がった。",
+      "summaryEn": "During a break in the Cavs' game against the Pacers, a fan sank a half-court shot off the glass to win $10,000. The arena erupted, and fans online joked the Cavs should sign him.",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T12:38:07+09:00",
+      "sourceName": "Cavs Nation",
+      "url": "https://cavsnation.com/news/cavs-news-fan-brings-house-down-wild-bank-shot-win-10000",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261202-gossip-kwame-brown-stephen-a",
@@ -2199,6 +2220,23 @@
       "summaryEn": "ESPN's Brian Windhorst said on The Hoop Collective podcast that Anthony Davis will not apply pressure to the Wizards over his contract, sticking with his start-of-season approach of continuing to play and letting the team lead. Davis holds a $62 million player option for 2027-28. Tim MacMahon suggested the patience reflects that Davis and Klutch do not currently have a landing spot with an extension in place."
     },
     {
+      "id": "gh-20261202-gossip-miller-fan-dm",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ブランドン・ミラー、DMの罵倒に「2億ドルと20ドル」で反論",
+      "headlineEn": "Brandon Miller claps back at heckling fan: '$200M vs. $20'",
+      "summary": "ネッツ戦で1本中14本の不振に終わったミラーのDMに、ファンが「ホーネッツを去れ」と罵倒のメッセージを送った。ミラーは「君には僕のできることはできない」と返し、「2億ドルと20ドル。僕の会話には入れない」と締めくくった。",
+      "summaryEn": "After Miller shot 1-of-14 in the loss to the Nets, a fan DM'd him telling him to 'leave the Hornets.' Miller fired back — 'You could never do what I do' — and closed with '200Ms… 20 dollars. You not in my convo, gang. Be a fan.'",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T16:57:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/brandon-miller-flexed-his-209-m-contract-after-a-fan-called-him-out",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261201-gossip-anthony-charity-auction",
       "level": "gossip",
       "teams": [
@@ -2278,192 +2316,6 @@
       "sourceName": "EssentiallySports",
       "url": "https://www.essentiallysports.com/nba-active-basketball-news-leave-the-hornets-two-hundred-and-nine-m-nba-star-brandon-miller-goes-back-and-forth-with-charlotte-hornets-fan-who-delivered-stern-warning/",
       "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-shumpert-harden-iverson",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "イマン・シャンパート、ハーデンとアイバーソンの扱いの差に異議「ジェームズの擁護はどこに」",
-      "headlineEn": "Iman Shumpert calls out double standard on James Harden vs. Allen Iverson: 'Where's the defense for James?'",
-      "summary": "元NBA選手のイマン・シャンパートが『Gil's Arena』出演時の発言で話題に。ともに無冠のスターであるジェームズ・ハーデンとアレン・アイバーソンへの評価の差を指摘し、「ハーデンを負け犬呼ばわりするなら、なぜアイバーソンは擁護されるのか」と問いかけた。リチャード・ジェファーソンやカーメロ・アンソニーらから反論も出ている。",
-      "summaryEn": "Former NBA guard Iman Shumpert went viral after questioning the double standard between ringless stars James Harden and Allen Iverson, asking why Harden is called a loser while Iverson is celebrated. Richard Jefferson and Carmelo Anthony were among those pushing back.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T14:23:29+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/wheres_the_defense_for_james_iman_shumpert_calls_out_double_standard_between_allen_iverson_and_james_harden/s1_17730_44644928",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-cardwell-shimmy-airball",
-      "level": "gossip",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "ディラン・カードウェル、決めてシムミーで大はしゃぎ　直後のフリースローはエアボール",
-      "headlineEn": "Dylan Cardwell shimmies after and-1, then airballs the free throw",
-      "summary": "キングスがペリカンズに敗れた11月30日の試合で、ディラン・カードウェルがアンドワンを決めてシムミーで大はしゃぎしたが、直後のフリースローはエアボールに。試合後は「楽しさを取り戻したい」と語り、2勝18敗の苦境でも前を向く姿勢を見せた。",
-      "summaryEn": "In the Kings' loss to the Pelicans on Nov. 30, Dylan Cardwell celebrated an and-1 with a shimmy, then airballed the ensuing free throw. After the game he said he wants to bring the joy back to his game despite Sacramento's 2-18 record.",
-      "date": "2026-12-01",
-      "sourceName": "NBC Sports California",
-      "url": "https://www.youtube.com/watch?v=TJglMz668No",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-niang-defends-green",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジョージズ・ニアン、ドレイモンド・グリーンを熱烈擁護「抜きの方が強いなんて嘘だ」",
-      "headlineEn": "Georges Niang fiercely defends Draymond Green: 'Better without him? That's false'",
-      "summary": "練習後の会見で「グリーン抜きの方がチームは強い」との声を問われたニアンが「嘘だ」と一蹴。9度のオールディフェンシブ選出を挙げ、数字に表れない守備の存在感を熱弁した。",
-      "summaryEn": "Asked after practice about claims the Warriors are better without Green, Niang shot it down as 'false', citing Green's nine All-Defensive selections and the defensive presence that never shows up in the box score.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T09:56:42+09:00",
-      "sourceName": "Golden State of Mind",
-      "url": "https://www.goldenstateofmind.com/warriors-news/113837/georges-niang-defends-draymond-green-from-online-criticism",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-fan-ban-defense",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、自分を押したファンの出禁に反対「たった一度の出来事」",
-      "headlineEn": "Luka Doncic opposed banning the fan who shoved him: 'It was just one moment'",
-      "summary": "ロケッツ戦後、ドンチッチがスパーズ戦で自分を押したファンの出禁処分に反対した理由を説明。「たった一度の出来事。ファンとの特別な関係を大切にしたい」と語り、処分は見送られた。",
-      "summaryEn": "After the Rockets game, Doncic explained why he opposed banning the Spurs fan who shoved him: 'It was just one moment. I have a special relationship with the fans.' No discipline followed.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T14:00:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/luka-doncic-explains-why-he-didnt-want-the-spurs-fan-who-pushed-him-banned",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-butler-ai-movie",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジミー・バトラー、AI映画パロディで若手の決勝点を祝福　1時間で3.9万いいね",
-      "headlineEn": "Jimmy Butler turns Lendeborg-Santos winner into AI movie parody",
-      "summary": "膝の負傷で離脱中のジミー・バトラーが、ヤクセル・レンデボルグからギ・サントスへの決勝点を題材にしたAI映画パロディをInstagramに投稿した。2002年のディズニー映画「ダブル・ティームド」をウォリアーズ仕様にアレンジしたもので、1時間で3万9000件以上のいいねを集めた。",
-      "summaryEn": "Sidelined with a knee injury, Jimmy Butler posted an AI movie parody on Instagram celebrating Yaxel Lendeborg's game-winning feed to Gui Santos. The 2002 Disney film \"Double Teamed\" reimagined with Warriors players, it drew over 39,000 likes within an hour.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T09:38:00+09:00",
-      "sourceName": "Philstar",
-      "url": "https://www.philstar.com/sports/2026/12/01/2573868/warriors-butler-grips-social-media-ai-movies",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-birthday-shoes",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、誕生日の少女ファンに試合中のシューズをプレゼント",
-      "headlineEn": "Luka Doncic gives his game shoes to young fan for her birthday",
-      "summary": "ロケッツ戦の第1クオーター終了後、誕生日を祝ってほしいと書いたサインを掲げた少女ファンに、ドンチッチが履いていたシューズをスタッフ経由でプレゼントした。第2クオーター残り5分55秒に復帰。敗戦の夜の心温まる一幕となった。",
-      "summaryEn": "After the first quarter against the Rockets, Doncic handed his game shoes via a staff member to a young fan holding a birthday sign. He returned to the game with 5:55 left in the second quarter — a heartwarming moment on a losing night.",
-      "date": "2026-12-01",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/11/30/sports/luka-doncic-surprises-lakers-fan-with-birthday-shoe-giveaway/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-nembhard-brothers-donation",
-      "level": "gossip",
-      "teams": [
-        "IND",
-        "DEN"
-      ],
-      "headline": "アンドリュー＆ライアン・ネムハード兄弟、トロントの慈善団体に7万5000ドルを寄付",
-      "headlineEn": "Nembhard brothers donate $75,000 to Toronto youth charity",
-      "summary": "ネムハード・ファミリー財団が主導し、カナディアン・タイヤとNBPAの支援も受けて、トロントの慈善団体レイアップに7万5000ドルを寄付した。無料のバスケットボールプログラムで2030年までに若者3500人の支援を目指す。ギビング・チューズデーに合わせた発表。",
-      "summaryEn": "Led by the Nembhard Family Foundation, with support from Canadian Tire and the NBPA, the brothers donated $75,000 to Toronto charity Lay-Up. Its free basketball programs aim to reach 3,500 young people by 2030, announced for Giving Tuesday.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T03:32:00+09:00",
-      "sourceName": "Newswire.ca",
-      "url": "https://www.newswire.ca/news-releases/canadian-nba-brothers-andrew-and-ryan-nembhard-lead-75-000-usd-donation-to-toronto-charity-lay-up-in-time-for-giving-tuesday-880480288.html",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-doncic-eye-roll-coach",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ドンチッチ、アシスタントコーチの話中に目を回す　映像がバズる",
-      "headlineEn": "Cameras catch Doncic rolling his eyes as Lakers assistant coach speaks",
-      "summary": "ロケッツ戦の最中、アシスタントコーチが話す横でドンチッチが目を回す様子がカメラに捉えられ、SNSで拡散した。相手はヘッドコーチのレディックではなく、コーチはドンチッチの反応に気づいていなかったという。",
-      "summaryEn": "Cameras caught Luka Doncic rolling his eyes while a Lakers assistant coach spoke during the Rockets game, and the clip quickly went viral. The coach was an assistant, not head coach JJ Redick, and reportedly did not notice Doncic's reaction.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T11:42:01+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-rolling-eyes-lakers-coach/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-daniels-doncic-victim",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "SAS"
-      ],
-      "headline": "元スパーズ王者ダニエルズ、ドンチッチを批判「被害者ぶるな、ミスを認めろ」",
-      "headlineEn": "Ex-Spurs champ Daniels rips Doncic: 'Stop playing the victim, own the mistake'",
-      "summary": "元スパーズの優勝メンバー、アントニオ・ダニエルズがラジオ番組でドンチッチのファン騒動後の説明を批判した。「被害者を演じるのはやめろ。ミスを犯したのだから認めて前に進め」と、リストバンド投げを「いつもの癖」とした言い分に異議を唱えた。",
-      "summaryEn": "Former Spurs champion Antonio Daniels criticized Luka Doncic's account of the fan incident on SiriusXM NBA Radio, telling him to 'stop playing the victim' and own the mistake instead of framing the wristband toss as a routine postgame habit.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T10:57:43+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-playing-the-victim-san-antonio-spurs-champion-antonio-daniels-takes-issue-with-luka-doncic-over-controversial-headband-incident/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-silver-fireworks-scare",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "シルバー総裁、特大花火にビビる　オールスター発表の瞬間がバズる",
-      "headlineEn": "Silver jumps as fireworks crash his All-Star announcement",
-      "summary": "2028年オールスターのマイアミ開催を発表する壇上で、会場名を口にした瞬間に両脇で特大の花火が炸裂し、アダム・シルバー総裁が飛び上がった。総裁は「Holy cow」と笑ってかわし、動画はSNSで拡散してミーム化している。",
-      "summaryEn": "As Adam Silver announced Miami as the 2028 All-Star host, huge pyrotechnics erupted beside the stage the moment he said the venue's name, making the commissioner jump. He laughed it off — \"Holy cow\" — and the clip is now spreading online as a meme.",
-      "date": "2026-12-01",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/adam-silver-all-star-heat-scare-announcement",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261201-gossip-hezonja-thomas-groceries",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ヘゾニャとトーマス、買い物客の会計を全額負担　今週2度目の善行",
-      "headlineEn": "Hezonja and Thomas pick up shoppers' grocery bills in Cleveland",
-      "summary": "キャバリアーズのマリオ・ヘゾニャとメリーク・トーマスがクリーブランドのスーパーに現れ、レジに並ぶ買い物客の会計を全額負担した。ヘゾニャはブラックフライデーにも背番号と同じ33匹の犬の里親費用を負担しており、今週2度目の善行となった。",
-      "summaryEn": "Cavaliers' Mario Hezonja and Meleek Thomas surprised shoppers at a Cleveland supermarket, covering their full grocery bills at the checkout. It was Hezonja's second good deed of the week — on Black Friday he covered adoption fees for 33 dogs, matching his jersey number.",
-      "date": "2026-12-01",
-      "ts": "2026-12-01T08:14:07+09:00",
-      "sourceName": "Fear The Sword",
-      "url": "https://www.fearthesword.com/cavs-features-profiles/54987/cavs-surprise-shoppers-give-back-by-covering-the-bill",
-      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -2682,44 +2534,6 @@
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261202-rss-acuff-jordan",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "新人ダリウス・アカフ、20試合でジョーダン以来の数字",
-      "headlineEn": "Rookie Darius Acuff Jr. posting numbers not seen since Jordan",
-      "date": "2026-12-02",
-      "time": "22:18",
-      "ts": "2026-12-02T22:18:36+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
-      "category": "分析",
-      "top": false,
-      "provisional": true,
-      "summary": "キングスの新人ポイントガード、ダリウス・アカフがデビューから20試合でマイケル・ジョーダン以来となる数字を記録している。ルーキーながら歴史的なスタートを切ったアカフの活躍を伝える記事。",
-      "summaryEn": "Kings rookie point guard Darius Acuff Jr. is putting up numbers through his first 20 games not seen since Michael Jordan. A look at the rookie's historic start to his NBA career."
-    },
-    {
-      "id": "gh-20261202-rss-lendeborg-curry",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "新人レンデボルグ、カリー不在でNBAを学ぶ",
-      "headlineEn": "Rookie Lendeborg learning NBA life without Curry",
-      "date": "2026-12-02",
-      "time": "22:18",
-      "ts": "2026-12-02T22:18:14+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
-      "category": "分析",
-      "top": false,
-      "provisional": true,
-      "summary": "ウォリアーズの新人ヤクセル・レンデボルグが、ステフィン・カリー不在の期間にNBAでの生活を学んだと語る。カリーの復帰を前に、スター不在のチームで得た経験を振り返る記事。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg says he has learned what NBA life is like without Stephen Curry, and is ready for the star's return after experiencing the team without him."
     }
   ],
   "updatedAt": "2026-12-02T22:47:32+09:00",
