@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-gossip-kwame-brown-stephen-a",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "PHI"
+      ],
+      "headline": "クウェミ・ブラウン、テイタムとブラウンの確執報道は「メディアが作った話」",
+      "headlineEn": "Kwame Brown calls Tatum-Brown feud coverage \"manufactured,\" blasts Stephen A. Smith",
+      "summary": "元レイカーズのクウェミ・ブラウンが、ジェイソン・テイタムとジェイレン・ブラウンの確執をめぐる報道について「メディアが作り出した話だ」と批判した。スティーブン・A・スミスを「メディアの回し者」と呼び、ブラウンの知性への批判にも反論した。",
+      "summaryEn": "Former Lakers big man Kwame Brown called the coverage of the Jayson Tatum-Jaylen Brown rift \"manufactured,\" accusing the media — and Stephen A. Smith in particular — of creating the story. He also pushed back on criticism of Brown's intellect, pointing to his UC Berkeley background.",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T04:57:49+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/they_sent_stephen_a_their_lap_dog_ex_laker_calls_out_nba_medias_manipulative_efforts_to_create_stories/s1_17730_44648182",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-gossip-anthony-charity-auction",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カーメロ・アンソニー、サイン入りニックスジャージを慈善オークションに出品",
+      "headlineEn": "Carmelo Anthony donates signed Knicks jersey to charity auction",
+      "summary": "カーメロ・アンソニーが、非営利団体ラスト・プリズナー・プロジェクトのチャリティーオークション「Bid for Freedom」にサイン入りのニックスジャージやバスケットボールなどを出品した。全13点の出品で、収益は同団体の法的支援や社会復帰支援に充てられる。入札は12月4日まで。",
+      "summaryEn": "Carmelo Anthony has donated a signed New York Knicks jersey, basketball and trading card pack to the Last Prisoner Project's \"Bid for Freedom\" charity auction. The 13-item auction raises funds for the nonprofit's legal and reentry programs, with bidding open through December 4.",
+      "date": "2026-12-01",
+      "sourceName": "EIN Presswire",
+      "url": "https://cop.einnews.com/pr_news/959869629/last-prisoner-project-launches-bid-for-freedom-auction-with-carmelo-anthony-willie-nelson-brittney-griner-and-more",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261202-lavine-out-suns",
       "level": "reported",
       "teams": [
@@ -2519,7 +2553,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T11:25:11+09:00",
+  "updatedAt": "2026-12-02T11:59:53+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
