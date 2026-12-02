@@ -1,6 +1,151 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-leonard-cleared-live-contact",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、今週中に実戦形式の練習へ復帰見込み　左膝の故障管理",
+      "headlineEn": "Kawhi Leonard expected to be cleared for live contact this week",
+      "date": "2026-12-02",
+      "time": "09:23",
+      "ts": "2026-12-02T09:23:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195",
+      "reporter": "Blake Murphy",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのカワイ・レナードは左膝の腫れで10月23日以来欠場が続いているが、ダルコ・ラヤコビッチHCが今週中に実戦形式の練習へ復帰できる見込みだと明かした。復帰が近づいており、復帰まではジェイコビー・ウォルターが先発に残る見通し。",
+      "summaryEn": "Raptors star Kawhi Leonard has been out since October 23 with swelling in his left knee, but head coach Darko Rajakovic said he is expected to be cleared for live contact this week. A return to game action may be close, and Ja'Kobe Walter should remain in the starting lineup until Leonard is cleared to return."
+    },
+    {
+      "id": "gh-20261202-barlow-available-grizzlies",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ドミニク・バーロー、水曜グリズリーズ戦に先発で出場へ　腰の故障管理",
+      "headlineEn": "Dominick Barlow to start Tuesday vs. Grizzlies after back injury management",
+      "date": "2026-12-02",
+      "time": "09:22",
+      "ts": "2026-12-02T09:22:00+09:00",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "シクサーズのドミニク・バーローは腰の故障管理で出場可能見込み（プロバブル）とされていたが、水曜（日本時間）のグリズリーズ戦で出場可能（アベイラブル）に格上げされ、先発に入る見通しとなった。",
+      "summaryEn": "76ers big man Dominick Barlow was listed as probable with low back injury management, but he has been upgraded to available for Tuesday's game against the Grizzlies (Wednesday JST) and is set to start.",
+      "related": [
+        {
+          "label": "Sixers Wire",
+          "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/01/sixers-vs-grizzlies-final-playing-status-for-big-man-dominick-barlow/93040344007/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-barrett-practice-this-week",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、今週中に練習復帰へ　右ハムストリングの肉離れ",
+      "headlineEn": "RJ Barrett expected to return to practice this week",
+      "date": "2026-12-02",
+      "time": "09:20",
+      "ts": "2026-12-02T09:20:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/rj-barrett-4767",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのRJ・バレットは11月中旬に右ハムストリングの軽い肉離れを負い、2週間の再評価期間が設けられていたが、今週中に練習へ復帰できる見通しとなった。試合復帰も近づいており、バレットが復帰すれば、先発に残っているアレン・グレイブスがベンチに回る見通し。",
+      "summaryEn": "Raptors guard RJ Barrett suffered a mild right hamstring strain in mid-November and was given a two-week re-evaluation timeline, but he is now expected to return to practice this week. A return to game action may be close, and Allen Graves, who has started Toronto's last four games, is likely headed to the bench once Barrett is cleared to play."
+    },
+    {
+      "id": "gh-20261202-mathurin-questionable-lakers",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリン、木曜レイカーズ戦は出場微妙へ　左足の不調",
+      "headlineEn": "Bennedict Mathurin questionable for Wednesday vs. Lakers with foot issue",
+      "date": "2026-12-02",
+      "time": "07:41",
+      "ts": "2026-12-02T07:41:49+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/bennedict-mathurin-foot-questionable-wednesday",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのベネディクト・マサリンは左足底筋膜炎で9試合欠場した後、月曜のキングス戦で復帰したが6分弱の出場にとどまり、木曜（日本時間）のレイカーズ戦は出場微妙（クエスチョナブル）となっている。トレイ・マーフィーが復帰すれば、出場機会は限られる見通し。",
+      "summaryEn": "Pelicans guard-forward Bennedict Mathurin returned from a nine-game absence with plantar fasciitis in his left foot in Monday's win over the Kings, but played just under six minutes, and he is now questionable for Wednesday's game against the Lakers. With Trey Murphy probable, there may not be many minutes available for Mathurin if he plays."
+    },
+    {
+      "id": "gh-20261202-missi-questionable-lakers",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "イヴ・ミッシ、木曜レイカーズ戦は出場微妙へ　膝の故障",
+      "headlineEn": "Yves Missi questionable for Wednesday vs. Lakers with knee issue",
+      "date": "2026-12-02",
+      "time": "07:39",
+      "ts": "2026-12-02T07:39:51+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのイヴ・ミッシは膝の故障で月曜のキングス戦を欠場し、木曜（日本時間）のレイカーズ戦も出場微妙（クエスチョナブル）となっている。欠場が続けば、月曜に先発したディアンドレ・ジョーダンが再び先発する見通し。",
+      "summaryEn": "Pelicans center Yves Missi missed Monday's game with a knee issue and is listed as questionable for Wednesday's game against the Lakers. If he remains sidelined, DeAndre Jordan, who started in his place on Monday, would see another spot start."
+    },
+    {
+      "id": "gh-20261202-murphy-probable-lakers",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "トレイ・マーフィー、木曜レイカーズ戦は出場見込みへ　膝の故障から復帰",
+      "headlineEn": "Trey Murphy probable for Wednesday vs. Lakers after knee issue",
+      "date": "2026-12-02",
+      "time": "07:37",
+      "ts": "2026-12-02T07:37:45+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのトレイ・マーフィーは膝の故障で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場見込み（プロバブル）に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
+      "summaryEn": "Pelicans forward Trey Murphy missed Monday's game against the Kings with a knee issue, but he has been listed as probable for Wednesday's game against the Lakers. He is on track to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench."
+    },
+    {
+      "id": "gh-20261202-herb-jones-questionable-lakers",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ハーブ・ジョーンズ、木曜レイカーズ戦は出場微妙へ　膝の故障",
+      "headlineEn": "Herb Jones questionable for Wednesday vs. Lakers with knee issue",
+      "date": "2026-12-02",
+      "time": "07:37",
+      "ts": "2026-12-02T07:37:31+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/herb-jones-knee-questionable-wednesday-vs-lal",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペリカンズのハーブ・ジョーンズは膝の故障で月曜のキングス戦を欠場し、木曜（日本時間）のレイカーズ戦も出場微妙（クエスチョナブル）となっている。代わりに月曜に先発したブライス・マクガウエンズが34分で18得点を挙げており、ジョーンズが欠場すれば先発に残る見通し。",
+      "summaryEn": "Pelicans forward Herb Jones missed Monday's win over the Kings with a knee issue and is listed as questionable for Wednesday's game against the Lakers. Bryce McGowens replaced him in the starting lineup on Monday, playing 34 minutes and scoring 18 points, and he will likely remain in the starting lineup if Jones can't play."
+    },
+    {
       "id": "gh-20261202-mavericks-arena-downtown",
       "level": "reported",
       "teams": [
@@ -2003,24 +2148,28 @@
     },
     {
       "id": "gh-20261201-graves-questionable-rockets",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "TOR"
       ],
-      "headline": "アレン・グレイブス、水曜ロケッツ戦は出場可能見込みへ ヒップポインター",
-      "headlineEn": "Allen Graves probable for Tuesday vs. Rockets with hip pointer",
+      "headline": "アレン・グレイブス、水曜ロケッツ戦に出場可能へ ヒップポインター",
+      "headlineEn": "Allen Graves available for Tuesday vs. Rockets with hip pointer",
       "date": "2026-12-01",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_07_15PM.pdf",
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ラプターズの新人アレン・グレイブスはヒップポインターで出場微妙とされていたが、水曜（日本時間）のロケッツ戦に向けて出場可能見込み（プロバブル）に格上げされた。直近4試合に先発しており、出場すれば先発に残り、コリン・マリー＝ボイルズがベンチに回る見通し。",
-      "summaryEn": "Raptors rookie Allen Graves has been upgraded to probable for Tuesday's game against the Rockets (Wednesday JST) with a hip pointer, after being listed as questionable. He has started Toronto's last four games, and if he plays, he's likely to remain in the starting lineup, with Collin Murray-Boyles coming off the bench.",
+      "summary": "ラプターズの新人アレン・グレイブスはヒップポインターで出場微妙とされていたが、NBA公式インジャリーレポート（米東部12月1日午後7時15分版）で水曜（日本時間）のロケッツ戦の出場可能（アベイラブル）に更新された。NBCも出場すると伝えている。直近4試合に先発しており、出場すれば先発に残り、コリン・マリー＝ボイルズがベンチに回る見通し。",
+      "summaryEn": "Raptors rookie Allen Graves, listed as questionable with a hip pointer, has been upgraded to available for Tuesday's game against the Rockets (Wednesday JST) in the NBA official injury report (7:15 PM ET, Dec. 1), and NBC also reports he will play. He has started Toronto's last four games, and if he plays, he's likely to remain in the starting lineup, with Collin Murray-Boyles coming off the bench.",
       "related": [
         {
           "label": "TSN",
           "url": "https://www.tsn.ca/nba/article/raptors-rookie-graves-hip-questionable-tuesday-vs-rockets/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
         }
       ]
     },
@@ -3129,7 +3278,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T09:20:50+09:00",
+  "updatedAt": "2026-12-02T09:45:57+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
