@@ -1,6 +1,40 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-gossip-nori-daughter-secret-words",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "マイカ・ノリHC、娘からの「秘密の言葉」チャレンジに挑戦",
+      "headlineEn": "Blazers coach Micah Nori takes on daughter's secret-word challenge",
+      "summary": "ブレイザーズが公開した動画で、マイカ・ノリHCの娘ミアが、父に勝利後の記者会見でこっそり織り込む「秘密の言葉」を出すチャレンジが紹介された。ノリHCは真顔で奇妙な言葉を解説に紛れ込ませるのが得意で、かつては「スナッフルパガス」や「ブームシャカラカ」を口にし、生放送で猫の鳴きまねをしたこともあるという。",
+      "summaryEn": "In a video shared by the Trail Blazers, coach Micah Nori's daughter Mia gives him secret words to sneak into his postgame press conferences after wins. Nori, known for deadpanning odd phrases like 'Snuffleupagus' and 'boomshakalaka' — and once meowing like a cat live on air — took on the family challenge.",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T19:47:56+09:00",
+      "sourceName": "OpenCourt Basketball",
+      "url": "https://www.opencourt-basketball.com/2026/12/02/micah-noris-daughter-gives-blazers-coach-hilarious-secret-challenge-during-postgame-press-conferences/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-wagner-ice-cream-truck",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "フランツ・ワグナー、ヤジるファンに「君こそ通ってるだろ」と切り返し",
+      "headlineEn": "Franz Wagner fires back at heckling fan: 'You look like you go there'",
+      "summary": "ピストンズ戦でコートサイドのファンから「誰もお前を見に来てない」「アイスクリーム屋のオーナーみたいだ」などとヤジを飛ばされたフランツ・ワグナーが、「お金を払って見に来てるのは君だろ」「君こそ（アイスクリーム屋に）通ってるだろ」と切り返し、動画が拡散された。試合では31得点を挙げ、マジックの勝利に貢献した。",
+      "summaryEn": "During the Magic's win over the Pistons, a courtside fan heckled Franz Wagner, shouting that nobody paid to watch him and that he looked like he owned an ice cream truck. Wagner fired back — 'You pay to watch me' and 'You look like you go there' — and the clip went viral. He then backed it up with 31 points in Orlando's 108-101 victory.",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T01:46:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/detroit-pistons/franz-wagner-caught-on-camera-trash-talking-pistons-fan",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261203-miller-questionable-cavaliers",
       "level": "reported",
       "teams": [
@@ -2461,7 +2495,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T05:30:43+09:00",
+  "updatedAt": "2026-12-03T05:59:41+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
