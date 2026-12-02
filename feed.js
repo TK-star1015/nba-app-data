@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-mavericks-arena-downtown",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、新アリーナ計画をダウンタウンへ転換　32億ドル規模で2032年夏完成へ",
+      "headlineEn": "Mavericks shift new arena plan downtown in $3.235 billion proposal, eyeing summer 2032 opening",
+      "date": "2026-12-02",
+      "time": "08:44",
+      "ts": "2026-12-02T08:44:00+09:00",
+      "sourceName": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/mavericks-shift-arena-plan-to-site-near-dallas-city-hall-in-3-235-billion-proposal/",
+      "reporter": "Brad Townsend",
+      "category": "話題",
+      "top": false,
+      "summary": "ダラス・モーニングニュースのブラッド・タウンゼンド記者によると、マーベリックスは新アリーナ計画を旧バレービューモール跡地からダラス市庁舎近くへ変更した。48エーカーのスポーツ・エンターテインメント地区の総事業費は32億3,500万ドルで、アリーナ自体は20億ドル規模、チームは30年のリース契約を結んで2032年夏の完成を目指す。市議会は開発合意の交渉権限について採決する予定だったが、記事時点では結果は示されていなかった。",
+      "summaryEn": "The Mavericks have shifted their new arena plan from the former Valley View Mall site to a location near Dallas City Hall, Brad Townsend of The Dallas Morning News reported. The proposed 48-acre sports and entertainment district would cost $3.235 billion, with the $2 billion arena itself under a 30-year lease and a targeted summer 2032 opening. The city council had scheduled a vote on authorizing negotiations, with no result shown at the time of the report."
+    },
+    {
       "id": "gh-20261202-jaylin-williams-out-nets",
       "level": "reported",
       "teams": [
@@ -22,6 +41,35 @@ window.NBA_FEED = {
         {
           "label": "NBA公式レポート",
           "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-topic-available-nets",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ニコラ・トピッチ、木曜ネッツ戦で復帰へ　左股関節の負傷から6試合ぶり",
+      "headlineEn": "Nikola Topic to return Wednesday vs. Nets after six-game absence with hip strain",
+      "date": "2026-12-02",
+      "time": "08:21",
+      "ts": "2026-12-02T08:21:57+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/nikola-topic-hip-off-injury-report-vs-brooklyn",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "サンダーのニコラ・トピッチが、左股関節の捻挫で6試合欠場した後、木曜（日本時間）のネッツ戦で復帰する見込みとなった。公式インジャリーレポートから外れ、地元紙オクラホマンも出場可能と伝えている。今季はここまで3試合の出場で、平均11.4分のプレーにとどまっている。",
+      "summaryEn": "Thunder guard Nikola Topic is expected to be available for Wednesday's game against the Nets (Thursday JST) after missing six games with a left hip strain. He is no longer listed on the NBA's official injury report, and the local Oklahoman also reports him available. He has played just three games this season, averaging 11.4 minutes.",
+      "related": [
+        {
+          "label": "The Oklahoman",
+          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/01/aday-mara-injury-update-okc-thunder-center-right-shin-contusion-nba-nets-game/93040536007/"
+        },
+        {
+          "label": "OKC Thunder Wire",
+          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/12/01/aday-mara-nikola-topic-set-to-return-for-okc-thunder-from-latest-injuries/93040385007/"
         }
       ]
     },
@@ -561,8 +609,8 @@ window.NBA_FEED = {
       "teams": [
         "MIA"
       ],
-      "headline": "ヤニス・アデトクンボ、水曜ホークス戦に出場可能へ　左後脛骨筋の張り",
-      "headlineEn": "Giannis Antetokounmpo upgraded to available for Tuesday vs. Hawks with left posterior tibialis tightness",
+      "headline": "ヤニス・アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り",
+      "headlineEn": "Giannis Antetokounmpo to start Tuesday vs. Hawks after upgrade to available",
       "date": "2026-12-02",
       "time": "03:00",
       "ts": "2026-12-02T03:00:00+09:00",
@@ -571,14 +619,20 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため出場見込みとされていた水曜（日本時間）のホークス戦で、出場可能へ格上げされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後5時45分版）によるもので、前版では出場見込みとされていた。",
-      "summaryEn": "Heat star Giannis Antetokounmpo has been upgraded to available for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the latest edition of the NBA's official injury report (5:45 p.m. ET, Dec. 1). He had previously been listed as probable.",
+      "summary": "ヒートのヤニス・アデトクンボが、水曜（日本時間）のホークス戦に先発出場することが決まった。左後脛骨筋の張りで出場見込みとされていたが、公式インジャリーレポート（米東部時間12月1日午後5時45分版）で出場可能へ格上げされていた。日曜のキャバリアーズ戦では左アキレス腱の違和感でベンチスタートだったが、先発に復帰し、ボビー・ポーティスがベンチに回る。",
+      "summaryEn": "Heat star Giannis Antetokounmpo will start Tuesday's game against the Hawks (Wednesday JST). He had been listed as probable with left posterior tibialis tightness before being upgraded to available on the NBA's official injury report (5:45 p.m. ET, Dec. 1). He came off the bench Sunday against the Cavaliers with left Achilles soreness, and his return to the starting lineup moves Bobby Portis to the bench.",
       "roomHeads": {
-        "MIA": "アデトクンボ、水曜ホークス戦に出場可能へ　左後脛骨筋の張り"
+        "MIA": "アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り"
       },
       "roomHeadsEn": {
-        "MIA": "Antetokounmpo available vs. Hawks with left posterior tibialis tightness"
-      }
+        "MIA": "Antetokounmpo to start vs. Hawks after upgrade to available"
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
     },
     {
       "id": "gh-20261202-giddey-available-knicks",
@@ -3075,7 +3129,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T09:06:40+09:00",
+  "updatedAt": "2026-12-02T09:20:50+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
