@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261203-rozier-laster-pleads-guilty",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ロジアー賭博事件、共同被告ラスターが有罪認める　内部情報を賭けに使ったと認める",
+      "headlineEn": "Rozier co-defendant Laster pleads guilty, admits using inside info to bet",
+      "date": "2026-12-03",
+      "time": "04:14",
+      "ts": "2026-12-03T04:14:22+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier",
+      "reporter": "David Purdum",
+      "category": "話題",
+      "minor": false,
+      "top": false,
+      "summary": "テリー・ロジアーの幼なじみで共同被告のデニーロ・ラスターが、通信詐欺の共謀罪で有罪を認め、連邦賭博事件の中心となったNBAの試合に賭けるため内部情報を使ったことを認めたと、ESPNが報じた。疑惑の中心は2023年3月23日のホーネッツ対ペリカンズ戦で、ロジアーの早期退場の事前情報を賭け手に売ったとされる。ロジアー本人は無罪を主張しており、裁判は2027年2月8日に始まる予定。",
+      "summaryEn": "Deniro Laster, the childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud, admitting he used nonpublic information to bet on NBA games at the center of the federal gambling case, ESPN reports. The case centers on the March 23, 2023 game between the Hornets and Pelicans, when prosecutors say Laster sold advance word of Rozier's early exit. Rozier has pleaded not guilty, and his trial is set for Feb. 8, 2027."
+    },
+    {
       "id": "gh-20261203-hawks-blazers-cup-final-schedule",
       "level": "reported",
       "teams": [
@@ -3159,7 +3179,7 @@
       "summaryEn": "The NBA has named Atlanta's Dyson Daniels (East) and San Antonio's Victor Wembanyama (West) as Defensive Players of the Month for October and November. Daniels leads the league in steals (3.0) and deflections (6.1) per game, powering the Hawks to the NBA's fifth-ranked defense. Wembanyama has 78 blocks in 20 games, 30 more than second-place Donovan Clingan (48)."
     }
   ],
-  "updatedAt": "2026-12-03T04:32:40+09:00",
+  "updatedAt": "2026-12-03T04:35:04+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
