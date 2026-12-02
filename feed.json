@@ -2564,9 +2564,28 @@
       "top": false,
       "summary": "永久追放処分を受けたジョンテイ・ポーターが、米CBS「60ミニッツ」の新しいインタビューで賭博依存について語った。「すべてを危険にさらしていた」と振り返った。NBAはポーターが賭けの結果に影響を与えるため意図的に出場を制限したと判断し、永久追放としていた。",
       "summaryEn": "Jontay Porter, banned from the NBA for life, opened up about his gambling addiction in a new 60 Minutes interview, saying he \"was risking everything.\" The league determined he purposely limited his participation in games to influence betting outcomes."
+    },
+    {
+      "id": "gh-20261203-antetokounmpo-available-wizards",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、金曜ウィザーズ戦に出場可能へ　脚の不調を抱えながら",
+      "headlineEn": "Giannis Antetokounmpo available for Thursday's game vs. Wizards despite leg issue",
+      "date": "2026-12-03",
+      "time": "07:02",
+      "ts": "2026-12-03T07:02:58+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ヤニス・アデトクンボは脚の不調を抱えながらも、ウィザーズ戦に向けたヒートの最初の負傷者リストで出場可能とされた。最近は複数の下半身の不調を抱えながらプレーを続けており、直近のホークス戦では27得点9リバウンド5アシストを記録して先発に復帰していた。万が一出場できなくなった場合、先発に入るのはボビー・ポーティスが見込まれる。",
+      "summaryEn": "Giannis Antetokounmpo is listed as available on Miami's initial injury report for Thursday's game against the Wizards despite a leg issue. He has been playing through several lower-body injuries recently and returned to the starting lineup against the Hawks, posting 27 points, nine rebounds and five assists. If anything changes, Bobby Portis is the most likely replacement in the starting lineup."
     }
   ],
-  "updatedAt": "2026-12-03T06:29:30+09:00",
+  "updatedAt": "2026-12-03T07:08:08+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
