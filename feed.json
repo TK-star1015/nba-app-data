@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-haliburton-miss-hawks",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ハリバートン、復帰戦は前半15分のみ　木曜ホークス戦は欠場見込み",
+      "headlineEn": "Haliburton limited to 15 first-half minutes in return, expected to miss Wednesday's game vs. Hawks",
+      "date": "2026-12-02",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/haliburton-hamstring-plays-15-minutes-in-return",
+      "reporter": "Raphielle Johnson",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、キャバリアーズ戦で先発復帰した。出場時間制限付きで前半15分のみのプレーとなり、12得点6アシストを記録した。NBC Sportsによると、翌日のホークス戦はハリバートンの欠場が見込まれ、後半に先発したケリー・ウーブレイJr.が引き続き先発する見通し。",
+      "summaryEn": "Tyrese Haliburton returned from a hamstring strain for the first time since October 26, starting against the Cavaliers but playing only 15 minutes in the first half under a minutes restriction, finishing with 12 points and six assists. NBC Sports reports he is expected to miss Wednesday's game against the Hawks, with Kelly Oubre Jr., who started the second half, likely to start again."
+    },
+    {
       "id": "gh-20261202-lavine-out-suns",
       "level": "reported",
       "teams": [
@@ -3308,7 +3326,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T09:59:00+09:00",
+  "updatedAt": "2026-12-02T10:41:45+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
