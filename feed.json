@@ -35,6 +35,41 @@
       "top": false
     },
     {
+      "id": "gh-20261203-clippers-injury-report",
+      "level": "official",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁、右ハムストリングの張りで木曜ウルブズ戦は出場微妙　イングラムは右かかとの管理で欠場へ",
+      "headlineEn": "Rui Hachimura questionable Wednesday vs. Timberwolves with hamstring tightness; Brandon Ingram out with heel management",
+      "date": "2026-12-03",
+      "time": "06:15",
+      "ts": "2026-12-03T06:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後4時15分版）で、クリッパーズの八村塁が右ハムストリングの張りのため、日本時間12月3日（木）午後0時30分開始のティンバーウルブズ戦でクエスチョナブルとして新規掲載された。八村は同レポートへの遅れての追加掲載で、出場できなければコービー・サンダースかマックス・ストゥルスが先発に入る見通しだと、NBCスポーツがクリッパーズ担当のジョーイ・リン記者の話として伝えている。ブランドン・イングラムも右かかとの故障管理のため同戦を欠場する。連戦2試合目の休養で、イングラムは11月30日（月）のロケッツ戦で今季初出場を果たしたばかりだった。ブラッドリー・ビール（右膝の管理）、ヤニック・ニーダーハウザー（右足指の管理）、ジョーダン・ミラー（左肩回旋筋腱板の手術）も引き続き欠場する。",
+      "summaryEn": "Rui Hachimura was newly listed as questionable with right hamstring tightness on the NBA official injury report (4:15 PM ET, Dec. 2) for the Clippers' game against the Timberwolves, tipping off at 12:30 PM JST on Thursday, Dec. 3. Hachimura was a late addition to the report; NBC Sports, citing Clippers beat writer Joey Linn, reports that Kobe Sanders or Max Strus could start in his place if he is ruled out. Brandon Ingram is also out for the game with right heel injury management, sitting out the second night of a back-to-back after making his season debut against the Rockets on Monday, Nov. 30. Bradley Beal (right knee management), Yanic Konan Niederhauser (right toe management) and Jordan Miller (left rotator cuff surgery) also remain out.",
+      "roomHeads": {
+        "LAC": "八村塁は出場微妙　イングラムは欠場へ"
+      },
+      "roomHeadsEn": {
+        "LAC": "Hachimura questionable; Ingram out"
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rui-hachimura-hamstring-questionable-wednesday"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brandon-ingram-heel-out-wednesday-vs-min"
+        }
+      ]
+    },
+    {
       "id": "gh-20261203-miller-questionable-cavaliers",
       "level": "reported",
       "teams": [
@@ -2515,7 +2550,7 @@
       "summaryEn": "Timberwolves center Rudy Gobert is listed as questionable with a foot injury for Wednesday's game against the Clippers (Thursday JST), RotoWire reports, citing Dane Moore. His availability will be a game-time decision."
     }
   ],
-  "updatedAt": "2026-12-03T06:10:00+09:00",
+  "updatedAt": "2026-12-03T06:26:10+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
