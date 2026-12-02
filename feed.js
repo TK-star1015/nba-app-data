@@ -1,6 +1,44 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261203-duren-sprained-ankle",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジェイレン・デューレン、左足首を捻挫　Gリーグでの練習中に負傷、1週間後に再評価",
+      "headlineEn": "Jalen Duren sprains left ankle in G League workout, to be re-evaluated in one week",
+      "date": "2026-12-03",
+      "time": "04:58",
+      "ts": "2026-12-03T04:58:41+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3pkcxbrss2c",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": true,
+      "summary": "ピストンズのジェイレン・デューレンが、Gリーグのモーターシティ・クルーズでの練習中に左足首を捻挫し、1週間後に再評価されることになった。デューレンは復帰に向けたリハビリの一環でクルーズに派遣されていた。シャムズ・シャラニアも同じ負傷を報じており、少なくともあと1週間は欠場する見通しだ。",
+      "summaryEn": "Detroit Pistons center Jalen Duren suffered a sprained left ankle during his workout with the Motor City Cruise and will be re-evaluated in one week. Duren had been assigned to the Cruise as part of his return from injury. Shams Charania also reported the injury, with Duren expected to miss at least one more week."
+    },
+    {
+      "id": "gh-20261203-nuggets-pick-trade-plans",
+      "level": "rumor",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ナゲッツ、唯一トレード可能な1巡目指名権で補強へ　運動能力とボールハンドリングを求める",
+      "headlineEn": "Nuggets plan to use lone tradable first-rounder to add athletes, ballhandling help",
+      "date": "2026-12-03",
+      "time": "04:11",
+      "ts": "2026-12-03T04:11:36+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288429/Nuggets-Seek-Athletes-Ballhandling-Help-With-Lone-Tradable-First-Round-Pick",
+      "reporter": "Anthony Slater",
+      "category": "トレード",
+      "top": false,
+      "summary": "ナゲッツは、トレード可能な唯一の1巡目指名権を使い、ニコラ・ヨキッチとジャマール・マレーの周りに運動能力とボールハンドリングの補強を加える方針だと、共同GMのジョン・ウォレスがESPNに明かした。対象はキャバリアーズから獲得した2031年の無保護1巡目指名権。ウォレスは「ただ取引するために飛びつく必要はない」とも述べ、慎重に動く姿勢を示した。",
+      "summaryEn": "The Denver Nuggets plan to use their only tradable first-round pick to add athleticism and ballhandling help around Nikola Jokic and Jamal Murray, co-general manager Jon Wallace told ESPN. The pick is the unprotected 2031 first-rounder acquired from Cleveland. Wallace added there is no need to rush into a deal just to make one."
+    },
+    {
       "id": "gh-20261203-rozier-laster-pleads-guilty",
       "level": "reported",
       "teams": [
@@ -220,7 +258,13 @@ window.NBA_FEED = {
       "category": "契約",
       "top": false,
       "summary": "ナゲッツの共同GMジョン・ウォレスが、2026年オフに延長を見送り2027年に無制限FAとなれるニコラ・ヨキッチの去就について「首脳陣の誰も二度と考えたことはない」とESPNのアンソニー・スレイターに語った。ヨキッチは来夏の長期契約を希望しており、4年延長なら推定2億7800万ドル、FAまで待てば5年3億5950万ドルに完全なトレード拒否条項も付けられる。ウォレスはアデルマンHCについても、現時点で監督交代は検討していないと述べた。",
-      "summaryEn": "Nuggets co-GM Jon Wallace told ESPN's Anthony Slater that \"none of us from the top down have thought twice\" about Nikola Jokic's future. Jokic passed on an extension in the 2026 offseason and can become an unrestricted free agent in 2027, but has said he intends to sign a long-term deal next summer. A four-year extension would be worth a projected $278MM, while waiting for free agency could bring $359.5MM over five years with a full no-trade clause. Wallace also said the team is not considering a coaching change for David Adelman."
+      "summaryEn": "Nuggets co-GM Jon Wallace told ESPN's Anthony Slater that \"none of us from the top down have thought twice\" about Nikola Jokic's future. Jokic passed on an extension in the 2026 offseason and can become an unrestricted free agent in 2027, but has said he intends to sign a long-term deal next summer. A four-year extension would be worth a projected $278MM, while waiting for free agency could bring $359.5MM over five years with a full no-trade clause. Wallace also said the team is not considering a coaching change for David Adelman.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288426/Nuggets-Back-David-Adelman-Despite-Slow-Start"
+        }
+      ]
     },
     {
       "id": "gh-20261203-embiid-out-nuggets",
@@ -3174,12 +3218,12 @@ window.NBA_FEED = {
       "url": "https://www.hoopsrumors.com/2026/12/daniels-wemby-recognized-as-defensive-players-of-the-month.html",
       "reporter": "Luke Adams",
       "category": "話題",
-      "top": true,
+      "top": false,
       "summary": "NBAは10・11月の月間最優秀守備選手に、東のダイソン・ダニエルズ（ホークス）と西のビクター・ウェンバンヤマ（スパーズ）を選んだと発表した。ダニエルズはスティール3.0本、ディフレクション6.1回といずれもリーグトップで、ホークスの守備をリーグ5位に押し上げた。ウェンバンヤマは20試合で78ブロックを記録し、2位のドノバン・クリンガン（48本）に30本の大差をつけた。",
       "summaryEn": "The NBA has named Atlanta's Dyson Daniels (East) and San Antonio's Victor Wembanyama (West) as Defensive Players of the Month for October and November. Daniels leads the league in steals (3.0) and deflections (6.1) per game, powering the Hawks to the NBA's fifth-ranked defense. Wembanyama has 78 blocks in 20 games, 30 more than second-place Donovan Clingan (48)."
     }
   ],
-  "updatedAt": "2026-12-03T04:35:04+09:00",
+  "updatedAt": "2026-12-03T05:08:55+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
