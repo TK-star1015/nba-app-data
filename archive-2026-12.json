@@ -113,6 +113,113 @@
       ],
       "genre": "ほのぼの",
       "top": false
+    },
+    {
+      "id": "gh-20261201-davis-wizards-meeting-future",
+      "level": "reported",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "デイビスとウィザーズ、25試合目めどに将来を協議へ　延長か移籍かの岐路に",
+      "headlineEn": "Davis, Wizards to meet around 25-game mark on future: extension or trade",
+      "date": "2026-12-01",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.ph/nba/story/_/id/50028196/2026-27-nba-regular-season-buzz-latest-live-updates-news-intel-trades-deals",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "アンソニー・デイビスとウィザーズは、オフに棚上げした延長交渉について、シーズン25試合目をめどに再び会談してデイビスの将来とチームの方向性を話し合う見通しだと、ESPNのシャムズ・シャラニア記者が報じた。シャラニア氏は「NBA Today」で、デイビスと代理人のリッチ・ポールにとって「正念場」だとし、会談ではデイビスの移籍か長期契約かの方向性を議論すると述べた。長期契約がなければ、2月11日のトレード期限までに移籍の可能性がリーグ全体で注視されるという。ウィザーズは現在7勝13敗で東11位。",
+      "summaryEn": "Anthony Davis and the Washington Wizards are expected to meet soon to discuss Davis' future and the direction of the team, sources told ESPN's Shams Charania, after tabling extension talks in the offseason. The sides agreed to reconvene around the 25-game mark. Charania said on \"NBA Today\" that it is \"do-or-die time\" for Davis and agent Rich Paul, and that the meeting will cover either moving Davis elsewhere or a long-term extension. If there is no long-term deal, he added, the league will look at a potential trade before the Feb. 11 deadline. Washington is 7-13, 11th in the East.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288286/Anthony-Davis-Wont-Apply-Pressure-To-Wizards-On-Contract"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-graves-questionable-rockets",
+      "level": "official",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "アレン・グレイブス、水曜ロケッツ戦に出場可能へ ヒップポインター",
+      "headlineEn": "Allen Graves available for Tuesday vs. Rockets with hip pointer",
+      "date": "2026-12-01",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_07_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズの新人アレン・グレイブスはヒップポインターで出場微妙とされていたが、NBA公式インジャリーレポート（米東部12月1日午後7時15分版）で水曜（日本時間）のロケッツ戦の出場可能（アベイラブル）に更新された。NBCも出場すると伝えている。直近4試合に先発しており、出場すれば先発に残り、コリン・マリー＝ボイルズがベンチに回る見通し。",
+      "summaryEn": "Raptors rookie Allen Graves, listed as questionable with a hip pointer, has been upgraded to available for Tuesday's game against the Rockets (Wednesday JST) in the NBA official injury report (7:15 PM ET, Dec. 1), and NBC also reports he will play. He has started Toronto's last four games, and if he plays, he's likely to remain in the starting lineup, with Collin Murray-Boyles coming off the bench.",
+      "related": [
+        {
+          "label": "TSN",
+          "url": "https://www.tsn.ca/nba/article/raptors-rookie-graves-hip-questionable-tuesday-vs-rockets/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-bittle-off-injury-report",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ネイト・ビトル、足の手術から復帰へ　火曜ロケッツ戦は負傷者リスト外に",
+      "headlineEn": "Nate Bittle off injury report for Tuesday vs. Rockets after foot surgery",
+      "date": "2026-12-01",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/nate-bittle-foot-removed-from-injury-report",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのネイト・ビトルが、オフシーズンの足の手術を経て、火曜（日本時間水曜）のロケッツ戦に向け負傷者リストから外れた。出場可能な状態に戻った。",
+      "summaryEn": "Raptors big man Nate Bittle has been removed from the injury report for Tuesday's game against the Rockets (Wednesday JST) after undergoing offseason foot surgery. He is now available to play."
+    },
+    {
+      "id": "gh-20261201-miller-questionable-knicks",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "レナード・ミラー、ハムストリングで水曜ニックス戦を欠場へ",
+      "headlineEn": "Leonard Miller out Tuesday vs. Knicks with hamstring injury",
+      "date": "2026-12-01",
+      "sourceName": "NBC Sports",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズのレナード・ミラーがハムストリングの痛みのため、日本時間12月2日（水）のニックス戦を欠場する。出場微妙とされていたが、欠場が決まった。11月18日以来出場がなく、復帰は先送りとなった。",
+      "summaryEn": "Bulls forward Leonard Miller is out for Tuesday's game against the Knicks (Wednesday JST) with a hamstring injury. He had been listed as questionable, but has now been ruled out. He has not played since November 18, so his return is postponed.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-30/leonard-miller-hamstring-questionable-tuesday"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-gossip-young-cousins-doncic-double-standard",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ニック・ヤングとデマーカス・カズンズ、ドンチッチ騒動でNBAの「二重基準」を批判",
+      "headlineEn": "Nick Young, DeMarcus Cousins accuse NBA of double standard over Doncic incident",
+      "summary": "『ギルズ・アリーナ』で元ウォリアーズのニック・ヤングとデマーカス・カズンズが、ルカ・ドンチッチの観客との騒動をめぐるNBAの対応を批判。「アメリカ人選手なら出場停止になっていた」と、二重基準だと主張した。",
+      "summaryEn": "On Gil's Arena, former Warriors Nick Young and DeMarcus Cousins criticized the NBA's handling of Luka Doncic's courtside incident, arguing an American star would have been suspended for the same conduct.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T20:35:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-any-american-gets-suspended-golden-state-warriors-champion-accuses-nba-of-double-standard-in-luka-doncic-controversy/",
+      "genre": "ドロドロ",
+      "top": false
     }
   ]
 }
