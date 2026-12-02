@@ -286,8 +286,8 @@
         "NOP",
         "NYK"
       ],
-      "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場見込みへ",
-      "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart probable",
+      "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場へ",
+      "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart available",
       "date": "2026-12-03",
       "time": "03:45",
       "ts": "2026-12-03T03:45:00+09:00",
@@ -296,15 +296,15 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後5時30分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙から出場見込みへ格上げされ、ブルズ戦の欠場から復帰の可能性が高まった。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
-      "summaryEn": "The NBA official injury report (5:30 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks upgraded Josh Hart to probable with left calf tightness, increasing his chance to return after missing the Bulls game. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後5時30分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙から出場見込みへ格上げされ、その後フレッド・カッツ記者（The Athletic）の報道で出場可能となった。2試合の欠場からバックス戦で復帰する。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
+      "summaryEn": "The NBA official injury report (5:30 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks upgraded Josh Hart to probable with left calf tightness, and he was later confirmed available for the Bucks game, per Fred Katz of The Athletic. He returns after missing two games. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
       "roomHeads": {
         "NOP": "ジョーンズとマサリンが欠場へ　ミッシは出場見込み",
-        "NYK": "ハートは出場見込みへ　クラークソンとドラモンドは欠場"
+        "NYK": "ハートは出場へ　クラークソンとドラモンドは欠場"
       },
       "roomHeadsEn": {
         "NOP": "Jones, Mathurin out; Missi probable",
-        "NYK": "Hart probable; Clarkson, Drummond out"
+        "NYK": "Hart available; Clarkson, Drummond out"
       },
       "related": [
         {
@@ -318,6 +318,10 @@
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-hart-calf-upgraded-to-available-wednesday"
         }
       ]
     },
@@ -2817,7 +2821,7 @@
       "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
     }
   ],
-  "updatedAt": "2026-12-03T08:38:20+09:00",
+  "updatedAt": "2026-12-03T08:45:34+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
