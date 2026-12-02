@@ -6,18 +6,18 @@ window.NBA_FEED = {
       "teams": [
         "CHI"
       ],
-      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場微妙　ハムストリングの負傷で",
-      "headlineEn": "Leonard Miller questionable for Thursday vs. Cavaliers with hamstring injury",
+      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場見込み　ハムストリングの負傷で",
+      "headlineEn": "Leonard Miller probable for Thursday vs. Cavaliers with hamstring injury",
       "date": "2026-12-03",
       "time": "05:21",
       "ts": "2026-12-03T05:21:55+09:00",
       "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-iffy-for-thursday-542100",
+      "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100",
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場微妙とされた。RotoWireが報じた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
-      "summaryEn": "Bulls forward Leonard Miller is questionable for Thursday’s game against the Cavaliers (Friday JST) with a hamstring injury, RotoWire reports. Norman Powell has already been ruled out of the same game with a right hamstring strain."
+      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場見込みとされた。RotoWireが報じた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
+      "summaryEn": "Bulls forward Leonard Miller is probable for Thursday's game against the Cavaliers (Friday JST) with a hamstring injury, RotoWire reports. Norman Powell has already been ruled out of the same game with a right hamstring strain."
     },
     {
       "id": "gh-20261203-powell-out-cavaliers",
@@ -205,10 +205,11 @@ window.NBA_FEED = {
       "id": "gh-20261203-pelicans-injury-report",
       "level": "official",
       "teams": [
-        "NOP"
+        "NOP",
+        "NYK"
       ],
-      "headline": "ハーブ・ジョーンズとベネディクト・マサリン、木曜レイカーズ戦を欠場へ　イヴ・ミッシは出場見込みへ",
-      "headlineEn": "Herb Jones, Bennedict Mathurin out vs. Lakers; Yves Missi probable",
+      "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場微妙へ",
+      "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart questionable",
       "date": "2026-12-03",
       "time": "03:45",
       "ts": "2026-12-03T03:45:00+09:00",
@@ -217,13 +218,15 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時45分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。",
-      "summaryEn": "The NBA official injury report (1:45 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable.",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時45分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙となり、ブルズ戦の欠場から復帰の可能性が出てきた。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
+      "summaryEn": "The NBA official injury report (1:45 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks list Josh Hart as questionable with left calf tightness, giving him a chance to return after missing the Bulls game. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
       "roomHeads": {
-        "NOP": "ジョーンズとマサリンが欠場へ　ミッシは出場見込み"
+        "NOP": "ジョーンズとマサリンが欠場へ　ミッシは出場見込み",
+        "NYK": "ハートは出場微妙へ　クラークソンとドラモンドは欠場"
       },
       "roomHeadsEn": {
-        "NOP": "Jones, Mathurin out; Missi probable"
+        "NOP": "Jones, Mathurin out; Missi probable",
+        "NYK": "Hart questionable; Clarkson, Drummond out"
       },
       "related": [
         {
@@ -239,31 +242,6 @@ window.NBA_FEED = {
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
         }
       ]
-    },
-    {
-      "id": "gh-20261203-knicks-injury-report",
-      "level": "official",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョシュ・ハート、木曜バックス戦は出場微妙へ　クラークソンとドラモンドは引き続き欠場",
-      "headlineEn": "Josh Hart questionable vs. Bucks; Clarkson, Drummond remain out",
-      "date": "2026-12-03",
-      "time": "03:45",
-      "ts": "2026-12-03T03:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時45分版）で、日本時間12月3日（木）午前10時開始のバックス戦の出場状況が更新された。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙となり、ブルズ戦の欠場から復帰の可能性が出てきた。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
-      "summaryEn": "The NBA official injury report (1:45 PM ET, Dec. 2) updated the status for the game against the Bucks, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Knicks list Josh Hart as questionable with left calf tightness, giving him a chance to return after missing the Bulls game. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
-      "roomHeads": {
-        "NYK": "ハートは出場微妙へ　クラークソンとドラモンドは欠場"
-      },
-      "roomHeadsEn": {
-        "NYK": "Hart questionable; Clarkson, Drummond out"
-      }
     },
     {
       "id": "gh-20261203-edey-cleared-pistons",
@@ -424,74 +402,14 @@ window.NBA_FEED = {
       "id": "gh-20261203-grizzlies-injury-report",
       "level": "official",
       "teams": [
-        "MEM"
-      ],
-      "headline": "スコッティ・ピッペンJr.が腰椎椎間板ヘルニア、リッチー・ソーンダースは右膝の手術で木曜ピストンズ戦を欠場",
-      "headlineEn": "Scotty Pippen Jr. out with lumbar disc herniation; Richie Saunders sidelined after right knee surgery vs. Pistons Thursday",
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前9時開始のグリズリーズ対ピストンズ戦の出場状況が更新された。グリズリーズはスコッティ・ピッペンJr.が腰椎椎間板ヘルニア、リッチー・ソーンダースが右膝の手術のため新たに欠場する。キャメロン・ブーザー（右足首の内側捻挫）、ジェラミ・グラント（左ふくらはぎの肉離れ）、GGジャクソン（左第5中足骨骨折）も引き続き欠場する。",
-      "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Grizzlies-Pistons game, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Memphis newly lists Scotty Pippen Jr. as out with a lumbar disc herniation and Richie Saunders as out following right knee surgery. Cameron Boozer (right medial ankle sprain), Jerami Grant (left calf strain) and GG Jackson (left fifth metatarsal fracture) also remain out.",
-      "date": "2026-12-03",
-      "time": "03:15",
-      "ts": "2026-12-03T03:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "roomHeads": {
-        "MEM": "ピッペンJr.が腰椎椎間板ヘルニアで欠場　ソーンダースも右膝の手術"
-      },
-      "roomHeadsEn": {
-        "MEM": "Pippen Jr. out with lumbar disc herniation; Saunders also out after knee surgery"
-      },
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261203-pacers-injury-report",
-      "level": "official",
-      "teams": [
-        "IND"
-      ],
-      "headline": "ベン・シェパードが左半月板損傷、T.J.・マコネルも木曜ホークス戦を欠場",
-      "headlineEn": "Ben Sheppard out with left meniscus tear; T.J. McConnell also out for Thursday's game vs. Hawks",
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前10時開始のペイサーズ対ホークス戦の出場状況が更新された。ペイサーズはベン・シェパードが左半月板損傷のため欠場し、T.J.・マコネルも左ハムストリングの故障管理で欠場する。タイリース・ハリバートン（左ハムストリングの故障管理）も欠場が決まり、ジョニー・ファーフィー（右膝前十字靭帯の回復）も引き続き欠場する。",
-      "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Pacers-Hawks game, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. Indiana lists Ben Sheppard as out with a left meniscus tear, and T.J. McConnell is also out with left hamstring injury management. Tyrese Haliburton (left hamstring injury management) is confirmed out as well, and Johnny Furphy (right ACL recovery) remains sidelined.",
-      "date": "2026-12-03",
-      "time": "03:15",
-      "ts": "2026-12-03T03:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "roomHeads": {
-        "IND": "シェパードが左半月板損傷で欠場　マコネルも欠場"
-      },
-      "roomHeadsEn": {
-        "IND": "Sheppard out with meniscus tear; McConnell also out"
-      },
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261203-raptors-injury-report",
-      "level": "official",
-      "teams": [
+        "MEM",
+        "IND",
         "TOR"
       ],
-      "headline": "スコッティ・バーンズ、右膝の痛みで木曜スパーズ戦は出場微妙　イマニュエル・クイックリーとマリー＝ボイルズは欠場",
-      "headlineEn": "Scottie Barnes questionable with right knee soreness; Immanuel Quickley, Murray-Boyles out vs. Spurs",
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前10時開始のラプターズ対スパーズ戦の出場状況が更新された。ラプターズはスコッティ・バーンズが右膝の痛みで出場微妙（クエスチョナブル）となり、イマニュエル・クイックリーが右足底腱膜炎の故障管理、コリン・マリー＝ボイルズが左すね（脛骨）の打撲で欠場する。RJ・バレット（右ハムストリングの肉離れ）とカワイ・レナード（左膝の故障管理）も引き続き欠場する。",
-      "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Raptors-Spurs game, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. Toronto lists Scottie Barnes as questionable with right knee soreness, while Immanuel Quickley is out with right plantar fasciitis injury management and Collin Murray-Boyles is out with a left shin contusion. RJ Barrett (right hamstring strain) and Kawhi Leonard (left knee injury management) also remain out.",
+      "headline": "ピッペンJr.が腰椎椎間板ヘルニア、シェパードが左半月板損傷　バーンズは出場微妙へ",
+      "headlineEn": "Pippen Jr. out with lumbar disc herniation, Sheppard with left meniscus tear; Barnes questionable",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前9時開始のグリズリーズ対ピストンズ戦の出場状況が更新された。グリズリーズはスコッティ・ピッペンJr.が腰椎椎間板ヘルニア、リッチー・ソーンダースが右膝の手術のため新たに欠場する。キャメロン・ブーザー（右足首の内側捻挫）、ジェラミ・グラント（左ふくらはぎの肉離れ）、GGジャクソン（左第5中足骨骨折）も引き続き欠場する。ペイサーズはベン・シェパードが左半月板損傷のため欠場し、T.J.・マコネルも左ハムストリングの故障管理で欠場する。タイリース・ハリバートン（左ハムストリングの故障管理）も欠場が決まり、ジョニー・ファーフィー（右膝前十字靭帯の回復）も引き続き欠場する。ラプターズはスコッティ・バーンズが右膝の痛みで出場微妙（クエスチョナブル）となり、イマニュエル・クイックリーが右足底腱膜炎の故障管理、コリン・マリー＝ボイルズが左すね（脛骨）の打撲で欠場する。RJ・バレット（右ハムストリングの肉離れ）とカワイ・レナード（左膝の故障管理）も引き続き欠場する。",
+      "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Grizzlies-Pistons game, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Memphis newly lists Scotty Pippen Jr. as out with a lumbar disc herniation and Richie Saunders as out following right knee surgery. Cameron Boozer (right medial ankle sprain), Jerami Grant (left calf strain) and GG Jackson (left fifth metatarsal fracture) also remain out. Indiana lists Ben Sheppard as out with a left meniscus tear, and T.J. McConnell is also out with left hamstring injury management. Tyrese Haliburton (left hamstring injury management) is confirmed out as well, and Johnny Furphy (right ACL recovery) remains sidelined. Toronto lists Scottie Barnes as questionable with right knee soreness, while Immanuel Quickley is out with right plantar fasciitis injury management and Collin Murray-Boyles is out with a left shin contusion. RJ Barrett (right hamstring strain) and Kawhi Leonard (left knee injury management) also remain out.",
       "date": "2026-12-03",
       "time": "03:15",
       "ts": "2026-12-03T03:15:00+09:00",
@@ -501,9 +419,13 @@ window.NBA_FEED = {
       "minor": true,
       "top": false,
       "roomHeads": {
+        "MEM": "ピッペンJr.が腰椎椎間板ヘルニアで欠場　ソーンダースも右膝の手術",
+        "IND": "シェパードが左半月板損傷で欠場　マコネルも欠場",
         "TOR": "バーンズは右膝の痛みで出場微妙　クイックリーらが欠場"
       },
       "roomHeadsEn": {
+        "MEM": "Pippen Jr. out with lumbar disc herniation; Saunders also out after knee surgery",
+        "IND": "Sheppard out with meniscus tear; McConnell also out",
         "TOR": "Barnes questionable with knee soreness; Quickley, others out"
       },
       "related": [
@@ -1375,8 +1297,8 @@ window.NBA_FEED = {
       "date": "2026-12-02",
       "time": "07:29",
       "ts": "2026-12-02T07:29:24+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3ncbhe6ws2s",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/01/cam-thomas-deal-with-jazz-is-non-guaranteed/93040212007/",
       "reporter": "Michael Scotto",
       "category": "契約",
       "top": false,
