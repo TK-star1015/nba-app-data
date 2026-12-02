@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-gossip-doncic-spares-spurs-fan",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、突き飛ばしたファンの処分回避をNBAに直訴",
+      "headlineEn": "Luka Doncic asks NBA not to punish fan who shoved him",
+      "summary": "スパーズ戦後にリストバンド騒動で揉めたファンについて、ルカ・ドンチッチが自ら連絡を取り、スパーズとNBAに「処分しないでほしい」と伝えたことが分かった。リーグは1年もしくは生涯の出禁も検討していたが、ドンチッチの意向を受けて処分なしと決定。本人も「あれは一瞬のこと。ファンとの特別な関係があるから」と語った。",
+      "summaryEn": "Luka Doncic personally contacted the Spurs fan who shoved him after Friday's game and asked the Spurs and the NBA not to punish him. The league had weighed a yearlong or even lifetime ban, but decided on no discipline after Doncic intervened. \"It was one moment,\" Doncic said. \"I have a special relationship with the fans.\"",
+      "date": "2026-12-02",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/lakers/onsi/lakers-luka-doncic-asks-nba-spurs-to-avoid-disciplining-fan-after-incident",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-doncic-eye-roll-coach",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、コーチの話の後に目をそらす仕草がバズる",
+      "headlineEn": "Luka Doncic's eye-roll after chat with Lakers coach goes viral",
+      "summary": "ロケッツ戦のタイムアウト中、ベンチでアシスタントコーチのグレッグ・セントジーンと見られる人物から話しかけられたルカ・ドンチッチが、コーチが去った後に目をそらして首を振る様子が動画で拡散され、ファンの間で議論になった。「一挙手一投足が注目されすぎ」と擁護する声と、「態度が気になる」と指摘する声が交錯している。",
+      "summaryEn": "During a timeout in the Rockets game, Luka Doncic was caught on camera rolling his eyes and shaking his head after assistant coach Greg St. Jean — appearing to be St. Jean — spoke to him on the bench. The clip went viral and split fans: some said his every move is overanalyzed, while others called the gesture concerning.",
+      "date": "2026-12-02",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/fans-divided-luka-doncic-backlash-viral-interaction-lakers-coach/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261203-spencer-fined-25000",
       "level": "reported",
       "teams": [
@@ -2821,7 +2853,7 @@
       "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
     }
   ],
-  "updatedAt": "2026-12-03T08:45:34+09:00",
+  "updatedAt": "2026-12-03T08:58:01+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
