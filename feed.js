@@ -1,6 +1,31 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-lavine-out-suns",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、木曜サンズ戦も欠場へ　右膝の痛みで4試合連続",
+      "headlineEn": "Zach LaVine out again Wednesday vs. Suns, fourth straight game with right knee pain",
+      "date": "2026-12-02",
+      "time": "09:35",
+      "ts": "2026-12-02T09:35:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ザック・ラビーンが右膝の膝蓋大腿痛で、水曜（日本時間木曜）のサンズ戦も欠場し、4試合連続の欠場となる。ペリカンズ戦までの3試合に続く離脱で、復帰の見通しは示されていない。RotoWireとNBC Sportsの報道。",
+      "summaryEn": "Zach LaVine is out for Wednesday's game against the Suns (Thursday JST) with right patellofemoral pain, his fourth straight absence after also missing the Pelicans, Warriors and Timberwolves games. No return timeline has been given. Per RotoWire and NBC Sports.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
       "id": "gh-20261202-leonard-cleared-live-contact",
       "level": "reported",
       "teams": [
@@ -810,19 +835,24 @@ window.NBA_FEED = {
       "teams": [
         "SAC"
       ],
-      "headline": "マキシム・レイノー、復帰近づく　Gリーグで1週間2度目の練習参加",
-      "headlineEn": "Maxime Raynaud nearing return after second G League practice stint in a week",
+      "headline": "マキシム・レイノー、木曜サンズ戦で今季デビューへ　右膝の負傷者リスト外れ",
+      "headlineEn": "Maxime Raynaud set for season debut Wednesday vs. Suns after clearing injury report",
       "date": "2026-12-02",
       "time": "01:20",
       "ts": "2026-12-02T01:20:04+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-doncic-bronny-monk-sabonis-more.html",
-      "reporter": "James Ham",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/maxime-raynaud-6552",
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "右膝蓋骨亜脱臼で今季まだデビューできていないキングスのマキシム・レイノーが、復帰に近づいている。Gリーグへ一時派遣されて練習に参加したのは、過去1週間で2度目となった。ジェームズ・ハム記者（The Kings Beat）の報道をHoops Rumorsが伝えた。",
-      "summaryEn": "Kings center Maxime Raynaud, who has yet to make his season debut while recovering from a right patellar subluxation, appears to be nearing his return. He was temporarily assigned to the G League to practice on Monday, the second time in the past week, per James Ham of The Kings Beat, as relayed by Hoops Rumors."
+      "summary": "右膝蓋骨亜脱臼で今季まだデビューできていないキングスのマキシム・レイノーが、水曜（日本時間木曜）のサンズ戦の負傷者リストから外れ、今季デビューへ出場可能となった。Gリーグへの一時派遣で練習に参加し、復帰に近づいているとジェームズ・ハム記者（The Kings Beat）が報じていた。RotoWireとNBC Sportsの報道。",
+      "summaryEn": "Kings center Maxime Raynaud, who has yet to make his season debut while recovering from a right patellar subluxation, is off the injury report for Wednesday's game against the Suns (Thursday JST) and will be available to debut. He had been nearing a return after practicing with the G League affiliate, per James Ham of The Kings Beat, as relayed by Hoops Rumors. Per RotoWire and NBC Sports.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
     },
     {
       "id": "gh-20261201-feature-curry-expanding-range",
@@ -3278,7 +3308,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T09:45:57+09:00",
+  "updatedAt": "2026-12-02T09:59:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -3320,5 +3350,4 @@ window.NBA_FEED = {
     "gh-20261201-giddey-practices-monday",
     "gh-20261202-antetokounmpo-probable-hawks"
   ]
-}
-;
+};
