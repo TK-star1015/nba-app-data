@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261203-pistons-injury-report",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ケビン・ヒュルターとポール・リード、木曜グリズリーズ戦は出場可能へ",
+   "headlineEn": "Kevin Huerter, Paul Reed available Wednesday vs. Grizzlies",
+   "date": "2026-12-03",
+   "time": "08:15",
+   "ts": "2026-12-03T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ピストンズのケビン・ヒュルター（左ふくらはぎの打撲）とポール・リード（右手首の捻挫）が、日本時間12月3日（木）午前9時開始のグリズリーズ戦で出場微妙から出場可能へ格上げされた。カニングハム（右膝腱炎）とデューレン（右ハムストリングの肉離れ）は引き続き欠場する。",
+   "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Pistons guard Kevin Huerter (left calf contusion) and center Paul Reed (right wrist sprain) from questionable to available for Wednesday's game against the Grizzlies, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) remain out.",
+   "roomHeads": {
+    "DET": "ヒュルターとリードは出場可能へ　カニングハムとデューレンは欠場"
+   },
+   "roomHeadsEn": {
+    "DET": "Huerter, Reed available; Cunningham, Duren out"
+   }
+  },
+  {
    "id": "gh-20261202-gossip-nori-daughter-secret-words",
    "level": "gossip",
    "teams": [
@@ -602,16 +627,16 @@
    "teams": [
     "ATL"
    ],
-   "headline": "ジョック・ランデール、木曜ペイサーズ戦は出場微妙　右足親指の捻挫から復帰へ前進",
-   "headlineEn": "Jock Landale questionable for Wednesday vs. Pacers as he nears return from toe sprain",
+   "headline": "ジョック・ランデール、木曜ペイサーズ戦は出場可能へ　右足親指の捻挫から5試合ぶりの復帰へ",
+   "headlineEn": "Jock Landale available Wednesday vs. Pacers, returning after five-game absence with toe sprain",
    "date": "2026-12-03",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_30PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "公式インジャリーレポートで、ランデール（右足親指の捻挫）が木曜のペイサーズ戦で出場微妙に格上げされた。11月20日以降5試合連続で欠場しており、復帰に向けた前進となる。",
-   "summaryEn": "The official injury report lists Landale (right great toe sprain) as questionable for Wednesday's game against the Pacers, an upgrade after missing five straight games since Nov. 20."
+   "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ランデール（右足親指の捻挫）が木曜のペイサーズ戦で出場微妙から出場可能へ格上げされた。11月20日以降5試合連続で欠場しており、日本時間12月3日（木）午前10時開始のペイサーズ戦で復帰する見通しとなった。",
+   "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Landale (right great toe sprain) from questionable to available for Wednesday's game against the Pacers, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. He has missed five straight games since Nov. 20 and is now in line to return."
   },
   {
    "id": "gh-20261203-wade-out-nuggets",
@@ -2774,7 +2799,7 @@
    "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
   }
  ],
- "updatedAt": "2026-12-03T08:20:00+09:00",
+ "updatedAt": "2026-12-03T08:27:06+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
