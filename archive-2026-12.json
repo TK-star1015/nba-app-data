@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "articles": [
+    {
+      "id": "gh-20261201-wade-no-practice-monday",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ディーン・ウェイド、練習に不参加　左ハムストリング",
+      "headlineEn": "Dean Wade misses Monday practice with left hamstring injury",
+      "date": "2026-12-01",
+      "sourceName": "PhillyVoice",
+      "url": "https://www.phillyvoice.com/sixers-news-76ers-analysis-jaylen-brown-hamstring-injury-update-status-dean-wade-nba-rumors/",
+      "reporter": "Ky Carlin",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左ハムストリングの故障管理で先週末のペイサーズ戦とロケッツ戦を欠場したディーン・ウェイドは、月曜のチーム練習にも参加しなかった。今季はハムストリングの問題で複数回の欠場を繰り返している。日本時間12月2日（水）のグリズリーズ戦を欠場すれば3試合連続となる。",
+      "summaryEn": "Dean Wade, sidelined with a left hamstring injury for the weekend's games against the Pacers and Rockets, also missed the team's practice on Monday. The veteran forward has missed multiple games on three separate occasions this season with hamstring trouble. If he sits out Tuesday's game against the Grizzlies (Wednesday JST), it would be his third straight absence."
+    },
+    {
+      "id": "gh-20261201-duren-gleague-practice-third",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "デューレン、Gリーグで3度目のリハビリ練習　トル・スミス、ラニアーも参加",
+      "headlineEn": "Duren joins Motor City Cruise for third rehab practice; Tolu Smith, Lanier also assigned",
+      "date": "2026-12-01",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/the-detroit-pistons-have-assigned-jalen-duren-tolu/93019141007/",
+      "reporter": null,
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズは日本時間1日、右ハムストリングの負傷で離脱中のジェイレン・デューレンを、Gリーグのモーターシティ・クルーズでの練習に再び派遣した。トル・スミスとチャズ・ラニアーも同行した。スタイン記者の報道では、リハビリ過程で3度目の練習参加だという。デューレンは10月23日の負傷以来欠場中で、公式の復帰時期はまだ示されていない。",
+      "summaryEn": "The Pistons assigned Jalen Duren to the G League's Motor City Cruise for another practice on Monday as he works back from a right hamstring strain, with Tolu Smith and Chaz Lanier joining him. Per Marc Stein, it was his third practice with the affiliate during his rehabilitation. Duren has been out since injuring his hamstring on Oct. 23, and the team has not announced an official return timeline.",
+      "related": [
+        {
+          "label": "TalkBasket",
+          "url": "https://www.talkbasket.net/231052-pistons-assign-jalen-duren-to-g-league-for-rehab-practice"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261201-gossip-cousins-doncic-punishment",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "デマーカス・カズンズ、ドンチッチのファン騒動でNBAの対応を批判「俺なら処分されていた」",
+      "headlineEn": "DeMarcus Cousins calls out NBA over Doncic fan incident: 'If that was me, I'd be punished'",
+      "summary": "スパーズ戦でルカ・ドンチッチが観客にリストバンドを投げた騒動をめぐり、デマーカス・カズンズが番組「Run It Back」でNBAの対応を批判した。「自分やドレイモンド・グリーンなら処分されていた」とし、リーグの処分基準の一貫性を疑問視した。",
+      "summaryEn": "DeMarcus Cousins criticized the NBA's handling of Luka Doncic's wristband exchange with a Spurs fan, saying he or Draymond Green would have been punished. On 'Run It Back' he questioned the league's consistency on discipline.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T03:28:04+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/i_got_fined_and_suspended_ex_nba_all_star_calls_out_nbas_preferential_treatment_for_luka_doncic_after_fan_incident/s1_17730_44642092",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261201-santos-questionable-jazz",
+      "level": "official",
+      "teams": [
+        "GSW",
+        "PHI"
+      ],
+      "headline": "ギー・サントス、左膝の痛みで水曜ジャズ戦は出場微妙　ディーン・ウェイド、水曜グリズリーズ戦を欠場",
+      "headlineEn": "Gui Santos questionable for Tuesday vs. Jazz with left knee soreness; Dean Wade out Tuesday vs. Grizzlies with left hamstring injury",
+      "date": "2026-12-01",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-11-30_05_45PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ウォリアーズのギー・サントスが、左膝の痛みのため水曜（日本時間）のジャズ戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間11月30日午後5時45分版）によるもの。サントスは月曜のクリッパーズ戦では出場可能となっていたが、ジャズ戦に向けて再びクエスチョナブルに記載された。 シクサーズのディーン・ウェイドが、左ハムストリングの故障管理のため水曜（日本時間）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間11月30日午後5時45分版）でアウトに記載された。ウェイドは週末の2試合に続いて月曜の練習も欠席しており、3試合連続の欠場となる。",
+      "summaryEn": "Warriors forward Gui Santos is listed as questionable for Tuesday's game against the Jazz (Wednesday JST) with left knee soreness, per the NBA's official injury report (5:45 p.m. ET edition, Nov. 30). Santos had been upgraded to available for Monday's game against the Clippers, but he is listed as questionable again for the Jazz game. 76ers forward Dean Wade will miss Tuesday's game against the Grizzlies (Wednesday JST) with left hamstring injury management, per the NBA's official injury report (5:45 p.m. ET edition, Nov. 30). Wade also missed both weekend games and Monday's practice, making it his third straight absence.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ],
+      "roomHeads": {
+        "GSW": "ギー・サントス、左膝の痛みで水曜ジャズ戦は出場微妙",
+        "PHI": "ディーン・ウェイド、水曜グリズリーズ戦を欠場　左ハムストリング"
+      },
+      "roomHeadsEn": {
+        "GSW": "Gui Santos questionable for Tuesday vs. Jazz with left knee soreness",
+        "PHI": "Dean Wade out Tuesday vs. Grizzlies with left hamstring injury"
+      }
+    },
+    {
+      "id": "gh-20261201-gossip-nori-daughter-words",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ブレイザーズのノリHC、娘ミアの指令で会見に「隠しワード」を仕込む",
+      "headlineEn": "Blazers HC Nori slips daughter Mia's secret words into his pressers",
+      "summary": "ブレイザーズのマイカ・ノリHCの娘ミアが、試合後の会見で使う言葉を毎回指定するのが親子の約束事。11月は「not my first rodeo」「pickle」、感謝祭前は「gobble」、NBAカップの会見では本人が調べたという「cattywampus」まで、ノリHCは受け答えの中に自然に紛れ込ませてきた。チーム公式がテキストのやり取り付きのまとめ動画を公開した。",
+      "summaryEn": "Blazers head coach Micah Nori has a running deal with his daughter Mia: she picks a word he has to slip into his postgame press conference. November's assignments ranged from 'not my first rodeo' and 'pickle' to 'gobble' before Thanksgiving and 'cattywampus' — which she had to look up herself — during the NBA Cup. The team posted a compilation video including their text exchange.",
+      "date": "2026-12-01",
+      "sourceName": "Instagram（ブレイザーズ公式）",
+      "url": "https://www.instagram.com/reel/DgYz3ZaM5yh/",
+      "related": [
+        {
+          "label": "Threads（ブレイザーズ公式）",
+          "url": "https://www.threads.com/@trailblazers/post/DgY0gudgLkW"
+        }
+      ],
+      "genre": "ほのぼの",
+      "top": false
+    }
+  ]
+}
