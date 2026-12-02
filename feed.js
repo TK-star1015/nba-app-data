@@ -1,6 +1,57 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-gossip-curry-williams-seat",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、ベンチ席をブランドン・ウィリアムズに譲る",
+      "headlineEn": "Stephen Curry gives up his bench seat for Brandon Williams",
+      "summary": "ジャズ戦で欠場中のカリーは、コートから戻って座る場所がなかったブランドン・ウィリアムズに自分のベンチ席を譲り、立ち上がって手助けした。動画が拡散され、ファンからは「だからカリーが愛される」と称賛の声が上がった。",
+      "summaryEn": "Sidelined for the Jazz game, Curry stood up and offered his bench seat to Brandon Williams, who had come off the court with nowhere to sit. The clip went viral, with fans praising Curry as the reason 'we love Steph.'",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T18:37:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-this-why-we-love-steph-curry-warriors-fans-praise-star-for-not-letting-brandon-williams-sit-on-the-floor",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-ayesha-curry-oxtail",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "アイーシャ・カリー、留守を問うファンに「家でオックステールを作っている」",
+      "headlineEn": "Ayesha Curry has perfect reply to fan asking where she is",
+      "summary": "クリッパーズ戦の前、ステフィン・カリーが3人の子どもを連れてアリーナ入りする動画がNBAのインスタグラムに投稿された。妻の姿が見えないことを問うコメントに、アイーシャは「家で赤ちゃんと一緒にいて、家族のためにオックステールを作っている」と返した。",
+      "summaryEn": "Ahead of the Clippers game, the NBA posted a video of Stephen Curry arriving at the arena with three of his children. When a commenter asked where his wife was, Ayesha replied she was 'at home with the baby and making oxtail so my family can eat well when they get home.'",
+      "date": "2026-12-02",
+      "ts": "2026-12-02T15:58:31+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-ayesha-curry-has-perfect-response-troll-questioning-her-absence-steph-curry-makes-game-day-entrance-with-kids",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-gossip-miller-fan-dm",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ブランドン・ミラー、DMの罵倒に「2億ドルと20ドル」で反論",
+      "headlineEn": "Brandon Miller claps back at heckling fan: '$200M vs. $20'",
+      "summary": "ネッツ戦で1本中14本の不振に終わったミラーのDMに、ファンが「ホーネッツを去れ」と罵倒のメッセージを送った。ミラーは「君には僕のできることはできない」と返し、「2億ドルと20ドル。僕の会話には入れない」と締めくくった。",
+      "summaryEn": "After Miller shot 1-of-14 in the loss to the Nets, a fan DM'd him telling him to 'leave the Hornets.' Miller fired back — 'You could never do what I do' — and closed with '200Ms… 20 dollars. You not in my convo, gang. Be a fan.'",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T16:57:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/brandon-miller-flexed-his-209-m-contract-after-a-fan-called-him-out",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261202-gossip-eddie-johnson-arenas-homework",
       "level": "gossip",
       "teams": [],
@@ -2571,7 +2622,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-02T17:58:48+09:00",
+  "updatedAt": "2026-12-02T20:57:45+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
