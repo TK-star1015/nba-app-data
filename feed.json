@@ -243,25 +243,25 @@
     "NOP",
     "NYK"
    ],
-   "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場微妙へ",
-   "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart questionable",
+   "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場見込みへ",
+   "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart probable",
    "date": "2026-12-03",
    "time": "03:45",
    "ts": "2026-12-03T03:45:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_45PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_30PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時45分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙となり、ブルズ戦の欠場から復帰の可能性が出てきた。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
-   "summaryEn": "The NBA official injury report (1:45 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks list Josh Hart as questionable with left calf tightness, giving him a chance to return after missing the Bulls game. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
+   "summary": "NBA公式インジャリーレポート（米東部12月2日午後5時30分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙から出場見込みへ格上げされ、ブルズ戦の欠場から復帰の可能性が高まった。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
+   "summaryEn": "The NBA official injury report (5:30 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks upgraded Josh Hart to probable with left calf tightness, increasing his chance to return after missing the Bulls game. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
    "roomHeads": {
     "NOP": "ジョーンズとマサリンが欠場へ　ミッシは出場見込み",
-    "NYK": "ハートは出場微妙へ　クラークソンとドラモンドは欠場"
+    "NYK": "ハートは出場見込みへ　クラークソンとドラモンドは欠場"
    },
    "roomHeadsEn": {
     "NOP": "Jones, Mathurin out; Missi probable",
-    "NYK": "Hart questionable; Clarkson, Drummond out"
+    "NYK": "Hart probable; Clarkson, Drummond out"
    },
    "related": [
     {
@@ -2589,7 +2589,7 @@
    "summaryEn": "Giannis Antetokounmpo is listed as available on Miami's initial injury report for Thursday's game against the Wizards despite a leg issue. He has been playing through several lower-body injuries recently and returned to the starting lineup against the Hawks, posting 27 points, nine rebounds and five assists. If anything changes, Bobby Portis is the most likely replacement in the starting lineup."
   }
  ],
- "updatedAt": "2026-12-03T07:25:45+09:00",
+ "updatedAt": "2026-12-03T07:35:52+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
