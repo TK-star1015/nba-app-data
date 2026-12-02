@@ -1100,22 +1100,26 @@
    "teams": [
     "DAL"
    ],
-   "headline": "ケイレブ・マーティン、木曜マジック戦は出場微妙へ　左足首の捻挫",
-   "headlineEn": "Caleb Martin doubtful Wednesday vs. Magic with left ankle sprain",
+   "headline": "ケイレブ・マーティン、木曜マジック戦は欠場へ　左足首の捻挫で2試合連続",
+   "headlineEn": "Caleb Martin out Wednesday vs. Magic with left ankle sprain",
    "date": "2026-12-02",
    "time": "08:08",
    "ts": "2026-12-02T08:08:00+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/caleb-martin-ankle-doubtful-wednesday-vs-magic",
+   "sourceName": "X",
+   "url": "https://x.com/MavsPR/status/2128264855329136758",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "マーベリックスのケイレブ・マーティンが、左足首の捻挫のため日本時間12月3日（木）のマジック戦は出場微妙とされた。火曜セルティックス戦は欠場していた。NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）にも新規掲載された。",
-   "summaryEn": "Mavericks forward Caleb Martin is doubtful for Wednesday's game against the Magic (Thursday in Japan) with a left ankle sprain. He missed Tuesday's game against the Celtics. He was newly listed in the latest edition of the NBA's official injury report (6 p.m. ET, Dec. 1).",
+   "summary": "マーベリックスのケイレブ・マーティンが、左足首の捻挫のため日本時間12月3日（木）のマジック戦を欠場することになった。火曜セルティックス戦に続いて2試合連続の欠場。マーベリックスの発表を引くもので、ザカリー・リサシェが先発を続ける見込み。",
+   "summaryEn": "Mavericks forward Caleb Martin is out for Wednesday's game against the Magic (Thursday in Japan) with a left ankle sprain. He will miss a second straight game after sitting out Tuesday's loss to the Celtics. Zaccharie Risacher is expected to remain in the starting lineup.",
    "related": [
     {
      "label": "NBA公式レポート",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/nba/caleb-martin/10948/news"
     }
    ]
   },
@@ -2621,16 +2625,22 @@
    "teams": [
     "DEN"
    ],
-   "headline": "クリスチャン・ブラウン、76ers戦に出場見込み　体調不良から復帰へ",
-   "headlineEn": "Christian Braun expected to play vs. 76ers after illness",
+   "headline": "クリスチャン・ブラウン、76ers戦に出場可能　体調不良から復帰へ",
+   "headlineEn": "Christian Braun available vs. 76ers after illness",
    "date": "2026-12-03",
    "sourceName": "NBC Sports",
    "url": "https://www.nbcsports.com/nba/christian-braun/11309/news",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "月曜のピストンズ戦を体調不良で欠場したクリスチャン・ブラウンについて、デイビッド・アデルマンHCは76ers戦への出場を見込んでいると明かした。復帰すればジュリアン・ストローザーがベンチに戻る見込み。",
-   "summaryEn": "Nuggets head coach David Adelman expects Christian Braun to return for Wednesday's game against the 76ers after missing Monday's loss to the Pistons with an illness. If Braun returns, Julian Strawther is expected to head back to the bench."
+   "summary": "月曜のピストンズ戦を体調不良で欠場したクリスチャン・ブラウンについて、76ers戦への出場が可能であることが確認された。デイビッド・アデルマンHCも出場を見込んでいると明かしていた。復帰すればジュリアン・ストローザーがベンチに戻る見込み。",
+   "summaryEn": "Christian Braun has been confirmed available for Wednesday's game against the 76ers after missing Monday's loss to the Pistons with an illness. Nuggets head coach David Adelman had said he expected Braun to return. If Braun plays, Julian Strawther is expected to head back to the bench.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/christian-braun-news-confirmed-available-542113"
+    }
+   ]
   },
   {
    "id": "gh-20261203-rajakovic-fined-25000",
@@ -2742,9 +2752,29 @@
      "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
     }
    ]
+  },
+  {
+   "id": "gh-20261201-mobley-cleared-full-activities",
+   "level": "reported",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モーブリー、フルコンタクト練習に復帰　1〜2週間での復帰へ前進",
+   "headlineEn": "Evan Mobley cleared for full basketball activities, expected to return in 1-2 weeks",
+   "date": "2026-12-01",
+   "time": "05:07",
+   "ts": "2026-12-01T05:07:04+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.ph/nba/story/_/id/50647075/cavs-evan-mobley-cleared-expected-return-1-2-weeks",
+   "reporter": "Jamal Collier",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "キャバリアーズが、エバン・モーブリーのフルコンタクト練習への復帰を発表した。11月11日のニックス戦で左足親指を捻挫して以来8試合を欠場。チームは今後1〜2週間での復帰へ進む見通しとしている。モーブリー不在のキャバリアーズは3勝5敗で9勝11敗に後退している。",
+   "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
   }
  ],
- "updatedAt": "2026-12-03T08:10:04+09:00",
+ "updatedAt": "2026-12-03T08:20:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
