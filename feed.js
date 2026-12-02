@@ -2586,9 +2586,26 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
+    },
+    {
+      "id": "gh-20261201-gossip-young-cousins-doncic-double-standard",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ニック・ヤングとデマーカス・カズンズ、ドンチッチ騒動でNBAの「二重基準」を批判",
+      "headlineEn": "Nick Young, DeMarcus Cousins accuse NBA of double standard over Doncic incident",
+      "summary": "『ギルズ・アリーナ』で元ウォリアーズのニック・ヤングとデマーカス・カズンズが、ルカ・ドンチッチの観客との騒動をめぐるNBAの対応を批判。「アメリカ人選手なら出場停止になっていた」と、二重基準だと主張した。",
+      "summaryEn": "On Gil's Arena, former Warriors Nick Young and DeMarcus Cousins criticized the NBA's handling of Luka Doncic's courtside incident, arguing an American star would have been suspended for the same conduct.",
+      "date": "2026-12-01",
+      "ts": "2026-12-01T20:35:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-any-american-gets-suspended-golden-state-warriors-champion-accuses-nba-of-double-standard-in-luka-doncic-controversy/",
+      "genre": "ドロドロ",
+      "top": false
     }
   ],
-  "updatedAt": "2026-12-02T14:17:00+09:00",
+  "updatedAt": "2026-12-02T15:00:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2633,4 +2650,5 @@ window.NBA_FEED = {
     "gh-20261201-melton-questionable-jazz",
     "gh-20261201-mcconnell-questionable-cavaliers"
   ]
-};
+}
+;
