@@ -471,8 +471,14 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "マジックのジョナサン・アイザックについて、本人とジェフ・ウェルトマン球団社長が、今季中にプレーできる見込みだと語った。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。復帰の具体的な時期はまだ未定とされている。",
-   "summaryEn": "Magic forward Jonathan Isaac and Orlando president of basketball operations Jeff Weltman both expect Isaac to be able to play at some point this season, Orlando Sentinel beat writer Jason Beede reports. The timing of his return remains unclear."
+   "summary": "マジックのジョナサン・アイザックについて、本人とジェフ・ウェルトマン球団社長が、今季中にプレーできる見込みだと語った。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。復帰の具体的な時期はまだ未定とされている。アイザック本人は、膝の神経の痛みが3月の左膝捻挫の原因だったと明かし、神経の痛みは和らぎつつあり、脚の筋力回復に取り組んでいるという。",
+   "summaryEn": "Magic forward Jonathan Isaac and Orlando president of basketball operations Jeff Weltman both expect Isaac to be able to play at some point this season, Orlando Sentinel beat writer Jason Beede reports. The timing of his return remains unclear. Isaac said nerve pain in his knee caused the sprain in March, and that the pain is easing as he rebuilds strength in the leg.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html"
+    }
+   ]
   },
   {
    "id": "gh-20261202-missi-questionable-lakers",
@@ -2578,7 +2584,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-02T12:39:00+09:00",
+ "updatedAt": "2026-12-02T13:10:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
