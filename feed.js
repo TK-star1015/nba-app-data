@@ -398,7 +398,7 @@ window.NBA_FEED = {
       "time": "01:40",
       "ts": "2026-12-03T01:40:00+09:00",
       "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/rumors/",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/02/jakob-poeltl-immanuel-quickley-viewed-as-having-negative-trade-value-around-the-league/93051813007/",
       "video": "https://www.youtube.com/watch?v=F5EGsQHJo6U",
       "reporter": "Michael Scotto",
       "category": "トレード",
