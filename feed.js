@@ -2493,9 +2493,29 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
+    },
+    {
+      "id": "gh-20261203-gobert-questionable-clippers",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ルディ・ゴベール、足の負傷で木曜クリッパーズ戦は出場微妙",
+      "headlineEn": "Rudy Gobert questionable for Wednesday vs. Clippers with foot injury",
+      "date": "2026-12-03",
+      "time": "06:04",
+      "ts": "2026-12-03T06:04:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/rudy-gobert-3440",
+      "reporter": "Dane Moore",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ティンバーウルブズのルディ・ゴベールが足の負傷のため、米水曜（日本時間木曜）のクリッパーズ戦で出場微妙とされた。デイン・ムーア氏の報道をRotoWireが伝えた。出場可否は試合前の判断となる。",
+      "summaryEn": "Timberwolves center Rudy Gobert is listed as questionable with a foot injury for Wednesday's game against the Clippers (Thursday JST), RotoWire reports, citing Dane Moore. His availability will be a game-time decision."
     }
   ],
-  "updatedAt": "2026-12-03T05:59:41+09:00",
+  "updatedAt": "2026-12-03T06:10:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
