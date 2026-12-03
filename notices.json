@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-03T12:41:07+09:00",
+ "updatedAt": "2026-12-03T15:22:00+09:00",
  "notices": [
+  {
+   "id": "n20261203-trade-room",
+   "date": "2026-12-03",
+   "title": "トレードの内訳が見られるようになりました",
+   "titleEn": "Trade breakdowns are here",
+   "body": "特集の下に「トレード」コーナーを追加しました。成立したトレードをタップすると、誰と誰が交換されたか、指名権、今季のサラリー、両チームの総サラリーがトレード前後でどう変わったかまで見られます。まずはジェイレン・グリーンとデジョンテ・マレーのトレードから。",
+   "bodyEn": "A new TRADES corner sits below FEATURES. Tap a completed trade to see who was exchanged, the draft picks, this season's salaries, and how each team's total salary changed before and after the deal. It starts with the Jalen Green-for-Dejounte Murray trade."
+  },
   {
    "id": "n20261203-injury-list",
    "date": "2026-12-03",
