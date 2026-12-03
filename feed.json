@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261203-mitchell-not-return-nets",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "エイジェイ・ミッチェル、ネッツ戦で途中退場し戻らず　理由は非公表",
+      "headlineEn": "Ajay Mitchell does not return in Wednesday's loss to Nets; reason undisclosed",
+      "date": "2026-12-03",
+      "time": "13:06",
+      "ts": "2026-12-03T13:06:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/ajay-mitchell-6289",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ミッチェルはネッツ戦で31分出場し13得点、2リバウンド、4アシストを記録したが、途中で退場して戻らなかった。サンダーは111-119で敗れた。退場の理由は非公表とされている。",
+      "summaryEn": "Mitchell played 31 minutes in Wednesday's 119-111 loss to the Nets, finishing with 13 points, two rebounds and four assists, but did not return after leaving the game. The reason for his exit was not disclosed."
+    },
+    {
       "id": "gh-20261203-lillard-out-jazz-calf",
       "level": "reported",
       "teams": [
@@ -2474,7 +2493,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T13:15:03+09:00",
+  "updatedAt": "2026-12-03T13:27:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
