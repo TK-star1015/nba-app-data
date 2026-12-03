@@ -1,7 +1,21 @@
 {
  "version": 1,
- "updatedAt": "2026-11-30T10:16:26+09:00",
+ "updatedAt": "2026-12-03T10:15:34+09:00",
  "columns": [
+  {
+   "date": "2026-12-03",
+   "intro": "今日はニュースじゃなくて、サイトの話。なぜこれを作ったのか。",
+   "introEn": "Today isn't about the news — it's about this site, and why I built it.",
+   "takes": [
+    {
+     "headline": "なぜこのサイトを作ったのか",
+     "headlineEn": "Why I built this site",
+     "take": "NBAのニュース、追うのがとにかく面倒だった。\n\nインサイダーのポスト、球団の発表、まとめアカウントの転載。情報はXに全部あるのに、確定した話と、ただの噂と、誰かの願望が、全部同じ顔で流れてくる。\n\nだったら、自分が欲しい形に並べ直せばいい。公式発表は公式発表、報道は報道、噂は噂。そこだけは絶対に混ぜない。あとは最新を速く、文字は少なく、スマホでパッと読める形に。\n\nお金はかけていない。広告もない（今のところ）。更新は毎朝、地道に回している。おかげで休みの日もインジャリーレポートが気になる体になってしまった。\n\n大げさな理由はない。自分が見たかったサイトがなかったから、作った。それだけです。",
+     "takeEn": "Following NBA news was just a pain.\n\nInsider posts, team announcements, aggregator reposts — it's all on X, but confirmed news, rumors and somebody's wishful thinking all flow by wearing the same face.\n\nSo I figured I'd just rearrange it the way I wanted. Official announcements are official, reports are reports, rumors are rumors — that line, I never mix. Everything else: the latest, fast, with as few words as possible, readable at a glance on a phone.\n\nIt costs me nothing to run. No ads (for now). I keep it updated every morning, the unglamorous way. Thanks to that, I'm now the kind of person who worries about injury reports on his days off.\n\nThere's no grand reason. The site I wanted to read didn't exist, so I made it. That's all.",
+     "meme": "site-top"
+    }
+   ]
+  },
   {
    "date": "2026-11-30",
    "intro": "月曜の朝、週末の置き土産に管理人が本音でツッコむ。",
