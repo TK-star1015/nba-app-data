@@ -1,0 +1,789 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-03T12:15:00+09:00",
+ "edition": "2026-12-02_10_15PM",
+ "teams": {
+  "DEN": [
+   {
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "PHI": [
+   {
+    "name": "アリエル・ハクポーティ",
+    "nameEn": "Ariel Hukporti",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Rupture / Tear",
+    "reasonJa": "右アキレス腱の断裂",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ディーン・ウェイド",
+    "nameEn": "Dean Wade",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ドミニク・バーロー",
+    "nameEn": "Dominick Barlow",
+    "status": "Out",
+    "reason": "Low Back Injury Management",
+    "reasonJa": "腰の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェイレン・ブラウン",
+    "nameEn": "Jaylen Brown",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョエル・エンビード",
+    "nameEn": "Joel Embiid",
+    "status": "Out",
+    "reason": "Right Foot Plantar Fascia Injury Management",
+    "reasonJa": "右足の足底筋膜の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "レブロン・ジェームズ",
+    "nameEn": "LeBron James",
+    "status": "Out",
+    "reason": "Low Back/Sciatica Management",
+    "reasonJa": "腰・坐骨神経痛（経過観察）",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "MEM": [
+   {
+    "name": "キャメロン・ブーザー",
+    "nameEn": "Cameron Boozer",
+    "status": "Out",
+    "reason": "Right Medial Ankle Sprain",
+    "reasonJa": "右足首内側の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "GGジャクソン",
+    "nameEn": "GG Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture",
+    "reasonJa": "左第5中足骨の骨折",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェラミ・グラント",
+    "nameEn": "Jerami Grant",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "リッチー・ソーンダース",
+    "nameEn": "Richie Saunders",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "スコッティ・ピッペンJr.",
+    "nameEn": "Scotty Pippen Jr.",
+    "status": "Out",
+    "reason": "Lumbar Disc Herniation",
+    "reasonJa": "腰椎椎間板ヘルニア",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "エブカ・オコーリエ",
+    "nameEn": "Ebuka Okorie",
+    "status": "Out",
+    "reason": "Left Oblique Strain",
+    "reasonJa": "左腹斜筋の肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "CHA": [
+   {
+    "name": "デニス・シュルーダー",
+    "nameEn": "Dennis Schroder",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "BKN": [
+   {
+    "name": "モリッツ・ワグナー",
+    "nameEn": "Moritz Wagner",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "OKC": [
+   {
+    "name": "ケイソン・ウォレス",
+    "nameEn": "Cason Wallace",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "チェット・ホルムグレン",
+    "nameEn": "Chet Holmgren",
+    "status": "Out",
+    "reason": "Right Knee/ Injury Recovery",
+    "reasonJa": "右膝の負傷（回復中）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェイレン・ウィリアムズ",
+    "nameEn": "Jalen Williams",
+    "status": "Out",
+    "reason": "Left Ankle Surgery",
+    "reasonJa": "左足首の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェイリン・ウィリアムズ",
+    "nameEn": "Jaylin Williams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トーマス・ソーバー",
+    "nameEn": "Thomas Sorber",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "IND": [
+   {
+    "name": "ベン・シェパード",
+    "nameEn": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Tear",
+    "reasonJa": "左半月板の断裂",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョニー・ファーフィー",
+    "nameEn": "Johnny Furphy",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "T.J.・マコネル",
+    "nameEn": "T.J. McConnell",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "タイリース・ハリバートン",
+    "nameEn": "Tyrese Haliburton",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "ATL": [
+   {
+    "name": "エイサ・ニューウェル",
+    "nameEn": "Asa Newell",
+    "status": "Out",
+    "reason": "Left Great Toe Surgery",
+    "reasonJa": "左母趾の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "CJ・マッカラム",
+    "nameEn": "CJ McCollum",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ヘンリ・ヴェーサル",
+    "nameEn": "Henri Veesaar",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ムハメド・ゲイェ",
+    "nameEn": "Mouhamed Gueye",
+    "status": "Out",
+    "reason": "Left Foot Fracture",
+    "reasonJa": "左足の骨折",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎の負傷",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "デジョンテ・マレー",
+    "nameEn": "Dejounte Murray",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ハーバート・ジョーンズ",
+    "nameEn": "Herbert Jones",
+    "status": "Out",
+    "reason": "Right Knee Tendinitis",
+    "reasonJa": "右膝の腱炎",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "NYK": [
+   {
+    "name": "アンドレ・ドラモンド",
+    "nameEn": "Andre Drummond",
+    "status": "Out",
+    "reason": "Concussion",
+    "reasonJa": "脳震盪",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョーダン・クラークソン",
+    "nameEn": "Jordan Clarkson",
+    "status": "Out",
+    "reason": "Right Plantar Fasciitis",
+    "reasonJa": "右足底筋膜炎の負傷",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "カール＝アンソニー・タウンズ",
+    "nameEn": "Karl-Anthony Towns",
+    "status": "Out",
+    "reason": "Right Achilles Soreness",
+    "reasonJa": "右アキレス腱の痛み",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "MIL": [
+   {
+    "name": "マイルズ・ターナー",
+    "nameEn": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
+    "reasonJa": "右内側側副靭帯の捻挫",
+    "lastSeen": "2026-12-03",
+    "outlook": "少なくとも6週間離脱の見通し",
+    "outlookEn": "Expected to miss at least six weeks"
+   }
+  ],
+  "ORL": [
+   {
+    "name": "イザイヤ・ネルソン",
+    "nameEn": "Izaiyah Nelson",
+    "status": "Out",
+    "reason": "Left Ankle injury recovery",
+    "reasonJa": "左足首の負傷（回復中）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョナサン・アイザック",
+    "nameEn": "Jonathan Isaac",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ノア・ペンダ",
+    "nameEn": "Noah Penda",
+    "status": "Out",
+    "reason": "Right Partially torn hamstring",
+    "reasonJa": "右ハムストリングの部分断裂",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "パオロ・バンケロ",
+    "nameEn": "Paolo Banchero",
+    "status": "Out",
+    "reason": "Right High Ankle Sprain",
+    "reasonJa": "右足首の高位捻挫",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "DAL": [
+   {
+    "name": "ケイレブ・マーティン",
+    "nameEn": "Caleb Martin",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "デレック・ライブリー2世",
+    "nameEn": "Dereck Lively II",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "マーカス・サッサー",
+    "nameEn": "Marcus Sasser",
+    "status": "Out",
+    "reason": "Left Tibialis Posterior Tendinopathy",
+    "reasonJa": "左後脛骨筋の腱障害",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "セルヒオ・デ・ラレア",
+    "nameEn": "Sergio de Larrea",
+    "status": "Out",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Out",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Out",
+    "reason": "Right Groin Strain",
+    "reasonJa": "右鼠径部の肉離れ",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "TOR": [
+   {
+    "name": "コリン・マリー＝ボイルズ",
+    "nameEn": "Collin Murray-Boyles",
+    "status": "Out",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "イマニュエル・クイックリー",
+    "nameEn": "Immanuel Quickley",
+    "status": "Out",
+    "reason": "Right Plantar fasciitis - injury management",
+    "reasonJa": "右足底筋膜炎（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "カワイ・レナード",
+    "nameEn": "Kawhi Leonard",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "RJ・バレット",
+    "nameEn": "RJ Barrett",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "スコッティ・バーンズ",
+    "nameEn": "Scottie Barnes",
+    "status": "Out",
+    "reason": "Right Elbow Contusion",
+    "reasonJa": "右肘の打撲",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "SAS": [
+   {
+    "name": "ジェイデン・クエインタンス",
+    "nameEn": "Jayden Quaintance",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ステフォン・キャッスル",
+    "nameEn": "Stephon Castle",
+    "status": "Out",
+    "reason": "Right Hip Injury Management",
+    "reasonJa": "右股関節の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トバイアス・ハリス",
+    "nameEn": "Tobias Harris",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "SAC": [
+   {
+    "name": "ベン・シモンズ",
+    "nameEn": "Ben Simmons",
+    "status": "Out",
+    "reason": "Right Achilles Tendon",
+    "reasonJa": "右アキレス腱の負傷",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ザック・ラビーン",
+    "nameEn": "Zach LaVine",
+    "status": "Out",
+    "reason": "Right Patellofemoral Pain Syndrome",
+    "reasonJa": "右膝蓋大腿の痛み",
+    "lastSeen": "2026-12-03",
+    "outlook": "少なくともあと2週間離脱し、その後再評価",
+    "outlookEn": "Out at least two more weeks, then re-evaluated"
+   }
+  ],
+  "PHX": [
+   {
+    "name": "ジェイレン・グリーン",
+    "nameEn": "Jalen Green",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "MIN": [
+   {
+    "name": "アンソニー・エドワーズ",
+    "nameEn": "Anthony Edwards",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ドンテ・ディビンチェンゾ",
+    "nameEn": "Donte DiVincenzo",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェイレン・クラーク",
+    "nameEn": "Jaylen Clark",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ラメロ・ボール",
+    "nameEn": "LaMelo Ball",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ルディ・ゴベール",
+    "nameEn": "Rudy Gobert",
+    "status": "Out",
+    "reason": "Right Foot Inflammation / Soreness",
+    "reasonJa": "右足の炎症・痛み",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "LAC": [
+   {
+    "name": "ブラッドリー・ビール",
+    "nameEn": "Bradley Beal",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ブランドン・イングラム",
+    "nameEn": "Brandon Ingram",
+    "status": "Out",
+    "reason": "Right Heel Injury Management",
+    "reasonJa": "右かかとの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョーダン・ミラー",
+    "nameEn": "Jordan Miller",
+    "status": "Out",
+    "reason": "Left Rotator Cuff Surgery",
+    "reasonJa": "左回旋筋腱板の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "八村塁",
+    "nameEn": "Rui Hachimura",
+    "status": "Out",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ヤニック・コナン・ニーダーハウザー",
+    "nameEn": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "reason": "Right Toe Injury Management",
+    "reasonJa": "右つま先の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "WAS": [
+   {
+    "name": "ジャミール・ワトキンス",
+    "nameEn": "Jamir Watkins",
+    "status": "Out",
+    "reason": "Left ACL Repair / Surgery",
+    "reasonJa": "左前十字靭帯の修復手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジャスティン・シャンパニー",
+    "nameEn": "Justin Champagnie",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トリスタン・ブクチェビッチ",
+    "nameEn": "Tristan Vukcevic",
+    "status": "Out",
+    "reason": "Left Hip Impingement",
+    "reasonJa": "左股関節のインピンジメント",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "CLE": [
+   {
+    "name": "エバン・モーブリー",
+    "nameEn": "Evan Mobley",
+    "status": "Out",
+    "reason": "Left Great Toe Sprain",
+    "reasonJa": "左母趾の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ネイクワン・トムリン",
+    "nameEn": "Nae'Qwan Tomlin",
+    "status": "Out",
+    "reason": "Low Back Stress Reaction",
+    "reasonJa": "腰の疲労反応",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジェームズ・ハーデン",
+    "nameEn": "James Harden",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "CHI": [
+   {
+    "name": "ケイレブ・ウィルソン",
+    "nameEn": "Caleb Wilson",
+    "status": "Out",
+    "reason": "Right Metacarpal",
+    "reasonJa": "右中手骨の負傷",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ノーマン・パウエル",
+    "nameEn": "Norman Powell",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "レナード・ミラー",
+    "nameEn": "Leonard Miller",
+    "status": "Probable",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "UTA": [
+   {
+    "name": "ジャレン・ジャクソンJr.",
+    "nameEn": "Jaren Jackson Jr.",
+    "status": "Out",
+    "reason": "Right MCL Tear",
+    "reasonJa": "右内側側副靭帯の断裂",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ジョシュ・グリーン",
+    "nameEn": "Josh Green",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ラウリ・マルカネン",
+    "nameEn": "Lauri Markkanen",
+    "status": "Out",
+    "reason": "Right Hand Fracture",
+    "reasonJa": "右手の骨折",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "スビ・ミハイリュク",
+    "nameEn": "Svi Mykhailiuk",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-03"
+   }
+  ],
+  "POR": [
+   {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Out",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ヤン・ハンセン",
+    "nameEn": "Hansen Yang",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
+    "status": "Out",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "クリス・ヤングブラッド",
+    "nameEn": "Chris Youngblood",
+    "status": "Questionable",
+    "reason": "Right Heel Contusion / Bone Bruise",
+    "reasonJa": "右かかとの打撲・骨挫傷",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "ロバート・ウィリアムズ3世",
+    "nameEn": "Robert Williams III",
+    "status": "Questionable",
+    "reason": "Gastrointestinal Illness",
+    "reasonJa": "胃腸炎",
+    "lastSeen": "2026-12-03"
+   }
+  ]
+ }
+}
