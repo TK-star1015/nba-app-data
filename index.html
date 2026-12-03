@@ -2761,7 +2761,7 @@ var UI={
   detailEmptySub:"新しい報道が出たらここに追加されます。",
   detailLatestEmpty:"いま表示できる最新情報はありません。", detailLatestEmptySub:"「すべて」タブで過去の記事が見られます。",
   detailSeeAll:"すべて見る", inFeed:"フィードで見る",
-  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点", tradeCorner:"トレード", tradeOut:"放出", tradeIn:"獲得", tradePicksIn:"受け取る指名権", tradePicksOut:"出す指名権", tradeSalary:"チームサラリー", tradeBefore:"前", tradeAfter:"後", tradeTax:"税ライン", tradeApron1:"第1エプロン", tradeApron2:"第2エプロン",
+  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点", tradeCorner:"トレード", tradeOut:"放出", tradeIn:"獲得", tradePicksIn:"受け取る指名権", tradePicksOut:"出す指名権", tradeSalary:"チームサラリー", tradeBefore:"前", tradeAfter:"後", tradeTax:"税ライン", tradeApron1:"第1エプロン", tradeApron2:"第2エプロン", tradeCashOut:"現金送付", tradeCashIn:"現金受領",
   playersH:"選手", playersGuide:"＋ボタンから、好きな選手のルームを作れます。",
   pickerTitle:"選手を選ぶ", pickerSearchPh:"選手名で検索", pickerRecent:"最近の記事に出てくる選手", pickerAll:"選手一覧", pickerEmpty:"見つかりませんでした",
   roomDelete:"この選手のルームを削除", roomDeleteConfirm:"削除する",
@@ -2841,7 +2841,7 @@ var UI={
   detailEmptySub:"New reporting will appear here.",
   detailLatestEmpty:"No latest updates to show right now.", detailLatestEmptySub:"See past stories in the All tab.",
   detailSeeAll:"See all", inFeed:"View in feed",
-  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"", tradeCorner:"Trades", tradeOut:"Outgoing", tradeIn:"Incoming", tradePicksIn:"Picks received", tradePicksOut:"Picks sent out", tradeSalary:"Team salary", tradeBefore:"Before", tradeAfter:"After", tradeTax:"Tax line", tradeApron1:"First apron", tradeApron2:"Second apron",
+  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"", tradeCorner:"Trades", tradeOut:"Outgoing", tradeIn:"Incoming", tradePicksIn:"Picks received", tradePicksOut:"Picks sent out", tradeSalary:"Team salary", tradeBefore:"Before", tradeAfter:"After", tradeTax:"Tax line", tradeApron1:"First apron", tradeApron2:"Second apron", tradeCashOut:"Cash sent", tradeCashIn:"Cash received",
   playersH:"Players", playersGuide:"Use + to create a room for a favorite player.",
   pickerTitle:"Choose a player", pickerSearchPh:"Search players", pickerRecent:"Players in recent articles", pickerAll:"All players", pickerEmpty:"No players found",
   roomDelete:"Delete this player's room", roomDeleteConfirm:"Delete",
@@ -5173,7 +5173,7 @@ function ghConvertTrades(data){
     t.teams.forEach(function(tm){
       if(!tm||typeof tm!=="object"||!tm.team)return;
       function pl(a){var o=[];(Array.isArray(a)?a:[]).forEach(function(pp){var sv=tradePlayerSan(pp);if(sv)o.push(sv);});return o;}
-      teams.push({team:String(tm.team),out:pl(tm.out),inn:pl(tm["in"]),picksIn:tradeStrList(tm.picksIn),picksInEn:tradeStrList(tm.picksInEn),picksOut:tradeStrList(tm.picksOut),picksOutEn:tradeStrList(tm.picksOutEn),salaryBefore:Number(tm.salaryBefore)||0,salaryAfter:Number(tm.salaryAfter)||0});
+      teams.push({team:String(tm.team),out:pl(tm.out),inn:pl(tm["in"]),picksIn:tradeStrList(tm.picksIn),picksInEn:tradeStrList(tm.picksInEn),picksOut:tradeStrList(tm.picksOut),picksOutEn:tradeStrList(tm.picksOutEn),cashOut:Number(tm.cashOut)||0,cashIn:Number(tm.cashIn)||0,salaryBefore:Number(tm.salaryBefore)||0,salaryAfter:Number(tm.salaryAfter)||0});
     });
     if(!teams.length)return;
     trades.push({id:String(t.id||""),date:String(t.date||""),feedId:String(t.feedId||""),title:String(t.title||""),titleEn:String(t.titleEn||""),summary:String(t.summary||""),summaryEn:String(t.summaryEn||""),note:String(t.note||""),noteEn:String(t.noteEn||""),sourceNote:String(t.sourceNote||""),sourceNoteEn:String(t.sourceNoteEn||""),teams:teams});
@@ -5237,6 +5237,8 @@ function tradeFlowLines(tr){
   b.out.forEach(function(pp){lines.push(b.team+" → "+a.team+sep+nm(pp));});
   tradePicksOf(a,"in").forEach(function(pk){lines.push(b.team+" → "+a.team+sep+pk);});
   tradePicksOf(b,"in").forEach(function(pk){lines.push(a.team+" → "+b.team+sep+pk);});
+  if(a.cashOut)lines.push(a.team+" → "+b.team+sep+((state.lang==="en")?"Cash ":"現金 ")+fmtUSD(a.cashOut));
+  if(b.cashOut)lines.push(b.team+" → "+a.team+sep+((state.lang==="en")?"Cash ":"現金 ")+fmtUSD(b.cashOut));
   return lines;
 }
 function renderTrades(){
@@ -5293,6 +5295,8 @@ function openTradeSheet(idx,trigger){
     var pkIn=tradePicksOf(tm,"in"),pkOut=tradePicksOf(tm,"out");
     if(pkIn.length){html+='<div class="tr-label">'+escapeHtml(Lx.tradePicksIn)+'</div>';pkIn.forEach(function(pk){html+='<div class="tr-pick">'+escapeHtml(pk)+'</div>';});}
     if(pkOut.length){html+='<div class="tr-label">'+escapeHtml(Lx.tradePicksOut)+'</div>';pkOut.forEach(function(pk){html+='<div class="tr-pick">'+escapeHtml(pk)+'</div>';});}
+    if(tm.cashOut)html+='<div class="tr-label">'+escapeHtml(Lx.tradeCashOut)+'</div><div class="tr-pick">'+fmtUSD(tm.cashOut)+'</div>';
+    if(tm.cashIn)html+='<div class="tr-label">'+escapeHtml(Lx.tradeCashIn)+'</div><div class="tr-pick">'+fmtUSD(tm.cashIn)+'</div>';
     if(tm.salaryBefore&&tm.salaryAfter){
       var d=tm.salaryAfter-tm.salaryBefore;
       html+='<div class="tr-sal">'
