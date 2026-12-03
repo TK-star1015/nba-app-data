@@ -1,6 +1,23 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261202-gossip-thompson-barnes-respect",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "TOR"
+      ],
+      "headline": "アメン・トンプソン、スコッティ・バーンズに脱帽「ボコボコにされた」",
+      "headlineEn": "Amen Thompson to Scottie Barnes: 'You kicked my ass'",
+      "summary": "ロケッツがラプターズに119-114で競り勝った試合後、アメン・トンプソンがスコッティ・バーンズに歩み寄り「ボコボコにされたよ……今、何キロあるんだ？」と脱帽。39得点9アシストを挙げたバーンズへのリスペクトあふれるやり取りが、動画で拡散された。",
+      "summaryEn": "After the Rockets' 119-114 win over the Raptors, Amen Thompson walked up to Scottie Barnes and conceded, 'You kicked my ass… how much do you weigh right now?… Goddamn.' The good-natured exchange, after Barnes's 39-point, nine-assist night, quickly went viral.",
+      "date": "2026-12-02",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/02/amen-thompson-to-scottie-barnes-after-the-game/93047257007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261202-davis-asking-price",
       "level": "rumor",
       "teams": [
@@ -3016,7 +3033,7 @@ window.NBA_FEED = {
       "summaryEn": "Marc Stein reports that two sources briefed on the talks say tangible progress was made today in Dejounte Murray-for-Jalen Green trade discussions between the Pelicans and Suns. Sam Amick first reported the two sides were in talks. Both reporters had previously said there was no substantive discussion and zero traction, so this marks a shift. Green is out against Sacramento tonight due to illness."
     }
   ],
-  "updatedAt": "2026-12-03T11:47:10+09:00",
+  "updatedAt": "2026-12-03T12:00:22+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -3061,5 +3078,4 @@ window.NBA_FEED = {
     "gh-20261201-melton-questionable-jazz",
     "gh-20261201-mcconnell-questionable-cavaliers"
   ]
-}
-;
+};
