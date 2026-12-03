@@ -73,8 +73,8 @@
     "reason": "Right Medial Ankle Sprain",
     "reasonJa": "右足首内側の捻挫",
     "lastSeen": "2026-12-03",
-    "outlook": "4週間後に再評価",
-    "outlookEn": "To be re-evaluated in four weeks"
+    "outlook": "12月21日頃に再評価",
+    "outlookEn": "To be re-evaluated around Dec. 21"
    },
    {
     "name": "GGジャクソン",
@@ -83,8 +83,8 @@
     "reason": "Left 5th Metatarsal Fracture",
     "reasonJa": "左第5中足骨の骨折",
     "lastSeen": "2026-12-03",
-    "outlook": "左足の手術で約3か月後に再評価",
-    "outlookEn": "To be re-evaluated in about three months after left foot surgery"
+    "outlook": "左足の手術で、再評価は1月18日頃の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 18 after left foot surgery"
    },
    {
     "name": "ジェラミ・グラント",
@@ -93,8 +93,8 @@
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-03",
-    "outlook": "2週間後に再評価",
-    "outlookEn": "To be re-evaluated in two weeks"
+    "outlook": "12月6日頃に再評価",
+    "outlookEn": "To be re-evaluated around Dec. 6"
    },
    {
     "name": "リッチー・ソーンダース",
@@ -129,8 +129,8 @@
     "reason": "Left Oblique Strain",
     "reasonJa": "左腹斜筋の肉離れ",
     "lastSeen": "2026-12-03",
-    "outlook": "少なくとも2週間の離脱見通し",
-    "outlookEn": "Expected to miss at least two weeks"
+    "outlook": "少なくとも12月8日頃まで離脱の見通し",
+    "outlookEn": "Expected to be out until at least around Dec. 8"
    },
    {
     "name": "ジェイレン・デューレン",
@@ -139,8 +139,8 @@
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-03",
-    "outlook": "1週間後に再評価",
-    "outlookEn": "To be re-evaluated in one week"
+    "outlook": "12月9日頃に再評価",
+    "outlookEn": "To be re-evaluated around Dec. 9"
    },
    {
     "name": "トーリアン・プリンス",
@@ -167,8 +167,8 @@
     "reason": "Left Hamstring Strain",
     "reasonJa": "左ハムストリングの肉離れ",
     "lastSeen": "2026-12-03",
-    "outlook": "4週間後に再評価、復帰は12月12日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated in four weeks; expected back around Dec. 12 (ESPN estimate)"
+    "outlook": "12月12日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Dec. 12"
    }
   ],
   "BKN": [
@@ -189,8 +189,8 @@
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-03",
-    "outlook": "約8〜10週間後に再評価、復帰は1月下旬の見通し",
-    "outlookEn": "To be re-evaluated in 8-10 weeks; expected back in late January"
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
   "OKC": [
@@ -201,8 +201,8 @@
     "reason": "Left Shoulder Surgery",
     "reasonJa": "左肩の手術",
     "lastSeen": "2026-12-03",
-    "outlook": "左肩の手術で、再評価はレギュラーシーズン終盤の見通し",
-    "outlookEn": "Had left shoulder surgery; to be re-evaluated near the end of the regular season"
+    "outlook": "左肩の手術で、再評価はレギュラーシーズン終盤（2027年4月頃）の見通し",
+    "outlookEn": "Had left shoulder surgery; to be re-evaluated near the end of the regular season (around April 2027)"
    },
    {
     "name": "チェット・ホルムグレン",
@@ -211,8 +211,8 @@
     "reason": "Right Knee/ Injury Recovery",
     "reasonJa": "右膝の負傷（回復中）",
     "lastSeen": "2026-12-03",
-    "outlook": "少なくとも8〜10週間の離脱見通し",
-    "outlookEn": "Expected to miss at least 8-10 weeks"
+    "outlook": "少なくとも8〜10週間の離脱で、復帰は1月2日頃以降の見通し",
+    "outlookEn": "Out at least 8-10 weeks; expected back around Jan. 2 or later"
    },
    {
     "name": "ジェイレン・ウィリアムズ",
@@ -237,8 +237,8 @@
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
     "lastSeen": "2026-12-03",
-    "outlook": "6〜8週間後にコート練習再開の見通し",
-    "outlookEn": "Expected to resume on-court activities in 6-8 weeks"
+    "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
    }
   ],
   "IND": [
@@ -249,8 +249,8 @@
     "reason": "Left Meniscus Tear",
     "reasonJa": "左半月板の断裂",
     "lastSeen": "2026-12-03",
-    "outlook": "左膝半月板の手術で数か月の離脱見通し",
-    "outlookEn": "Out for months after left knee meniscus surgery"
+    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
    },
    {
     "name": "ジョニー・ファーフィー",
@@ -371,8 +371,8 @@
     "reason": "Right MCL Sprain",
     "reasonJa": "右内側側副靭帯の捻挫",
     "lastSeen": "2026-12-03",
-    "outlook": "少なくとも6週間離脱の見通し",
-    "outlookEn": "Expected to miss at least six weeks"
+    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
+    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
    }
   ],
   "ORL": [
@@ -407,7 +407,8 @@
     "reason": "Right High Ankle Sprain",
     "reasonJa": "右足首の高位捻挫",
     "lastSeen": "2026-12-03",
-    "outlook": "12月6日頃の復帰見通し"
+    "outlook": "12月6日頃の復帰見通し",
+    "outlookEn": "Expected to return around Dec. 6"
    }
   ],
   "DAL": [
@@ -552,8 +553,8 @@
     "reason": "Right Patellofemoral Pain Syndrome",
     "reasonJa": "右膝蓋大腿の痛み",
     "lastSeen": "2026-12-03",
-    "outlook": "少なくともあと2週間離脱し、その後再評価",
-    "outlookEn": "Out at least two more weeks, then re-evaluated"
+    "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
+    "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
    }
   ],
   "PHX": [
@@ -612,7 +613,8 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-03",
-    "outlook": "少なくとも12月6日までは欠場の見通し（ESPN推定）"
+    "outlook": "少なくとも12月6日までは欠場の見通し（ESPN推定）",
+    "outlookEn": "Expected to be out until at least Dec. 6 (ESPN estimate)"
    },
    {
     "name": "ルディ・ゴベール",
@@ -621,7 +623,8 @@
     "reason": "Right Foot Inflammation / Soreness",
     "reasonJa": "右足の炎症・痛み",
     "lastSeen": "2026-12-03",
-    "outlook": "復帰は12月6日頃の見通し（ESPN推定）"
+    "outlook": "復帰は12月6日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to return around Dec. 6 (ESPN estimate)"
    }
   ],
   "LAC": [
@@ -648,8 +651,8 @@
     "reason": "Left Rotator Cuff Surgery",
     "reasonJa": "左回旋筋腱板の手術",
     "lastSeen": "2026-12-03",
-    "outlook": "左肩の手術で約6か月後に再評価",
-    "outlookEn": "To be re-evaluated in about six months after left shoulder surgery"
+    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
+    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
    },
    {
     "name": "八村塁",
@@ -686,8 +689,8 @@
     "reason": "Right Foot Surgery",
     "reasonJa": "右足の手術",
     "lastSeen": "2026-12-03",
-    "outlook": "足の負傷で数か月の離脱見通し",
-    "outlookEn": "Expected to miss several months with a foot injury"
+    "outlook": "足の負傷で数か月の離脱、復帰は2月25日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
    },
    {
     "name": "トリスタン・ブクチェビッチ",
@@ -706,8 +709,8 @@
     "reason": "Left Great Toe Sprain",
     "reasonJa": "左母趾の捻挫",
     "lastSeen": "2026-12-03",
-    "outlook": "フルコンタクト許可済み、1〜2週間以内の復帰見通し",
-    "outlookEn": "Cleared for full contact; expected back within 1-2 weeks"
+    "outlook": "フルコンタクト許可済み、復帰は12月10日頃の見通し",
+    "outlookEn": "Cleared for full contact; expected back around Dec. 10"
    },
    {
     "name": "ネイクワン・トムリン",
@@ -734,8 +737,8 @@
     "reason": "Right Metacarpal",
     "reasonJa": "右中手骨の負傷",
     "lastSeen": "2026-12-03",
-    "outlook": "4〜6週間の離脱見通し",
-    "outlookEn": "Expected to miss four to six weeks"
+    "outlook": "4〜6週間の離脱で、復帰は12月13日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 13 after missing four to six weeks (ESPN estimate)"
    },
    {
     "name": "ノーマン・パウエル",
@@ -762,8 +765,8 @@
     "reason": "Right MCL Tear",
     "reasonJa": "右内側側副靭帯の断裂",
     "lastSeen": "2026-12-03",
-    "outlook": "右膝MCL断裂で6〜8週間の離脱見通し",
-    "outlookEn": "Expected to miss 6-8 weeks with a torn right MCL"
+    "outlook": "右膝MCL断裂で6〜8週間の離脱、復帰は12月14日頃の見通し",
+    "outlookEn": "Expected back around Dec. 14 after missing 6-8 weeks with a torn right MCL"
    },
    {
     "name": "ジョシュ・グリーン",
@@ -780,8 +783,8 @@
     "reason": "Right Hand Fracture",
     "reasonJa": "右手の骨折",
     "lastSeen": "2026-12-03",
-    "outlook": "右手の骨折で少なくとも1か月の離脱見通し",
-    "outlookEn": "Expected to miss at least one month with a right hand fracture"
+    "outlook": "右手の骨折で少なくとも1か月の離脱、復帰は1月4日頃の見通し",
+    "outlookEn": "Expected back around Jan. 4 after missing at least one month with a right hand fracture"
    },
    {
     "name": "スビ・ミハイリュク",
@@ -816,8 +819,8 @@
     "reason": "Right Meniscus Surgery",
     "reasonJa": "右半月板の手術",
     "lastSeen": "2026-12-03",
-    "outlook": "膝半月板の負傷で約6か月の離脱見通し",
-    "outlookEn": "Expected to miss about six months with a torn meniscus"
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
    },
    {
     "name": "ビト・クレイチ",
@@ -826,8 +829,8 @@
     "reason": "Left Ankle Fracture",
     "reasonJa": "左足首の骨折",
     "lastSeen": "2026-12-03",
-    "outlook": "左足首の手術で8週間後に再評価",
-    "outlookEn": "To be re-evaluated in eight weeks after left ankle surgery"
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    },
    {
     "name": "クリス・ヤングブラッド",
