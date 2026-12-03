@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "gh-20261203-gobert-out-clippers",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ルディ・ゴベール、右足の炎症で木曜クリッパーズ戦を欠場へ",
+      "headlineEn": "Rudy Gobert out Wednesday vs. Clippers with right foot soreness",
+      "date": "2026-12-03",
+      "time": "11:07",
+      "ts": "2026-12-03T11:07:54+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers",
+      "category": "怪我",
+      "top": true,
+      "summary": "ティンバーウルブズのルディ・ゴベールが右足の炎症のため、米水曜（日本時間木曜）のクリッパーズ戦を欠場することになった。出場微妙からの格下げで、今季2度目の欠場となる。代役はジョーン・ベリンジャーが務める見込み。",
+      "summaryEn": "Timberwolves center Rudy Gobert will miss Wednesday’s game against the Clippers with right foot inflammation, downgraded from questionable. It would be his second absence of the season, with Joan Beringer expected to fill in."
+    },
+    {
       "id": "gh-20261203-jackson-davis-out-spurs",
       "level": "reported",
       "teams": [
@@ -2593,7 +2611,7 @@
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/30/tyrese-haliburton-set-to-return-on-tuesday-against-cavaliers/93021698007/",
       "reporter": "Shams Charania",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ハムストリングの肉離れで10月26日から欠場していたタイリース・ハリバートンが、水曜日のキャバリアーズ戦で先発として復帰する。シャムズ・シャラニア記者の報道に加え、NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）でも出場見込み（プロバブル）から出場可能へ格上げされた。ペイサーズのリック・カーライルHCも出場を認めている。先発はハリバートン、ネムハード、ネスミス、シアカム、ズバッツの5人で、ケリー・ウーブレイJr.はベンチに回る。ハリバートンは今季ここまで4試合で平均21.8得点、9.5アシストを記録している。",
       "summaryEn": "Tyrese Haliburton, out since Oct. 26 with a hamstring strain, is set to return as a starter in Tuesday's game against the Cleveland Cavaliers, per ESPN's Shams Charania. The NBA's official injury report (6:00 p.m. ET, Dec. 1) has also upgraded him from probable to available, and Pacers head coach Rick Carlisle has confirmed he will play. The starters will be Haliburton, Andrew Nembhard, Aaron Nesmith, Pascal Siakam and Ivica Zubac, with Kelly Oubre Jr. moving to the bench. Haliburton is averaging 21.8 points and 9.5 assists through four games this season.",
       "related": [
@@ -3006,7 +3024,7 @@
       "summaryEn": "Marc Stein reports that two sources briefed on the talks say tangible progress was made today in Dejounte Murray-for-Jalen Green trade discussions between the Pelicans and Suns. Sam Amick first reported the two sides were in talks. Both reporters had previously said there was no substantive discussion and zero traction, so this marks a shift. Green is out against Sacramento tonight due to illness."
     }
   ],
-  "updatedAt": "2026-12-03T11:16:11+09:00",
+  "updatedAt": "2026-12-03T11:26:12+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
