@@ -2,6 +2,259 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261202-kpj-available-debut-mavericks",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ケビン・ポーターJr.、木曜マーベリックス戦でマジックデビューへ　負傷者リスト外に",
+      "headlineEn": "Kevin Porter Jr. available to make Magic debut Wednesday at Dallas",
+      "date": "2026-12-02",
+      "time": "06:50",
+      "ts": "2026-12-02T06:50:13+09:00",
+      "sourceName": "Bluesky",
+      "reporter": "Jason Beede",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3na3hwsus2v",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "マジックの新加入ガード、ケビン・ポーターJr.が木曜（日本時間）のマーベリックス戦の負傷者リストに載っておらず、デビュー戦に出場可能となった。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。ポーターJr.はマジックと2年契約を結んだばかり。パオロ・バンケロ、ノア・ペンダ、ジョナサン・アイザックは引き続き欠場する。",
+      "summaryEn": "New Magic guard Kevin Porter Jr. is not on Orlando's injury report for Wednesday's game at Dallas and will be available to make his debut against the Mavericks, Orlando Sentinel beat writer Jason Beede reports. Porter Jr. just signed a two-year deal with the Magic. Paolo Banchero, Noah Penda and Jonathan Isaac remain out."
+    },
+    {
+      "id": "gh-20261202-rookies-of-month",
+      "level": "reported",
+      "teams": [
+        "GSW",
+        "WAS"
+      ],
+      "headline": "レンデボルグとディバンツァが10・11月の月間最優秀新人に選出",
+      "headlineEn": "Lendeborg, Dybantsa named Rookies of the Month for October/November",
+      "date": "2026-12-02",
+      "time": "06:13",
+      "ts": "2026-12-02T06:13:24+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/warriors-lendeborg-wizards-dybantsa-named-rookies-of-the-month.html",
+      "reporter": "Luke Adams",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは10・11月の月間最優秀新人を発表。西はウォリアーズのヤクセル・レンデボルグ（全体11位指名、24歳）で、平均19.3得点・7.4リバウンド・3.6アシストと先発に定着し、チーム最多のリバウンドを記録。東はウィザーズの全体1位指名AJ・ディバンツァ（19歳）で、足首の捻挫で開幕4試合を欠場した後に17試合連続先発し、平均16.7得点・7.1リバウンド・3.1アシスト。",
+      "summaryEn": "The NBA named its Rookies of the Month for October/November. In the West, Warriors forward Yaxel Lendeborg (No. 11 pick, 24) has started every game, averaging 19.3 points, 7.4 rebounds and 3.6 assists while leading Golden State in rebounding. In the East, Wizards No. 1 pick AJ Dybantsa (19) has started 17 straight games since missing the first four with a sprained ankle, averaging 16.7 points, 7.1 rebounds and 3.1 assists."
+    },
+    {
+      "id": "gh-20261202-players-of-month",
+      "level": "reported",
+      "teams": [
+        "MIA",
+        "SAS"
+      ],
+      "headline": "ウェンバンヤマとアデトクンボが10・11月の月間最優秀選手に選出",
+      "headlineEn": "Wembanyama, Antetokounmpo named Players of the Month for October/November",
+      "date": "2026-12-02",
+      "time": "05:47",
+      "ts": "2026-12-02T05:47:27+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
+      "reporter": "Luke Adams",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは10・11月の月間最優秀選手に、西のビクター・ウェンバンヤマ（スパーズ）と東のヤニス・アデトクンボ（ヒート）を選んだと発表した。ウェンバンヤマは平均30.9得点、12.6リバウンド、3.9ブロックでスパーズをリーグ最高の17勝5敗に導き、アデトクンボは平均28.5得点、13.1リバウンド、5.2アシストで開幕4連敗から立て直したヒートを11勝7敗に押し上げた。",
+      "summaryEn": "The NBA has named San Antonio's Victor Wembanyama (West) and Miami's Giannis Antetokounmpo (East) as Players of the Month for October and November. Wembanyama averaged 30.9 points, 12.6 rebounds and 3.9 blocks while leading the Spurs to a league-best 17-5 record, and Antetokounmpo averaged 28.5 points, 13.1 rebounds and 5.2 assists as the Heat recovered from an 0-4 start to 11-7."
+    },
+    {
+      "id": "gh-20261202-omier-plantar-fascia-tear",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ノーチャド・オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ",
+      "headlineEn": "Norchad Omier out 3-6 weeks with partial plantar fascia tear in left foot",
+      "date": "2026-12-02",
+      "time": "04:07",
+      "ts": "2026-12-02T04:07:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
+      "reporter": "Luke Adams",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "キャバリアーズはツーウェイ選手ノーチャド・オミエールが左足の足底筋膜を部分断裂したと発表。11月28日にGリーグのクリーブランド・チャージでプレー中に受傷し、3〜6週間の離脱見込みとなった。",
+      "summaryEn": "The Cavaliers announced two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks.",
+      "roomHeads": {
+        "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
+      },
+      "roomHeadsEn": {
+        "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
+      },
+      "related": [
+        {
+          "label": "Cavaliers (X)",
+          "url": "https://x.com/cavs/status/2127837409333195101"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-raptors-rockets-injury-report",
+      "level": "official",
+      "teams": [
+        "TOR",
+        "HOU",
+        "LAC",
+        "PHX"
+      ],
+      "headline": "バンブリートとクロフォード、水曜ラプターズ戦を欠場　バレットとレナードも欠場へ　ニーダーハウザー、右足指の痛みで水曜サンズ戦を欠場　ビールも右膝の管理で欠場",
+      "headlineEn": "VanVleet, Crawford out vs. Raptors; Barrett, Leonard also out　Niederhauser out vs. Suns with right toe soreness; Beal also out",
+      "date": "2026-12-02",
+      "time": "04:00",
+      "ts": "2026-12-02T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "NBA公式インジャリーレポート（米東部12月1日午後2時版）で、日本時間12月2日（水）午前10時30分開始のラプターズ対ロケッツ戦の出場状況が更新された。ロケッツはフレッド・バンブリートが右膝の故障管理のため欠場し、アイザイア・クロフォードも左膝の過伸展で2試合連続の欠場となる。ラプターズはカワイ・レナードが左膝の故障管理、RJ・バレットが右ハムストリングの肉離れで欠場し、アレン・グレイブスは左ヒップポインターで出場微妙となっている。　NBA公式インジャリーレポート（米東部12月1日午後2時版）で、日本時間12月2日（水）午前11時開始のクリッパーズ対サンズ戦の出場状況が更新された。クリッパーズはヤニック・ニーダーハウザーが右足指の痛みで出場微妙から欠場へ格下げされ、ブラッドリー・ビールも右膝の故障管理のため欠場する。ジョーダン・ミラーは左肩回旋筋腱板の手術で長期離脱中で、サンズはマーク・ウィリアムズが左肩の手術で欠場する。",
+      "summaryEn": "The NBA official injury report (2:00 PM ET, Dec. 1) updated the status for the Raptors-Rockets game, tipping off at 10:30 AM JST on Wednesday, Dec. 2. The Rockets will be without Fred VanVleet (right knee injury management) and Isaiah Crawford (hyperextended left knee), who misses a second straight game. The Raptors are also without Kawhi Leonard (left knee injury management) and RJ Barrett (right hamstring strain), while Allen Graves is questionable with a left hip pointer.　The NBA official injury report (2:00 PM ET, Dec. 1) updated the status for the Clippers-Suns game, tipping off at 11:00 AM JST on Wednesday, Dec. 2. The Clippers downgraded Yanic Konan Niederhauser from questionable to out with right toe soreness, and Bradley Beal is also out with right knee injury management. Jordan Miller remains out long-term after left rotator cuff surgery, while the Suns are without Mark Williams following left shoulder surgery.",
+      "roomHeads": {
+        "TOR": "レナードとバレットが欠場　グレイブスは出場微妙",
+        "HOU": "バンブリートとクロフォードが欠場",
+        "LAC": "ニーダーハウザーが欠場へ格下げ　ビールも欠場",
+        "PHX": "マーク・ウィリアムズが左肩の手術で欠場"
+      },
+      "roomHeadsEn": {
+        "TOR": "Leonard, Barrett out; Graves questionable",
+        "HOU": "VanVleet, Crawford out",
+        "LAC": "Niederhauser downgraded to out; Beal also out",
+        "PHX": "Mark Williams out after shoulder surgery"
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/nba/news/rockets-fred-vanvleet-suffers-torn-acl-could-miss-entire-season"
+        },
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/toronto-raptors/injury-report-vs-rockets-december-1/"
+        },
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/yanic-konan-niederhauser-right-toe-soreness-is/93000881007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-alexander-walker-questionable-heat",
+      "level": "official",
+      "teams": [
+        "ATL",
+        "MIA"
+      ],
+      "headline": "ニキール・アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル　ヤニス・アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場可能へ格上げ　ペレ・ラーソンも左股関節の炎症から出場可能へ、ウィギンズとフォンテッキオは出場可能",
+      "headlineEn": "Nickeil Alexander-Walker questionable for Tuesday at Heat with illness　Giannis Antetokounmpo upgraded to available for Tuesday vs. Hawks with left posterior tibialis tightness; Pelle Larsson available with left hip inflammation; Wiggins, Fontecchio available",
+      "date": "2026-12-02",
+      "time": "03:00",
+      "ts": "2026-12-02T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスのニキール・アレクサンダー＝ウォーカーが体調不良のため、水曜（日本時間）のヒート戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後5時45分版）による。　ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため水曜（日本時間）のホークス戦は出場可能へ格上げされた（同レポート最新版、前版では出場見込み）。日曜のキャバリアーズ戦で左アキレス腱の違和感から先発を外れたばかりのアデトクンボに、新たな箇所の不調が記載された。ペレ・ラーソンも左股関節の炎症から出場可能へ格上げされ、アンドリュー・ウィギンズ（右足首のインピンジメント）とシモーネ・フォンテッキオ（両足の炎症・痛み）も出場可能となった。",
+      "summaryEn": "Hawks guard Nickeil Alexander-Walker is listed as questionable for Tuesday's game at the Heat (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (5:45 p.m. ET, Dec. 1).　Heat star Giannis Antetokounmpo has been upgraded to available for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the same report; he was listed as probable in the previous edition. It is a new issue for Antetokounmpo, who was a late scratch from Sunday's game against the Cavaliers with left Achilles discomfort. Pelle Larsson has also been upgraded to available with left hip inflammation, while Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot inflammation/soreness) are available.",
+      "roomHeads": {
+        "ATL": "アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル",
+        "MIA": "アデトクンボ、水曜ホークス戦は出場可能へ　ラーソンも出場可能"
+      },
+      "roomHeadsEn": {
+        "ATL": "Alexander-Walker questionable at Heat with illness",
+        "MIA": "Antetokounmpo available vs. Hawks with left posterior tibialis tightness; Larsson also available"
+      }
+    },
+    {
+      "id": "gh-20261202-antetokounmpo-probable-hawks",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り",
+      "headlineEn": "Giannis Antetokounmpo to start Tuesday vs. Hawks after upgrade to available",
+      "date": "2026-12-02",
+      "time": "03:00",
+      "ts": "2026-12-02T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_45PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのヤニス・アデトクンボが、水曜（日本時間）のホークス戦に先発出場することが決まった。左後脛骨筋の張りで出場見込みとされていたが、公式インジャリーレポート（米東部時間12月1日午後5時45分版）で出場可能へ格上げされていた。日曜のキャバリアーズ戦では左アキレス腱の違和感でベンチスタートだったが、先発に復帰し、ボビー・ポーティスがベンチに回る。",
+      "summaryEn": "Heat star Giannis Antetokounmpo will start Tuesday's game against the Hawks (Wednesday JST). He had been listed as probable with left posterior tibialis tightness before being upgraded to available on the NBA's official injury report (5:45 p.m. ET, Dec. 1). He came off the bench Sunday against the Cavaliers with left Achilles soreness, and his return to the starting lineup moves Bobby Portis to the bench.",
+      "roomHeads": {
+        "MIA": "アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り"
+      },
+      "roomHeadsEn": {
+        "MIA": "Antetokounmpo to start vs. Hawks after upgrade to available"
+      },
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-giddey-available-knicks",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、水曜ニックス戦に出場可能へ　右足首の痛みから復帰",
+      "headlineEn": "Josh Giddey available for Tuesday vs. Knicks after ankle soreness",
+      "date": "2026-12-02",
+      "time": "02:15",
+      "ts": "2026-12-02T02:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右足首の痛みでペイサーズ戦を欠場したブルズのジョシュ・ギディが、日本時間12月2日（水）のホームでのニックス戦で出場可能となった。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後0時15分版）で、出場見込みから出場可能へ格上げされた。練習にも参加しており、1試合の欠場で復帰する。",
+      "summaryEn": "Bulls guard Josh Giddey, out for Saturday's game against the Pacers with right ankle soreness, has been upgraded to available for Tuesday's home game against the Knicks (Wednesday JST), per the latest edition of the NBA's official injury report (12:15 p.m. ET, Dec. 1). He had previously been listed as probable after practicing on Monday, and returns after missing one game.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/josh-giddey-5366"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-raynaud-nearing-return",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "マキシム・レイノー、今季初出場　右膝の負傷から復帰し11分で6得点",
+      "headlineEn": "Maxime Raynaud makes season debut after knee injury, scores 6 in 11 minutes",
+      "date": "2026-12-02",
+      "time": "01:20",
+      "ts": "2026-12-02T01:20:04+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/maxime-raynaud-6552",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右膝蓋骨亜脱臼で今季ここまで出場できていなかったキングスのマキシム・レイノーが、サンズ戦で今季初出場を果たした。開幕から20試合の欠場を経ての復帰で、11分間の出場で6得点、2リバウンド、2アシストを記録した。",
+      "summaryEn": "Kings center Maxime Raynaud made his season debut against the Suns after missing the first 20 games with a right patellar subluxation. In 11 minutes off the bench, he scored 6 points with 2 rebounds and 2 assists.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-trade-candidates-thibs-ham-raynaud.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261202-gossip-cavs-fan-half-court-10000",
       "level": "gossip",
       "teams": [
