@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "gh-20261204-williams-out-jazz",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ロバート・ウィリアムズ3世、金曜ジャズ戦は欠場へ　胃腸炎のため",
+      "headlineEn": "Robert Williams III out for Thursday vs. Jazz with gastrointestinal illness",
+      "date": "2026-12-04",
+      "time": "06:00",
+      "ts": "2026-12-04T06:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブレイザーズのロバート・ウィリアムズ3世が胃腸炎のため、米木曜（日本時間金曜）のジャズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月3日午後4時版）で出場可否未定から欠場へ格下げされた。",
+      "summaryEn": "Trail Blazers center Robert Williams III is out for Thursday's game against the Jazz (Friday JST) with a gastrointestinal illness, downgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 3)."
+    },
+    {
+      "id": "gh-20261204-youngblood-available-jazz",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "クリス・ヤングブラッド、金曜ジャズ戦は出場可能へ　右かかとの打撲から",
+      "headlineEn": "Chris Youngblood available for Thursday vs. Jazz after right heel contusion",
+      "date": "2026-12-04",
+      "time": "06:00",
+      "ts": "2026-12-04T06:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブレイザーズのクリス・ヤングブラッドが右かかとの打撲／骨挫傷から、米木曜（日本時間金曜）のジャズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後4時版）で出場可否未定から格上げされた。",
+      "summaryEn": "Trail Blazers guard Chris Youngblood is available for Thursday's game against the Jazz (Friday JST) after a right heel contusion / bone bruise, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 3)."
+    },
+    {
       "id": "gh-20261204-malik-monk-fined",
       "level": "報道",
       "teams": [
@@ -2484,7 +2522,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-04T05:59:16+09:00",
+  "updatedAt": "2026-12-04T06:25:06+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
