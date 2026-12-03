@@ -18,7 +18,13 @@ window.NBA_FEED = {
       "top": false,
       "minor": true,
       "summary": "クリッパーズのダリアス・ガーランドがティンバーウルブズ戦の第3クォーターに鼠径部を痛めて退場し、そのまま復帰しなかった。ESPNのオーム・ヤングミスク記者が報じた。ガーランドは退場するまでに20分出場し、8得点・8アシストを記録していた。",
-      "summaryEn": "Clippers guard Darius Garland left Wednesday's game against the Timberwolves in the third quarter with a groin injury and did not return, ESPN's Ohm Youngmisuk reports. Garland had 8 points and 8 assists in 20 minutes before exiting."
+      "summaryEn": "Clippers guard Darius Garland left Wednesday's game against the Timberwolves in the third quarter with a groin injury and did not return, ESPN's Ohm Youngmisuk reports. Garland had 8 points and 8 assists in 20 minutes before exiting.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
     },
     {
       "id": "gh-20261203-suns-no-interest-davis",
@@ -76,6 +82,10 @@ window.NBA_FEED = {
         {
           "label": "SI",
           "url": "https://www.si.com/nba/suns/onsi/phoenix-suns-trade-jalen-green-new-orleans-pelicans"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n3qp3cbau22b"
         }
       ]
     },
@@ -660,7 +670,13 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": true,
       "summary": "ピストンズのジェイレン・デューレンが、Gリーグのモーターシティ・クルーズでの練習中に左足首を捻挫し、1週間後に再評価されることになった。デューレンは復帰に向けたリハビリの一環でクルーズに派遣されていた。シャムズ・シャラニアも同じ負傷を報じており、少なくともあと1週間は欠場する見通しだ。",
-      "summaryEn": "Detroit Pistons center Jalen Duren suffered a sprained left ankle during his workout with the Motor City Cruise and will be re-evaluated in one week. Duren had been assigned to the Cruise as part of his return from injury. Shams Charania also reported the injury, with Duren expected to miss at least one more week."
+      "summaryEn": "Detroit Pistons center Jalen Duren suffered a sprained left ankle during his workout with the Motor City Cruise and will be re-evaluated in one week. Duren had been assigned to the Cruise as part of his return from injury. Shams Charania also reported the injury, with Duren expected to miss at least one more week.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288434/Jalen-Duren-Out-Another-Week-After-Spraining-Ankle-During-Rehab"
+        }
+      ]
     },
     {
       "id": "gh-20261203-hawks-blazers-cup-final-schedule",
@@ -1445,6 +1461,10 @@ window.NBA_FEED = {
         {
           "label": "NBC Sports",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288433/Zach-LaVine-Out-2-More-Weeks-With-Knee-Injury"
         }
       ],
       "reporter": "Michael Scotto"
@@ -2578,7 +2598,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T15:45:59+09:00",
+  "updatedAt": "2026-12-03T16:22:09+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
