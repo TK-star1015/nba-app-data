@@ -98,7 +98,7 @@ window.NBA_FEED = {
       "time": "10:06",
       "ts": "2026-12-03T10:06:00+09:00",
       "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/damian-lillard-will-remain-out-on-thursday",
       "category": "怪我",
       "summary": "ブレイザーズはデイミアン・リラードがふくらはぎの故障管理で日本時間4日（金）のジャズ戦も欠場し、4試合連続の欠場となる。ヤン・ハンセンも足首の負傷で同戦を欠場し、ロバート・ウィリアムズ3世は胃腸の不調で直近2試合を欠場したうえ出場微妙、クリス・ヤングブラッドも足の負傷で出場微妙となっている。ジャズのジョシュ・グリーンは火曜のウォリアーズ戦で右足首を捻挫して途中退場し、同戦を欠場する。",
       "summaryEn": "Damian Lillard will miss a fourth straight game with a calf injury as the Trail Blazers host the Jazz on Thursday, with Yang Hansen also out with an ankle injury. Robert Williams III is questionable after missing Portland's last two games with a gastrointestinal illness, and Chris Youngblood is questionable with a foot injury. Utah's Josh Green is out after spraining his right ankle and leaving Tuesday's game against the Warriors.",
@@ -111,7 +111,21 @@ window.NBA_FEED = {
         "UTA": "Green out vs. Blazers with sprained right ankle"
       },
       "minor": true,
-      "top": false
+      "top": false,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/yang-hansen-ankle-remains-out-thursday-vs-utah"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-green-ankle-ruled-out-thursday-vs-portland"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/chris-youngblood-foot-questionable-thursday"
+        }
+      ]
     },
     {
       "id": "gh-20261203-towns-late-scratch-bucks",
@@ -186,10 +200,11 @@ window.NBA_FEED = {
       "id": "gh-20261203-pistons-injury-report",
       "level": "official",
       "teams": [
-        "DET"
+        "DET",
+        "ATL"
       ],
-      "headline": "ケビン・ヒュルターとポール・リード、木曜グリズリーズ戦は出場可能へ",
-      "headlineEn": "Kevin Huerter, Paul Reed available Wednesday vs. Grizzlies",
+      "headline": "ケビン・ヒュルターとポール・リード、木曜グリズリーズ戦は出場可能へ　ジョック・ランデール、木曜ペイサーズ戦は出場可能へ　右足親指の捻挫から5試合ぶりの復帰へ",
+      "headlineEn": "Kevin Huerter, Paul Reed available Wednesday vs. Grizzlies; Jock Landale available Wednesday vs. Pacers, returning after five-game absence with toe sprain",
       "date": "2026-12-03",
       "time": "08:15",
       "ts": "2026-12-03T08:15:00+09:00",
@@ -198,13 +213,15 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ピストンズのケビン・ヒュルター（左ふくらはぎの打撲）とポール・リード（右手首の捻挫）が、日本時間12月3日（木）午前9時開始のグリズリーズ戦で出場微妙から出場可能へ格上げされた。カニングハム（右膝腱炎）とデューレン（右ハムストリングの肉離れ）は引き続き欠場する。",
-      "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Pistons guard Kevin Huerter (left calf contusion) and center Paul Reed (right wrist sprain) from questionable to available for Wednesday's game against the Grizzlies, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) remain out.",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ピストンズのケビン・ヒュルター（左ふくらはぎの打撲）とポール・リード（右手首の捻挫）が、日本時間12月3日（木）午前9時開始のグリズリーズ戦で出場微妙から出場可能へ格上げされた。カニングハム（右膝腱炎）とデューレン（右ハムストリングの肉離れ）は引き続き欠場する。 NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ランデール（右足親指の捻挫）が木曜のペイサーズ戦で出場微妙から出場可能へ格上げされた。11月20日以降5試合連続で欠場しており、日本時間12月3日（木）午前10時開始のペイサーズ戦で復帰する見通しとなった。",
+      "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Pistons guard Kevin Huerter (left calf contusion) and center Paul Reed (right wrist sprain) from questionable to available for Wednesday's game against the Grizzlies, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) remain out. The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Landale (right great toe sprain) from questionable to available for Wednesday's game against the Pacers, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. He has missed five straight games since Nov. 20 and is now in line to return.",
       "roomHeads": {
-        "DET": "ヒュルターとリードは出場可能へ　カニングハムとデューレンは欠場"
+        "DET": "ヒュルターとリードは出場可能へ　カニングハムとデューレンは欠場",
+        "ATL": "ランデールは出場可能へ"
       },
       "roomHeadsEn": {
-        "DET": "Huerter, Reed available; Cunningham, Duren out"
+        "DET": "Huerter, Reed available; Cunningham, Duren out",
+        "ATL": "Landale available"
       }
     },
     {
@@ -622,7 +639,7 @@ window.NBA_FEED = {
       "headlineEn": "LeBron out Wednesday vs. Nuggets with back, sciatica issues",
       "date": "2026-12-03",
       "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/lebron-james-back-downgraded-to-out-wednesday",
       "category": "怪我",
       "minor": true,
       "top": false,
@@ -810,23 +827,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "NBAが10・11月の月間最優秀コーチを発表。東は76ersを16勝5敗に導いたニック・ナース、西はグリズリーズのトゥオマス・イイサロが選ばれた。",
       "summaryEn": "The NBA named its Coaches of the Month for October and November. Nick Nurse, who led the 76ers to a 16-5 record, took the East, while Tuomas Iisalo of the Grizzlies took the West."
-    },
-    {
-      "id": "gh-20261203-landale-questionable-pacers",
-      "level": "official",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ジョック・ランデール、木曜ペイサーズ戦は出場可能へ　右足親指の捻挫から5試合ぶりの復帰へ",
-      "headlineEn": "Jock Landale available Wednesday vs. Pacers, returning after five-game absence with toe sprain",
-      "date": "2026-12-03",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ランデール（右足親指の捻挫）が木曜のペイサーズ戦で出場微妙から出場可能へ格上げされた。11月20日以降5試合連続で欠場しており、日本時間12月3日（木）午前10時開始のペイサーズ戦で復帰する見通しとなった。",
-      "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Landale (right great toe sprain) from questionable to available for Wednesday's game against the Pacers, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. He has missed five straight games since Nov. 20 and is now in line to return."
     },
     {
       "id": "gh-20261203-wade-out-nuggets",
@@ -1275,10 +1275,11 @@ window.NBA_FEED = {
       "id": "gh-20261202-champagnie-questionable-raptors",
       "level": "official",
       "teams": [
-        "SAS"
+        "SAS",
+        "NOP"
       ],
-      "headline": "ジュリアン・シャンパニー、木曜ラプターズ戦に出場可能へ　ハムストリングの痛みから復帰",
-      "headlineEn": "Julian Champagnie available Wednesday vs. Raptors after hamstring injury",
+      "headline": "ジュリアン・シャンパニー、木曜ラプターズ戦に出場可能へ　ハムストリングの痛みから復帰　イヴ・ミッシ、木曜レイカーズ戦に出場可能へ　左膝の痛みから復帰　トレイ・マーフィー、木曜レイカーズ戦に出場可能へ　膝の故障から復帰",
+      "headlineEn": "Julian Champagnie available Wednesday vs. Raptors after hamstring injury; Yves Missi available Wednesday vs. Lakers after knee issue; Trey Murphy available Wednesday vs. Lakers after knee issue",
       "date": "2026-12-03",
       "time": "09:00",
       "ts": "2026-12-03T09:00:00+09:00",
@@ -1287,14 +1288,30 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "スパーズのジュリアン・シャンパニーが、ハムストリングの痛みのため出場微妙とされていた日本時間12月3日（木）のラプターズ戦で出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。",
-      "summaryEn": "Spurs forward Julian Champagnie, listed as questionable with a hamstring injury, has been upgraded to available for Wednesday's game against the Raptors (Thursday in Japan) in the NBA's official injury report (7:00 p.m. ET edition, December 2).",
+      "summary": "スパーズのジュリアン・シャンパニーが、ハムストリングの痛みのため出場微妙とされていた日本時間12月3日（木）のラプターズ戦で出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。 ペリカンズのイヴ・ミッシは左膝の痛みで月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。復帰すれば先発に戻る見通しで、月曜に代役先発したディアンドレ・ジョーダンはベンチに戻る。 ペリカンズのトレイ・マーフィーは両膝の膝蓋腱炎で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場見込みから出場可能に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
+      "summaryEn": "Spurs forward Julian Champagnie, listed as questionable with a hamstring injury, has been upgraded to available for Wednesday's game against the Raptors (Thursday in Japan) in the NBA's official injury report (7:00 p.m. ET edition, December 2). Pelicans center Yves Missi missed Monday's game against the Kings with left knee soreness, but he has been upgraded to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to the starting lineup, with DeAndre Jordan, who started in his place on Monday, heading back to the bench. Pelicans forward Trey Murphy missed Monday's game against the Kings with bilateral patellar tendinopathy, but he has been upgraded from probable to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench.",
       "related": [
         {
           "label": "NBA公式レポート",
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/julian-champagnie-hamstring-questionable-weds"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles"
         }
-      ]
+      ],
+      "roomHeads": {
+        "SAS": "シャンパニーは出場可能へ",
+        "NOP": "ミッシとマーフィーは出場可能へ"
+      },
+      "roomHeadsEn": {
+        "SAS": "Champagnie available",
+        "NOP": "Missi, Murphy available"
+      }
     },
     {
       "id": "gh-20261202-wembanyama-harper-available-raptors",
@@ -1473,56 +1490,6 @@ window.NBA_FEED = {
         {
           "label": "RealGM",
           "url": "https://basketball.realgm.com/wiretap/288424/Jonathan-Isaac-Working-Towards-Return-From-Knee-Sprain-Nerve-Issue"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-missi-questionable-lakers",
-      "level": "official",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "イヴ・ミッシ、木曜レイカーズ戦に出場可能へ　左膝の痛みから復帰",
-      "headlineEn": "Yves Missi available Wednesday vs. Lakers after knee issue",
-      "date": "2026-12-03",
-      "time": "09:00",
-      "ts": "2026-12-03T09:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ペリカンズのイヴ・ミッシは左膝の痛みで月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。復帰すれば先発に戻る見通しで、月曜に代役先発したディアンドレ・ジョーダンはベンチに戻る。",
-      "summaryEn": "Pelicans center Yves Missi missed Monday's game against the Kings with left knee soreness, but he has been upgraded to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to the starting lineup, with DeAndre Jordan, who started in his place on Monday, heading back to the bench.",
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-murphy-probable-lakers",
-      "level": "official",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "トレイ・マーフィー、木曜レイカーズ戦に出場可能へ　膝の故障から復帰",
-      "headlineEn": "Trey Murphy available Wednesday vs. Lakers after knee issue",
-      "date": "2026-12-03",
-      "time": "09:00",
-      "ts": "2026-12-03T09:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ペリカンズのトレイ・マーフィーは両膝の膝蓋腱炎で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場見込みから出場可能に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
-      "summaryEn": "Pelicans forward Trey Murphy missed Monday's game against the Kings with bilateral patellar tendinopathy, but he has been upgraded from probable to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench.",
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles"
         }
       ]
     },
@@ -2111,7 +2078,7 @@ window.NBA_FEED = {
       "headlineEn": "Podziemski, Melton and Santos available for Tuesday's game vs. Jazz",
       "date": "2026-12-02",
       "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/deanthony-melton-ankle-upgraded-to-available",
       "reporter": "Raphielle Johnson",
       "category": "怪我",
       "minor": true,
@@ -2122,6 +2089,14 @@ window.NBA_FEED = {
         {
           "label": "RotoWire",
           "url": "https://www.rotowire.com/basketball/headlines"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/brandin-podziesmki-will-play-against-the-jazz"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/gui-santos-knee-upgraded-to-available-tuesday"
         }
       ]
     },
@@ -3086,4 +3061,5 @@ window.NBA_FEED = {
     "gh-20261201-melton-questionable-jazz",
     "gh-20261201-mcconnell-questionable-cavaliers"
   ]
-};
+}
+;
