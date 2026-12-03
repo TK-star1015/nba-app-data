@@ -1,59 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261203-gossip-edgecombe-mad-maxey",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "DEN"
-      ],
-      "headline": "VJ・エッジコム「怒ったマキシーが好きだ」ゴードンとの衝突で覚醒",
-      "headlineEn": "VJ Edgecombe: 'I like it when Maxey gets mad'",
-      "summary": "ナゲッツ戦でアーロン・ゴードンと小競り合いになったタイリース・マキシーは、その直後に6分間で9得点を挙げるなど覚醒し、シクサーズが119-103で勝利した。VJ・エッジコムは「怒ったタイリースが好きだ。あの暴力性が好きなんだ」と語り、マキシーも「押し合いが許せなかった」と認めた。",
-      "summaryEn": "After a dust-up with Aaron Gordon, Tyrese Maxey scored nine points in six minutes as the Sixers beat the Nuggets 119-103. VJ Edgecombe said he loves 'Mad Tyrese' — 'I like the violence' — and Maxey admitted the shoving fired him up.",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T13:59:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/vj-edgecombe-loves-what-happens-when-tyrese-maxey-gets-fired-up",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-jokic-checked-out-sharpe",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "PHI"
-      ],
-      "headline": "ヨキッチの“棒立ち守備”が拡散　シャープはアデルマンHCの去就に警告",
-      "headlineEn": "Jokic's passive defense goes viral as Sharpe warns Adelman",
-      "summary": "シクサーズに119-103で敗れたナゲッツ戦で、ニコラ・ヨキッチがリバウンド争いにもドライブにも反応しない場面の動画が拡散し、ファンから「史上最悪のディフェンダーか」と批判が殺到した。シャノン・シャープも「アデルマンはクビに気をつけたほうがいい」と酷評した。",
-      "summaryEn": "A clip of Nikola Jokic standing passive as the Sixers scored went viral after the Nuggets' 119-103 loss, with fans asking if he is 'the worst defender in NBA history.' Shannon Sharpe piled on, warning coach David Adelman he 'might be outta of a job.'",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T13:00:06+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-is-this-the-worst-defender-nba-history-fans-rip-nikola-jokic-s-lackluster-showing-against-joel-embiid-less-sixers",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-stewart-tribute-return",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "MEM"
-      ],
-      "headline": "スチュワート、古巣デトロイト凱旋　2021年以来の敵選手トリビュートに大歓声",
-      "headlineEn": "Stewart gets rare tribute video in emotional Detroit return",
-      "summary": "グリズリーズのアイザイア・スチュワートが3月のトレード以来初めてデトロイトに戻り、ピストンズが第1Qにトリビュートビデオを上映した。敵選手へのトリビュートは2021年3月のブレイク・グリフィン以来で、会場は大歓声に包まれた。試合前のウォームアップでは本人の好きなレゲエが流れていた。",
-      "summaryEn": "Isaiah Stewart returned to Detroit for the first time since his March trade, and the Pistons honored him with a tribute video in the first quarter — the first for an opposing player since Blake Griffin in March 2021. The crowd roared, and his favorite reggae played during warmups.",
-      "date": "2026-12-03",
-      "sourceName": "Detroit Free Press",
-      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/02/detroit-pistons-score-today-vs-memphis-grizzlies/93061242007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261203-garland-groin-out-timberwolves",
       "level": "reported",
       "teams": [
@@ -1213,6 +1160,59 @@
       "top": false
     },
     {
+      "id": "gh-20261203-gossip-edgecombe-mad-maxey",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "DEN"
+      ],
+      "headline": "VJ・エッジコム「怒ったマキシーが好きだ」ゴードンとの衝突で覚醒",
+      "headlineEn": "VJ Edgecombe: 'I like it when Maxey gets mad'",
+      "summary": "ナゲッツ戦でアーロン・ゴードンと小競り合いになったタイリース・マキシーは、その直後に6分間で9得点を挙げるなど覚醒し、シクサーズが119-103で勝利した。VJ・エッジコムは「怒ったタイリースが好きだ。あの暴力性が好きなんだ」と語り、マキシーも「押し合いが許せなかった」と認めた。",
+      "summaryEn": "After a dust-up with Aaron Gordon, Tyrese Maxey scored nine points in six minutes as the Sixers beat the Nuggets 119-103. VJ Edgecombe said he loves 'Mad Tyrese' — 'I like the violence' — and Maxey admitted the shoving fired him up.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T13:59:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/vj-edgecombe-loves-what-happens-when-tyrese-maxey-gets-fired-up",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-jokic-checked-out-sharpe",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "PHI"
+      ],
+      "headline": "ヨキッチの“棒立ち守備”が拡散　シャープはアデルマンHCの去就に警告",
+      "headlineEn": "Jokic's passive defense goes viral as Sharpe warns Adelman",
+      "summary": "シクサーズに119-103で敗れたナゲッツ戦で、ニコラ・ヨキッチがリバウンド争いにもドライブにも反応しない場面の動画が拡散し、ファンから「史上最悪のディフェンダーか」と批判が殺到した。シャノン・シャープも「アデルマンはクビに気をつけたほうがいい」と酷評した。",
+      "summaryEn": "A clip of Nikola Jokic standing passive as the Sixers scored went viral after the Nuggets' 119-103 loss, with fans asking if he is 'the worst defender in NBA history.' Shannon Sharpe piled on, warning coach David Adelman he 'might be outta of a job.'",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T13:00:06+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-is-this-the-worst-defender-nba-history-fans-rip-nikola-jokic-s-lackluster-showing-against-joel-embiid-less-sixers",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-stewart-tribute-return",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "MEM"
+      ],
+      "headline": "スチュワート、古巣デトロイト凱旋　2021年以来の敵選手トリビュートに大歓声",
+      "headlineEn": "Stewart gets rare tribute video in emotional Detroit return",
+      "summary": "グリズリーズのアイザイア・スチュワートが3月のトレード以来初めてデトロイトに戻り、ピストンズが第1Qにトリビュートビデオを上映した。敵選手へのトリビュートは2021年3月のブレイク・グリフィン以来で、会場は大歓声に包まれた。試合前のウォームアップでは本人の好きなレゲエが流れていた。",
+      "summaryEn": "Isaiah Stewart returned to Detroit for the first time since his March trade, and the Pistons honored him with a tribute video in the first quarter — the first for an opposing player since Blake Griffin in March 2021. The crowd roared, and his favorite reggae played during warmups.",
+      "date": "2026-12-03",
+      "sourceName": "Detroit Free Press",
+      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/02/detroit-pistons-score-today-vs-memphis-grizzlies/93061242007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261203-lebron-doubtful-nuggets",
       "level": "reported",
       "teams": [
@@ -2346,174 +2346,6 @@
       "sourceName": "Sports Illustrated",
       "url": "https://www.si.com/nba/lakers/onsi/lakers-luka-doncic-asks-nba-spurs-to-avoid-disciplining-fan-after-incident",
       "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-doncic-eye-roll-coach",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、コーチの話の後に目をそらす仕草がバズる",
-      "headlineEn": "Luka Doncic's eye-roll after chat with Lakers coach goes viral",
-      "summary": "ロケッツ戦のタイムアウト中、ベンチでアシスタントコーチのグレッグ・セントジーンと見られる人物から話しかけられたルカ・ドンチッチが、コーチが去った後に目をそらして首を振る様子が動画で拡散され、ファンの間で議論になった。「一挙手一投足が注目されすぎ」と擁護する声と、「態度が気になる」と指摘する声が交錯している。",
-      "summaryEn": "During a timeout in the Rockets game, Luka Doncic was caught on camera rolling his eyes and shaking his head after assistant coach Greg St. Jean — appearing to be St. Jean — spoke to him on the bench. The clip went viral and split fans: some said his every move is overanalyzed, while others called the gesture concerning.",
-      "date": "2026-12-02",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/fans-divided-luka-doncic-backlash-viral-interaction-lakers-coach/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-nori-daughter-secret-words",
-      "level": "gossip",
-      "teams": [
-        "POR"
-      ],
-      "headline": "マイカ・ノリHC、娘からの「秘密の言葉」チャレンジに挑戦",
-      "headlineEn": "Blazers coach Micah Nori takes on daughter's secret-word challenge",
-      "summary": "ブレイザーズが公開した動画で、マイカ・ノリHCの娘ミアが、父に勝利後の記者会見でこっそり織り込む「秘密の言葉」を出すチャレンジが紹介された。ノリHCは真顔で奇妙な言葉を解説に紛れ込ませるのが得意で、かつては「スナッフルパガス」や「ブームシャカラカ」を口にし、生放送で猫の鳴きまねをしたこともあるという。",
-      "summaryEn": "In a video shared by the Trail Blazers, coach Micah Nori's daughter Mia gives him secret words to sneak into his postgame press conferences after wins. Nori, known for deadpanning odd phrases like 'Snuffleupagus' and 'boomshakalaka' — and once meowing like a cat live on air — took on the family challenge.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T19:47:56+09:00",
-      "sourceName": "OpenCourt Basketball",
-      "url": "https://www.opencourt-basketball.com/2026/12/02/micah-noris-daughter-gives-blazers-coach-hilarious-secret-challenge-during-postgame-press-conferences/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-wagner-ice-cream-truck",
-      "level": "gossip",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "フランツ・ワグナー、ヤジるファンに「君こそ通ってるだろ」と切り返し",
-      "headlineEn": "Franz Wagner fires back at heckling fan: 'You look like you go there'",
-      "summary": "ピストンズ戦でコートサイドのファンから「誰もお前を見に来てない」「アイスクリーム屋のオーナーみたいだ」などとヤジを飛ばされたフランツ・ワグナーが、「お金を払って見に来てるのは君だろ」「君こそ（アイスクリーム屋に）通ってるだろ」と切り返し、動画が拡散された。試合では31得点を挙げ、マジックの勝利に貢献した。",
-      "summaryEn": "During the Magic's win over the Pistons, a courtside fan heckled Franz Wagner, shouting that nobody paid to watch him and that he looked like he owned an ice cream truck. Wagner fired back — 'You pay to watch me' and 'You look like you go there' — and the clip went viral. He then backed it up with 31 points in Orlando's 108-101 victory.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T01:46:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/detroit-pistons/franz-wagner-caught-on-camera-trash-talking-pistons-fan",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-nurkic-night-night",
-      "level": "gossip",
-      "teams": [
-        "UTA",
-        "GSW"
-      ],
-      "headline": "ユスフ・ヌルキッチ、ステフィン・カリーの「ナイトナイト」で挑発",
-      "headlineEn": "Jusuf Nurkic taunts Stephen Curry with his own 'night-night' celebration",
-      "summary": "ジャズがウォリアーズに114-110で逆転勝ちした試合の終盤、ヌルキッチが3ポイントを決めた直後にカリーの代名詞「ナイトナイト」のジェスチャーを披露した。ベンチで見ていたカリーは首を振って不満げな表情を見せ、ウォリアーズの実況陣は「カリーは覚えている。彼は執念深い」と語った。",
-      "summaryEn": "Late in the Jazz's 114-110 comeback win over the Warriors, Nurkic hit a three and flashed Curry's signature 'night-night' gesture. Curry, watching from the bench, shook his head in frustration, and the Warriors broadcast crew warned that 'Steph has a good memory, and he is petty.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T18:40:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/warriors-commentators-didnt-like-jusuf-nurkic-taunting-golden-state-with-currys-celebration",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-perkins-wemby-kiss",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケンドリック・パーキンス、ビクター・ウェンバンヤマへの賛辞が暴走「目の前にいたらキスする」",
-      "headlineEn": "Kendrick Perkins goes viral praising Victor Wembanyama: 'I'd kiss him dead in the mouth'",
-      "summary": "「Road Trippin'」に出演したパーキンスは、ウェンバンヤマのリムアタックとMVPへの意欲を絶賛するあまり「目の前にいたら口にキスする」と発言した。ファンは「UR 60 BRO（お前60歳だろ）」などと大笑いし、SNSで拡散された。",
-      "summaryEn": "On 'Road Trippin',' Perkins praised Wembanyama's rim attack and MVP drive so effusively that he said, 'If I was in front of Wemby right now, I'd kiss him dead in the mouth.' Fans roared — 'UR 60 BRO' — and the clip went viral.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T14:28:25+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-ur-60-bro-nba-fans-splits-kendrick-perkins-says-he-would-kiss-victor-wembanyama-the-mouth-for-attacking-the-rim-his-personal-mvp-push",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-giannis-klay-tuff",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、クレイ・トンプソンの偉業に「タフだ」",
-      "headlineEn": "Giannis Antetokounmpo on Klay Thompson's milestone chase: 'That's tuff'",
-      "summary": "ホークス戦で7本の3ポイントを決めたクレイ・トンプソンは、通算2972本でレイ・アレンの歴代3位まであと1本に迫った。知らせを受けたヤニス・アデトクンボは「レイ・アレンまであと1本？　うわあ、タフだ。T-O-U-G-HじゃなくてT-U-F-Fだ」と笑いを誘った。",
-      "summaryEn": "After Thompson hit seven threes against the Hawks, he sits at 2,972 career makes — one away from tying Ray Allen for third all time. Told of the mark, Antetokounmpo laughed: 'He is one away from Ray Allen??? Wheeeww that's tuff. Not that tough, T-O-U-G-H. No. It's T-U-F-F.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T13:40:08+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/miami-heat/heat-klay-thompson-giannis-antetokounmpo-message/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-curry-williams-seat",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、ベンチ席をブランドン・ウィリアムズに譲る",
-      "headlineEn": "Stephen Curry gives up his bench seat for Brandon Williams",
-      "summary": "ジャズ戦で欠場中のカリーは、コートから戻って座る場所がなかったブランドン・ウィリアムズに自分のベンチ席を譲り、立ち上がって手助けした。動画が拡散され、ファンからは「だからカリーが愛される」と称賛の声が上がった。",
-      "summaryEn": "Sidelined for the Jazz game, Curry stood up and offered his bench seat to Brandon Williams, who had come off the court with nowhere to sit. The clip went viral, with fans praising Curry as the reason 'we love Steph.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T18:37:21+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-this-why-we-love-steph-curry-warriors-fans-praise-star-for-not-letting-brandon-williams-sit-on-the-floor",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-ayesha-curry-oxtail",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "アイーシャ・カリー、留守を問うファンに「家でオックステールを作っている」",
-      "headlineEn": "Ayesha Curry has perfect reply to fan asking where she is",
-      "summary": "クリッパーズ戦の前、ステフィン・カリーが3人の子どもを連れてアリーナ入りする動画がNBAのインスタグラムに投稿された。妻の姿が見えないことを問うコメントに、アイーシャは「家で赤ちゃんと一緒にいて、家族のためにオックステールを作っている」と返した。",
-      "summaryEn": "Ahead of the Clippers game, the NBA posted a video of Stephen Curry arriving at the arena with three of his children. When a commenter asked where his wife was, Ayesha replied she was 'at home with the baby and making oxtail so my family can eat well when they get home.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T15:58:31+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-ayesha-curry-has-perfect-response-troll-questioning-her-absence-steph-curry-makes-game-day-entrance-with-kids",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-eddie-johnson-arenas-homework",
-      "level": "gossip",
-      "teams": [],
-      "headline": "エディ・ジョンソン、アリーナスに反論「宿題をしてこい」",
-      "headlineEn": "Eddie Johnson fires back at Gilbert Arenas: 'Do your homework'",
-      "summary": "ドレイモンド・グリーンの殿堂入りをめぐる論争から、アリーナスがジョンソンを「オフェンスでは自分のレベルにない」と発言。ジョンソンはXで反論し、アリーナスの通算フィールドゴール成功率42%とプレーオフ成績を持ち出して「宿題をしてこい」と返した。",
-      "summaryEn": "After Gilbert Arenas said Eddie Johnson 'wasn't on his level offensively' in the Draymond Green Hall of Fame debate, Johnson fired back on X, citing Arenas's career 42% field-goal shooting and playoff record and telling him to 'do your homework.'",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T14:33:21+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/do-your-homework-nba-legend-eddie-johnson-fires-back-at-viral-clip-from-gil-s-arena-12405456",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-gossip-spencer-bottle-fan",
-      "level": "gossip",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "キャム・スペンサー、蹴ったボトルがファンに直撃　すぐさま謝罪",
-      "headlineEn": "Cam Spencer's kicked bottle hits fan after loss; apologizes at once",
-      "summary": "76ers戦の敗戦後、ロッカールームへ向かう途中で苛立ったスペンサーが蹴ったボトルが、スタンドのファンに当たった。気づいたスペンサーはすぐさま両手を挙げて謝罪した。",
-      "summaryEn": "After the Grizzlies' loss to the 76ers, a frustrated Cam Spencer kicked a bottle on his way to the locker room and it struck a fan in the stands. Realizing what happened, Spencer immediately raised both hands to apologize.",
-      "date": "2026-12-02",
-      "ts": "2026-12-02T13:34:54+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/memphis-grizzlies/guard-hits-fan-with-bottle/",
-      "genre": "ドロドロ",
       "top": false
     },
     {
