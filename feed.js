@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261204-barnes-knee-day-to-day",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝を負傷　デイ・トゥ・デイで様子見へ",
+      "headlineEn": "Scottie Barnes suffers right knee injury, considered day-to-day",
+      "date": "2026-12-04",
+      "time": "07:05",
+      "ts": "2026-12-04T07:05:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのスコッティ・バーンズは、12月2日（水）のロケッツ戦第4クォーターで右膝を負傷した。着地の際に膝を伸ばしたまま倒れ込む場面があり、本人は「かなり大丈夫」と話したが、翌3日（木）のスパーズ戦を欠場。デイ・トゥ・デイとみられ、次戦は8日（火）のホーネッツ戦。バーンズは今季15試合で平均27.5得点と自己最高のペースで得点を伸ばしている。",
+      "summaryEn": "Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and skipped icing it, but he missed Wednesday's game in San Antonio and is considered day-to-day, with Toronto's next game Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season."
+    },
+    {
       "id": "gh-20261204-williams-out-jazz",
       "level": "official",
       "teams": [
@@ -1921,8 +1940,8 @@ window.NBA_FEED = {
       "teams": [
         "TOR"
       ],
-      "headline": "RJ・バレット、今週中に練習復帰へ　右ハムストリングの肉離れ",
-      "headlineEn": "RJ Barrett expected to return to practice this week",
+      "headline": "RJ・バレット、練習に復帰　火曜ホーネッツ戦での復帰も視野に",
+      "headlineEn": "RJ Barrett cleared to practice, could return Monday vs. Hornets",
       "date": "2026-12-02",
       "time": "09:20",
       "ts": "2026-12-02T09:20:00+09:00",
@@ -1932,8 +1951,8 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ラプターズのRJ・バレットは11月中旬に右ハムストリングの軽い肉離れを負い、2週間の再評価期間が設けられていたが、今週中に練習へ復帰できる見通しとなった。試合復帰も近づいており、バレットが復帰すれば、先発に残っているアレン・グレイブスがベンチに回る見通し。",
-      "summaryEn": "Raptors guard RJ Barrett suffered a mild right hamstring strain in mid-November and was given a two-week re-evaluation timeline, but he is now expected to return to practice this week. A return to game action may be close, and Allen Graves, who has started Toronto's last four games, is likely headed to the bench once Barrett is cleared to play."
+      "summary": "ラプターズのRJ・バレットは右ハムストリングの軽い肉離れから練習への復帰が許可され、早ければ8日（火）のホーネッツ戦で試合復帰する可能性が出てきた。バレットは2週間前に肉離れと診断され、ここまで7試合を欠場している。今季14試合で平均20.9得点、6.4リバウンド、4.3アシストを記録している。",
+      "summaryEn": "Raptors guard RJ Barrett has been cleared to practice after a mild right hamstring strain and could return to game action as soon as Monday against Charlotte. Barrett was diagnosed with the strain two weeks ago and has missed the last seven games. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists in 14 appearances this season."
     },
     {
       "id": "gh-20261202-mavericks-arena-downtown",
@@ -2522,7 +2541,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-04T06:25:06+09:00",
+  "updatedAt": "2026-12-04T07:18:56+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
