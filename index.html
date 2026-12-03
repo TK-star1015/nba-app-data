@@ -1300,6 +1300,13 @@ body.room-open{overflow-x:clip}
   html[data-fontsize="large"] .sheet-summary,html[data-fontsize="large"] .notice-body,html[data-fontsize="large"] .editor-intro{font-size:14.5px}
   html[data-fontsize="large"] .editor-take-body{font-size:15.5px}
 .notice-empty{margin:0;font-size:13px;line-height:1.7;color:var(--muted)}
+.trade-strip{display:flex;align-items:center;gap:8px;width:100%;margin-top:14px;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.trade-strip[hidden]{display:none}
+.trade-strip-chip{flex:none;background:var(--ink);color:var(--surface);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px}
+.trade-strip-txt{font-size:13.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.trade-strip-chev{margin-left:auto;flex:none;color:var(--muted);font-size:16px}
+.sheet-trade-btn{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sheet-trade-btn[hidden]{display:none}
 .sheet-related{margin-top:16px;border-top:1px solid var(--line);padding-top:10px}
 .sheet-related h4{margin:0 0 4px;font-size:var(--fs-small);font-weight:700;color:var(--muted)}
 .sheet-related ul{list-style:none;margin:0;padding:0}
@@ -2437,6 +2444,12 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     <div class="digest-list" id="digestList"></div>
     <div class="digest-foot"><button type="button" class="past-top-link" id="pastTopOpenBtn"><span data-i18n="pastTopLink">過去のTOP NEWS</span><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button></div>
   </section>
+  <button type="button" class="trade-strip" id="tradeStrip" hidden>
+    <span class="trade-strip-chip" id="tradeStripChip">トレード内訳</span>
+    <span class="trade-strip-txt" id="tradeStripTxt"></span>
+    <span class="trade-strip-chev" aria-hidden="true">›</span>
+  </button>
+
 
   <!-- 30チーム -->
   <div class="section-head map-head" id="mapHead">
@@ -2538,6 +2551,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
         <p class="sheet-summary" id="sheetSummary" hidden></p>
         <p class="sheet-note" id="sheetNote" hidden></p>
         <div class="sheet-video" id="sheetVideo" hidden></div>
+        <button type="button" class="sheet-trade-btn" id="sheetTradeBtn" hidden><span>トレード内訳を見る</span><span aria-hidden="true">›</span></button>
         <div class="sheet-related" id="sheetRelated" hidden></div>
       </div>
       <div class="sheet-foot" id="sheetFoot" hidden>
@@ -2816,7 +2830,7 @@ var UI={
   pickerTitle:"選手を選ぶ", pickerSearchPh:"選手名で検索", pickerRecent:"最近の記事に出てくる選手", pickerAll:"選手一覧", pickerEmpty:"見つかりませんでした",
   roomDelete:"この選手のルームを削除", roomDeleteConfirm:"削除する",
   playerRoomEmpty:"この選手の記事はまだありません", playerRoomEmptySub:"新しい報道が出たらここに追加されます。",
-  readArticle:"記事を読む", sheetRelated:"関連リンク", ariaSheetClose:"閉じる",
+  readArticle:"記事を読む", sheetRelated:"関連リンク", tradeBreakdownBtn:"トレード内訳を見る", ariaSheetClose:"閉じる",
   sheetPrev:"前の記事", sheetNext:"次の記事",
   saveArticle:"保存", savedArticle:"保存済み", savedChip:"保存", savedEmpty:"保存した記事はまだありません",
   teamSearchPh:"チーム名で検索", soundLabel:"入室音", fontSizeLabel:"文字サイズ", fontSizeSmall:"小", fontSizeNormal:"標準", fontSizeLarge:"大", swipeFav:"お気に入り",
@@ -2896,7 +2910,7 @@ var UI={
   pickerTitle:"Choose a player", pickerSearchPh:"Search players", pickerRecent:"Players in recent articles", pickerAll:"All players", pickerEmpty:"No players found",
   roomDelete:"Delete this player's room", roomDeleteConfirm:"Delete",
   playerRoomEmpty:"No articles for this player yet", playerRoomEmptySub:"New reporting will appear here.",
-  readArticle:"Read article", sheetRelated:"Related links", ariaSheetClose:"Close",
+  readArticle:"Read article", sheetRelated:"Related links", tradeBreakdownBtn:"View trade breakdown", ariaSheetClose:"Close",
   sheetPrev:"Previous article", sheetNext:"Next article",
   saveArticle:"Save", savedArticle:"Saved", savedChip:"Saved", savedEmpty:"No saved articles yet",
   teamSearchPh:"Search teams", soundLabel:"Room sound", fontSizeLabel:"Text size", fontSizeSmall:"Small", fontSizeNormal:"Standard", fontSizeLarge:"Large", swipeFav:"Favorite",
@@ -4495,7 +4509,7 @@ function feedSheetItemFor(n){
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
     chip:cardChipHTML(n),title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
-    videoId:(n&&n.videoId)?n.videoId:"",
+    videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 function rssSheetItemFor(item){
@@ -4532,7 +4546,7 @@ function gossipSheetItemFor(n){
     genreChip:gg?'<span class="genre-chip">'+GOSSIP_GENRE_LABEL[state.lang][gg]+'</span>':'',
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
-    videoId:(n&&n.videoId)?n.videoId:"",
+    videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 function feedBubbleHTML(n){
@@ -4587,7 +4601,7 @@ function featureSheetItemFor(n){
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
     note:String(n.note||""),
-    videoId:(n&&n.videoId)?n.videoId:"",
+    videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
     related:(Array.isArray(n.related)&&n.related.length)?n.related:null};
 }
 /* 特集のカード（雑誌風）：メタ行（出典名＋日付。当日記事は NEW）、見出し、
@@ -5350,6 +5364,41 @@ function tradeReceiveCol(tm,ti){
   if(tm.cashIn)html+='<div class="trb-row"><span class="trb-pick">Cash</span><span class="trb-det">'+fmtUSD(tm.cashIn)+'</span></div>';
   return html+'</div></div>';
 }
+function tradeListAll(){return (GH_TRADES&&GH_TRADES.trades)||[];}
+function tradeById(id){var ls=tradeListAll();for(var i=0;i<ls.length;i++)if(ls[i].id===id)return ls[i];return null;}
+function tradeForArticle(it){
+  if(!it)return null;
+  if(it.tradeId){var t=tradeById(it.tradeId);if(t)return t;}
+  if(it.id){var ls=tradeListAll();for(var i=0;i<ls.length;i++)if(ls[i].feedId&&ls[i].feedId===it.id)return ls[i];}
+  return null;
+}
+function tradeStripLabel(t){
+  var en=state.lang==="en";
+  if(t.teams&&t.teams.length===2){
+    var names=t.teams.map(function(tm){
+      var pl=(tm.inn&&tm.inn[0])||null;
+      if(!pl)return tm.team;
+      if(en){var w=String(pl.nameEn||"").split(" ");return w[w.length-1]||tm.team;}
+      var parts=String(pl.name||"").split("\u30fb");return parts[parts.length-1]||tm.team;
+    });
+    return names[0]+" \u21c4 "+names[1];
+  }
+  return en?(t.titleEn||t.title||""):(t.title||"");
+}
+function renderTradeStrip(){
+  var el=document.getElementById("tradeStrip");if(!el)return;
+  var ls=tradeListAll(),t=null,tidx=-1;
+  for(var i=0;i<ls.length;i++){if(!t||String(ls[i].date)>String(t.date)){t=ls[i];tidx=i;}}
+  if(!t){el.hidden=true;return;}
+  var dm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(t.date||"");if(!dm){el.hidden=true;return;}
+  var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+  var diff=Math.round((today-new Date(+dm[1],+dm[2]-1,+dm[3]))/86400000);
+  if(diff<0||diff>7){el.hidden=true;return;}
+  document.getElementById("tradeStripChip").textContent=(state.lang==="en")?"TRADE BREAKDOWN":"\u30c8\u30ec\u30fc\u30c9\u5185\u8a33";
+  document.getElementById("tradeStripTxt").textContent=tradeStripLabel(t);
+  el.hidden=false;
+  el.onclick=function(){openTradeSheet(tidx,0);};
+}
 function renderTrades(){
   var tz=document.getElementById("tradeZone");
   if(!tz)return;
@@ -5373,7 +5422,9 @@ function renderTrades(){
   });
   tz.innerHTML=html;
   tz.hidden=false;
+  try{renderTradeStrip();}catch(e){}
 }
+
 function tradePlayerRows(list){
   var html="";
   list.forEach(function(pp){
@@ -5832,7 +5883,7 @@ function roomFlowItems(abbr){
          出典名は media（sourceName）を優先。関連リンクは生データを渡し、
          シート側で有効なものだけ一覧化する */
       detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
-      videoId:(n&&n.videoId)?n.videoId:"",
+      videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
   /* 特集の部屋配信（2026-12-01 TK指示）：該当チームの特集記事も吹き出しに
@@ -5850,7 +5901,7 @@ function roomFlowItems(abbr){
       sender:String(n.src||n.media||""),
       detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
       note:String(n.note||""),
-      videoId:(n&&n.videoId)?n.videoId:"",
+      videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
   rssItemsForTeam(abbr).forEach(function(it){
@@ -6315,6 +6366,13 @@ function fillSheet(it){
   if(vidEl){
     if(it.videoId){vidEl.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+it.videoId+'" title="YouTube video player" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';vidEl.hidden=false;}
     else{vidEl.innerHTML="";vidEl.hidden=true;}
+  }
+  /* トレード内訳ボタン：tradeId を持ち、対応する内訳データがある記事だけ出す */
+  var trb=document.getElementById("sheetTradeBtn");
+  if(trb){
+    var ttr=tradeForArticle(it);
+    if(ttr){trb.hidden=false;trb.querySelector("span").textContent=L().tradeBreakdownBtn;trb.onclick=function(){openTradeSheet(tradeListAll().indexOf(ttr),0);};}
+    else{trb.hidden=true;trb.onclick=null;}
   }
   /* 関連リンクも有効なものが1件以上ある時だけ一覧で出す。
      表示ラベルが同じリンクは最初の1件だけ出す（例：Bluesky のポストが
@@ -8868,6 +8926,7 @@ function ghConvertArticle(a,idx){
     /* YouTube動画（任意フィールド video）：IDだけを保持し、詳細シートで
        公式埋め込みプレーヤーを出す。video が無い記事は "" で従来どおり */
     videoId:ghYouTubeId(a.video),
+    tradeId:(typeof a.tradeId==="string")?a.tradeId:"",
     ghFeed:true,
     ghGossip:a.level==="gossip",
     ghFeature:a.level==="feature"
