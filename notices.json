@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-01T21:40:00+09:00",
+ "updatedAt": "2026-12-03T12:41:07+09:00",
  "notices": [
+  {
+   "id": "n20261203-injury-list",
+   "date": "2026-12-03",
+   "title": "怪我人リストを追加しました",
+   "titleEn": "Injury list added",
+   "body": "各チームのトークルーム上部にある「怪我人」ボタンから、そのチームの怪我人の一覧（ステータス・理由・復帰目安）が見られます。NBA公式インジャリーレポートをもとに、自動で更新されます。",
+   "bodyEn": "Tap the Injuries button at the top of any team room to see that team's injured players, with their status, reason and return outlook. It updates automatically from the NBA's official injury report."
+  },
   {
    "id": "n20261201-japanese-watch",
    "date": "2026-12-01",
