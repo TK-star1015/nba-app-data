@@ -1,6 +1,59 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261203-gossip-edgecombe-mad-maxey",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "DEN"
+      ],
+      "headline": "VJ・エッジコム「怒ったマキシーが好きだ」ゴードンとの衝突で覚醒",
+      "headlineEn": "VJ Edgecombe: 'I like it when Maxey gets mad'",
+      "summary": "ナゲッツ戦でアーロン・ゴードンと小競り合いになったタイリース・マキシーは、その直後に6分間で9得点を挙げるなど覚醒し、シクサーズが119-103で勝利した。VJ・エッジコムは「怒ったタイリースが好きだ。あの暴力性が好きなんだ」と語り、マキシーも「押し合いが許せなかった」と認めた。",
+      "summaryEn": "After a dust-up with Aaron Gordon, Tyrese Maxey scored nine points in six minutes as the Sixers beat the Nuggets 119-103. VJ Edgecombe said he loves 'Mad Tyrese' — 'I like the violence' — and Maxey admitted the shoving fired him up.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T13:59:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/vj-edgecombe-loves-what-happens-when-tyrese-maxey-gets-fired-up",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-jokic-checked-out-sharpe",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "PHI"
+      ],
+      "headline": "ヨキッチの“棒立ち守備”が拡散　シャープはアデルマンHCの去就に警告",
+      "headlineEn": "Jokic's passive defense goes viral as Sharpe warns Adelman",
+      "summary": "シクサーズに119-103で敗れたナゲッツ戦で、ニコラ・ヨキッチがリバウンド争いにもドライブにも反応しない場面の動画が拡散し、ファンから「史上最悪のディフェンダーか」と批判が殺到した。シャノン・シャープも「アデルマンはクビに気をつけたほうがいい」と酷評した。",
+      "summaryEn": "A clip of Nikola Jokic standing passive as the Sixers scored went viral after the Nuggets' 119-103 loss, with fans asking if he is 'the worst defender in NBA history.' Shannon Sharpe piled on, warning coach David Adelman he 'might be outta of a job.'",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T13:00:06+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-is-this-the-worst-defender-nba-history-fans-rip-nikola-jokic-s-lackluster-showing-against-joel-embiid-less-sixers",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-stewart-tribute-return",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "MEM"
+      ],
+      "headline": "スチュワート、古巣デトロイト凱旋　2021年以来の敵選手トリビュートに大歓声",
+      "headlineEn": "Stewart gets rare tribute video in emotional Detroit return",
+      "summary": "グリズリーズのアイザイア・スチュワートが3月のトレード以来初めてデトロイトに戻り、ピストンズが第1Qにトリビュートビデオを上映した。敵選手へのトリビュートは2021年3月のブレイク・グリフィン以来で、会場は大歓声に包まれた。試合前のウォームアップでは本人の好きなレゲエが流れていた。",
+      "summaryEn": "Isaiah Stewart returned to Detroit for the first time since his March trade, and the Pistons honored him with a tribute video in the first quarter — the first for an opposing player since Blake Griffin in March 2021. The crowd roared, and his favorite reggae played during warmups.",
+      "date": "2026-12-03",
+      "sourceName": "Detroit Free Press",
+      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/02/detroit-pistons-score-today-vs-memphis-grizzlies/93061242007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261203-garland-groin-out-timberwolves",
       "level": "reported",
       "teams": [
@@ -2598,7 +2651,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T16:22:09+09:00",
+  "updatedAt": "2026-12-03T17:26:26+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
