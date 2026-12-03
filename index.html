@@ -5328,6 +5328,7 @@ function fmtUSDM(v){
 function tradeContractLine(p){
   if(!p.yearsLeft)return "";
   if(state.lang==="en")return p.yearsLeft+" yr"+(p.finalPO?" \u2022 PO":(p.finalTO?" \u2022 TO":""));
+  if(p.yearsLeft===1&&(p.finalPO||p.finalTO))return "\u6b8b\u308a1\u5e74\uFF0B"+(p.finalPO?"PO":"TO");
   return "\u6b8b\u308a"+p.yearsLeft+"\u5e74"+(p.finalPO?"\u30fb\u6700\u7d42\u5e74PO":(p.finalTO?"\u30fb\u6700\u7d42\u5e74TO":""));
 }
 function tradeReceiveCol(tm,ti){
