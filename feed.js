@@ -232,8 +232,8 @@ window.NBA_FEED = {
    "teams": [
     "LAC"
    ],
-   "headline": "八村塁、右ハムストリングの張りで木曜ウルブズ戦を欠場へ",
-   "headlineEn": "Rui Hachimura out vs. Timberwolves with hamstring tightness",
+   "headline": "八村塁、右ハムストリングの張りでウルブズ戦欠場　長期離脱の見通しなし",
+   "headlineEn": "Rui Hachimura out vs. Timberwolves with hamstring tightness; no long absence expected",
    "date": "2026-12-03",
    "time": "10:40",
    "ts": "2026-12-03T10:40:31+09:00",
@@ -243,8 +243,8 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "八村塁が右ハムストリングの張りのため、日本時間12月3日（木）午後0時30分開始のティンバーウルブズ戦を欠場することになった。クリッパーズ担当のジャスティン・ルッソ記者の報告として、ロートワイヤーが伝えた。当初は出場微妙として公式インジャリーレポートに新規掲載されていたが、試合前に欠場が決まった。代わりにコービー・サンダースかマックス・ストゥルスが先発に入る見通し。",
-   "summaryEn": "Rui Hachimura will miss the Clippers' game against the Timberwolves on Thursday, Dec. 3 (12:30 PM JST) with right hamstring tightness, RotoWire reports, citing Clippers beat writer Justin Russo. Hachimura was listed as questionable on the official injury report earlier in the day before being ruled out pre-game. Kobe Sanders or Max Strus could start in his place.",
+   "summary": "八村塁が右ハムストリングの張りのため、日本時間12月3日（木）午後0時30分開始のティンバーウルブズ戦を欠場することになった。クリッパーズ担当のジャスティン・ルッソ記者の報告として、ロートワイヤーが伝えた。当初は出場微妙として公式インジャリーレポートに新規掲載されていたが、試合前に欠場が決まった。代わりにコービー・サンダースかマックス・ストゥルスが先発に入る見通し。チーム広報は負傷欠場が長引かない見通しとしており、現地記者も長期の欠場にはつながらないと報じている。日本時間12月7日の敵地ウルブズ戦での出場が見込まれている。",
+   "summaryEn": "Rui Hachimura will miss the Clippers' game against the Timberwolves on Thursday, Dec. 3 (12:30 PM JST) with right hamstring tightness, RotoWire reports, citing Clippers beat writer Justin Russo. Hachimura was listed as questionable on the official injury report earlier in the day before being ruled out pre-game. Kobe Sanders or Max Strus could start in his place. Team PR says the absence is not expected to be prolonged, and local reporters likewise do not expect a long layoff. He is expected to be available for the Dec. 7 rematch in Minnesota.",
    "related": [
     {
      "label": "NBC Sports",
@@ -253,6 +253,14 @@ window.NBA_FEED = {
     {
      "label": "NBA公式レポート",
      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_15PM.pdf"
+    },
+    {
+     "label": "THE DIGEST",
+     "url": "https://thedigestweb.com/basketball/detail/id=123516"
+    },
+    {
+     "label": "共同通信",
+     "url": "https://www.shimotsuke.co.jp/articles/-/1470978"
     }
    ]
   },
@@ -2498,7 +2506,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-03T19:04:00+09:00",
+ "updatedAt": "2026-12-03T21:47:46+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2544,4 +2552,5 @@ window.NBA_FEED = {
   "gh-20261201-mcconnell-questionable-cavaliers",
   "gh-20261203-gobert-questionable-clippers"
  ]
-};
+}
+;
