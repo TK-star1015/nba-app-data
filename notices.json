@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-03T15:18:00+09:00",
+ "updatedAt": "2026-12-03T17:32:00+09:00",
  "notices": [
+  {
+   "id": "n20261203-trade-room",
+   "date": "2026-12-03",
+   "title": "トレード内訳コーナーを追加しました",
+   "titleEn": "Trade breakdowns are here",
+   "body": "成立したトレードの内訳を、チーム視点で確認できます。誰が移籍したか、指名権と現金の動き、トレード前後のチームサラリーとエプロンまでの距離までまとめました。",
+   "bodyEn": "See completed trades from each team's point of view: who moved, the picks and cash involved, and how team salary and apron room changed."
+  },
   {
    "id": "n20261203-injury-list",
    "date": "2026-12-03",
