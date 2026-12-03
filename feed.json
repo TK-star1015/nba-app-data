@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261203-thybulle-out-pelicans",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "マティス・サイブル、肋骨を痛めて木曜ペリカンズ戦に復帰せず",
+      "headlineEn": "Matisse Thybulle won't return vs. Pelicans with rib injury",
+      "date": "2026-12-03",
+      "time": "11:56",
+      "ts": "2026-12-03T11:56:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/matisse-thybulle/00000188-9cf1-da6b-abd8-fcfd8ec50090/news",
+      "reporter": "Brian Taylor",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "レイカーズのマティス・サイブルが、ボールを追って肋骨を痛め、木曜（日本時間）のペリカンズ戦の残りに出場できないことが決まった。一度ロッカールームに下がって試合に復帰したが、再びロッカールームに戻り、そのまま戻らなかった。11分間の出場で2得点。スペクトラム・スポーツネットのマイク・トルーデル記者の報道をRotoWireも伝えている。",
+      "summaryEn": "Lakers wing Matisse Thybulle won't return to the rest of Thursday's (JST) game against the Pelicans after hurting his ribs going for the ball. He went to the locker room, returned to the game, then went back to the locker room and did not return. He finished with two points in 11 minutes. RotoWire relayed the report from Spectrum SportsNet's Mike Trudell."
+    },
+    {
       "id": "gh-20261203-gobert-out-clippers",
       "level": "reported",
       "teams": [
@@ -2401,7 +2421,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T12:00:22+09:00",
+  "updatedAt": "2026-12-03T12:09:27+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
