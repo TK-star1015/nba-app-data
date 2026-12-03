@@ -279,8 +279,8 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦の第3クォーターに左足を痛めてロッカールームへ下がり、そのまま復帰しなかった。試合後のX線検査は陰性で、カーライルHCが明かした。今後はデイ・トゥ・デイ扱いとなる。",
-      "summaryEn": "Pacers guard Quenton Jackson left the Hawks game in the third quarter after jamming his left foot and did not return. X-rays were negative, head coach Rick Carlisle said afterward. Jackson is now listed as day-to-day.",
+      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦の第3クォーターに左足を痛めてロッカールームへ下がり、そのまま復帰しなかった。ベンチから出場し14分プレーしたところでの負傷だった。試合後のX線検査は陰性で、カーライルHCが明かした。今後はデイ・トゥ・デイ扱いとなる。",
+      "summaryEn": "Pacers guard Quenton Jackson left the Hawks game in the third quarter after jamming his left foot and did not return. He had logged 14 minutes off the bench before exiting. X-rays were negative, head coach Rick Carlisle said afterward. Jackson is now listed as day-to-day.",
       "related": [
         {
           "label": "Bluesky",
@@ -2675,31 +2675,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "左ふくらはぎの張りで2試合を欠場していたニックスのジョシュ・ハートが、12月3日（日本時間）のバックス戦で復帰した。ニックスは先発5人が7試合連続で揃っておらず、タウンズも同戦を直前で欠場した。",
       "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game."
-    },
-    {
-      "id": "gh-20261203-jackson-foot-out-hawks",
-      "level": "reported",
-      "teams": [
-        "IND"
-      ],
-      "headline": "クエントン・ジャクソン、左足の痛みでホークス戦途中に退場",
-      "headlineEn": "Quenton Jackson exits Hawks game with left foot soreness",
-      "date": "2026-12-03",
-      "time": "12:04",
-      "ts": "2026-12-03T12:04:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/quenton-jackson-questionable-to-return-vs-hawks",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ペイサーズのクエントン・ジャクソンが、12月3日（日本時間）のホークス戦で左足の痛みを訴えて途中退場した。ベンチから出場して14分プレーしたところで下がり、復帰は疑問視され、そのまま試合に戻らなかった。",
-      "summaryEn": "Pacers guard Quenton Jackson left the December 3 (Japan time) game against the Hawks with left foot soreness. He came off the bench and logged 14 minutes before heading out, with his return in doubt, and he did not return for the remainder of the game.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines"
-        }
-      ]
     },
     {
       "id": "gh-20261203-jakucionis-recalled-herd",
