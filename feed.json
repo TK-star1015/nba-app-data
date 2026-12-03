@@ -132,8 +132,8 @@
       "teams": [
         "IND"
       ],
-      "headline": "クエントン・ジャクソン、足の負傷でホークス戦の復帰が微妙に",
-      "headlineEn": "Quenton Jackson questionable to return vs. Hawks with foot injury",
+      "headline": "クエントン・ジャクソン、左足の負傷でホークス戦に復帰せず　X線検査は陰性",
+      "headlineEn": "Quenton Jackson won't return vs. Hawks with left foot injury; X-rays negative",
       "date": "2026-12-03",
       "time": "12:05",
       "ts": "2026-12-03T12:05:44+09:00",
@@ -142,8 +142,14 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦の途中で足を痛めて復帰が微妙になった。ベンチ出場ながら限られた時間で印象的な働きを見せていた。欠場が長引く場合は、控えポイントガードのブレイデン・スミスが穴を埋める見通し。",
-      "summaryEn": "Pacers guard Quenton Jackson is questionable to return against the Hawks after suffering a foot injury. He had been impactful off the bench in limited minutes. If he misses time, backup point guard Braden Smith is expected to pick up the slack."
+      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦の第3クォーターに左足を痛めてロッカールームへ下がり、そのまま復帰しなかった。試合後のX線検査は陰性で、カーライルHCが明かした。今後はデイ・トゥ・デイ扱いとなる。",
+      "summaryEn": "Pacers guard Quenton Jackson left the Hawks game in the third quarter after jamming his left foot and did not return. X-rays were negative, head coach Rick Carlisle said afterward. Jackson is now listed as day-to-day.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3qemz3sj226"
+        }
+      ]
     },
     {
       "id": "gh-20261203-thybulle-out-pelicans",
@@ -2572,7 +2578,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-03T15:09:55+09:00",
+  "updatedAt": "2026-12-03T15:45:59+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
