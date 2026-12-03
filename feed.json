@@ -26,23 +26,22 @@
     },
     {
       "id": "gh-20261204-kings-fire-doug-christie",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "SAC"
       ],
       "headline": "キングス、ダグ・クリスティHCを解任　2勝19敗でリーグ最下位　マイク・ウッドソン氏が暫定HCへ",
       "headlineEn": "Kings fire head coach Doug Christie after 2-19 start; Mike Woodson named interim coach",
       "date": "2026-12-04",
-      "time": "02:01",
-      "ts": "2026-12-04T02:01:02+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/growing-expectation-that-kings-will-make-coaching-change.html",
-      "reporter": "Shams Charania",
+      "time": "02:53",
+      "ts": "2026-12-04T02:53:00+09:00",
+      "sourceName": "キングス公式",
+      "url": "https://www.nba.com/kings/news/doug-christie-relieved-as-kings-head-coach",
       "category": "話題",
       "minor": false,
       "top": true,
-      "summary": "キングスがダグ・クリスティHCを解任し、アソシエイトHCのマイク・ウッドソン氏が暫定HCに就くと、ESPNのシャムズ・シャラニア記者が報じた。キングスは2勝19敗でリーグ最下位に沈み、直近14試合で13敗と低迷していた。GMのスコット・ペリー氏はシーズン終了後に正式な後任探しを本格化させる見通しで、トム・シボドー氏が有力候補とされている。",
-      "summaryEn": "The Kings have fired head coach Doug Christie and will name associate head coach Mike Woodson interim head coach, ESPN's Shams Charania reports. Sacramento is 2-19, worst in the league, having lost 13 of its last 14 games. General manager Scott Perry is expected to conduct an extensive search for a full-time replacement after the season, with Tom Thibodeau considered a strong candidate.",
+      "summary": "キングスがダグ・クリスティHCの解任を正式に発表した。アソシエイトHCのマイク・ウッドソン氏が暫定HCに就く。キングスは2勝19敗でリーグ最下位に沈み、直近14試合で13敗と低迷していた。GMのスコット・ペリー氏はシーズン終了後に正式な後任探しを本格化させる見通しで、ESPNのシャムズ・シャラニア記者によるとトム・シボドー氏が有力候補とされている。",
+      "summaryEn": "The Kings have officially announced the firing of head coach Doug Christie and named associate head coach Mike Woodson interim head coach. Sacramento is 2-19, worst in the league, having lost 13 of its last 14 games. General manager Scott Perry is expected to conduct an extensive search for a full-time replacement after the season, with Tom Thibodeau considered a strong candidate, according to ESPN's Shams Charania.",
       "related": [
         {
           "label": "Bluesky",
@@ -2684,7 +2683,7 @@
       "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
     }
   ],
-  "updatedAt": "2026-12-04T03:48:36+09:00",
+  "updatedAt": "2026-12-04T04:08:10+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
