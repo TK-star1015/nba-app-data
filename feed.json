@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261203-gossip-doncic-zion-trash-talk",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "NOP"
-      ],
-      "headline": "ドンチッチ、ウィリアムソンとの舌戦後に「隠れた」とファンにやじられる",
-      "headlineEn": "Doncic roasted by fans after trash-talk exchange with Zion Williamson",
-      "summary": "ペリカンズ戦でザイオン・ウィリアムソンと言い合いになったルカ・ドンチッチは、ウィリアムソンが歩み寄ると目をそらしたように見える場面の動画が拡散し、ファンから「グライムズとリーブスの後ろに隠れた」とやじられた。ドンチッチは45得点のトリプルダブルで勝利に貢献し、最後は笑った。",
-      "summaryEn": "After a verbal exchange with Zion Williamson, a clip of Luka Doncic appearing to look away as Williamson approached went viral, with fans joking he was 'hiding behind Grimes and Reaves.' Doncic had the last laugh with a 45-point triple-double in the Lakers' 129-123 win.",
-      "date": "2026-12-03",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/luka-doncic-zion-williamson-fans-react/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-kolek-ny-celeb-fashion",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "タイラー・コーレック、NYのセレブ生活を満喫「GQ掲載にパリコレも」",
-      "headlineEn": "Tyler Kolek embraces New York celebrity life, from GQ to Paris Fashion Week",
-      "summary": "ニックスのタイラー・コーレックが母校マーケット大学への凱旋取材で、ニューヨークでのセレブ生活を語った。GQへの登場やパリ・ファッションウィーク訪問、スパイク・リーやティモシー・シャラメら有名人との交流を明かし、「小さな町の子が世界最大の市場でプレーするのは特別だ」と話した。",
-      "summaryEn": "Knicks guard Tyler Kolek opened up about his New York celebrity life during a return to Marquette: a GQ feature, a Paris Fashion Week trip, and run-ins with Spike Lee and Timothée Chalamet. 'A small-town kid playing in the biggest market in the world — it's pretty special,' he said.",
-      "date": "2026-12-03",
-      "sourceName": "Milwaukee Journal Sentinel",
-      "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/03/marquette-golden-eagles-basketball-tyler-kolek-new-york-knicks-celebrity-fashion/93048730007/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-lebron-buffett-tribute",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、盟友バフェット氏を追悼「アンクル・ウォーレン」",
-      "headlineEn": "LeBron James mourns 'Uncle Warren' Buffett, a dear friend of two decades",
-      "summary": "レブロン・ジェームズが96歳で亡くなったウォーレン・バフェット氏を追悼した。2007年にオマハで出会って以来、投資の助言を受け続けた約20年の友情を振り返り、シャンパン色のキャデラックでバーガーとミルクシェイクを食べに行った思い出をSNSに投稿。「アンクル・ウォーレン」と呼び、偉大な人格者をしのんだ。",
-      "summaryEn": "LeBron James paid tribute to Warren Buffett, who died Tuesday at 96, recalling nearly 20 years of friendship since they met in Omaha in 2007. He posted memories of rides in Buffett's champagne Cadillac for burgers and milkshakes, calling him 'Uncle Warren.'",
-      "date": "2026-12-03",
-      "sourceName": "Inquirer Sports",
-      "url": "https://sports.inquirer.net/709857/lebron-james-mourns-warren-buffett-dear-friend-of-almost-two-decades/amp",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261203-garland-groin-out-timberwolves",
       "level": "reported",
       "teams": [
@@ -1232,6 +1183,55 @@
       "top": false
     },
     {
+      "id": "gh-20261203-gossip-doncic-zion-trash-talk",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "NOP"
+      ],
+      "headline": "ドンチッチ、ウィリアムソンとの舌戦後に「隠れた」とファンにやじられる",
+      "headlineEn": "Doncic roasted by fans after trash-talk exchange with Zion Williamson",
+      "summary": "ペリカンズ戦でザイオン・ウィリアムソンと言い合いになったルカ・ドンチッチは、ウィリアムソンが歩み寄ると目をそらしたように見える場面の動画が拡散し、ファンから「グライムズとリーブスの後ろに隠れた」とやじられた。ドンチッチは45得点のトリプルダブルで勝利に貢献し、最後は笑った。",
+      "summaryEn": "After a verbal exchange with Zion Williamson, a clip of Luka Doncic appearing to look away as Williamson approached went viral, with fans joking he was 'hiding behind Grimes and Reaves.' Doncic had the last laugh with a 45-point triple-double in the Lakers' 129-123 win.",
+      "date": "2026-12-03",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/luka-doncic-zion-williamson-fans-react/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-kolek-ny-celeb-fashion",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "タイラー・コーレック、NYのセレブ生活を満喫「GQ掲載にパリコレも」",
+      "headlineEn": "Tyler Kolek embraces New York celebrity life, from GQ to Paris Fashion Week",
+      "summary": "ニックスのタイラー・コーレックが母校マーケット大学への凱旋取材で、ニューヨークでのセレブ生活を語った。GQへの登場やパリ・ファッションウィーク訪問、スパイク・リーやティモシー・シャラメら有名人との交流を明かし、「小さな町の子が世界最大の市場でプレーするのは特別だ」と話した。",
+      "summaryEn": "Knicks guard Tyler Kolek opened up about his New York celebrity life during a return to Marquette: a GQ feature, a Paris Fashion Week trip, and run-ins with Spike Lee and Timothée Chalamet. 'A small-town kid playing in the biggest market in the world — it's pretty special,' he said.",
+      "date": "2026-12-03",
+      "sourceName": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/03/marquette-golden-eagles-basketball-tyler-kolek-new-york-knicks-celebrity-fashion/93048730007/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-lebron-buffett-tribute",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、盟友バフェット氏を追悼「アンクル・ウォーレン」",
+      "headlineEn": "LeBron James mourns 'Uncle Warren' Buffett, a dear friend of two decades",
+      "summary": "レブロン・ジェームズが96歳で亡くなったウォーレン・バフェット氏を追悼した。2007年にオマハで出会って以来、投資の助言を受け続けた約20年の友情を振り返り、シャンパン色のキャデラックでバーガーとミルクシェイクを食べに行った思い出をSNSに投稿。「アンクル・ウォーレン」と呼び、偉大な人格者をしのんだ。",
+      "summaryEn": "LeBron James paid tribute to Warren Buffett, who died Tuesday at 96, recalling nearly 20 years of friendship since they met in Omaha in 2007. He posted memories of rides in Buffett's champagne Cadillac for burgers and milkshakes, calling him 'Uncle Warren.'",
+      "date": "2026-12-03",
+      "sourceName": "Inquirer Sports",
+      "url": "https://sports.inquirer.net/709857/lebron-james-mourns-warren-buffett-dear-friend-of-almost-two-decades/amp",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261203-gossip-edgecombe-mad-maxey",
       "level": "gossip",
       "teams": [
@@ -2369,56 +2369,6 @@
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
         }
       ]
-    },
-    {
-      "id": "gh-20261202-gossip-thompson-barnes-respect",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "TOR"
-      ],
-      "headline": "アメン・トンプソン、スコッティ・バーンズに脱帽「ボコボコにされた」",
-      "headlineEn": "Amen Thompson to Scottie Barnes: 'You kicked my ass'",
-      "summary": "ロケッツがラプターズに119-114で競り勝った試合後、アメン・トンプソンがスコッティ・バーンズに歩み寄り「ボコボコにされたよ……今、何キロあるんだ？」と脱帽。39得点9アシストを挙げたバーンズへのリスペクトあふれるやり取りが、動画で拡散された。",
-      "summaryEn": "After the Rockets' 119-114 win over the Raptors, Amen Thompson walked up to Scottie Barnes and conceded, 'You kicked my ass… how much do you weigh right now?… Goddamn.' The good-natured exchange, after Barnes's 39-point, nine-assist night, quickly went viral.",
-      "date": "2026-12-02",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/02/amen-thompson-to-scottie-barnes-after-the-game/93047257007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-davis-asking-price",
-      "level": "rumor",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィザーズ、アンソニー・デイビス放出なら1巡目2枚＋即戦力を要求と報道",
-      "headlineEn": "Wizards Want Two First-Rounders and a Useful Player for Anthony Davis",
-      "date": "2026-12-02",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/los-angeles-lakers/nba-trade-rumors-knicks-showcase-for-a-deal-anthony-davis-risk-tyler-herro-more/",
-      "reporter": "Sean Deveney",
-      "category": "トレード",
-      "top": false,
-      "summary": "ウィザーズがアンソニー・デイビスをトレードに出す場合、1巡目指名権2枚と即戦力選手を求めているとの見方が広がっていると、Heavyのショーン・デベニー記者が伝えた。デイビスは今季約5800万ドル、来季は約6270万ドルのプレーヤーオプションを持ち、4年最大2億7500万ドルの延長が可能。来年3月に34歳になるデイビスへの長期の高額契約には各球団が慎重で、交渉が長引けばウィザーズの要求額は下がる見通しだという。",
-      "summaryEn": "The Wizards want two first-round picks and a useful player back if they trade Anthony Davis, Heavy's Sean Deveney reported. Davis earns about $58 million this season and holds a roughly $62.7 million player option for 2027-28, with a four-year extension worth up to $275 million available. Teams are wary of paying Davis, who turns 34 in March, $50-60 million a year into his late 30s, so Washington's asking price could drop if the process drags on."
-    },
-    {
-      "id": "gh-20261202-gossip-doncic-spares-spurs-fan",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、突き飛ばしたファンの処分回避をNBAに直訴",
-      "headlineEn": "Luka Doncic asks NBA not to punish fan who shoved him",
-      "summary": "スパーズ戦後にリストバンド騒動で揉めたファンについて、ルカ・ドンチッチが自ら連絡を取り、スパーズとNBAに「処分しないでほしい」と伝えたことが分かった。リーグは1年もしくは生涯の出禁も検討していたが、ドンチッチの意向を受けて処分なしと決定。本人も「あれは一瞬のこと。ファンとの特別な関係があるから」と語った。",
-      "summaryEn": "Luka Doncic personally contacted the Spurs fan who shoved him after Friday's game and asked the Spurs and the NBA not to punish him. The league had weighed a yearlong or even lifetime ban, but decided on no discipline after Doncic intervened. \"It was one moment,\" Doncic said. \"I have a special relationship with the fans.\"",
-      "date": "2026-12-02",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/lakers/onsi/lakers-luka-doncic-asks-nba-spurs-to-avoid-disciplining-fan-after-incident",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261201-feature-curry-expanding-range",
