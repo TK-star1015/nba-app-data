@@ -380,7 +380,8 @@
     "status": "Out",
     "reason": "Right High Ankle Sprain",
     "reasonJa": "右足首の高位捻挫",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-03",
+    "outlook": "12月6日頃の復帰見通し"
    }
   ],
   "DAL": [
@@ -570,7 +571,8 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-03",
+    "outlook": "少なくとも12月6日までは欠場の見通し（ESPN推定）"
    },
    {
     "name": "ルディ・ゴベール",
@@ -578,7 +580,8 @@
     "status": "Out",
     "reason": "Right Foot Inflammation / Soreness",
     "reasonJa": "右足の炎症・痛み",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-03",
+    "outlook": "復帰は12月6日頃の見通し（ESPN推定）"
    }
   ],
   "LAC": [
