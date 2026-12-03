@@ -203,26 +203,30 @@
   },
   {
    "id": "gh-20261203-green-questionable-kings",
-   "level": "official",
+   "level": "reported",
    "teams": [
     "PHX"
    ],
-   "headline": "ジェイレン・グリーン、体調不良で木曜キングス戦は出場微妙",
-   "headlineEn": "Jalen Green questionable for Wednesday vs. Kings with illness",
+   "headline": "ジェイレン・グリーン、体調不良でキングス戦を欠場へ",
+   "headlineEn": "Jalen Green out vs. Kings with illness",
    "date": "2026-12-03",
    "time": "05:15",
    "ts": "2026-12-03T05:15:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_15PM.pdf",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/jalen-green-wont-play-against-kings-on-wednesday",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "NBA公式インジャリーレポート（米東部12月2日午後3時15分版）で、ジェイレン・グリーンが体調不良のため、日本時間12月3日（木）午前11時開始のキングス戦でクエスチョナブルとして新規掲載された。グリーンは今季サンズの先発ガードで、12月1日のクリッパーズ戦では30分出場して13得点を挙げていた。出場可否は試合前の判断となる。",
-   "summaryEn": "Jalen Green was newly listed as questionable with an illness on the NBA official injury report (3:15 PM ET, Dec. 2) for Wednesday's game against the Kings, tipping off at 11:00 AM JST on Thursday. Green, a starter for the Suns this season, played 30 minutes and scored 13 points in Tuesday's loss to the Clippers. His availability will be a game-time decision.",
+   "summary": "サンズのジェイレン・グリーンが体調不良のため、日本時間12月3日（木）午前11時開始のキングス戦を欠場することになった。当初は出場微妙としてインジャリーレポートに新規掲載されていたが、試合前に欠場が決まった。代わりにコリン・ギレスピーらの出場増が見込まれる。グリーンは今季サンズの先発ガードで、12月1日のクリッパーズ戦では30分出場して13得点を挙げていた。",
+   "summaryEn": "Suns guard Jalen Green will miss Wednesday's game against the Kings (11:00 AM JST Thursday) with an illness. Green was a late addition to the injury report as questionable earlier in the day before being ruled out pre-game. Collin Gillespie, Jordan Goodwin and Luke Kennard could see more minutes in his absence. Green, a starter for the Suns this season, played 30 minutes and scored 13 points in Tuesday's loss to the Clippers.",
    "related": [
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/headlines/jalen-green-injury-questionable-wednesday-542101"
+    },
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_15PM.pdf"
     }
    ]
   },
@@ -2904,7 +2908,7 @@
    "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
   }
  ],
- "updatedAt": "2026-12-03T09:25:58+09:00",
+ "updatedAt": "2026-12-03T09:39:27+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
