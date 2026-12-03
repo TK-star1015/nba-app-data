@@ -1,77 +1,27 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261204-gossip-reese-courtside-dallas",
-      "level": "gossip",
+      "id": "gh-20261203-miller-questionable-cavaliers",
+      "level": "official",
       "teams": [
-        "ORL",
-        "DAL"
+        "CHI"
       ],
-      "headline": "アンジェル・リース、恋人カーター応援でダラス登場「まるで女王」",
-      "headlineEn": "Angel Reese turns heads courtside in Dallas cheering on boyfriend Wendell Carter Jr.",
-      "summary": "WNBAのスター、アンジェル・リースがマーベリックス戦を観戦するためダラスに登場し、恋人でマジックのウェンデル・カーターJr.をコートサイドから応援した。ファンは「まるで女王」「いつもきれい」と反応し、マジックは104-96で勝利した。",
-      "summaryEn": "WNBA star Angel Reese showed up courtside in Dallas to cheer on boyfriend Wendell Carter Jr. as the Magic visited the Mavericks. Fans swooned — 'Queen of the South,' 'she just looks pretty every time' — and Orlando left with a 104-96 win.",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T18:03:54+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/us/wnba/news-she-just-looks-pretty-every-time-angel-reese-fans-swoon-over-star-s-appearance-boyfriend-wendell-carter-jr-s-game",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-curry-family-reading",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "カリー一家、小学生へ読み聞かせ「まるで試合会場」",
-      "headlineEn": "Curry family reads to third-graders: 'I feel like I'm at a basketball game'",
-      "summary": "ステフィン・カリーがリハビリの合間を縫って妻アイシャと娘たちとオークランドの小学校を訪れ、3年生に絵本『The Snowy Day』の読み聞かせをした。財団のブックフェアで子どもたちに本を贈る恒例の「クリスマス・ウィズ・ザ・カリーズ」14回目で、児童たちの大歓声にカリーも笑顔を見せた。",
-      "summaryEn": "Stephen Curry took a break from rehab to surprise third-graders at an Oakland elementary school with wife Ayesha and their daughters, reading 'The Snowy Day' aloud. The visit was part of the family's 14th annual 'Christmas with the Currys,' with a book fair run by their Eat.Learn.Play. Foundation — and cheers so loud Curry said, 'I feel like I'm at a basketball game right now!'",
-      "date": "2026-12-03",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/02/sports/steph-curry-holiday-joy-oakland-elementary-school/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-durant-mccants-quitters",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "デュラント、マキャンツを「マイクを持った辞め屋」と一刀両断",
-      "headlineEn": "Durant torches McCants as 'quitters with a mic' in Instagram beef",
-      "summary": "ポール・ピアースの番組でマキャンツが、デュラントがオフシーズンにチーム外の選手と練習することを批判したのが発端。デュラントはインスタグラムで「25歳で辞めたくせにメンタリティを語るのか。マイクを持った辞め屋め」と反撃し、マキャンツも別番組で「シャワーを浴びないくせに」と皮肉で応酬した。",
-      "summaryEn": "The beef started when McCants, on Paul Pierce's 'Truth Hurts' show, criticized Durant for training with players outside his team in the offseason. Durant fired back on Instagram — 'How u quit at 25 years old but wanna talk about mentality everyday? Quitters with a mic, u lame' — and McCants answered on another show by joking that Durant 'don't like to take showers.'",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T19:01:10+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/rashad-mccants-fires-back-after-kevin-durant-mocks-his-short-nba-career",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-kings-veterans-available",
-      "level": "rumor",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス、ラビーン、サボニス、モンクの3人をトレードで放出可能に　ダリウス・アカフJr.中心に再建へ",
-      "headlineEn": "Kings expected to make LaVine, Sabonis and Monk available before trade deadline",
+      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場可能へ　ハムストリングの負傷から",
+      "headlineEn": "Leonard Miller available for Thursday vs. Cavaliers after hamstring injury",
       "date": "2026-12-04",
-      "time": "02:25",
-      "ts": "2026-12-04T02:25:00+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/",
-      "category": "トレード",
+      "time": "03:00",
+      "ts": "2026-12-04T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
       "top": false,
-      "summary": "クリスティHCの解任後もキングスの方針は変わらず、ダリウス・アカフJr.を中心とした全面的な再建モードに入っている。ESPNによると、リーグ関係者はザック・ラビーン（今季約4,890万ドルの満了契約）、ドマンタス・サボニス（来季約4,860万ドルが残る）、マリク・モンク（来季約2,150万ドルの選手オプション付き）の3人がトレード期限までに放出可能とみており、GMのスコット・ペリー氏がロースターの再編を次の段階へ進めている。なおラビーン本人は11月28日に退団希望の報道を自ら否定している。",
-      "summaryEn": "The Kings remain in full rebuild mode around Darius Acuff Jr. even after firing Doug Christie. According to ESPN, league sources expect Zach LaVine (on an expiring deal worth about $48.9 million), Domantas Sabonis (owed about $48.6 million next season) and Malik Monk (holding a player option worth about $21.5 million for next season) to be available in trade talks leading up to the deadline, as GM Scott Perry moves the roster into the next stage of a rebuild. LaVine himself denied reports that he wants out on November 28.",
+      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後1時版）で出場見込みから格上げされた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
+      "summaryEn": "Bulls forward Leonard Miller is available for Thursday's game against the Cavaliers (Friday JST) after a hamstring injury, upgraded from probable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 3). Norman Powell has already been ruled out of the same game with a right hamstring strain.",
       "related": [
         {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100"
         }
       ]
     },
@@ -105,6 +55,49 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261204-kings-veterans-available",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、ラビーン、サボニス、モンクの3人をトレードで放出可能に　ダリウス・アカフJr.中心に再建へ",
+      "headlineEn": "Kings expected to make LaVine, Sabonis and Monk available before trade deadline",
+      "date": "2026-12-04",
+      "time": "02:25",
+      "ts": "2026-12-04T02:25:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリスティHCの解任後もキングスの方針は変わらず、ダリウス・アカフJr.を中心とした全面的な再建モードに入っている。ESPNによると、リーグ関係者はザック・ラビーン（今季約4,890万ドルの満了契約）、ドマンタス・サボニス（来季約4,860万ドルが残る）、マリク・モンク（来季約2,150万ドルの選手オプション付き）の3人がトレード期限までに放出可能とみており、GMのスコット・ペリー氏がロースターの再編を次の段階へ進めている。なおラビーン本人は11月28日に退団希望の報道を自ら否定している。",
+      "summaryEn": "The Kings remain in full rebuild mode around Darius Acuff Jr. even after firing Doug Christie. According to ESPN, league sources expect Zach LaVine (on an expiring deal worth about $48.9 million), Domantas Sabonis (owed about $48.6 million next season) and Malik Monk (holding a player option worth about $21.5 million for next season) to be available in trade talks leading up to the deadline, as GM Scott Perry moves the roster into the next stage of a rebuild. LaVine himself denied reports that he wants out on November 28.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261204-hart-returns-calf",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、左ふくらはぎの張りから復帰",
+      "headlineEn": "Josh Hart returns from left calf tightness",
+      "date": "2026-12-04",
+      "time": "00:00",
+      "ts": "2026-12-04T00:00:52+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左ふくらはぎの張りで2試合を欠場していたニックスのジョシュ・ハートが、12月3日（日本時間）のバックス戦で復帰した。ニックスは先発5人が7試合連続で揃っておらず、タウンズも同戦を直前で欠場した。",
+      "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game."
+    },
+    {
       "id": "gh-20261204-blazers-ownership-letter",
       "level": "official",
       "teams": [
@@ -119,6 +112,23 @@ window.NBA_FEED = {
       "top": true,
       "summary": "ブレイザーズのオーナーグループ「Rip City Rising」がファン宛ての公開書簡を発表した。14勝7敗の好発進に触れたうえで、モダ・センターの長期リースと改修資金をめぐる市との交渉状況を説明し、移転憶測を否定。3月に州・市・郡と原則合意した税収の還元案の後、市側が新たな金銭要求を上乗せしたとしつつ、「全員の責任ある対応があれば合意は可能」との立場を示した。",
       "summaryEn": "The Trail Blazers' ownership group, Rip City Rising, published an open letter to fans. After celebrating the team's 14-7 start, it addressed the Moda Center lease and renovation talks, denying relocation speculation and stating the group is working on a long-term lease to keep the team in Portland, while saying a deal remains possible with mutual accountability."
+    },
+    {
+      "id": "gh-20261204-suns-peat-fleming-assigned",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "サンズ、ピートとフレミングをGリーグのバレー・サンズへアサイン",
+      "headlineEn": "Suns assign Peat, Fleming to G League's Valley Suns",
+      "date": "2026-12-04",
+      "sourceName": "WiseVoter",
+      "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/03/suns-assign-koa-peat-rasheer-fleming-valley-suns",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
+      "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
     },
     {
       "id": "gh-20261203-garland-groin-out-timberwolves",
@@ -726,31 +736,6 @@ window.NBA_FEED = {
       "summaryEn": "Timberwolves center Rudy Gobert is listed as questionable with a foot injury for Wednesday's game against the Clippers (Thursday JST), RotoWire reports, citing Dane Moore. His availability will be a game-time decision."
     },
     {
-      "id": "gh-20261203-miller-questionable-cavaliers",
-      "level": "official",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場可能へ　ハムストリングの負傷から",
-      "headlineEn": "Leonard Miller available for Thursday vs. Cavaliers after hamstring injury",
-      "date": "2026-12-04",
-      "time": "03:00",
-      "ts": "2026-12-04T03:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後1時版）で出場見込みから格上げされた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
-      "summaryEn": "Bulls forward Leonard Miller is available for Thursday's game against the Cavaliers (Friday JST) after a hamstring injury, upgraded from probable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 3). Norman Powell has already been ruled out of the same game with a right hamstring strain.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100"
-        }
-      ]
-    },
-    {
       "id": "gh-20261203-powell-out-cavaliers",
       "level": "reported",
       "teams": [
@@ -1309,6 +1294,57 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261204-gossip-reese-courtside-dallas",
+      "level": "gossip",
+      "teams": [
+        "ORL",
+        "DAL"
+      ],
+      "headline": "アンジェル・リース、恋人カーター応援でダラス登場「まるで女王」",
+      "headlineEn": "Angel Reese turns heads courtside in Dallas cheering on boyfriend Wendell Carter Jr.",
+      "summary": "WNBAのスター、アンジェル・リースがマーベリックス戦を観戦するためダラスに登場し、恋人でマジックのウェンデル・カーターJr.をコートサイドから応援した。ファンは「まるで女王」「いつもきれい」と反応し、マジックは104-96で勝利した。",
+      "summaryEn": "WNBA star Angel Reese showed up courtside in Dallas to cheer on boyfriend Wendell Carter Jr. as the Magic visited the Mavericks. Fans swooned — 'Queen of the South,' 'she just looks pretty every time' — and Orlando left with a 104-96 win.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T18:03:54+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-she-just-looks-pretty-every-time-angel-reese-fans-swoon-over-star-s-appearance-boyfriend-wendell-carter-jr-s-game",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-curry-family-reading",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "カリー一家、小学生へ読み聞かせ「まるで試合会場」",
+      "headlineEn": "Curry family reads to third-graders: 'I feel like I'm at a basketball game'",
+      "summary": "ステフィン・カリーがリハビリの合間を縫って妻アイシャと娘たちとオークランドの小学校を訪れ、3年生に絵本『The Snowy Day』の読み聞かせをした。財団のブックフェアで子どもたちに本を贈る恒例の「クリスマス・ウィズ・ザ・カリーズ」14回目で、児童たちの大歓声にカリーも笑顔を見せた。",
+      "summaryEn": "Stephen Curry took a break from rehab to surprise third-graders at an Oakland elementary school with wife Ayesha and their daughters, reading 'The Snowy Day' aloud. The visit was part of the family's 14th annual 'Christmas with the Currys,' with a book fair run by their Eat.Learn.Play. Foundation — and cheers so loud Curry said, 'I feel like I'm at a basketball game right now!'",
+      "date": "2026-12-03",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/02/sports/steph-curry-holiday-joy-oakland-elementary-school/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-durant-mccants-quitters",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "デュラント、マキャンツを「マイクを持った辞め屋」と一刀両断",
+      "headlineEn": "Durant torches McCants as 'quitters with a mic' in Instagram beef",
+      "summary": "ポール・ピアースの番組でマキャンツが、デュラントがオフシーズンにチーム外の選手と練習することを批判したのが発端。デュラントはインスタグラムで「25歳で辞めたくせにメンタリティを語るのか。マイクを持った辞め屋め」と反撃し、マキャンツも別番組で「シャワーを浴びないくせに」と皮肉で応酬した。",
+      "summaryEn": "The beef started when McCants, on Paul Pierce's 'Truth Hurts' show, criticized Durant for training with players outside his team in the offseason. Durant fired back on Instagram — 'How u quit at 25 years old but wanna talk about mentality everyday? Quitters with a mic, u lame' — and McCants answered on another show by joking that Durant 'don't like to take showers.'",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T19:01:10+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/rashad-mccants-fires-back-after-kevin-durant-mocks-his-short-nba-career",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261203-gossip-doncic-zion-trash-talk",
       "level": "gossip",
       "teams": [
@@ -1539,6 +1575,52 @@ window.NBA_FEED = {
         {
           "label": "RotoWire",
           "url": "https://www.rotowire.com/basketball/headlines/christian-braun-news-confirmed-available-542113"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261203-christie-firing-expectation",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、ダグ・クリスティHCの解任見通し　地元司会者「明日にも発表」と予測",
+      "headlineEn": "Kings' Doug Christie firing seen as near; local host expects news tomorrow",
+      "date": "2026-12-03",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/carmichael-dave-the-expectation-is-that-doug-christie/93066882007/",
+      "reporter": "Carmichael Dave",
+      "category": "話題",
+      "top": false,
+      "summary": "サクラメント・キングスのダグ・クリスティHCについて、地元ラジオ局の司会者カーマイケル・デイブ氏が「今夜の動きはないが、明日には何か発表があると思う」との見方を示した。マーク・スタイン氏も、サクラメントでは監督交代が近づいているとの見方が広がっていると報じた。後任にはアソシエイトHCのマイク・ウッドソン氏の昇格が見込まれるという。キングスは2勝19敗とリーグ最下位に沈んでいるが、現時点でチームからの正式発表はなく、あくまで見通しである。",
+      "summaryEn": "Sacramento radio host Carmichael Dave said he does not expect a move tonight but believes 'we will hear something tomorrow' on Kings head coach Doug Christie, adding that the expectation is Christie will be relieved and associate head coach Mike Woodson elevated. Marc Stein also reported that there is a growing expectation in Sacramento that the Kings are nearing a coaching change. The Kings are 2-19, worst in the league. There has been no official announcement from the team, and this remains an expectation, not a decision.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261203-jakucionis-recalled-herd",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カスパラス・ヤクチョニス、Gリーグのウィスコンシン・ハードから呼び戻し",
+      "headlineEn": "Kasparas Jakucionis recalled from Wisconsin Herd of G League",
+      "date": "2026-12-03",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "バックスがカスパラス・ヤクチョニスをGリーグのウィスコンシン・ハードから呼び戻した。ヤクチョニスは左足首の腱鞘炎のリハビリのためハードに派遣されており、クリーブランド・チャージとの試合に先発出場していた。",
+      "summaryEn": "The Bucks recalled Kasparas Jakucionis from the G League's Wisconsin Herd. Jakucionis had been assigned to the Herd to rehab left ankle tenosynovitis and started the Herd's game against the Cleveland Charge.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kasparas-jakucionis-assigned-to-the-wisconsin-herd"
         }
       ]
     },
@@ -2230,46 +2312,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261202-kpj-available-debut-mavericks",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ケビン・ポーターJr.、木曜マーベリックス戦でマジックデビューへ　負傷者リスト外に",
-      "headlineEn": "Kevin Porter Jr. available to make Magic debut Wednesday at Dallas",
-      "date": "2026-12-02",
-      "time": "06:50",
-      "ts": "2026-12-02T06:50:13+09:00",
-      "sourceName": "Bluesky",
-      "reporter": "Jason Beede",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3na3hwsus2v",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "マジックの新加入ガード、ケビン・ポーターJr.が木曜（日本時間）のマーベリックス戦の負傷者リストに載っておらず、デビュー戦に出場可能となった。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。ポーターJr.はマジックと2年契約を結んだばかり。パオロ・バンケロ、ノア・ペンダ、ジョナサン・アイザックは引き続き欠場する。",
-      "summaryEn": "New Magic guard Kevin Porter Jr. is not on Orlando's injury report for Wednesday's game at Dallas and will be available to make his debut against the Mavericks, Orlando Sentinel beat writer Jason Beede reports. Porter Jr. just signed a two-year deal with the Magic. Paolo Banchero, Noah Penda and Jonathan Isaac remain out."
-    },
-    {
-      "id": "gh-20261202-rookies-of-month",
-      "level": "reported",
-      "teams": [
-        "GSW",
-        "WAS"
-      ],
-      "headline": "レンデボルグとディバンツァが10・11月の月間最優秀新人に選出",
-      "headlineEn": "Lendeborg, Dybantsa named Rookies of the Month for October/November",
-      "date": "2026-12-02",
-      "time": "06:13",
-      "ts": "2026-12-02T06:13:24+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/warriors-lendeborg-wizards-dybantsa-named-rookies-of-the-month.html",
-      "reporter": "Luke Adams",
-      "category": "話題",
-      "top": false,
-      "summary": "NBAは10・11月の月間最優秀新人を発表。西はウォリアーズのヤクセル・レンデボルグ（全体11位指名、24歳）で、平均19.3得点・7.4リバウンド・3.6アシストと先発に定着し、チーム最多のリバウンドを記録。東はウィザーズの全体1位指名AJ・ディバンツァ（19歳）で、足首の捻挫で開幕4試合を欠場した後に17試合連続先発し、平均16.7得点・7.1リバウンド・3.1アシスト。",
-      "summaryEn": "The NBA named its Rookies of the Month for October/November. In the West, Warriors forward Yaxel Lendeborg (No. 11 pick, 24) has started every game, averaging 19.3 points, 7.4 rebounds and 3.6 assists while leading Golden State in rebounding. In the East, Wizards No. 1 pick AJ Dybantsa (19) has started 17 straight games since missing the first four with a sprained ankle, averaging 16.7 points, 7.1 rebounds and 3.1 assists."
-    },
-    {
       "id": "gh-20261202-feature-tsai-huang-alibaba",
       "level": "feature",
       "teams": [
@@ -2286,219 +2328,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "フロント・オフィス・スポーツの調査報道。ネッツとリバティのオーナーで、アリババの共同創業者兼会長を務めるジョー・ツァイ氏が、エヌビディアのジェンセン・フアンCEOをめぐるAIチップ密輸疑惑の中心にいる。アリババは疑惑のクラウド企業メガスピードの最大顧客で、米国防総省は6月にアリババを「中国軍関連企業」に指定した。議会はNBAにツァイ氏のオーナー資格の再検討を求めているが、ツァイ氏やチーム、NBA、アリババは取材に応じていない。",
       "summaryEn": "A Front Office Sports investigation. Joe Tsai, owner of the Nets and Liberty and cofounder and chairman of Alibaba, sits at the center of the AI chip-smuggling scandal around Nvidia CEO Jensen Huang. Alibaba was the largest client of Megaspeed, the cloud firm at the heart of the allegations, and the Pentagon designated Alibaba a \"Chinese military company\" in June. Congress has called on the NBA to reconsider Tsai's owner status, but Tsai, the teams, the NBA and Alibaba did not respond to requests for comment."
-    },
-    {
-      "id": "gh-20261202-players-of-month",
-      "level": "reported",
-      "teams": [
-        "MIA",
-        "SAS"
-      ],
-      "headline": "ウェンバンヤマとアデトクンボが10・11月の月間最優秀選手に選出",
-      "headlineEn": "Wembanyama, Antetokounmpo named Players of the Month for October/November",
-      "date": "2026-12-02",
-      "time": "05:47",
-      "ts": "2026-12-02T05:47:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nba-names-wemby-giannis-players-of-the-month.html",
-      "reporter": "Luke Adams",
-      "category": "話題",
-      "top": false,
-      "summary": "NBAは10・11月の月間最優秀選手に、西のビクター・ウェンバンヤマ（スパーズ）と東のヤニス・アデトクンボ（ヒート）を選んだと発表した。ウェンバンヤマは平均30.9得点、12.6リバウンド、3.9ブロックでスパーズをリーグ最高の17勝5敗に導き、アデトクンボは平均28.5得点、13.1リバウンド、5.2アシストで開幕4連敗から立て直したヒートを11勝7敗に押し上げた。",
-      "summaryEn": "The NBA has named San Antonio's Victor Wembanyama (West) and Miami's Giannis Antetokounmpo (East) as Players of the Month for October and November. Wembanyama averaged 30.9 points, 12.6 rebounds and 3.9 blocks while leading the Spurs to a league-best 17-5 record, and Antetokounmpo averaged 28.5 points, 13.1 rebounds and 5.2 assists as the Heat recovered from an 0-4 start to 11-7."
-    },
-    {
-      "id": "gh-20261202-omier-plantar-fascia-tear",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ノーチャド・オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ",
-      "headlineEn": "Norchad Omier out 3-6 weeks with partial plantar fascia tear in left foot",
-      "date": "2026-12-02",
-      "time": "04:07",
-      "ts": "2026-12-02T04:07:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cavs-norchad-omier-foot-expected-to-miss-3-6-weeks.html",
-      "reporter": "Luke Adams",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "キャバリアーズはツーウェイ選手ノーチャド・オミエールが左足の足底筋膜を部分断裂したと発表。11月28日にGリーグのクリーブランド・チャージでプレー中に受傷し、3〜6週間の離脱見込みとなった。",
-      "summaryEn": "The Cavaliers announced two-way forward Norchad Omier suffered a partial tear of the plantar fascia in his left foot while playing for the Cleveland Charge on Nov. 28 and is expected to miss 3-6 weeks.",
-      "roomHeads": {
-        "CLE": "オミエール、左足の足底筋膜を部分断裂で3〜6週間離脱へ"
-      },
-      "roomHeadsEn": {
-        "CLE": "Omier out 3-6 weeks with partial plantar fascia tear"
-      },
-      "related": [
-        {
-          "label": "Cavaliers (X)",
-          "url": "https://x.com/cavs/status/2127837409333195101"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-raptors-rockets-injury-report",
-      "level": "official",
-      "teams": [
-        "TOR",
-        "HOU",
-        "LAC",
-        "PHX"
-      ],
-      "headline": "バンブリートとクロフォード、水曜ラプターズ戦を欠場　バレットとレナードも欠場へ　ニーダーハウザー、右足指の痛みで水曜サンズ戦を欠場　ビールも右膝の管理で欠場",
-      "headlineEn": "VanVleet, Crawford out vs. Raptors; Barrett, Leonard also out　Niederhauser out vs. Suns with right toe soreness; Beal also out",
-      "date": "2026-12-02",
-      "time": "04:00",
-      "ts": "2026-12-02T04:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_02_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "NBA公式インジャリーレポート（米東部12月1日午後2時版）で、日本時間12月2日（水）午前10時30分開始のラプターズ対ロケッツ戦の出場状況が更新された。ロケッツはフレッド・バンブリートが右膝の故障管理のため欠場し、アイザイア・クロフォードも左膝の過伸展で2試合連続の欠場となる。ラプターズはカワイ・レナードが左膝の故障管理、RJ・バレットが右ハムストリングの肉離れで欠場し、アレン・グレイブスは左ヒップポインターで出場微妙となっている。　NBA公式インジャリーレポート（米東部12月1日午後2時版）で、日本時間12月2日（水）午前11時開始のクリッパーズ対サンズ戦の出場状況が更新された。クリッパーズはヤニック・ニーダーハウザーが右足指の痛みで出場微妙から欠場へ格下げされ、ブラッドリー・ビールも右膝の故障管理のため欠場する。ジョーダン・ミラーは左肩回旋筋腱板の手術で長期離脱中で、サンズはマーク・ウィリアムズが左肩の手術で欠場する。",
-      "summaryEn": "The NBA official injury report (2:00 PM ET, Dec. 1) updated the status for the Raptors-Rockets game, tipping off at 10:30 AM JST on Wednesday, Dec. 2. The Rockets will be without Fred VanVleet (right knee injury management) and Isaiah Crawford (hyperextended left knee), who misses a second straight game. The Raptors are also without Kawhi Leonard (left knee injury management) and RJ Barrett (right hamstring strain), while Allen Graves is questionable with a left hip pointer.　The NBA official injury report (2:00 PM ET, Dec. 1) updated the status for the Clippers-Suns game, tipping off at 11:00 AM JST on Wednesday, Dec. 2. The Clippers downgraded Yanic Konan Niederhauser from questionable to out with right toe soreness, and Bradley Beal is also out with right knee injury management. Jordan Miller remains out long-term after left rotator cuff surgery, while the Suns are without Mark Williams following left shoulder surgery.",
-      "roomHeads": {
-        "TOR": "レナードとバレットが欠場　グレイブスは出場微妙",
-        "HOU": "バンブリートとクロフォードが欠場",
-        "LAC": "ニーダーハウザーが欠場へ格下げ　ビールも欠場",
-        "PHX": "マーク・ウィリアムズが左肩の手術で欠場"
-      },
-      "roomHeadsEn": {
-        "TOR": "Leonard, Barrett out; Graves questionable",
-        "HOU": "VanVleet, Crawford out",
-        "LAC": "Niederhauser downgraded to out; Beal also out",
-        "PHX": "Mark Williams out after shoulder surgery"
-      },
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nba/news/rockets-fred-vanvleet-suffers-torn-acl-could-miss-entire-season"
-        },
-        {
-          "label": "Heavy",
-          "url": "https://heavy.com/sports/nba/toronto-raptors/injury-report-vs-rockets-december-1/"
-        },
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/yanic-konan-niederhauser-right-toe-soreness-is/93000881007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-alexander-walker-questionable-heat",
-      "level": "official",
-      "teams": [
-        "ATL",
-        "MIA"
-      ],
-      "headline": "ニキール・アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル　ヤニス・アデトクンボ、左後脛骨筋の張りで水曜ホークス戦は出場可能へ格上げ　ペレ・ラーソンも左股関節の炎症から出場可能へ、ウィギンズとフォンテッキオは出場可能",
-      "headlineEn": "Nickeil Alexander-Walker questionable for Tuesday at Heat with illness　Giannis Antetokounmpo upgraded to available for Tuesday vs. Hawks with left posterior tibialis tightness; Pelle Larsson available with left hip inflammation; Wiggins, Fontecchio available",
-      "date": "2026-12-02",
-      "time": "03:00",
-      "ts": "2026-12-02T03:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ホークスのニキール・アレクサンダー＝ウォーカーが体調不良のため、水曜（日本時間）のヒート戦は出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後5時45分版）による。　ヒートのヤニス・アデトクンボが、左後脛骨筋の張りのため水曜（日本時間）のホークス戦は出場可能へ格上げされた（同レポート最新版、前版では出場見込み）。日曜のキャバリアーズ戦で左アキレス腱の違和感から先発を外れたばかりのアデトクンボに、新たな箇所の不調が記載された。ペレ・ラーソンも左股関節の炎症から出場可能へ格上げされ、アンドリュー・ウィギンズ（右足首のインピンジメント）とシモーネ・フォンテッキオ（両足の炎症・痛み）も出場可能となった。",
-      "summaryEn": "Hawks guard Nickeil Alexander-Walker is listed as questionable for Tuesday's game at the Heat (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (5:45 p.m. ET, Dec. 1).　Heat star Giannis Antetokounmpo has been upgraded to available for Tuesday's game against the Hawks (Wednesday JST) with left posterior tibialis tightness, per the same report; he was listed as probable in the previous edition. It is a new issue for Antetokounmpo, who was a late scratch from Sunday's game against the Cavaliers with left Achilles discomfort. Pelle Larsson has also been upgraded to available with left hip inflammation, while Andrew Wiggins (right ankle impingement) and Simone Fontecchio (bilateral foot inflammation/soreness) are available.",
-      "roomHeads": {
-        "ATL": "アレクサンダー＝ウォーカー、体調不良で水曜ヒート戦はクエスチョナブル",
-        "MIA": "アデトクンボ、水曜ホークス戦は出場可能へ　ラーソンも出場可能"
-      },
-      "roomHeadsEn": {
-        "ATL": "Alexander-Walker questionable at Heat with illness",
-        "MIA": "Antetokounmpo available vs. Hawks with left posterior tibialis tightness; Larsson also available"
-      }
-    },
-    {
-      "id": "gh-20261202-antetokounmpo-probable-hawks",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り",
-      "headlineEn": "Giannis Antetokounmpo to start Tuesday vs. Hawks after upgrade to available",
-      "date": "2026-12-02",
-      "time": "03:00",
-      "ts": "2026-12-02T03:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_45PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ヒートのヤニス・アデトクンボが、水曜（日本時間）のホークス戦に先発出場することが決まった。左後脛骨筋の張りで出場見込みとされていたが、公式インジャリーレポート（米東部時間12月1日午後5時45分版）で出場可能へ格上げされていた。日曜のキャバリアーズ戦では左アキレス腱の違和感でベンチスタートだったが、先発に復帰し、ボビー・ポーティスがベンチに回る。",
-      "summaryEn": "Heat star Giannis Antetokounmpo will start Tuesday's game against the Hawks (Wednesday JST). He had been listed as probable with left posterior tibialis tightness before being upgraded to available on the NBA's official injury report (5:45 p.m. ET, Dec. 1). He came off the bench Sunday against the Cavaliers with left Achilles soreness, and his return to the starting lineup moves Bobby Portis to the bench.",
-      "roomHeads": {
-        "MIA": "アデトクンボ、水曜ホークス戦に先発で出場へ　左後脛骨筋の張り"
-      },
-      "roomHeadsEn": {
-        "MIA": "Antetokounmpo to start vs. Hawks after upgrade to available"
-      },
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-giddey-available-knicks",
-      "level": "official",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ジョシュ・ギディ、水曜ニックス戦に出場可能へ　右足首の痛みから復帰",
-      "headlineEn": "Josh Giddey available for Tuesday vs. Knicks after ankle soreness",
-      "date": "2026-12-02",
-      "time": "02:15",
-      "ts": "2026-12-02T02:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_12_15PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "右足首の痛みでペイサーズ戦を欠場したブルズのジョシュ・ギディが、日本時間12月2日（水）のホームでのニックス戦で出場可能となった。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後0時15分版）で、出場見込みから出場可能へ格上げされた。練習にも参加しており、1試合の欠場で復帰する。",
-      "summaryEn": "Bulls guard Josh Giddey, out for Saturday's game against the Pacers with right ankle soreness, has been upgraded to available for Tuesday's home game against the Knicks (Wednesday JST), per the latest edition of the NBA's official injury report (12:15 p.m. ET, Dec. 1). He had previously been listed as probable after practicing on Monday, and returns after missing one game.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/josh-giddey-5366"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-raynaud-nearing-return",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "マキシム・レイノー、今季初出場　右膝の負傷から復帰し11分で6得点",
-      "headlineEn": "Maxime Raynaud makes season debut after knee injury, scores 6 in 11 minutes",
-      "date": "2026-12-02",
-      "time": "01:20",
-      "ts": "2026-12-02T01:20:04+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/maxime-raynaud-6552",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "右膝蓋骨亜脱臼で今季ここまで出場できていなかったキングスのマキシム・レイノーが、サンズ戦で今季初出場を果たした。開幕から20試合の欠場を経ての復帰で、11分間の出場で6得点、2リバウンド、2アシストを記録した。",
-      "summaryEn": "Kings center Maxime Raynaud made his season debut against the Suns after missing the first 20 games with a right patellar subluxation. In 11 minutes off the bench, he scored 6 points with 2 rebounds and 2 assists.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-trade-candidates-thibs-ham-raynaud.html"
-        }
-      ]
     },
     {
       "id": "gh-20261201-feature-curry-expanding-range",
@@ -2633,88 +2462,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261203-christie-firing-expectation",
-      "level": "rumor",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス、ダグ・クリスティHCの解任見通し　地元司会者「明日にも発表」と予測",
-      "headlineEn": "Kings' Doug Christie firing seen as near; local host expects news tomorrow",
-      "date": "2026-12-03",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/carmichael-dave-the-expectation-is-that-doug-christie/93066882007/",
-      "reporter": "Carmichael Dave",
-      "category": "話題",
-      "top": false,
-      "summary": "サクラメント・キングスのダグ・クリスティHCについて、地元ラジオ局の司会者カーマイケル・デイブ氏が「今夜の動きはないが、明日には何か発表があると思う」との見方を示した。マーク・スタイン氏も、サクラメントでは監督交代が近づいているとの見方が広がっていると報じた。後任にはアソシエイトHCのマイク・ウッドソン氏の昇格が見込まれるという。キングスは2勝19敗とリーグ最下位に沈んでいるが、現時点でチームからの正式発表はなく、あくまで見通しである。",
-      "summaryEn": "Sacramento radio host Carmichael Dave said he does not expect a move tonight but believes 'we will hear something tomorrow' on Kings head coach Doug Christie, adding that the expectation is Christie will be relieved and associate head coach Mike Woodson elevated. Marc Stein also reported that there is a growing expectation in Sacramento that the Kings are nearing a coaching change. The Kings are 2-19, worst in the league. There has been no official announcement from the team, and this remains an expectation, not a decision.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/rumors/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261204-hart-returns-calf",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョシュ・ハート、左ふくらはぎの張りから復帰",
-      "headlineEn": "Josh Hart returns from left calf tightness",
-      "date": "2026-12-04",
-      "time": "00:00",
-      "ts": "2026-12-04T00:00:52+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左ふくらはぎの張りで2試合を欠場していたニックスのジョシュ・ハートが、12月3日（日本時間）のバックス戦で復帰した。ニックスは先発5人が7試合連続で揃っておらず、タウンズも同戦を直前で欠場した。",
-      "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game."
-    },
-    {
-      "id": "gh-20261203-jakucionis-recalled-herd",
-      "level": "reported",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カスパラス・ヤクチョニス、Gリーグのウィスコンシン・ハードから呼び戻し",
-      "headlineEn": "Kasparas Jakucionis recalled from Wisconsin Herd of G League",
-      "date": "2026-12-03",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "バックスがカスパラス・ヤクチョニスをGリーグのウィスコンシン・ハードから呼び戻した。ヤクチョニスは左足首の腱鞘炎のリハビリのためハードに派遣されており、クリーブランド・チャージとの試合に先発出場していた。",
-      "summaryEn": "The Bucks recalled Kasparas Jakucionis from the G League's Wisconsin Herd. Jakucionis had been assigned to the Herd to rehab left ankle tenosynovitis and started the Herd's game against the Cleveland Charge.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kasparas-jakucionis-assigned-to-the-wisconsin-herd"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261204-suns-peat-fleming-assigned",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "サンズ、ピートとフレミングをGリーグのバレー・サンズへアサイン",
-      "headlineEn": "Suns assign Peat, Fleming to G League's Valley Suns",
-      "date": "2026-12-04",
-      "sourceName": "WiseVoter",
-      "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/03/suns-assign-koa-peat-rasheer-fleming-valley-suns",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
-      "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
     }
   ],
   "updatedAt": "2026-12-04T05:24:39+09:00",
