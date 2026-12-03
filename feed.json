@@ -2665,9 +2665,26 @@
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kasparas-jakucionis-assigned-to-the-wisconsin-herd"
         }
       ]
+    },
+    {
+      "id": "gh-20261204-suns-peat-fleming-assigned",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "サンズ、ピートとフレミングをGリーグのバレー・サンズへアサイン",
+      "headlineEn": "Suns assign Peat, Fleming to G League's Valley Suns",
+      "date": "2026-12-04",
+      "sourceName": "WiseVoter",
+      "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/03/suns-assign-koa-peat-rasheer-fleming-valley-suns",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
+      "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
     }
   ],
-  "updatedAt": "2026-12-04T03:10:00+09:00",
+  "updatedAt": "2026-12-04T03:48:36+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
