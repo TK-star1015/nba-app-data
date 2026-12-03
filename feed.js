@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261204-quaintance-out-mavericks",
+   "level": "official",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ジェイデン・クエインタンス、右膝手術で土曜マブス戦も欠場へ　今季デビューはまだお預け",
+   "headlineEn": "Jayden Quaintance out Friday vs. Mavericks after right knee surgery; Spurs debut still on hold",
+   "date": "2026-12-04",
+   "time": "08:15",
+   "ts": "2026-12-04T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_15PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "スパーズの新人ジェイデン・クエインタンスが、右膝手術のため日本時間12月5日（土）午前11時30分開始のマーベリックス戦を欠場することになった（NBAの公式インジャリーレポート、米東部時間12月3日午後6時15分版）。クエインタンスは2025年2月にアリゾナ州立大で右膝の前十字靭帯と半月板を損傷し、7月中旬に半月板の処置手術を受けて以来、今季ここまで出場がない。10月5日時点では競技復帰の許可は下りておらず、復帰の具体的なめどは示されていない。",
+   "summaryEn": "Spurs rookie Jayden Quaintance is listed as out for Friday's game against the Mavericks (9:30 p.m. ET) after right knee surgery in the NBA's official injury report (6:15 p.m. ET edition, December 3). Quaintance tore the ACL and meniscus in his right knee at Arizona State in February 2025 and underwent a meniscus cleanup procedure in mid-July. He has yet to play this season, and no timetable for his return has been given; he had not been cleared for basketball activities as of October 5."
+  },
+  {
    "id": "gh-20261204-harris-out-mavericks",
    "level": "official",
    "teams": [
@@ -2566,7 +2585,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T08:25:36+09:00",
+ "updatedAt": "2026-12-04T08:37:25+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
