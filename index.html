@@ -1107,6 +1107,79 @@ body.room-open{overflow-x:clip}
 .inj-outlook{margin-top:3px;font-size:13px;line-height:1.5}
 .inj-outlook b{font-weight:600}
 .inj-note{margin-top:12px;font-size:12px;color:var(--sub);line-height:1.5}
+.trade-zone{margin-top:var(--sp-zone)}
+.trade-item{margin-top:22px;cursor:pointer}
+.trade-item h4{margin:6px 0 12px;font-size:17px;font-weight:700;line-height:1.5;color:var(--ink);overflow-wrap:break-word}
+.trade-meta{display:flex;align-items:baseline;gap:8px;font-size:var(--fs-small);line-height:var(--lh-meta);color:var(--muted)}
+.trade-flow{margin:6px 0 0;font-size:13.5px;line-height:1.7;color:var(--ink);font-weight:600;overflow-wrap:break-word}
+.trade-summary{margin:6px 0 0;font-size:13.5px;line-height:1.7;color:var(--muted);overflow-wrap:break-word}
+.trade-cols{display:block}
+.trade-more{margin-top:12px;font-size:12px;color:var(--sub);text-align:right}
+.trade-col{min-width:0}
+.trade-col + .trade-col{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.trb-head{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;color:var(--ink);padding:8px 12px;border-radius:5px}
+.trb-items{border-left:3px solid;margin:8px 0 0 10px;padding-left:12px}
+.trb-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:2px 14px 2px 0}
+.trb-name{font-weight:700;font-size:14px;color:var(--ink)}
+.trb-det{font-weight:700;font-size:13.5px;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.trb-sub{font-size:11px;color:var(--muted);padding-bottom:4px}
+.trb-pick{font-size:13px;color:var(--ink)}
+.trc-body{padding:10px 12px 12px}
+.trc-sal{font-weight:800;font-size:15px;color:var(--ink);margin-top:1px}
+.trc-note{font-size:11px;color:var(--muted);margin-top:1px}
+.trade-mid{flex:0 0 30px;display:flex;justify-content:center;padding-top:1px}
+.trade-mid span{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border:1px solid var(--line);border-radius:50%;color:var(--sub);font-size:13px;background:var(--bg)}
+.trc-head{display:flex;align-items:center;gap:7px;font-size:14.5px;font-weight:700;color:var(--ink);overflow-wrap:break-word;padding:8px 12px}
+.tr-ic{border-radius:50%;overflow:hidden;flex:0 0 auto;display:inline-flex}
+.tr-ic img{width:100%;height:100%;object-fit:cover}
+.trc-label{margin:6px 0 2px;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--sub)}
+.trc-player{padding:3px 0}
+.trc-sub{margin-top:1px;font-size:12px;color:var(--sub)}
+.trc-name{font-weight:700;font-size:13.5px;color:var(--ink);overflow-wrap:break-word}
+.trc-player{margin-bottom:10px}
+.trc-player:last-child{margin-bottom:2px}
+.trc-amt{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
+.trc-pick{padding:3px 0;font-size:13.5px;color:var(--ink);overflow-wrap:break-word}
+@media (hover:hover){.trade-item:hover h4{text-decoration:underline;text-underline-offset:3px}}
+.tr-team{margin-top:16px}
+.tr-team-card{border:0;background:transparent;padding:0}
+.tr-team ~ .tr-team{border-top:1px solid var(--line);padding-top:20px;margin-top:26px}
+.tr-nowrap{white-space:nowrap}
+.tr-dir{padding:0;margin-top:0}
+/* label chips sit outside the (removed) frames */
+.tr-team:first-child{margin-top:2px}
+.tr-team-head{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:var(--ink);padding-bottom:2px}
+.tr-label{display:inline-block;border:1.5px solid var(--muted);border-radius:4px;padding:2px 9px;margin:20px 0 8px;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--sub)}
+.tr-player{display:flex;flex-direction:column;gap:1px;padding:5px 0}
+.tr-pline{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.tr-dir .tr-player{border-bottom:0}
+.tr-player:last-child{border-bottom:none}
+.tr-pname{font-weight:600;color:var(--ink)}
+.tr-pright{margin-left:auto;display:flex;flex-direction:column;align-items:flex-end;gap:1px}
+.tr-pnote{font-size:11px;color:var(--muted)}
+.tr-psal{flex:0 0 auto;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr-pick{padding:3px 0 3px 14px;font-size:13.5px;color:var(--ink)}
+.tr-bullet{display:flex;align-items:baseline;gap:9px}
+.tr-pdot{display:none}
+.tr-bullet::before{content:"";width:5px;height:5px;border:1.5px solid var(--muted);border-radius:50%;flex:none;align-self:center}
+.tr-sal{margin-top:20px;padding:0}
+.tr-sal-row{border-top:1px solid var(--line);padding-top:8px;padding-bottom:8px}
+.tr-sal-row:last-child{border-bottom:1px solid var(--line)}
+.tr-sal-now{font-size:15px}
+.tr-sal-subrow{font-size:12px;color:var(--sub)}
+.tr-sal-subrow b{color:var(--ink)}
+.tr-prev{color:var(--sub);font-size:11.5px;font-weight:400;white-space:nowrap}
+.tr-over{color:var(--c-official);font-weight:700}
+.tr-sal-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:2px 0;font-size:13px;color:var(--ink)}
+.tr-sal-row b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.tr-line-row{color:var(--ink);font-size:13px;padding:3px 0}
+.tr-line-row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.tr-tabs{display:flex;gap:8px;margin:0 0 16px}
+.tr-tab{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:9px 10px;border:1.5px solid var(--line);border-radius:5px;background:var(--surface);color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit}
+.tr-tab.on{border-color:var(--ink)}
+.tr-asof{font-size:11.5px;color:var(--muted);margin-top:14px}
+.tr-capnote{font-size:13.5px;line-height:1.85;color:var(--ink);margin:14px 0 2px}
+.tr-note{margin-top:14px;font-size:13.5px;line-height:1.7;color:var(--ink)}
 .room-hint .ic-s{flex:none;opacity:.75}
 .room-body{max-width:720px;width:100%;margin:0 auto;padding:6px 8px 14px}
 .room-date-sep{text-align:center;margin:14px 0 6px}
@@ -1403,7 +1476,7 @@ body.room-open{overflow-x:clip}
    マストヘッドはセーフエリア分（env(safe-area-inset-top)）だけ背が高くなるため、
    余白も同じ分を加算する。加算しないとノッチ付き端末で先頭カードの見出しが
    ヘッダーの下に隠れる（html の scroll-padding-top と同値に揃える） */
-.card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
+.card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.trade-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(88px + env(safe-area-inset-top,0px))}
 body.lang-en .sec-en{display:none}
 body.lang-en .kicker-ja{display:none}
 body.lang-en .section-head h2{font-size:var(--fs-h3)}
@@ -1541,7 +1614,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   /* 固定マストヘッドが細くなる分、アンカー先の余白も詰めて止まり位置を揃える
      （セーフエリア分はデスクトップ側と同様に加算し、見出しが隠れないようにする） */
   html{scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
-  .card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
+  .card,.voice-reporter,.news-item,.section-head,.gossip-zone,.feature-zone,.trade-zone,.map-panel,.detail-sec,.digest,.editor-entry{scroll-margin-top:calc(80px + env(safe-area-inset-top,0px))}
   .wrap{padding:0 16px calc(48px + env(safe-area-inset-bottom,0px))}
   .masthead{margin:0 -16px;padding:calc(9px + env(safe-area-inset-top,0px)) 16px 9px}
   .masthead-title{font-size:20px;gap:9px}
@@ -1712,7 +1785,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .gossip-zone .news-item:active{background:transparent}
 
   /* 特集：画面端まで敷くレイアウトでは左右に本文の余白を持たせる */
-  .feature-zone{padding-left:var(--gutter);padding-right:var(--gutter)}
+  .feature-zone,.trade-zone{padding-left:var(--gutter);padding-right:var(--gutter)}
 }
 
 /* ============================================================
@@ -2498,6 +2571,23 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     </div>
   </div>
 
+  <!-- トレード内訳シート（v70・2026-12-03 TK指示）：トレードコーナーのカードから
+       開く、そのトレードの内訳（放出／獲得・指名権・サラリー・前後のチーム
+       サラリー）。データは trades.json。怪我人シートと同じ仕組み -->
+  <div class="sheet-root" id="tradeSheetRoot" hidden>
+    <div class="sheet-backdrop" id="tradeSheetBackdrop"></div>
+    <div class="sheet" id="tradeSheet" role="dialog" aria-modal="true" aria-labelledby="tradeSheetTitle">
+      <div class="sheet-grab" aria-hidden="true"><span></span></div>
+      <button class="sheet-close" id="tradeSheetClose" type="button" data-i18n-aria="ariaSheetClose" aria-label="閉じる"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+      <div class="sheet-body">
+        <h3 class="sheet-title" id="tradeSheetTitle"></h3>
+        <p class="sheet-meta" id="tradeSheetMeta"></p>
+        <div id="tradeSheetBody"></div>
+        <p class="inj-note" id="tradeSheetNote"></p>
+      </div>
+    </div>
+  </div>
+
   <!-- お知らせシート（2026-11-28 TK指示）：記事詳細シートと同じ仕組み
        （モバイル＝ボトムシート／PC＝中央ダイアログ、×・背景タップ・Esc・
        下スワイプで閉じる）。中身は openNotices が notices 一覧で埋める。
@@ -2604,6 +2694,11 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
       <!-- 特集コーナー：読み物専用の分離ゾーン。オフコートの下・速報ソースの上に置き、
            中身は renderFeed が入れる。feature 記事が0件の時はセクション自体を出さない -->
       <section class="feature-zone" id="featureZone" hidden data-i18n-aria="featureCorner" aria-label="特集"></section>
+
+      <!-- トレードコーナー（v70・2026-12-03 TK指示）：成立したトレードの内訳専用
+           ゾーン。特集の下に置き、中身は renderTrades が trades.json から入れる。
+           トレードが0件の時はセクション自体を出さない -->
+      <section class="trade-zone" id="tradeZone" hidden data-i18n-aria="tradeCorner" aria-label="トレード"></section>
     </div>
 
     <!-- インサイダー：.side-col はモバイル並べ替え（JS の DOM 移動）で
@@ -2716,7 +2811,7 @@ var UI={
   detailEmptySub:"新しい報道が出たらここに追加されます。",
   detailLatestEmpty:"いま表示できる最新情報はありません。", detailLatestEmptySub:"「すべて」タブで過去の記事が見られます。",
   detailSeeAll:"すべて見る", inFeed:"フィードで見る",
-  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点",
+  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点", tradeCorner:"トレード", tradeOut:"放出", tradeIn:"獲得", tradePicksIn:"受け取る指名権", tradePicksOut:"出す指名権", tradeSalary:"チームサラリー",tradeDelta:"差額", tradeUnlikely:"未達成見込みボーナス", tradeApronTotal:"エプロン総額", tradeTo:"まで",tradeCash:"現金",tradeBreakdown:"内訳を見る", tradeBefore:"前", tradeAfter:"後", tradeTax:"TAXライン", tradeApron1:"第1エプロン", tradeApron2:"第2エプロン", tradeCashOut:"現金送付", tradeCashIn:"現金受領",
   playersH:"選手", playersGuide:"＋ボタンから、好きな選手のルームを作れます。",
   pickerTitle:"選手を選ぶ", pickerSearchPh:"選手名で検索", pickerRecent:"最近の記事に出てくる選手", pickerAll:"選手一覧", pickerEmpty:"見つかりませんでした",
   roomDelete:"この選手のルームを削除", roomDeleteConfirm:"削除する",
@@ -2796,7 +2891,7 @@ var UI={
   detailEmptySub:"New reporting will appear here.",
   detailLatestEmpty:"No latest updates to show right now.", detailLatestEmptySub:"See past stories in the All tab.",
   detailSeeAll:"See all", inFeed:"View in feed",
-  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"",
+  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"", tradeCorner:"Trades", tradeOut:"Outgoing", tradeIn:"Incoming", tradePicksIn:"Picks received", tradePicksOut:"Picks sent out", tradeSalary:"Team salary",tradeDelta:"Net change", tradeUnlikely:"Unlikely bonuses", tradeApronTotal:"Apron total", tradeTo:"",tradeCash:"Cash",tradeBreakdown:"See breakdown", tradeBefore:"Before", tradeAfter:"After", tradeTax:"Tax line", tradeApron1:"First apron", tradeApron2:"Second apron", tradeCashOut:"Cash sent", tradeCashIn:"Cash received",
   playersH:"Players", playersGuide:"Use + to create a room for a favorite player.",
   pickerTitle:"Choose a player", pickerSearchPh:"Search players", pickerRecent:"Players in recent articles", pickerAll:"All players", pickerEmpty:"No players found",
   roomDelete:"Delete this player's room", roomDeleteConfirm:"Delete",
@@ -5094,6 +5189,313 @@ if(injSheetBackdropEl)injSheetBackdropEl.addEventListener("click",closeInjuryShe
 document.addEventListener("keydown",function(e){
   if(e.key==="Escape")closeInjurySheet();
 });
+/* ===== トレード内訳（v70・2026-12-03 TK指示）=====
+   成立したトレードの内訳専用コーナー（特集の下）。誰と誰が動いたか、
+   指名権、選手の今季サラリー、両チームの総サラリーの前後変化と
+   TAXライン／エプロンまでの距離を、詳細シートで見せる。データは
+   trades.json を injuries.json と同じ方式（raw → jsDelivr → CORS
+   プロキシ）で取得し、localStorage にキャッシュする。取得失敗時は
+   無音（キャッシュ分がある時だけコーナーを出す） */
+var GH_TRADES=null;
+var GH_TRADE_URLS=[
+ "https://raw.githubusercontent.com/TK-star1015/nba-app-data/main/trades.json",
+ "https://cdn.jsdelivr.net/gh/TK-star1015/nba-app-data@main/trades.json",
+ "https://proxy.cors.dev/https://raw.githubusercontent.com/TK-star1015/nba-app-data/main/trades.json"
+];
+var TRADE_CACHE_KEY="nbaBeatTradesCacheV1";
+function loadTradeCache(){try{var raw=localStorage.getItem(TRADE_CACHE_KEY);if(!raw)return null;return ghConvertTrades(JSON.parse(raw));}catch(e){return null;}}
+function saveTradeCache(d){try{localStorage.setItem(TRADE_CACHE_KEY,JSON.stringify(d));}catch(e){}}
+function tradePlayerSan(p){
+  if(!p||typeof p!=="object")return null;
+  var nm=String(p.name||p.nameEn||"").trim(); if(!nm)return null;
+  return {name:nm,nameEn:String(p.nameEn||p.name||""),salary:(typeof p.salary==="number"&&isFinite(p.salary))?p.salary:0,note:String(p.note||""),noteEn:String(p.noteEn||""),pos:String(p.pos||""),age:(typeof p.age==="number"&&isFinite(p.age))?p.age:0,yearsLeft:(typeof p.yearsLeft==="number"&&isFinite(p.yearsLeft))?p.yearsLeft:0,finalPO:!!p.finalPO};
+}
+function tradeStrList(a){if(!Array.isArray(a))return [];var out=[];a.forEach(function(v){var t=String(v||"").trim();if(t)out.push(t);});return out;}
+function ghConvertTrades(data){
+  if(!data||typeof data!=="object"||!Array.isArray(data.trades))return null;
+  var L0=(data.lines&&typeof data.lines==="object")?data.lines:{};
+  function ln(k){var v=Number(L0[k]);return (isFinite(v)&&v>0)?v:0;}
+  var lines={cap:ln("cap"),tax:ln("tax"),apron1:ln("apron1"),apron2:ln("apron2")};
+  var trades=[];
+  data.trades.forEach(function(t){
+    if(!t||typeof t!=="object"||!Array.isArray(t.teams)||!t.teams.length)return;
+    var teams=[];
+    t.teams.forEach(function(tm){
+      if(!tm||typeof tm!=="object"||!tm.team)return;
+      function pl(a){var o=[];(Array.isArray(a)?a:[]).forEach(function(pp){var sv=tradePlayerSan(pp);if(sv)o.push(sv);});return o;}
+      teams.push({team:String(tm.team),out:pl(tm.out),inn:pl(tm["in"]),picksIn:tradeStrList(tm.picksIn),picksInEn:tradeStrList(tm.picksInEn),picksOut:tradeStrList(tm.picksOut),picksOutEn:tradeStrList(tm.picksOutEn),cashOut:Number(tm.cashOut)||0,cashIn:Number(tm.cashIn)||0,salaryBefore:Number(tm.salaryBefore)||0,salaryAfter:Number(tm.salaryAfter)||0,apronBefore:Number(tm.apronBefore)||Number(tm.salaryBefore)||0,apronAfter:Number(tm.apronAfter)||Number(tm.salaryAfter)||0,capNote:String(tm.capNote||""),capNoteEn:String(tm.capNoteEn||"")});
+    });
+    if(!teams.length)return;
+    trades.push({id:String(t.id||""),date:String(t.date||""),feedId:String(t.feedId||""),title:String(t.title||""),titleEn:String(t.titleEn||""),summary:String(t.summary||""),summaryEn:String(t.summaryEn||""),note:String(t.note||""),noteEn:String(t.noteEn||""),sourceNote:String(t.sourceNote||""),sourceNoteEn:String(t.sourceNoteEn||""),asOf:String(t.asOf||""),teams:teams});
+  });
+  if(!trades.length)return null;
+  return {updatedAt:String(data.updatedAt||""),lines:lines,trades:trades};
+}
+function refreshGithubTrades(){
+  var chain=Promise.reject(new Error("github trades: no route tried"));
+  GH_TRADE_URLS.forEach(function(base){
+    chain=chain.catch(function(){
+      return fetchTextWithTimeout(base+"?t="+Date.now(),9000).then(function(text){
+        var conv=ghConvertTrades(JSON.parse(text));
+        if(!conv)throw new Error("github trades: unexpected format");
+        return conv;
+      });
+    });
+  });
+  chain.then(function(conv){
+    GH_TRADES=conv;
+    saveTradeCache(conv);
+    try{renderTrades();}catch(e){}
+  }).catch(function(){});
+}
+function fmtUSD(n){
+  var neg=n<0;
+  var str=Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",");
+  return (neg?"-$":"$")+str;
+}
+function fmtSignedUSD(n){
+  if(!n)return "±$0";
+  return (n>0?"+":"-")+"$"+Math.round(Math.abs(n)).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",");
+}
+function lineDistHtml(lineVal,salary){
+  var d=lineVal-salary;
+  return d>=0?fmtUSD(d):("-"+fmtUSD(-d));
+}
+function lineDistPairText(lineVal,sb,sa){
+  var db=lineVal-sb, da=lineVal-sa;
+  var same=(db>=0)===(da>=0);
+  if(state.lang==="en"){
+    if(same)return fmtUSD(Math.abs(db))+" \u2192 "+fmtUSD(Math.abs(da))+(da>=0?" under":' <span class="tr-over">over</span>');
+    return lineDistText(lineVal,sb)+" \u2192 "+lineDistText(lineVal,sa);
+  }
+  if(same)return (da>=0?"\u6b8b\u308a ":('<span class="tr-over">\u8d85\u904e</span> '))+fmtUSD(Math.abs(db))+" \u2192 "+fmtUSD(Math.abs(da));
+  var afterTxt=lineDistText(lineVal,sa);
+  if(da<0){afterTxt=(state.lang==="en")?afterTxt.replace(" over",' <span class="tr-over">over</span>'):afterTxt.replace("\u8d85\u904e",'<span class="tr-over">\u8d85\u904e</span>');}
+  return lineDistText(lineVal,sb)+" \u2192 "+afterTxt;
+}
+function lineDistText(lineVal,salary){
+  var d=lineVal-salary;
+  if(state.lang==="en")return d>=0?(fmtUSD(d)+" under"):(fmtUSD(-d)+" over");
+  return d>=0?("残り "+fmtUSD(d)):("超過 "+fmtUSD(-d));
+}
+function tradeDateText(ds){
+  var m=String(ds||"").match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);
+  if(!m)return String(ds||"");
+  var mo=parseInt(m[2],10),da=parseInt(m[3],10);
+  if(state.lang==="en"){var MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return MN[mo-1]+" "+da+", "+m[1];}
+  return mo+"月"+da+"日";
+}
+function tradeTeamEntry(abbr){var f=TEAMS.filter(function(x){return x[0]===abbr;})[0];return f||null;}
+function tradePicksOf(tm,which){
+  var ja=(which==="in")?tm.picksIn:tm.picksOut;
+  var en=(which==="in")?tm.picksInEn:tm.picksOutEn;
+  if(state.lang==="en")return en.length?en:ja;
+  return ja.length?ja:en;
+}
+/* 2チーム間トレードの交換行（A → B：選手名／指名権）。3チーム以上の
+   時は行を作らず、カードはタイトルと要約だけにする */
+function tradeFlowLines(tr){
+  if(!tr||tr.teams.length!==2)return [];
+  var a=tr.teams[0],b=tr.teams[1],lines=[];
+  var sep=(state.lang==="en")?": ":"：";
+  function nm(pp){return state.lang==="en"?(pp.nameEn||pp.name):(pp.name||pp.nameEn);}
+  a.out.forEach(function(pp){lines.push(a.team+" → "+b.team+sep+nm(pp));});
+  b.out.forEach(function(pp){lines.push(b.team+" → "+a.team+sep+nm(pp));});
+  tradePicksOf(a,"in").forEach(function(pk){lines.push(b.team+" → "+a.team+sep+pk);});
+  tradePicksOf(b,"in").forEach(function(pk){lines.push(a.team+" → "+b.team+sep+pk);});
+  if(a.cashOut)lines.push(a.team+" → "+b.team+sep+((state.lang==="en")?"Cash ":"現金 ")+fmtUSD(a.cashOut));
+  if(b.cashOut)lines.push(b.team+" → "+a.team+sep+((state.lang==="en")?"Cash ":"現金 ")+fmtUSD(b.cashOut));
+  return lines;
+}
+function tradeTitleHtml(raw){
+  var t=escapeHtml(raw||"");
+  t=t.replace(/([\u30a1-\u30f6\u30fc]+(?:\u30fb[\u30a1-\u30f6\u30fc]+)+)/g,'<span class="tr-nowrap">$1</span>');
+  t=t.replace(/([A-Z][a-z]+(?: [A-Z][a-z]+)+)/g,'<span class="tr-nowrap">$1</span>');
+  return t;
+}
+function tradeTeamIcon(tm,size){
+  var e=tradeTeamEntry(tm.team);
+  var color=e?e[4]:"#888888";
+  return '<span class="tr-ic" style="background:'+color+';width:'+size+'px;height:'+size+'px"><img src="assets/icons/team-'+String(tm.team).toLowerCase()+'.png" alt="" onerror="this.remove()"></span>';
+}
+function fmtUSDM(v){
+  if(v==null)return "";
+  var m=v/1000000;
+  var s=(Math.round(m*10)/10).toFixed(1);
+  if(s.slice(-2)===".0")s=s.slice(0,-2);
+  return "$"+s+"M";
+}
+function tradeContractLine(p){
+  if(!p.yearsLeft)return "";
+  if(state.lang==="en")return p.yearsLeft+" yr"+(p.finalPO?" \u2022 PO":(p.finalTO?" \u2022 TO":""));
+  return "\u6b8b\u308a"+p.yearsLeft+"\u5e74"+(p.finalPO?"\u30fb\u6700\u7d42\u5e74PO":(p.finalTO?"\u30fb\u6700\u7d42\u5e74TO":""));
+}
+function tradeReceiveCol(tm,ti){
+  var tidx=(typeof ti==="number")?ti:0;
+  var entry=tradeTeamEntry(tm.team);
+  var tname=entry?teamName(entry):tm.team;
+  var color=entry?entry[4]:"#888888";
+  var html='<div class="trade-col" data-team-idx="'+tidx+'"><div class="trb-head" style="background:'+color+'47">'+tradeTeamIcon(tm,22)+'<span>'+escapeHtml(tm.team)+' '+escapeHtml(tname)+'</span></div>'
+    +'<div class="trb-items" style="border-color:'+color+'">';
+  tm.inn.forEach(function(p){
+    var nm=(state.lang==="en")?(p.nameEn||p.name):(p.name||p.nameEn);
+    var cl=tradeContractLine(p);
+    html+='<div class="trb-row"><span class="trb-name">'+tradeTitleHtml(nm)+'</span>'
+      +(p.salary?'<span class="trb-det">'+fmtUSDM(p.salary)+'</span>':"")+'</div>'
+      +(cl?'<div class="trb-sub">'+escapeHtml(cl)+'</div>':"");
+  });
+  var pk=(tm.picksInEn&&tm.picksInEn.length)?tm.picksInEn:tradePicksOf(tm,"in");
+  pk.forEach(function(x){html+='<div class="trb-row"><span class="trb-pick">'+escapeHtml(x)+'</span></div>';});
+  if(tm.cashIn)html+='<div class="trb-row"><span class="trb-pick">Cash</span><span class="trb-det">'+fmtUSD(tm.cashIn)+'</span></div>';
+  return html+'</div></div>';
+}
+function renderTrades(){
+  var tz=document.getElementById("tradeZone");
+  if(!tz)return;
+  var list=(GH_TRADES&&GH_TRADES.trades)||[];
+  if(!list.length){tz.innerHTML="";tz.hidden=true;return;}
+  var html='<div class="feature-head"><span class="sec-en sec-en-feature" aria-hidden="true">TRADES</span><span class="feature-corner-title">'+escapeHtml(L().tradeCorner)+'</span></div>';
+  list.forEach(function(tr,i){
+    var title=(state.lang==="en")?(tr.titleEn||tr.title):(tr.title||tr.titleEn);
+    var sum=(state.lang==="en")?(tr.summaryEn||tr.summary):(tr.summary||tr.summaryEn);
+    html+='<article class="trade-item" data-trade-idx="'+i+'" role="button" tabindex="0" aria-haspopup="dialog">'
+      +'<div class="trade-meta"><span>'+escapeHtml(tradeDateText(tr.date))+'</span></div>'
+      +'<h4>'+tradeTitleHtml(title)+'</h4>';
+    if(tr.teams.length===2){
+      html+='<div class="trade-cols">'+tradeReceiveCol(tr.teams[0],0)
+        +tradeReceiveCol(tr.teams[1],1)+'</div>';
+    }else{
+      tradeFlowLines(tr).forEach(function(line){html+='<p class="trade-flow">'+escapeHtml(line)+'</p>';});
+      if(sum)html+='<p class="trade-summary">'+escapeHtml(sum)+'</p>';
+    }
+    html+='<div class="trade-more">'+escapeHtml(L().tradeBreakdown)+' \u203a</div></article>';
+  });
+  tz.innerHTML=html;
+  tz.hidden=false;
+}
+function tradePlayerRows(list){
+  var html="";
+  list.forEach(function(pp){
+    var nm=(state.lang==="en")?(pp.nameEn||pp.name):(pp.name||pp.nameEn);
+    var nt=(state.lang==="en")?(pp.noteEn||pp.note):(pp.note||pp.noteEn);
+    html+='<div class="tr-player"><span class="tr-pline"><span class="tr-pname">'+escapeHtml(nm)+'</span>'
+      +(pp.salary?'<span class="tr-psal">'+fmtUSD(pp.salary)+'</span>':"")
+      +'</span>'
+      +'</div>';
+  });
+  return html;
+}
+var tradeSheetReturnFocus=null;
+var tradeSheetPrevOverflow="";
+var tradeSheetHideTimer=null;
+var tradeSheetIdx=0, tradeSheetTeam=0;
+function openTradeSheet(idx,trigger,teamIdx){
+  var root=document.getElementById("tradeSheetRoot");
+  if(!root||!GH_TRADES)return;
+  var tr=GH_TRADES.trades[idx];
+  if(!tr)return;
+  if(tradeSheetHideTimer){clearTimeout(tradeSheetHideTimer);tradeSheetHideTimer=null;}
+  var Lx=L();
+  document.getElementById("tradeSheetTitle").innerHTML=tradeTitleHtml((state.lang==="en")?(tr.titleEn||tr.title):(tr.title||tr.titleEn));
+  document.getElementById("tradeSheetMeta").textContent=tradeDateText(tr.date);
+  var lines=GH_TRADES.lines||{};
+  var sel=(typeof teamIdx==="number"&&tr.teams[teamIdx])?teamIdx:0;
+  tradeSheetIdx=idx; tradeSheetTeam=sel;
+  var html='<div class="tr-tabs" role="tablist">';
+  tr.teams.forEach(function(tm,ti){
+    var te2=tradeTeamEntry(tm.team);
+    var col=(te2&&te2[4])||"#888888";
+    html+='<button type="button" class="tr-tab'+(ti===sel?" on":"")+'" data-trade-tab="'+ti+'" role="tab" aria-selected="'+(ti===sel?"true":"false")+'"'+(ti===sel?' style="background:'+col+'47"':"")+'>'+tradeTeamIcon(tm,20)+'<span>'+escapeHtml(tm.team)+'</span></button>';
+  });
+  html+='</div>';
+  [tr.teams[sel]].forEach(function(tm){
+    var te=tradeTeamEntry(tm.team);
+    var tname=te?teamName(te):tm.team;
+    html+='<div class="tr-team tr-team-card"><div class="tr-team-head">'+tradeTeamIcon(tm,24)+'<span>'+escapeHtml(tm.team)+' '+escapeHtml(tname)+'</span></div>';
+    var pkIn=tradePicksOf(tm,"in"),pkOut=tradePicksOf(tm,"out");
+    function bulletList(items){var h="";items.forEach(function(x){h+='<div class="tr-pick tr-bullet">'+escapeHtml(x)+'</div>';});return h;}
+    var outItems=pkOut.slice();if(tm.cashOut)outItems.push(Lx.tradeCash+' '+fmtUSD(tm.cashOut));
+    var inItems=pkIn.slice();if(tm.cashIn)inItems.push(Lx.tradeCash+' '+fmtUSD(tm.cashIn));
+    if(tm.out.length||outItems.length)html+='<div class="tr-label">'+escapeHtml(Lx.tradeOut)+'</div><div class="tr-dir">'+tradePlayerRows(tm.out)+bulletList(outItems)+'</div>';
+    if(tm.inn.length||inItems.length)html+='<div class="tr-label">'+escapeHtml(Lx.tradeIn)+'</div><div class="tr-dir">'+tradePlayerRows(tm.inn)+bulletList(inItems)+'</div>';
+    if(tm.salaryBefore&&tm.salaryAfter){
+      var d=tm.salaryAfter-tm.salaryBefore;
+      var ultbe=(tm.apronAfter!=null&&tm.salaryAfter!=null)?(tm.apronAfter-tm.salaryAfter):null;
+      html+='<div class="tr-sal">'
+        +'<div class="tr-sal-row"><span>'+escapeHtml(Lx.tradeSalary)+'</span><b>'+fmtUSD(tm.salaryAfter)+'</b></div>'
+        +'<div class="tr-sal-row tr-sal-subrow"><span>'+escapeHtml(Lx.tradeDelta)+'</span><b>'+fmtSignedUSD(d)+'</b></div>'
+        +(ultbe!=null?'<div class="tr-sal-row"><span>'+escapeHtml(Lx.tradeUnlikely)+'</span><span>'+fmtUSD(ultbe)+'</span></div>'
+        +'<div class="tr-sal-row"><span>'+escapeHtml(Lx.tradeApronTotal)+'</span><b>'+fmtUSD(tm.apronAfter)+'</b></div>':"");
+      [["tradeTax",lines.tax,0],["tradeApron1",lines.apron1,1],["tradeApron2",lines.apron2,1]].forEach(function(pair){
+        if(!pair[1])return;
+        html+='<div class="tr-sal-row tr-line-row"><span>'+escapeHtml(Lx[pair[0]])+escapeHtml(Lx.tradeTo||"")+'</span><span>'+lineDistHtml(pair[1],pair[2]?tm.apronAfter:tm.salaryAfter)+'</span></div>';
+      });
+      html+='</div>';
+    }
+    var cn=(state.lang==="en")?(tm.capNoteEn||tm.capNote):(tm.capNote||tm.capNoteEn);
+    if(cn)html+='<p class="tr-capnote">'+escapeHtml(cn)+'</p>';
+    html+='</div>';
+  });
+  if(tr.asOf)html+='<p class="tr-asof">'+(state.lang==="en"?("Breakdown as of "+escapeHtml(tradeDateText(tr.asOf))):(escapeHtml(tradeDateText(tr.asOf))+"時点の内訳"))+'</p>';
+  document.getElementById("tradeSheetBody").innerHTML=html;
+  var sn=(state.lang==="en")?(tr.sourceNoteEn||tr.sourceNote):(tr.sourceNote||tr.sourceNoteEn);
+  document.getElementById("tradeSheetNote").textContent=sn||"";
+  tradeSheetReturnFocus=trigger||null;
+  tradeSheetPrevOverflow=document.body.style.overflow;
+  document.body.style.overflow="hidden";
+  root.style.display="";
+  root.hidden=false;
+  requestAnimationFrame(function(){requestAnimationFrame(function(){root.classList.add("open");});});
+  var closeBtn=document.getElementById("tradeSheetClose");
+  if(closeBtn){try{closeBtn.focus({preventScroll:true});}catch(e){}}
+}
+function closeTradeSheet(){
+  var root=document.getElementById("tradeSheetRoot");
+  if(!root||root.hidden)return;
+  var sheet=document.getElementById("tradeSheet");
+  if(sheet&&sheet.style.transform){sheet.style.transform="";void sheet.offsetWidth;}
+  root.classList.remove("dragging");
+  root.classList.remove("open");
+  document.body.style.overflow=tradeSheetPrevOverflow;
+  if(tradeSheetHideTimer)clearTimeout(tradeSheetHideTimer);
+  tradeSheetHideTimer=setTimeout(function(){root.hidden=true;tradeSheetHideTimer=null;},240);
+  if(tradeSheetReturnFocus&&tradeSheetReturnFocus.focus){try{tradeSheetReturnFocus.focus({preventScroll:true});}catch(e){}}
+  tradeSheetReturnFocus=null;
+}
+var tradeZoneEl=document.getElementById("tradeZone");
+if(tradeZoneEl){
+  tradeZoneEl.addEventListener("click",function(e){
+    var it=e.target&&e.target.closest?e.target.closest("[data-trade-idx]"):null;
+    if(!it||!tradeZoneEl.contains(it))return;
+    var tb=e.target&&e.target.closest?e.target.closest("[data-team-idx]"):null;
+    var ti=(tb&&it.contains(tb))?parseInt(tb.getAttribute("data-team-idx"),10):0;
+    openTradeSheet(parseInt(it.getAttribute("data-trade-idx"),10),it,ti);
+  });
+  tradeZoneEl.addEventListener("keydown",function(e){
+    if(e.key!=="Enter"&&e.key!==" ")return;
+    var it=e.target&&e.target.closest?e.target.closest("[data-trade-idx]"):null;
+    if(!it||!tradeZoneEl.contains(it))return;
+    e.preventDefault();
+    openTradeSheet(parseInt(it.getAttribute("data-trade-idx"),10),it);
+  });
+}
+var tradeSheetBodyEl=document.getElementById("tradeSheetBody");
+if(tradeSheetBodyEl)tradeSheetBodyEl.addEventListener("click",function(e){
+  var tab=e.target&&e.target.closest?e.target.closest("[data-trade-tab]"):null;
+  if(!tab)return;
+  var ti=parseInt(tab.getAttribute("data-trade-tab"),10);
+  if(ti===tradeSheetTeam)return;
+  openTradeSheet(tradeSheetIdx,null,ti);
+  var sc=document.querySelector("#tradeSheet .sheet-scroll");
+  if(sc)sc.scrollTop=0;
+});
+var tradeSheetCloseEl=document.getElementById("tradeSheetClose");
+if(tradeSheetCloseEl)tradeSheetCloseEl.addEventListener("click",closeTradeSheet);
+var tradeSheetBackdropEl=document.getElementById("tradeSheetBackdrop");
+if(tradeSheetBackdropEl)tradeSheetBackdropEl.addEventListener("click",closeTradeSheet);
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape")closeTradeSheet();
+});
 /* ===== お知らせ（2026-11-28 TK指示）=====
    上部操作バーの「お知らせ」ボタンから開く一覧シート。データは feed.json／
    column.json と同じ方式：GitHub（TK-star1015/nba-app-data）の notices.json を
@@ -6431,7 +6833,8 @@ if(DESKTOP_MQ){
    ・.cols（ジャンル別ニュース列）ごと TEAMS（.teams-panes）の直後へ
    ・オフコート（#gossipZone）を .cols の直後へ
    ・特集（#featureZone）をオフコートの直後へ
-   ・速報ソース列（.side-col）を特集の直後へ
+   ・トレード（#tradeZone）を特集の直後へ
+   ・速報ソース列（.side-col）をトレードの直後へ
    PC（1025px以上）では元の配置にそのまま戻し、右サイドバーの
    2カラム表示を維持する。元の親と次の兄弟は初回の移動時に記録し、
    復元はその記録どおりに行う（記録した兄弟要素自体は移動しない
@@ -6445,10 +6848,11 @@ function applySectionOrder(){
   var cols=document.querySelector(".cols");
   var gossip=document.getElementById("gossipZone");
   var feature=document.getElementById("featureZone");
+  var trade=document.getElementById("tradeZone");
   var side=document.querySelector(".side-col");
   var panes=document.querySelector(".teams-panes");
   var mapHead=document.getElementById("mapHead");
-  if(!wrap||!cols||!gossip||!feature||!side||!panes||!mapHead)return;
+  if(!wrap||!cols||!gossip||!feature||!trade||!side||!panes||!mapHead)return;
   if(SECTION_MQ.matches){
     if(sectionMoved)return;
     if(!sectionHome){
@@ -6456,13 +6860,15 @@ function applySectionOrder(){
         cols:{p:cols.parentNode,n:cols.nextSibling},
         gossip:{p:gossip.parentNode,n:gossip.nextSibling},
         feature:{p:feature.parentNode,n:feature.nextSibling},
+        trade:{p:trade.parentNode,n:trade.nextSibling},
         side:{p:side.parentNode,n:side.nextSibling}
       };
     }
     wrap.insertBefore(cols,panes.nextSibling);
     wrap.insertBefore(gossip,cols.nextSibling);
     wrap.insertBefore(feature,gossip.nextSibling);
-    wrap.insertBefore(side,feature.nextSibling);
+    wrap.insertBefore(trade,feature.nextSibling);
+    wrap.insertBefore(side,trade.nextSibling);
     sectionMoved=true;
   }else{
     if(!sectionMoved||!sectionHome)return;
@@ -6470,6 +6876,7 @@ function applySectionOrder(){
     sectionHome.side.p.insertBefore(side,sectionHome.side.n);
     /* オフコートの元の次の兄弟は特集ゾーンなので、特集を先に戻してから
        オフコートをその直前へ戻す（元の並び＝オフコート→特集を復元する） */
+    if(sectionHome.trade)sectionHome.trade.p.insertBefore(trade,sectionHome.trade.n);
     if(sectionHome.feature)sectionHome.feature.p.insertBefore(feature,sectionHome.feature.n);
     sectionHome.gossip.p.insertBefore(gossip,sectionHome.gossip.n);
     sectionMoved=false;
@@ -7027,7 +7434,7 @@ function applyLang(lang){
   document.querySelectorAll("[data-i18n-aria]").forEach(function(el){var k=el.getAttribute("data-i18n-aria"); if(L()[k]!=null)el.setAttribute("aria-label",L()[k]);});
   /* 属性側の文言（背景スウォッチの title／aria-label）も言語に追随させる */
   document.querySelectorAll("[data-i18n-title]").forEach(function(el){var k=el.getAttribute("data-i18n-title"); if(L()[k]!=null){el.setAttribute("title",L()[k]); el.setAttribute("aria-label",L()[k]);}});
-  renderGrid(); renderDigest(); renderPastTop(); renderEditorColumn(); renderFeed(); renderInsiders(); renderInsiderPanel(); renderInsiderPicker(); selectTeam(state.selected,false);
+  renderGrid(); renderDigest(); renderPastTop(); renderEditorColumn(); renderFeed(); renderInsiders(); renderInsiderPanel(); renderInsiderPicker(); selectTeam(state.selected,false); try{renderTrades();}catch(e){}
   /* お知らせシートを開いたまま言語を切り替えた時も一覧をその言語で描き直す */
   if(typeof renderNotices==="function")renderNotices();
   if(typeof renderLastUpdated==="function")renderLastUpdated();
@@ -8129,6 +8536,9 @@ function doRefresh(){
   /* 怪我人（injuries.json）も同じタイミングで取り込む。独立に動き、
      失敗してもエラー表示は出さず、チップはキャッシュ分までで出す */
   try{refreshGithubInjuries();}catch(e){}
+  /* トレード内訳（trades.json）も同じタイミングで取り込む。独立に動き、
+     失敗してもエラー表示は出さず、キャッシュ分まででコーナーを出す */
+  try{refreshGithubTrades();}catch(e){}
   /* お知らせ（notices.json）も同じタイミングで取り込む。独立に動き、
      失敗してもエラー表示は出さず、内蔵の初期データのままにする */
   try{refreshGithubNotices();}catch(e){}
@@ -8787,6 +9197,8 @@ try{
   }
   var cachedInj=loadInjuryCache();
   if(cachedInj)GH_INJURIES=cachedInj;
+  var cachedTrades=loadTradeCache();
+  if(cachedTrades)GH_TRADES=cachedTrades;
 }catch(e){}
 /* 保存済みの設定を復元してから初期表示 */
 loadPrefs();
