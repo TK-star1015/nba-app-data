@@ -673,22 +673,28 @@
     },
     {
       "id": "gh-20261203-miller-questionable-cavaliers",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "CHI"
       ],
-      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場見込み　ハムストリングの負傷で",
-      "headlineEn": "Leonard Miller probable for Thursday vs. Cavaliers with hamstring injury",
-      "date": "2026-12-03",
-      "time": "05:21",
-      "ts": "2026-12-03T05:21:55+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100",
+      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場可能へ　ハムストリングの負傷から",
+      "headlineEn": "Leonard Miller available for Thursday vs. Cavaliers after hamstring injury",
+      "date": "2026-12-04",
+      "time": "03:00",
+      "ts": "2026-12-04T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_00PM.pdf",
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場見込みとされた。RotoWireが報じた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
-      "summaryEn": "Bulls forward Leonard Miller is probable for Thursday's game against the Cavaliers (Friday JST) with a hamstring injury, RotoWire reports. Norman Powell has already been ruled out of the same game with a right hamstring strain."
+      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後1時版）で出場見込みから格上げされた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
+      "summaryEn": "Bulls forward Leonard Miller is available for Thursday's game against the Cavaliers (Friday JST) after a hamstring injury, upgraded from probable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 3). Norman Powell has already been ruled out of the same game with a right hamstring strain.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100"
+        }
+      ]
     },
     {
       "id": "gh-20261203-powell-out-cavaliers",
@@ -2661,7 +2667,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-04T02:53:26+09:00",
+  "updatedAt": "2026-12-04T03:10:00+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
