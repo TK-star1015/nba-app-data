@@ -1,0 +1,117 @@
+{
+ "lines": {
+  "apron1": 209015000,
+  "apron2": 221686000,
+  "cap": 164961000,
+  "tax": 200428000
+ },
+ "trades": [
+  {
+   "date": "2026-12-03",
+   "feedId": "gh-20261203-green-murray-trade",
+   "id": "trade-20261203-green-murray",
+   "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac系キャップシート（Capsheets）とHoops Rumors等の報道に基づく。エプロンまでの距離は、未達成見込みボーナスを含むエプロン計算上の総額で算出",
+   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac-derived cap sheets (Capsheets) and reporting by outlets such as Hoops Rumors. Apron distances use apron team salary, which includes unlikely bonuses.",
+   "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと指名権2件を獲得。両チームのサラリー内訳をまとめました。",
+   "summaryEn": "Phoenix sends Jalen Green to New Orleans for Dejounte Murray plus two second-round draft assets. Full salary breakdown inside.",
+   "teams": [
+    {
+     "in": [
+      {
+       "name": "デジョンテ・マレー",
+       "nameEn": "Dejounte Murray",
+       "note": "来季 $30.75M PO",
+       "noteEn": "2027-28 $30.75M PO",
+       "salary": 32785071,
+       "pos": "PG",
+       "age": 30,
+       "yearsLeft": 3,
+       "finalPO": true
+      }
+     ],
+     "out": [
+      {
+       "name": "ジェイレン・グリーン",
+       "nameEn": "Jalen Green",
+       "note": "来季 $36.0M PO",
+       "noteEn": "2027-28 $36.0M PO",
+       "salary": 36251166,
+       "pos": "SG",
+       "age": 24,
+       "yearsLeft": 3,
+       "finalPO": true
+      }
+     ],
+     "picksIn": [
+      "2033年 2巡目指名権",
+      "2032年 2巡目指名権の交換権"
+     ],
+     "picksInEn": [
+      "2033 2nd Round",
+      "2032 2nd Round Swap"
+     ],
+     "picksOut": [],
+     "picksOutEn": [],
+     "salaryAfter": 210309989,
+     "salaryBefore": 213776084,
+     "team": "PHX",
+     "cashOut": 3000000,
+     "apronBefore": 213776084,
+     "apronAfter": 212745986,
+     "capNote": "チームサラリーは$213,776,084から$210,309,989へ、$3,466,095減った（グリーン$36,251,166を放出し、マレー$32,785,071を獲得）。ただしマレーの未達成見込みボーナス$2,435,997がエプロン計算に全額算入されるため、エプロン総額は$213,776,084から$212,745,986へ、$1,030,098の減少にとどまる。現金$3,000,000はペリカンズへ送った。マレーのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+     "capNoteEn": "Team salary fell from $213,776,084 to $210,309,989, down $3,466,095 (Green's $36,251,166 out, Murray's $32,785,071 in). Murray's $2,435,997 in unlikely bonuses counts in full toward the apron, however, so the apron total improves only from $213,776,084 to $212,745,986, down $1,030,098. Phoenix also sent $3,000,000 in cash to New Orleans. Murray's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+    },
+    {
+     "in": [
+      {
+       "name": "ジェイレン・グリーン",
+       "nameEn": "Jalen Green",
+       "note": "来季 $36.0M PO",
+       "noteEn": "2027-28 $36.0M PO",
+       "salary": 36251166,
+       "pos": "SG",
+       "age": 24,
+       "yearsLeft": 3,
+       "finalPO": true
+      }
+     ],
+     "out": [
+      {
+       "name": "デジョンテ・マレー",
+       "nameEn": "Dejounte Murray",
+       "note": "来季 $30.75M PO",
+       "noteEn": "2027-28 $30.75M PO",
+       "salary": 32785071,
+       "pos": "PG",
+       "age": 30,
+       "yearsLeft": 3,
+       "finalPO": true
+      }
+     ],
+     "picksIn": [],
+     "picksInEn": [],
+     "picksOut": [
+      "2033年 2巡目指名権",
+      "2032年 2巡目指名権の交換権"
+     ],
+     "picksOutEn": [
+      "2033 2nd Round",
+      "2032 2nd Round Swap"
+     ],
+     "salaryAfter": 199835972,
+     "salaryBefore": 196369877,
+     "team": "NOP",
+     "cashIn": 3000000,
+     "apronBefore": 198805874,
+     "apronAfter": 199835972,
+     "capNote": "チームサラリーは$196,369,877から$199,835,972へ、$3,466,095増えた（マレー$32,785,071を放出し、グリーン$36,251,166を獲得）。マレーの未達成見込みボーナス$2,435,997が抜けるため、エプロン総額は$198,805,874から$199,835,972へ、$1,030,098の増加にとどまり、第1エプロンまで$9,179,028の余裕を保っている。現金$3,000,000はサンズから受け取った。グリーンのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+     "capNoteEn": "Team salary rose from $196,369,877 to $199,835,972, up $3,466,095 (Murray's $32,785,071 out, Green's $36,251,166 in). With Murray's $2,435,997 in unlikely bonuses leaving too, the apron total rises from $198,805,874 to $199,835,972, an increase of only $1,030,098, keeping New Orleans $9,179,028 below the first apron. The Pelicans also received $3,000,000 in cash from Phoenix. Green's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+    }
+   ],
+   "title": "ジェイレン・グリーンとデジョンテ・マレーのトレード成立",
+   "titleEn": "Jalen Green-for-Dejounte Murray trade completed",
+   "asOf": "2026-12-03"
+  }
+ ],
+ "updatedAt": "2026-12-03T16:00:00+09:00"
+}
