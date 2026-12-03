@@ -1,6 +1,27 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261203-suns-no-interest-davis",
+   "level": "rumor",
+   "teams": [
+    "PHX",
+    "WAS"
+   ],
+   "headline": "サンズ、アンソニー・デイビス獲得に関心なしと地元記者が報道",
+   "headlineEn": "Suns have no interest in trading for Anthony Davis, local reporter says",
+   "date": "2026-12-03",
+   "time": "14:03",
+   "ts": "2026-12-03T14:03:08+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html",
+   "reporter": "John Gambadoro",
+   "category": "トレード",
+   "top": false,
+   "minor": true,
+   "summary": "アリゾナ・スポーツのジョン・ガンボドーロ記者によると、ウィザーズがアンソニー・デイビスを放出する場合でも、サンズに獲得の関心はない。理由は年齢・怪我歴・契約で、デイビスは今季約5840万ドル、2027-28シーズンに約6270万ドルのプレーヤーオプションを持つ。",
+   "summaryEn": "According to John Gambadoro of Arizona Sports, the Suns would have no interest in trading for Anthony Davis even if the Wizards make him available, citing his age, injury history and contract. Davis is earning about $58.4 million this season and holds a $62.7 million player option for 2027-28."
+  },
+  {
    "id": "gh-20261203-green-murray-trade",
    "level": "reported",
    "teams": [
@@ -22,7 +43,15 @@ window.NBA_FEED = {
    "related": [
     {
      "label": "HoopsHype",
-     "url": "https://www.hoopshype.com/rumors/"
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/suns-trade-jalen-green-to-pelicans-for-dejounte-murray-second-round-draft-capital/93064086007/"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288431/Dejounte-Murray-Traded-to-Suns"
     }
    ]
   },
@@ -1375,7 +1404,7 @@ window.NBA_FEED = {
    "sourceName": "Bluesky",
    "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3ptf3t2xc23",
    "category": "怪我",
-   "top": true,
+   "top": false,
    "summary": "ザック・ラビーンが右膝の膝蓋大腿痛と診断され、MRIの結果を受けて約2週間後に再評価される見通しとなった。水曜（日本時間木曜）のサンズ戦も欠場し、4試合連続の欠場となる。復帰時期は再評価の結果次第。マイケル・スコット氏の報道で、RotoWireも少なくともあと2週間の欠場と伝えている。",
    "summaryEn": "Zach LaVine has been diagnosed with patellofemoral pain in his right knee and will be re-evaluated in about two weeks following an MRI. He is out for Wednesday's game against the Suns (Thursday JST), his fourth straight absence. His return timeline will depend on the re-evaluation. Per Michael Scotto; RotoWire also reports he will miss at least two more weeks.",
    "related": [
@@ -2519,7 +2548,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-03T14:22:09+09:00",
+ "updatedAt": "2026-12-03T14:24:49+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
