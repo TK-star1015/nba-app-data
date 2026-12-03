@@ -1150,22 +1150,28 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261202-champagnie-questionable-raptors",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "SAS"
    ],
-   "headline": "ジュリアン・シャンパニー、木曜ラプターズ戦は出場微妙へ　ハムストリングの痛み",
-   "headlineEn": "Julian Champagnie questionable Wednesday vs. Raptors with hamstring injury",
-   "date": "2026-12-02",
-   "time": "08:11",
-   "ts": "2026-12-02T08:11:00+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/julian-champagnie-hamstring-questionable-weds",
+   "headline": "ジュリアン・シャンパニー、木曜ラプターズ戦に出場可能へ　ハムストリングの痛みから復帰",
+   "headlineEn": "Julian Champagnie available Wednesday vs. Raptors after hamstring injury",
+   "date": "2026-12-03",
+   "time": "09:00",
+   "ts": "2026-12-03T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "スパーズのジュリアン・シャンパニーが、ハムストリングの痛みのため日本時間12月3日（木）のラプターズ戦は出場微妙とされた。",
-   "summaryEn": "Spurs forward Julian Champagnie is questionable for Wednesday's game against the Raptors (Thursday in Japan) with a hamstring injury."
+   "summary": "スパーズのジュリアン・シャンパニーが、ハムストリングの痛みのため出場微妙とされていた日本時間12月3日（木）のラプターズ戦で出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。",
+   "summaryEn": "Spurs forward Julian Champagnie, listed as questionable with a hamstring injury, has been upgraded to available for Wednesday's game against the Raptors (Thursday in Japan) in the NBA's official injury report (7:00 p.m. ET edition, December 2).",
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/julian-champagnie-hamstring-questionable-weds"
+    }
+   ]
   },
   {
    "id": "gh-20261202-wembanyama-harper-available-raptors",
@@ -1349,41 +1355,53 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261202-missi-questionable-lakers",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "NOP"
    ],
-   "headline": "イヴ・ミッシ、木曜レイカーズ戦は出場微妙へ　膝の故障",
-   "headlineEn": "Yves Missi questionable for Wednesday vs. Lakers with knee issue",
-   "date": "2026-12-02",
-   "time": "07:39",
-   "ts": "2026-12-02T07:39:51+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles",
+   "headline": "イヴ・ミッシ、木曜レイカーズ戦に出場可能へ　左膝の痛みから復帰",
+   "headlineEn": "Yves Missi available Wednesday vs. Lakers after knee issue",
+   "date": "2026-12-03",
+   "time": "09:00",
+   "ts": "2026-12-03T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ペリカンズのイヴ・ミッシは膝の故障で月曜のキングス戦を欠場し、木曜（日本時間）のレイカーズ戦も出場微妙（クエスチョナブル）となっている。欠場が続けば、月曜に先発したディアンドレ・ジョーダンが再び先発する見通し。",
-   "summaryEn": "Pelicans center Yves Missi missed Monday's game with a knee issue and is listed as questionable for Wednesday's game against the Lakers. If he remains sidelined, DeAndre Jordan, who started in his place on Monday, would see another spot start."
+   "summary": "ペリカンズのイヴ・ミッシは左膝の痛みで月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。復帰すれば先発に戻る見通しで、月曜に代役先発したディアンドレ・ジョーダンはベンチに戻る。",
+   "summaryEn": "Pelicans center Yves Missi missed Monday's game against the Kings with left knee soreness, but he has been upgraded to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to the starting lineup, with DeAndre Jordan, who started in his place on Monday, heading back to the bench.",
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
+    }
+   ]
   },
   {
    "id": "gh-20261202-murphy-probable-lakers",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "NOP"
    ],
-   "headline": "トレイ・マーフィー、木曜レイカーズ戦は出場見込みへ　膝の故障から復帰",
-   "headlineEn": "Trey Murphy probable for Wednesday vs. Lakers after knee issue",
-   "date": "2026-12-02",
-   "time": "07:37",
-   "ts": "2026-12-02T07:37:45+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles",
+   "headline": "トレイ・マーフィー、木曜レイカーズ戦に出場可能へ　膝の故障から復帰",
+   "headlineEn": "Trey Murphy available Wednesday vs. Lakers after knee issue",
+   "date": "2026-12-03",
+   "time": "09:00",
+   "ts": "2026-12-03T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ペリカンズのトレイ・マーフィーは膝の故障で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場見込み（プロバブル）に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
-   "summaryEn": "Pelicans forward Trey Murphy missed Monday's game against the Kings with a knee issue, but he has been listed as probable for Wednesday's game against the Lakers. He is on track to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench."
+   "summary": "ペリカンズのトレイ・マーフィーは両膝の膝蓋腱炎で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場見込みから出場可能に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
+   "summaryEn": "Pelicans forward Trey Murphy missed Monday's game against the Kings with bilateral patellar tendinopathy, but he has been upgraded from probable to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench.",
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles"
+    }
+   ]
   },
   {
    "id": "gh-20261202-herb-jones-questionable-lakers",
@@ -2805,8 +2823,8 @@ window.NBA_FEED = {
    "teams": [
     "TOR"
    ],
-   "headline": "ラプターズ、木曜スパーズ戦で5選手欠場　バーンズは右肘で",
-   "headlineEn": "Raptors rule out five vs. Spurs; Barnes out with elbow issue",
+   "headline": "ラプターズ、木曜スパーズ戦で5選手欠場　バーンズも右肘の打撲で欠場へ",
+   "headlineEn": "Raptors rule out five vs. Spurs as Barnes joins Quickley, Murray-Boyles, Barrett, Leonard",
    "date": "2026-12-03",
    "time": "04:15",
    "ts": "2026-12-03T04:15:56+09:00",
@@ -2816,8 +2834,8 @@ window.NBA_FEED = {
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ラプターズは木曜のスパーズ戦で、イマニュエル・クイックリー（足）、コリン・マレー＝ボイルズ（すね）、RJ・バレット（ハムストリング）、カワイ・レナード（膝）の4選手を欠場と発表した。スコッティ・バーンズも欠場となり、当初の負傷報告では右膝の痛みで出場微妙とされていたが、欠場の理由は右肘の痛みだとNBC Sportsがブレイク・マーフィー記者の情報として伝えた。4選手の欠場はトロント・スターのダグ・スミス記者とTSNのジョシュ・リューエンバーグ記者が伝えた。",
-   "summaryEn": "The Raptors have ruled out Immanuel Quickley (foot), Collin Murray-Boyles (shin), RJ Barrett (hamstring) and Kawhi Leonard (knee) for Wednesday's game against the Spurs, per the Toronto Star's Doug Smith and TSN's Josh Lewenberg. Scottie Barnes is also out; he was initially listed as questionable with knee soreness, but NBC Sports reports, citing Blake Murphy, that his right elbow is the reason he will not play.",
+   "summary": "ラプターズは木曜のスパーズ戦で、イマニュエル・クイックリー（足）、コリン・マレー＝ボイルズ（すね）、RJ・バレット（ハムストリング）、カワイ・レナード（膝）の4選手に加え、スコッティ・バーンズ（右肘の打撲）も欠場することになった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）でバーンズが出場微妙から欠場に格下げされた。トロント・スターのダグ・スミス記者とTSNのジョシュ・リューエンバーグ記者が伝えた。",
+   "summaryEn": "The Raptors have ruled out Scottie Barnes (right elbow contusion) for Thursday's game against the Spurs, joining Immanuel Quickley (foot), Collin Murray-Boyles (shin), RJ Barrett (hamstring) and Kawhi Leonard (knee). Barnes was downgraded from questionable to out in the NBA's official injury report (7:00 p.m. ET edition, December 2), per the Toronto Star's Doug Smith and TSN's Josh Lewenberg.",
    "related": [
     {
      "label": "Bluesky",
@@ -2826,6 +2844,10 @@ window.NBA_FEED = {
     {
      "label": "NBC Sports",
      "url": "https://www.nbcsports.com/nba/scottie-barnes/11111/news"
+    },
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf"
     }
    ]
   },
@@ -2876,7 +2898,7 @@ window.NBA_FEED = {
    "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
   }
  ],
- "updatedAt": "2026-12-03T09:05:21+09:00",
+ "updatedAt": "2026-12-03T09:14:00+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
