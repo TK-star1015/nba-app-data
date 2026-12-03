@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261202-davis-asking-price",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、アンソニー・デイビス放出なら1巡目2枚＋即戦力を要求と報道",
+      "headlineEn": "Wizards Want Two First-Rounders and a Useful Player for Anthony Davis",
+      "date": "2026-12-02",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/nba-trade-rumors-knicks-showcase-for-a-deal-anthony-davis-risk-tyler-herro-more/",
+      "reporter": "Sean Deveney",
+      "category": "トレード",
+      "top": false,
+      "summary": "ウィザーズがアンソニー・デイビスをトレードに出す場合、1巡目指名権2枚と即戦力選手を求めているとの見方が広がっていると、Heavyのショーン・デベニー記者が伝えた。デイビスは今季約5800万ドル、来季は約6270万ドルのプレーヤーオプションを持ち、4年最大2億7500万ドルの延長が可能。来年3月に34歳になるデイビスへの長期の高額契約には各球団が慎重で、交渉が長引けばウィザーズの要求額は下がる見通しだという。",
+      "summaryEn": "The Wizards want two first-round picks and a useful player back if they trade Anthony Davis, Heavy's Sean Deveney reported. Davis earns about $58 million this season and holds a roughly $62.7 million player option for 2027-28, with a four-year extension worth up to $275 million available. Teams are wary of paying Davis, who turns 34 in March, $50-60 million a year into his late 30s, so Washington's asking price could drop if the process drags on."
+    },
+    {
       "id": "gh-20261203-gobert-out-clippers",
       "level": "reported",
       "teams": [
@@ -3024,7 +3041,7 @@
       "summaryEn": "Marc Stein reports that two sources briefed on the talks say tangible progress was made today in Dejounte Murray-for-Jalen Green trade discussions between the Pelicans and Suns. Sam Amick first reported the two sides were in talks. Both reporters had previously said there was no substantive discussion and zero traction, so this marks a shift. Green is out against Sacramento tonight due to illness."
     }
   ],
-  "updatedAt": "2026-12-03T11:26:12+09:00",
+  "updatedAt": "2026-12-03T11:47:10+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
