@@ -1131,22 +1131,28 @@
   },
   {
    "id": "gh-20261202-jaquez-questionable-knicks",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "MIL"
    ],
-   "headline": "ハイメ・ハケスJr.、木曜ニックス戦は出場微妙へ　右足首の不調",
-   "headlineEn": "Jaime Jaquez Jr. questionable Wednesday vs. Knicks with ankle injury",
-   "date": "2026-12-02",
-   "time": "08:11",
-   "ts": "2026-12-02T08:11:00+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york",
+   "headline": "ハイメ・ハケスJr.、木曜ニックス戦は出場可能へ　右足首の不調",
+   "headlineEn": "Jaime Jaquez Jr. available Wednesday vs. Knicks with ankle injury",
+   "date": "2026-12-03",
+   "time": "09:15",
+   "ts": "2026-12-03T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_15PM.pdf",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "バックスのハイメ・ハケスJr.が、右足首の不調のため日本時間12月3日（木）のニックス戦は出場微妙とされた。火曜スパーズ戦は欠場していた。",
-   "summaryEn": "Bucks forward Jaime Jaquez Jr. is questionable for Wednesday's game against the Knicks (Thursday in Japan) with an ankle injury. He missed Tuesday's game against the Spurs."
+   "summary": "バックスのハイメ・ハケスJr.が、右足首のインピンジメントのため出場微妙とされていた日本時間12月3日（木）のニックス戦で出場可能となった。NBA公式インジャリーレポートの最新版（米東部12月2日午後7時15分版）によるもの。火曜スパーズ戦は欠場していた。",
+   "summaryEn": "Bucks forward Jaime Jaquez Jr. is available for Wednesday's game against the Knicks (Thursday in Japan) despite a right ankle impingement, per the latest edition of the NBA's official injury report (7:15 p.m. ET, Dec. 2). He missed Tuesday's game against the Spurs.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york"
+    }
+   ]
   },
   {
    "id": "gh-20261202-champagnie-questionable-raptors",
@@ -2898,7 +2904,7 @@
    "summaryEn": "The Cavaliers announced Monday that Evan Mobley has been cleared for full basketball activities. He has missed eight games since spraining his left big toe on Nov. 11 against the Knicks. The team expects him to progress toward a return over the next one to two weeks. Cleveland is 3-5 without him, falling to 9-11."
   }
  ],
- "updatedAt": "2026-12-03T09:14:00+09:00",
+ "updatedAt": "2026-12-03T09:25:58+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
