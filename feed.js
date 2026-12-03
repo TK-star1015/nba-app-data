@@ -1,6 +1,57 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261204-gossip-reese-courtside-dallas",
+      "level": "gossip",
+      "teams": [
+        "ORL",
+        "DAL"
+      ],
+      "headline": "アンジェル・リース、恋人カーター応援でダラス登場「まるで女王」",
+      "headlineEn": "Angel Reese turns heads courtside in Dallas cheering on boyfriend Wendell Carter Jr.",
+      "summary": "WNBAのスター、アンジェル・リースがマーベリックス戦を観戦するためダラスに登場し、恋人でマジックのウェンデル・カーターJr.をコートサイドから応援した。ファンは「まるで女王」「いつもきれい」と反応し、マジックは104-96で勝利した。",
+      "summaryEn": "WNBA star Angel Reese showed up courtside in Dallas to cheer on boyfriend Wendell Carter Jr. as the Magic visited the Mavericks. Fans swooned — 'Queen of the South,' 'she just looks pretty every time' — and Orlando left with a 104-96 win.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T18:03:54+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-she-just-looks-pretty-every-time-angel-reese-fans-swoon-over-star-s-appearance-boyfriend-wendell-carter-jr-s-game",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-curry-family-reading",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "カリー一家、小学生へ読み聞かせ「まるで試合会場」",
+      "headlineEn": "Curry family reads to third-graders: 'I feel like I'm at a basketball game'",
+      "summary": "ステフィン・カリーがリハビリの合間を縫って妻アイシャと娘たちとオークランドの小学校を訪れ、3年生に絵本『The Snowy Day』の読み聞かせをした。財団のブックフェアで子どもたちに本を贈る恒例の「クリスマス・ウィズ・ザ・カリーズ」14回目で、児童たちの大歓声にカリーも笑顔を見せた。",
+      "summaryEn": "Stephen Curry took a break from rehab to surprise third-graders at an Oakland elementary school with wife Ayesha and their daughters, reading 'The Snowy Day' aloud. The visit was part of the family's 14th annual 'Christmas with the Currys,' with a book fair run by their Eat.Learn.Play. Foundation — and cheers so loud Curry said, 'I feel like I'm at a basketball game right now!'",
+      "date": "2026-12-03",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/02/sports/steph-curry-holiday-joy-oakland-elementary-school/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-durant-mccants-quitters",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "デュラント、マキャンツを「マイクを持った辞め屋」と一刀両断",
+      "headlineEn": "Durant torches McCants as 'quitters with a mic' in Instagram beef",
+      "summary": "ポール・ピアースの番組でマキャンツが、デュラントがオフシーズンにチーム外の選手と練習することを批判したのが発端。デュラントはインスタグラムで「25歳で辞めたくせにメンタリティを語るのか。マイクを持った辞め屋め」と反撃し、マキャンツも別番組で「シャワーを浴びないくせに」と皮肉で応酬した。",
+      "summaryEn": "The beef started when McCants, on Paul Pierce's 'Truth Hurts' show, criticized Durant for training with players outside his team in the offseason. Durant fired back on Instagram — 'How u quit at 25 years old but wanna talk about mentality everyday? Quitters with a mic, u lame' — and McCants answered on another show by joking that Durant 'don't like to take showers.'",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T19:01:10+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/rashad-mccants-fires-back-after-kevin-durant-mocks-his-short-nba-career",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261204-kings-veterans-available",
       "level": "rumor",
       "teams": [
@@ -2691,7 +2742,7 @@ window.NBA_FEED = {
       "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
     }
   ],
-  "updatedAt": "2026-12-04T04:33:00+09:00",
+  "updatedAt": "2026-12-04T05:24:39+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
