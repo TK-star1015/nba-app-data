@@ -1,43 +1,60 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261205-iger-visits-lakers-practice",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ新オーナーのボブ・アイガー氏が練習を訪問　ペリンカGMらと談笑",
+      "headlineEn": "Incoming Lakers owner Bob Iger visits team practice",
+      "date": "2026-12-05",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/incoming-lakers-owner-bob-iger-visits-team-practice/93090893007/",
+      "reporter": "Khobi Price",
+      "category": "話題",
+      "top": false,
+      "summary": "レイカーズの新オーナーとなるボブ・アイガー氏がチームの練習を訪れ、練習後にロブ・ペリンカGMとJJ・レディックHCと談笑した。地元紙カリフォルニア・ポストのコビ・プライス記者が伝えた。",
+      "summaryEn": "Incoming Lakers owner Bob Iger visited the team's practice and chatted with general manager Rob Pelinka and head coach JJ Redick afterward, Khobi Price of the California Post reported."
+    },
+    {
       "id": "gh-20261205-hankins-steps-down",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "POR"
       ],
       "headline": "ブレイザーズのデウェイン・ハンクインズ社長が月末で退任へ　5年間在職",
       "headlineEn": "Trail Blazers president Dewayne Hankins to step down at month's end",
       "date": "2026-12-05",
-      "time": "03:59",
-      "ts": "2026-12-05T03:59:00+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/trail-blazers-president-dewayne-hankins-steps-down/93089161007/",
+      "time": "05:28",
+      "ts": "2026-12-05T05:28:51+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/blazers-president-dewayne-hankins-stepping-down.html",
       "reporter": "Joe Freeman",
       "category": "話題",
       "top": false,
-      "summary": "ブレイザーズのデウェイン・ハンクインズ社長が、月末で組織を離れ新たな仕事に就く見通しだと、ジ・オレゴニアンのジョー・フリーマン記者がチーム関係者の話として伝えた。ハンクインズ氏は2021年11月からビジネス部門の社長を務め、5年間在職した。",
-      "summaryEn": "Trail Blazers president Dewayne Hankins is leaving the organization at the end of the month for a new job, Joe Freeman of The Oregonian reported, citing a team source. Hankins has served as president of business operations since November 2021, five years in the role."
+      "summary": "ブレイザーズが、デウェイン・ハンクインズ社長の退任を発表文で正式に認めた。12月31日付で組織を離れ、ジョー・ルーミスCFO兼副社長が暫定で事業部門を率いる。ジ・オレゴニアンのジョー・フリーマン記者は、チーム関係者の話としてNFLへの転職と伝えている。",
+      "summaryEn": "The Trail Blazers confirmed in a press release that president Dewayne Hankins is leaving the organization, effective December 31, with CFO and executive vice president Joe Loomis leading business operations on an interim basis. Joe Freeman of The Oregonian reports, citing a team source, that Hankins is taking a job in the NFL."
     },
     {
       "id": "gh-20261205-harris-gleague-practice",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "SAS"
       ],
       "headline": "トバイアス・ハリス、Gリーグでリハビリ練習　今朝のシュートアラウンドにフル参加",
       "headlineEn": "Tobias Harris practices with Austin Spurs, fully joins shootaround",
       "date": "2026-12-05",
-      "time": "03:59",
-      "ts": "2026-12-05T03:59:00+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/tobias-harris-practiced-with-the-austin-spurs/93089158007/",
+      "time": "04:39",
+      "ts": "2026-12-05T04:39:18+09:00",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/spurs/onsi/when-will-tobias-harris-make-season-debut-san-antonio-spurs-forward-inching-closer-to-playing",
       "reporter": "Tom Orsborn",
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "スパーズのトバイアス・ハリスが、Gリーグのオースティン・スパーズに派遣されて前日に練習し、チームとともにダラスへ移動したと、サンアントニオ・エクスプレス・ニュースのトム・オズボーン記者が伝えた。今朝のシュートアラウンドにはフル参加した。トレーニングキャンプでの左ふくらはぎの肉離れで今季デビューはまだで、ミッチ・ジョンソンHCに今夜、最新情報を聞く予定だ。",
-      "summaryEn": "Spurs forward Tobias Harris practiced with the G League's Austin Spurs yesterday on assignment, then traveled with the team to Dallas, Tom Orsborn of the San Antonio Express-News reported. Harris fully participated in this morning's shootaround. He has yet to make his season debut after straining his left calf in training camp, and Orsborn plans to ask head coach Mitch Johnson for an update tonight."
+      "summary": "スパーズのトバイアス・ハリスが、Gリーグのオースティン・スパーズに派遣されて木曜日に練習し、チームとともにダラスへ移動して金曜朝のシュートアラウンドにフル参加した。ミッチ・ジョンソンHCはデビューが「近い」との見通しを示したが、正式な復帰時期はまだない。左ふくらはぎの肉離れで今季未出場のまま、金曜のマーベリックス戦も24試合連続で欠場する。",
+      "summaryEn": "Spurs forward Tobias Harris practiced with the G League's Austin Spurs on Thursday, traveled with the team to Dallas and fully participated in Friday morning's shootaround. Head coach Mitch Johnson said his debut is near, but there is still no official return timeline. Harris has yet to play this season because of a left calf strain and will miss his 24th straight game Friday against the Mavericks."
     },
     {
       "id": "gh-20261205-furphy-boom-game",
@@ -2355,7 +2372,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T05:24:43+09:00",
+  "updatedAt": "2026-12-05T05:39:41+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
@@ -2401,4 +2418,5 @@ window.NBA_FEED = {
     "gh-20261201-mcconnell-questionable-cavaliers",
     "gh-20261203-gobert-questionable-clippers"
   ]
-};
+}
+;
