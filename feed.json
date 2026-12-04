@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-kawhi-leonard-cleared-contact",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、実戦形式の練習参加が許可　12月中の復帰見通し",
+      "headlineEn": "Kawhi Leonard Cleared for Live Contact Practice, Eyes December Return",
+      "date": "2026-12-05",
+      "time": "06:04",
+      "ts": "2026-12-05T06:04:32+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": true,
+      "summary": "10月23日以降、左膝の腫れで離脱中のカワイ・レナードについて、シャムズ・シャラニア記者がESPN「NBA Today」で、実戦形式の接触を伴う練習への参加が許可されたと報じた。ラプターズのラヤコビッチHCも今週中の許可見込みを示していた。シャムズは「今後数週間以内、確実に12月中の復帰」に楽観的な見方を示しているが、具体的な復帰戦は未定。",
+      "summaryEn": "Shams Charania reported on ESPN's \"NBA Today\" that Kawhi Leonard, sidelined since October 23 with swelling in his left knee, has been cleared for live-contact practice and scrimmaging. Charania added there is belief and optimism Leonard will return within the coming weeks, certainly at some point in December, though no specific game has been identified."
+    },
+    {
       "id": "gh-20261205-laurie-group-vegas-expansion",
       "level": "reported",
       "teams": [],
@@ -1134,7 +1153,7 @@
       "reporter": "Brian Taylor",
       "url": "https://www.nbcsports.com/nba/karl-anthony-towns/10334/news",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ニックスのカール＝アンソニー・タウンズが、アキレス腱の痛みで木曜のバックス戦を開始直前に欠場となった。健康な状態から試合開始直前に欠場へと変わった。代わりにジェームズ・ワイズマンの出場時間が増える見込みだとNBC Sportsが伝えた。",
       "summaryEn": "New York Knicks star Karl-Anthony Towns is a late scratch for Wednesday's game against the Bucks with a sore Achilles. He went from healthy to out near the start of tipoff, NBC Sports reports. James Wiseman is expected to see more minutes in his place."
     },
@@ -2389,7 +2408,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T06:22:43+09:00",
+  "updatedAt": "2026-12-05T06:57:12+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
