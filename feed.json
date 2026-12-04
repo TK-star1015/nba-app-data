@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-curry-back-practice",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "カリーが練習に復帰　8日（火）のペリカンズ戦での復帰目指す",
+      "headlineEn": "Curry back at practice, targeting Dec. 7 return vs. Pelicans",
+      "date": "2026-12-05",
+      "time": "07:22",
+      "ts": "2026-12-05T07:22:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return",
+      "reporter": "AP通信",
+      "category": "怪我",
+      "top": true,
+      "summary": "ステフィン・カリーが12月4日（金）の練習に復帰し、スクリメージに参加した。11月11日のロケッツ戦で右腹斜筋を断裂して以来、直近9試合を欠場していた。12月8日（火）のペリカンズ戦での復帰を目標としており、次なる選択肢は12月11日（金）のナゲッツ戦（ホーム）とされている。カー監督は土曜日にもより負荷の高いスクリメージを行う予定だと述べた。",
+      "summaryEn": "Stephen Curry returned to practice on Friday and took part in a scrimmage. He has missed the last nine games since tearing his right oblique muscle against Houston on Nov. 11. He is targeting a return in Monday's game at New Orleans, with Thursday's home game against Denver as the next possible option. Coach Steve Kerr said Curry will go through a more demanding scrimmage on Saturday."
+    },
+    {
       "id": "gh-20261205-rss-nets-notes",
       "level": "reported",
       "provisional": true,
@@ -956,7 +975,7 @@
       "sourceName": "NBC Sports",
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ティンバーウルブズのルディ・ゴベールが右足の炎症のため、米水曜（日本時間木曜）のクリッパーズ戦を欠場することになった。出場微妙からの格下げで、今季2度目の欠場となる。代役はジョーン・ベリンジャーが務める見込み。",
       "summaryEn": "Timberwolves center Rudy Gobert will miss Wednesday’s game against the Clippers with right foot inflammation, downgraded from questionable. It would be his second absence of the season, with Joan Beringer expected to fill in."
     },
@@ -2427,7 +2446,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T07:29:35+09:00",
+  "updatedAt": "2026-12-05T07:54:53+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
