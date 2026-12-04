@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-laurie-group-vegas-expansion",
+      "level": "reported",
+      "teams": [],
+      "headline": "ローリー・グループ、ラスベガス拡張チームの最有力候補に　入札額は120億ドル規模",
+      "headlineEn": "Laurie Group Emerges as Frontrunner for Las Vegas Expansion Team",
+      "date": "2026-12-05",
+      "time": "06:00",
+      "ts": "2026-12-05T06:00:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/laurie-group-emerges-as-frontrunner-for-vegas-expansion-team.html",
+      "reporter": "Luke Adams",
+      "category": "話題",
+      "top": false,
+      "summary": "ブルームバーグの報道によると、ウォルマート創業家の一員ナンシー・ウォルトン・ローリー氏と夫のビル・ローリー氏が率いるローリー・グループが、ラスベガスのNBA拡張チームの最有力候補に浮上した。入札額はチームと新アリーナを含め120億ドル規模とされる。関係筋は1月までの合意と2027年初頭の理事会による承認投票を見込んでいるが、最終決定はまだで、他の候補が逆転する可能性も残っている。",
+      "summaryEn": "Per Bloomberg, the Laurie Group — led by Nancy Walton Laurie and her husband Bill Laurie — has emerged as the leading contender for a new Las Vegas NBA franchise, with a bid worth around $12 billion including a new arena. Sources expect an agreement before January and a Board of Governors vote in early 2027, though the process is still ongoing and another bidder could still win."
+    },
+    {
       "id": "gh-20261205-iger-visits-lakers-practice",
       "level": "reported",
       "teams": [
@@ -2372,7 +2389,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T05:39:41+09:00",
+  "updatedAt": "2026-12-05T06:22:43+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
