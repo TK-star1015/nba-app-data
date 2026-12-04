@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-davis-wizards-crossroads",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、ウィザーズとの去就が岐路に　クリスマス前に会談へ",
+      "headlineEn": "Anthony Davis, Wizards at crossroads; meeting planned before Christmas",
+      "date": "2026-12-05",
+      "time": "01:10",
+      "ts": "2026-12-05T01:10:54+09:00",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/231994-anthony-davis-nears-contract-crossroads-with-wizards",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者によると、ウィザーズは12月中旬からクリスマスにかけてアンソニー・デイビスと代理人のリッチ・ポール氏と会談し、長期契約かトレードかを話し合う見通し。2月のトレード時に長期的な約束はなく、8月に25〜30試合後に再検討することで合意していたという。トレードする場合は1巡目指名権2枚と即戦力選手を求めるとの報道もある一方、デイビスは球団に判断を委ねる姿勢とされ、今季は平均25.6得点、10.1リバウンド。年俸は約5840万ドルで、2027-28シーズンに約6270万ドルのプレーヤーオプションを持つ。",
+      "summaryEn": "According to ESPN's Shams Charania, the Wizards are expected to meet with Anthony Davis and his agent Rich Paul between mid-December and Christmas to discuss whether to commit long term or explore a trade. The February trade came with no long-term commitment, and the sides agreed in August to revisit the situation after roughly 25 to 30 games. If Washington trades him, it is reportedly seeking two first-round picks and a useful player, while Davis is said to be leaving the decision to the team; he is averaging 25.6 points and 10.1 rebounds this season on a roughly $58.4 million salary, with a $62.8 million player option for 2027-28."
+    },
+    {
       "id": "gh-20261205-kevin-love-semi-retired",
       "level": "reported",
       "teams": [],
@@ -2542,7 +2561,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T01:15:15+09:00",
+  "updatedAt": "2026-12-05T01:45:58+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
