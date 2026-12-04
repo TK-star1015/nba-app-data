@@ -21,37 +21,23 @@ window.NBA_FEED = {
       "summaryEn": "Heat swingman Pelle Larsson sprained his right ankle in the third quarter against Washington and will not return to Thursday's game, according to Anthony Chiang of the Miami Herald."
     },
     {
-      "id": "gh-20261204-thompson-passes-allen-threes",
-      "level": "reported",
+      "id": "gh-20261204-harden-available-bulls",
+      "level": "official",
       "teams": [
-        "MIA"
+        "CLE"
       ],
-      "headline": "クレイ・トンプソン、通算3P成功数でレイ・アレンを抜き歴代3位に　2,974本目",
-      "headlineEn": "Klay Thompson passes Ray Allen for third all-time in three-pointers made",
+      "headline": "ジェームズ・ハーデン、金曜ブルズ戦は出場可能へ　体調不良から回復",
+      "headlineEn": "James Harden available for Thursday's game at Bulls after illness",
       "date": "2026-12-04",
-      "sourceName": "theScore",
-      "url": "https://www.thescore.com/nba/news/3673013/klay-overtakes-ray-allen-for-3-rd-on-nb-as-3-point-list",
-      "category": "話題",
-      "top": false,
-      "summary": "ヒートのクレイ・トンプソンがワシントン戦で通算2,974本目の3ポイントを決め、レイ・アレンを抜いてNBA歴代3位に浮上した。第3クォーターにアレンに並び、その後コーナーからの1本で抜いた。歴代1位はステフィン・カリー、2位はジェームズ・ハーデン。",
-      "summaryEn": "Heat guard Klay Thompson hit the 2,974th three-pointer of his career against Washington, passing Ray Allen for third on the NBA's all-time list. He tied Allen in the third quarter, then moved past him with a corner three. Only Stephen Curry and James Harden sit ahead of him."
-    },
-    {
-      "id": "gh-20261204-brooks-tech-rescinded",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ディロン・ブルックスのテクニカル取り消し　12月2日キングス戦4Qの判定",
-      "headlineEn": "Dillon Brooks' technical foul rescinded after review of Dec. 2 game vs. Kings",
-      "date": "2026-12-04",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/dillon-brooks-phx-technical-foul-at-418-in-the/93077353007/",
-      "category": "話題",
-      "summary": "NBAがリーグの見直しにより、12月2日のキングス戦第4クォーター残り4分18秒にディロン・ブルックスへ科されたテクニカルファウルを取り消した。ブルックスの今季のテクニカルファウル数が1つ減る。",
-      "summaryEn": "The NBA rescinded the technical foul assessed to Dillon Brooks with 4:18 left in the fourth quarter of the Dec. 2 game against the Kings after a league office review, reducing Brooks' technical foul total for the season by one.",
+      "time": "09:30",
+      "ts": "2026-12-04T09:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_07_30PM.pdf",
+      "category": "怪我",
       "minor": true,
-      "top": false
+      "top": false,
+      "summary": "ハーデンは体調不良のため「出場微妙（クエスチョナブル）」とされていたが、NBAの公式インジャリーレポート（米東部時間12月3日午後7時30分版）で「出場可能」に格上げされた。日本時間12月4日（金）のブルズ戦に出場できる見通しとなった。12月2日のペイサーズ戦は同じ体調不良で欠場していた。",
+      "summaryEn": "Harden had been listed as questionable due to illness, but the NBA's official injury report (7:30 p.m. ET edition, Dec. 3) upgraded him to available. He is expected to play in Thursday's game at Chicago. He missed Wednesday's game against the Pacers due to the same illness."
     },
     {
       "id": "gh-20261204-quaintance-out-mavericks",
@@ -117,6 +103,26 @@ window.NBA_FEED = {
       "summaryEn": "Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and skipped icing it, but he missed Wednesday's game in San Antonio and is considered day-to-day, with Toronto's next game Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season."
     },
     {
+      "id": "gh-20261204-malik-monk-fined",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングスがマリク・モンクに罰金処分　月曜ペリカンズ戦で出場を拒否とシャムズ報道",
+      "headlineEn": "Kings fined Malik Monk after he refused to check into Monday's game vs. Pelicans, per Shams",
+      "date": "2026-12-04",
+      "time": "06:05",
+      "ts": "2026-12-04T06:05:26+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/malik-monk-reportedly-fined-by-kings.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "minor": false,
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者によると、キングスのマリク・モンクは月曜のペリカンズ戦で途中出場を拒否し、チームから「軽微な」罰金を科された。モンクはその試合と水曜のサンズ戦を欠場し、今季初のDNP-CDが2試合続いた。今季のモンクは平均8.2得点、フィールドゴール成功率38.3%とルーキーイヤー以来の低調で、2024年に結んだ4年7800万ドルの契約3年目を迎えている。",
+      "summaryEn": "According to ESPN's Shams Charania, Kings guard Malik Monk refused to check into Monday's game against the Pelicans, and the team assessed him a 'minimal' fine. Monk sat out that game and Wednesday's contest in Phoenix, his first two DNP-CDs of the season. He is averaging just 8.2 points on 38.3% shooting, his lowest scoring output since his rookie year, in the third season of the four-year, $78 million contract he signed in 2024."
+    },
+    {
       "id": "gh-20261204-williams-out-jazz",
       "level": "official",
       "teams": [
@@ -153,26 +159,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ブレイザーズのクリス・ヤングブラッドが右かかとの打撲／骨挫傷から、米木曜（日本時間金曜）のジャズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後4時版）で出場可否未定から格上げされた。",
       "summaryEn": "Trail Blazers guard Chris Youngblood is available for Thursday's game against the Jazz (Friday JST) after a right heel contusion / bone bruise, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 3)."
-    },
-    {
-      "id": "gh-20261204-malik-monk-fined",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングスがマリク・モンクに罰金処分　月曜ペリカンズ戦で出場を拒否とシャムズ報道",
-      "headlineEn": "Kings fined Malik Monk after he refused to check into Monday's game vs. Pelicans, per Shams",
-      "date": "2026-12-04",
-      "time": "06:05",
-      "ts": "2026-12-04T06:05:26+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/malik-monk-reportedly-fined-by-kings.html",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "minor": false,
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者によると、キングスのマリク・モンクは月曜のペリカンズ戦で途中出場を拒否し、チームから「軽微な」罰金を科された。モンクはその試合と水曜のサンズ戦を欠場し、今季初のDNP-CDが2試合続いた。今季のモンクは平均8.2得点、フィールドゴール成功率38.3%とルーキーイヤー以来の低調で、2024年に結んだ4年7800万ドルの契約3年目を迎えている。",
-      "summaryEn": "According to ESPN's Shams Charania, Kings guard Malik Monk refused to check into Monday's game against the Pelicans, and the team assessed him a 'minimal' fine. Monk sat out that game and Wednesday's contest in Phoenix, his first two DNP-CDs of the season. He is averaging just 8.2 points on 38.3% shooting, his lowest scoring output since his rookie year, in the third season of the four-year, $78 million contract he signed in 2024."
     },
     {
       "id": "gh-20261203-miller-questionable-cavaliers",
@@ -272,6 +258,39 @@ window.NBA_FEED = {
       "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game."
     },
     {
+      "id": "gh-20261204-thompson-passes-allen-threes",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、通算3P成功数でレイ・アレンを抜き歴代3位に　2,974本目",
+      "headlineEn": "Klay Thompson passes Ray Allen for third all-time in three-pointers made",
+      "date": "2026-12-04",
+      "sourceName": "theScore",
+      "url": "https://www.thescore.com/nba/news/3673013/klay-overtakes-ray-allen-for-3-rd-on-nb-as-3-point-list",
+      "category": "話題",
+      "top": false,
+      "summary": "ヒートのクレイ・トンプソンがワシントン戦で通算2,974本目の3ポイントを決め、レイ・アレンを抜いてNBA歴代3位に浮上した。第3クォーターにアレンに並び、その後コーナーからの1本で抜いた。歴代1位はステフィン・カリー、2位はジェームズ・ハーデン。",
+      "summaryEn": "Heat guard Klay Thompson hit the 2,974th three-pointer of his career against Washington, passing Ray Allen for third on the NBA's all-time list. He tied Allen in the third quarter, then moved past him with a corner three. Only Stephen Curry and James Harden sit ahead of him."
+    },
+    {
+      "id": "gh-20261204-brooks-tech-rescinded",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ディロン・ブルックスのテクニカル取り消し　12月2日キングス戦4Qの判定",
+      "headlineEn": "Dillon Brooks' technical foul rescinded after review of Dec. 2 game vs. Kings",
+      "date": "2026-12-04",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/dillon-brooks-phx-technical-foul-at-418-in-the/93077353007/",
+      "category": "話題",
+      "summary": "NBAがリーグの見直しにより、12月2日のキングス戦第4クォーター残り4分18秒にディロン・ブルックスへ科されたテクニカルファウルを取り消した。ブルックスの今季のテクニカルファウル数が1つ減る。",
+      "summaryEn": "The NBA rescinded the technical foul assessed to Dillon Brooks with 4:18 left in the fourth quarter of the Dec. 2 game against the Kings after a league office review, reducing Brooks' technical foul total for the season by one.",
+      "minor": true,
+      "top": false
+    },
+    {
       "id": "gh-20261204-blazers-ownership-letter",
       "level": "official",
       "teams": [
@@ -303,6 +322,40 @@ window.NBA_FEED = {
       "top": false,
       "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
       "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games."
+    },
+    {
+      "id": "gh-20261204-gossip-monk-facetime-westbrook",
+      "level": "gossip",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
+      "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
+      "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
+      "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T10:35:37+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-draya-michele-504",
+      "level": "gossip",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
+      "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
+      "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
+      "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T00:09:18+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261203-garland-groin-out-timberwolves",
@@ -1799,6 +1852,22 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261204-gossip-reid-shoves-miller",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ナズ・リード、味方のブランドン・ミラーを突き飛ばす　映像が拡散",
+      "headlineEn": "Naz Reid shoves teammate Brandon Miller as clip goes viral",
+      "summary": "セルティックス戦の終了間際、ホーネッツのナズ・リードが味方のブランドン・ミラーを突き飛ばす場面が映像で拡散した。ミラーが倒れたリードを助け起こした直後の出来事で、連敗中のチームの空気を映す一幕としてファンの話題を呼んだ。試合はセルティックスが105-99で勝利した。",
+      "summaryEn": "A clip of Hornets forward Naz Reid shoving teammate Brandon Miller late in the loss to the Celtics went viral. It came right after Miller helped Reid back to his feet, and fans seized on it as a snapshot of a locker room worn down by losing. Boston won 105-99.",
+      "date": "2026-12-03",
+      "sourceName": "Last Word on Sports",
+      "url": "https://lastwordonsports.com/basketball/2026/12/02/naz-reid-shoves-brandon-miller/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261202-rss-blockbusters-feb",
       "level": "reported",
       "provisional": true,
@@ -2175,323 +2244,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261202-wembanyama-harper-available-raptors",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ウェンバンヤマとハーパー、木曜ラプターズ戦に出場可能へ　負傷者リスト外に",
-      "headlineEn": "Wembanyama, Harper off injury report for Wednesday vs. Raptors",
-      "date": "2026-12-02",
-      "time": "08:09",
-      "ts": "2026-12-02T08:09:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/victor-wembanyama-5809",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "スパーズのビクター・ウェンバンヤマが、腰の管理で火曜バックス戦を欠場した翌日、日本時間木曜のラプターズ戦に向けて負傷者リストから外れた。同じく火曜を欠場したディラン・ハーパーも、ヒップの管理から外れて出場可能となった。ウェンバンヤマは日曜のセルティックス戦で40得点、10リバウンド、7ブロックを記録していた。",
-      "summaryEn": "Spurs star Victor Wembanyama is off the injury report for Wednesday's game against the Raptors (Thursday in Japan) after missing Tuesday's game against the Bucks with low back management. Dylan Harper, who also sat out Tuesday with hip management, is likewise off the report and available. Wembanyama had 40 points, 10 rebounds and seven blocks in Sunday's win over the Celtics.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/dylan-harper-6549"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-martin-doubtful-magic",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "ケイレブ・マーティン、木曜マジック戦は欠場へ　左足首の捻挫で2試合連続",
-      "headlineEn": "Caleb Martin out Wednesday vs. Magic with left ankle sprain",
-      "date": "2026-12-02",
-      "time": "08:08",
-      "ts": "2026-12-02T08:08:00+09:00",
-      "sourceName": "X",
-      "url": "https://x.com/MavsPR/status/2128264855329136758",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マーベリックスのケイレブ・マーティンが、左足首の捻挫のため日本時間12月3日（木）のマジック戦を欠場することになった。火曜セルティックス戦に続いて2試合連続の欠場。マーベリックスの発表を引くもので、ザカリー・リサシェが先発を続ける見込み。",
-      "summaryEn": "Mavericks forward Caleb Martin is out for Wednesday's game against the Magic (Thursday in Japan) with a left ankle sprain. He will miss a second straight game after sitting out Tuesday's loss to the Celtics. Zaccharie Risacher is expected to remain in the starting lineup.",
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nba/caleb-martin/10948/news"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-castle-out-raptors",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ステフォン・キャッスル、股関節の負傷で木曜ラプターズ戦を欠場",
-      "headlineEn": "Stephon Castle out Wednesday vs. Raptors with hip injury",
-      "date": "2026-12-02",
-      "time": "08:05",
-      "ts": "2026-12-02T08:05:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/stephon-castle-hip-ruled-out-vs-toronto",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "スパーズのステフォン・キャッスルが、股関節の負傷のため木曜（日本時間）のラプターズ戦を欠場する。NBCスポーツが報じた。キャッスルは左股関節屈筋の肉離れで離脱が続いている。",
-      "summaryEn": "Spurs guard Stephon Castle has been ruled out for Wednesday's game against the Raptors with a hip injury, NBC Sports reports. Castle has been sidelined with a left hip flexor strain."
-    },
-    {
-      "id": "gh-20261202-thybulle-questionable-pelicans",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "マティス・サイブル、背中のけいれんで木曜ペリカンズ戦は出場微妙へ",
-      "headlineEn": "Matisse Thybulle questionable for Wednesday at Pelicans with back spasms",
-      "date": "2026-12-02",
-      "time": "08:02",
-      "ts": "2026-12-02T08:02:48+09:00",
-      "sourceName": "Bluesky",
-      "reporter": "Law Murray",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n3ne5avax224",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "レイカーズのマティス・サイブルが、背中のけいれんのため木曜（日本時間）のペリカンズ戦は出場微妙（クエスチョナブル）とされた。地元記者のロー・マリーが報じた。サイブルは今季ここまで21試合すべてに先発出場している唯一のレイカーズ選手。NBA公式インジャリーレポート（米東部12月1日午後6時版）にも新たに掲載された。",
-      "summaryEn": "Lakers wing Matisse Thybulle is questionable for Wednesday's game at New Orleans with back spasms, beat writer Law Murray reports. Thybulle is the only Laker to start all 21 games this season. He is also a new addition to the NBA's official injury report (6:00 p.m. ET, Dec. 1)."
-    },
-    {
-      "id": "gh-20261202-alexander-walker-available-heat",
-      "level": "reported",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "アレクサンダー＝ウォーカー、体調不良から回復し水曜ヒート戦に出場可能へ",
-      "headlineEn": "Alexander-Walker available for Tuesday vs. Heat after illness",
-      "date": "2026-12-02",
-      "time": "07:55",
-      "ts": "2026-12-02T07:55:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/alexander-walker-illness-available-vs-miami",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ホークスのニキール・アレクサンダー＝ウォーカーが、体調不良から回復し水曜（日本時間）のヒート戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月1日午後5時45分版）では出場微妙（クエスチョナブル）とされていたが、試合当日の判断で出場へ格上げされた。",
-      "summaryEn": "Hawks guard Nickeil Alexander-Walker is available for Tuesday's game against the Heat (Wednesday JST) after dealing with an illness. He had been listed as questionable on the NBA's official injury report (5:45 p.m. ET edition on Dec. 1), but was upgraded to available on game day."
-    },
-    {
-      "id": "gh-20261202-mcconnell-available-cavaliers",
-      "level": "reported",
-      "teams": [
-        "IND"
-      ],
-      "headline": "マコネル、水曜キャバリアーズ戦に出場可能　カーライルHCが明言",
-      "headlineEn": "McConnell available for Tuesday vs. Cavaliers, Carlisle confirms",
-      "date": "2026-12-02",
-      "time": "07:46",
-      "ts": "2026-12-02T07:46:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/t-j-mcconnell-hamstring-available-tuesday",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ペイサーズのT.J.マコネルが、水曜（日本時間）のキャバリアーズ戦に出場可能となった。カーライルHCが火曜（米国時間）に明言した。左ハムストリングの管理でNBA公式インジャリーレポートでは出場微妙（クエスチョナブル）とされていたが、試合当日の判断で出場へ格上げされた。タイリース・ハリバートンも同戦で復帰見込みとされている。",
-      "summaryEn": "Pacers guard T.J. McConnell is available for Tuesday's game against the Cavaliers (Wednesday JST), head coach Rick Carlisle confirmed Tuesday. McConnell had been listed as questionable on the NBA's official injury report with left hamstring injury management, but was upgraded to available on game day. Tyrese Haliburton is also probable to return in the same game."
-    },
-    {
-      "id": "gh-20261202-mathurin-questionable-lakers",
-      "level": "reported",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ベネディクト・マサリン、木曜レイカーズ戦は出場微妙へ　左足の不調",
-      "headlineEn": "Bennedict Mathurin questionable for Wednesday vs. Lakers with foot issue",
-      "date": "2026-12-02",
-      "time": "07:41",
-      "ts": "2026-12-02T07:41:49+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/bennedict-mathurin-foot-questionable-wednesday",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ペリカンズのベネディクト・マサリンは左足底筋膜炎で9試合欠場した後、月曜のキングス戦で復帰したが6分弱の出場にとどまり、木曜（日本時間）のレイカーズ戦は出場微妙（クエスチョナブル）となっている。トレイ・マーフィーが復帰すれば、出場機会は限られる見通し。",
-      "summaryEn": "Pelicans guard-forward Bennedict Mathurin returned from a nine-game absence with plantar fasciitis in his left foot in Monday's win over the Kings, but played just under six minutes, and he is now questionable for Wednesday's game against the Lakers. With Trey Murphy probable, there may not be many minutes available for Mathurin if he plays."
-    },
-    {
-      "id": "gh-20261202-isaac-return-outlook",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ジョナサン・アイザック、今季中の出場を見込む　復帰時期は未定",
-      "headlineEn": "Jonathan Isaac expected to play at some point this season, return timing unclear",
-      "date": "2026-12-02",
-      "time": "07:40",
-      "ts": "2026-12-02T07:40:46+09:00",
-      "sourceName": "Bluesky",
-      "reporter": "Jason Beede",
-      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3ncvtvttc24",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "マジックのジョナサン・アイザックについて、本人とジェフ・ウェルトマン球団社長が、今季中にプレーできる見込みだと語った。地元紙オーランド・センチネルのジェイソン・ビード記者が報じた。復帰の具体的な時期はまだ未定とされている。アイザック本人は、膝の神経の痛みが3月の左膝捻挫の原因だったと明かし、神経の痛みは和らぎつつあり、脚の筋力回復に取り組んでいるという。",
-      "summaryEn": "Magic forward Jonathan Isaac and Orlando president of basketball operations Jeff Weltman both expect Isaac to be able to play at some point this season, Orlando Sentinel beat writer Jason Beede reports. The timing of his return remains unclear. Isaac said nerve pain in his knee caused the sprain in March, and that the pain is easing as he rebuilds strength in the leg.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/magic-notes-isaac-porter-jr-rebounding.html"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288424/Jonathan-Isaac-Working-Towards-Return-From-Knee-Sprain-Nerve-Issue"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-herb-jones-questionable-lakers",
-      "level": "reported",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ハーブ・ジョーンズ、木曜レイカーズ戦は出場微妙へ　膝の故障",
-      "headlineEn": "Herb Jones questionable for Wednesday vs. Lakers with knee issue",
-      "date": "2026-12-02",
-      "time": "07:37",
-      "ts": "2026-12-02T07:37:31+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/herb-jones-knee-questionable-wednesday-vs-lal",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ペリカンズのハーブ・ジョーンズは膝の故障で月曜のキングス戦を欠場し、木曜（日本時間）のレイカーズ戦も出場微妙（クエスチョナブル）となっている。代わりに月曜に先発したブライス・マクガウエンズが34分で18得点を挙げており、ジョーンズが欠場すれば先発に残る見通し。",
-      "summaryEn": "Pelicans forward Herb Jones missed Monday's win over the Kings with a knee issue and is listed as questionable for Wednesday's game against the Lakers. Bryce McGowens replaced him in the starting lineup on Monday, playing 34 minutes and scoring 18 points, and he will likely remain in the starting lineup if Jones can't play."
-    },
-    {
-      "id": "gh-20261202-cam-thomas-jazz",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "キャム・トーマスがジャズと2年契約に合意",
-      "headlineEn": "Cam Thomas agrees to two-year deal with Jazz",
-      "date": "2026-12-02",
-      "time": "07:29",
-      "ts": "2026-12-02T07:29:21+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3ncbhe6ws2s",
-      "reporter": "Michael Scotto",
-      "category": "契約",
-      "top": false,
-      "summary": "フリーエージェントのガード、キャム・トーマスがユタ・ジャズと2年契約に合意した。ESPNのシャムズ記者が11月30日（日本時間）に報じ、スコット記者も確認した。契約は今季・2027-28シーズンとも無保証。ジャズはロースター枠を空けるため、ベテランセンターのトニー・ブラッドリーを解雇した。",
-      "summaryEn": "Free-agent guard Cam Thomas has agreed to a two-year deal with the Utah Jazz, first reported by ESPN's Shams Charania on November 30 (JST) and confirmed by Michael Scotto. The deal is non-guaranteed for both this season and 2027-28. Utah waived veteran center Tony Bradley to open a roster spot.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/11/jazz-to-sign-cam-thomas-waive-tony-bradley.html"
-        },
-        {
-          "label": "theScore",
-          "url": "https://www.thescore.com/nba/news/3670829"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-kpj-contract-details",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ケビン・ポーターJr.の2年契約、初年度は35万ドルのみ部分保証　2年目は7月8日が保証期限",
-      "headlineEn": "Porter Jr.'s two-year Magic deal only $350K guaranteed in year one; July 8 trigger in year two",
-      "date": "2026-12-02",
-      "time": "07:29",
-      "ts": "2026-12-02T07:29:24+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/01/cam-thomas-deal-with-jazz-is-non-guaranteed/93040212007/",
-      "reporter": "Michael Scotto",
-      "category": "契約",
-      "top": false,
-      "summary": "スコット記者の報道によると、ケビン・ポーターJr.とマジックの2年契約は、初年度が35万ドルのみ部分保証で、2027-28シーズンは無保証。2年目は7月8日が保証の期限日となっている。契約自体は11月26日に正式発表済みで、ポーターJr.は再調整を経て水曜のマブス戦でのデビューに向けインジャリーレポートから外れている。",
-      "summaryEn": "Per Michael Scotto, Kevin Porter Jr.'s two-year deal with the Magic is only partially guaranteed at $350K in the first year, and non-guaranteed in 2027-28 with a July 8 trigger date. The signing itself was officially announced on November 26, and Porter Jr. has been removed from the injury report ahead of his team debut Wednesday against the Mavericks.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/11/magic-to-sign-kevin-porter-jr.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-cunningham-questionable-grizzlies",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ケイド・カニングハム、木曜グリズリーズ戦は出場微妙へ　右膝腱炎で4試合欠場中",
-      "headlineEn": "Cade Cunningham questionable for Wednesday vs. Grizzlies with knee tendinopathy",
-      "date": "2026-12-02",
-      "time": "07:28",
-      "ts": "2026-12-02T07:28:03+09:00",
-      "sourceName": "Bluesky",
-      "reporter": "Omari Sankofa II",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n3nc74ixi22x",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ピストンズのケイド・カニングハムが、右膝の腱炎のため木曜（日本時間）のグリズリーズ戦は出場微妙（クエスチョナブル）とされた。地元記者のオマリ・サンカーファ2世が報じた。カニングハムはここまで4試合を欠場しており、出場微妙への格上げは復帰への前進となる。ジェイレン・デューレンは引き続き欠場し、ケビン・ハーターとポール・リードも出場微妙とされている。",
-      "summaryEn": "Pistons star Cade Cunningham has been upgraded to questionable for Wednesday's home game against the Grizzlies with right knee tendinopathy, Detroit beat writer Omari Sankofa II reports. Cunningham has missed the last four games, so the upgrade is a step toward his return. Jalen Duren remains out, while Kevin Huerter and Paul Reed are also questionable.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-joe-cunningham-huerter-reed-collins-reserves.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-harden-questionable-pacers",
-      "level": "official",
-      "teams": [
-        "CLE",
-        "IND"
-      ],
-      "headline": "ジェームズ・ハーデン、体調不良で水曜ペイサーズ戦は欠場へ",
-      "headlineEn": "James Harden out Tuesday vs. Pacers with illness",
-      "date": "2026-12-02",
-      "time": "07:07",
-      "ts": "2026-12-02T07:07:57+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "キャバリアーズのジェームズ・ハーデンが体調不良のため、水曜（日本時間）のペイサーズ戦を欠場することになった。NBA公式インジャリーレポートの最新版（米東部時間12月1日午後6時版）で出場微妙（クエスチョナブル）から欠場へ格下げされた。試合は日本時間12月2日（水）午前9時開始。同じレポートではエバン・モーブリーが左足親指の捻挫で欠場、ペイサーズのタイリース・ハリバートンは左ハムストリングの肉離れから出場可能へ格上げされている。",
-      "summaryEn": "Cavaliers guard James Harden has been ruled out for Tuesday's game against the Pacers (Wednesday JST) with an illness, per the latest edition of the NBA's official injury report (6:00 p.m. ET, Dec. 1), which downgraded him from questionable to out. The game tips off at 9:00 AM JST on Wednesday, Dec. 2. The same report lists Evan Mobley as out with a left great toe sprain, while the Pacers' Tyrese Haliburton has been upgraded to available as he returns from a left hamstring strain.",
-      "roomHeads": {
-        "CLE": "ハーデンは体調不良で欠場へ　モーブリーも欠場",
-        "IND": "ハリバートン、マコネルともに出場可能へ"
-      },
-      "roomHeadsEn": {
-        "CLE": "Harden out with illness; Mobley out",
-        "IND": "Haliburton, McConnell both available"
-      },
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_05_00PM.pdf"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        }
-      ]
-    },
-    {
       "id": "gh-20261202-feature-tsai-huang-alibaba",
       "level": "feature",
       "teams": [
@@ -2610,56 +2362,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261204-gossip-monk-facetime-westbrook",
-      "level": "gossip",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
-      "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
-      "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
-      "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
-      "date": "2026-12-04",
-      "ts": "2026-12-04T10:35:37+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-draya-michele-504",
-      "level": "gossip",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
-      "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
-      "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
-      "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
-      "date": "2026-12-04",
-      "ts": "2026-12-04T00:09:18+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-reid-shoves-miller",
-      "level": "gossip",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "ナズ・リード、味方のブランドン・ミラーを突き飛ばす　映像が拡散",
-      "headlineEn": "Naz Reid shoves teammate Brandon Miller as clip goes viral",
-      "summary": "セルティックス戦の終了間際、ホーネッツのナズ・リードが味方のブランドン・ミラーを突き飛ばす場面が映像で拡散した。ミラーが倒れたリードを助け起こした直後の出来事で、連敗中のチームの空気を映す一幕としてファンの話題を呼んだ。試合はセルティックスが105-99で勝利した。",
-      "summaryEn": "A clip of Hornets forward Naz Reid shoving teammate Brandon Miller late in the loss to the Celtics went viral. It came right after Miller helped Reid back to his feet, and fans seized on it as a snapshot of a locker room worn down by losing. Boston won 105-99.",
-      "date": "2026-12-03",
-      "sourceName": "Last Word on Sports",
-      "url": "https://lastwordonsports.com/basketball/2026/12/02/naz-reid-shoves-brandon-miller/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261123-feature-lamelo-hello",
       "level": "feature",
       "teams": [
@@ -2692,25 +2394,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261204-harden-available-bulls",
-      "level": "official",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、金曜ブルズ戦は出場可能へ　体調不良から回復",
-      "headlineEn": "James Harden available for Thursday's game at Bulls after illness",
-      "date": "2026-12-04",
-      "time": "09:30",
-      "ts": "2026-12-04T09:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_07_30PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ハーデンは体調不良のため「出場微妙（クエスチョナブル）」とされていたが、NBAの公式インジャリーレポート（米東部時間12月3日午後7時30分版）で「出場可能」に格上げされた。日本時間12月4日（金）のブルズ戦に出場できる見通しとなった。12月2日のペイサーズ戦は同じ体調不良で欠場していた。",
-      "summaryEn": "Harden had been listed as questionable due to illness, but the NBA's official injury report (7:30 p.m. ET edition, Dec. 3) upgraded him to available. He is expected to play in Thursday's game at Chicago. He missed Wednesday's game against the Pacers due to the same illness."
     }
   ],
   "updatedAt": "2026-12-04T11:26:33+09:00",
