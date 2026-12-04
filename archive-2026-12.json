@@ -2,6 +2,343 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261202-rss-blockbusters-feb",
+      "level": "reported",
+      "provisional": true,
+      "teams": [
+        "WAS",
+        "NOP",
+        "PHI"
+      ],
+      "headline": "2月を待つべきでない大型トレード5案、ESPNが提示",
+      "headlineEn": "ESPN lists five blockbuster trades that shouldn't wait for February",
+      "summary": "トレードシーズンを控え、ESPNが2月の期限まで待たずに実現すべき大型トレード案を5つ挙げた。アンソニー・デイビス、ザイオン・ウィリアムソン、ジョエル・エンビードらが対象として名前が挙がっている。あくまで提案・分析であり、具体的な交渉の報道ではない。",
+      "summaryEn": "With trade season approaching, ESPN laid out five major trades it says should not wait until February's deadline. Anthony Davis, Zion Williamson and Joel Embiid are among the names featured. The piece is a set of proposals and analysis, not a report of actual negotiations.",
+      "date": "2026-12-02",
+      "time": "22:30",
+      "ts": "2026-12-02T22:30:44+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
+      "category": "分析",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-rss-acuff-jordan",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "新人ダリウス・エイカフ、20試合でジョーダン以来の数字",
+      "headlineEn": "Rookie Darius Acuff Jr. posting numbers not seen since Jordan",
+      "date": "2026-12-02",
+      "time": "22:18",
+      "ts": "2026-12-02T22:18:36+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
+      "category": "話題",
+      "top": false,
+      "summary": "キングスの新人ダリウス・エイカフが、キャリア20試合で通算503得点に到達した。デビュー20試合での500得点超えは1984年のマイケル・ジョーダン（506得点）以来で、30得点ゲーム7回は1979-80シーズン以降の新人最多記録（ジョーダンとアイバーソンの6回を更新）。平均25.2得点・7.2アシストと新人離れした数字を残している。",
+      "summaryEn": "Kings rookie Darius Acuff Jr. reached 503 total points in his first 20 career games, the first 500-point start since Michael Jordan scored 506 in 1984. His seven 30-point games are the most by a rookie through 20 games since 1979-80, passing Jordan and Allen Iverson (six each), while averaging 25.2 points and 7.2 assists.",
+      "related": [
+        {
+          "label": "USA TODAY",
+          "url": "https://www.usatoday.com/story/sports/nba/kings/2026/12/02/darius-acuff-jr-michael-jordan-rookie-scoring/92968183007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-rss-lendeborg-curry",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "新人レンデボルグ、カリー不在でNBAを学ぶ",
+      "headlineEn": "Rookie Lendeborg learning NBA life without Curry",
+      "date": "2026-12-02",
+      "time": "22:18",
+      "ts": "2026-12-02T22:18:14+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
+      "category": "分析",
+      "top": false,
+      "provisional": true,
+      "summary": "ウォリアーズの新人ヤクセル・レンデボルグが、ステフィン・カリー不在の期間にNBAでの生活を学んだと語る。カリーの復帰を前に、スター不在のチームで得た経験を振り返る記事。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg says he has learned what NBA life is like without Stephen Curry, and is ready for the star's return after experiencing the team without him."
+    },
+    {
+      "id": "gh-20261202-rss-jokic-nuggets",
+      "level": "reported",
+      "provisional": true,
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ヨキッチと低迷ナゲッツ、今夏の去就が焦点に",
+      "headlineEn": "Jokic and the struggling Nuggets face questions over his summer future",
+      "summary": "2023年の王者ナゲッツは、オフシーズンに大きな動きがなかったこともありスロースタートに苦しんでいる。ヨキッチは今夏に契約のオプトアウトを選べる可能性があり、その去就が焦点になっている。",
+      "summaryEn": "The 2023 champion Nuggets are off to a slow start after a quiet offseason. Jokic could opt out of his contract this summer, putting his future in focus.",
+      "date": "2026-12-02",
+      "time": "21:25",
+      "ts": "2026-12-02T21:25:59+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
+      "category": "分析",
+      "top": false
+    },
+    {
+      "id": "gh-20261202-rss-power-rankings",
+      "level": "reported",
+      "provisional": true,
+      "headline": "ESPNパワーランキング更新、30チームの課題を分析",
+      "headlineEn": "ESPN updates Power Rankings, examining all 30 teams' weaknesses",
+      "summary": "ESPNが30チームのパワーランキングを更新した。インサイダー陣が各チームの課題を分析している。",
+      "summaryEn": "ESPN has updated its 30-team Power Rankings. The network's insiders examine what's plaguing each team.",
+      "date": "2026-12-02",
+      "time": "21:25",
+      "ts": "2026-12-02T21:25:13+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
+      "category": "分析",
+      "top": false,
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/nba-week-6-power-rankings-124732774.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-josh-green-exits-warriors-ankle",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジョシュ・グリーン、足首の負傷で水曜ウォリアーズ戦の残りを欠場へ",
+      "headlineEn": "Josh Green exits vs. Warriors with ankle injury, will not return",
+      "date": "2026-12-02",
+      "time": "12:32",
+      "ts": "2026-12-02T12:32:27+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-green-will-not-return-against-the-warriors",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ユタ・ジャズのジョシュ・グリーンが、日本時間水曜のウォリアーズ戦で第1クオーター序盤に足首を痛め、足を引きずって退場。そのまま試合に復帰しないことが決まった。NBC Sportsが報じた。グリーンはこの試合に先発出場していた。離脱期間の見通しは示されていない。",
+      "summaryEn": "Utah Jazz guard Josh Green hurt his ankle early in the first quarter of Wednesday's game against the Warriors (JST) and limped off the court. He will not return to the game, NBC Sports reports. Green was in the starting lineup. No timeline for his absence has been given.",
+      "related": [
+        {
+          "label": "X（Eric Spyropoulos）",
+          "url": "https://x.com/EricSpyroNBA/status/2127968284188553485"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-karaban-gleague-stockton",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "アレックス・カラバン、Gリーグのストックトン・キングスへ派遣",
+      "headlineEn": "Alex Karaban assigned to Stockton Kings of G League",
+      "date": "2026-12-02",
+      "time": "11:57",
+      "ts": "2026-12-02T11:57:38+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n3nrb6isa22o",
+      "reporter": "James Ham",
+      "category": "契約",
+      "minor": true,
+      "top": false,
+      "summary": "キングスの新人アレックス・カラバンが、Gリーグのストックトン・キングスへ派遣された。地元記者ジェームズ・ハムの報告。キングスは木曜（日本時間）のサンズ戦を控えており、ザック・ラビーンは右膝の痛みで欠場する見通し。",
+      "summaryEn": "Kings rookie Alex Karaban has been assigned to the Stockton Kings of the G League, per local reporter James Ham. Sacramento hosts the Suns on Wednesday (Thursday JST), with Zach LaVine expected to miss the game with right knee pain."
+    },
+    {
+      "id": "gh-20261202-lavine-out-suns",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ザック・ラビーン、右膝の膝蓋大腿痛で約2週間後に再評価へ　木曜サンズ戦も欠場",
+      "headlineEn": "Zach LaVine to be re-evaluated in about two weeks for right patellofemoral pain; out Wednesday vs. Suns",
+      "date": "2026-12-02",
+      "time": "09:35",
+      "ts": "2026-12-02T09:35:00+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3ptf3t2xc23",
+      "category": "怪我",
+      "top": false,
+      "summary": "ザック・ラビーンが右膝の膝蓋大腿痛と診断され、MRIの結果を受けて約2週間後に再評価される見通しとなった。水曜（日本時間木曜）のサンズ戦も欠場し、4試合連続の欠場となる。復帰時期は再評価の結果次第。マイケル・スコット氏の報道で、RotoWireも少なくともあと2週間の欠場と伝えている。",
+      "summaryEn": "Zach LaVine has been diagnosed with patellofemoral pain in his right knee and will be re-evaluated in about two weeks following an MRI. He is out for Wednesday's game against the Suns (Thursday JST), his fourth straight absence. His return timeline will depend on the re-evaluation. Per Michael Scotto; RotoWire also reports he will miss at least two more weeks.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288433/Zach-LaVine-Out-2-More-Weeks-With-Knee-Injury"
+        }
+      ],
+      "reporter": "Michael Scotto"
+    },
+    {
+      "id": "gh-20261202-leonard-cleared-live-contact",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、今週中に実戦形式の練習へ復帰見込み　左膝の故障管理",
+      "headlineEn": "Kawhi Leonard expected to be cleared for live contact this week",
+      "date": "2026-12-02",
+      "time": "09:23",
+      "ts": "2026-12-02T09:23:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195",
+      "reporter": "Blake Murphy",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのカワイ・レナードは左膝の腫れで10月23日以来欠場が続いているが、ダルコ・ラヤコビッチHCが今週中に実戦形式の練習へ復帰できる見込みだと明かした。復帰が近づいており、復帰まではジェイコビー・ウォルターが先発に残る見通し。",
+      "summaryEn": "Raptors star Kawhi Leonard has been out since October 23 with swelling in his left knee, but head coach Darko Rajakovic said he is expected to be cleared for live contact this week. A return to game action may be close, and Ja'Kobe Walter should remain in the starting lineup until Leonard is cleared to return.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-curry-butler-kawhi-j-brown-thunder.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-barlow-available-grizzlies",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ドミニク・バーロー、水曜グリズリーズ戦に先発で出場へ　腰の故障管理",
+      "headlineEn": "Dominick Barlow to start Tuesday vs. Grizzlies after back injury management",
+      "date": "2026-12-02",
+      "time": "09:22",
+      "ts": "2026-12-02T09:22:00+09:00",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/623970/dominick-barlow-back-available-tuesday.php",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "シクサーズのドミニク・バーローは腰の故障管理で出場可能見込み（プロバブル）とされていたが、水曜（日本時間）のグリズリーズ戦で出場可能（アベイラブル）に格上げされ、先発に入る見通しとなった。",
+      "summaryEn": "76ers big man Dominick Barlow was listed as probable with low back injury management, but he has been upgraded to available for Tuesday's game against the Grizzlies (Wednesday JST) and is set to start.",
+      "related": [
+        {
+          "label": "Sixers Wire",
+          "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/01/sixers-vs-grizzlies-final-playing-status-for-big-man-dominick-barlow/93040344007/"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-barrett-practice-this-week",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、練習に復帰　火曜ホーネッツ戦での復帰も視野に",
+      "headlineEn": "RJ Barrett cleared to practice, could return Monday vs. Hornets",
+      "date": "2026-12-02",
+      "time": "09:20",
+      "ts": "2026-12-02T09:20:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/rj-barrett-4767",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズのRJ・バレットは右ハムストリングの軽い肉離れから練習への復帰が許可され、早ければ8日（火）のホーネッツ戦で試合復帰する可能性が出てきた。バレットは2週間前に肉離れと診断され、ここまで7試合を欠場している。今季14試合で平均20.9得点、6.4リバウンド、4.3アシストを記録している。",
+      "summaryEn": "Raptors guard RJ Barrett has been cleared to practice after a mild right hamstring strain and could return to game action as soon as Monday against Charlotte. Barrett was diagnosed with the strain two weeks ago and has missed the last seven games. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists in 14 appearances this season."
+    },
+    {
+      "id": "gh-20261202-mavericks-arena-downtown",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、新アリーナ計画をダウンタウンへ転換　32億ドル規模で2032年夏完成へ",
+      "headlineEn": "Mavericks shift new arena plan downtown in $3.235 billion proposal, eyeing summer 2032 opening",
+      "date": "2026-12-02",
+      "time": "08:44",
+      "ts": "2026-12-02T08:44:00+09:00",
+      "sourceName": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/mavericks-shift-arena-plan-to-site-near-dallas-city-hall-in-3-235-billion-proposal/",
+      "reporter": "Grant Afseth",
+      "category": "話題",
+      "top": false,
+      "summary": "ダラス・モーニングニュースのブラッド・タウンゼンド記者によると、マーベリックスは新アリーナ計画を旧バレービューモール跡地からダラス市庁舎近くへ変更した。48エーカーのスポーツ・エンターテインメント地区の総事業費は32億3,500万ドルで、アリーナ自体は20億ドル規模、チームは30年のリース契約を結んで2032年夏の完成を目指す。市議会は開発合意の交渉権限について採決する予定だったが、記事時点では結果は示されていなかった。12月3日にはダラス市との非拘束の基本合意書（タームシート）の内容も伝わり、オーナーのパトリック・デュモント氏が事業費の73％を負担する見込みだと、アフセス記者が伝えている。",
+      "summaryEn": "The Mavericks have shifted their new arena plan from the former Valley View Mall site to a location near Dallas City Hall, Brad Townsend of The Dallas Morning News reported. The proposed 48-acre sports and entertainment district would cost $3.235 billion, with the $2 billion arena itself under a 30-year lease and a targeted summer 2032 opening. The city council had scheduled a vote on authorizing negotiations, with no result shown at the time of the report. On December 3, details of a nonbinding term sheet with the city of Dallas also emerged, with owner Patrick Dumont expected to fund 73% of the project, Afseth reported.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-aldama-banton-martin-arena-term-sheet.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-jaylin-williams-out-nets",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイリン・ウィリアムズ、腰のけいれんで木曜ネッツ戦を欠場へ　6試合連続の欠場に",
+      "headlineEn": "Jaylin Williams out Wednesday vs. Nets with back spasms, sixth straight absence",
+      "date": "2026-12-02",
+      "time": "08:26",
+      "ts": "2026-12-02T08:26:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaylin-williams-back-remains-out-wednesday",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "腰のけいれんのため、ジェイリン・ウィリアムズが日本時間12月3日（木）のネッツ戦を欠場する。直近6試合連続の欠場となる。公式インジャリーレポート（06:15PM版）にも欠場として新規掲載された。",
+      "summaryEn": "Jaylin Williams will miss Wednesday's game against the Nets (Thursday in Japan) with lower back spasms, his sixth straight absence. He was newly listed as out on the official injury report (06:15PM edition).",
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261202-topic-available-nets",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ニコラ・トピッチ、木曜ネッツ戦で復帰へ　左股関節の負傷から6試合ぶり",
+      "headlineEn": "Nikola Topic to return Wednesday vs. Nets after six-game absence with hip strain",
+      "date": "2026-12-02",
+      "time": "08:21",
+      "ts": "2026-12-02T08:21:57+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/nikola-topic-hip-off-injury-report-vs-brooklyn",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "サンダーのニコラ・トピッチが、左股関節の捻挫で6試合欠場した後、木曜（日本時間）のネッツ戦で復帰する見込みとなった。公式インジャリーレポートから外れ、地元紙オクラホマンも出場可能と伝えている。今季はここまで3試合の出場で、平均11.4分のプレーにとどまっている。",
+      "summaryEn": "Thunder guard Nikola Topic is expected to be available for Wednesday's game against the Nets (Thursday JST) after missing six games with a left hip strain. He is no longer listed on the NBA's official injury report, and the local Oklahoman also reports him available. He has played just three games this season, averaging 11.4 minutes.",
+      "related": [
+        {
+          "label": "The Oklahoman",
+          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/01/aday-mara-injury-update-okc-thunder-center-right-shin-contusion-nba-nets-game/93040536007/"
+        },
+        {
+          "label": "OKC Thunder Wire",
+          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/12/01/aday-mara-nikola-topic-set-to-return-for-okc-thunder-from-latest-injuries/93040385007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261202-jakucionis-gleague-herd",
       "level": "reported",
       "teams": [
