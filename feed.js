@@ -2387,6 +2387,39 @@ window.NBA_FEED = {
    "top": false
   },
   {
+   "id": "gh-20261204-gossip-harper-knicks-white-house",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ロン・ハーパー、S・A・スミスのニックス“ホワイトハウス説”に反論「選手に選択肢はないのか」",
+   "headlineEn": "Ron Harper fires back at Stephen A. Smith's Knicks White House theory",
+   "summary": "ESPN「ファースト・テイク」でスティーブン・A・スミスが、ニックスのホワイトハウス訪問辞退とカール＝アンソニー・タウンズの契約延長停滞を結びつける持論を展開したのに対し、5度の優勝経験を持つロン・ハーパーがXで「選手に選択肢はないのか」と反論した。契約交渉の停滞は訪問辞退の決定より前に報じられており、時系列が合わないとの指摘も出ている。",
+   "summaryEn": "After Stephen A. Smith suggested on ESPN's First Take that the Knicks' decision to skip a White House visit chilled Karl-Anthony Towns' extension talks, five-time champion Ron Harper fired back on X, asking whether players no longer have a choice. Others noted the timeline doesn't add up — the stalled talks were reported before the visit decision was made.",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T13:24:11+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/ron_harper_questions_knicks_white_house_controversy_after_stephen_a_smith_links_it_to_karl_anthony_towns_contract/s1_17730_44661396",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261204-gossip-doncic-bayless-emoji",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ドンチッチとスキップ・ベイレスが絵文字で“和解”　ファン騒然「何が起きてるんだ」",
+   "headlineEn": "Doncic and Skip Bayless trade emojis as fans ask: 'What is happening?'",
+   "summary": "ペリカンズ戦で45得点のトリプルダブルを記録したルカ・ドンチッチをスキップ・ベイレスがXで「MVP級」と絶賛すると、ドンチッチがサングラスの絵文字で返信し、ベイレスも同じ絵文字で返した。かつてドンチッチを酷評してきたベイレスとの意外なやり取りに、ファンからは驚きの声が上がっている。",
+   "summaryEn": "After Skip Bayless praised Luka Doncic's 45-point triple-double against the Pelicans as an 'MVP game' on X, Doncic replied with a sunglasses emoji — and Bayless returned it. Fans were stunned by the cordial exchange with a pundit who has long ripped Doncic.",
+   "date": "2026-12-04",
+   "sourceName": "Pro Football Network",
+   "url": "https://www.profootballnetwork.com/nba/luka-doncic-skip-bayless-emoji-exchange/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "id": "gh-20261123-feature-lamelo-hello",
    "level": "feature",
    "teams": [
@@ -2421,7 +2454,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T14:25:55+09:00",
+ "updatedAt": "2026-12-04T17:22:50+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2467,4 +2500,5 @@ window.NBA_FEED = {
   "gh-20261201-mcconnell-questionable-cavaliers",
   "gh-20261203-gobert-questionable-clippers"
  ]
-};
+}
+;
