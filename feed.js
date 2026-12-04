@@ -1272,7 +1272,7 @@ window.NBA_FEED = {
     "IND",
     "TOR"
    ],
-   "headline": "ピッペンJr.が腰椎椎間板ヘルニア、シェパードが左半月板損傷　バーンズは出場微妙へ",
+   "headline": "ピッペンJr.が腰椎椎間板ヘルニア、シェパードが左半月板損傷　スコッティ・バーンズは出場微妙へ",
    "headlineEn": "Pippen Jr. out with lumbar disc herniation, Sheppard with left meniscus tear; Barnes questionable",
    "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前9時開始のグリズリーズ対ピストンズ戦の出場状況が更新された。グリズリーズはスコッティ・ピッペンJr.が腰椎椎間板ヘルニア、リッチー・ソーンダースが右膝の手術のため新たに欠場する。キャメロン・ブーザー（右足首の内側捻挫）、ジェラミ・グラント（左ふくらはぎの肉離れ）、GGジャクソン（左第5中足骨骨折）も引き続き欠場する。ペイサーズはベン・シェパードが左半月板損傷のため欠場し、T.J.・マコネルも左ハムストリングの故障管理で欠場する。タイリース・ハリバートン（左ハムストリングの故障管理）も欠場が決まり、ジョニー・ファーフィー（右膝前十字靭帯の回復）も引き続き欠場する。ラプターズはスコッティ・バーンズが右膝の痛みで出場微妙（クエスチョナブル）となり、イマニュエル・クイックリーが右足底腱膜炎の故障管理、コリン・マリー＝ボイルズが左すね（脛骨）の打撲で欠場する。RJ・バレット（右ハムストリングの肉離れ）とカワイ・レナード（左膝の故障管理）も引き続き欠場する。",
    "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Grizzlies-Pistons game, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Memphis newly lists Scotty Pippen Jr. as out with a lumbar disc herniation and Richie Saunders as out following right knee surgery. Cameron Boozer (right medial ankle sprain), Jerami Grant (left calf strain) and GG Jackson (left fifth metatarsal fracture) also remain out. Indiana lists Ben Sheppard as out with a left meniscus tear, and T.J. McConnell is also out with left hamstring injury management. Tyrese Haliburton (left hamstring injury management) is confirmed out as well, and Johnny Furphy (right ACL recovery) remains sidelined. Toronto lists Scottie Barnes as questionable with right knee soreness, while Immanuel Quickley is out with right plantar fasciitis injury management and Collin Murray-Boyles is out with a left shin contusion. RJ Barrett (right hamstring strain) and Kawhi Leonard (left knee injury management) also remain out.",
@@ -1287,7 +1287,7 @@ window.NBA_FEED = {
    "roomHeads": {
     "MEM": "ピッペンJr.が腰椎椎間板ヘルニアで欠場　ソーンダースも右膝の手術",
     "IND": "シェパードが左半月板損傷で欠場　マコネルも欠場",
-    "TOR": "バーンズは右膝の痛みで出場微妙　クイックリーらが欠場"
+    "TOR": "スコッティ・バーンズは右膝の痛みで出場微妙　クイックリーらが欠場"
    },
    "roomHeadsEn": {
     "MEM": "Pippen Jr. out with lumbar disc herniation; Saunders also out after knee surgery",
@@ -2402,7 +2402,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T11:31:11+09:00",
+ "updatedAt": "2026-12-04T12:16:28+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
