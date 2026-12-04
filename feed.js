@@ -1,6 +1,38 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261205-gossip-strus-swift-suite",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
+      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
+      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
+      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T17:34:37+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-gossip-porter-60minutes-confession",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ジョンタイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
+      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
+      "summary": "賭博関与で永久追放されたジョンタイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
+      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T04:11:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261205-hankins-steps-down",
       "level": "rumor",
       "teams": [
@@ -2682,7 +2714,7 @@ window.NBA_FEED = {
       ]
     }
   ],
-  "updatedAt": "2026-12-05T04:19:26+09:00",
+  "updatedAt": "2026-12-05T05:24:43+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
