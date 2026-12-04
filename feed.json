@@ -2667,8 +2667,8 @@
       "teams": [
         "CHI"
       ],
-      "headline": "レナード・ミラー、11月18日以来の出場でローテーションに復帰　キャバリアーズ戦で9分プレーし＋9",
-      "headlineEn": "Leonard Miller back in Bulls rotation vs. Cavaliers, plus-9 in nine minutes",
+      "headline": "レナード・ミラーがローテーション復帰　クラクストンはセカンドユニット継続へ",
+      "headlineEn": "Leonard Miller back in Bulls rotation; Claxton to stay in second unit",
       "date": "2026-12-05",
       "time": "00:26",
       "ts": "2026-12-05T00:26:27+09:00",
@@ -2678,35 +2678,13 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ブルズのレナード・ミラーがキャバリアーズ戦でローテーションに復帰した。5試合連続のDNP-CDと右ハムストリングの痛みによる1試合欠場を経て、11月18日以来の出場で9分プレーし、4得点・4リバウンド・2アシストでプラスマイナス＋9を記録した。ブルズは104-116で敗れた。",
-      "summaryEn": "Bulls forward Leonard Miller returned to the rotation against the Cavaliers. After five straight DNP-CDs and a one-game absence with right hamstring soreness, he played nine minutes in his first action since November 18, finishing with four points, four rebounds and two assists and a plus-9. The Bulls lost 116-104.",
+      "summary": "ブルズのレナード・ミラーがキャバリアーズ戦でローテーションに復帰した。5試合連続のDNP-CDと右ハムストリングの痛みによる1試合欠場を経て、11月18日以来の出場で9分プレーし、4得点・4リバウンド・2アシストでプラスマイナス＋9を記録した。ブルズは104-116で敗れた。一方、ハムストリングの負傷から復帰したニコ・クラクストンは先発に戻さず、セカンドユニットでの起用を続ける方針。代わりに先発を務めるジェイレン・スミスの好調を受け、ティアゴ・スプリッターHCは当面スミスを先発に据え置く。",
+      "summaryEn": "Bulls forward Leonard Miller returned to the rotation against the Cavaliers. After five straight DNP-CDs and a one-game absence with right hamstring soreness, he played nine minutes in his first action since November 18, finishing with four points, four rebounds and two assists and a plus-9. The Bulls lost 116-104. Meanwhile, the Bulls will keep Nic Claxton in the second unit rather than restoring him to the starting lineup after his return from a hamstring injury. Jalen Smith has played well as the starter, so head coach Tiago Splitter is sticking with Smith for now.",
       "related": [
         {
           "label": "Yardbarker",
           "url": "https://www.yardbarker.com/nba/articles/bulls_21_turnovers_jarrett_allens_22_points_end_four_game_win_streak_in_116_104_loss_to_cavaliers/s1_16931_44661658"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261205-claxton-second-unit",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ニコ・クラクストン、セカンドユニット起用が継続へ　スミスが先発を維持",
-      "headlineEn": "Nic Claxton to stay in second unit as Jalen Smith keeps starting job",
-      "date": "2026-12-05",
-      "time": "00:26",
-      "ts": "2026-12-05T00:26:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html",
-      "reporter": "Joe Cowley",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "ブルズはハムストリングの負傷から復帰したニコ・クラクストンを先発に戻さず、セカンドユニットでの起用を続ける方針。代わりに先発を務めるジェイレン・スミスの好調を受け、ティアゴ・スプリッターHCは当面スミスを先発に据え置く。",
-      "summaryEn": "The Bulls will keep Nic Claxton in the second unit rather than restoring him to the starting lineup after his return from a hamstring injury. Jalen Smith has played well as the starter, so head coach Tiago Splitter is sticking with Smith for now.",
-      "related": [
+        },
         {
           "label": "Bleacher Nation",
           "url": "https://www.bleachernation.com/bulls/2026/12/02/splitter-progress-report/"
