@@ -220,7 +220,7 @@ window.NBA_FEED = {
    "teams": [
     "SAC"
    ],
-   "headline": "キングス、ラビーン、サボニス、モンクの3人をトレードで放出可能に　ダリウス・アカフJr.中心に再建へ",
+   "headline": "キングス、ラビーン、サボニス、モンクの3人をトレードで放出可能に　ダリウス・エイカフJr.中心に再建へ",
    "headlineEn": "Kings expected to make LaVine, Sabonis and Monk available before trade deadline",
    "date": "2026-12-04",
    "time": "02:25",
@@ -229,7 +229,7 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/",
    "category": "トレード",
    "top": false,
-   "summary": "クリスティHCの解任後もキングスの方針は変わらず、ダリウス・アカフJr.を中心とした全面的な再建モードに入っている。ESPNによると、リーグ関係者はザック・ラビーン（今季約4,890万ドルの満了契約）、ドマンタス・サボニス（来季約4,860万ドルが残る）、マリク・モンク（来季約2,150万ドルの選手オプション付き）の3人がトレード期限までに放出可能とみており、GMのスコット・ペリー氏がロースターの再編を次の段階へ進めている。なおラビーン本人は11月28日に退団希望の報道を自ら否定している。",
+   "summary": "クリスティHCの解任後もキングスの方針は変わらず、ダリウス・エイカフJr.を中心とした全面的な再建モードに入っている。ESPNによると、リーグ関係者はザック・ラビーン（今季約4,890万ドルの満了契約）、ドマンタス・サボニス（来季約4,860万ドルが残る）、マリク・モンク（来季約2,150万ドルの選手オプション付き）の3人がトレード期限までに放出可能とみており、GMのスコット・ペリー氏がロースターの再編を次の段階へ進めている。なおラビーン本人は11月28日に退団希望の報道を自ら否定している。",
    "summaryEn": "The Kings remain in full rebuild mode around Darius Acuff Jr. even after firing Doug Christie. According to ESPN, league sources expect Zach LaVine (on an expiring deal worth about $48.9 million), Domantas Sabonis (owed about $48.6 million next season) and Malik Monk (holding a player option worth about $21.5 million for next season) to be available in trade talks leading up to the deadline, as GM Scott Perry moves the roster into the next stage of a rebuild. LaVine himself denied reports that he wants out on November 28.",
    "related": [
     {
@@ -1900,7 +1900,7 @@ window.NBA_FEED = {
    "teams": [
     "SAC"
    ],
-   "headline": "新人ダリウス・アカフ、20試合でジョーダン以来の数字",
+   "headline": "新人ダリウス・エイカフ、20試合でジョーダン以来の数字",
    "headlineEn": "Rookie Darius Acuff Jr. posting numbers not seen since Jordan",
    "date": "2026-12-02",
    "time": "22:18",
@@ -1909,7 +1909,7 @@ window.NBA_FEED = {
    "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
    "category": "話題",
    "top": false,
-   "summary": "キングスの新人ダリウス・アカフが、キャリア20試合で通算503得点に到達した。デビュー20試合での500得点超えは1984年のマイケル・ジョーダン（506得点）以来で、30得点ゲーム7回は1979-80シーズン以降の新人最多記録（ジョーダンとアイバーソンの6回を更新）。平均25.2得点・7.2アシストと新人離れした数字を残している。",
+   "summary": "キングスの新人ダリウス・エイカフが、キャリア20試合で通算503得点に到達した。デビュー20試合での500得点超えは1984年のマイケル・ジョーダン（506得点）以来で、30得点ゲーム7回は1979-80シーズン以降の新人最多記録（ジョーダンとアイバーソンの6回を更新）。平均25.2得点・7.2アシストと新人離れした数字を残している。",
    "summaryEn": "Kings rookie Darius Acuff Jr. reached 503 total points in his first 20 career games, the first 500-point start since Michael Jordan scored 506 in 1984. His seven 30-point games are the most by a rookie through 20 games since 1979-80, passing Jordan and Allen Iverson (six each), while averaging 25.2 points and 7.2 assists.",
    "related": [
     {
@@ -2407,7 +2407,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T12:17:07+09:00",
+ "updatedAt": "2026-12-04T12:20:52+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
