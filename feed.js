@@ -1,6 +1,39 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261205-suns-peat-fleming-recalled",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "サンズ、ピートとフレミングをGリーグからリコール",
+      "headlineEn": "Suns recall Koa Peat and Rasheer Fleming from G League",
+      "date": "2026-12-05",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/the-suns-have-recalled-rasheer-fleming-and-koa-peat/93086784007/",
+      "summary": "サンズが、バレー・サンズへ派遣していたピートとフレミングを公式にリコールした。ピートは派遣先でのGリーグ戦で23得点・10リバウンドのダブルダブル、フレミングは14得点・6リバウンド・2アシスト・3スティール・2ブロックを記録していた。",
+      "summaryEn": "The Suns officially recalled Peat and Fleming from the Valley Suns. Peat posted a 23-point, 10-rebound double-double in the G League game, while Fleming recorded 14 points, six rebounds, two assists, three steals and two blocks."
+    },
+    {
+      "id": "gh-20261205-embiid-didnt-want-basketball",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "エンビード、過去2年は「バスケのそばにいたくなかった」と明かす",
+      "headlineEn": "Embiid says he 'didn't want to be around basketball' over past couple of years",
+      "date": "2026-12-05",
+      "category": "話題",
+      "top": false,
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/",
+      "summary": "エンビードはホークスとのNBAカップ準々決勝を前に、過去2年間は怪我の影響でバスケやジムのそばにいたくなかったと明かした。一方で今季のシクサーズについては「このグループには独特の絆がある」と語り、「勝ちたい、正しいプレーをしたい選手たちのちょうどいい組み合わせ」があると話した。",
+      "summaryEn": "Embiid said ahead of the Sixers' NBA Cup quarterfinal against the Hawks that for the past couple of years he \"didn't want to be around basketball\" or the gym because of what he was dealing with injury-wise. He said the new-look Sixers have \"a unique bond\" and \"the right mix of guys that want to win and play the right way.\""
+    },
+    {
       "id": "gh-20261205-davis-wizards-crossroads",
       "level": "rumor",
       "teams": [
@@ -2567,7 +2600,7 @@ window.NBA_FEED = {
       ]
     }
   ],
-  "updatedAt": "2026-12-05T01:56:40+09:00",
+  "updatedAt": "2026-12-05T02:14:47+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
