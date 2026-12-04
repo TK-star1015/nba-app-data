@@ -52,7 +52,13 @@
       "category": "分析",
       "top": false,
       "summary": "ESPNのアンソニー・スレイター記者によると、キングスが2024年12月にマイク・ブラウンHCを解任した際、ドマンタス・サボニスとマリク・モンクがダグ・クリスティー氏の昇格を後押しした。モンクはブラウン構想のベンチスコアラーではなく大きな役割を望み、サボニスはクリスティー氏をワークアウトコーチとして信頼していたという。だが両者とクリスティー氏の関係はその後悪化し、モンクの出場時間も昨季平均22分から今季16.7分に減少。GMのスコット・ペリー氏は2勝19敗のスタートを受けてクリスティー氏を解任し、両人事の責任を認めた。",
-      "summaryEn": "Per ESPN's Anthony Slater, Domantas Sabonis and Malik Monk pushed for Doug Christie to replace Mike Brown when the Kings fired Brown in December 2024. Monk wanted a bigger role than Brown's bench-scorer plan, while Sabonis trusted Christie as his workout coach. Their relationships with Christie later soured, and Monk's minutes fell from 22.0 last season to 16.7 this season. GM Scott Perry fired Christie after a 2-19 start and took responsibility for both hires."
+      "summaryEn": "Per ESPN's Anthony Slater, Domantas Sabonis and Malik Monk pushed for Doug Christie to replace Mike Brown when the Kings fired Brown in December 2024. Monk wanted a bigger role than Brown's bench-scorer plan, while Sabonis trusted Christie as his workout coach. Their relationships with Christie later soured, and Monk's minutes fell from 22.0 last season to 16.7 this season. GM Scott Perry fired Christie after a 2-19 start and took responsibility for both hires.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-monk-sabonis-brown-ranadive-more.html"
+        }
+      ]
     },
     {
       "id": "gh-20261204-larsson-wont-return-wizards",
@@ -2561,7 +2567,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T01:45:58+09:00",
+  "updatedAt": "2026-12-05T01:56:40+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
