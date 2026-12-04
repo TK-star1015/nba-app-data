@@ -201,8 +201,8 @@
    "category": "話題",
    "minor": false,
    "top": true,
-   "summary": "キングスがダグ・クリスティHCの解任を正式に発表した。アソシエイトHCのマイク・ウッドソン氏が暫定HCに就く。キングスは2勝19敗でリーグ最下位に沈み、直近14試合で13敗と低迷していた。GMのスコット・ペリー氏はシーズン終了後に正式な後任探しを本格化させる見通しで、ESPNのシャムズ・シャラニア記者によるとトム・シボドー氏が有力候補とされている。クリスティ氏は解任後にSNSで声明を出し、選手・HCとして25年以上関わったサクラメントへの感謝を綴った。",
-   "summaryEn": "The Kings have officially announced the firing of head coach Doug Christie and named associate head coach Mike Woodson interim head coach. Sacramento is 2-19, worst in the league, having lost 13 of its last 14 games. General manager Scott Perry is expected to conduct an extensive search for a full-time replacement after the season, with Tom Thibodeau considered a strong candidate, according to ESPN's Shams Charania. Christie later posted a farewell letter on social media, thanking the team, the fans and the city of Sacramento.",
+   "summary": "キングスがダグ・クリスティHCの解任を正式に発表した。アソシエイトHCのマイク・ウッドソン氏が暫定HCに就く。キングスは2勝19敗でリーグ最下位に沈み、直近14試合で13敗と低迷していた。GMのスコット・ペリー氏はシーズン終了後に正式な後任探しを本格化させる見通しで、ESPNのシャムズ・シャラニア記者によるとトム・シボドー氏が有力候補とされている。クリスティ氏は解任後にSNSで声明を出し、選手・HCとして25年以上関わったサクラメントへの感謝を綴った。ペリー氏は解任の説明の中で、新人ダリウス・エイカフJr.について「彼を中心にチームを作ることが最優先だ」と明言し、その方針が後任探しの大きな指針になるとも語った。",
+   "summaryEn": "The Kings have officially announced the firing of head coach Doug Christie and named associate head coach Mike Woodson interim head coach. Sacramento is 2-19, worst in the league, having lost 13 of its last 14 games. General manager Scott Perry is expected to conduct an extensive search for a full-time replacement after the season, with Tom Thibodeau considered a strong candidate, according to ESPN's Shams Charania. Christie later posted a farewell letter on social media, thanking the team, the fans and the city of Sacramento. Explaining the decision, Perry said of rookie Darius Acuff Jr. that \"building around him is going to be our top priority,\" adding that it will help guide a big part of the coaching search.",
    "related": [
     {
      "label": "Bluesky",
@@ -211,6 +211,10 @@
     {
      "label": "X",
      "url": "https://x.com/TheDougChristie/status/2128555965566099907"
+    },
+    {
+     "label": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/scott-perry-doug-christie-firing/1985423/"
     }
    ]
   },
@@ -2407,7 +2411,7 @@
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T12:20:52+09:00",
+ "updatedAt": "2026-12-04T12:30:36+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
