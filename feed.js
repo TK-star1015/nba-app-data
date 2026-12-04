@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261205-rss-nets-notes",
+      "level": "reported",
+      "provisional": true,
+      "teams": [
+        "BKN"
+      ],
+      "headline": "ネッツ番記者が提言　ブラウン中心の攻撃へ転換を",
+      "headlineEn": "Nets beat writer: build the offense around Brown",
+      "summary": "水曜のサンダー戦でマイケル・ポーターJr.が35得点、新人マイケル・ブラウンJr.がキャリアベストの24得点を挙げて勝利に貢献した。ニューヨーク・ポストのブライアン・ルイスは、ブラウンの活躍を受けてネッツはブラウンを中心に据え、ジュリアス・ランドルのアイソレーション偏重から脱するべきだと主張している。ヘッドコーチのジョルディ・フェルナンデスは、ブラウンとエゴール・デミンを同時に起用しない理由についても説明した。",
+      "summaryEn": "Michael Porter Jr. scored 35 and rookie Mikel Brown Jr. had a career-best 24 in Wednesday's win over the Thunder. New York Post's Brian Lewis argues the Nets should build the offense around Brown and move away from Julius Randle's iso-heavy style. Head coach Jordi Fernandez also explained why he hasn't paired Brown with Egor Demin yet.",
+      "date": "2026-12-05",
+      "time": "07:26",
+      "ts": "2026-12-05T07:26:05+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-porter-brown-wolf-demin.html",
+      "category": "分析",
+      "top": false
+    },
+    {
       "id": "gh-20261205-kawhi-leonard-cleared-contact",
       "level": "reported",
       "teams": [
@@ -2408,7 +2427,7 @@ window.NBA_FEED = {
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T06:57:12+09:00",
+  "updatedAt": "2026-12-05T07:29:35+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
