@@ -1,6 +1,84 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-hankins-steps-down",
+      "level": "rumor",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ブレイザーズのデウェイン・ハンクインズ社長が月末で退任へ　5年間在職",
+      "headlineEn": "Trail Blazers president Dewayne Hankins to step down at month's end",
+      "date": "2026-12-05",
+      "time": "03:59",
+      "ts": "2026-12-05T03:59:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/trail-blazers-president-dewayne-hankins-steps-down/93089161007/",
+      "reporter": "Joe Freeman",
+      "category": "話題",
+      "top": false,
+      "summary": "ブレイザーズのデウェイン・ハンクインズ社長が、月末で組織を離れ新たな仕事に就く見通しだと、ジ・オレゴニアンのジョー・フリーマン記者がチーム関係者の話として伝えた。ハンクインズ氏は2021年11月からビジネス部門の社長を務め、5年間在職した。",
+      "summaryEn": "Trail Blazers president Dewayne Hankins is leaving the organization at the end of the month for a new job, Joe Freeman of The Oregonian reported, citing a team source. Hankins has served as president of business operations since November 2021, five years in the role."
+    },
+    {
+      "id": "gh-20261205-harris-gleague-practice",
+      "level": "rumor",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "トバイアス・ハリス、Gリーグでリハビリ練習　今朝のシュートアラウンドにフル参加",
+      "headlineEn": "Tobias Harris practices with Austin Spurs, fully joins shootaround",
+      "date": "2026-12-05",
+      "time": "03:59",
+      "ts": "2026-12-05T03:59:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/tobias-harris-practiced-with-the-austin-spurs/93089158007/",
+      "reporter": "Tom Orsborn",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズのトバイアス・ハリスが、Gリーグのオースティン・スパーズに派遣されて前日に練習し、チームとともにダラスへ移動したと、サンアントニオ・エクスプレス・ニュースのトム・オズボーン記者が伝えた。今朝のシュートアラウンドにはフル参加した。トレーニングキャンプでの左ふくらはぎの肉離れで今季デビューはまだで、ミッチ・ジョンソンHCに今夜、最新情報を聞く予定だ。",
+      "summaryEn": "Spurs forward Tobias Harris practiced with the G League's Austin Spurs yesterday on assignment, then traveled with the team to Dallas, Tom Orsborn of the San Antonio Express-News reported. Harris fully participated in this morning's shootaround. He has yet to make his season debut after straining his left calf in training camp, and Orsborn plans to ask head coach Mitch Johnson for an update tonight."
+    },
+    {
+      "id": "gh-20261205-furphy-boom-game",
+      "level": "rumor",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ジョニー・ファーフィー、Gリーグのブームでプレーへ　ペイサーズ復帰近づく",
+      "headlineEn": "Johnny Furphy set to play for the Boom as Pacers return nears",
+      "date": "2026-12-05",
+      "time": "03:46",
+      "ts": "2026-12-05T03:46:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/johnny-furphy-is-expecting-to-play-for-the-boom/93088922007/",
+      "reporter": "Dustin Dopirak",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペイサーズのジョニー・ファーフィーが、近くGリーグのノーブルズビル・ブームでプレーする見込みだと、カーライルHCが明かした。2月の右膝前十字靭帯断裂から回復中で、ここ数週間は練習のためブームに何度も派遣されていた。復帰が近づいているという。",
+      "summaryEn": "Pacers wing Johnny Furphy is expected to play for the G League's Noblesville Boom soon, head coach Rick Carlisle said, as he nears a return to the Pacers. Furphy has been recovering from a torn right ACL suffered in February and has been assigned to the Boom several times in recent weeks to practice."
+    },
+    {
+      "id": "gh-20261205-butler-longterm-warriors",
+      "level": "rumor",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ウォリアーズ、バトラーとの長期契約も視野　復帰後の活躍が条件",
+      "headlineEn": "Warriors open to long-term deal with Jimmy Butler if he returns to form",
+      "date": "2026-12-05",
+      "time": "03:40",
+      "ts": "2026-12-05T03:40:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/warriors-open-to-long-term-partnership-with-jimmy-butler-if-he-returns-to-impactful-form/93088816007/",
+      "reporter": "Anthony Slater",
+      "category": "契約",
+      "top": false,
+      "summary": "ウォリアーズが、ジミー・バトラーとの長期契約も視野に入れていると、ESPNのアンソニー・スレイター記者が動画番組で語った。バトラーを慎重に扱ってきた理由の一つは、復帰後に本来の力を発揮できるという見立てがあるためで、5200万ドルの満了契約を抱えるバトラーが活躍すれば長期的な関係もあり得るという。バトラーは1月に右膝前十字靭帯を断裂し、復帰を目指している。",
+      "summaryEn": "The Warriors are open to a long-term partnership with Jimmy Butler if he returns to impactful form, ESPN's Anthony Slater said on a video show. Slater said part of the reason Golden State has been protective of Butler is the belief he can return to form, and with Butler on a $52 million expiring deal, a long-term partnership is possible if he does. Butler tore his right ACL in January and is working toward a return."
+    },
+    {
       "id": "gh-20261205-suns-peat-fleming-recalled",
       "level": "reported",
       "teams": [
@@ -652,8 +730,8 @@
       "teams": [
         "IND"
       ],
-      "headline": "クエントン・ジャクソン、左足の負傷でホークス戦に復帰せず　X線検査は陰性",
-      "headlineEn": "Quenton Jackson won't return vs. Hawks with left foot injury; X-rays negative",
+      "headline": "クエントン・ジャクソン、ジョーンズ骨折と診断　10〜12週間離脱へ",
+      "headlineEn": "Quenton Jackson diagnosed with Jones fracture, out 10-12 weeks",
       "date": "2026-12-03",
       "time": "12:05",
       "ts": "2026-12-03T12:05:44+09:00",
@@ -662,12 +740,16 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦の第3クォーターに左足を痛めてロッカールームへ下がり、そのまま復帰しなかった。ベンチから出場し14分プレーしたところでの負傷だった。試合後のX線検査は陰性で、カーライルHCが明かした。今後はデイ・トゥ・デイ扱いとなる。",
-      "summaryEn": "Pacers guard Quenton Jackson left the Hawks game in the third quarter after jamming his left foot and did not return. He had logged 14 minutes off the bench before exiting. X-rays were negative, head coach Rick Carlisle said afterward. Jackson is now listed as day-to-day.",
+      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦で痛めた左足の精密検査で第5中足骨基部の骨折（ジョーンズ骨折）と診断された。試合後のX線検査は陰性だったが、その後の検査で判明した。金曜の練習はウォーキングブーツ姿で、カーライルHCは10〜12週間の離脱を見込んでおり、治療方針は検討中だ。",
+      "summaryEn": "Pacers guard Quenton Jackson has been diagnosed with a Jones fracture — a break near the base of the fifth metatarsal in his left foot — after further evaluation of the injury he suffered against the Hawks. X-rays taken after the game were negative, but the fracture was found in follow-up testing. Jackson wore a walking boot at Friday's practice, and head coach Rick Carlisle estimated a 10-to-12-week absence while treatment options are still being evaluated.",
       "related": [
         {
           "label": "Bluesky",
           "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3qemz3sj226"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html"
         }
       ]
     },
@@ -2600,7 +2682,7 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-05T02:14:47+09:00",
+  "updatedAt": "2026-12-05T04:19:26+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
