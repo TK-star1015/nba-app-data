@@ -119,8 +119,14 @@ window.NBA_FEED = {
    "category": "話題",
    "minor": false,
    "top": false,
-   "summary": "ESPNのシャムズ・シャラニア記者によると、キングスのマリク・モンクは月曜のペリカンズ戦で途中出場を拒否し、チームから「軽微な」罰金を科された。モンクはその試合と水曜のサンズ戦を欠場し、今季初のDNP-CDが2試合続いた。今季のモンクは平均8.2得点、フィールドゴール成功率38.3%とルーキーイヤー以来の低調で、2024年に結んだ4年7800万ドルの契約3年目を迎えている。",
-   "summaryEn": "According to ESPN's Shams Charania, Kings guard Malik Monk refused to check into Monday's game against the Pelicans, and the team assessed him a 'minimal' fine. Monk sat out that game and Wednesday's contest in Phoenix, his first two DNP-CDs of the season. He is averaging just 8.2 points on 38.3% shooting, his lowest scoring output since his rookie year, in the third season of the four-year, $78 million contract he signed in 2024."
+   "summary": "ESPNのシャムズ・シャラニア記者によると、キングスのマリク・モンクは月曜のペリカンズ戦で途中出場を拒否し、チームから「軽微な」罰金を科された。モンクはその試合と水曜のサンズ戦を欠場し、今季初のDNP-CDが2試合続いた。今季のモンクは平均8.2得点、フィールドゴール成功率38.3%とルーキーイヤー以来の低調で、2024年に結んだ4年7800万ドルの契約3年目を迎えている。GMのスコット・ペリー氏は木曜、試合への出場拒否は「受け入れられない」と述べ、モンクの処遇は新任のウッドソン暫定HCに委ねるとした。",
+   "summaryEn": "According to ESPN's Shams Charania, Kings guard Malik Monk refused to check into Monday's game against the Pelicans, and the team assessed him a 'minimal' fine. Monk sat out that game and Wednesday's contest in Phoenix, his first two DNP-CDs of the season. He is averaging just 8.2 points on 38.3% shooting, his lowest scoring output since his rookie year, in the third season of the four-year, $78 million contract he signed in 2024. Kings GM Scott Perry said Thursday that refusing to enter a game is 'not acceptable,' adding that Monk's role now rests with interim coach Mike Woodson.",
+   "related": [
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288488/Kings-GM-Scott-Perry-Calls-Refusing-To-Enter-Game-Not-Acceptable-Amid-Malik-Monk-Report"
+    }
+   ]
   },
   {
    "id": "gh-20261204-williams-out-jazz",
@@ -239,6 +245,10 @@ window.NBA_FEED = {
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288487/Kings-To-Shop-LaVine-Sabonis-Monk-As-Rebuild-Centers-On-Darius-Acuff-Jr"
     }
    ]
   },
@@ -2411,7 +2421,7 @@ window.NBA_FEED = {
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-04T12:30:36+09:00",
+ "updatedAt": "2026-12-04T14:25:55+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
