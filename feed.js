@@ -2610,6 +2610,56 @@ window.NBA_FEED = {
    "top": false
   },
   {
+   "id": "gh-20261204-gossip-monk-facetime-westbrook",
+   "level": "gossip",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
+   "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
+   "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
+   "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T10:35:37+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261204-gossip-draya-michele-504",
+   "level": "gossip",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
+   "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
+   "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
+   "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
+   "date": "2026-12-04",
+   "ts": "2026-12-04T00:09:18+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261204-gossip-reid-shoves-miller",
+   "level": "gossip",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ナズ・リード、味方のブランドン・ミラーを突き飛ばす　映像が拡散",
+   "headlineEn": "Naz Reid shoves teammate Brandon Miller as clip goes viral",
+   "summary": "セルティックス戦の終了間際、ホーネッツのナズ・リードが味方のブランドン・ミラーを突き飛ばす場面が映像で拡散した。ミラーが倒れたリードを助け起こした直後の出来事で、連敗中のチームの空気を映す一幕としてファンの話題を呼んだ。試合はセルティックスが105-99で勝利した。",
+   "summaryEn": "A clip of Hornets forward Naz Reid shoving teammate Brandon Miller late in the loss to the Celtics went viral. It came right after Miller helped Reid back to his feet, and fans seized on it as a snapshot of a locker room worn down by losing. Boston won 105-99.",
+   "date": "2026-12-03",
+   "sourceName": "Last Word on Sports",
+   "url": "https://lastwordonsports.com/basketball/2026/12/02/naz-reid-shoves-brandon-miller/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261123-feature-lamelo-hello",
    "level": "feature",
    "teams": [
@@ -2663,7 +2713,7 @@ window.NBA_FEED = {
    "summaryEn": "Harden had been listed as questionable due to illness, but the NBA's official injury report (7:30 p.m. ET edition, Dec. 3) upgraded him to available. He is expected to play in Thursday's game at Chicago. He missed Wednesday's game against the Pacers due to the same illness."
   }
  ],
- "updatedAt": "2026-12-04T11:22:00+09:00",
+ "updatedAt": "2026-12-04T11:26:33+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
@@ -2709,4 +2759,5 @@ window.NBA_FEED = {
   "gh-20261201-mcconnell-questionable-cavaliers",
   "gh-20261203-gobert-questionable-clippers"
  ]
-};
+}
+;
