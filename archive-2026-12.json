@@ -2,6 +2,50 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261202-jakucionis-gleague-herd",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カスパラス・ヤクチョニス、Gリーグのウィスコンシン・ハードへ派遣",
+      "headlineEn": "Kasparas Jakucionis assigned to Wisconsin Herd of G League",
+      "date": "2026-12-02",
+      "time": "08:15",
+      "ts": "2026-12-02T08:15:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kasparas-jakucionis-assigned-to-the-wisconsin-herd",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "バックスのカスパラス・ヤクチョニスが、Gリーグのウィスコンシン・ハードへ派遣された。左足首の腱鞘炎で火曜スパーズ戦を欠場していた。",
+      "summaryEn": "Bucks guard Kasparas Jakucionis has been assigned to the Wisconsin Herd of the G League. He missed Tuesday's game against the Spurs with left ankle tenosynovitis."
+    },
+    {
+      "id": "gh-20261202-sasser-out-magic",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーカス・サッサー、木曜マジック戦を欠場へ　左後脛骨筋の腱障害",
+      "headlineEn": "Marcus Sasser out Wednesday vs. Magic with left tibialis posterior tendinopathy",
+      "date": "2026-12-02",
+      "time": "08:13",
+      "ts": "2026-12-02T08:13:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/marcus-sasser-knee-ruled-out-wednesday-vs-orl",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのマーカス・サッサーが、左後脛骨筋の腱障害のため日本時間12月3日（木）のマジック戦を欠場する。NBA公式インジャリーレポートの最新版（米東部12月1日午後6時版）にも新規掲載された。",
+      "summaryEn": "Mavericks guard Marcus Sasser is out for Wednesday's game against the Magic (Thursday in Japan) with left tibialis posterior tendinopathy. He was newly listed in the latest edition of the NBA's official injury report (6 p.m. ET, Dec. 1).",
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_00PM.pdf"
+        }
+      ]
+    },
+    {
       "id": "gh-20261202-wembanyama-harper-available-raptors",
       "level": "reported",
       "teams": [
