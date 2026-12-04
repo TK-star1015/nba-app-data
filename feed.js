@@ -1,38 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261205-gossip-strus-swift-suite",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
-      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
-      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
-      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
-      "date": "2026-12-04",
-      "ts": "2026-12-04T17:34:37+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261205-gossip-porter-60minutes-confession",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ジョンタイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
-      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
-      "summary": "賭博関与で永久追放されたジョンタイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
-      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
-      "date": "2026-12-05",
-      "ts": "2026-12-05T04:11:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261205-hankins-steps-down",
       "level": "rumor",
       "teams": [
@@ -111,39 +79,6 @@ window.NBA_FEED = {
       "summaryEn": "The Warriors are open to a long-term partnership with Jimmy Butler if he returns to impactful form, ESPN's Anthony Slater said on a video show. Slater said part of the reason Golden State has been protective of Butler is the belief he can return to form, and with Butler on a $52 million expiring deal, a long-term partnership is possible if he does. Butler tore his right ACL in January and is working toward a return."
     },
     {
-      "id": "gh-20261205-suns-peat-fleming-recalled",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "サンズ、ピートとフレミングをGリーグからリコール",
-      "headlineEn": "Suns recall Koa Peat and Rasheer Fleming from G League",
-      "date": "2026-12-05",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/the-suns-have-recalled-rasheer-fleming-and-koa-peat/93086784007/",
-      "summary": "サンズが、バレー・サンズへ派遣していたピートとフレミングを公式にリコールした。ピートは派遣先でのGリーグ戦で23得点・10リバウンドのダブルダブル、フレミングは14得点・6リバウンド・2アシスト・3スティール・2ブロックを記録していた。",
-      "summaryEn": "The Suns officially recalled Peat and Fleming from the Valley Suns. Peat posted a 23-point, 10-rebound double-double in the G League game, while Fleming recorded 14 points, six rebounds, two assists, three steals and two blocks."
-    },
-    {
-      "id": "gh-20261205-embiid-didnt-want-basketball",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "エンビード、過去2年は「バスケのそばにいたくなかった」と明かす",
-      "headlineEn": "Embiid says he 'didn't want to be around basketball' over past couple of years",
-      "date": "2026-12-05",
-      "category": "話題",
-      "top": false,
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/",
-      "summary": "エンビードはホークスとのNBAカップ準々決勝を前に、過去2年間は怪我の影響でバスケやジムのそばにいたくなかったと明かした。一方で今季のシクサーズについては「このグループには独特の絆がある」と語り、「勝ちたい、正しいプレーをしたい選手たちのちょうどいい組み合わせ」があると話した。",
-      "summaryEn": "Embiid said ahead of the Sixers' NBA Cup quarterfinal against the Hawks that for the past couple of years he \"didn't want to be around basketball\" or the gym because of what he was dealing with injury-wise. He said the new-look Sixers have \"a unique bond\" and \"the right mix of guys that want to win and play the right way.\""
-    },
-    {
       "id": "gh-20261205-davis-wizards-crossroads",
       "level": "rumor",
       "teams": [
@@ -179,6 +114,36 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261205-miller-returns-cavaliers",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "レナード・ミラーがローテーション復帰　クラクストンはセカンドユニット継続へ",
+      "headlineEn": "Leonard Miller back in Bulls rotation; Claxton to stay in second unit",
+      "date": "2026-12-05",
+      "time": "00:26",
+      "ts": "2026-12-05T00:26:27+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html",
+      "reporter": "Joe Cowley",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズのレナード・ミラーがキャバリアーズ戦でローテーションに復帰した。5試合連続のDNP-CDと右ハムストリングの痛みによる1試合欠場を経て、11月18日以来の出場で9分プレーし、4得点・4リバウンド・2アシストでプラスマイナス＋9を記録した。ブルズは104-116で敗れた。一方、ハムストリングの負傷から復帰したニコ・クラクストンは先発に戻さず、セカンドユニットでの起用を続ける方針。代わりに先発を務めるジェイレン・スミスの好調を受け、ティアゴ・スプリッターHCは当面スミスを先発に据え置く。",
+      "summaryEn": "Bulls forward Leonard Miller returned to the rotation against the Cavaliers. After five straight DNP-CDs and a one-game absence with right hamstring soreness, he played nine minutes in his first action since November 18, finishing with four points, four rebounds and two assists and a plus-9. The Bulls lost 116-104. Meanwhile, the Bulls will keep Nic Claxton in the second unit rather than restoring him to the starting lineup after his return from a hamstring injury. Jalen Smith has played well as the starter, so head coach Tiago Splitter is sticking with Smith for now.",
+      "related": [
+        {
+          "label": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/bulls_21_turnovers_jarrett_allens_22_points_end_four_game_win_streak_in_116_104_loss_to_cavaliers/s1_16931_44661658"
+        },
+        {
+          "label": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/bulls/2026/12/02/splitter-progress-report/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261205-sabonis-monk-pushed-christie",
       "level": "reported",
       "teams": [
@@ -202,6 +167,54 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-monk-sabonis-brown-ranadive-more.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261205-gossip-porter-60minutes-confession",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ジョンタイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
+      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
+      "summary": "賭博関与で永久追放されたジョンタイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
+      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T04:11:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-suns-peat-fleming-recalled",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "サンズ、ピートとフレミングをGリーグからリコール",
+      "headlineEn": "Suns recall Koa Peat and Rasheer Fleming from G League",
+      "date": "2026-12-05",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/the-suns-have-recalled-rasheer-fleming-and-koa-peat/93086784007/",
+      "summary": "サンズが、バレー・サンズへ派遣していたピートとフレミングを公式にリコールした。ピートは派遣先でのGリーグ戦で23得点・10リバウンドのダブルダブル、フレミングは14得点・6リバウンド・2アシスト・3スティール・2ブロックを記録していた。",
+      "summaryEn": "The Suns officially recalled Peat and Fleming from the Valley Suns. Peat posted a 23-point, 10-rebound double-double in the G League game, while Fleming recorded 14 points, six rebounds, two assists, three steals and two blocks."
+    },
+    {
+      "id": "gh-20261205-embiid-didnt-want-basketball",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "エンビード、過去2年は「バスケのそばにいたくなかった」と明かす",
+      "headlineEn": "Embiid says he 'didn't want to be around basketball' over past couple of years",
+      "date": "2026-12-05",
+      "category": "話題",
+      "top": false,
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/",
+      "summary": "エンビードはホークスとのNBAカップ準々決勝を前に、過去2年間は怪我の影響でバスケやジムのそばにいたくなかったと明かした。一方で今季のシクサーズについては「このグループには独特の絆がある」と語り、「勝ちたい、正しいプレーをしたい選手たちのちょうどいい組み合わせ」があると話した。",
+      "summaryEn": "Embiid said ahead of the Sixers' NBA Cup quarterfinal against the Hawks that for the past couple of years he \"didn't want to be around basketball\" or the gym because of what he was dealing with injury-wise. He said the new-look Sixers have \"a unique bond\" and \"the right mix of guys that want to win and play the right way.\""
     },
     {
       "id": "gh-20261204-larsson-wont-return-wizards",
@@ -475,6 +488,23 @@ window.NBA_FEED = {
       "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game."
     },
     {
+      "id": "gh-20261205-gossip-strus-swift-suite",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
+      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
+      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
+      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T17:34:37+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261204-thompson-passes-allen-threes",
       "level": "reported",
       "teams": [
@@ -610,6 +640,41 @@ window.NBA_FEED = {
       "date": "2026-12-04",
       "sourceName": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/nba/luka-doncic-skip-bayless-emoji-exchange/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-hart-brunson-roommates",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ハートのブランソンいじりがバズる　「人生交換」トークが80万回再生",
+      "headlineEn": "Hart's Brunson roast goes viral as life-swap joke tops 800K views",
+      "summary": "ニックスのジョシュ・ハートとジェイレン・ブランソンが共同ホストを務めるポッドキャスト「ザ・ルームメイツ・ショー」で、コメディアンのジョン・スチュワートをゲストに迎えた「1週間人生を交換したら」というやり取りの動画がXで80万回以上再生され拡散した。ハートの「ブランソンなら黒人の妻と暮らすのが一番大変だ」という一言に賛否が分かれたが、ブランソンも母親にからめたジョークで切り返した。",
+      "summaryEn": "A clip from 'The Roommates Show' — the podcast co-hosted by Knicks teammates Josh Hart and Jalen Brunson, with comedian Jon Stewart as guest — has topped 800,000 views on X. Asked who would struggle more swapping lives for a week, Hart joked Brunson would have it worse because he'd 'have to deal with a Black wife'; Brunson fired back with a joke about his own mother. Reactions are split between calling it disrespectful and an inside joke blown out of proportion.",
+      "date": "2026-12-04",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/josh-hart-comment-to-brunson-goes-viral-after-podcast-life-swap-joke/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-lethal-shooter-manila",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "GSW",
+        "NYK"
+      ],
+      "headline": "レブロンそっくりさんらがマニラで競演　名シューターとシュート対決",
+      "headlineEn": "LeBron, Curry and Brunson lookalikes team up for a fun shootaround in Manila",
+      "summary": "有名シューティングコーチのクリス・マシューズ（リーサル・シューター）がフィリピン・マニラを訪れ、レブロン・ジェームズ、ステフィン・カリー、ジェイレン・ブランソンのそっくりさん3人と軽快なシュートセッションを行った。「レブロング・ジェームズ」「ステッピング・カリー」「ピノ・ブランソン」と名乗る3人は、各選手の決めポーズも交えて観客を沸かせた。",
+      "summaryEn": "Shooting coach Chris Matthews, better known as Lethal Shooter, flew to Manila for a lighthearted shooting session with Filipino lookalikes of LeBron James, Stephen Curry and Jalen Brunson — playfully dubbed 'LebWrong James,' 'Stepping Curry' and 'Pinot Brunson.' The trio hit shots and broke into each star's signature gestures as the crowd cheered.",
+      "date": "2026-12-04",
+      "ts": "2026-12-04T10:03:45+09:00",
+      "sourceName": "Fastbreak",
+      "url": "https://fastbreak.com.ph/lethal-shooter-trains-filipino-nba-lookalikes-in-fun-manila-shooting-session/hoop-snoop/",
       "genre": "キラキラ",
       "top": false
     },
@@ -2138,343 +2203,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261202-rss-blockbusters-feb",
-      "level": "reported",
-      "provisional": true,
-      "teams": [
-        "WAS",
-        "NOP",
-        "PHI"
-      ],
-      "headline": "2月を待つべきでない大型トレード5案、ESPNが提示",
-      "headlineEn": "ESPN lists five blockbuster trades that shouldn't wait for February",
-      "summary": "トレードシーズンを控え、ESPNが2月の期限まで待たずに実現すべき大型トレード案を5つ挙げた。アンソニー・デイビス、ザイオン・ウィリアムソン、ジョエル・エンビードらが対象として名前が挙がっている。あくまで提案・分析であり、具体的な交渉の報道ではない。",
-      "summaryEn": "With trade season approaching, ESPN laid out five major trades it says should not wait until February's deadline. Anthony Davis, Zion Williamson and Joel Embiid are among the names featured. The piece is a set of proposals and analysis, not a report of actual negotiations.",
-      "date": "2026-12-02",
-      "time": "22:30",
-      "ts": "2026-12-02T22:30:44+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50645819/trade-deadline-anthony-davis-zion-embiid",
-      "category": "分析",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-rss-acuff-jordan",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "新人ダリウス・エイカフ、20試合でジョーダン以来の数字",
-      "headlineEn": "Rookie Darius Acuff Jr. posting numbers not seen since Jordan",
-      "date": "2026-12-02",
-      "time": "22:18",
-      "ts": "2026-12-02T22:18:36+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/kings-darius-acuff-jr-scoring-131836061.html",
-      "category": "話題",
-      "top": false,
-      "summary": "キングスの新人ダリウス・エイカフが、キャリア20試合で通算503得点に到達した。デビュー20試合での500得点超えは1984年のマイケル・ジョーダン（506得点）以来で、30得点ゲーム7回は1979-80シーズン以降の新人最多記録（ジョーダンとアイバーソンの6回を更新）。平均25.2得点・7.2アシストと新人離れした数字を残している。",
-      "summaryEn": "Kings rookie Darius Acuff Jr. reached 503 total points in his first 20 career games, the first 500-point start since Michael Jordan scored 506 in 1984. His seven 30-point games are the most by a rookie through 20 games since 1979-80, passing Jordan and Allen Iverson (six each), while averaging 25.2 points and 7.2 assists.",
-      "related": [
-        {
-          "label": "USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nba/kings/2026/12/02/darius-acuff-jr-michael-jordan-rookie-scoring/92968183007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-rss-lendeborg-curry",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "新人レンデボルグ、カリー不在でNBAを学ぶ",
-      "headlineEn": "Rookie Lendeborg learning NBA life without Curry",
-      "date": "2026-12-02",
-      "time": "22:18",
-      "ts": "2026-12-02T22:18:14+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-rookie-yaxel-lendeborg-learning-131814237.html",
-      "category": "分析",
-      "top": false,
-      "provisional": true,
-      "summary": "ウォリアーズの新人ヤクセル・レンデボルグが、ステフィン・カリー不在の期間にNBAでの生活を学んだと語る。カリーの復帰を前に、スター不在のチームで得た経験を振り返る記事。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg says he has learned what NBA life is like without Stephen Curry, and is ready for the star's return after experiencing the team without him."
-    },
-    {
-      "id": "gh-20261202-rss-jokic-nuggets",
-      "level": "reported",
-      "provisional": true,
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ヨキッチと低迷ナゲッツ、今夏の去就が焦点に",
-      "headlineEn": "Jokic and the struggling Nuggets face questions over his summer future",
-      "summary": "2023年の王者ナゲッツは、オフシーズンに大きな動きがなかったこともありスロースタートに苦しんでいる。ヨキッチは今夏に契約のオプトアウトを選べる可能性があり、その去就が焦点になっている。",
-      "summaryEn": "The 2023 champion Nuggets are off to a slow start after a quiet offseason. Jokic could opt out of his contract this summer, putting his future in focus.",
-      "date": "2026-12-02",
-      "time": "21:25",
-      "ts": "2026-12-02T21:25:59+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50647330/nikola-jokic-future-denver-nuggets-slow-start",
-      "category": "分析",
-      "top": false
-    },
-    {
-      "id": "gh-20261202-rss-power-rankings",
-      "level": "reported",
-      "provisional": true,
-      "headline": "ESPNパワーランキング更新、30チームの課題を分析",
-      "headlineEn": "ESPN updates Power Rankings, examining all 30 teams' weaknesses",
-      "summary": "ESPNが30チームのパワーランキングを更新した。インサイダー陣が各チームの課題を分析している。",
-      "summaryEn": "ESPN has updated its 30-team Power Rankings. The network's insiders examine what's plaguing each team.",
-      "date": "2026-12-02",
-      "time": "21:25",
-      "ts": "2026-12-02T21:25:13+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50655852/nba-power-rankings-lakers-spurs-76ers",
-      "category": "分析",
-      "top": false,
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nba-week-6-power-rankings-124732774.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-josh-green-exits-warriors-ankle",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジョシュ・グリーン、足首の負傷で水曜ウォリアーズ戦の残りを欠場へ",
-      "headlineEn": "Josh Green exits vs. Warriors with ankle injury, will not return",
-      "date": "2026-12-02",
-      "time": "12:32",
-      "ts": "2026-12-02T12:32:27+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/josh-green-will-not-return-against-the-warriors",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ユタ・ジャズのジョシュ・グリーンが、日本時間水曜のウォリアーズ戦で第1クオーター序盤に足首を痛め、足を引きずって退場。そのまま試合に復帰しないことが決まった。NBC Sportsが報じた。グリーンはこの試合に先発出場していた。離脱期間の見通しは示されていない。",
-      "summaryEn": "Utah Jazz guard Josh Green hurt his ankle early in the first quarter of Wednesday's game against the Warriors (JST) and limped off the court. He will not return to the game, NBC Sports reports. Green was in the starting lineup. No timeline for his absence has been given.",
-      "related": [
-        {
-          "label": "X（Eric Spyropoulos）",
-          "url": "https://x.com/EricSpyroNBA/status/2127968284188553485"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-karaban-gleague-stockton",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "アレックス・カラバン、Gリーグのストックトン・キングスへ派遣",
-      "headlineEn": "Alex Karaban assigned to Stockton Kings of G League",
-      "date": "2026-12-02",
-      "time": "11:57",
-      "ts": "2026-12-02T11:57:38+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n3nrb6isa22o",
-      "reporter": "James Ham",
-      "category": "契約",
-      "minor": true,
-      "top": false,
-      "summary": "キングスの新人アレックス・カラバンが、Gリーグのストックトン・キングスへ派遣された。地元記者ジェームズ・ハムの報告。キングスは木曜（日本時間）のサンズ戦を控えており、ザック・ラビーンは右膝の痛みで欠場する見通し。",
-      "summaryEn": "Kings rookie Alex Karaban has been assigned to the Stockton Kings of the G League, per local reporter James Ham. Sacramento hosts the Suns on Wednesday (Thursday JST), with Zach LaVine expected to miss the game with right knee pain."
-    },
-    {
-      "id": "gh-20261202-lavine-out-suns",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "ザック・ラビーン、右膝の膝蓋大腿痛で約2週間後に再評価へ　木曜サンズ戦も欠場",
-      "headlineEn": "Zach LaVine to be re-evaluated in about two weeks for right patellofemoral pain; out Wednesday vs. Suns",
-      "date": "2026-12-02",
-      "time": "09:35",
-      "ts": "2026-12-02T09:35:00+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3ptf3t2xc23",
-      "category": "怪我",
-      "top": false,
-      "summary": "ザック・ラビーンが右膝の膝蓋大腿痛と診断され、MRIの結果を受けて約2週間後に再評価される見通しとなった。水曜（日本時間木曜）のサンズ戦も欠場し、4試合連続の欠場となる。復帰時期は再評価の結果次第。マイケル・スコット氏の報道で、RotoWireも少なくともあと2週間の欠場と伝えている。",
-      "summaryEn": "Zach LaVine has been diagnosed with patellofemoral pain in his right knee and will be re-evaluated in about two weeks following an MRI. He is out for Wednesday's game against the Suns (Thursday JST), his fourth straight absence. His return timeline will depend on the re-evaluation. Per Michael Scotto; RotoWire also reports he will miss at least two more weeks.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/zach-lavine-3597"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288433/Zach-LaVine-Out-2-More-Weeks-With-Knee-Injury"
-        }
-      ],
-      "reporter": "Michael Scotto"
-    },
-    {
-      "id": "gh-20261202-leonard-cleared-live-contact",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "カワイ・レナード、今週中に実戦形式の練習へ復帰見込み　左膝の故障管理",
-      "headlineEn": "Kawhi Leonard expected to be cleared for live contact this week",
-      "date": "2026-12-02",
-      "time": "09:23",
-      "ts": "2026-12-02T09:23:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195",
-      "reporter": "Blake Murphy",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ラプターズのカワイ・レナードは左膝の腫れで10月23日以来欠場が続いているが、ダルコ・ラヤコビッチHCが今週中に実戦形式の練習へ復帰できる見込みだと明かした。復帰が近づいており、復帰まではジェイコビー・ウォルターが先発に残る見通し。",
-      "summaryEn": "Raptors star Kawhi Leonard has been out since October 23 with swelling in his left knee, but head coach Darko Rajakovic said he is expected to be cleared for live contact this week. A return to game action may be close, and Ja'Kobe Walter should remain in the starting lineup until Leonard is cleared to return.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-curry-butler-kawhi-j-brown-thunder.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-barlow-available-grizzlies",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ドミニク・バーロー、水曜グリズリーズ戦に先発で出場へ　腰の故障管理",
-      "headlineEn": "Dominick Barlow to start Tuesday vs. Grizzlies after back injury management",
-      "date": "2026-12-02",
-      "time": "09:22",
-      "ts": "2026-12-02T09:22:00+09:00",
-      "sourceName": "FantasyPros",
-      "url": "https://www.fantasypros.com/nba/news/623970/dominick-barlow-back-available-tuesday.php",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "シクサーズのドミニク・バーローは腰の故障管理で出場可能見込み（プロバブル）とされていたが、水曜（日本時間）のグリズリーズ戦で出場可能（アベイラブル）に格上げされ、先発に入る見通しとなった。",
-      "summaryEn": "76ers big man Dominick Barlow was listed as probable with low back injury management, but he has been upgraded to available for Tuesday's game against the Grizzlies (Wednesday JST) and is set to start.",
-      "related": [
-        {
-          "label": "Sixers Wire",
-          "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/01/sixers-vs-grizzlies-final-playing-status-for-big-man-dominick-barlow/93040344007/"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-barrett-practice-this-week",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "RJ・バレット、練習に復帰　火曜ホーネッツ戦での復帰も視野に",
-      "headlineEn": "RJ Barrett cleared to practice, could return Monday vs. Hornets",
-      "date": "2026-12-02",
-      "time": "09:20",
-      "ts": "2026-12-02T09:20:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/rj-barrett-4767",
-      "reporter": "Michael Grange",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ラプターズのRJ・バレットは右ハムストリングの軽い肉離れから練習への復帰が許可され、早ければ8日（火）のホーネッツ戦で試合復帰する可能性が出てきた。バレットは2週間前に肉離れと診断され、ここまで7試合を欠場している。今季14試合で平均20.9得点、6.4リバウンド、4.3アシストを記録している。",
-      "summaryEn": "Raptors guard RJ Barrett has been cleared to practice after a mild right hamstring strain and could return to game action as soon as Monday against Charlotte. Barrett was diagnosed with the strain two weeks ago and has missed the last seven games. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists in 14 appearances this season."
-    },
-    {
-      "id": "gh-20261202-mavericks-arena-downtown",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "マーベリックス、新アリーナ計画をダウンタウンへ転換　32億ドル規模で2032年夏完成へ",
-      "headlineEn": "Mavericks shift new arena plan downtown in $3.235 billion proposal, eyeing summer 2032 opening",
-      "date": "2026-12-02",
-      "time": "08:44",
-      "ts": "2026-12-02T08:44:00+09:00",
-      "sourceName": "Dallas Sports Journal",
-      "url": "https://dallassportsjournal.com/mavericks-shift-arena-plan-to-site-near-dallas-city-hall-in-3-235-billion-proposal/",
-      "reporter": "Grant Afseth",
-      "category": "話題",
-      "top": false,
-      "summary": "ダラス・モーニングニュースのブラッド・タウンゼンド記者によると、マーベリックスは新アリーナ計画を旧バレービューモール跡地からダラス市庁舎近くへ変更した。48エーカーのスポーツ・エンターテインメント地区の総事業費は32億3,500万ドルで、アリーナ自体は20億ドル規模、チームは30年のリース契約を結んで2032年夏の完成を目指す。市議会は開発合意の交渉権限について採決する予定だったが、記事時点では結果は示されていなかった。12月3日にはダラス市との非拘束の基本合意書（タームシート）の内容も伝わり、オーナーのパトリック・デュモント氏が事業費の73％を負担する見込みだと、アフセス記者が伝えている。",
-      "summaryEn": "The Mavericks have shifted their new arena plan from the former Valley View Mall site to a location near Dallas City Hall, Brad Townsend of The Dallas Morning News reported. The proposed 48-acre sports and entertainment district would cost $3.235 billion, with the $2 billion arena itself under a 30-year lease and a targeted summer 2032 opening. The city council had scheduled a vote on authorizing negotiations, with no result shown at the time of the report. On December 3, details of a nonbinding term sheet with the city of Dallas also emerged, with owner Patrick Dumont expected to fund 73% of the project, Afseth reported.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-aldama-banton-martin-arena-term-sheet.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-jaylin-williams-out-nets",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイリン・ウィリアムズ、腰のけいれんで木曜ネッツ戦を欠場へ　6試合連続の欠場に",
-      "headlineEn": "Jaylin Williams out Wednesday vs. Nets with back spasms, sixth straight absence",
-      "date": "2026-12-02",
-      "time": "08:26",
-      "ts": "2026-12-02T08:26:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaylin-williams-back-remains-out-wednesday",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "腰のけいれんのため、ジェイリン・ウィリアムズが日本時間12月3日（木）のネッツ戦を欠場する。直近6試合連続の欠場となる。公式インジャリーレポート（06:15PM版）にも欠場として新規掲載された。",
-      "summaryEn": "Jaylin Williams will miss Wednesday's game against the Nets (Thursday in Japan) with lower back spasms, his sixth straight absence. He was newly listed as out on the official injury report (06:15PM edition).",
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-01_06_15PM.pdf"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261202-topic-available-nets",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ニコラ・トピッチ、木曜ネッツ戦で復帰へ　左股関節の負傷から6試合ぶり",
-      "headlineEn": "Nikola Topic to return Wednesday vs. Nets after six-game absence with hip strain",
-      "date": "2026-12-02",
-      "time": "08:21",
-      "ts": "2026-12-02T08:21:57+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/nikola-topic-hip-off-injury-report-vs-brooklyn",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "サンダーのニコラ・トピッチが、左股関節の捻挫で6試合欠場した後、木曜（日本時間）のネッツ戦で復帰する見込みとなった。公式インジャリーレポートから外れ、地元紙オクラホマンも出場可能と伝えている。今季はここまで3試合の出場で、平均11.4分のプレーにとどまっている。",
-      "summaryEn": "Thunder guard Nikola Topic is expected to be available for Wednesday's game against the Nets (Thursday JST) after missing six games with a left hip strain. He is no longer listed on the NBA's official injury report, and the local Oklahoman also reports him available. He has played just three games this season, averaging 11.4 minutes.",
-      "related": [
-        {
-          "label": "The Oklahoman",
-          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/01/aday-mara-injury-update-okc-thunder-center-right-shin-contusion-nba-nets-game/93040536007/"
-        },
-        {
-          "label": "OKC Thunder Wire",
-          "url": "https://okcthunderwire.usatoday.com/story/sports/nba/thunder/2026/12/01/aday-mara-nikola-topic-set-to-return-for-okc-thunder-from-latest-injuries/93040385007/"
-        }
-      ]
-    },
-    {
       "id": "gh-20261202-feature-tsai-huang-alibaba",
       "level": "feature",
       "teams": [
@@ -2593,41 +2321,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261204-gossip-hart-brunson-roommates",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ハートのブランソンいじりがバズる　「人生交換」トークが80万回再生",
-      "headlineEn": "Hart's Brunson roast goes viral as life-swap joke tops 800K views",
-      "summary": "ニックスのジョシュ・ハートとジェイレン・ブランソンが共同ホストを務めるポッドキャスト「ザ・ルームメイツ・ショー」で、コメディアンのジョン・スチュワートをゲストに迎えた「1週間人生を交換したら」というやり取りの動画がXで80万回以上再生され拡散した。ハートの「ブランソンなら黒人の妻と暮らすのが一番大変だ」という一言に賛否が分かれたが、ブランソンも母親にからめたジョークで切り返した。",
-      "summaryEn": "A clip from 'The Roommates Show' — the podcast co-hosted by Knicks teammates Josh Hart and Jalen Brunson, with comedian Jon Stewart as guest — has topped 800,000 views on X. Asked who would struggle more swapping lives for a week, Hart joked Brunson would have it worse because he'd 'have to deal with a Black wife'; Brunson fired back with a joke about his own mother. Reactions are split between calling it disrespectful and an inside joke blown out of proportion.",
-      "date": "2026-12-04",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/new-york-knicks/josh-hart-comment-to-brunson-goes-viral-after-podcast-life-swap-joke/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-lethal-shooter-manila",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "GSW",
-        "NYK"
-      ],
-      "headline": "レブロンそっくりさんらがマニラで競演　名シューターとシュート対決",
-      "headlineEn": "LeBron, Curry and Brunson lookalikes team up for a fun shootaround in Manila",
-      "summary": "有名シューティングコーチのクリス・マシューズ（リーサル・シューター）がフィリピン・マニラを訪れ、レブロン・ジェームズ、ステフィン・カリー、ジェイレン・ブランソンのそっくりさん3人と軽快なシュートセッションを行った。「レブロング・ジェームズ」「ステッピング・カリー」「ピノ・ブランソン」と名乗る3人は、各選手の決めポーズも交えて観客を沸かせた。",
-      "summaryEn": "Shooting coach Chris Matthews, better known as Lethal Shooter, flew to Manila for a lighthearted shooting session with Filipino lookalikes of LeBron James, Stephen Curry and Jalen Brunson — playfully dubbed 'LebWrong James,' 'Stepping Curry' and 'Pinot Brunson.' The trio hit shots and broke into each star's signature gestures as the crowd cheered.",
-      "date": "2026-12-04",
-      "ts": "2026-12-04T10:03:45+09:00",
-      "sourceName": "Fastbreak",
-      "url": "https://fastbreak.com.ph/lethal-shooter-trains-filipino-nba-lookalikes-in-fun-manila-shooting-session/hoop-snoop/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261123-feature-lamelo-hello",
       "level": "feature",
       "teams": [
@@ -2660,36 +2353,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261205-miller-returns-cavaliers",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "レナード・ミラーがローテーション復帰　クラクストンはセカンドユニット継続へ",
-      "headlineEn": "Leonard Miller back in Bulls rotation; Claxton to stay in second unit",
-      "date": "2026-12-05",
-      "time": "00:26",
-      "ts": "2026-12-05T00:26:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html",
-      "reporter": "Joe Cowley",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ブルズのレナード・ミラーがキャバリアーズ戦でローテーションに復帰した。5試合連続のDNP-CDと右ハムストリングの痛みによる1試合欠場を経て、11月18日以来の出場で9分プレーし、4得点・4リバウンド・2アシストでプラスマイナス＋9を記録した。ブルズは104-116で敗れた。一方、ハムストリングの負傷から復帰したニコ・クラクストンは先発に戻さず、セカンドユニットでの起用を続ける方針。代わりに先発を務めるジェイレン・スミスの好調を受け、ティアゴ・スプリッターHCは当面スミスを先発に据え置く。",
-      "summaryEn": "Bulls forward Leonard Miller returned to the rotation against the Cavaliers. After five straight DNP-CDs and a one-game absence with right hamstring soreness, he played nine minutes in his first action since November 18, finishing with four points, four rebounds and two assists and a plus-9. The Bulls lost 116-104. Meanwhile, the Bulls will keep Nic Claxton in the second unit rather than restoring him to the starting lineup after his return from a hamstring injury. Jalen Smith has played well as the starter, so head coach Tiago Splitter is sticking with Smith for now.",
-      "related": [
-        {
-          "label": "Yardbarker",
-          "url": "https://www.yardbarker.com/nba/articles/bulls_21_turnovers_jarrett_allens_22_points_end_four_game_win_streak_in_116_104_loss_to_cavaliers/s1_16931_44661658"
-        },
-        {
-          "label": "Bleacher Nation",
-          "url": "https://www.bleachernation.com/bulls/2026/12/02/splitter-progress-report/"
-        }
-      ]
     }
   ],
   "updatedAt": "2026-12-05T05:24:43+09:00",
