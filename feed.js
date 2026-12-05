@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-holiday-out-grizzlies",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジュルー・ホリデー、日曜グリズリーズ戦は欠場へ　左肩の炎症のため　ロバート・ウィリアムズ3世、日曜グリズリーズ戦は出場可能へ　胃腸炎から",
+      "headlineEn": "Jrue Holiday out for Saturday vs. Grizzlies with left shoulder inflammation; Robert Williams III available for Saturday vs. Grizzlies after gastrointestinal illness",
+      "summary": "ブレイザーズのジュルー・ホリデーが左肩の炎症／痛みのため、米土曜（日本時間日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から欠場へ格下げされた。ブレイザーズのロバート・ウィリアムズ3世が胃腸炎から、米土曜（日本時間日曜）のグリズリーズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から格上げされた。",
+      "summaryEn": "Trail Blazers guard Jrue Holiday is out for Saturday's game against the Grizzlies (Sunday JST) with left shoulder inflammation / soreness, downgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5). Trail Blazers center Robert Williams III is available for Saturday's game against the Grizzlies (Sunday JST) after a gastrointestinal illness, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5).",
+      "date": "2026-12-06",
+      "time": "06:00",
+      "ts": "2026-12-06T06:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "minor": true,
+      "top": false
+    },
+    {
       "id": "gh-20261206-towns-practices-saturday",
       "level": "reported",
       "teams": [
@@ -2431,6 +2450,7 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T05:40:22+09:00",
+  "updatedAt": "2026-12-06T06:11:00+09:00",
   "version": 1
-};
+}
+;
