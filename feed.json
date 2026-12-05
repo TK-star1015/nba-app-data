@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "gh-20261206-murray-questionable-rockets",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デジョンテ・マレー、月曜ロケッツ戦は出場微妙へ　左足首の捻挫から復帰調整中、サンズ・デビューの可能性も",
+      "headlineEn": "Dejounte Murray questionable for Sunday vs. Rockets as Suns debut looms; ramping up after left ankle sprain",
+      "summary": "サンズに新加入したデジョンテ・マレーが、左足首の捻挫からの復帰に向けた調整に入り、NBA公式インジャリーレポート（米東部時間12月5日午後6時15分版）で米日曜（日本時間月曜）のロケッツ戦を出場微妙（クエスチョナブル）とされた。マレーは11月11日以来欠場中で、12月3日にジェイレン・グリーンとの交換トレードでペリカンズからサンズへ移籍したばかり。アリゾナ・スポーツのジョン・ガンバドロ記者によれば、早ければ米日曜のロケッツ戦でサンズ・デビューする可能性があり、間に合わなければ12月10日のサンダー戦が次の機会になる見通し。",
+      "summaryEn": "Newly acquired Suns guard Dejounte Murray is ramping up his return from a left ankle sprain and is listed as questionable for Sunday's game at Houston (3:30 p.m. ET) in the NBA's official injury report (6:15 p.m. ET edition, Dec. 5). Murray has been out since Nov. 11 and joined Phoenix on Dec. 3 in the trade that sent Jalen Green to New Orleans. Arizona Sports' John Gambadoro reports Murray could make his Suns debut as early as Sunday in Houston, with Thursday's home game against Oklahoma City the fallback if he is not ready.",
+      "date": "2026-12-06",
+      "time": "08:15",
+      "ts": "2026-12-06T08:15:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_06_15PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "related": [
+        {
+          "label": "Arizona Republic",
+          "url": "https://www.azcentral.com/story/sports/nba/suns/2026/12/03/dejounte-murray-phoenix-suns-debut/93072243007/"
+        }
+      ],
+      "top": true
+    },
+    {
       "id": "gh-20261206-josh-green-ankle-reeval",
       "level": "reported",
       "teams": [
@@ -1265,7 +1289,7 @@
         "NOP"
       ],
       "time": "14:01",
-      "top": true,
+      "top": false,
       "tradeId": "trade-20261203-green-murray",
       "ts": "2026-12-03T14:01:01+09:00",
       "url": "https://www.nba.com/players/transactions"
@@ -2526,6 +2550,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T08:16:44+09:00",
+  "updatedAt": "2026-12-06T08:21:30+09:00",
   "version": 1
 }
