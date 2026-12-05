@@ -2,6 +2,67 @@
   "version": 1,
   "articles": [
     {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジョニー・ファーフィー、Gリーグから復帰　2月の前十字靭帯断裂から回復へ",
+      "headlineEn": "Johnny Furphy recalled from G League as he nears return from February ACL tear",
+      "id": "gh-20261203-furphy-recalled",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "RotoWire",
+      "summary": "ペイサーズがジョニー・ファーフィーをGリーグのノーブルズビル・ブームから呼び戻した。ファーフィーは2月に前十字靭帯を断裂し、今季はまだ出場していない。Gリーグで練習を重ねて回復が近づいており、近くシーズンデビューする見込みだが、当面は出場時間が管理される可能性がある。",
+      "summaryEn": "The Pacers recalled Johnny Furphy from the G League's Noblesville Boom. Furphy tore his ACL in February and has yet to play this season. He has been practicing with the G League team as he nears a return and could soon make his season debut, though his minutes may be managed in the short term.",
+      "teams": [
+        "IND"
+      ],
+      "time": "00:24",
+      "top": false,
+      "ts": "2026-12-03T00:24:42+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/johnny-furphy-injury-recalled-to-nba-541999"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジェイレン・ブラウン、復帰間近も実戦練習が必要　左ハムストリング",
+      "headlineEn": "Jaylen Brown nearing return but needs live scrimmage work first",
+      "id": "gh-20261203-brown-return-outlook",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
+        }
+      ],
+      "reporter": "Kris Rhim",
+      "sourceName": "Hoops Rumors",
+      "summary": "左ハムストリングの負傷で金曜の試合も欠場したジェイレン・ブラウンについて、ニック・ナースHCは復帰が近いとしながらも、復帰の前には実戦形式の練習を1〜2回こなす必要があると説明した。76ersの次の試合は早くて日本時間の水曜日以降となるため、回復のための時間は確保できる。具体的な復帰日はまだ決まっていない。",
+      "summaryEn": "Jaylen Brown sat out again Friday with his left hamstring injury, but head coach Nick Nurse said he is close to playing again. The 76ers want to get Brown through at least one live scrimmage before he returns. Philadelphia's next game comes no earlier than Tuesday, giving him extra days to recover. No specific return date has been set.",
+      "teams": [
+        "PHI"
+      ],
+      "time": "00:13",
+      "top": false,
+      "ts": "2026-12-03T00:13:30+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-curry-butler-kawhi-j-brown-thunder.html"
+    },
+    {
+      "category": "分析",
+      "date": "2026-12-03",
+      "headline": "MVP候補トップ10、シーズン4分の1時点の順位をYahooが紹介",
+      "headlineEn": "MVP rankings at the quarter mark: top-10 candidates",
+      "id": "gh-20261203-rss-mvp-rankings",
+      "level": "reported",
+      "provisional": true,
+      "sourceName": "Yahoo Sports",
+      "summary": "Yahoo Sportsがシーズン4分の1時点でのMVP候補トップ10をまとめた。ウェンバンヤマとドンチッチを筆頭に挙げている。順位付けの分析記事で、出来事の速報ではない。",
+      "summaryEn": "Yahoo Sports checks in on the MVP race at the quarter mark, leading with Victor Wembanyama and Luka Doncic among the top 10 candidates. An analytical rankings piece, not a news report.",
+      "time": "00:08",
+      "top": false,
+      "ts": "2026-12-03T00:08:07+09:00",
+      "url": "https://sports.yahoo.com/nba/article/nba-mvp-rankings-victor-wembanyama-luka-doncic-and-the-top-10-candidates-at-the-one-quarter-mark-150807068.html"
+    },
+    {
       "id": "gh-20261203-coaches-of-month",
       "level": "reported",
       "teams": [
