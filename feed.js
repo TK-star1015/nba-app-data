@@ -1,40 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261205-gossip-gafford-poster-wemby",
-      "level": "gossip",
-      "teams": [
-        "DAL",
-        "SAS"
-      ],
-      "headline": "ダニエル・ガフォード、ウェンバンヤマの上から豪快ダンク　ファン騒然「ついに被害者じゃない」",
-      "headlineEn": "Daniel Gafford dunks all over Wembanyama — and fans can't believe it",
-      "summary": "NBAカップ準々決勝で、マーベリックスのダニエル・ガフォードが序盤に昨季DPOのビクター・ウェンバンヤマの上から豪快なダンクを決めた。これまで何度もダンクの被害者になってきたガフォードだけに、SNSでは「ついに被害者側じゃない」と大盛り上がり。ガフォードは自己最多の32得点を挙げたが、試合はスパーズが129-122で勝利した。",
-      "summaryEn": "In the NBA Cup quarterfinal, Mavericks big man Daniel Gafford threw down a huge dunk over reigning Defensive Player of the Year Victor Wembanyama. Having been on the wrong end of so many posters himself, fans erupted with 'finally not the one getting dunked on.' Gafford finished with a season-high 32 points, though the Spurs won 129-122.",
-      "date": "2026-12-05",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/gafford-dunk-wembanyama-fans-react/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261205-gossip-newton-trolls-hart",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "キャム・ニュートン、謝罪のジョシュ・ハートをジョーダンのミームでいじり倒す",
-      "headlineEn": "Cam Newton trolls Josh Hart's apology with a Michael Jordan meme",
-      "summary": "ポッドキャスト発言を謝罪したニックスのジョシュ・ハートに、元NFL MVPのキャム・ニュートンがマイケル・ジョーダンのミームを添えて謝罪ポストを引用し、いじり倒した。ハートの妻シャノンさんは同じタイミングでPeople誌の取材にポッドキャスト「Same But Different」の立ち上げを明かし、初回は12月18日に配信される。",
-      "summaryEn": "Former NFL MVP Cam Newton trolled Knicks guard Josh Hart by resharing his apology post with a Michael Jordan meme. Around the same time, Hart's wife Shannon told People she is launching her own podcast, 'Same But Different,' with the first episode arriving December 18.",
-      "date": "2026-12-05",
-      "ts": "2026-12-05T11:23:02+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-mvp-trolls-josh-hart-with-michael-jordan-meme-for-apologizing-to-wife-shannon-hart-after-knicks-star-s-podcast-blunder",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261205-banchero-individual-workout",
       "level": "reported",
       "teams": [
@@ -395,6 +361,40 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-monk-sabonis-brown-ranadive-more.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261205-gossip-gafford-poster-wemby",
+      "level": "gossip",
+      "teams": [
+        "DAL",
+        "SAS"
+      ],
+      "headline": "ダニエル・ガフォード、ウェンバンヤマの上から豪快ダンク　ファン騒然「ついに被害者じゃない」",
+      "headlineEn": "Daniel Gafford dunks all over Wembanyama — and fans can't believe it",
+      "summary": "NBAカップ準々決勝で、マーベリックスのダニエル・ガフォードが序盤に昨季DPOのビクター・ウェンバンヤマの上から豪快なダンクを決めた。これまで何度もダンクの被害者になってきたガフォードだけに、SNSでは「ついに被害者側じゃない」と大盛り上がり。ガフォードは自己最多の32得点を挙げたが、試合はスパーズが129-122で勝利した。",
+      "summaryEn": "In the NBA Cup quarterfinal, Mavericks big man Daniel Gafford threw down a huge dunk over reigning Defensive Player of the Year Victor Wembanyama. Having been on the wrong end of so many posters himself, fans erupted with 'finally not the one getting dunked on.' Gafford finished with a season-high 32 points, though the Spurs won 129-122.",
+      "date": "2026-12-05",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/gafford-dunk-wembanyama-fans-react/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-gossip-newton-trolls-hart",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "キャム・ニュートン、謝罪のジョシュ・ハートをジョーダンのミームでいじり倒す",
+      "headlineEn": "Cam Newton trolls Josh Hart's apology with a Michael Jordan meme",
+      "summary": "ポッドキャスト発言を謝罪したニックスのジョシュ・ハートに、元NFL MVPのキャム・ニュートンがマイケル・ジョーダンのミームを添えて謝罪ポストを引用し、いじり倒した。ハートの妻シャノンさんは同じタイミングでPeople誌の取材にポッドキャスト「Same But Different」の立ち上げを明かし、初回は12月18日に配信される。",
+      "summaryEn": "Former NFL MVP Cam Newton trolled Knicks guard Josh Hart by resharing his apology post with a Michael Jordan meme. Around the same time, Hart's wife Shannon told People she is launching her own podcast, 'Same But Different,' with the first episode arriving December 18.",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T11:23:02+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-mvp-trolls-josh-hart-with-michael-jordan-meme-for-apologizing-to-wife-shannon-hart-after-knicks-star-s-podcast-blunder",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261205-gossip-hart-apology",
@@ -2235,82 +2235,6 @@ window.NBA_FEED = {
       "url": "https://sports.inquirer.net/709857/lebron-james-mourns-warren-buffett-dear-friend-of-almost-two-decades/amp",
       "genre": "ほのぼの",
       "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-edgecombe-mad-maxey",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "DEN"
-      ],
-      "headline": "VJ・エッジコム「怒ったマキシーが好きだ」ゴードンとの衝突で覚醒",
-      "headlineEn": "VJ Edgecombe: 'I like it when Maxey gets mad'",
-      "summary": "ナゲッツ戦でアーロン・ゴードンと小競り合いになったタイリース・マキシーは、その直後に6分間で9得点を挙げるなど覚醒し、シクサーズが119-103で勝利した。VJ・エッジコムは「怒ったタイリースが好きだ。あの暴力性が好きなんだ」と語り、マキシーも「押し合いが許せなかった」と認めた。",
-      "summaryEn": "After a dust-up with Aaron Gordon, Tyrese Maxey scored nine points in six minutes as the Sixers beat the Nuggets 119-103. VJ Edgecombe said he loves 'Mad Tyrese' — 'I like the violence' — and Maxey admitted the shoving fired him up.",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T13:59:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/vj-edgecombe-loves-what-happens-when-tyrese-maxey-gets-fired-up",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-jokic-checked-out-sharpe",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "PHI"
-      ],
-      "headline": "ヨキッチの“棒立ち守備”が拡散　シャープはアデルマンHCの去就に警告",
-      "headlineEn": "Jokic's passive defense goes viral as Sharpe warns Adelman",
-      "summary": "シクサーズに119-103で敗れたナゲッツ戦で、ニコラ・ヨキッチがリバウンド争いにもドライブにも反応しない場面の動画が拡散し、ファンから「史上最悪のディフェンダーか」と批判が殺到した。シャノン・シャープも「アデルマンはクビに気をつけたほうがいい」と酷評した。",
-      "summaryEn": "A clip of Nikola Jokic standing passive as the Sixers scored went viral after the Nuggets' 119-103 loss, with fans asking if he is 'the worst defender in NBA history.' Shannon Sharpe piled on, warning coach David Adelman he 'might be outta of a job.'",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T13:00:06+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-is-this-the-worst-defender-nba-history-fans-rip-nikola-jokic-s-lackluster-showing-against-joel-embiid-less-sixers",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-stewart-tribute-return",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "MEM"
-      ],
-      "headline": "スチュワート、古巣デトロイト凱旋　2021年以来の敵選手トリビュートに大歓声",
-      "headlineEn": "Stewart gets rare tribute video in emotional Detroit return",
-      "summary": "グリズリーズのアイザイア・スチュワートが3月のトレード以来初めてデトロイトに戻り、ピストンズが第1Qにトリビュートビデオを上映した。敵選手へのトリビュートは2021年3月のブレイク・グリフィン以来で、会場は大歓声に包まれた。試合前のウォームアップでは本人の好きなレゲエが流れていた。",
-      "summaryEn": "Isaiah Stewart returned to Detroit for the first time since his March trade, and the Pistons honored him with a tribute video in the first quarter — the first for an opposing player since Blake Griffin in March 2021. The crowd roared, and his favorite reggae played during warmups.",
-      "date": "2026-12-03",
-      "sourceName": "Detroit Free Press",
-      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/02/detroit-pistons-score-today-vs-memphis-grizzlies/93061242007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-lebron-doubtful-nuggets",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン、木曜ナゲッツ戦は欠場へ　腰・坐骨神経痛の管理で",
-      "headlineEn": "LeBron out Wednesday vs. Nuggets with back, sciatica issues",
-      "date": "2026-12-03",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/lebron-james-back-downgraded-to-out-wednesday",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "レブロン・ジェームズは木曜のナゲッツ戦を欠場する。腰と坐骨神経痛の管理のためで、当初の出場疑わしい（ダウトフル）から欠場が確定した。エンビードとジェイレン・ブラウンも欠場するため、76ersは攻撃の主力を3人欠く。",
-      "summaryEn": "LeBron James is out for Wednesday's game against the Nuggets with lower back and sciatica issues; he had initially been listed as doubtful before being ruled out. With Joel Embiid (foot) and Jaylen Brown (hamstring) also out, Philadelphia will be significantly shorthanded offensively.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/lebron-james-injury-doubtful-for-wednesday-542071"
-        }
-      ]
     },
     {
       "id": "gh-20261202-feature-tsai-huang-alibaba",
