@@ -26,8 +26,8 @@ window.NBA_FEED = {
       "teams": [
         "TOR"
       ],
-      "headline": "RJ・バレット、ハムストリングからの回復順調　8日（火）ホーネッツ戦で復帰の可能性",
-      "headlineEn": "RJ Barrett progressing well from hamstring strain, could return Monday vs. Hornets",
+      "headline": "RJ・バレット、ハムストリングからの回復順調　8日（火）ホーネッツ戦で復帰の可能性　スコッティ・バーンズ、右膝を負傷　デイ・トゥ・デイで様子見へ",
+      "headlineEn": "RJ Barrett progressing well from hamstring strain, could return Monday vs. Hornets; Scottie Barnes suffers right knee injury, considered day-to-day",
       "date": "2026-12-06",
       "time": "02:58",
       "ts": "2026-12-06T02:58:00+09:00",
@@ -37,8 +37,8 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "右ハムストリングの軽度の肉離れで7試合を欠場しているRJ・バレットについて、ラプターズのダーコ・ラヤコビッチHCは土曜、回復は順調だが復帰の許可まであと数段階あると述べた。バレットは12月3日に練習への復帰が許可されており、スポーツネットのマイケル・グレンジ記者によると日本時間8日（火）のホーネッツ戦での復帰の可能性がある。今季は14試合で平均20.9得点、6.4リバウンド、4.3アシスト。",
-      "summaryEn": "Raptors forward RJ Barrett is progressing well from the mild right hamstring strain that has kept him out for seven games, head coach Darko Rajakovic said Saturday, though he still has a few more steps to complete before being cleared to play. Barrett was cleared to practice on Dec. 3 and could return as soon as Monday's game against the Hornets, per Sportsnet's Michael Grange. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists this season."
+      "summary": "右ハムストリングの軽度の肉離れで7試合を欠場しているRJ・バレットについて、ラプターズのダーコ・ラヤコビッチHCは土曜、回復は順調だが復帰の許可まであと数段階あると述べた。バレットは12月3日に練習への復帰が許可されており、スポーツネットのマイケル・グレンジ記者によると日本時間8日（火）のホーネッツ戦での復帰の可能性がある。今季は14試合で平均20.9得点、6.4リバウンド、4.3アシスト。 ラプターズのスコッティ・バーンズは、12月2日（水）のロケッツ戦第4クォーターで右膝を負傷した。着地の際に膝を伸ばしたまま倒れ込む場面があり、本人は「かなり大丈夫」と話したが、翌3日（木）のスパーズ戦を欠場。デイ・トゥ・デイとみられ、次戦は8日（火）のホーネッツ戦。バーンズは今季15試合で平均27.5得点と自己最高のペースで得点を伸ばしている。",
+      "summaryEn": "Raptors forward RJ Barrett is progressing well from the mild right hamstring strain that has kept him out for seven games, head coach Darko Rajakovic said Saturday, though he still has a few more steps to complete before being cleared to play. Barrett was cleared to practice on Dec. 3 and could return as soon as Monday's game against the Hornets, per Sportsnet's Michael Grange. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists this season. Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and skipped icing it, but he missed Wednesday's game in San Antonio and is considered day-to-day, with Toronto's next game Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season."
     },
     {
       "category": "怪我",
@@ -745,25 +745,6 @@ window.NBA_FEED = {
       "top": false,
       "ts": "2026-12-04T08:15:00+09:00",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_06_15PM.pdf"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-04",
-      "headline": "スコッティ・バーンズ、右膝を負傷　デイ・トゥ・デイで様子見へ",
-      "headlineEn": "Scottie Barnes suffers right knee injury, considered day-to-day",
-      "id": "gh-20261204-barnes-knee-day-to-day",
-      "level": "reported",
-      "reporter": "Michael Grange",
-      "sourceName": "Hoops Rumors",
-      "summary": "ラプターズのスコッティ・バーンズは、12月2日（水）のロケッツ戦第4クォーターで右膝を負傷した。着地の際に膝を伸ばしたまま倒れ込む場面があり、本人は「かなり大丈夫」と話したが、翌3日（木）のスパーズ戦を欠場。デイ・トゥ・デイとみられ、次戦は8日（火）のホーネッツ戦。バーンズは今季15試合で平均27.5得点と自己最高のペースで得点を伸ばしている。",
-      "summaryEn": "Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and skipped icing it, but he missed Wednesday's game in San Antonio and is considered day-to-day, with Toronto's next game Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season.",
-      "teams": [
-        "TOR"
-      ],
-      "time": "07:05",
-      "top": false,
-      "ts": "2026-12-04T07:05:00+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html"
     },
     {
       "category": "話題",
