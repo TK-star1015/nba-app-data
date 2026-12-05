@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-barrett-hamstring-progress",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、ハムストリングからの回復順調　8日（火）ホーネッツ戦で復帰の可能性",
+      "headlineEn": "RJ Barrett progressing well from hamstring strain, could return Monday vs. Hornets",
+      "date": "2026-12-06",
+      "time": "02:58",
+      "ts": "2026-12-06T02:58:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右ハムストリングの軽度の肉離れで7試合を欠場しているRJ・バレットについて、ラプターズのダーコ・ラヤコビッチHCは土曜、回復は順調だが復帰の許可まであと数段階あると述べた。バレットは12月3日に練習への復帰が許可されており、スポーツネットのマイケル・グレンジ記者によると日本時間8日（火）のホーネッツ戦での復帰の可能性がある。今季は14試合で平均20.9得点、6.4リバウンド、4.3アシスト。",
+      "summaryEn": "Raptors forward RJ Barrett is progressing well from the mild right hamstring strain that has kept him out for seven games, head coach Darko Rajakovic said Saturday, though he still has a few more steps to complete before being cleared to play. Barrett was cleared to practice on Dec. 3 and could return as soon as Monday's game against the Hornets, per Sportsnet's Michael Grange. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists this season."
+    },
+    {
       "category": "怪我",
       "date": "2026-12-06",
       "headline": "エブカ・オコーリエ、日曜セルティックス戦は出場可能へ　左腹斜筋の肉離れから回復",
@@ -2448,7 +2468,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T02:59:44+09:00",
+  "updatedAt": "2026-12-06T03:24:14+09:00",
   "version": 1
-}
-;
+};
