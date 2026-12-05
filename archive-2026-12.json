@@ -249,6 +249,106 @@
       ]
     },
     {
+      "id": "gh-20261204-gossip-reese-courtside-dallas",
+      "level": "gossip",
+      "teams": [
+        "ORL",
+        "DAL"
+      ],
+      "headline": "アンジェル・リース、恋人カーター応援でダラス登場「まるで女王」",
+      "headlineEn": "Angel Reese turns heads courtside in Dallas cheering on boyfriend Wendell Carter Jr.",
+      "summary": "WNBAのスター、アンジェル・リースがマーベリックス戦を観戦するためダラスに登場し、恋人でマジックのウェンデル・カーターJr.をコートサイドから応援した。ファンは「まるで女王」「いつもきれい」と反応し、マジックは104-96で勝利した。",
+      "summaryEn": "WNBA star Angel Reese showed up courtside in Dallas to cheer on boyfriend Wendell Carter Jr. as the Magic visited the Mavericks. Fans swooned — 'Queen of the South,' 'she just looks pretty every time' — and Orlando left with a 104-96 win.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T18:03:54+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-she-just-looks-pretty-every-time-angel-reese-fans-swoon-over-star-s-appearance-boyfriend-wendell-carter-jr-s-game",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-curry-family-reading",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "カリー一家、小学生へ読み聞かせ「まるで試合会場」",
+      "headlineEn": "Curry family reads to third-graders: 'I feel like I'm at a basketball game'",
+      "summary": "ステフィン・カリーがリハビリの合間を縫って妻アイシャと娘たちとオークランドの小学校を訪れ、3年生に絵本『The Snowy Day』の読み聞かせをした。財団のブックフェアで子どもたちに本を贈る恒例の「クリスマス・ウィズ・ザ・カリーズ」14回目で、児童たちの大歓声にカリーも笑顔を見せた。",
+      "summaryEn": "Stephen Curry took a break from rehab to surprise third-graders at an Oakland elementary school with wife Ayesha and their daughters, reading 'The Snowy Day' aloud. The visit was part of the family's 14th annual 'Christmas with the Currys,' with a book fair run by their Eat.Learn.Play. Foundation — and cheers so loud Curry said, 'I feel like I'm at a basketball game right now!'",
+      "date": "2026-12-03",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/02/sports/steph-curry-holiday-joy-oakland-elementary-school/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261204-gossip-durant-mccants-quitters",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "デュラント、マキャンツを「マイクを持った辞め屋」と一刀両断",
+      "headlineEn": "Durant torches McCants as 'quitters with a mic' in Instagram beef",
+      "summary": "ポール・ピアースの番組でマキャンツが、デュラントがオフシーズンにチーム外の選手と練習することを批判したのが発端。デュラントはインスタグラムで「25歳で辞めたくせにメンタリティを語るのか。マイクを持った辞め屋め」と反撃し、マキャンツも別番組で「シャワーを浴びないくせに」と皮肉で応酬した。",
+      "summaryEn": "The beef started when McCants, on Paul Pierce's 'Truth Hurts' show, criticized Durant for training with players outside his team in the offseason. Durant fired back on Instagram — 'How u quit at 25 years old but wanna talk about mentality everyday? Quitters with a mic, u lame' — and McCants answered on another show by joking that Durant 'don't like to take showers.'",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T19:01:10+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/rashad-mccants-fires-back-after-kevin-durant-mocks-his-short-nba-career",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-doncic-zion-trash-talk",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "NOP"
+      ],
+      "headline": "ドンチッチ、ウィリアムソンとの舌戦後に「隠れた」とファンにやじられる",
+      "headlineEn": "Doncic roasted by fans after trash-talk exchange with Zion Williamson",
+      "summary": "ペリカンズ戦でザイオン・ウィリアムソンと言い合いになったルカ・ドンチッチは、ウィリアムソンが歩み寄ると目をそらしたように見える場面の動画が拡散し、ファンから「グライムズとリーブスの後ろに隠れた」とやじられた。ドンチッチは45得点のトリプルダブルで勝利に貢献し、最後は笑った。",
+      "summaryEn": "After a verbal exchange with Zion Williamson, a clip of Luka Doncic appearing to look away as Williamson approached went viral, with fans joking he was 'hiding behind Grimes and Reaves.' Doncic had the last laugh with a 45-point triple-double in the Lakers' 129-123 win.",
+      "date": "2026-12-03",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/luka-doncic-zion-williamson-fans-react/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-kolek-ny-celeb-fashion",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "タイラー・コーレック、NYのセレブ生活を満喫「GQ掲載にパリコレも」",
+      "headlineEn": "Tyler Kolek embraces New York celebrity life, from GQ to Paris Fashion Week",
+      "summary": "ニックスのタイラー・コーレックが母校マーケット大学への凱旋取材で、ニューヨークでのセレブ生活を語った。GQへの登場やパリ・ファッションウィーク訪問、スパイク・リーやティモシー・シャラメら有名人との交流を明かし、「小さな町の子が世界最大の市場でプレーするのは特別だ」と話した。",
+      "summaryEn": "Knicks guard Tyler Kolek opened up about his New York celebrity life during a return to Marquette: a GQ feature, a Paris Fashion Week trip, and run-ins with Spike Lee and Timothée Chalamet. 'A small-town kid playing in the biggest market in the world — it's pretty special,' he said.",
+      "date": "2026-12-03",
+      "sourceName": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/03/marquette-golden-eagles-basketball-tyler-kolek-new-york-knicks-celebrity-fashion/93048730007/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-gossip-lebron-buffett-tribute",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、盟友バフェット氏を追悼「アンクル・ウォーレン」",
+      "headlineEn": "LeBron James mourns 'Uncle Warren' Buffett, a dear friend of two decades",
+      "summary": "レブロン・ジェームズが96歳で亡くなったウォーレン・バフェット氏を追悼した。2007年にオマハで出会って以来、投資の助言を受け続けた約20年の友情を振り返り、シャンパン色のキャデラックでバーガーとミルクシェイクを食べに行った思い出をSNSに投稿。「アンクル・ウォーレン」と呼び、偉大な人格者をしのんだ。",
+      "summaryEn": "LeBron James paid tribute to Warren Buffett, who died Tuesday at 96, recalling nearly 20 years of friendship since they met in Omaha in 2007. He posted memories of rides in Buffett's champagne Cadillac for burgers and milkshakes, calling him 'Uncle Warren.'",
+      "date": "2026-12-03",
+      "sourceName": "Inquirer Sports",
+      "url": "https://sports.inquirer.net/709857/lebron-james-mourns-warren-buffett-dear-friend-of-almost-two-decades/amp",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261202-rss-blockbusters-feb",
       "level": "reported",
       "provisional": true,
