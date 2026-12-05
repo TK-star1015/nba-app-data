@@ -1,55 +1,24 @@
 {
   "articles": [
     {
-      "id": "gh-20261205-gossip-monk-breaks-silence",
-      "level": "gossip",
+      "id": "gh-20261205-irving-back-contusion",
+      "level": "reported",
       "teams": [
-        "SAC"
-      ],
-      "headline": "マリク・モンク、出場拒否について初言及「足首が張っていた」",
-      "headlineEn": "Malik Monk breaks silence on refusal to play: 'My ankle got tight'",
-      "summary": "出場拒否で罰金処分を受けたキングスのマリク・モンクが初めて口を開き、足首が張って準備ができていなかったため出場を断ったと説明した。「自分の責任なら受け入れる」とも語ったが、GMのスコット・ペリー氏は「出場を求められたら出るのが仕事だ」と処分の正当性を強調している。",
-      "summaryEn": "Kings guard Malik Monk has spoken for the first time about the fine he received for refusing to check in, saying his ankle had tightened up and he was not ready to play. 'If it's my fault, I'll take the blame,' he said, while GM Scott Perry stressed that 'if you're asked to go into the game, that's your job.'",
-      "date": "2026-12-05",
-      "ts": "2026-12-05T13:10:53+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/malik-monk-breaks-silence-on-kings-fine-after-refusing-to-play",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261205-gossip-hawks-troll-lebron",
-      "level": "gossip",
-      "teams": [
-        "ATL",
-        "PHI"
-      ],
-      "headline": "ホークス、レブロンの翼セレブレーションを“お返し”　会場全体でやり返す",
-      "headlineEn": "Hawks troll LeBron by throwing his wing celebration back at him",
-      "summary": "NBAカップ準々決勝で、76ersのレブロン・ジェームズが3ポイント後に繰り返した“翼を広げる”セレブレーションを、逆転勝利を決めたホークスの選手と会場の1万7756人のファンがそろってまねてやり返した。レブロンはシーズン最多の28得点を挙げたが、チームは107-98で敗れ、カップ敗退となった。",
-      "summaryEn": "After LeBron James repeatedly broke out a hawk-wing celebration in the NBA Cup quarterfinal, the Hawks bench and all 17,756 fans in the arena threw it right back at him once Atlanta sealed its 107-98 comeback win. LeBron scored a season-high 28 points, but the 76ers were eliminated from the Cup.",
-      "date": "2026-12-05",
-      "sourceName": "Hoops Wire",
-      "url": "https://hoopswire.com/lebron-james-celebration-comes-back-to-haunt-him-in-sixers-loss-to-hawks/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261205-gossip-wemby-flagg-duel",
-      "level": "gossip",
-      "teams": [
-        "SAS",
         "DAL"
       ],
-      "headline": "ウェンバンヤマ40点、フラッグ38点の“世代対決”にファン熱狂「まるで映画」",
-      "headlineEn": "Wembanyama and Flagg's 40-38 duel leaves fans calling it 'cinema'",
-      "summary": "NBAカップ準々決勝でウェンバンヤマが40点、クーパー・フラッグが38点と譲らない点の取り合いに、SNSでは「まるで映画」「過小評価されたライバル関係」と大盛り上がり。フラッグはレブロン・ジェームズに次ぐ史上2人目の10代での通算2000得点到達。試合はスパーズが129-122で勝利した。",
-      "summaryEn": "Wembanyama's 40 points and Cooper Flagg's 38 had fans raving during the NBA Cup quarterfinal, with reactions ranging from 'CINEMA!' to 'underrated rivalry.' Flagg became just the second teenager ever to reach 2,000 career points, after LeBron James. The Spurs won 129-122.",
+      "headline": "カイリー・アービング、背中を打撲か　スパーズ戦で観客席へダイブ",
+      "headlineEn": "Kyrie Irving suffers apparent back contusion diving into stands vs. Spurs",
       "date": "2026-12-05",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-cooper-flagg-fans-nba-cup-duel/",
-      "genre": "キラキラ",
-      "top": false
+      "time": "23:41",
+      "ts": "2026-12-05T23:41:30+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+      "reporter": "Grant Afseth",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズとのNBAカップ準々決勝でルーズボールを追って観客席へ飛び込み、背中を負傷した。ダスティ・メイHCは「おそらく背中の打撲」と説明している。アービングは30分出場して16得点・4リバウンド・8アシストを記録し、試合を最後までプレーした。",
+      "summaryEn": "Kyrie Irving hurt his back diving into the stands for a loose ball in the NBA Cup quarterfinal against the Spurs. Head coach Dusty May described it as \"probably (a) back contusion.\" Irving played 30 minutes, finishing with 16 points, four rebounds and eight assists, and stayed in the game until the end."
     },
     {
       "id": "gh-20261205-rss-cooper-flagg-bird",
@@ -69,26 +38,6 @@
       "url": "https://sports.yahoo.com/nba/articles/youtube-gold-michael-cooper-goes-111600186.html",
       "category": "分析",
       "top": false
-    },
-    {
-      "id": "gh-20261205-bronny-recalled-lakers",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ブロニー・ジェームズ、Gリーグからレイカーズに復帰",
-      "headlineEn": "Bronny James recalled by Lakers from G League",
-      "date": "2026-12-05",
-      "time": "04:41",
-      "ts": "2026-12-05T04:41:00+09:00",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/los-angeles-lakers/lakers-announce-bronny-james-decision-after-6-missed-games",
-      "reporter": "Ryan Ward",
-      "summary": "レイカーズがガードのブロニー・ジェームズをGリーグのコーチェラバレー・レイカーズから呼び戻した。スポーツ・イラストレイテッドのライアン・ウォード記者がXで報じた。ジェームズはレイカーズの直近6試合を欠場し、Gリーグでは3試合に出場して平均17.3得点、3.7リバウンド、6.7アシストを記録していた。",
-      "summaryEn": "The Lakers have recalled guard Bronny James Jr. from the G League's Coachella Valley Lakers, Sports Illustrated's Ryan Ward reported on X. James missed the Lakers' last six games and averaged 17.3 points, 3.7 rebounds and 6.7 assists in three G League games."
     },
     {
       "id": "gh-20261205-banchero-individual-workout",
@@ -271,6 +220,26 @@
       "summaryEn": "The Trail Blazers confirmed in a press release that president Dewayne Hankins is leaving the organization, effective December 31, with CFO and executive vice president Joe Loomis leading business operations on an interim basis. Joe Freeman of The Oregonian reports, citing a team source, that Hankins is taking a job in the NFL."
     },
     {
+      "id": "gh-20261205-bronny-recalled-lakers",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ブロニー・ジェームズ、Gリーグからレイカーズに復帰",
+      "headlineEn": "Bronny James recalled by Lakers from G League",
+      "date": "2026-12-05",
+      "time": "04:41",
+      "ts": "2026-12-05T04:41:00+09:00",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/los-angeles-lakers/lakers-announce-bronny-james-decision-after-6-missed-games",
+      "reporter": "Ryan Ward",
+      "summary": "レイカーズがガードのブロニー・ジェームズをGリーグのコーチェラバレー・レイカーズから呼び戻した。スポーツ・イラストレイテッドのライアン・ウォード記者がXで報じた。ジェームズはレイカーズの直近6試合を欠場し、Gリーグでは3試合に出場して平均17.3得点、3.7リバウンド、6.7アシストを記録していた。",
+      "summaryEn": "The Lakers have recalled guard Bronny James Jr. from the G League's Coachella Valley Lakers, Sports Illustrated's Ryan Ward reported on X. James missed the Lakers' last six games and averaged 17.3 points, 3.7 rebounds and 6.7 assists in three G League games."
+    },
+    {
       "id": "gh-20261205-harris-gleague-practice",
       "level": "reported",
       "teams": [
@@ -451,6 +420,57 @@
           "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-monk-sabonis-brown-ranadive-more.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261205-gossip-monk-breaks-silence",
+      "level": "gossip",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "マリク・モンク、出場拒否について初言及「足首が張っていた」",
+      "headlineEn": "Malik Monk breaks silence on refusal to play: 'My ankle got tight'",
+      "summary": "出場拒否で罰金処分を受けたキングスのマリク・モンクが初めて口を開き、足首が張って準備ができていなかったため出場を断ったと説明した。「自分の責任なら受け入れる」とも語ったが、GMのスコット・ペリー氏は「出場を求められたら出るのが仕事だ」と処分の正当性を強調している。",
+      "summaryEn": "Kings guard Malik Monk has spoken for the first time about the fine he received for refusing to check in, saying his ankle had tightened up and he was not ready to play. 'If it's my fault, I'll take the blame,' he said, while GM Scott Perry stressed that 'if you're asked to go into the game, that's your job.'",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T13:10:53+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/malik-monk-breaks-silence-on-kings-fine-after-refusing-to-play",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-gossip-hawks-troll-lebron",
+      "level": "gossip",
+      "teams": [
+        "ATL",
+        "PHI"
+      ],
+      "headline": "ホークス、レブロンの翼セレブレーションを“お返し”　会場全体でやり返す",
+      "headlineEn": "Hawks troll LeBron by throwing his wing celebration back at him",
+      "summary": "NBAカップ準々決勝で、76ersのレブロン・ジェームズが3ポイント後に繰り返した“翼を広げる”セレブレーションを、逆転勝利を決めたホークスの選手と会場の1万7756人のファンがそろってまねてやり返した。レブロンはシーズン最多の28得点を挙げたが、チームは107-98で敗れ、カップ敗退となった。",
+      "summaryEn": "After LeBron James repeatedly broke out a hawk-wing celebration in the NBA Cup quarterfinal, the Hawks bench and all 17,756 fans in the arena threw it right back at him once Atlanta sealed its 107-98 comeback win. LeBron scored a season-high 28 points, but the 76ers were eliminated from the Cup.",
+      "date": "2026-12-05",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/lebron-james-celebration-comes-back-to-haunt-him-in-sixers-loss-to-hawks/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-gossip-wemby-flagg-duel",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "DAL"
+      ],
+      "headline": "ウェンバンヤマ40点、フラッグ38点の“世代対決”にファン熱狂「まるで映画」",
+      "headlineEn": "Wembanyama and Flagg's 40-38 duel leaves fans calling it 'cinema'",
+      "summary": "NBAカップ準々決勝でウェンバンヤマが40点、クーパー・フラッグが38点と譲らない点の取り合いに、SNSでは「まるで映画」「過小評価されたライバル関係」と大盛り上がり。フラッグはレブロン・ジェームズに次ぐ史上2人目の10代での通算2000得点到達。試合はスパーズが129-122で勝利した。",
+      "summaryEn": "Wembanyama's 40 points and Cooper Flagg's 38 had fans raving during the NBA Cup quarterfinal, with reactions ranging from 'CINEMA!' to 'underrated rivalry.' Flagg became just the second teenager ever to reach 2,000 career points, after LeBron James. The Spurs won 129-122.",
+      "date": "2026-12-05",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-cooper-flagg-fans-nba-cup-duel/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261205-gossip-gafford-poster-wemby",
@@ -2231,106 +2251,6 @@
       "top": false
     },
     {
-      "id": "gh-20261204-gossip-reese-courtside-dallas",
-      "level": "gossip",
-      "teams": [
-        "ORL",
-        "DAL"
-      ],
-      "headline": "アンジェル・リース、恋人カーター応援でダラス登場「まるで女王」",
-      "headlineEn": "Angel Reese turns heads courtside in Dallas cheering on boyfriend Wendell Carter Jr.",
-      "summary": "WNBAのスター、アンジェル・リースがマーベリックス戦を観戦するためダラスに登場し、恋人でマジックのウェンデル・カーターJr.をコートサイドから応援した。ファンは「まるで女王」「いつもきれい」と反応し、マジックは104-96で勝利した。",
-      "summaryEn": "WNBA star Angel Reese showed up courtside in Dallas to cheer on boyfriend Wendell Carter Jr. as the Magic visited the Mavericks. Fans swooned — 'Queen of the South,' 'she just looks pretty every time' — and Orlando left with a 104-96 win.",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T18:03:54+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/us/wnba/news-she-just-looks-pretty-every-time-angel-reese-fans-swoon-over-star-s-appearance-boyfriend-wendell-carter-jr-s-game",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-curry-family-reading",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "カリー一家、小学生へ読み聞かせ「まるで試合会場」",
-      "headlineEn": "Curry family reads to third-graders: 'I feel like I'm at a basketball game'",
-      "summary": "ステフィン・カリーがリハビリの合間を縫って妻アイシャと娘たちとオークランドの小学校を訪れ、3年生に絵本『The Snowy Day』の読み聞かせをした。財団のブックフェアで子どもたちに本を贈る恒例の「クリスマス・ウィズ・ザ・カリーズ」14回目で、児童たちの大歓声にカリーも笑顔を見せた。",
-      "summaryEn": "Stephen Curry took a break from rehab to surprise third-graders at an Oakland elementary school with wife Ayesha and their daughters, reading 'The Snowy Day' aloud. The visit was part of the family's 14th annual 'Christmas with the Currys,' with a book fair run by their Eat.Learn.Play. Foundation — and cheers so loud Curry said, 'I feel like I'm at a basketball game right now!'",
-      "date": "2026-12-03",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/02/sports/steph-curry-holiday-joy-oakland-elementary-school/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261204-gossip-durant-mccants-quitters",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "デュラント、マキャンツを「マイクを持った辞め屋」と一刀両断",
-      "headlineEn": "Durant torches McCants as 'quitters with a mic' in Instagram beef",
-      "summary": "ポール・ピアースの番組でマキャンツが、デュラントがオフシーズンにチーム外の選手と練習することを批判したのが発端。デュラントはインスタグラムで「25歳で辞めたくせにメンタリティを語るのか。マイクを持った辞め屋め」と反撃し、マキャンツも別番組で「シャワーを浴びないくせに」と皮肉で応酬した。",
-      "summaryEn": "The beef started when McCants, on Paul Pierce's 'Truth Hurts' show, criticized Durant for training with players outside his team in the offseason. Durant fired back on Instagram — 'How u quit at 25 years old but wanna talk about mentality everyday? Quitters with a mic, u lame' — and McCants answered on another show by joking that Durant 'don't like to take showers.'",
-      "date": "2026-12-03",
-      "ts": "2026-12-03T19:01:10+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/rashad-mccants-fires-back-after-kevin-durant-mocks-his-short-nba-career",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-doncic-zion-trash-talk",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "NOP"
-      ],
-      "headline": "ドンチッチ、ウィリアムソンとの舌戦後に「隠れた」とファンにやじられる",
-      "headlineEn": "Doncic roasted by fans after trash-talk exchange with Zion Williamson",
-      "summary": "ペリカンズ戦でザイオン・ウィリアムソンと言い合いになったルカ・ドンチッチは、ウィリアムソンが歩み寄ると目をそらしたように見える場面の動画が拡散し、ファンから「グライムズとリーブスの後ろに隠れた」とやじられた。ドンチッチは45得点のトリプルダブルで勝利に貢献し、最後は笑った。",
-      "summaryEn": "After a verbal exchange with Zion Williamson, a clip of Luka Doncic appearing to look away as Williamson approached went viral, with fans joking he was 'hiding behind Grimes and Reaves.' Doncic had the last laugh with a 45-point triple-double in the Lakers' 129-123 win.",
-      "date": "2026-12-03",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/luka-doncic-zion-williamson-fans-react/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-kolek-ny-celeb-fashion",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "タイラー・コーレック、NYのセレブ生活を満喫「GQ掲載にパリコレも」",
-      "headlineEn": "Tyler Kolek embraces New York celebrity life, from GQ to Paris Fashion Week",
-      "summary": "ニックスのタイラー・コーレックが母校マーケット大学への凱旋取材で、ニューヨークでのセレブ生活を語った。GQへの登場やパリ・ファッションウィーク訪問、スパイク・リーやティモシー・シャラメら有名人との交流を明かし、「小さな町の子が世界最大の市場でプレーするのは特別だ」と話した。",
-      "summaryEn": "Knicks guard Tyler Kolek opened up about his New York celebrity life during a return to Marquette: a GQ feature, a Paris Fashion Week trip, and run-ins with Spike Lee and Timothée Chalamet. 'A small-town kid playing in the biggest market in the world — it's pretty special,' he said.",
-      "date": "2026-12-03",
-      "sourceName": "Milwaukee Journal Sentinel",
-      "url": "https://www.jsonline.com/story/sports/college/marquette/2026/12/03/marquette-golden-eagles-basketball-tyler-kolek-new-york-knicks-celebrity-fashion/93048730007/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261203-gossip-lebron-buffett-tribute",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、盟友バフェット氏を追悼「アンクル・ウォーレン」",
-      "headlineEn": "LeBron James mourns 'Uncle Warren' Buffett, a dear friend of two decades",
-      "summary": "レブロン・ジェームズが96歳で亡くなったウォーレン・バフェット氏を追悼した。2007年にオマハで出会って以来、投資の助言を受け続けた約20年の友情を振り返り、シャンパン色のキャデラックでバーガーとミルクシェイクを食べに行った思い出をSNSに投稿。「アンクル・ウォーレン」と呼び、偉大な人格者をしのんだ。",
-      "summaryEn": "LeBron James paid tribute to Warren Buffett, who died Tuesday at 96, recalling nearly 20 years of friendship since they met in Omaha in 2007. He posted memories of rides in Buffett's champagne Cadillac for burgers and milkshakes, calling him 'Uncle Warren.'",
-      "date": "2026-12-03",
-      "sourceName": "Inquirer Sports",
-      "url": "https://sports.inquirer.net/709857/lebron-james-mourns-warren-buffett-dear-friend-of-almost-two-decades/amp",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261202-feature-tsai-huang-alibaba",
       "level": "feature",
       "teams": [
@@ -2481,26 +2401,6 @@
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
-    },
-    {
-      "id": "gh-20261205-irving-back-contusion",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "カイリー・アービング、背中を打撲か　スパーズ戦で観客席へダイブ",
-      "headlineEn": "Kyrie Irving suffers apparent back contusion diving into stands vs. Spurs",
-      "date": "2026-12-05",
-      "time": "23:41",
-      "ts": "2026-12-05T23:41:30+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
-      "reporter": "Grant Afseth",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "スパーズとのNBAカップ準々決勝でルーズボールを追って観客席へ飛び込み、背中を負傷した。ダスティ・メイHCは「おそらく背中の打撲」と説明している。アービングは30分出場して16得点・4リバウンド・8アシストを記録し、試合を最後までプレーした。",
-      "summaryEn": "Kyrie Irving hurt his back diving into the stands for a loose ball in the NBA Cup quarterfinal against the Spurs. Head coach Dusty May described it as \"probably (a) back contusion.\" Irving played 30 minutes, finishing with 16 points, four rebounds and eight assists, and stayed in the game until the end."
     }
   ],
   "updatedAt": "2026-12-05T23:59:08+09:00",
