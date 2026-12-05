@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "gh-20261205-dort-shoulder-out",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ルーゲンツ・ドート、左肩打撲で76ers戦を途中退場",
+      "headlineEn": "Luguentz Dort exits 76ers game with left shoulder contusion",
+      "date": "2026-12-05",
+      "time": "09:57",
+      "ts": "2026-12-05T09:57:05+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/lu-dort-shoulder-questionable-to-return-friday",
+      "category": "怪我",
+      "top": true,
+      "summary": "NBAカップ準々決勝の76ers戦、第1クォーターにジャバリ・ウォーカーのスクリーンに衝突して左肩を押さえ、ロッカールームへ下がった。ホークスは左肩打撲と発表し、その後の試合には戻らなかった。",
+      "summaryEn": "Dort collided with Jabari Walker's screen in the first quarter of the NBA Cup quarterfinal against the 76ers, grabbed his left shoulder and headed to the locker room. The Hawks announced a left shoulder contusion, and he did not return to the game.",
+      "related": [
+        {
+          "label": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/nba/hawks/2026/12/04/luguentz-dort-injury-update-hawks-76ers-nba-cup/93094942007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261205-curry-back-practice",
       "level": "reported",
       "teams": [
@@ -660,7 +684,7 @@
       "sourceName": "Instagram",
       "url": "https://www.instagram.com/p/Dgfgv0Pmx9o/",
       "category": "話題",
-      "top": true,
+      "top": false,
       "summary": "ブレイザーズのオーナーグループ「Rip City Rising」がファン宛ての公開書簡を発表した。14勝7敗の好発進に触れたうえで、モダ・センターの長期リースと改修資金をめぐる市との交渉状況を説明し、移転憶測を否定。3月に州・市・郡と原則合意した税収の還元案の後、市側が新たな金銭要求を上乗せしたとしつつ、「全員の責任ある対応があれば合意は可能」との立場を示した。",
       "summaryEn": "The Trail Blazers' ownership group, Rip City Rising, published an open letter to fans. After celebrating the team's 14-7 start, it addressed the Moda Center lease and renovation talks, denying relocation speculation and stating the group is working on a long-term lease to keep the team in Portland, while saying a deal remains possible with mutual accountability."
     },
@@ -2460,7 +2484,7 @@
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
     }
   ],
-  "updatedAt": "2026-12-05T08:56:33+09:00",
+  "updatedAt": "2026-12-05T10:32:21+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
