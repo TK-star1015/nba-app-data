@@ -316,12 +316,16 @@
         {
           "label": "X",
           "url": "https://x.com/ShamsCharania/status/2129323512334565835"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html"
         }
       ],
       "reporter": "AP通信",
       "sourceName": "ESPN",
-      "summary": "ステフィン・カリーが12月4日（金）の練習に復帰し、スクリメージに参加した。11月11日のロケッツ戦で右腹斜筋を断裂して以来、直近9試合を欠場していた。シャムズ・シャラニアの報道（ESPN）では土曜の本格的なスクリメージも問題なく終え、12月8日（火）のペリカンズ戦での復帰が見込まれ、日曜の遠征フライトに同行する。カー監督は月曜の試合でクエスチョナブル登録とするが、出場の見込みは明確と述べた。",
-      "summaryEn": "Stephen Curry returned to practice on Friday and took part in a scrimmage. He has missed the last nine games since tearing his right oblique muscle against Houston on Nov. 11. Per Shams Charania (ESPN), Curry came through a more demanding scrimmage on Saturday without issue and is expected to return in Monday's game at New Orleans, traveling with the team on Sunday. Coach Steve Kerr said Curry will be listed as questionable for Monday but that the expectation is he will play.",
+      "summary": "ステフィン・カリーが12月4日（金）の練習に復帰し、スクリメージに参加した。11月11日のロケッツ戦で右腹斜筋を断裂して以来、直近9試合を欠場していた。シャムズ・シャラニアの報道（ESPN）では土曜の本格的なスクリメージも問題なく終え、12月8日（火）のペリカンズ戦での復帰が見込まれ、日曜の遠征フライトに同行する。カー監督は月曜の試合でクエスチョナブル登録とするが、出場の見込みは明確と述べた。カー監督は、復帰戦では出場時間を30分程度に制限する見込みだとも述べた。",
+      "summaryEn": "Stephen Curry returned to practice on Friday and took part in a scrimmage. He has missed the last nine games since tearing his right oblique muscle against Houston on Nov. 11. Per Shams Charania (ESPN), Curry came through a more demanding scrimmage on Saturday without issue and is expected to return in Monday's game at New Orleans, traveling with the team on Sunday. Coach Steve Kerr said Curry will be listed as questionable for Monday but that the expectation is he will play. Coach Steve Kerr added that Curry will likely be capped at about 30 minutes if he plays on Monday.",
       "teams": [
         "GSW"
       ],
@@ -2496,6 +2500,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T07:03:33+09:00",
+  "updatedAt": "2026-12-06T07:17:43+09:00",
   "version": 1
 }
