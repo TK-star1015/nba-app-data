@@ -2382,6 +2382,25 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261206-swain-recalled",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、デイリン・スウェインをGリーグからリコール",
+      "headlineEn": "Bulls recall Dailyn Swain from G League",
+      "date": "2026-12-06",
+      "time": "01:16",
+      "ts": "2026-12-06T01:16:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
+      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
     }
   ],
   "retracted": [
@@ -2429,7 +2448,7 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T02:56:05+09:00",
+  "updatedAt": "2026-12-06T02:59:44+09:00",
   "version": 1
 }
 ;
