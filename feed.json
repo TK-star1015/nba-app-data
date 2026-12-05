@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261205-rss-cooper-flagg-bird",
+   "level": "reported",
+   "provisional": true,
+   "teams": [
+    "DAL"
+   ],
+   "headline": "マイケル・クーパーが絶賛　クーパー・フラッグはバード級の逸材に",
+   "headlineEn": "Michael Cooper: Cooper Flagg could reach Larry Bird's level",
+   "summary": "ショータイム・レイカーズのマイケル・クーパーが、ラリー・バードを「これまで見た中で最も完成された選手」と評した上で、18歳のクーパー・フラッグについて「バード級、あるいはどのNBA選手にも匹敵する選手になる可能性がある」と述べた。筆者はバードのパッシングは別格だとしつつ、フラッグの守備とポイントガードとしてのプレーを評価している。動画紹介を中心とした見解記事で、事実の速報ではない。",
+   "summaryEn": "Showtime Lakers guard Michael Cooper called Larry Bird the most complete player he has ever seen, then said 18-year-old Cooper Flagg could reach Bird's level or match any NBA player. The author partly disagrees, noting Bird's passing is in a class of its own, while praising Flagg's defense and point-guard play. An opinion piece built around a video, not a news report.",
+   "date": "2026-12-05",
+   "time": "20:16",
+   "ts": "2026-12-05T20:16:00+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/youtube-gold-michael-cooper-goes-111600186.html",
+   "category": "分析",
+   "top": false
+  },
+  {
    "id": "gh-20261205-bronny-recalled-lakers",
    "level": "reported",
    "teams": [
@@ -2409,7 +2428,7 @@
    "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
   }
  ],
- "updatedAt": "2026-12-05T17:56:20+09:00",
+ "updatedAt": "2026-12-05T20:36:45+09:00",
  "version": 1,
  "retracted": [
   "fischer-kings-open",
