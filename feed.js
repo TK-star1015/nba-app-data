@@ -1,6 +1,23 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-gossip-lebron-bryce-msg",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
+      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
+      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
+      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T04:37:56+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261206-barrett-hamstring-progress",
       "level": "reported",
       "teams": [
@@ -2488,6 +2505,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T04:08:45+09:00",
+  "updatedAt": "2026-12-06T05:24:11+09:00",
   "version": 1
 };
