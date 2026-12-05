@@ -2453,6 +2453,32 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261206-larsson-court-work",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ペレ・ラーソン、右足首捻挫からコートワークに復帰　8日（火）ペイサーズ戦で復帰の見込み",
+      "headlineEn": "Pelle Larsson returns to court work after ankle sprain, expected to play Monday vs. Pacers",
+      "date": "2026-12-06",
+      "time": "03:45",
+      "ts": "2026-12-06T03:45:00+09:00",
+      "sourceName": "Sun-Sentinel",
+      "url": "https://www.sun-sentinel.com/2026/12/05/heats-larsson-definitely-very-relieved-as-he-returns-to-court-work-after-ankle-sprain/",
+      "reporter": "Ira Winderman",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右足首捻挫でウィザーズ戦を欠場したペレ・ラーソンが、練習でコートワークに復帰した。地元紙サン・センチネルが伝えた。練習は制限付きだったが、RotoWireによれば8日（火）のペイサーズ戦での復帰が見込まれている。",
+      "summaryEn": "Pelle Larsson, who missed the Wizards game with a right ankle sprain, returned to court work in practice, the South Florida Sun-Sentinel reported. He was limited in practice, but RotoWire expects him to play Monday against the Pacers.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2500,6 +2526,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T07:17:43+09:00",
+  "updatedAt": "2026-12-06T08:16:44+09:00",
   "version": 1
 }
