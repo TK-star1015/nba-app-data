@@ -1,21 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261206-gossip-lebron-bryce-msg",
-      "level": "gossip",
+      "id": "gh-20261206-towns-practices-saturday",
+      "level": "reported",
       "teams": [
-        "PHI"
+        "NYK"
       ],
-      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
-      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
-      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
-      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
+      "headline": "カール＝アンソニー・タウンズ、練習に復帰　7日（月）ウィザーズ戦での復帰へ前進",
+      "headlineEn": "Karl-Anthony Towns returns to practice, trending toward return vs. Wizards on Sunday",
       "date": "2026-12-06",
-      "ts": "2026-12-06T04:37:56+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
-      "genre": "キラキラ",
-      "top": false
+      "time": "03:36",
+      "ts": "2026-12-06T03:36:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "reporter": "Jared Schwartz",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "アキレス腱の痛みで3日（木）のバックス戦を直前で欠場したカール＝アンソニー・タウンズが、練習に参加した。ニューヨーク・ポストのジャレッド・シュワルツ記者が伝えた。タウンズは12月3日の負傷者リストでデイ・トゥ・デイに格上げされており、7日（月）のウィザーズ戦での復帰が見込まれている。",
+      "summaryEn": "Karl-Anthony Towns, who was a late scratch for Wednesday's game against the Bucks with Achilles soreness, participated in practice, per Jared Schwartz of the New York Post. Towns was upgraded to day-to-day on the Dec. 3 injury report, and a return is expected for Sunday's game against the Wizards."
     },
     {
       "id": "gh-20261206-barrett-hamstring-progress",
@@ -55,6 +58,42 @@ window.NBA_FEED = {
       "top": false,
       "ts": "2026-12-06T02:45:00+09:00",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45PM.pdf"
+    },
+    {
+      "id": "gh-20261206-swain-recalled",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、デイリン・スウェインをGリーグからリコール",
+      "headlineEn": "Bulls recall Dailyn Swain from G League",
+      "date": "2026-12-06",
+      "time": "01:16",
+      "ts": "2026-12-06T01:16:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
+      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
+    },
+    {
+      "id": "gh-20261206-gossip-lebron-bryce-msg",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
+      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
+      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
+      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T04:37:56+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "category": "怪我",
@@ -2208,67 +2247,6 @@ window.NBA_FEED = {
       "url": "https://www.rotowire.com/basketball/headlines/justin-edwards-news-recalled-tuesday-542006"
     },
     {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ジョニー・ファーフィー、Gリーグから復帰　2月の前十字靭帯断裂から回復へ",
-      "headlineEn": "Johnny Furphy recalled from G League as he nears return from February ACL tear",
-      "id": "gh-20261203-furphy-recalled",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "RotoWire",
-      "summary": "ペイサーズがジョニー・ファーフィーをGリーグのノーブルズビル・ブームから呼び戻した。ファーフィーは2月に前十字靭帯を断裂し、今季はまだ出場していない。Gリーグで練習を重ねて回復が近づいており、近くシーズンデビューする見込みだが、当面は出場時間が管理される可能性がある。",
-      "summaryEn": "The Pacers recalled Johnny Furphy from the G League's Noblesville Boom. Furphy tore his ACL in February and has yet to play this season. He has been practicing with the G League team as he nears a return and could soon make his season debut, though his minutes may be managed in the short term.",
-      "teams": [
-        "IND"
-      ],
-      "time": "00:24",
-      "top": false,
-      "ts": "2026-12-03T00:24:42+09:00",
-      "url": "https://www.rotowire.com/basketball/headlines/johnny-furphy-injury-recalled-to-nba-541999"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ジェイレン・ブラウン、復帰間近も実戦練習が必要　左ハムストリング",
-      "headlineEn": "Jaylen Brown nearing return but needs live scrimmage work first",
-      "id": "gh-20261203-brown-return-outlook",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
-        }
-      ],
-      "reporter": "Kris Rhim",
-      "sourceName": "Hoops Rumors",
-      "summary": "左ハムストリングの負傷で金曜の試合も欠場したジェイレン・ブラウンについて、ニック・ナースHCは復帰が近いとしながらも、復帰の前には実戦形式の練習を1〜2回こなす必要があると説明した。76ersの次の試合は早くて日本時間の水曜日以降となるため、回復のための時間は確保できる。具体的な復帰日はまだ決まっていない。",
-      "summaryEn": "Jaylen Brown sat out again Friday with his left hamstring injury, but head coach Nick Nurse said he is close to playing again. The 76ers want to get Brown through at least one live scrimmage before he returns. Philadelphia's next game comes no earlier than Tuesday, giving him extra days to recover. No specific return date has been set.",
-      "teams": [
-        "PHI"
-      ],
-      "time": "00:13",
-      "top": false,
-      "ts": "2026-12-03T00:13:30+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-curry-butler-kawhi-j-brown-thunder.html"
-    },
-    {
-      "category": "分析",
-      "date": "2026-12-03",
-      "headline": "MVP候補トップ10、シーズン4分の1時点の順位をYahooが紹介",
-      "headlineEn": "MVP rankings at the quarter mark: top-10 candidates",
-      "id": "gh-20261203-rss-mvp-rankings",
-      "level": "reported",
-      "provisional": true,
-      "sourceName": "Yahoo Sports",
-      "summary": "Yahoo Sportsがシーズン4分の1時点でのMVP候補トップ10をまとめた。ウェンバンヤマとドンチッチを筆頭に挙げている。順位付けの分析記事で、出来事の速報ではない。",
-      "summaryEn": "Yahoo Sports checks in on the MVP race at the quarter mark, leading with Victor Wembanyama and Luka Doncic among the top 10 candidates. An analytical rankings piece, not a news report.",
-      "time": "00:08",
-      "top": false,
-      "ts": "2026-12-03T00:08:07+09:00",
-      "url": "https://sports.yahoo.com/nba/article/nba-mvp-rankings-victor-wembanyama-luka-doncic-and-the-top-10-candidates-at-the-one-quarter-mark-150807068.html"
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2419,45 +2397,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261206-swain-recalled",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ブルズ、デイリン・スウェインをGリーグからリコール",
-      "headlineEn": "Bulls recall Dailyn Swain from G League",
-      "date": "2026-12-06",
-      "time": "01:16",
-      "ts": "2026-12-06T01:16:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
-      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
-    },
-    {
-      "id": "gh-20261206-towns-practices-saturday",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "カール＝アンソニー・タウンズ、練習に復帰　7日（月）ウィザーズ戦での復帰へ前進",
-      "headlineEn": "Karl-Anthony Towns returns to practice, trending toward return vs. Wizards on Sunday",
-      "date": "2026-12-06",
-      "time": "03:36",
-      "ts": "2026-12-06T03:36:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "reporter": "Jared Schwartz",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "アキレス腱の痛みで3日（木）のバックス戦を直前で欠場したカール＝アンソニー・タウンズが、練習に参加した。ニューヨーク・ポストのジャレッド・シュワルツ記者が伝えた。タウンズは12月3日の負傷者リストでデイ・トゥ・デイに格上げされており、7日（月）のウィザーズ戦での復帰が見込まれている。",
-      "summaryEn": "Karl-Anthony Towns, who was a late scratch for Wednesday's game against the Bucks with Achilles soreness, participated in practice, per Jared Schwartz of the New York Post. Towns was upgraded to day-to-day on the Dec. 3 injury report, and a return is expected for Sunday's game against the Wizards."
     }
   ],
   "retracted": [
