@@ -2,6 +2,177 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261203-coaches-of-month",
+      "level": "reported",
+      "teams": [
+        "PHI",
+        "MEM"
+      ],
+      "headline": "ニック・ナースとトゥオマス・イイサロが10・11月の月間最優秀コーチに選出",
+      "headlineEn": "Nick Nurse, Tuomas Iisalo named Coaches of the Month for October and November",
+      "date": "2026-12-03",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/02/nick-nurse-tuomas-iisalo-named-coaches-of-the-month/93054179007/",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAが10・11月の月間最優秀コーチを発表。東は76ersを16勝5敗に導いたニック・ナース、西はグリズリーズのトゥオマス・イイサロが選ばれた。",
+      "summaryEn": "The NBA named its Coaches of the Month for October and November. Nick Nurse, who led the 76ers to a 16-5 record, took the East, while Tuomas Iisalo of the Grizzlies took the West."
+    },
+    {
+      "id": "gh-20261203-wade-out-nuggets",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ディーン・ウェイド、木曜ナゲッツ戦を欠場　左ハムストリングで4試合連続",
+      "headlineEn": "Dean Wade out Wednesday vs. Nuggets, fourth straight game",
+      "date": "2026-12-03",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dean-wade-injury-ruled-out-wednesday-542076",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ディーン・ウェイドが左ハムストリングの負傷で木曜のナゲッツ戦を欠場し、4試合連続の欠場となる。レブロンも出場が疑わしく、エンビード、ブラウン、バーローも欠場するため、76ersは連戦の2試合目を大幅に戦力を欠いて戦う。",
+      "summaryEn": "Dean Wade has been ruled out for Wednesday's game against the Nuggets with a left hamstring injury, his fourth consecutive game missed. With LeBron James (back) also doubtful and Joel Embiid (foot), Jaylen Brown (hamstring) and Dominick Barlow (back) out, the Sixers will be very shorthanded in the second leg of the back-to-back."
+    },
+    {
+      "id": "gh-20261203-barlow-out-nuggets",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "バーロー、木曜ナゲッツ戦を欠場　腰の故障管理で",
+      "headlineEn": "Barlow out Wednesday vs. Nuggets with back injury management",
+      "date": "2026-12-03",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dominick-barlow-injury-wont-play-wednesday-542077",
+      "reporter": "Austin Krell",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ドミニク・バーローが木曜のナゲッツ戦を欠場する。腰の故障管理で、火曜のグリズリーズ戦では16得点9リバウンドを挙げていた。エンビードとウェイドも欠場するため、76ersのフロントコートは手薄になる。",
+      "summaryEn": "Dominick Barlow is out for Wednesday's game against the Nuggets with back injury management. He had 16 points and nine rebounds in Tuesday's win over Memphis. With Joel Embiid (foot) and Dean Wade (hamstring) also out, Philadelphia will be thin in the frontcourt against Nikola Jokic."
+    },
+    {
+      "id": "gh-20261203-gossip-nick-young-doncic-baby",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ニック・ヤング、ルカ・ドンチッチを「まるで子どものよう」と痛烈批判",
+      "headlineEn": "Nick Young rips Luka Doncic as 'like a kid' over wristband incident",
+      "summary": "元レイカーズのニック・ヤングが番組「ギルズ・アリーナ」で、スパーズ戦後にファンと揉めたリストバンド騒動をめぐりドンチッチを批判した。「泣いたり、悪態をついたり、戻らなかったり。誰かがこの男にものを言わなきゃいけない」と語り、自分の子どもに例えて「まるで子どものようだ」と述べた。",
+      "summaryEn": "Former Laker Nick Young blasted Luka Doncic on \"Gil's Arena\" over the wristband incident with a Spurs fan, saying someone needs to hold him accountable. \"All this crying, cussing people out, not getting back,\" Young said, comparing Doncic's reaction to that of a child throwing a tantrum.",
+      "date": "2026-12-03",
+      "ts": "2026-12-03T02:25:29+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-my-kids-get-mad-like-that-ex-laker-slams-luka-doncic-over-immature-behavior/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261203-jones-specialist-thumb",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "スペンサー・ジョーンズ、左親指の負傷で来週専門医を受診へ",
+      "headlineEn": "Spencer Jones to see specialist next week for sprained left thumb",
+      "date": "2026-12-03",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/spencer-jones/201716/news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "日曜のラプターズ戦で左親指を捻挫したスペンサー・ジョーンズは、来週専門医を受診する予定。月曜のピストンズ戦に続いて76ers戦も欠場し、負傷後2試合目の欠場となる。復帰時期は未定。",
+      "summaryEn": "Spencer Jones will see a specialist next week after spraining his left thumb in Sunday's loss to the Raptors. He will miss Wednesday's game against the 76ers, his second straight absence since the injury. No timetable for his return has been given."
+    },
+    {
+      "id": "gh-20261203-braun-expected-play-76ers",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "クリスチャン・ブラウン、76ers戦に出場可能　体調不良から復帰へ",
+      "headlineEn": "Christian Braun available vs. 76ers after illness",
+      "date": "2026-12-03",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/christian-braun/11309/news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "月曜のピストンズ戦を体調不良で欠場したクリスチャン・ブラウンについて、76ers戦への出場が可能であることが確認された。デイビッド・アデルマンHCも出場を見込んでいると明かしていた。復帰すればジュリアン・ストローザーがベンチに戻る見込み。",
+      "summaryEn": "Christian Braun has been confirmed available for Wednesday's game against the 76ers after missing Monday's loss to the Pistons with an illness. Nuggets head coach David Adelman had said he expected Braun to return. If Braun plays, Julian Strawther is expected to head back to the bench.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/christian-braun-news-confirmed-available-542113"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261203-christie-firing-expectation",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、ダグ・クリスティHCの解任見通し　地元司会者「明日にも発表」と予測",
+      "headlineEn": "Kings' Doug Christie firing seen as near; local host expects news tomorrow",
+      "date": "2026-12-03",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/carmichael-dave-the-expectation-is-that-doug-christie/93066882007/",
+      "reporter": "Carmichael Dave",
+      "category": "話題",
+      "top": false,
+      "summary": "サクラメント・キングスのダグ・クリスティHCについて、地元ラジオ局の司会者カーマイケル・デイブ氏が「今夜の動きはないが、明日には何か発表があると思う」との見方を示した。マーク・スタイン氏も、サクラメントでは監督交代が近づいているとの見方が広がっていると報じた。後任にはアソシエイトHCのマイク・ウッドソン氏の昇格が見込まれるという。キングスは2勝19敗とリーグ最下位に沈んでいるが、現時点でチームからの正式発表はなく、あくまで見通しである。",
+      "summaryEn": "Sacramento radio host Carmichael Dave said he does not expect a move tonight but believes 'we will hear something tomorrow' on Kings head coach Doug Christie, adding that the expectation is Christie will be relieved and associate head coach Mike Woodson elevated. Marc Stein also reported that there is a growing expectation in Sacramento that the Kings are nearing a coaching change. The Kings are 2-19, worst in the league. There has been no official announcement from the team, and this remains an expectation, not a decision.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/rumors/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261203-jakucionis-recalled-herd",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カスパラス・ヤクチョニス、Gリーグのウィスコンシン・ハードから呼び戻し",
+      "headlineEn": "Kasparas Jakucionis recalled from Wisconsin Herd of G League",
+      "date": "2026-12-03",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "バックスがカスパラス・ヤクチョニスをGリーグのウィスコンシン・ハードから呼び戻した。ヤクチョニスは左足首の腱鞘炎のリハビリのためハードに派遣されており、クリーブランド・チャージとの試合に先発出場していた。",
+      "summaryEn": "The Bucks recalled Kasparas Jakucionis from the G League's Wisconsin Herd. Jakucionis had been assigned to the Herd to rehab left ankle tenosynovitis and started the Herd's game against the Cleveland Charge.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/kasparas-jakucionis-assigned-to-the-wisconsin-herd"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261204-gossip-reid-shoves-miller",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ナズ・リード、味方のブランドン・ミラーを突き飛ばす　映像が拡散",
+      "headlineEn": "Naz Reid shoves teammate Brandon Miller as clip goes viral",
+      "summary": "セルティックス戦の終了間際、ホーネッツのナズ・リードが味方のブランドン・ミラーを突き飛ばす場面が映像で拡散した。ミラーが倒れたリードを助け起こした直後の出来事で、連敗中のチームの空気を映す一幕としてファンの話題を呼んだ。試合はセルティックスが105-99で勝利した。",
+      "summaryEn": "A clip of Hornets forward Naz Reid shoving teammate Brandon Miller late in the loss to the Celtics went viral. It came right after Miller helped Reid back to his feet, and fans seized on it as a snapshot of a locker room worn down by losing. Boston won 105-99.",
+      "date": "2026-12-03",
+      "sourceName": "Last Word on Sports",
+      "url": "https://lastwordonsports.com/basketball/2026/12/02/naz-reid-shoves-brandon-miller/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261202-rss-blockbusters-feb",
       "level": "reported",
       "provisional": true,
