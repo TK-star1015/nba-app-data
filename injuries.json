@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-06T08:00:00+09:00",
- "edition": "2026-12-05_06_00PM",
+ "updatedAt": "2026-12-06T08:45:00+09:00",
+ "edition": "2026-12-05_06_45PM",
  "teams": {
   "DET": [
    {
@@ -137,6 +137,26 @@
     "lastSeen": "2026-12-04"
    }
   ],
+  "PHX": [
+   {
+    "name": "ジェイレン・グリーン",
+    "nameEn": "Jalen Green",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-06",
+    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
+    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   }
+  ],
   "HOU": [
    {
     "name": "アイザイア・クロフォード",
@@ -155,13 +175,33 @@
     "lastSeen": "2026-12-06"
    }
   ],
+  "MIL": [
+   {
+    "name": "マイルズ・ターナー",
+    "nameEn": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
+    "reasonJa": "右内側側副靭帯の捻挫",
+    "lastSeen": "2026-12-06",
+    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
+    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
+   },
+   {
+    "name": "カスパラス・ヤクチョニス",
+    "nameEn": "Kasparas Jakucionis",
+    "status": "Probable",
+    "reason": "Left Ankle Tenosynovitis",
+    "reasonJa": "左足首の腱鞘炎",
+    "lastSeen": "2026-12-06"
+   }
+  ],
   "ORL": [
    {
     "name": "イザイヤ・ネルソン",
     "nameEn": "Izaiyah Nelson",
     "status": "Out",
-    "reason": "Left Ankle Injury",
-    "reasonJa": "左足首の負傷",
+    "reason": "Left Ankle Injury Recovery",
+    "reasonJa": "左足首の負傷（回復中）",
     "lastSeen": "2026-12-06"
    },
    {
@@ -232,7 +272,7 @@
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
-    "reason": "Left ACL Repair / Surgery",
+    "reason": "Left ACL Repair /",
     "reasonJa": "左前十字靭帯の修復手術",
     "lastSeen": "2026-12-06",
     "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
@@ -443,6 +483,28 @@
     "lastSeen": "2026-12-06",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
+   }
+  ],
+  "SAC": [
+   {
+    "name": "ベン・シモンズ",
+    "nameEn": "Ben Simmons",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
+    "lastSeen": "2026-12-06",
+    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
+    "outlookEn": "Out for the season after right Achilles surgery"
+   },
+   {
+    "name": "ザック・ラビーン",
+    "nameEn": "Zach LaVine",
+    "status": "Out",
+    "reason": "Right Patellofemoral Pain Syndrome",
+    "reasonJa": "右膝蓋大腿の痛み",
+    "lastSeen": "2026-12-06",
+    "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
+    "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
    }
   ],
   "PHI": [
@@ -789,18 +851,6 @@
     "lastSeen": "2026-12-03"
    }
   ],
-  "MIL": [
-   {
-    "name": "マイルズ・ターナー",
-    "nameEn": "Myles Turner",
-    "status": "Out",
-    "reason": "Right MCL Sprain",
-    "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2026-12-03",
-    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
-    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
-   }
-  ],
   "TOR": [
    {
     "name": "コリン・マリー＝ボイルズ",
@@ -845,48 +895,6 @@
     "reason": "Right Elbow Contusion",
     "reasonJa": "右肘の打撲",
     "lastSeen": "2026-12-03"
-   }
-  ],
-  "SAC": [
-   {
-    "name": "ベン・シモンズ",
-    "nameEn": "Ben Simmons",
-    "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
-    "lastSeen": "2026-12-03",
-    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
-    "outlookEn": "Out for the season after right Achilles surgery"
-   },
-   {
-    "name": "ザック・ラビーン",
-    "nameEn": "Zach LaVine",
-    "status": "Out",
-    "reason": "Right Patellofemoral Pain Syndrome",
-    "reasonJa": "右膝蓋大腿の痛み",
-    "lastSeen": "2026-12-03",
-    "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
-    "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
-   }
-  ],
-  "PHX": [
-   {
-    "name": "ジェイレン・グリーン",
-    "nameEn": "Jalen Green",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "マーク・ウィリアムズ",
-    "nameEn": "Mark Williams",
-    "status": "Out",
-    "reason": "Left Shoulder Surgery",
-    "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-03",
-    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
-    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    }
   ]
  }
