@@ -2481,9 +2481,29 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
       "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother."
+    },
+    {
+      "id": "gh-20261205-irving-back-contusion",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "カイリー・アービング、背中を打撲か　スパーズ戦で観客席へダイブ",
+      "headlineEn": "Kyrie Irving suffers apparent back contusion diving into stands vs. Spurs",
+      "date": "2026-12-05",
+      "time": "23:41",
+      "ts": "2026-12-05T23:41:30+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html",
+      "reporter": "Grant Afseth",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "スパーズとのNBAカップ準々決勝でルーズボールを追って観客席へ飛び込み、背中を負傷した。ダスティ・メイHCは「おそらく背中の打撲」と説明している。アービングは30分出場して16得点・4リバウンド・8アシストを記録し、試合を最後までプレーした。",
+      "summaryEn": "Kyrie Irving hurt his back diving into the stands for a loose ball in the NBA Cup quarterfinal against the Spurs. Head coach Dusty May described it as \"probably (a) back contusion.\" Irving played 30 minutes, finishing with 16 points, four rebounds and eight assists, and stayed in the game until the end."
     }
   ],
-  "updatedAt": "2026-12-05T23:28:17+09:00",
+  "updatedAt": "2026-12-05T23:59:08+09:00",
   "version": 1,
   "retracted": [
     "fischer-kings-open",
