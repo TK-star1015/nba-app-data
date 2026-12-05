@@ -2421,6 +2421,26 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
       "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
+    },
+    {
+      "id": "gh-20261206-towns-practices-saturday",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カール＝アンソニー・タウンズ、練習に復帰　7日（月）ウィザーズ戦での復帰へ前進",
+      "headlineEn": "Karl-Anthony Towns returns to practice, trending toward return vs. Wizards on Sunday",
+      "date": "2026-12-06",
+      "time": "03:36",
+      "ts": "2026-12-06T03:36:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "reporter": "Jared Schwartz",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "アキレス腱の痛みで3日（木）のバックス戦を直前で欠場したカール＝アンソニー・タウンズが、練習に参加した。ニューヨーク・ポストのジャレッド・シュワルツ記者が伝えた。タウンズは12月3日の負傷者リストでデイ・トゥ・デイに格上げされており、7日（月）のウィザーズ戦での復帰が見込まれている。",
+      "summaryEn": "Karl-Anthony Towns, who was a late scratch for Wednesday's game against the Bucks with Achilles soreness, participated in practice, per Jared Schwartz of the New York Post. Towns was upgraded to day-to-day on the Dec. 3 injury report, and a return is expected for Sunday's game against the Wizards."
     }
   ],
   "retracted": [
@@ -2468,6 +2488,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T03:24:14+09:00",
+  "updatedAt": "2026-12-06T04:08:45+09:00",
   "version": 1
 };
