@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261206-hachimura-king-report",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁「手応えはある」　ルーHCとの対話で好調、8試合連続2桁得点",
+      "headlineEn": "Rui Hachimura feeling confident amid strong run after talks with Tyronn Lue",
+      "date": "2026-12-06",
+      "time": "12:56",
+      "ts": "2026-12-06T12:56:48+09:00",
+      "sourceName": "バスケットボールキング",
+      "url": "https://news.yahoo.co.jp/articles/57ebb0ff83dd08d404676e8fc735cad231be3311",
+      "reporter": "山脇明子",
+      "category": "分析",
+      "top": false,
+      "minor": true,
+      "summary": "バスケットボールキングのLA取材で、八村塁は好調の手応えを語った。ティロン・ルーHCと話して流れの中で自由にプレーできるようになったことが理由で、サンズ戦までの8試合連続2桁得点、その間平均17.4得点・6.4リバウンドを記録した。一方でチームの守備の混乱を課題に挙げ、自身のミスを減らすことで影響力を高めたいとした。",
+      "summaryEn": "In a Basketball King report from Los Angeles, Rui Hachimura said he is feeling confident about his strong play. He credited talks with head coach Tyronn Lue that let him play more freely within the flow, and he scored in double figures in eight straight games through the Suns game, averaging 17.4 points and 6.4 rebounds in that span. He also pointed to the team's defensive confusion as an issue and said he wants to reduce his own mistakes to have more impact."
+    },
+    {
       "id": "gh-20261206-murray-hurt-trade-request",
       "level": "reported",
       "teams": [
@@ -2526,6 +2546,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T15:00:01+09:00",
+  "updatedAt": "2026-12-06T15:34:55+09:00",
   "version": 1
 }
