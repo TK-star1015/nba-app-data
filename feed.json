@@ -1,6 +1,57 @@
 {
   "articles": [
     {
+      "id": "gh-20261206-javonte-green-groin-out",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジャボンテ・グリーン、左鼠径部の張りで途中退場　セルティックス戦に復帰せず",
+      "headlineEn": "Javonte Green exits vs. Celtics with left groin tightness, does not return",
+      "date": "2026-12-06",
+      "time": "11:33",
+      "ts": "2026-12-06T11:33:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-05/javonte-green-groin-exits-during-second-quarter",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズのジャボンテ・グリーンがセルティックス戦の第2クォーターに左鼠径部の張りを訴えて退場し、この試合に復帰しないことが決まった。出場は3分未満で、ケビン・ハーターの出場時間が増えた。ピストンズPRも、残り試合の欠場を発表している。",
+      "summaryEn": "Pistons guard Javonte Green left Saturday's game against the Celtics in the second quarter with left groin tightness and did not return. He played less than three minutes, with Kevin Huerter seeing increased playing time. The Pistons also announced Green would miss the remainder of the game.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/javonte-green-left-groin-tightness-will-be-out-for/93110114007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261206-paul-reed-ankle-out",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ポール・リード、右足首捻挫で途中退場　セルティックス戦に復帰せず",
+      "headlineEn": "Paul Reed exits vs. Celtics with right ankle sprain, does not return",
+      "date": "2026-12-06",
+      "time": "11:17",
+      "ts": "2026-12-06T11:17:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/paul-reed-5124",
+      "reporter": "Bobby Krivitsky",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズのポール・リードがセルティックス戦で右足首を捻ってロッカールームへ下がり、この試合に復帰しなかったと、フォーブスのボビー・クリビツキー記者が伝えた。出場12分で2得点・1リバウンド・2アシストだった。ピストンズPRは右足首捻挫で残り試合の欠場を発表している。",
+      "summaryEn": "Pistons center Paul Reed twisted his right ankle against the Celtics, headed to the locker room and did not return, according to Bobby Krivitsky of Forbes. He finished with two points, one rebound and two assists in 12 minutes. The Pistons announced Reed would miss the remainder of the game with a right ankle sprain.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/paul-reed-right-ankle-sprain-will-not-return-to/93110536007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261206-murray-questionable-rockets",
       "level": "official",
       "category": "怪我",
@@ -2455,6 +2506,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T11:23:47+09:00",
+  "updatedAt": "2026-12-06T12:21:10+09:00",
   "version": 1
 }
