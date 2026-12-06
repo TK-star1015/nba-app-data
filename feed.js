@@ -77,54 +77,25 @@ window.NBA_FEED = {
       "level": "official",
       "category": "怪我",
       "teams": [
-        "CHA"
-      ],
-      "headline": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ",
-      "headlineEn": "Kon Knueppel out for Monday at Raptors with left hamstring strain",
-      "summary": "ホーネッツのコン・カニップルが左ハムストリングの肉離れのため、米月曜（日本時間火曜）のラプターズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。",
-      "summaryEn": "Hornets guard Kon Knueppel will miss Monday's game at Toronto (Tuesday JST) with a left hamstring strain, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261207-jarrett-allen-available-magic",
-      "date": "2026-12-07",
-      "time": "07:15",
-      "ts": "2026-12-07T07:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
+        "CHA",
         "CLE"
       ],
-      "headline": "ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ",
-      "headlineEn": "Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain",
-      "summary": "キャバリアーズのジャレット・アレン（右腹斜筋の肉離れ）が、米日曜（日本時間月曜）のマジック戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから格上げされた。",
-      "summaryEn": "Cavaliers center Jarrett Allen (right oblique strain) is available for Sunday's game against the Magic (Monday JST), upgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
+      "headline": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため",
+      "headlineEn": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Coby White questionable for Monday at Raptors with low back soreness; Meleek Thomas out for Sunday vs. Magic with illness",
+      "summary": "ホーネッツのコン・カニップルが左ハムストリングの肉離れのため、米月曜（日本時間火曜）のラプターズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。 キャバリアーズのジャレット・アレン（右腹斜筋の肉離れ）が、米日曜（日本時間月曜）のマジック戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから格上げされた。 ホーネッツのコービー・ホワイトが腰の痛みのため、米月曜（日本時間火曜）のラプターズ戦をクエスチョナブルとされた。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。 キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから欠場へ格下げされた。",
+      "summaryEn": "Hornets guard Kon Knueppel will miss Monday's game at Toronto (Tuesday JST) with a left hamstring strain, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Cavaliers center Jarrett Allen (right oblique strain) is available for Sunday's game against the Magic (Monday JST), upgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Hornets guard Coby White is questionable for Monday's game at Toronto (Tuesday JST) with low back soreness, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Cavaliers guard Meleek Thomas is out for Sunday's game against the Magic (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
       "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261207-coby-white-questionable-raptors",
-      "date": "2026-12-07",
-      "time": "07:15",
-      "ts": "2026-12-07T07:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
-      "headlineEn": "Coby White questionable for Monday at Raptors with low back soreness",
-      "summary": "ホーネッツのコービー・ホワイトが腰の痛みのため、米月曜（日本時間火曜）のラプターズ戦をクエスチョナブルとされた。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。",
-      "summaryEn": "Hornets guard Coby White is questionable for Monday's game at Toronto (Tuesday JST) with low back soreness, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
-      "top": false,
-      "minor": true
+      "minor": true,
+      "roomHeads": {
+        "CHA": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
+        "CLE": "ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため"
+      },
+      "roomHeadsEn": {
+        "CHA": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Coby White questionable for Monday at Raptors with low back soreness; Meleek Thomas out for Sunday vs. Magic with illness; Coby White questionable for Monday at Raptors with low back soreness",
+        "CLE": "Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Meleek Thomas out for Sunday vs. Magic with illness"
+      }
     },
     {
       "id": "gh-20261207-anunoby-out-wizards",
@@ -280,25 +251,6 @@ window.NBA_FEED = {
         "CHI": "Bulls two-way guard Sellers thriving in G League, aims to start in NBA",
         "DET": "Pistons' Jenkins upbeat despite Cunningham, Duren absences"
       }
-    },
-    {
-      "id": "gh-20261207-meleek-thomas-questionable-magic",
-      "date": "2026-12-07",
-      "time": "02:45",
-      "ts": "2026-12-07T02:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため",
-      "headlineEn": "Meleek Thomas out for Sunday vs. Magic with illness",
-      "summary": "キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから欠場へ格下げされた。",
-      "summaryEn": "Cavaliers guard Meleek Thomas is out for Sunday's game against the Magic (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
-      "top": false,
-      "minor": true
     },
     {
       "id": "gh-20261207-ayton-out-knicks",
