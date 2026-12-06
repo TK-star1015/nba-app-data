@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261207-jakucionis-available-jazz",
+   "date": "2026-12-07",
+   "time": "06:00",
+   "ts": "2026-12-07T06:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "カスパラス・ヤクチョニス、月曜ジャズ戦は出場可能へ　左足首の腱鞘炎",
+   "headlineEn": "Kasparas Jakucionis available for Sunday at Jazz with left ankle tenosynovitis",
+   "summary": "バックスのカスパラス・ヤクチョニス（左足首の腱鞘炎）が、米日曜（日本時間月曜）のジャズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後4時版）で、出場見込み（プロバブル）から格上げされた。",
+   "summaryEn": "Bucks guard Kasparas Jakucionis (left ankle tenosynovitis) is available for Sunday's game at Utah (Monday JST), upgraded from probable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 6).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_04_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261207-demin-probable-bulls",
    "date": "2026-12-07",
    "time": "05:30",
@@ -2659,6 +2678,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T05:39:25+09:00",
+ "updatedAt": "2026-12-07T06:08:43+09:00",
  "version": 1
 };
