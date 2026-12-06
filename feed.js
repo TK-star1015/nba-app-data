@@ -1,6 +1,27 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-nba-cup-semifinals-set",
+      "level": "reported",
+      "teams": [
+        "BOS",
+        "MEM",
+        "ATL",
+        "SAS"
+      ],
+      "headline": "セルティックスとグリズリーズがNBAカップ準決勝進出、9日（水）にホークス／スパーズと対戦",
+      "headlineEn": "Celtics, Grizzlies advance to NBA Cup semifinals, face Hawks and Spurs on Tuesday",
+      "date": "2026-12-06",
+      "time": "23:27",
+      "ts": "2026-12-06T23:27:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
+      "category": "話題",
+      "top": false,
+      "summary": "セルティックスがピストンズを117-103で破り、グリズリーズがブレイザーズを102-88で破って、NBAカップ準決勝進出を決めた。セルティックスはジェイソン・テイタムが27得点、グリズリーズはキャム・スペンサーが24得点を挙げた。準決勝は日本時間9日（水）にセルティックス対ホークス、スパーズ対グリズリーズが行われ、決勝は12日（土）にインディアナポリスで開催される。",
+      "summaryEn": "The Celtics beat the Pistons 117-103 and the Grizzlies beat the Trail Blazers 102-88 to advance to the NBA Cup semifinals. Jayson Tatum led Boston with 27 points, while Cam Spencer scored 24 for Memphis. Boston will travel to Atlanta and Memphis will host San Antonio in Tuesday's semifinals, with the final on Friday in Indianapolis."
+    },
+    {
       "id": "gh-20261206-gossip-pritchard-joy",
       "level": "gossip",
       "teams": [
@@ -2469,6 +2490,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T23:22:24+09:00",
+  "updatedAt": "2026-12-06T23:42:53+09:00",
   "version": 1
 };
