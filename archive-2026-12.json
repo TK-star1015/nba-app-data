@@ -4,6 +4,360 @@
     {
       "category": "怪我",
       "date": "2026-12-03",
+      "headline": "ジュリアン・シャンパニー、木曜ラプターズ戦に出場可能へ　ハムストリングの痛みから復帰　イヴ・ミッシ、木曜レイカーズ戦に出場可能へ　左膝の痛みから復帰　トレイ・マーフィー、木曜レイカーズ戦に出場可能へ　膝の故障から復帰",
+      "headlineEn": "Julian Champagnie available Wednesday vs. Raptors after hamstring injury; Yves Missi available Wednesday vs. Lakers after knee issue; Trey Murphy available Wednesday vs. Lakers after knee issue",
+      "id": "gh-20261202-champagnie-questionable-raptors",
+      "level": "official",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/julian-champagnie-hamstring-questionable-weds"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/trey-murphy-knee-probable-vs-los-angeles"
+        }
+      ],
+      "roomHeads": {
+        "NOP": "ミッシとマーフィーは出場可能へ",
+        "SAS": "シャンパニーは出場可能へ"
+      },
+      "roomHeadsEn": {
+        "NOP": "Missi, Murphy available",
+        "SAS": "Champagnie available"
+      },
+      "sourceName": "NBA公式レポート",
+      "summary": "スパーズのジュリアン・シャンパニーが、ハムストリングの痛みのため出場微妙とされていた日本時間12月3日（木）のラプターズ戦で出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。 ペリカンズのイヴ・ミッシは左膝の痛みで月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場可能に格上げされた。復帰すれば先発に戻る見通しで、月曜に代役先発したディアンドレ・ジョーダンはベンチに戻る。 ペリカンズのトレイ・マーフィーは両膝の膝蓋腱炎で月曜のキングス戦を欠場したが、木曜（日本時間）のレイカーズ戦は出場可能となった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）で出場見込みから出場可能に格上げされた。復帰すれば通常の役割に戻る見通しで、代わりに先発していたトレンドン・ワトフォードはベンチに戻る。",
+      "summaryEn": "Spurs forward Julian Champagnie, listed as questionable with a hamstring injury, has been upgraded to available for Wednesday's game against the Raptors (Thursday in Japan) in the NBA's official injury report (7:00 p.m. ET edition, December 2). Pelicans center Yves Missi missed Monday's game against the Kings with left knee soreness, but he has been upgraded to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to the starting lineup, with DeAndre Jordan, who started in his place on Monday, heading back to the bench. Pelicans forward Trey Murphy missed Monday's game against the Kings with bilateral patellar tendinopathy, but he has been upgraded from probable to available for Wednesday's game against the Lakers in the NBA's official injury report (7:00 p.m. ET edition, December 2). He is expected to return to his usual role, with Trendon Watford, who started in his place, set to return to the bench.",
+      "teams": [
+        "SAS",
+        "NOP"
+      ],
+      "time": "09:00",
+      "top": false,
+      "ts": "2026-12-03T09:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "カール＝アンソニー・タウンズ、バックス戦を直前で欠場　アキレス腱の痛みで",
+      "headlineEn": "Karl-Anthony Towns a late scratch vs. Bucks with sore Achilles",
+      "id": "gh-20261203-towns-late-scratch-bucks",
+      "level": "reported",
+      "reporter": "Brian Taylor",
+      "sourceName": "NBC Sports",
+      "summary": "ニックスのカール＝アンソニー・タウンズが、アキレス腱の痛みで木曜のバックス戦を開始直前に欠場となった。健康な状態から試合開始直前に欠場へと変わった。代わりにジェームズ・ワイズマンの出場時間が増える見込みだとNBC Sportsが伝えた。",
+      "summaryEn": "New York Knicks star Karl-Anthony Towns is a late scratch for Wednesday's game against the Bucks with a sore Achilles. He went from healthy to out near the start of tipoff, NBC Sports reports. James Wiseman is expected to see more minutes in his place.",
+      "teams": [
+        "NYK"
+      ],
+      "time": "08:55",
+      "top": false,
+      "ts": "2026-12-03T08:55:00+09:00",
+      "url": "https://www.nbcsports.com/nba/karl-anthony-towns/10334/news"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ケビン・ハーターとポール・リード、木曜グリズリーズ戦は出場可能へ　ジョック・ランデール、木曜ペイサーズ戦は出場可能へ　右足親指の捻挫から5試合ぶりの復帰へ",
+      "headlineEn": "Kevin Huerter, Paul Reed available Wednesday vs. Grizzlies; Jock Landale available Wednesday vs. Pacers, returning after five-game absence with toe sprain",
+      "id": "gh-20261203-pistons-injury-report",
+      "level": "official",
+      "minor": true,
+      "roomHeads": {
+        "ATL": "ランデールは出場可能へ",
+        "DET": "ハーターとリードは出場可能へ　カニングハムとデューレンは欠場"
+      },
+      "roomHeadsEn": {
+        "ATL": "Landale available",
+        "DET": "Huerter, Reed available; Cunningham, Duren out"
+      },
+      "sourceName": "NBA公式レポート",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ピストンズのケビン・ハーター（左ふくらはぎの打撲）とポール・リード（右手首の捻挫）が、日本時間12月3日（木）午前9時開始のグリズリーズ戦で出場微妙から出場可能へ格上げされた。カニングハム（右膝腱炎）とデューレン（右ハムストリングの肉離れ）は引き続き欠場する。 NBA公式インジャリーレポート（米東部12月2日午後6時15分版）で、ランデール（右足親指の捻挫）が木曜のペイサーズ戦で出場微妙から出場可能へ格上げされた。11月20日以降5試合連続で欠場しており、日本時間12月3日（木）午前10時開始のペイサーズ戦で復帰する見通しとなった。",
+      "summaryEn": "The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Pistons guard Kevin Huerter (left calf contusion) and center Paul Reed (right wrist sprain) from questionable to available for Wednesday's game against the Grizzlies, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Cade Cunningham (right knee tendinopathy) and Jalen Duren (right hamstring strain) remain out. The NBA's official injury report (6:15 p.m. ET, Dec. 2) upgraded Landale (right great toe sprain) from questionable to available for Wednesday's game against the Pacers, tipping off at 10:00 a.m. JST on Thursday, Dec. 3. He has missed five straight games since Nov. 20 and is now in line to return.",
+      "teams": [
+        "DET",
+        "ATL"
+      ],
+      "time": "08:15",
+      "top": false,
+      "ts": "2026-12-03T08:15:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_06_15PM.pdf"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジェームズ・ハーデン、体調不良から回復傾向　金曜ブルズ戦は出場微妙",
+      "headlineEn": "James Harden questionable for Thursday's game vs. Bulls as he recovers from illness",
+      "id": "gh-20261203-harden-questionable-bulls",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ],
+      "reporter": "RotoWire Staff",
+      "sourceName": "RotoWire",
+      "summary": "体調不良でペイサーズ戦を欠場したキャバリアーズのジェームズ・ハーデンが、ブルズ戦で出場微妙（クエスチョナブル）に格上げされた。RotoWireが伝えた。ハーデンは火曜のペイサーズ戦を体調不良で欠場していた。",
+      "summaryEn": "Cavaliers guard James Harden has been upgraded to questionable for Thursday's game against the Bulls as he recovers from an illness, per RotoWire. Harden missed Tuesday's game against the Pacers with the illness.",
+      "teams": [
+        "CLE"
+      ],
+      "time": "08:04",
+      "top": false,
+      "ts": "2026-12-03T08:04:20+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/james-harden-injury-questionable-for-thursday-542112"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "ラヤコビッチHC、審判批判で2万5000ドルの罰金　ロケッツ戦後の発言で",
+      "headlineEn": "Raptors' Rajakovic fined $25,000 for criticizing officials after Rockets loss",
+      "id": "gh-20261203-rajakovic-fined-25000",
+      "level": "reported",
+      "reporter": "Doug Smith",
+      "sourceName": "Bluesky",
+      "summary": "ラプターズのダルコ・ラヤコビッチHCが、ロケッツ戦後の審判批判の発言でNBAから2万5000ドルの罰金を科された。トロント・スターのダグ・スミス記者が伝えた。ラヤコビッチHCはロケッツに119-114で敗れた試合後、フリースローの本数が14本対39本だったとして「フェアな試合ではない」と発言していた。2024年のレイカーズ戦後にも同様の発言で2万5000ドルの罰金を受けている。",
+      "summaryEn": "Raptors head coach Darko Rajakovic has been fined $25,000 by the NBA for criticizing the officiating after the loss to the Rockets, per the Toronto Star's Doug Smith. Rajakovic called the game \"not a fair game\" after Houston attempted 39 free throws to Toronto's 14 in the 119-114 defeat. He was fined the same amount for a similar outburst after a loss to the Lakers in 2024.",
+      "teams": [
+        "TOR"
+      ],
+      "time": "08:03",
+      "top": false,
+      "ts": "2026-12-03T08:03:53+09:00",
+      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n3puo3yi3k2j"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ノア・ペンダ、右ハムストリングのリハビリは「まだ長い道のり」　復帰時期は未定",
+      "headlineEn": "Noah Penda's hamstring rehab \"still a long process,\" return timeline unclear",
+      "id": "gh-20261203-penda-rehab-long-process",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html"
+        }
+      ],
+      "reporter": "Jason Beede",
+      "sourceName": "Bluesky",
+      "summary": "マジックのノア・ペンダが、右ハムストリングのリハビリについて「まだ長い道のり」だと明かした。オーランド・センチネルのジェイソン・ビード記者が伝えた。リハビリでは前進しているものの、復帰時期はまだ見通しが立っていない。12月5日にはフルコートのスクリメージに参加し、復帰へ一歩前進した。",
+      "summaryEn": "Magic forward Noah Penda said his rehab from a right hamstring injury is \"still a long process,\" per the Orlando Sentinel's Jason Beede. Penda has made progress in his rehab, but there is still no timeline for his return. He took part in a full-court scrimmage on Dec. 5, a step forward in his recovery.",
+      "teams": [
+        "ORL"
+      ],
+      "time": "07:07",
+      "top": false,
+      "ts": "2026-12-03T07:07:53+09:00",
+      "url": "https://bsky.app/profile/jbeede.bsky.social/post/3n3prjyaejs25"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ヤニス・アデトクンボ、金曜ウィザーズ戦に出場可能へ　脚の不調を抱えながら",
+      "headlineEn": "Giannis Antetokounmpo available for Thursday's game vs. Wizards despite leg issue",
+      "id": "gh-20261203-antetokounmpo-available-wizards",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "NBC Sports",
+      "summary": "ヤニス・アデトクンボは脚の不調を抱えながらも、ウィザーズ戦に向けたヒートの最初の負傷者リストで出場可能とされた。最近は複数の下半身の不調を抱えながらプレーを続けており、直近のホークス戦では27得点9リバウンド5アシストを記録して先発に復帰していた。万が一出場できなくなった場合、先発に入るのはボビー・ポーティスが見込まれる。",
+      "summaryEn": "Giannis Antetokounmpo is listed as available on Miami's initial injury report for Thursday's game against the Wizards despite a leg issue. He has been playing through several lower-body injuries recently and returned to the starting lineup against the Hawks, posting 27 points, nine rebounds and five assists. If anything changes, Bobby Portis is the most likely replacement in the starting lineup.",
+      "teams": [
+        "MIA"
+      ],
+      "time": "07:02",
+      "top": false,
+      "ts": "2026-12-03T07:02:58+09:00",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/giannis-antetokounmpo-leg-available-thursday"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "ジョンテイ・ポーター、賭博依存を告白　60ミニッツのインタビューで",
+      "headlineEn": "Jontay Porter opens up about gambling addiction in new 60 Minutes interview",
+      "id": "gh-20261203-porter-60-minutes-interview",
+      "level": "reported",
+      "sourceName": "Yahoo Sports",
+      "summary": "永久追放処分を受けたジョンテイ・ポーターが、米CBS「60ミニッツ」の新しいインタビューで賭博依存について語った。「すべてを危険にさらしていた」と振り返った。NBAはポーターが賭けの結果に影響を与えるため意図的に出場を制限したと判断し、永久追放としていた。",
+      "summaryEn": "Jontay Porter, banned from the NBA for life, opened up about his gambling addiction in a new 60 Minutes interview, saying he \"was risking everything.\" The league determined he purposely limited his participation in games to influence betting outcomes.",
+      "teams": [],
+      "time": "06:20",
+      "top": false,
+      "ts": "2026-12-03T06:20:16+09:00",
+      "url": "https://sports.yahoo.com/nba/article/jontay-porter-opens-up-about-gambling-addiction-after-nba-lifetime-ban-in-new-60-minutes-interview-i-was-risking-everything-212016498.html"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "八村塁、右ハムストリングの張りで木曜ウルブズ戦は出場微妙　イングラムは右かかとの管理で欠場へ",
+      "headlineEn": "Rui Hachimura questionable Wednesday vs. Timberwolves with hamstring tightness; Brandon Ingram out with heel management",
+      "id": "gh-20261203-clippers-injury-report",
+      "level": "official",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rui-hachimura-hamstring-questionable-wednesday"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/brandon-ingram-heel-out-wednesday-vs-min"
+        }
+      ],
+      "roomHeads": {
+        "LAC": "八村塁は出場微妙　イングラムは欠場へ"
+      },
+      "roomHeadsEn": {
+        "LAC": "Hachimura questionable; Ingram out"
+      },
+      "sourceName": "NBA公式レポート",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後4時15分版）で、クリッパーズの八村塁が右ハムストリングの張りのため、日本時間12月3日（木）午後0時30分開始のティンバーウルブズ戦でクエスチョナブルとして新規掲載された。八村は同レポートへの遅れての追加掲載で、出場できなければコービー・サンダースかマックス・ストゥルスが先発に入る見通しだと、NBCスポーツがクリッパーズ担当のジョーイ・リン記者の話として伝えている。ブランドン・イングラムも右かかとの故障管理のため同戦を欠場する。連戦2試合目の休養で、イングラムは11月30日（月）のロケッツ戦で今季初出場を果たしたばかりだった。ブラッドリー・ビール（右膝の管理）、ヤニック・ニーダーハウザー（右足指の管理）、ジョーダン・ミラー（左肩回旋筋腱板の手術）も引き続き欠場する。",
+      "summaryEn": "Rui Hachimura was newly listed as questionable with right hamstring tightness on the NBA official injury report (4:15 PM ET, Dec. 2) for the Clippers' game against the Timberwolves, tipping off at 12:30 PM JST on Thursday, Dec. 3. Hachimura was a late addition to the report; NBC Sports, citing Clippers beat writer Joey Linn, reports that Kobe Sanders or Max Strus could start in his place if he is ruled out. Brandon Ingram is also out for the game with right heel injury management, sitting out the second night of a back-to-back after making his season debut against the Rockets on Monday, Nov. 30. Bradley Beal (right knee management), Yanic Konan Niederhauser (right toe management) and Jordan Miller (left rotator cuff surgery) also remain out.",
+      "teams": [
+        "LAC"
+      ],
+      "time": "06:15",
+      "top": false,
+      "ts": "2026-12-03T06:15:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_15PM.pdf"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ルディ・ゴベール、足の負傷で木曜クリッパーズ戦は出場微妙",
+      "headlineEn": "Rudy Gobert questionable for Wednesday vs. Clippers with foot injury",
+      "id": "gh-20261203-gobert-questionable-clippers",
+      "level": "reported",
+      "minor": true,
+      "reporter": "Dane Moore",
+      "sourceName": "RotoWire",
+      "summary": "ティンバーウルブズのルディ・ゴベールが足の負傷のため、米水曜（日本時間木曜）のクリッパーズ戦で出場微妙とされた。デイン・ムーア氏の報道をRotoWireが伝えた。出場可否は試合前の判断となる。",
+      "summaryEn": "Timberwolves center Rudy Gobert is listed as questionable with a foot injury for Wednesday's game against the Clippers (Thursday JST), RotoWire reports, citing Dane Moore. His availability will be a game-time decision.",
+      "teams": [
+        "MIN"
+      ],
+      "time": "06:04",
+      "top": false,
+      "ts": "2026-12-03T06:04:00+09:00",
+      "url": "https://www.rotowire.com/basketball/player/rudy-gobert-3440"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ノーマン・パウエル、右ハムストリングの肉離れで6試合連続欠場　早ければ来週にも復帰へ",
+      "headlineEn": "Norman Powell out six straight with right hamstring strain, could return as soon as next week",
+      "id": "gh-20261203-powell-out-cavaliers",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html"
+        },
+        {
+          "label": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/bulls_notebook_leonard_miller_probable_norman_powell_out_again_as_cavaliers_visit/s1_16931_44659807"
+        }
+      ],
+      "sourceName": "RotoWire",
+      "summary": "ブルズのノーマン・パウエルは右ハムストリングの肉離れで6試合連続欠場している。フルスクリメージへの復帰許可はまだ出ていないが、コーチとの1対1には参加しており順調に回復している。ティアゴ・スプリッターHCは早ければ来週にも復帰できる可能性があると話した。ESPNは推定復帰日を12月10日としている。",
+      "summaryEn": "Bulls wing Norman Powell has missed six straight games with a right hamstring strain. He has not yet been cleared for full scrimmages, but he has done some 1-on-1 work with coaches and is progressing well. Head coach Tiago Splitter said Powell could return as soon as next week. ESPN lists his estimated return as December 10.",
+      "teams": [
+        "CHI"
+      ],
+      "time": "05:19",
+      "top": false,
+      "ts": "2026-12-03T05:19:28+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/norman-powell-injury-not-ready-to-return-542099"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジェイレン・グリーン、体調不良でキングス戦を欠場へ",
+      "headlineEn": "Jalen Green out vs. Kings with illness",
+      "id": "gh-20261203-green-questionable-kings",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/jalen-green-injury-questionable-wednesday-542101"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_03_15PM.pdf"
+        }
+      ],
+      "sourceName": "NBC Sports",
+      "summary": "サンズのジェイレン・グリーンが体調不良のため、日本時間12月3日（木）午前11時開始のキングス戦を欠場することになった。当初は出場微妙としてインジャリーレポートに新規掲載されていたが、試合前に欠場が決まった。代わりにコリン・ギレスピーらの出場増が見込まれる。グリーンは今季サンズの先発ガードで、12月1日のクリッパーズ戦では30分出場して13得点を挙げていた。",
+      "summaryEn": "Suns guard Jalen Green will miss Wednesday's game against the Kings (11:00 AM JST Thursday) with an illness. Green was a late addition to the injury report as questionable earlier in the day before being ruled out pre-game. Collin Gillespie, Jordan Goodwin and Luke Kennard could see more minutes in his absence. Green, a starter for the Suns this season, played 30 minutes and scored 13 points in Tuesday's loss to the Clippers.",
+      "teams": [
+        "PHX"
+      ],
+      "time": "05:15",
+      "top": false,
+      "ts": "2026-12-03T05:15:00+09:00",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/jalen-green-wont-play-against-kings-on-wednesday"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジェイレン・デューレン、左足首を捻挫　Gリーグでの練習中に負傷、1週間後に再評価",
+      "headlineEn": "Jalen Duren sprains left ankle in G League workout, to be re-evaluated in one week",
+      "id": "gh-20261203-duren-sprained-ankle",
+      "level": "reported",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288434/Jalen-Duren-Out-Another-Week-After-Spraining-Ankle-During-Rehab"
+        }
+      ],
+      "reporter": "Michael Scotto",
+      "sourceName": "Bluesky",
+      "summary": "ピストンズのジェイレン・デューレンが、Gリーグのモーターシティ・クルーズでの練習中に左足首を捻挫し、1週間後に再評価されることになった。デューレンは復帰に向けたリハビリの一環でクルーズに派遣されていた。シャムズ・シャラニアも同じ負傷を報じており、少なくともあと1週間は欠場する見通しだ。",
+      "summaryEn": "Detroit Pistons center Jalen Duren suffered a sprained left ankle during his workout with the Motor City Cruise and will be re-evaluated in one week. Duren had been assigned to the Cruise as part of his return from injury. Shams Charania also reported the injury, with Duren expected to miss at least one more week.",
+      "teams": [
+        "DET"
+      ],
+      "time": "04:58",
+      "top": false,
+      "ts": "2026-12-03T04:58:41+09:00",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3pkcxbrss2c"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "ホークスかブレイザーズがNBAカップ決勝進出なら、13日（日）の直接対決は14日（月）に延期へ",
+      "headlineEn": "Hawks-Blazers game on Dec. 12 moves to Dec. 13 if either reaches NBA Cup final",
+      "id": "gh-20261203-hawks-blazers-cup-final-schedule",
+      "level": "reported",
+      "minor": true,
+      "reporter": "John Hollinger",
+      "sourceName": "Hoops Rumors",
+      "summary": "ホークスとブレイザーズの直接対決は、どちらかがNBAカップ決勝に進めば1日延期される見通しだと、ジ・アスレチックのジョン・ホリンジャー記者が報じた。米12月12日開催予定の試合が米13日にずれ込み、日本時間では13日（日）から14日（月）になる。決勝進出チームのバック・トゥ・バックを避けるための措置で、他の準々決勝進出チームの移動負担は比較的小さいという。",
+      "summaryEn": "The Hawks-Blazers game scheduled for Dec. 12 would be pushed back a day to Dec. 13 if either team reaches the NBA Cup final, The Athletic's John Hollinger reports. The move would spare the finalist a back-to-back after the Dec. 11 final; the other quarterfinalists face more manageable travel, Hollinger notes.",
+      "teams": [
+        "ATL",
+        "POR"
+      ],
+      "time": "04:16",
+      "top": false,
+      "ts": "2026-12-03T04:16:51+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
       "headline": "ラプターズ、木曜スパーズ戦で5選手欠場　バーンズも右肘の打撲で欠場へ",
       "headlineEn": "Raptors rule out five vs. Spurs as Barnes joins Quickley, Murray-Boyles, Barrett, Leonard",
       "id": "gh-20261203-raptors-injury-report-spurs",
