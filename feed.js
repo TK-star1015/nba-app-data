@@ -1,6 +1,39 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-gossip-hill-brunson-apology",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェメレ・ヒル、ジェイレン・ブランソンにも謝罪要求「母にも謝るべき」",
+      "headlineEn": "Jemele Hill says Jalen Brunson also owes his mother an apology",
+      "summary": "「ルームメイツ・ショー」での発言をめぐり、ジェメレ・ヒルがジェイレン・ブランソンにも謝罪を求めた。「母は黒人だから慣れている」との発言は、母親を「扱いにくい」と呼んだも同然だと指摘した。ジョシュ・ハートは金曜に謝罪したが、ブランソンはまだコメントしていない。",
+      "summaryEn": "Jemele Hill said Jalen Brunson also owes his mother an apology over the Roommates Show exchange, arguing his \"my mom is Black, so I'm used to it\" line implied calling her difficult. Josh Hart apologized on Friday; Brunson has not commented.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T10:44:17+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-owes-his-mother-an-apology-jemele-hill-calls-out-knicks-star-amid-josh-hart-controversy/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261205-gossip-klay-allen-ig",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、レイ・アレンの祝福投稿に感激「どんなトロフィーより価値がある」",
+      "headlineEn": "Klay Thompson says Ray Allen's congratulatory post means more than any trophy",
+      "summary": "通算3ポイント成功数で歴代3位に浮上したクレイ・トンプソンが、幼い頃の憧れだったレイ・アレンからの祝福の投稿に感激した。「先人からの敬意はめったに得られない感覚で、どんなトロフィーや個人の栄誉よりも価値がある」と語った。",
+      "summaryEn": "After passing childhood idol Ray Allen for third on the all-time three-point list, Klay Thompson said Allen's congratulatory Instagram post meant more than any trophy — respect from those who paved the way is \"a feeling that is very rare to come by.\"",
+      "date": "2026-12-05",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/klay-thompson-reveals-why-ray-allens-ig-post-for-his-historic-achievement-is-better-than-any-trophy/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261206-kings-trio-no-trade-interest",
       "level": "rumor",
       "teams": [
@@ -2573,6 +2606,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T10:16:43+09:00",
+  "updatedAt": "2026-12-06T11:23:47+09:00",
   "version": 1
 };
