@@ -1,6 +1,55 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-gossip-pritchard-joy",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
+      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
+      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
+      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
+      "date": "2026-12-06",
+      "sourceName": "CelticsBlog",
+      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-lakers-plane-tornado",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
+      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
+      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
+      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
+      "date": "2026-12-06",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
+      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
+      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
+      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T09:34:23+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261206-murray-hurt-trade-request",
       "level": "reported",
       "teams": [
@@ -2420,6 +2469,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T17:22:22+09:00",
+  "updatedAt": "2026-12-06T23:22:24+09:00",
   "version": 1
 };
