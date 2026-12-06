@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-murray-hurt-trade-request",
+      "level": "reported",
+      "teams": [
+        "PHX",
+        "NOP"
+      ],
+      "headline": "デジョンテ・マレー、トレード要求への反応に「傷ついた」　出場時間への不安は否定",
+      "headlineEn": "Dejounte Murray says he was 'hurt' by reaction to trade request, denies playing-time concern",
+      "date": "2026-12-06",
+      "time": "14:02",
+      "ts": "2026-12-06T14:02:38+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
+      "reporter": "Dana Scott",
+      "category": "トレード",
+      "top": false,
+      "summary": "サンズへ移籍したデジョンテ・マレーがフェニックスでのメディア対応で、ペリカンズ時代にトレードを要求した経緯への反応に「傷ついた」と語った。人格へのコメントが家族も傷つけたとし、誤解があると主張した。ジェレマイア・フィアーズの後ろでプレーすることへの不安は否定し、先発起用を自ら提案したと明かした。体調は「素晴らしい」としつつ、月曜（日本時間）のロケッツ戦に出場するかは分からないとした。",
+      "summaryEn": "Dejounte Murray, speaking to reporters in Phoenix after his trade to the Suns, said he was hurt by the reaction to the circumstances that led him to request a trade from New Orleans, adding that comments about his character hurt his family and that there is a misperception about what happened. He denied being worried about playing behind Jeremiah Fears, saying he was the one who suggested Fears should start. Murray said he feels great but is not sure whether he will play in Sunday's game at Houston."
+    },
+    {
       "id": "gh-20261206-javonte-green-groin-out",
       "level": "reported",
       "teams": [
@@ -2506,7 +2526,7 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T12:21:10+09:00",
+  "updatedAt": "2026-12-06T15:00:01+09:00",
   "version": 1
 }
 ;
