@@ -89,11 +89,11 @@ window.NBA_FEED = {
       "top": false,
       "minor": true,
       "roomHeads": {
-        "CHA": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
+        "CHA": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
         "CLE": "ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため"
       },
       "roomHeadsEn": {
-        "CHA": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Coby White questionable for Monday at Raptors with low back soreness; Meleek Thomas out for Sunday vs. Magic with illness; Coby White questionable for Monday at Raptors with low back soreness",
+        "CHA": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Coby White questionable for Monday at Raptors with low back soreness",
         "CLE": "Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Meleek Thomas out for Sunday vs. Magic with illness"
       }
     },
