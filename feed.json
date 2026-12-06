@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": "gh-20261206-gossip-paul-george-fan",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "DET"
+      ],
+      "headline": "ポール・ジョージ、コートサイドの観客と口論「一線を越えた」",
+      "headlineEn": "Paul George clashes with courtside fan: 'He crossed a line'",
+      "summary": "NBAカップ準々決勝のピストンズ戦で、ポール・ジョージがコートサイドの観客と言い合いになった。ジョージは「試合中ずっと言い続けていた。他の場面では言えないようなことを言い、一線を越えた」と説明した。観客は一度退場させられたが、後に席に戻ったという。",
+      "summaryEn": "Paul George got into a courtside exchange with a Pistons fan during the NBA Cup quarterfinal, saying the fan had been chirping all game and crossed a line. The fan was escorted out but later returned to his seat.",
+      "date": "2026-12-06",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/2026/12/05/paul-george-fan-argument-celtics-pistons/93110048007/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-boosie-lebron-3years",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ブージー「レブロン・ジェームズはあと3年プレーすると聞いた」と主張、本人は未確認",
+      "headlineEn": "Boosie claims LeBron James told him he will play 3 more years; unconfirmed",
+      "summary": "ラッパーのブージーが動画で、レブロン・ジェームズ本人から「あと3年プレーする」と聞いたと主張した。ただしレブロン本人も代理人もこの主張を確認しておらず、ファンからは懐疑的な声も上がっている。",
+      "summaryEn": "Rapper Boosie claimed in a video that LeBron James personally told him he will play three more years. Neither James nor his representatives have confirmed the claim, and fans reacted skeptically.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T08:22:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-s-retiring-curry-it-came-horse-s-mouth-fans-go-wild-as-lebron-james-allegedly-tells-rapper-boosie-his-retirement-plans",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261206-hachimura-king-report",
       "level": "reported",
       "teams": [
@@ -2546,6 +2580,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T15:34:55+09:00",
+  "updatedAt": "2026-12-06T17:22:22+09:00",
   "version": 1
 }
