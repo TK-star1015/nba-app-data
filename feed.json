@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-ayton-out-knicks",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ディアンドレ・エイトン、月曜ニックス戦は欠場へ　体調不良のため",
+      "headlineEn": "Deandre Ayton out for Sunday vs. Knicks with illness",
+      "summary": "ウィザーズのディアンドレ・エイトンが体調不良のため、米日曜（日本時間月曜）のニックス戦を欠場する。NBA公式インジャリーレポート（米東部時間12月6日午後0時15分版）で出場可否未定から欠場へ格下げされた。",
+      "summaryEn": "Wizards center Deandre Ayton is out for Sunday's game against the Knicks (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (12:15 p.m. ET edition, Dec. 6).",
+      "date": "2026-12-07",
+      "time": "02:15",
+      "ts": "2026-12-07T02:15:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_15PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "minor": true,
+      "top": false
+    },
+    {
       "id": "gh-20261207-clifford-available-topic-assigned",
       "level": "official",
       "category": "話題",
@@ -2431,6 +2450,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T00:52:00+09:00",
+  "updatedAt": "2026-12-07T02:18:56+09:00",
   "version": 1
 }
