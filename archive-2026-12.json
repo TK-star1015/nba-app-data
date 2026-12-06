@@ -4,6 +4,104 @@
     {
       "category": "怪我",
       "date": "2026-12-03",
+      "headline": "ラプターズ、木曜スパーズ戦で5選手欠場　バーンズも右肘の打撲で欠場へ",
+      "headlineEn": "Raptors rule out five vs. Spurs as Barnes joins Quickley, Murray-Boyles, Barrett, Leonard",
+      "id": "gh-20261203-raptors-injury-report-spurs",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/jlewenberg.bsky.social/post/3n3pecfa4fs23"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/nba/scottie-barnes/11111/news"
+        },
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf"
+        }
+      ],
+      "reporter": "Doug Smith",
+      "sourceName": "Bluesky",
+      "summary": "ラプターズは木曜のスパーズ戦で、イマニュエル・クイックリー（足）、コリン・マレー＝ボイルズ（すね）、RJ・バレット（ハムストリング）、カワイ・レナード（膝）の4選手に加え、スコッティ・バーンズ（右肘の打撲）も欠場することになった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）でバーンズが出場微妙から欠場に格下げされた。トロント・スターのダグ・スミス記者とTSNのジョシュ・リューエンバーグ記者が伝えた。",
+      "summaryEn": "The Raptors have ruled out Scottie Barnes (right elbow contusion) for Thursday's game against the Spurs, joining Immanuel Quickley (foot), Collin Murray-Boyles (shin), RJ Barrett (hamstring) and Kawhi Leonard (knee). Barnes was downgraded from questionable to out in the NBA's official injury report (7:00 p.m. ET edition, December 2), per the Toronto Star's Doug Smith and TSN's Josh Lewenberg.",
+      "teams": [
+        "TOR"
+      ],
+      "time": "04:15",
+      "top": false,
+      "ts": "2026-12-03T04:15:56+09:00",
+      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n3phwiuyjs27"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "ロジアー賭博事件、共同被告ラスターが有罪認める　内部情報を賭けに使ったと認める",
+      "headlineEn": "Rozier co-defendant Laster pleads guilty, admits using inside info to bet",
+      "id": "gh-20261203-rozier-laster-pleads-guilty",
+      "level": "reported",
+      "minor": false,
+      "reporter": "David Purdum",
+      "sourceName": "ESPN",
+      "summary": "テリー・ロジアーの幼なじみで共同被告のデニーロ・ラスターが、通信詐欺の共謀罪で有罪を認め、連邦賭博事件の中心となったNBAの試合に賭けるため内部情報を使ったことを認めたと、ESPNが報じた。疑惑の中心は2023年3月23日のホーネッツ対ペリカンズ戦で、ロジアーの早期退場の事前情報を賭け手に売ったとされる。ロジアー本人は無罪を主張しており、裁判は2027年2月8日に始まる予定。",
+      "summaryEn": "Deniro Laster, the childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud, admitting he used nonpublic information to bet on NBA games at the center of the federal gambling case, ESPN reports. The case centers on the March 23, 2023 game between the Hornets and Pelicans, when prosecutors say Laster sold advance word of Rozier's early exit. Rozier has pleaded not guilty, and his trial is set for Feb. 8, 2027.",
+      "teams": [
+        "CHA"
+      ],
+      "time": "04:14",
+      "top": false,
+      "ts": "2026-12-03T04:14:22+09:00",
+      "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier"
+    },
+    {
+      "category": "トレード",
+      "date": "2026-12-03",
+      "headline": "ナゲッツ、唯一トレード可能な1巡目指名権で補強へ　運動能力とボールハンドリングを求める",
+      "headlineEn": "Nuggets plan to use lone tradable first-rounder to add athletes, ballhandling help",
+      "id": "gh-20261203-nuggets-pick-trade-plans",
+      "level": "rumor",
+      "reporter": "Anthony Slater",
+      "sourceName": "RealGM",
+      "summary": "ナゲッツは、トレード可能な唯一の1巡目指名権を使い、ニコラ・ヨキッチとジャマール・マレーの周りに運動能力とボールハンドリングの補強を加える方針だと、共同GMのジョン・ウォレスがESPNに明かした。対象はキャバリアーズから獲得した2031年の無保護1巡目指名権。ウォレスは「ただ取引するために飛びつく必要はない」とも述べ、慎重に動く姿勢を示した。",
+      "summaryEn": "The Denver Nuggets plan to use their only tradable first-round pick to add athleticism and ballhandling help around Nikola Jokic and Jamal Murray, co-general manager Jon Wallace told ESPN. The pick is the unprotected 2031 first-rounder acquired from Cleveland. Wallace added there is no need to rush into a deal just to make one.",
+      "teams": [
+        "DEN"
+      ],
+      "time": "04:11",
+      "top": false,
+      "ts": "2026-12-03T04:11:36+09:00",
+      "url": "https://basketball.realgm.com/wiretap/288429/Nuggets-Seek-Athletes-Ballhandling-Help-With-Lone-Tradable-First-Round-Pick"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "マティス・サイブル、木曜ペリカンズ戦に出場可能へ　出場微妙から格上げ",
+      "headlineEn": "Matisse Thybulle available Wednesday at Pelicans",
+      "id": "gh-20261203-thybulle-available-pelicans",
+      "level": "official",
+      "minor": true,
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/matisse-thybulle-4802"
+        }
+      ],
+      "sourceName": "NBA公式レポート",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後2時版）で、レイカーズのマティス・サイブルが日本時間12月3日（木）のペリカンズ戦に出場可能へ格上げされた。背中のけいれんで出場微妙とされていたが、SIのライアン・ウォード記者を引いたRotoWireも出場可能と伝えている。サイブルは今季ここまで21試合すべてに先発出場している。",
+      "summaryEn": "The NBA official injury report (2:00 PM ET, Dec. 2) upgraded Lakers wing Matisse Thybulle to available for Wednesday's game at New Orleans. He had been listed as questionable with back spasms; RotoWire, citing SI's Ryan Ward, also reports him available. Thybulle has started all 21 games this season.",
+      "teams": [
+        "LAL"
+      ],
+      "time": "04:00",
+      "top": false,
+      "ts": "2026-12-03T04:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00PM.pdf"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
       "headline": "アイザイア・スチュワート、古巣デトロイト戦に出場可能　負傷者リスト外に",
       "headlineEn": "Isaiah Stewart available for Detroit return, not on Grizzlies' injury report",
       "id": "gh-20261203-stewart-return-detroit",
