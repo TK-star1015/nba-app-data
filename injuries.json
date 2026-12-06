@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T02:15:00+09:00",
- "edition": "2026-12-06_12_15PM",
+ "updatedAt": "2026-12-07T02:30:00+09:00",
+ "edition": "2026-12-06_12_30PM",
  "teams": {
   "PHX": [
    {
@@ -337,6 +337,14 @@
     "lastSeen": "2026-12-03",
     "outlook": "復帰は12月6日頃の見通し（ESPN推定）",
     "outlookEn": "Expected to return around Dec. 6 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイデン・マクダニエルズ",
+    "nameEn": "Jaden McDaniels",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-07"
    }
   ],
   "OKC": [
