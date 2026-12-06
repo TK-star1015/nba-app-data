@@ -2,6 +2,157 @@
   "version": 1,
   "articles": [
     {
+      "category": "契約",
+      "date": "2026-12-03",
+      "headline": "ナゲッツGM、ヨキッチの去就に「誰も心配していない」",
+      "headlineEn": "Nuggets GM: No concern over Jokic's future",
+      "id": "gh-20261203-wallace-jokic-not-concerned",
+      "level": "reported",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288426/Nuggets-Back-David-Adelman-Despite-Slow-Start"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288425/Nuggets-GM-Calls-Nikola-Jokics-Contract-The-Elephant-In-The-Room"
+        }
+      ],
+      "reporter": "Luke Adams",
+      "sourceName": "Hoops Rumors",
+      "summary": "ナゲッツの共同GMジョン・ウォレスが、2026年オフに延長を見送り2027年に無制限FAとなれるニコラ・ヨキッチの去就について「首脳陣の誰も二度と考えたことはない」とESPNのアンソニー・スレイターに語った。ヨキッチは来夏の長期契約を希望しており、4年延長なら推定2億7800万ドル、FAまで待てば5年3億5950万ドルに完全なトレード拒否条項も付けられる。ウォレスはアデルマンHCについても、現時点で監督交代は検討していないと述べた。",
+      "summaryEn": "Nuggets co-GM Jon Wallace told ESPN's Anthony Slater that \"none of us from the top down have thought twice\" about Nikola Jokic's future. Jokic passed on an extension in the 2026 offseason and can become an unrestricted free agent in 2027, but has said he intends to sign a long-term deal next summer. A four-year extension would be worth a projected $278MM, while waiting for free agency could bring $359.5MM over five years with a full no-trade clause. Wallace also said the team is not considering a coaching change for David Adelman.",
+      "teams": [
+        "DEN"
+      ],
+      "time": "03:08",
+      "top": false,
+      "ts": "2026-12-03T03:08:50+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/jon-wallace-nuggets-not-concerned-about-jokics-contract-situation.html"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "エンビード、木曜ナゲッツ戦を欠場　右足底筋膜の管理で連戦を休養",
+      "headlineEn": "Embiid out Wednesday vs. Nuggets to rest foot on back-to-back",
+      "id": "gh-20261203-embiid-out-nuggets",
+      "level": "reported",
+      "sourceName": "RotoWire",
+      "summary": "ジョエル・エンビードが日本時間12月3日（木）のナゲッツ戦を欠場する。右足の足底筋膜の管理で、連戦の2試合目を休養する。火曜のグリズリーズ戦には出場していた。バーローも腰の管理で欠場し、アデム・ボナが先発に入る見込み。",
+      "summaryEn": "Joel Embiid is out for Wednesday's game against the Nuggets with right foot plantar fascia management, sitting out the second half of the back-to-back set. He played in Tuesday's win over Memphis. With Dominick Barlow (back) also out, Adem Bona is in line for a spot start at center.",
+      "teams": [
+        "PHI"
+      ],
+      "time": "03:07",
+      "top": false,
+      "ts": "2026-12-03T03:07:00+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/joel-embiid-injury-sitting-out-wednesday-542073"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "カニングハム、木曜グリズリーズ戦を欠場　右膝腱炎で5試合連続",
+      "headlineEn": "Cunningham out Wednesday vs. Grizzlies, fifth straight game",
+      "id": "gh-20261203-cunningham-out-grizzlies",
+      "level": "official",
+      "minor": true,
+      "sourceName": "NBA公式レポート",
+      "summary": "ケイド・カニングハムが木曜のグリズリーズ戦を欠場する。右膝腱炎で、出場微妙（クエスチョナブル）から欠場へ格下げされた。欠場は5試合連続となる。デューレンも引き続き欠場する。",
+      "summaryEn": "Cade Cunningham has been ruled out for Wednesday's game against the Grizzlies with right knee tendinopathy, downgraded from questionable. It will be his fifth straight game missed. Jalen Duren also remains out.",
+      "teams": [
+        "DET"
+      ],
+      "time": "03:00",
+      "top": false,
+      "ts": "2026-12-03T03:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_00PM.pdf"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "ダイソン・ダニエルズとウェンバンヤマが10・11月の月間最優秀守備選手に選出",
+      "headlineEn": "Dyson Daniels, Victor Wembanyama named Defensive Players of the Month for October/November",
+      "id": "gh-20261203-defensive-players-month",
+      "level": "reported",
+      "reporter": "Luke Adams",
+      "sourceName": "Hoops Rumors",
+      "summary": "NBAは10・11月の月間最優秀守備選手に、東のダイソン・ダニエルズ（ホークス）と西のビクター・ウェンバンヤマ（スパーズ）を選んだと発表した。ダニエルズはスティール3.0本、ディフレクション6.1回といずれもリーグトップで、ホークスの守備をリーグ5位に押し上げた。ウェンバンヤマは20試合で78ブロックを記録し、2位のドノバン・クリンガン（48本）に30本の大差をつけた。",
+      "summaryEn": "The NBA has named Atlanta's Dyson Daniels (East) and San Antonio's Victor Wembanyama (West) as Defensive Players of the Month for October and November. Daniels leads the league in steals (3.0) and deflections (6.1) per game, powering the Hawks to the NBA's fifth-ranked defense. Wembanyama has 78 blocks in 20 games, 30 more than second-place Donovan Clingan (48).",
+      "teams": [
+        "ATL",
+        "SAS"
+      ],
+      "time": "02:50",
+      "top": false,
+      "ts": "2026-12-03T02:50:09+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/daniels-wemby-recognized-as-defensive-players-of-the-month.html"
+    },
+    {
+      "category": "トレード",
+      "date": "2026-12-03",
+      "headline": "ヤコブ・パートルとイマニュエル・クイックリーは「マイナスのトレード価値」との見方",
+      "headlineEn": "Poeltl, Quickley viewed as negative trade assets, Scotto says",
+      "id": "gh-20261203-raptors-trade-values-scotto",
+      "level": "rumor",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n3p23apuhc2t"
+        }
+      ],
+      "reporter": "Michael Scotto",
+      "sourceName": "HoopsHype",
+      "summary": "マイケル・スコットがSportsnet TVで、ラプターズのヤコブ・パートルとイマニュエル・クイックリーについて、長期契約のためリーグ周辺では「マイナスのトレード価値」と見られていると伝えた。パートル単独の放出には1巡目指名権2枚相当が必要との見方もあるという。あわせてRJ・バレットは次契約で年俸3000万ドル超を求める見込みで、ラプターズはポイントガードとセンターの補強を検討しており、ドマンタス・サボニスとラメロ・ボールにも言及された。",
+      "summaryEn": "Michael Scotto said on Sportsnet TV that around the league, Jakob Poeltl and Immanuel Quickley are viewed as negative trade assets because of their long-term contracts, with moving Poeltl alone possibly costing the equivalent of two first-round picks. RJ Barrett is expected to seek more than $30 million per year on his next deal, while Toronto keeps exploring help at point guard and center, with Domantas Sabonis and LaMelo Ball mentioned.",
+      "teams": [
+        "TOR"
+      ],
+      "time": "01:40",
+      "top": false,
+      "ts": "2026-12-03T01:40:00+09:00",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/02/jakob-poeltl-immanuel-quickley-viewed-as-having-negative-trade-value-around-the-league/93051813007/",
+      "video": "https://www.youtube.com/watch?v=F5EGsQHJo6U"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ラメロ・ボール、左足首の捻挫で木曜クリッパーズ戦欠場　4試合連続",
+      "headlineEn": "LaMelo Ball (ankle) out Wednesday vs. Clippers, fourth straight",
+      "id": "gh-20261203-ball-out-clippers",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "RotoWire",
+      "summary": "フィンチHCが明かしたもので、ラメロ・ボールは左足首の捻挫のため木曜（日本時間）のクリッパーズ戦を欠場する。11月26日のサンダー戦で負傷して以来、4試合連続の欠場となる。デイ・トゥ・デイの状態が続いており、次に出場の機会があるのは月曜（日本時間）のクリッパーズとの再戦。",
+      "summaryEn": "Head coach Chris Finch said LaMelo Ball (ankle) won't play in Wednesday's game against the Clippers, the fourth consecutive contest he will miss since spraining his left ankle on November 25. He remains day-to-day, with his next chance to play coming in Sunday's rematch against the Clippers. Terrence Shannon Jr. is expected to start again.",
+      "teams": [
+        "MIN",
+        "LAC"
+      ],
+      "time": "00:51",
+      "top": false,
+      "ts": "2026-12-03T00:51:25+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/lamelo-ball-injury-wont-play-wednesday-542012"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジャスティン・エドワーズ、Gリーグから復帰",
+      "headlineEn": "Justin Edwards recalled from G League",
+      "id": "gh-20261203-edwards-recalled",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "RotoWire",
+      "summary": "76ersがジャスティン・エドワーズをGリーグのデラウェア・ブルーコーツから呼び戻した。エドワーズはGリーグの試合で32分出場し、27得点、5リバウンド、3アシスト、2スティール、1ブロックを記録した。親チームでは限られた役割にとどまっており、怪我人が増えない限り安定した出場時間は見込みにくい。",
+      "summaryEn": "The 76ers recalled Justin Edwards from the G League's Delaware Blue Coats. Edwards logged 32 minutes in Delaware's win, producing 27 points, five rebounds, three assists, two steals and a block. He has played a limited role for the parent club and is unlikely to see steady playing time unless injuries pile up.",
+      "teams": [
+        "PHI"
+      ],
+      "time": "00:36",
+      "top": false,
+      "ts": "2026-12-03T00:36:41+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/justin-edwards-news-recalled-tuesday-542006"
+    },
+    {
       "category": "怪我",
       "date": "2026-12-03",
       "headline": "ジョニー・ファーフィー、Gリーグから復帰　2月の前十字靭帯断裂から回復へ",
