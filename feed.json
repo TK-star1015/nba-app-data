@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261207-eason-crawford-available-suns",
+   "date": "2026-12-07",
+   "time": "05:00",
+   "ts": "2026-12-07T05:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "タリ・イーソンとアイザイア・クロフォード、月曜サンズ戦は出場可能へ",
+   "headlineEn": "Tari Eason, Isaiah Crawford available for Sunday vs. Suns",
+   "summary": "ロケッツのタリ・イーソン（体調不良）とアイザイア・クロフォード（左膝の過伸展）が、米日曜（日本時間月曜）のサンズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後3時版）で、ともにクエスチョナブルから格上げされた。",
+   "summaryEn": "Rockets forward Tari Eason (illness) and Isaiah Crawford (left knee hyperextension) are available for Sunday's game against the Suns (Monday JST), both upgraded from questionable in the NBA's official injury report (3:00 p.m. ET edition, Dec. 6).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261207-meleek-thomas-questionable-magic",
    "date": "2026-12-07",
    "time": "02:45",
@@ -2570,6 +2589,6 @@
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T04:23:56+09:00",
+ "updatedAt": "2026-12-07T05:03:38+09:00",
  "version": 1
 }
