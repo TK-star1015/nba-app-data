@@ -1,6 +1,29 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-kings-trio-no-trade-interest",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス3選手、現時点で大きなトレード関心なし　アミックが見立て示す",
+      "headlineEn": "No significant trade interest yet in Kings' LaVine, Sabonis, Monk, Amick says",
+      "date": "2026-12-06",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/no-significant-trade-interest-yet-in-domantas-sabonis-malik-monk-or-zach-lavine/93107045007/",
+      "reporter": "Sam Amick",
+      "category": "トレード",
+      "top": false,
+      "summary": "サム・アミック記者は、キングスが放出可能とされるドマンタス・サボニス、マリク・モンク、ザック・ラビーンの3人について、現時点で具体的な関心を示すチームの話は聞いていないと述べた。3人の大型契約がチームのキャップを圧迫し、球団は整理を進めたい考えだが、全国メディアの報道は既知の内容の繰り返しに過ぎないとの見方も示した。ラビーンについては今後数週間で動きが出る可能性もあるとした。",
+      "summaryEn": "Sam Amick said he is not hearing of any real trade interest yet in Domantas Sabonis, Malik Monk and Zach LaVine, the three Kings veterans reported to be available. Their large contracts are clogging Sacramento's cap and the team wants to move on, Amick noted, adding that recent national reports mostly repeated what was already known. He added that the LaVine situation could get more interesting in the weeks ahead.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261206-murray-questionable-rockets",
       "level": "official",
       "category": "怪我",
@@ -2550,6 +2573,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-06T08:21:30+09:00",
+  "updatedAt": "2026-12-06T10:16:43+09:00",
   "version": 1
 };
