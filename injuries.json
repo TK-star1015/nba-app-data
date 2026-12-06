@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T07:00:00+09:00",
- "edition": "2026-12-06_05_00PM",
+ "updatedAt": "2026-12-07T08:00:00+09:00",
+ "edition": "2026-12-06_06_00PM",
  "teams": {
   "PHX": [
    {
@@ -121,6 +121,14 @@
     "outlookEn": "Cleared for full contact; expected back around Dec. 10"
    },
    {
+    "name": "マリーク・トーマス",
+    "nameEn": "Meleek Thomas",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-07"
+   },
+   {
     "name": "ネイクワン・トムリン",
     "nameEn": "Nae'Qwan Tomlin",
     "status": "Out",
@@ -135,22 +143,6 @@
     "reason": "Illness",
     "reasonJa": "体調不良",
     "lastSeen": "2026-12-04"
-   },
-   {
-    "name": "ジャレット・アレン",
-    "nameEn": "Jarrett Allen",
-    "status": "Questionable",
-    "reason": "Right Oblique Strain",
-    "reasonJa": "右腹斜筋の肉離れ",
-    "lastSeen": "2026-12-07"
-   },
-   {
-    "name": "マリーク・トーマス",
-    "nameEn": "Meleek Thomas",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-07"
    }
   ],
   "WAS": [
@@ -293,6 +285,14 @@
     "outlookEn": "Targeting a return in January"
    },
    {
+    "name": "ジェイデン・マクダニエルズ",
+    "nameEn": "Jaden McDaniels",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-07"
+   },
+   {
     "name": "ジェイレン・クラーク",
     "nameEn": "Jaylen Clark",
     "status": "Out",
@@ -319,14 +319,6 @@
     "lastSeen": "2026-12-03",
     "outlook": "復帰は12月6日頃の見通し（ESPN推定）",
     "outlookEn": "Expected to return around Dec. 6 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイデン・マクダニエルズ",
-    "nameEn": "Jaden McDaniels",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-07"
    }
   ],
   "OKC": [
@@ -477,6 +469,34 @@
     "lastSeen": "2026-12-03"
    }
   ],
+  "CHA": [
+   {
+    "name": "デニス・シュルーダー",
+    "nameEn": "Dennis Schroder",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-07",
+    "outlook": "12月12日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Dec. 12"
+   },
+   {
+    "name": "コービー・ホワイト",
+    "nameEn": "Coby White",
+    "status": "Questionable",
+    "reason": "Low Back Soreness",
+    "reasonJa": "腰の痛み",
+    "lastSeen": "2026-12-07"
+   }
+  ],
   "TOR": [
    {
     "name": "コリン・マリー＝ボイルズ",
@@ -579,6 +599,46 @@
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-07"
+   }
+  ],
+  "GSW": [
+   {
+    "name": "ゲイリー・ペイトン2世",
+    "nameEn": "Gary Payton II",
+    "status": "Out",
+    "reason": "Left Knee Effusion / Swelling",
+    "reasonJa": "左膝の腫れ",
+    "lastSeen": "2026-12-07"
+   },
+   {
+    "name": "ジミー・バトラー",
+    "nameEn": "Jimmy Butler III",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-07",
+    "outlook": "右膝前十字靱帯の回復中で、復帰は1〜2月頃の見通し",
+    "outlookEn": "Recovering from a torn right ACL; expected back in January-February"
+   },
+   {
+    "name": "モーゼス・ムーディー",
+    "nameEn": "Moses Moody",
+    "status": "Out",
+    "reason": "Left Patellar Tendon Repair / Surgery",
+    "reasonJa": "左膝蓋腱の修復手術",
+    "lastSeen": "2026-12-07",
+    "outlook": "12月〜1月の復帰に向けて調整中",
+    "outlookEn": "Progressing toward a return between December and January"
+   },
+   {
+    "name": "ステフィン・カリー",
+    "nameEn": "Stephen Curry",
+    "status": "Questionable",
+    "reason": "Right Oblique Tear",
+    "reasonJa": "右腹斜筋の断裂",
+    "lastSeen": "2026-12-07",
+    "outlook": "12月7日のペリカンズ戦か、10日のナゲッツ戦での復帰が目標",
+    "outlookEn": "Targeting a return on Dec. 7 at New Orleans or Dec. 10 vs. Denver"
    }
   ],
   "NOP": [
@@ -921,26 +981,6 @@
     "reason": "Right Groin Strain",
     "reasonJa": "右鼠径部の肉離れ",
     "lastSeen": "2026-12-05"
-   }
-  ],
-  "CHA": [
-   {
-    "name": "デニス・シュルーダー",
-    "nameEn": "Dennis Schroder",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "コン・カニップル",
-    "nameEn": "Kon Knueppel",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-03",
-    "outlook": "12月12日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Dec. 12"
    }
   ]
  }
