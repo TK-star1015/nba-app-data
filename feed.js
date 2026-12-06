@@ -1,6 +1,57 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261206-gossip-curry-canon-cain",
+   "level": "gossip",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、息子カノンの“推し”は父ではなくジャマル・ケイン",
+   "headlineEn": "Stephen Curry says son Canon's favorite player is Jamal Cain, not him",
+   "summary": "カリーは8歳の息子カノンの一番好きな選手が、昨季のプレーインでダンクを見て以来、オーランドのジャマル・ケインだと明かした。先月ケイン本人にも伝えると、ケインは「会って挨拶したい」と喜んでいたという。",
+   "summaryEn": "Curry revealed that his 8-year-old son Canon's favorite player is Orlando's Jamal Cain, ever since seeing Cain dunk in last season's play-in. When Curry told Cain last month, Cain said he wanted to meet Canon and say hello.",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T20:52:00+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-active-basketball-news-he-dunked-on-somebody-stephen-curry-reveals-son-canons-unexpected-nba-favorite-over-his-superstar-dad/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261206-gossip-avdija-lillard-bench",
+   "level": "gossip",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デニ・アヴディヤとデイミアン・リラード、ベンチで激しいやり取り",
+   "headlineEn": "Deni Avdija and Damian Lillard in tense bench exchange during Blazers loss",
+   "summary": "グリズリーズ戦第3クオーターのタイムアウト中、欠場中のリラードがアヴディヤに身振りを交えて話し、アヴディヤも苛立ちを見せた。拡散した映像の字幕ではリラードが「フリースローを決めてくれ」と言ったとされるが、実際の発言は両選手とも確認していない。アヴディヤはこの試合でフリースロー1/6だった。",
+   "summaryEn": "During a third-quarter timeout against Memphis, the sidelined Lillard spoke animatedly to Avdija, who looked visibly frustrated. A caption on the circulating clip claimed Lillard said 'We need you to make those damn free throws,' but neither player has confirmed what was said. Avdija finished 1-of-6 from the line.",
+   "date": "2026-12-06",
+   "ts": "2026-12-06T17:55:16+09:00",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/nba/make-those-damn-free-throws-damian-lillards-intense-exchange-with-deni-avdija-catches-attention-in-blazers-loss-12424666",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261205-gossip-hart-lebron-book",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジョシュ・ハート、レブロン・ジェームズ本の題名を「とんでもない」と批判",
+   "headlineEn": "Josh Hart calls LeBron James book title 'The King James Bible' outrageous",
+   "summary": "ブライアン・ウィンドホーストとジョー・バードンの共著『The King James Bible: The Greatest NBA Story Ever Told』の発表を受け、ハートはXで「本のコンセプトはいい。ただ、題名はとんでもない」と投稿した。聖書をもじった題名をめぐり、ファンの間でも賛否が分かれている。",
+   "summaryEn": "After Brian Windhorst and Joe Vardon announced their book 'The King James Bible: The Greatest NBA Story Ever Told,' Hart posted on X: 'Cool concept for a book. Respectfully….the name of this book is outrageous.' Fans are split over the biblical wordplay in the title.",
+   "date": "2026-12-05",
+   "ts": "2026-12-05T23:03:56+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-nba-fans-have-plenty-to-say-after-josh-hart-calls-out-new-lebron-james-books-outrageous-title/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261207-eason-crawford-available-suns",
    "date": "2026-12-07",
    "time": "05:00",
@@ -2589,6 +2640,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T05:03:38+09:00",
+ "updatedAt": "2026-12-07T05:22:24+09:00",
  "version": 1
 };
