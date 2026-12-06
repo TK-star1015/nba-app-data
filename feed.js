@@ -1,6 +1,44 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261207-jarrett-allen-available-magic",
+      "date": "2026-12-07",
+      "time": "07:15",
+      "ts": "2026-12-07T07:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ",
+      "headlineEn": "Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain",
+      "summary": "キャバリアーズのジャレット・アレン（右腹斜筋の肉離れ）が、米日曜（日本時間月曜）のマジック戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから格上げされた。",
+      "summaryEn": "Cavaliers center Jarrett Allen (right oblique strain) is available for Sunday's game against the Magic (Monday JST), upgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261207-coby-white-questionable-raptors",
+      "date": "2026-12-07",
+      "time": "07:15",
+      "ts": "2026-12-07T07:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
+      "headlineEn": "Coby White questionable for Monday at Raptors with low back soreness",
+      "summary": "ホーネッツのコービー・ホワイトが腰の痛みのため、米月曜（日本時間火曜）のラプターズ戦をクエスチョナブルとされた。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。",
+      "summaryEn": "Hornets guard Coby White is questionable for Monday's game at Toronto (Tuesday JST) with low back soreness, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261207-anunoby-out-wizards",
       "date": "2026-12-07",
       "time": "06:30",
@@ -165,12 +203,12 @@ window.NBA_FEED = {
       "teams": [
         "CLE"
       ],
-      "headline": "マリーク・トーマス、月曜マジック戦は出場微妙へ　体調不良のため",
-      "headlineEn": "Meleek Thomas questionable for Sunday vs. Magic with illness",
-      "summary": "キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月6日午後0時45分版）に新たに掲載された。",
-      "summaryEn": "Cavaliers guard Meleek Thomas is questionable for Sunday's game against the Magic (Monday JST) with an illness, newly listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 6).",
+      "headline": "マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため",
+      "headlineEn": "Meleek Thomas out for Sunday vs. Magic with illness",
+      "summary": "キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから欠場へ格下げされた。",
+      "summaryEn": "Cavaliers guard Meleek Thomas is out for Sunday's game against the Magic (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
       "top": false,
       "minor": true
     },
@@ -2357,7 +2395,7 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T07:13:32+09:00",
+  "updatedAt": "2026-12-07T07:24:54+09:00",
   "version": 1
 }
 ;
