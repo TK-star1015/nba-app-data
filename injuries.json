@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T05:00:00+09:00",
- "edition": "2026-12-06_03_00PM",
+ "updatedAt": "2026-12-07T05:45:00+09:00",
+ "edition": "2026-12-06_03_45PM",
  "teams": {
   "PHX": [
    {
@@ -419,6 +419,54 @@
     "lastSeen": "2026-12-07"
    }
   ],
+  "MIA": [
+   {
+    "name": "ヤニス・アデトクンボ",
+    "nameEn": "Giannis Antetokounmpo",
+    "status": "Questionable",
+    "reason": "Left Toe Soreness",
+    "reasonJa": "左つま先の痛み",
+    "lastSeen": "2026-12-07"
+   },
+   {
+    "name": "ペレ・ラーソン",
+    "nameEn": "Pelle Larsson",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-07"
+   }
+  ],
+  "BKN": [
+   {
+    "name": "モリッツ・ワグナー",
+    "nameEn": "Moritz Wagner",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-07",
+    "outlook": "復帰は12月7日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to return around Dec. 7 (ESPN estimate)"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-07",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "エゴール・デミン",
+    "nameEn": "Egor Demin",
+    "status": "Probable",
+    "reason": "Back Stiffness",
+    "reasonJa": "背中の張り",
+    "lastSeen": "2026-12-07"
+   }
+  ],
   "CHI": [
    {
     "name": "ケイレブ・ウィルソン",
@@ -765,28 +813,6 @@
     "lastSeen": "2026-12-03",
     "outlook": "12月12日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 12"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "モリッツ・ワグナー",
-    "nameEn": "Moritz Wagner",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-03",
-    "outlook": "復帰は12月7日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 7 (ESPN estimate)"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-03",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
   "IND": [
