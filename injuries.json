@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T04:45:00+09:00",
- "edition": "2026-12-06_02_45PM",
+ "updatedAt": "2026-12-07T05:00:00+09:00",
+ "edition": "2026-12-06_03_00PM",
  "teams": {
   "PHX": [
    {
@@ -21,24 +21,6 @@
     "lastSeen": "2026-12-07",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "アイザイア・クロフォード",
-    "nameEn": "Isaiah Crawford",
-    "status": "Questionable",
-    "reason": "Left Knee Hyperextension",
-    "reasonJa": "左膝の過伸展",
-    "lastSeen": "2026-12-07"
-   },
-   {
-    "name": "タリ・イーソン",
-    "nameEn": "Tari Eason",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-07"
    }
   ],
   "MIL": [
