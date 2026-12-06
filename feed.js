@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261207-demin-probable-bulls",
+   "date": "2026-12-07",
+   "time": "05:30",
+   "ts": "2026-12-07T05:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "エゴール・デミン、火曜ブルズ戦は出場見込み　背中の張り　ノーラン・トラオレとモリッツ・ワグナーは欠場",
+   "headlineEn": "Egor Demin probable for Monday at Bulls with back stiffness; Nolan Traore, Moritz Wagner out",
+   "summary": "ネッツのエゴール・デミン（背中の張り）が、米月曜（日本時間火曜）のブルズ戦に出場見込みとなった。NBA公式インジャリーレポート（米東部時間12月6日午後3時30分版）でプロバブルと掲載された。同戦はノーラン・トラオレ（右ハムストリングの肉離れ）とモリッツ・ワグナー（左膝の負傷、経過観察）も欠場する。",
+   "summaryEn": "Nets guard Egor Demin (back stiffness) is probable for Monday's game at Chicago (Tuesday JST), listed as probable in the NBA's official injury report (3:30 p.m. ET edition, Dec. 6). Nolan Traore (right hamstring strain) and Moritz Wagner (left knee injury management) are out for the game.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_03_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261206-gossip-curry-canon-cain",
    "level": "gossip",
    "teams": [
@@ -2640,6 +2659,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T05:22:24+09:00",
+ "updatedAt": "2026-12-07T05:39:25+09:00",
  "version": 1
 };
