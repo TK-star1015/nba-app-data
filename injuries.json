@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-07T02:30:00+09:00",
- "edition": "2026-12-06_12_30PM",
+ "updatedAt": "2026-12-07T02:45:00+09:00",
+ "edition": "2026-12-06_12_45PM",
  "teams": {
   "PHX": [
    {
@@ -168,6 +168,14 @@
     "status": "Questionable",
     "reason": "Right Oblique Strain",
     "reasonJa": "右腹斜筋の肉離れ",
+    "lastSeen": "2026-12-07"
+   },
+   {
+    "name": "マリーク・トーマス",
+    "nameEn": "Meleek Thomas",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2026-12-07"
    }
   ],
