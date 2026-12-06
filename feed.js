@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261207-meleek-thomas-questionable-magic",
+   "date": "2026-12-07",
+   "time": "02:45",
+   "ts": "2026-12-07T02:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "マリーク・トーマス、月曜マジック戦は出場微妙へ　体調不良のため",
+   "headlineEn": "Meleek Thomas questionable for Sunday vs. Magic with illness",
+   "summary": "キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月6日午後0時45分版）に新たに掲載された。",
+   "summaryEn": "Cavaliers guard Meleek Thomas is questionable for Sunday's game against the Magic (Monday JST) with an illness, newly listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 6).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_12_45PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261207-mcdaniels-questionable-clippers",
    "date": "2026-12-07",
    "time": "02:30",
@@ -2469,6 +2488,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T02:33:52+09:00",
+ "updatedAt": "2026-12-07T02:54:07+09:00",
  "version": 1
 };
