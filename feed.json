@@ -2492,6 +2492,37 @@
       "minor": true,
       "summary": "スパーズのトバイアス・ハリスが、左ふくらはぎの肉離れから復帰へ向けて日曜の練習にフル参加した。サンアントニオ・エクスプレス・ニュースのトム・オーズボーン記者の報道をRotoWireが伝えた。具体的な復帰時期は示されていない。",
       "summaryEn": "Spurs forward Tobias Harris was a full participant in Sunday's practice as he works back from a left calf strain, according to Tom Orsborn of the San Antonio Express-News via RotoWire. No specific return date was given."
+    },
+    {
+      "id": "gh-20261207-rss-central-notes",
+      "level": "rumor",
+      "teams": [
+        "CLE",
+        "CHI",
+        "DET"
+      ],
+      "headline": "キャブス、選手主導のミーティングで立て直し　ピストンズはカニングハムら不在でも前向き",
+      "headlineEn": "Cavs hold player-led film session; Pistons stay upbeat despite Cunningham, Duren absences",
+      "date": "2026-12-07",
+      "time": "03:20",
+      "ts": "2026-12-07T03:20:42+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-cavs-hezonja-sellers-jenkins-pistons.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "4連敗中だったキャブスは、コーチ主導ではなく選手たち自身でフィルムセッションを行い、守備への取り組みを見直してブルズ戦の勝利につなげた。マリオ・ヘゾニャは今季初めてコーチ判断で欠場し、ローテーションの座が危うくなっている。ブルズのツーウェイ契約ジェイリン・セラーズはGリーグで好調で、ピストンズのダニス・ジェンキンスはケイド・カニングハムとジェイレン・デューレンの不在が続く中でも、チームの見通しに前向きな姿勢を示した。",
+      "summaryEn": "The Cavaliers, mired in a four-game losing streak, held a player-led film session instead of a typical coach-led one, confronted their defensive issues, and snapped the skid against Chicago. Mario Hezonja received his first DNP-CD of the season and his rotation spot appears in serious jeopardy. Bulls two-way guard Jaylin Sellers is thriving in the G League, while Pistons guard Daniss Jenkins remains bullish on Detroit's outlook despite Cade Cunningham and Jalen Duren still being out.",
+      "roomHeads": {
+        "CLE": "キャブス、選手主導のミーティングで立て直し　ヘゾニャはローテーションの座が危うく",
+        "CHI": "ブルズのセラーズ、Gリーグで好調　目標はNBAのスターター",
+        "DET": "ピストンズのジェンキンス、カニングハムら不在でも前向き「健康になれば強いチームに」"
+      },
+      "roomHeadsEn": {
+        "CLE": "Cavs hold player-led film session; Hezonja's rotation spot in jeopardy",
+        "CHI": "Bulls two-way guard Sellers thriving in G League, aims to start in NBA",
+        "DET": "Pistons' Jenkins upbeat despite Cunningham, Duren absences"
+      }
     }
   ],
   "retracted": [
@@ -2539,6 +2570,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T04:02:36+09:00",
+  "updatedAt": "2026-12-07T04:12:53+09:00",
   "version": 1
 }
