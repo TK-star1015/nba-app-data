@@ -2472,6 +2472,26 @@ window.NBA_FEED = {
         "ATL": "Hawks 14-8 despite injuries, fifth-ranked defense fuels contender talk",
         "ORL": "Magic win 8 of 11, three-point defense the focus"
       }
+    },
+    {
+      "id": "gh-20261207-tobias-harris-full-practice",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "トバイアス・ハリス、日曜の練習にフル参加　左ふくらはぎの肉離れから復帰へ前進",
+      "headlineEn": "Tobias Harris fully practices Sunday in step toward return from calf strain",
+      "date": "2026-12-07",
+      "time": "03:52",
+      "ts": "2026-12-07T03:52:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/tobias-harris-3211",
+      "reporter": "Tom Orsborn",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "スパーズのトバイアス・ハリスが、左ふくらはぎの肉離れから復帰へ向けて日曜の練習にフル参加した。サンアントニオ・エクスプレス・ニュースのトム・オーズボーン記者の報道をRotoWireが伝えた。具体的な復帰時期は示されていない。",
+      "summaryEn": "Spurs forward Tobias Harris was a full participant in Sunday's practice as he works back from a left calf strain, according to Tom Orsborn of the San Antonio Express-News via RotoWire. No specific return date was given."
     }
   ],
   "retracted": [
@@ -2519,6 +2539,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T02:58:19+09:00",
+  "updatedAt": "2026-12-07T04:02:36+09:00",
   "version": 1
 };
