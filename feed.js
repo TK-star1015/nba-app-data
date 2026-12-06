@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261207-payton-out-pelicans",
+   "date": "2026-12-07",
+   "time": "08:00",
+   "ts": "2026-12-07T08:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ゲイリー・ペイトン2世、火曜ペリカンズ戦は欠場へ　左膝の腫れ",
+   "headlineEn": "Gary Payton II out for Monday at Pelicans with left knee effusion",
+   "summary": "ウォリアーズのゲイリー・ペイトン2世（左膝の腫れ）が、米月曜（日本時間火曜）のペリカンズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後6時版）に新たに掲載された。",
+   "summaryEn": "Warriors guard Gary Payton II (left knee effusion) will miss Monday's game at New Orleans (Tuesday JST), newly listed in the NBA's official injury report (6:00 p.m. ET edition, Dec. 6).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261207-mcdaniels-questionable-clippers",
    "date": "2026-12-07",
    "time": "07:30",
@@ -2414,6 +2433,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-07T07:39:07+09:00",
+ "updatedAt": "2026-12-07T08:04:57+09:00",
  "version": 1
 };
