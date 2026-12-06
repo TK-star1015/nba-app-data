@@ -2,6 +2,166 @@
   "version": 1,
   "articles": [
     {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "アイザイア・スチュワート、古巣デトロイト戦に出場可能　負傷者リスト外に",
+      "headlineEn": "Isaiah Stewart available for Detroit return, not on Grizzlies' injury report",
+      "id": "gh-20261203-stewart-return-detroit",
+      "level": "reported",
+      "minor": true,
+      "reporter": "Omari Sankofa II",
+      "sourceName": "Bluesky",
+      "summary": "グリズリーズのアイザイア・スチュワートが、木曜のピストンズ戦の負傷者リストに載っておらず、出場できる見通しとなった。デトロイト・フリー・プレスのオマリ・サンコファ2世記者が伝えた。トレードでデトロイトを離れて以来、初めてリトル・シーザーズ・アリーナのコートに立つ。",
+      "summaryEn": "Grizzlies forward Isaiah Stewart is not on the injury report for Thursday's game against the Pistons and is set to play, per the Detroit Free Press's Omari Sankofa II. It will be his first game at Little Caesars Arena since being traded away from Detroit.",
+      "teams": [
+        "MEM"
+      ],
+      "time": "03:59",
+      "top": false,
+      "ts": "2026-12-03T03:59:12+09:00",
+      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n3pgyl6ovc2f"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ハーブ・ジョーンズとマサリンが欠場へ　ジョシュ・ハートは出場へ",
+      "headlineEn": "Herb Jones, Bennedict Mathurin out; Josh Hart available",
+      "id": "gh-20261203-pelicans-injury-report",
+      "level": "official",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/herb-jones-knee-questionable-wednesday-vs-lal"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/bennedict-mathurin-foot-questionable-wednesday"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/yves-missi-knee-questionable-vs-los-angeles"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-hart-calf-upgraded-to-available-wednesday"
+        }
+      ],
+      "roomHeads": {
+        "NOP": "ジョーンズとマサリンが欠場へ　ミッシは出場見込み",
+        "NYK": "ハートは出場へ　クラークソンとドラモンドは欠場"
+      },
+      "roomHeadsEn": {
+        "NOP": "Jones, Mathurin out; Missi probable",
+        "NYK": "Hart available; Clarkson, Drummond out"
+      },
+      "sourceName": "NBA公式レポート",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後5時30分版）で、日本時間12月3日（木）午前10時開始のレイカーズ戦の出場状況が更新された。ペリカンズはハーブ・ジョーンズが右膝の腱炎で、ベネディクト・マサリンが左足底筋膜炎で出場微妙から欠場へ格下げされた。イヴ・ミッシは左膝の痛みで出場微妙から出場見込みへ格上げされ、トレイ・マーフィー3世も出場見込みとなっている。ニックスはジョシュ・ハートが左ふくらはぎの張りで出場微妙から出場見込みへ格上げされ、その後フレッド・カッツ記者（The Athletic）の報道で出場可能となった。2試合の欠場からバックス戦で復帰する。ジョーダン・クラークソンは右足底筋膜炎、アンドレ・ドラモンドは脳震盪で引き続き欠場する。",
+      "summaryEn": "The NBA official injury report (5:30 PM ET, Dec. 2) updated the status for the game against the Lakers, tipping off at 10:00 AM JST on Thursday, Dec. 3. The Pelicans downgraded Herb Jones (right knee tendinitis) and Bennedict Mathurin (left plantar fasciitis) from questionable to out, while Yves Missi (left knee soreness) was upgraded from questionable to probable. Trey Murphy III is also listed as probable. The Knicks upgraded Josh Hart to probable with left calf tightness, and he was later confirmed available for the Bucks game, per Fred Katz of The Athletic. He returns after missing two games. Jordan Clarkson (right plantar fasciitis) and Andre Drummond (concussion) remain out.",
+      "teams": [
+        "NOP",
+        "NYK"
+      ],
+      "time": "03:45",
+      "top": false,
+      "ts": "2026-12-03T03:45:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_05_30PM.pdf"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-03",
+      "headline": "キャム・スペンサー、ボトルを蹴り観客席へ　NBAから2万5000ドルの罰金",
+      "headlineEn": "Cam Spencer fined $25,000 for kicking bottle into stands",
+      "id": "gh-20261203-spencer-fined-25000",
+      "level": "reported",
+      "sourceName": "Sportsnet",
+      "summary": "グリズリーズのキャム・スペンサーに、NBAが2万5000ドルの罰金を科した。76ers戦（103-97で敗戦）のあと、退場時にボトルを蹴って観客席へ飛ばし、観客に当たった。スペンサーは直後に両手を挙げて謝罪していた。",
+      "summaryEn": "The NBA has fined Grizzlies guard Cam Spencer $25,000 for kicking a water bottle into the stands after the 103-97 loss to the 76ers. The bottle struck a fan as Spencer was leaving the court, and he immediately raised both hands to apologize.",
+      "teams": [
+        "MEM"
+      ],
+      "time": "03:17",
+      "top": false,
+      "ts": "2026-12-03T03:17:17+09:00",
+      "url": "https://www.sportsnet.ca/nba/article/grizzlies-cam-spencer-fined-25k-for-kicking-bottle-into-stands/"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ザック・イーディー、木曜ピストンズ戦で復帰へ　負傷者リスト外に",
+      "headlineEn": "Zach Edey cleared to return Wednesday vs. Pistons",
+      "id": "gh-20261203-edey-cleared-pistons",
+      "level": "reported",
+      "minor": true,
+      "reporter": "Drew Hill",
+      "sourceName": "RotoWire",
+      "summary": "ザック・イーディーが負傷者リストから外れ、木曜のピストンズ戦で復帰する見込みとなった。左足首の故障管理で火曜の76ers戦を欠場していた。イーディーの復帰でアイザイア・スチュワートはベンチに戻る見通し。",
+      "summaryEn": "Zach Edey is not listed on the injury report for Wednesday's game against the Pistons and is set to return. He missed Tuesday's game against Philadelphia with left ankle injury management. His return likely sends Isaiah Stewart back to the bench.",
+      "teams": [
+        "MEM"
+      ],
+      "time": "03:15",
+      "top": false,
+      "ts": "2026-12-03T03:15:00+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/zach-edey-news-cleared-from-injury-report-542079"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ピッペンJr.が腰椎椎間板ヘルニア、シェパードが左半月板損傷　スコッティ・バーンズは出場微妙へ",
+      "headlineEn": "Pippen Jr. out with lumbar disc herniation, Sheppard with left meniscus tear; Barnes questionable",
+      "id": "gh-20261203-grizzlies-injury-report",
+      "level": "official",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf"
+        }
+      ],
+      "roomHeads": {
+        "IND": "シェパードが左半月板損傷で欠場　マコネルも欠場",
+        "MEM": "ピッペンJr.が腰椎椎間板ヘルニアで欠場　ソーンダースも右膝の手術",
+        "TOR": "スコッティ・バーンズは右膝の痛みで出場微妙　クイックリーらが欠場"
+      },
+      "roomHeadsEn": {
+        "IND": "Sheppard out with meniscus tear; McConnell also out",
+        "MEM": "Pippen Jr. out with lumbar disc herniation; Saunders also out after knee surgery",
+        "TOR": "Barnes questionable with knee soreness; Quickley, others out"
+      },
+      "sourceName": "NBA公式レポート",
+      "summary": "NBA公式インジャリーレポート（米東部12月2日午後1時15分版）で、日本時間12月3日（木）午前9時開始のグリズリーズ対ピストンズ戦の出場状況が更新された。グリズリーズはスコッティ・ピッペンJr.が腰椎椎間板ヘルニア、リッチー・ソーンダースが右膝の手術のため新たに欠場する。キャメロン・ブーザー（右足首の内側捻挫）、ジェラミ・グラント（左ふくらはぎの肉離れ）、GGジャクソン（左第5中足骨骨折）も引き続き欠場する。ペイサーズはベン・シェパードが左半月板損傷のため欠場し、T.J.・マコネルも左ハムストリングの故障管理で欠場する。タイリース・ハリバートン（左ハムストリングの故障管理）も欠場が決まり、ジョニー・ファーフィー（右膝前十字靭帯の回復）も引き続き欠場する。ラプターズはスコッティ・バーンズが右膝の痛みで出場微妙（クエスチョナブル）となり、イマニュエル・クイックリーが右足底腱膜炎の故障管理、コリン・マリー＝ボイルズが左すね（脛骨）の打撲で欠場する。RJ・バレット（右ハムストリングの肉離れ）とカワイ・レナード（左膝の故障管理）も引き続き欠場する。",
+      "summaryEn": "The NBA's official injury report (1:15 p.m. ET, Dec. 2) updated the status for the Grizzlies-Pistons game, tipping off at 9:00 a.m. JST on Thursday, Dec. 3. Memphis newly lists Scotty Pippen Jr. as out with a lumbar disc herniation and Richie Saunders as out following right knee surgery. Cameron Boozer (right medial ankle sprain), Jerami Grant (left calf strain) and GG Jackson (left fifth metatarsal fracture) also remain out. Indiana lists Ben Sheppard as out with a left meniscus tear, and T.J. McConnell is also out with left hamstring injury management. Tyrese Haliburton (left hamstring injury management) is confirmed out as well, and Johnny Furphy (right ACL recovery) remains sidelined. Toronto lists Scottie Barnes as questionable with right knee soreness, while Immanuel Quickley is out with right plantar fasciitis injury management and Collin Murray-Boyles is out with a left shin contusion. RJ Barrett (right hamstring strain) and Kawhi Leonard (left knee injury management) also remain out.",
+      "teams": [
+        "MEM",
+        "IND",
+        "TOR"
+      ],
+      "time": "03:15",
+      "top": false,
+      "ts": "2026-12-03T03:15:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_01_15PM.pdf"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ジェイレン・ブラウン、木曜ナゲッツ戦も欠場　左ハムストリングで4試合連続",
+      "headlineEn": "Jaylen Brown out Wednesday vs. Nuggets, fourth straight game",
+      "id": "gh-20261203-brown-out-nuggets",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "RotoWire",
+      "summary": "ジェイレン・ブラウンが左ハムストリングの負傷で木曜のナゲッツ戦を欠場し、4試合連続の欠場となる。個人練習は続けており、直近の画像検査で左ハムストリングに新たな損傷は見つからなかった。次の復帰機会は日本時間土曜のホークス戦（NBAカップ準々決勝）になる。",
+      "summaryEn": "Jaylen Brown has been ruled out for Wednesday's game against the Nuggets with a left hamstring injury, his fourth straight game missed. He continues to work through individual drills, and recent imaging revealed no additional damage to his left hamstring. His next opportunity to return comes Friday against Atlanta in the NBA Cup quarterfinals.",
+      "teams": [
+        "PHI"
+      ],
+      "time": "03:09",
+      "top": false,
+      "ts": "2026-12-03T03:09:00+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-ruled-out-for-fourth-straight-game-542074"
+    },
+    {
       "category": "契約",
       "date": "2026-12-03",
       "headline": "ナゲッツGM、ヨキッチの去就に「誰も心配していない」",
