@@ -22,55 +22,6 @@
       "summaryEn": "The Celtics beat the Pistons 117-103 and the Grizzlies beat the Trail Blazers 102-88 to advance to the NBA Cup semifinals. Jayson Tatum led Boston with 27 points, while Cam Spencer scored 24 for Memphis. Boston will travel to Atlanta and Memphis will host San Antonio in Tuesday's semifinals, with the final on Friday in Indianapolis."
     },
     {
-      "id": "gh-20261206-gossip-pritchard-joy",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
-      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
-      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
-      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
-      "date": "2026-12-06",
-      "sourceName": "CelticsBlog",
-      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-lakers-plane-tornado",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
-      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
-      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
-      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
-      "date": "2026-12-06",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
-      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
-      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
-      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T09:34:23+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261206-murray-hurt-trade-request",
       "level": "reported",
       "teams": [
@@ -351,6 +302,55 @@
       "top": false,
       "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
       "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
+    },
+    {
+      "id": "gh-20261206-gossip-pritchard-joy",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
+      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
+      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
+      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
+      "date": "2026-12-06",
+      "sourceName": "CelticsBlog",
+      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-lakers-plane-tornado",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
+      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
+      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
+      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
+      "date": "2026-12-06",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
+      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
+      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
+      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T09:34:23+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261206-gossip-paul-george-fan",
@@ -2193,104 +2193,6 @@
       "top": false,
       "ts": "2026-12-03T04:16:51+09:00",
       "url": "https://www.hoopsrumors.com/2026/12/and-ones-coaches-of-the-month-hawks-blazers-euroleague-more.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ラプターズ、木曜スパーズ戦で5選手欠場　バーンズも右肘の打撲で欠場へ",
-      "headlineEn": "Raptors rule out five vs. Spurs as Barnes joins Quickley, Murray-Boyles, Barrett, Leonard",
-      "id": "gh-20261203-raptors-injury-report-spurs",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/jlewenberg.bsky.social/post/3n3pecfa4fs23"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/nba/scottie-barnes/11111/news"
-        },
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_00PM.pdf"
-        }
-      ],
-      "reporter": "Doug Smith",
-      "sourceName": "Bluesky",
-      "summary": "ラプターズは木曜のスパーズ戦で、イマニュエル・クイックリー（足）、コリン・マレー＝ボイルズ（すね）、RJ・バレット（ハムストリング）、カワイ・レナード（膝）の4選手に加え、スコッティ・バーンズ（右肘の打撲）も欠場することになった。NBAの公式インジャリーレポート（米東部時間12月2日午後7時版）でバーンズが出場微妙から欠場に格下げされた。トロント・スターのダグ・スミス記者とTSNのジョシュ・リューエンバーグ記者が伝えた。",
-      "summaryEn": "The Raptors have ruled out Scottie Barnes (right elbow contusion) for Thursday's game against the Spurs, joining Immanuel Quickley (foot), Collin Murray-Boyles (shin), RJ Barrett (hamstring) and Kawhi Leonard (knee). Barnes was downgraded from questionable to out in the NBA's official injury report (7:00 p.m. ET edition, December 2), per the Toronto Star's Doug Smith and TSN's Josh Lewenberg.",
-      "teams": [
-        "TOR"
-      ],
-      "time": "04:15",
-      "top": false,
-      "ts": "2026-12-03T04:15:56+09:00",
-      "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n3phwiuyjs27"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-03",
-      "headline": "ロジアー賭博事件、共同被告ラスターが有罪認める　内部情報を賭けに使ったと認める",
-      "headlineEn": "Rozier co-defendant Laster pleads guilty, admits using inside info to bet",
-      "id": "gh-20261203-rozier-laster-pleads-guilty",
-      "level": "reported",
-      "minor": false,
-      "reporter": "David Purdum",
-      "sourceName": "ESPN",
-      "summary": "テリー・ロジアーの幼なじみで共同被告のデニーロ・ラスターが、通信詐欺の共謀罪で有罪を認め、連邦賭博事件の中心となったNBAの試合に賭けるため内部情報を使ったことを認めたと、ESPNが報じた。疑惑の中心は2023年3月23日のホーネッツ対ペリカンズ戦で、ロジアーの早期退場の事前情報を賭け手に売ったとされる。ロジアー本人は無罪を主張しており、裁判は2027年2月8日に始まる予定。",
-      "summaryEn": "Deniro Laster, the childhood friend and co-defendant of Terry Rozier, pleaded guilty to conspiracy to commit wire fraud, admitting he used nonpublic information to bet on NBA games at the center of the federal gambling case, ESPN reports. The case centers on the March 23, 2023 game between the Hornets and Pelicans, when prosecutors say Laster sold advance word of Rozier's early exit. Rozier has pleaded not guilty, and his trial is set for Feb. 8, 2027.",
-      "teams": [
-        "CHA"
-      ],
-      "time": "04:14",
-      "top": false,
-      "ts": "2026-12-03T04:14:22+09:00",
-      "url": "https://www.espn.com/nba/story/_/id/50665674/deniro-laster-pleads-guilty-nba-betting-case-rozier"
-    },
-    {
-      "category": "トレード",
-      "date": "2026-12-03",
-      "headline": "ナゲッツ、唯一トレード可能な1巡目指名権で補強へ　運動能力とボールハンドリングを求める",
-      "headlineEn": "Nuggets plan to use lone tradable first-rounder to add athletes, ballhandling help",
-      "id": "gh-20261203-nuggets-pick-trade-plans",
-      "level": "rumor",
-      "reporter": "Anthony Slater",
-      "sourceName": "RealGM",
-      "summary": "ナゲッツは、トレード可能な唯一の1巡目指名権を使い、ニコラ・ヨキッチとジャマール・マレーの周りに運動能力とボールハンドリングの補強を加える方針だと、共同GMのジョン・ウォレスがESPNに明かした。対象はキャバリアーズから獲得した2031年の無保護1巡目指名権。ウォレスは「ただ取引するために飛びつく必要はない」とも述べ、慎重に動く姿勢を示した。",
-      "summaryEn": "The Denver Nuggets plan to use their only tradable first-round pick to add athleticism and ballhandling help around Nikola Jokic and Jamal Murray, co-general manager Jon Wallace told ESPN. The pick is the unprotected 2031 first-rounder acquired from Cleveland. Wallace added there is no need to rush into a deal just to make one.",
-      "teams": [
-        "DEN"
-      ],
-      "time": "04:11",
-      "top": false,
-      "ts": "2026-12-03T04:11:36+09:00",
-      "url": "https://basketball.realgm.com/wiretap/288429/Nuggets-Seek-Athletes-Ballhandling-Help-With-Lone-Tradable-First-Round-Pick"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "マティス・サイブル、木曜ペリカンズ戦に出場可能へ　出場微妙から格上げ",
-      "headlineEn": "Matisse Thybulle available Wednesday at Pelicans",
-      "id": "gh-20261203-thybulle-available-pelicans",
-      "level": "official",
-      "minor": true,
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/matisse-thybulle-4802"
-        }
-      ],
-      "sourceName": "NBA公式レポート",
-      "summary": "NBA公式インジャリーレポート（米東部12月2日午後2時版）で、レイカーズのマティス・サイブルが日本時間12月3日（木）のペリカンズ戦に出場可能へ格上げされた。背中のけいれんで出場微妙とされていたが、SIのライアン・ウォード記者を引いたRotoWireも出場可能と伝えている。サイブルは今季ここまで21試合すべてに先発出場している。",
-      "summaryEn": "The NBA official injury report (2:00 PM ET, Dec. 2) upgraded Lakers wing Matisse Thybulle to available for Wednesday's game at New Orleans. He had been listed as questionable with back spasms; RotoWire, citing SI's Ryan Ward, also reports him available. Thybulle has started all 21 games this season.",
-      "teams": [
-        "LAL"
-      ],
-      "time": "04:00",
-      "top": false,
-      "ts": "2026-12-03T04:00:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_02_00PM.pdf"
     },
     {
       "category": "話題",
