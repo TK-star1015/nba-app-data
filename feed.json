@@ -1334,7 +1334,7 @@
         "TOR"
       ],
       "time": "06:04",
-      "top": true,
+      "top": false,
       "ts": "2026-12-05T06:04:32+09:00",
       "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/"
     },
@@ -2288,6 +2288,31 @@
       "top": false,
       "summary": "ユーロリーグがNBAに提示した最近の対案は、アダム・シルバーコミッショナーの期待には遠く及ばないという。ファンや資金、チーム、選手を巡る激しい争いを招かない形での合意は、もはや想像しにくいとの見方が伝えられている。",
       "summaryEn": "A recent counteroffer the EuroLeague made to the NBA reportedly falls far short of commissioner Adam Silver's expectations. It is now difficult to envision an agreement that would not set off a fractious battle over fans, money, teams and players."
+    },
+    {
+      "id": "gh-20261208-dort-ac-joint-sprain",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ルーゲンツ・ドート、左肩AC関節捻挫と診断　7〜10日後に再評価",
+      "headlineEn": "Luguentz Dort diagnosed with left shoulder AC joint sprain, re-evaluated in 7-10 days",
+      "date": "2026-12-08",
+      "time": "01:04",
+      "ts": "2026-12-08T01:04:07+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": true,
+      "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
+      "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2335,6 +2360,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T00:13:18+09:00",
+  "updatedAt": "2026-12-08T01:18:18+09:00",
   "version": 1
 }
