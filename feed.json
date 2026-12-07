@@ -623,22 +623,28 @@
     "CHA",
     "CLE"
    ],
-   "headline": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため",
-   "headlineEn": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Coby White questionable for Monday at Raptors with low back soreness; Meleek Thomas out for Sunday vs. Magic with illness",
-   "summary": "ホーネッツのコン・カニップルが左ハムストリングの肉離れのため、米月曜（日本時間火曜）のラプターズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。 キャバリアーズのジャレット・アレン（右腹斜筋の肉離れ）が、米日曜（日本時間月曜）のマジック戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから格上げされた。 ホーネッツのコービー・ホワイトが腰の痛みのため、米月曜（日本時間火曜）のラプターズ戦をクエスチョナブルとされた。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。 キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから欠場へ格下げされた。",
-   "summaryEn": "Hornets guard Kon Knueppel will miss Monday's game at Toronto (Tuesday JST) with a left hamstring strain, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Cavaliers center Jarrett Allen (right oblique strain) is available for Sunday's game against the Magic (Monday JST), upgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Hornets guard Coby White is questionable for Monday's game at Toronto (Tuesday JST) with low back soreness, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Cavaliers guard Meleek Thomas is out for Sunday's game against the Magic (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
+   "headline": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　コービー・ホワイト、火曜ラプターズ戦は出場可能へ　腰の痛み　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため",
+   "headlineEn": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Coby White available for Monday at Raptors, upgraded with low back soreness; Meleek Thomas out for Sunday vs. Magic with illness",
+   "summary": "ホーネッツのコン・カニップルが左ハムストリングの肉離れのため、米月曜（日本時間火曜）のラプターズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）に新たに掲載された。 キャバリアーズのジャレット・アレン（右腹斜筋の肉離れ）が、米日曜（日本時間月曜）のマジック戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから格上げされた。 ホーネッツのコービー・ホワイト（腰の痛み）が、米月曜（日本時間火曜）のラプターズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月7日午後6時45分版）で、クエスチョナブルから格上げされた。 キャバリアーズのマリーク・トーマスが体調不良のため、米日曜（日本時間月曜）のマジック戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後5時15分版）で、クエスチョナブルから欠場へ格下げされた。",
+   "summaryEn": "Hornets guard Kon Knueppel will miss Monday's game at Toronto (Tuesday JST) with a left hamstring strain, newly listed in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Cavaliers center Jarrett Allen (right oblique strain) is available for Sunday's game against the Magic (Monday JST), upgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6). Hornets guard Coby White (low back soreness) is available for Monday's game at Toronto (Tuesday JST), upgraded from questionable in the NBA's official injury report (6:45 p.m. ET edition, Dec. 7). Cavaliers guard Meleek Thomas is out for Sunday's game against the Magic (Monday JST) with an illness, downgraded from questionable in the NBA's official injury report (5:15 p.m. ET edition, Dec. 6).",
    "sourceName": "NBA公式レポート",
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_15PM.pdf",
    "top": false,
    "minor": true,
    "roomHeads": {
-    "CHA": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　コービー・ホワイト、火曜ラプターズ戦はクエスチョナブル　腰の痛みのため",
+    "CHA": "コン・カニップル、火曜ラプターズ戦は欠場へ　左ハムストリングの肉離れ　コービー・ホワイト、火曜ラプターズ戦は出場可能へ　腰の痛み",
     "CLE": "ジャレット・アレン、月曜マジック戦は出場可能へ　右腹斜筋の肉離れから格上げ　マリーク・トーマス、月曜マジック戦は欠場へ　体調不良のため"
    },
    "roomHeadsEn": {
-    "CHA": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Coby White questionable for Monday at Raptors with low back soreness",
+    "CHA": "Kon Knueppel out for Monday at Raptors with left hamstring strain; Coby White available for Monday at Raptors, upgraded with low back soreness",
     "CLE": "Jarrett Allen available for Sunday vs. Magic, upgraded with right oblique strain; Meleek Thomas out for Sunday vs. Magic with illness"
-   }
+   },
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_45PM.pdf"
+    }
+   ]
   },
   {
    "id": "gh-20261207-anunoby-out-wizards",
@@ -2349,18 +2355,18 @@
    "teams": [
     "CHI"
    ],
-   "headline": "ジョシュ・ギディ、8日（火）ネッツ戦はクエスチョナブル　右ハムストリングの張り・痛み",
-   "headlineEn": "Josh Giddey questionable for Monday vs. Nets with right hamstring tightness and soreness",
+   "headline": "ジョシュ・ギディ、8日（火）ネッツ戦は出場困難へ　右ハムストリングの張り・痛み",
+   "headlineEn": "Josh Giddey doubtful for Monday vs. Nets with right hamstring tightness and soreness",
    "date": "2026-12-08",
    "time": "08:00",
    "ts": "2026-12-08T08:00:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_45PM.pdf",
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ブルズのジョシュ・ギディ（右ハムストリングの張り・痛み）が、米月曜（日本時間8日火曜）のネッツ戦でクエスチョナブルとして新たに掲載された。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）で確認された。離脱期間や復帰見通しはレポートに示されていない。",
-   "summaryEn": "Chicago's Josh Giddey (right hamstring tightness and soreness) has been added as questionable for Monday's game against Brooklyn (Tuesday JST). He appears on the NBA's official injury report (6 p.m. ET edition, Dec. 7). The report gives no absence timeline or return outlook."
+   "summary": "ブルズのジョシュ・ギディ（右ハムストリングの張り・痛み）が、米月曜（日本時間8日火曜）のネッツ戦で出場困難（ダウトフル）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月7日午後6時45分版）で、クエスチョナブルから変更された。離脱期間や復帰見通しはレポートに示されていない。",
+   "summaryEn": "Chicago's Josh Giddey (right hamstring tightness and soreness) has been downgraded to doubtful for Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (6:45 p.m. ET edition, Dec. 7) moved him from questionable to doubtful. The report gives no absence timeline or return outlook."
   },
   {
    "id": "gh-20261208-grizzlies-questionable-spurs",
@@ -2427,6 +2433,6 @@
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-08T08:20:31+09:00",
+ "updatedAt": "2026-12-08T08:50:13+09:00",
  "version": 1
 }
