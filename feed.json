@@ -2265,6 +2265,25 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261207-rss-nuggets-notes",
+      "level": "rumor",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ナゲッツ、デビッド・アデルマンHCがローテーション見直し　ジャマール・マレーはデイ・トゥ・デイ　キャメロン・ジョンソンは体調不良とされ18分出場",
+      "headlineEn": "Nuggets' David Adelman reshapes rotation; Jamal Murray day-to-day; Cameron Johnson limited to 18 minutes by illness",
+      "date": "2026-12-07",
+      "time": "22:57",
+      "ts": "2026-12-07T22:57:35+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-rotation-changes-murray-jokic-johnson.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ナゲッツのデビッド・アデルマンHCは、スターターとベンチの組み合わせを見直し、控え中心の時間帯にもスターターを残す形を試した。ジャマール・マレーは左足首をひねりデイ・トゥ・デイとされている。キャメロン・ジョンソンは体調不良のため18分出場にとどまったとHCが説明したが、本人は体調は問題なかったと話したという。",
+      "summaryEn": "Nuggets coach David Adelman reassessed his substitution patterns and kept a starter on the floor with reserve-heavy units. Jamal Murray is considered day-to-day after rolling his left ankle. Adelman said Cameron Johnson was limited to 18 minutes by illness, though Johnson said he felt fine."
     }
   ],
   "retracted": [
@@ -2312,6 +2331,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T22:40:44+09:00",
+  "updatedAt": "2026-12-07T23:08:52+09:00",
   "version": 1
 }
