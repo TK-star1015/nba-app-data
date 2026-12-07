@@ -2329,6 +2329,46 @@
         "DET": "Pistons let Ausar Thompson drive the offense",
         "IND": "Pacers' backcourt depth tested by Quenton Jackson injury"
       }
+    },
+    {
+      "id": "gh-20261207-fischer-latest-mathurin-lopez",
+      "level": "rumor",
+      "teams": [
+        "NOP",
+        "MIL",
+        "TOR",
+        "LAC",
+        "PHI",
+        "GSW"
+      ],
+      "headline": "ベネディクト・マサリンはトレード候補筆頭か　ラプターズはブルック・ロペスらセンター補強に関心　マイルズ・ターナーはあと5週間以上欠場見込み",
+      "headlineEn": "Bennedict Mathurin could be a top trade candidate; Raptors eye Brook Lopez and other centers; Myles Turner expected out at least five more weeks",
+      "date": "2026-12-07",
+      "time": "11:59",
+      "ts": "2026-12-07T11:59:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+      "reporter": "Jake Fischer",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジェイク・フィッシャー記者によると、ジェイレン・グリーン獲得で役割が重なるベネディクト・マサリンは、12月15日から2月11日のトレード期限にかけてペリカンズのトレード候補筆頭とみられる。グリーンは来夏に3600万ドルの選手オプションを行使する可能性が高いという。マイルズ・ターナーはMCL捻挫で少なくともあと5週間欠場する見込みで、負傷前にセンター補強候補としていたラプターズは、満了契約900万ドルのブルック・ロペスにも関心を示している。シクサーズはケビン・ラブと関連付けられ、ウォリアーズはクリスタプス・ポルジンギスのサラリーを使って大型の複数年契約を引き受けることには消極的とされる。",
+      "summaryEn": "Jake Fischer writes that Bennedict Mathurin, whose role overlaps with newly acquired Jalen Green, is likely to be considered a top trade candidate for the Pelicans between December 15 and the February 11 deadline, while Green appears likely to pick up his $36MM player option next summer. Myles Turner is expected to miss at least five more weeks with a sprained MCL, and the Raptors, who had Turner on their list of center upgrades before the injury, have also expressed interest in Brook Lopez and his expiring $9MM deal. The Sixers have been linked to Kevin Love, and the Warriors remain reluctant to use Kristaps Porzingis' salary to take back major multi-year money.",
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリンはトレード候補筆頭か　ジェイレン・グリーンは選手オプション行使の可能性",
+        "MIL": "マイルズ・ターナー、MCL捻挫で少なくともあと5週間欠場見込み",
+        "TOR": "ラプターズ、センター補強でマイルズ・ターナーとブルック・ロペスに関心",
+        "LAC": "ブルック・ロペス、ラプターズが関心　満了契約900万ドル",
+        "PHI": "シクサーズ、フロントコート補強でケビン・ラブと関連付け",
+        "GSW": "ウォリアーズ、ポルジンギスのサラリーで大型複数年契約は引き受ける意向なし"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin could be a top trade candidate; Jalen Green likely to pick up player option",
+        "MIL": "Myles Turner expected out at least five more weeks with sprained MCL",
+        "TOR": "Raptors eye Myles Turner and Brook Lopez for center upgrade",
+        "LAC": "Raptors interested in Brook Lopez on expiring $9MM deal",
+        "PHI": "Sixers linked to Kevin Love for frontcourt depth",
+        "GSW": "Warriors reluctant to use Porzingis salary for major multi-year money"
+      }
     }
   ],
   "retracted": [
@@ -2376,6 +2416,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T12:35:42+09:00",
+  "updatedAt": "2026-12-07T13:03:12+09:00",
   "version": 1
 }
