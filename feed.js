@@ -2361,6 +2361,25 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ブルズのジョシュ・ギディ（右ハムストリングの張り・痛み）が、米月曜（日本時間8日火曜）のネッツ戦でクエスチョナブルとして新たに掲載された。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）で確認された。離脱期間や復帰見通しはレポートに示されていない。",
    "summaryEn": "Chicago's Josh Giddey (right hamstring tightness and soreness) has been added as questionable for Monday's game against Brooklyn (Tuesday JST). He appears on the NBA's official injury report (6 p.m. ET edition, Dec. 7). The report gives no absence timeline or return outlook."
+  },
+  {
+   "id": "gh-20261208-grizzlies-questionable-spurs",
+   "date": "2026-12-08",
+   "time": "08:15",
+   "ts": "2026-12-08T08:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "ジェラミ・グラントとスコッティ・ピッペンJr.、9日（水）スパーズ戦はクエスチョナブルに格上げ　セドリック・カワードとタイ・ジェロームもクエスチョナブル",
+   "headlineEn": "Jerami Grant and Scotty Pippen Jr. upgraded to questionable for Tuesday vs. Spurs; Cedric Coward and Ty Jerome also questionable",
+   "summary": "グリズリーズのジェラミ・グラント（左ふくらはぎの肉離れ）とスコッティ・ピッペンJr.（腰椎椎間板ヘルニア）が、米火曜（日本時間9日水曜）のスパーズ戦でクエスチョナブルに格上げされた。NBA公式インジャリーレポート（米東部時間12月7日午後6時15分版）で、前回掲載時の欠場から出場可否未定へ変わった。セドリック・カワード（右ふくらはぎの痛み）とタイ・ジェローム（右ハムストリングの痛み）も同戦で新たにクエスチョナブルとして掲載された。",
+   "summaryEn": "Memphis' Jerami Grant (left calf strain) and Scotty Pippen Jr. (lumbar disc herniation) have been upgraded to questionable for Tuesday's game against San Antonio (Wednesday JST). The NBA's official injury report (6:15 p.m. ET edition, Dec. 7) moved both from out in their previous listing to questionable. Cedric Coward (right calf soreness) and Ty Jerome (right hamstring soreness) were also newly listed as questionable for the game.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf",
+   "top": false,
+   "minor": true
   }
  ],
  "retracted": [
@@ -2408,7 +2427,6 @@ window.NBA_FEED = {
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-08T08:06:22+09:00",
+ "updatedAt": "2026-12-08T08:20:31+09:00",
  "version": 1
-}
-;
+};
