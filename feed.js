@@ -392,6 +392,41 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261207-gossip-amen-booker-fan",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHX"
+      ],
+      "headline": "アメン・トンプソン、デビン・ブッカーと言い合う観客を煽る仕草で話題",
+      "headlineEn": "Amen Thompson eggs on fan jawing with Devin Booker",
+      "summary": "サンズ戦で観客と言葉を交わしたデビン・ブッカーに対し、アメン・トンプソンがその観客にもっと言えと煽るような仕草を見せ、SNSで話題になった。",
+      "summaryEn": "Amen Thompson gestured for a fan to keep talking smack at Devin Booker during the Rockets-Suns game, sparking reactions on social media.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T07:37:06+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-d-book-said-watch-ya-mouth-fake-demon-nba-fans-go-off-as-amen-thompson-backs-rockets-fan-in-tense-devin-booker-confrontation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-gossip-giannis-grease-birthday",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、32歳の誕生日に『グリース』風ダンス動画を公開",
+      "headlineEn": "Giannis Antetokounmpo shares 'Grease' dance video on 32nd birthday",
+      "summary": "ヤニス・アデトクンボが32歳の誕生日に、黒いレザージャケット姿で映画『グリース』を思わせるダンスを披露する動画を公開し、ファンの間で話題になった。動画は6月の広告撮影の舞台裏だという。",
+      "summaryEn": "Giannis Antetokounmpo marked his 32nd birthday by sharing a video of himself dancing in a black leather jacket in a 'Grease'-inspired look. The clip was behind-the-scenes footage from a June ad shoot.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T07:25:20+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-bro-goin-actor-nba-greek-lightning-fans-go-wild-as-giannis-antetokounmpo-channels-elvis-presley-on-his-birthday",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261206-nba-cup-semifinals-set",
       "level": "reported",
       "teams": [
@@ -2076,199 +2111,6 @@ window.NBA_FEED = {
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/quenton-jackson-questionable-to-return-vs-hawks"
     },
     {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "マティス・サイブル、肋骨を痛めて木曜ペリカンズ戦に復帰せず",
-      "headlineEn": "Matisse Thybulle won't return vs. Pelicans with rib injury",
-      "id": "gh-20261203-thybulle-out-pelicans",
-      "level": "reported",
-      "minor": true,
-      "reporter": "Brian Taylor",
-      "sourceName": "NBC Sports",
-      "summary": "レイカーズのマティス・サイブルが、ボールを追って肋骨を痛め、木曜（日本時間）のペリカンズ戦の残りに出場できないことが決まった。一度ロッカールームに下がって試合に復帰したが、再びロッカールームに戻り、そのまま戻らなかった。11分間の出場で2得点。スペクトラム・スポーツネットのマイク・トルーデル記者の報道をRotoWireも伝えている。",
-      "summaryEn": "Lakers wing Matisse Thybulle won't return to the rest of Thursday's (JST) game against the Pelicans after hurting his ribs going for the ball. He went to the locker room, returned to the game, then went back to the locker room and did not return. He finished with two points in 11 minutes. RotoWire relayed the report from Spectrum SportsNet's Mike Trudell.",
-      "teams": [
-        "LAL"
-      ],
-      "time": "11:56",
-      "top": false,
-      "ts": "2026-12-03T11:56:00+09:00",
-      "url": "https://www.nbcsports.com/nba/matisse-thybulle/00000188-9cf1-da6b-abd8-fcfd8ec50090/news"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ルディ・ゴベール、右足の炎症で木曜クリッパーズ戦を欠場へ",
-      "headlineEn": "Rudy Gobert out Wednesday vs. Clippers with right foot soreness",
-      "id": "gh-20261203-gobert-out-clippers",
-      "level": "reported",
-      "sourceName": "NBC Sports",
-      "summary": "ティンバーウルブズのルディ・ゴベールが右足の炎症のため、米水曜（日本時間木曜）のクリッパーズ戦を欠場することになった。出場微妙からの格下げで、今季2度目の欠場となる。代役はジョーン・ベリンジャーが務める見込み。",
-      "summaryEn": "Timberwolves center Rudy Gobert will miss Wednesday’s game against the Clippers with right foot inflammation, downgraded from questionable. It would be his second absence of the season, with Joan Beringer expected to fill in.",
-      "teams": [
-        "MIN"
-      ],
-      "time": "11:07",
-      "top": false,
-      "ts": "2026-12-03T11:07:54+09:00",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rudy-gobert-has-been-ruled-out-against-clippers"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "トレイス・ジャクソン＝デイビス、左足首の捻挫と診断　しばらく離脱へ　コリン・マリー＝ボイルズとイマニュエル・クイックリー、8日（火）ホーネッツ戦で復帰へ",
-      "headlineEn": "Trayce Jackson-Davis diagnosed with sprained left ankle, expected to miss time; Murray-Boyles and Quickley set to return Monday vs. Hornets",
-      "id": "gh-20261203-jackson-davis-out-spurs",
-      "level": "reported",
-      "minor": true,
-      "reporter": "Michael Grange",
-      "sourceName": "Hoops Rumors",
-      "summary": "リバウンドを狙って着地の際に左足首を痛め、木曜（日本時間）のスパーズ戦の途中で退場したトレイス・ジャクソン＝デイビスは、左足首の捻挫と診断された。チームは具体的な復帰時期をまだ示していないが、しばらく欠場する見通し。ラプターズは負傷者が多く、ネイト・ビトルの出場時間が増える見込み。 コリン・マリー＝ボイルズは火曜のロケッツ戦で左すねを蹴られて腫れが出たが、腫れは引き、日本時間8日（火）のホーネッツ戦に出場できる見通しとなった。イマニュエル・クイックリーの水曜スパーズ戦の欠場は右足底筋膜炎による予防的なもので、同じく月曜に復帰する見込み。2人ともバーンズとともに月曜の復帰が決まった。",
-      "summaryEn": "Trayce Jackson-Davis hurt his left ankle going for a rebound and left Thursday's (JST) game against the Spurs. He has been diagnosed with a sprained left ankle and is expected to miss some time, though the team has yet to offer a more concrete recovery timeline. With Toronto already short-handed, Nate Bittle is expected to see more minutes. Collin Murray-Boyles was kicked in the left shin during Tuesday's game in Houston and experienced swelling, but the swelling has gone down and he is expected to play Monday against Charlotte. Immanuel Quickley's absence Wednesday was precautionary due to right plantar fasciitis, and he is also expected to return Monday. Both join Scottie Barnes in returning for Toronto.",
-      "teams": [
-        "TOR"
-      ],
-      "time": "11:00",
-      "top": false,
-      "ts": "2026-12-03T11:00:21+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "八村塁、右ハムストリングの張りでウルブズ戦欠場　長期離脱の見通しなし",
-      "headlineEn": "Rui Hachimura out vs. Timberwolves with hamstring tightness; no long absence expected",
-      "id": "gh-20261203-hachimura-out-timberwolves",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/rui-hachimura-hamstring-questionable-wednesday"
-        },
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_04_15PM.pdf"
-        },
-        {
-          "label": "THE DIGEST",
-          "url": "https://thedigestweb.com/basketball/detail/id=123516"
-        },
-        {
-          "label": "共同通信",
-          "url": "https://www.shimotsuke.co.jp/articles/-/1470978"
-        }
-      ],
-      "reporter": "Justin Russo",
-      "sourceName": "RotoWire",
-      "summary": "八村塁が右ハムストリングの張りのため、日本時間12月3日（木）午後0時30分開始のティンバーウルブズ戦を欠場することになった。クリッパーズ担当のジャスティン・ルッソ記者の報告として、ロートワイヤーが伝えた。当初は出場微妙として公式インジャリーレポートに新規掲載されていたが、試合前に欠場が決まった。代わりにコービー・サンダースかマックス・ストゥルスが先発に入る見通し。チーム広報は負傷欠場が長引かない見通しとしており、現地記者も長期の欠場にはつながらないと報じている。日本時間12月7日の敵地ウルブズ戦での出場が見込まれている。",
-      "summaryEn": "Rui Hachimura will miss the Clippers' game against the Timberwolves on Thursday, Dec. 3 (12:30 PM JST) with right hamstring tightness, RotoWire reports, citing Clippers beat writer Justin Russo. Hachimura was listed as questionable on the official injury report earlier in the day before being ruled out pre-game. Kobe Sanders or Max Strus could start in his place. Team PR says the absence is not expected to be prolonged, and local reporters likewise do not expect a long layoff. He is expected to be available for the Dec. 7 rematch in Minnesota.",
-      "teams": [
-        "LAC"
-      ],
-      "time": "10:40",
-      "top": false,
-      "ts": "2026-12-03T10:40:31+09:00",
-      "url": "https://www.rotowire.com/basketball/headlines/rui-hachimura-injury-ruled-out-wednesday-542154"
-    },
-    {
-      "category": "トレード",
-      "date": "2026-12-03",
-      "headline": "デジョンテ・マレーとジェイレン・グリーンの交換交渉が前進へ、スタイン記者が報道",
-      "headlineEn": "Murray-Green swap talks make tangible progress, Stein reports",
-      "id": "gh-20261203-murray-green-talks-progress",
-      "level": "rumor",
-      "related": [
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288435/Suns-Four-Game-Losing-Streak-Reignited-Trade-Talks-For-Dejounte-Murray"
-        }
-      ],
-      "reporter": "Marc Stein",
-      "sourceName": "X",
-      "summary": "マーク・スタイン記者が、デジョンテ・マレーとジェイレン・グリーンの交換をめぐるペリカンズとサンズの交渉について、事情に詳しい2人の情報源の話として「きょう実質的な前進があった」と報じた。サンズとペリカンズの協議を最初に報じたのはサム・アミック記者。先週まで両記者とも「実質的な協議なし」「進展ゼロ」と伝えていたが、交渉は動き出した。なおグリーンは体調不良のためキングス戦を欠場する。 ESPNの報道では、ペリカンズはマレーとともにサディック・ベイの放出も検討し、見返りに獲得可能な最良の選手を求めているとされる。",
-      "summaryEn": "Marc Stein reports that two sources briefed on the talks say tangible progress was made today in Dejounte Murray-for-Jalen Green trade discussions between the Pelicans and Suns. Sam Amick first reported the two sides were in talks. Both reporters had previously said there was no substantive discussion and zero traction, so this marks a shift. Green is out against Sacramento tonight due to illness. ESPN reports the Pelicans are also looking to move Saddiq Bey alongside Murray, seeking the best available player in return.",
-      "teams": [
-        "NOP",
-        "PHX"
-      ],
-      "time": "10:20",
-      "top": false,
-      "ts": "2026-12-03T10:20:33+09:00",
-      "url": "https://x.com/TheSteinLine/status/2128298307399094636"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "リラード、ジャズ戦も欠場で4試合連続　ヤン・ハンセン、ジョシュ・グリーンも欠場へ",
-      "headlineEn": "Lillard out again vs. Jazz, 4th straight; Yang, Green also out",
-      "id": "gh-20261203-blazers-jazz-injury-thursday",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/yang-hansen-ankle-remains-out-thursday-vs-utah"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/josh-green-ankle-ruled-out-thursday-vs-portland"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/chris-youngblood-foot-questionable-thursday"
-        }
-      ],
-      "roomHeads": {
-        "POR": "リラードがジャズ戦も欠場、4試合連続　ヤン・ハンセンも欠場、ロバート・ウィリアムズ3世とヤングブラッドは出場微妙",
-        "UTA": "ジョシュ・グリーン、右足首捻挫でブレイザーズ戦を欠場へ"
-      },
-      "roomHeadsEn": {
-        "POR": "Lillard out vs. Jazz, 4th straight; Yang also out, Williams and Youngblood questionable",
-        "UTA": "Green out vs. Blazers with sprained right ankle"
-      },
-      "sourceName": "NBC Sports",
-      "summary": "ブレイザーズはデイミアン・リラードがふくらはぎの故障管理で日本時間4日（金）のジャズ戦も欠場し、4試合連続の欠場となる。ヤン・ハンセンも足首の負傷で同戦を欠場し、ロバート・ウィリアムズ3世は胃腸の不調で直近2試合を欠場したうえ出場微妙、クリス・ヤングブラッドも足の負傷で出場微妙となっている。ジャズのジョシュ・グリーンは火曜のウォリアーズ戦で右足首を捻挫して途中退場し、同戦を欠場する。",
-      "summaryEn": "Damian Lillard will miss a fourth straight game with a calf injury as the Trail Blazers host the Jazz on Thursday, with Yang Hansen also out with an ankle injury. Robert Williams III is questionable after missing Portland's last two games with a gastrointestinal illness, and Chris Youngblood is questionable with a foot injury. Utah's Josh Green is out after spraining his right ankle and leaving Tuesday's game against the Warriors.",
-      "teams": [
-        "POR",
-        "UTA"
-      ],
-      "time": "10:06",
-      "top": false,
-      "ts": "2026-12-03T10:06:00+09:00",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/damian-lillard-will-remain-out-on-thursday"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ハイメ・ハケスJr.、木曜ニックス戦は出場可能へ　右足首の不調",
-      "headlineEn": "Jaime Jaquez Jr. available Wednesday vs. Knicks with ankle injury",
-      "id": "gh-20261202-jaquez-questionable-knicks",
-      "level": "official",
-      "minor": true,
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-01/jaime-jaquez-jr-ankle-questionable-vs-new-york"
-        }
-      ],
-      "sourceName": "NBA公式レポート",
-      "summary": "バックスのハイメ・ハケスJr.が、右足首のインピンジメントのため出場微妙とされていた日本時間12月3日（木）のニックス戦で出場可能となった。NBA公式インジャリーレポートの最新版（米東部12月2日午後7時15分版）によるもの。火曜スパーズ戦は欠場していた。",
-      "summaryEn": "Bucks forward Jaime Jaquez Jr. is available for Wednesday's game against the Knicks (Thursday in Japan) despite a right ankle impingement, per the latest edition of the NBA's official injury report (7:15 p.m. ET, Dec. 2). He missed Tuesday's game against the Spurs.",
-      "teams": [
-        "MIL"
-      ],
-      "time": "09:15",
-      "top": false,
-      "ts": "2026-12-03T09:15:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-02_07_15PM.pdf"
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2419,41 +2261,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261207-gossip-amen-booker-fan",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "PHX"
-      ],
-      "headline": "アメン・トンプソン、デビン・ブッカーと言い合う観客を煽る仕草で話題",
-      "headlineEn": "Amen Thompson eggs on fan jawing with Devin Booker",
-      "summary": "サンズ戦で観客と言葉を交わしたデビン・ブッカーに対し、アメン・トンプソンがその観客にもっと言えと煽るような仕草を見せ、SNSで話題になった。",
-      "summaryEn": "Amen Thompson gestured for a fan to keep talking smack at Devin Booker during the Rockets-Suns game, sparking reactions on social media.",
-      "date": "2026-12-07",
-      "ts": "2026-12-07T07:37:06+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-d-book-said-watch-ya-mouth-fake-demon-nba-fans-go-off-as-amen-thompson-backs-rockets-fan-in-tense-devin-booker-confrontation",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261207-gossip-giannis-grease-birthday",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、32歳の誕生日に『グリース』風ダンス動画を公開",
-      "headlineEn": "Giannis Antetokounmpo shares 'Grease' dance video on 32nd birthday",
-      "summary": "ヤニス・アデトクンボが32歳の誕生日に、黒いレザージャケット姿で映画『グリース』を思わせるダンスを披露する動画を公開し、ファンの間で話題になった。動画は6月の広告撮影の舞台裏だという。",
-      "summaryEn": "Giannis Antetokounmpo marked his 32nd birthday by sharing a video of himself dancing in a black leather jacket in a 'Grease'-inspired look. The clip was behind-the-scenes footage from a June ad shoot.",
-      "date": "2026-12-07",
-      "ts": "2026-12-07T07:25:20+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-bro-goin-actor-nba-greek-lightning-fans-go-wild-as-giannis-antetokounmpo-channels-elvis-presley-on-his-birthday",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
