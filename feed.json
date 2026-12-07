@@ -2322,6 +2322,26 @@
       "top": false,
       "summary": "ニックスは8勝15敗のウィザーズに敗れて5連敗となり、12勝11敗となった。ジェイレン・ブランソンは「多くは自分の責任」と述べ、マイク・ブラウンHCは立て直しに自信を示した。カール＝アンソニー・タウンズは開幕から21試合連続でダブルダブルを記録している。",
       "summaryEn": "The Knicks lost to the 8-15 Wizards for their fifth straight defeat, falling to 12-11. Jalen Brunson said much of it was on him, while head coach Mike Brown expressed confidence the team will snap out of its funk. Karl-Anthony Towns has opened the season with 21 consecutive double-doubles."
+    },
+    {
+      "id": "gh-20261208-hukporti-underwater-treadmill",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "アリエル・ハクポーティ、アキレス腱手術から約2か月　水中トレッドミルでのランニングを開始",
+      "headlineEn": "Ariel Hukporti begins underwater treadmill running about two months after Achilles surgery",
+      "date": "2026-12-08",
+      "time": "03:41",
+      "ts": "2026-12-08T03:41:05+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n43ycrsx522u",
+      "reporter": "Gina Mizell",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "76ersのアリエル・ハクポーティが練習場に姿を見せ、ニック・ナースHCによるとアキレス腱手術から約2か月で水中トレッドミルでのランニングを開始した。具体的な復帰時期は示されていない。",
+      "summaryEn": "76ers center Ariel Hukporti was at practice, and head coach Nick Nurse said he has started running on an underwater treadmill about two months after Achilles surgery. No specific return timeline was given."
     }
   ],
   "retracted": [
@@ -2369,6 +2389,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T07:47:46+09:00",
+  "updatedAt": "2026-12-08T08:03:54+09:00",
   "version": 1
 }
