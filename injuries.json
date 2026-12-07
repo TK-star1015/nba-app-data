@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T01:15:00+09:00",
- "edition": "2026-12-07_11_15AM",
+ "updatedAt": "2026-12-08T02:30:00+09:00",
+ "edition": "2026-12-07_12_30PM",
  "teams": {
   "MIA": [
    {
@@ -195,7 +195,7 @@
    {
     "name": "ノーマン・パウエル",
     "nameEn": "Norman Powell",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-08"
@@ -243,6 +243,14 @@
   ],
   "NOP": [
    {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-08"
+   },
+   {
     "name": "デジョンテ・マレー",
     "nameEn": "Dejounte Murray",
     "status": "Out",
@@ -259,17 +267,9 @@
     "lastSeen": "2026-12-03"
    },
    {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Questionable",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎の負傷",
-    "lastSeen": "2026-12-08"
-   },
-   {
     "name": "カルロ・マトコビッチ",
     "nameEn": "Karlo Matkovic",
-    "status": "Probable",
+    "status": "Out",
     "reason": "Left Achilles Soreness",
     "reasonJa": "左アキレス腱の痛み",
     "lastSeen": "2026-12-08"
