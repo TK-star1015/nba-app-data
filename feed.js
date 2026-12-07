@@ -1,6 +1,57 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-gossip-quickley-viral-video",
+      "level": "gossip",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "イマニュエル・クイックリー、深夜外出の動画拡散で批判　警備員は撮影者に削除要求",
+      "headlineEn": "Immanuel Quickley faces backlash over viral late-night video as security asks filmer to delete it",
+      "summary": "トロントで女性3人を黒いSUVへ案内する様子とみられる動画が拡散し、撮影に気づいたイマニュエル・クイックリーが警備員を向かわせたと報じられた。警備員は動画の削除と配信終了を求めたが、女性たちとの関係やチーム規定違反は確認されておらず、本人とラプターズの公の反応も月曜午後時点でなかった。",
+      "summaryEn": "A widely shared video appeared to show Immanuel Quickley ushering three women into a black SUV in Toronto before directing security toward the person filming. Security asked for the video to be deleted and the livestream ended, but the footage did not establish Quickley's relationship with the women or any team-policy violation, and neither he nor the Raptors had publicly responded by Monday afternoon.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T03:17:31+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-immanuel-quickley-viral-video-controversy/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-ayesha-curry-broadway",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "アイーシャ・カリー、ブロードウェイ『シカゴ』主演へ　ステフィン・カリーも応援",
+      "headlineEn": "Ayesha Curry to make Broadway debut starring in 'Chicago,' with Stephen Curry cheering her on",
+      "summary": "ステフィン・カリーの妻アイーシャ・カリーが、2027年2月8日から3月21日までブロードウェイ『シカゴ』で主役ロキシー・ハートを演じ、舞台デビューすることが発表された。ステフィン・カリーもInstagramで妻を応援する投稿をした。",
+      "summaryEn": "Ayesha Curry will make her Broadway debut as Roxie Hart in Chicago from Feb. 8 to March 21, 2027. Her husband, Stephen Curry, also posted on Instagram to support her.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T02:24:00+09:00",
+      "sourceName": "Parade",
+      "url": "https://parade.com/news/ayesha-curry-to-make-broadway-debut-in-chicago",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-mclaughlin-heartbroken-fan",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ジョーダン・マクラフリン、失恋したスパーズファンへ慰めのメッセージ",
+      "headlineEn": "Jordan McLaughlin sends consolation message to heartbroken Spurs fan",
+      "summary": "失恋したスパーズファンの母親がCameoを通じて依頼し、ジョーダン・マクラフリンが慰めのメッセージを送った。ファンはそのメッセージをXで共有した。",
+      "summaryEn": "Jordan McLaughlin sent a consolation message through Cameo after the mother of a heartbroken Spurs fan requested one. The fan shared the message on X.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T00:15:56+09:00",
+      "sourceName": "Pounding The Rock",
+      "url": "https://www.poundingtherock.com/spurs-discussion-threads/111531/open-thread-jordan-mclaughlins-message-to-a-heartbroken-spurs-fan",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261208-mathurin-matkovic-out-warriors",
       "date": "2026-12-08",
       "time": "02:30",
@@ -2474,6 +2525,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T05:03:09+09:00",
+  "updatedAt": "2026-12-08T05:23:13+09:00",
   "version": 1
 };
