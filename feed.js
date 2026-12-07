@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-lively-noncontact-practice",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、チーム練習の非接触部分に参加　2週間後に再評価へ",
+      "headlineEn": "Dereck Lively II progresses to non-contact portions of team practice, to be re-evaluated in two weeks",
+      "date": "2026-12-08",
+      "time": "00:05",
+      "ts": "2026-12-08T00:05:10+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43maoyehc2z",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスによると、デレック・ライブリー2世は個人のオンコートワークアウトを続けてきたが、チーム練習の非接触部分に参加できる段階まで進んだ。2週間後に改めて再評価を受ける予定だ。",
+      "summaryEn": "The Mavericks say Dereck Lively II had been participating in individual on-court workouts and has now progressed to non-contact portions of team practices. He will be re-evaluated again in two weeks."
+    },
+    {
       "id": "gh-20261207-rss-nuggets-notes",
       "level": "rumor",
       "teams": [
@@ -2315,6 +2335,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T00:03:15+09:00",
+  "updatedAt": "2026-12-08T00:13:18+09:00",
   "version": 1
 };
