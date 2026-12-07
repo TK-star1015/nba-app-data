@@ -59,35 +59,25 @@ window.NBA_FEED = {
       "level": "official",
       "category": "怪我",
       "teams": [
+        "CHI",
         "NOP"
       ],
-      "headline": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場",
-      "headlineEn": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out",
-      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）が、米月曜（日本時間8日火曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）でクエスチョナブルからアウトに格下げされ、カルロ・マトコビッチ（左アキレス腱の痛み）もプロバブルからアウトとなった。",
-      "summaryEn": "Pelicans swingman Bennedict Mathurin (left plantar fasciitis) will miss Monday's game against Golden State (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded Mathurin from questionable to out, and Karlo Matkovic (left Achilles soreness) from probable to out.",
+      "headline": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場　ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ",
+      "headlineEn": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out; Norman Powell out for Monday vs. Nets with right hamstring strain",
+      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）が、米月曜（日本時間8日火曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）でクエスチョナブルからアウトに格下げされ、カルロ・マトコビッチ（左アキレス腱の痛み）もプロバブルからアウトとなった。 ブルズのノーマン・パウエル（右ハムストリングの肉離れ）が、米月曜（日本時間8日火曜）のネッツ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）で、ダウトフルからアウトに格下げされた。",
+      "summaryEn": "Pelicans swingman Bennedict Mathurin (left plantar fasciitis) will miss Monday's game against Golden State (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded Mathurin from questionable to out, and Karlo Matkovic (left Achilles soreness) from probable to out. Bulls swingman Norman Powell (right hamstring strain) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded him from doubtful to out.",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf",
       "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261208-powell-out-nets",
-      "date": "2026-12-08",
-      "time": "02:30",
-      "ts": "2026-12-08T02:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ",
-      "headlineEn": "Norman Powell out for Monday vs. Nets with right hamstring strain",
-      "summary": "ブルズのノーマン・パウエル（右ハムストリングの肉離れ）が、米月曜（日本時間8日火曜）のネッツ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）で、ダウトフルからアウトに格下げされた。",
-      "summaryEn": "Bulls swingman Norman Powell (right hamstring strain) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded him from doubtful to out.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf",
-      "top": false,
-      "minor": true
+      "minor": true,
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場",
+        "CHI": "ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out",
+        "CHI": "Norman Powell out for Monday vs. Nets with right hamstring strain"
+      }
     },
     {
       "id": "gh-20261206-larsson-court-work",
