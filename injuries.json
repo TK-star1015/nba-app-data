@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T02:45:00+09:00",
- "edition": "2026-12-07_12_45PM",
+ "updatedAt": "2026-12-08T03:15:00+09:00",
+ "edition": "2026-12-07_01_15PM",
  "teams": {
   "MIA": [
    {
@@ -171,14 +171,6 @@
     "lastSeen": "2026-12-08",
     "outlook": "1月27日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Jan. 27"
-   },
-   {
-    "name": "エゴール・デミン",
-    "nameEn": "Egor Demin",
-    "status": "Probable",
-    "reason": "Back Stiffness",
-    "reasonJa": "背中の張り",
-    "lastSeen": "2026-12-08"
    }
   ],
   "CHI": [
