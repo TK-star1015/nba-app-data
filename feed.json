@@ -6,17 +6,24 @@
       "teams": [
         "DEN"
       ],
-      "headline": "ジャマール・マレー、左足首をひねりキングス戦を途中退場　復帰せず",
-      "headlineEn": "Jamal Murray exits Kings game after rolling left ankle, does not return",
+      "headline": "ジャマール・マレー、左足首負傷はデイ・トゥ・デイ　キングス戦で途中退場",
+      "headlineEn": "Jamal Murray considered day-to-day with ankle injury after exiting Kings game",
       "date": "2026-12-07",
-      "time": "13:26",
-      "ts": "2026-12-07T13:26:38+09:00",
+      "time": "15:37",
+      "ts": "2026-12-07T15:37:07+09:00",
       "sourceName": "NBC Sports",
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/jamal-murray-ankle-exits-during-fourth-quarter",
       "category": "怪我",
       "top": true,
-      "summary": "ナゲッツのジャマール・マレーは日本時間月曜のキングス戦で、第4クォーター残り約6分にドマンタス・サボニスの足を踏んで左足首をひねり、そのまま復帰しなかった。退場までに15得点、6アシストを記録していた。ナゲッツの次戦は日本時間金曜のウォリアーズ戦で、離脱期間は公表されていない。",
-      "summaryEn": "Nuggets guard Jamal Murray rolled his left ankle after stepping on Domantas Sabonis' foot with about six minutes left in the fourth quarter of Sunday's game against the Kings and did not return. He had 15 points and six assists before exiting. Denver is off until Thursday's game against the Warriors, and no absence timeline has been announced."
+      "summary": "ナゲッツのジャマール・マレーは日本時間月曜のキングス戦で、第4クォーター残り約6分にドマンタス・サボニスの足を踏んで左足首をひねり、そのまま復帰しなかった。HoopsHypeのマイケル・スコット記者は関係者の話として、マレーがデイ・トゥ・デイとみられていると報じた。今季は平均26.1得点、5.3アシスト、4.6リバウンドを記録している。",
+      "summaryEn": "Nuggets guard Jamal Murray rolled his left ankle after stepping on Domantas Sabonis' foot with about six minutes left in the fourth quarter of Sunday's game against the Kings and did not return. Michael Scotto of HoopsHype reported, citing sources, that Murray is considered day-to-day. He is averaging 26.1 points, 5.3 assists and 4.6 rebounds this season.",
+      "reporter": "Michael Scotto",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n42puahbvc2j"
+        }
+      ]
     },
     {
       "id": "gh-20261207-davis-wizards-available-fischer",
@@ -2461,6 +2468,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T14:20:00+09:00",
+  "updatedAt": "2026-12-07T16:27:00+09:00",
   "version": 1
 }
