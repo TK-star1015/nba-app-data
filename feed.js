@@ -1,38 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261206-gossip-arenas-shaq-johnson",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ギルバート・アリーナス、シャキール・オニールの比較に反撃「運転していたのは俺だ」",
-      "headlineEn": "Gilbert Arenas fires back at Shaquille O'Neal: 'I drove the whip'",
-      "summary": "シャキール・オニールが通算成績でエディ・ジョンソンを上とした投稿に、ギルバート・アリーナスが配信で反撃した。アリーナスはオールスター選出回数などを挙げ、「後部座席ではなく、運転していたのは俺だ」と主張した。",
-      "summaryEn": "Gilbert Arenas hit back on a livestream after Shaquille O'Neal sided with Eddie Johnson on career totals, citing his All-Star selections and saying he was the driver, not a backseat passenger.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T12:57:30+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-drove-the-whip-gilbert-arenas-fires-back-at-shaquille-oneal-over-eddie-johnson-comparison-with-career-breakdown/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261207-gossip-sengun-mvp-chants",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "アルペレン・シェングン、35得点で「MVP」コール「ファンは一年中素晴らしい」",
-      "headlineEn": "Alperen Sengun hears MVP chants after 35 points: 'Fans have been amazing'",
-      "summary": "サンズ戦で35得点12リバウンド8アシストを記録したアルペレン・シェングンに、ロケッツファンから「MVP」コールが送られた。シェングンは「ファンはホームでもアウェーでも一年中素晴らしい。勝ててうれしい」と語った。",
-      "summaryEn": "Rockets fans showered Alperen Sengun with MVP chants after his 35-point, 12-rebound, 8-assist game against the Suns. Sengun said the fans have been amazing all year, home and away.",
-      "date": "2026-12-07",
-      "ts": "2026-12-07T11:05:09+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-reacts-to-mvp-chants/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261207-jamal-murray-ankle-exit",
       "level": "reported",
       "teams": [
@@ -77,6 +45,77 @@ window.NBA_FEED = {
       "summary": "ジェイク・フィッシャー記者によると、リーグ内の多くのチームは、ウィザーズが最終的にアンソニー・デイビスをトレード市場に出すと見ている。ラプターズとブレイザーズが獲得に関心を持つチームとして挙げられている。デイビスは来季6300万ドルの選手オプションを持ち、今季は平均25.6得点、10.6リバウンドを記録している。",
       "summaryEn": "Teams around the league expect the Wizards to ultimately make Anthony Davis available in trades, according to Jake Fischer. The Raptors and Blazers have been mentioned as teams with potential interest in adding Davis. Davis holds a $63 million player option for next season and is averaging 25.6 points and 10.6 rebounds this year.",
       "top": false
+    },
+    {
+      "id": "gh-20261207-rss-central-notes-wilson",
+      "level": "rumor",
+      "teams": [
+        "CHI",
+        "DET",
+        "IND"
+      ],
+      "headline": "ブルズ、ケイレブ・ウィルソン不在でも上昇　ピストンズはアサー・トンプソンに攻撃を委ねる　ペイサーズはクエントン・ジャクソン離脱で層に課題",
+      "headlineEn": "Bulls rise without Caleb Wilson; Pistons lean on Ausar Thompson; Pacers' depth tested by Quenton Jackson injury",
+      "date": "2026-12-07",
+      "time": "12:04",
+      "ts": "2026-12-07T12:04:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ブルズは右手を骨折したケイレブ・ウィルソンを欠きながら直近10試合で6勝4敗と調子を上げている。ピストンズはケイド・カニングハム不在時にアサー・トンプソンへ攻撃の起点を任せ、トンプソンは18得点、13リバウンド、10アシストを記録した。ペイサーズはジョーンズ骨折で10〜12週間の離脱が見込まれるクエントン・ジャクソンの穴埋めとして、ケリー・ウーブレJr.を控えのシューティングガードに回す見通しだ。",
+      "summaryEn": "The Bulls have gone 6-4 in their last 10 games despite Caleb Wilson being sidelined with a broken right hand. The Pistons have let Ausar Thompson drive the offense during Cade Cunningham's absence, and Thompson responded with 18 points, 13 rebounds and 10 assists. Indiana plans to use Kelly Oubre Jr. as its backup shooting guard while Quenton Jackson misses an expected 10 to 12 weeks with a Jones fracture.",
+      "roomHeads": {
+        "CHI": "ブルズ、ケイレブ・ウィルソン不在でも直近10試合で6勝4敗",
+        "DET": "ピストンズ、アサー・トンプソンに攻撃の起点を委ねる",
+        "IND": "ペイサーズ、クエントン・ジャクソン離脱でバックコートの層に課題"
+      },
+      "roomHeadsEn": {
+        "CHI": "Bulls go 6-4 in last 10 without Caleb Wilson",
+        "DET": "Pistons let Ausar Thompson drive the offense",
+        "IND": "Pacers' backcourt depth tested by Quenton Jackson injury"
+      }
+    },
+    {
+      "id": "gh-20261207-fischer-latest-mathurin-lopez",
+      "level": "rumor",
+      "teams": [
+        "NOP",
+        "MIL",
+        "TOR",
+        "LAC",
+        "PHI",
+        "GSW"
+      ],
+      "headline": "ベネディクト・マサリンはトレード候補筆頭か　ラプターズはブルック・ロペスらセンター補強に関心　マイルズ・ターナーはあと5週間以上欠場見込み",
+      "headlineEn": "Bennedict Mathurin could be a top trade candidate; Raptors eye Brook Lopez and other centers; Myles Turner expected out at least five more weeks",
+      "date": "2026-12-07",
+      "time": "11:59",
+      "ts": "2026-12-07T11:59:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
+      "reporter": "Jake Fischer",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジェイク・フィッシャー記者によると、ジェイレン・グリーン獲得で役割が重なるベネディクト・マサリンは、12月15日から2月11日のトレード期限にかけてペリカンズのトレード候補筆頭とみられる。グリーンは来夏に3600万ドルの選手オプションを行使する可能性が高いという。マイルズ・ターナーはMCL捻挫で少なくともあと5週間欠場する見込みで、負傷前にセンター補強候補としていたラプターズは、満了契約900万ドルのブルック・ロペスにも関心を示している。シクサーズはケビン・ラブと関連付けられ、ウォリアーズはクリスタプス・ポルジンギスのサラリーを使って大型の複数年契約を引き受けることには消極的とされる。",
+      "summaryEn": "Jake Fischer writes that Bennedict Mathurin, whose role overlaps with newly acquired Jalen Green, is likely to be considered a top trade candidate for the Pelicans between December 15 and the February 11 deadline, while Green appears likely to pick up his $36MM player option next summer. Myles Turner is expected to miss at least five more weeks with a sprained MCL, and the Raptors, who had Turner on their list of center upgrades before the injury, have also expressed interest in Brook Lopez and his expiring $9MM deal. The Sixers have been linked to Kevin Love, and the Warriors remain reluctant to use Kristaps Porzingis' salary to take back major multi-year money.",
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリンはトレード候補筆頭か　ジェイレン・グリーンは選手オプション行使の可能性",
+        "MIL": "マイルズ・ターナー、MCL捻挫で少なくともあと5週間欠場見込み",
+        "TOR": "ラプターズ、センター補強でマイルズ・ターナーとブルック・ロペスに関心",
+        "LAC": "ブルック・ロペス、ラプターズが関心　満了契約900万ドル",
+        "PHI": "シクサーズ、フロントコート補強でケビン・ラブと関連付け",
+        "GSW": "ウォリアーズ、ポルジンギスのサラリーで大型複数年契約は引き受ける意向なし"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin could be a top trade candidate; Jalen Green likely to pick up player option",
+        "MIL": "Myles Turner expected out at least five more weeks with sprained MCL",
+        "TOR": "Raptors eye Myles Turner and Brook Lopez for center upgrade",
+        "LAC": "Raptors interested in Brook Lopez on expiring $9MM deal",
+        "PHI": "Sixers linked to Kevin Love for frontcourt depth",
+        "GSW": "Warriors reluctant to use Porzingis salary for major multi-year money"
+      }
     },
     {
       "id": "gh-20261207-davis-defends-trae-young",
@@ -205,24 +244,6 @@ window.NBA_FEED = {
       "minor": true
     },
     {
-      "id": "gh-20261207-gossip-amen-booker-fan",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "PHX"
-      ],
-      "headline": "アメン・トンプソン、デビン・ブッカーと言い合う観客を煽る仕草で話題",
-      "headlineEn": "Amen Thompson eggs on fan jawing with Devin Booker",
-      "summary": "サンズ戦で観客と言葉を交わしたデビン・ブッカーに対し、アメン・トンプソンがその観客にもっと言えと煽るような仕草を見せ、SNSで話題になった。",
-      "summaryEn": "Amen Thompson gestured for a fan to keep talking smack at Devin Booker during the Rockets-Suns game, sparking reactions on social media.",
-      "date": "2026-12-07",
-      "ts": "2026-12-07T07:37:06+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-d-book-said-watch-ya-mouth-fake-demon-nba-fans-go-off-as-amen-thompson-backs-rockets-fan-in-tense-devin-booker-confrontation",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261207-mcdaniels-questionable-clippers",
       "date": "2026-12-07",
       "time": "07:30",
@@ -240,23 +261,6 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_05_30PM.pdf",
       "top": false,
       "minor": true
-    },
-    {
-      "id": "gh-20261207-gossip-giannis-grease-birthday",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、32歳の誕生日に『グリース』風ダンス動画を公開",
-      "headlineEn": "Giannis Antetokounmpo shares 'Grease' dance video on 32nd birthday",
-      "summary": "ヤニス・アデトクンボが32歳の誕生日に、黒いレザージャケット姿で映画『グリース』を思わせるダンスを披露する動画を公開し、ファンの間で話題になった。動画は6月の広告撮影の舞台裏だという。",
-      "summaryEn": "Giannis Antetokounmpo marked his 32nd birthday by sharing a video of himself dancing in a black leather jacket in a 'Grease'-inspired look. The clip was behind-the-scenes footage from a June ad shoot.",
-      "date": "2026-12-07",
-      "ts": "2026-12-07T07:25:20+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-bro-goin-actor-nba-greek-lightning-fans-go-wild-as-giannis-antetokounmpo-channels-elvis-presley-on-his-birthday",
-      "genre": "キラキラ",
-      "top": false
     },
     {
       "id": "gh-20261207-knueppel-out-raptors",
@@ -531,6 +535,75 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261207-gossip-sengun-mvp-chants",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "アルペレン・シェングン、35得点で「MVP」コール「ファンは一年中素晴らしい」",
+      "headlineEn": "Alperen Sengun hears MVP chants after 35 points: 'Fans have been amazing'",
+      "summary": "サンズ戦で35得点12リバウンド8アシストを記録したアルペレン・シェングンに、ロケッツファンから「MVP」コールが送られた。シェングンは「ファンはホームでもアウェーでも一年中素晴らしい。勝ててうれしい」と語った。",
+      "summaryEn": "Rockets fans showered Alperen Sengun with MVP chants after his 35-point, 12-rebound, 8-assist game against the Suns. Sengun said the fans have been amazing all year, home and away.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T11:05:09+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-reacts-to-mvp-chants/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-gossip-amen-booker-fan",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHX"
+      ],
+      "headline": "アメン・トンプソン、デビン・ブッカーと言い合う観客を煽る仕草で話題",
+      "headlineEn": "Amen Thompson eggs on fan jawing with Devin Booker",
+      "summary": "サンズ戦で観客と言葉を交わしたデビン・ブッカーに対し、アメン・トンプソンがその観客にもっと言えと煽るような仕草を見せ、SNSで話題になった。",
+      "summaryEn": "Amen Thompson gestured for a fan to keep talking smack at Devin Booker during the Rockets-Suns game, sparking reactions on social media.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T07:37:06+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-d-book-said-watch-ya-mouth-fake-demon-nba-fans-go-off-as-amen-thompson-backs-rockets-fan-in-tense-devin-booker-confrontation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-gossip-giannis-grease-birthday",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、32歳の誕生日に『グリース』風ダンス動画を公開",
+      "headlineEn": "Giannis Antetokounmpo shares 'Grease' dance video on 32nd birthday",
+      "summary": "ヤニス・アデトクンボが32歳の誕生日に、黒いレザージャケット姿で映画『グリース』を思わせるダンスを披露する動画を公開し、ファンの間で話題になった。動画は6月の広告撮影の舞台裏だという。",
+      "summaryEn": "Giannis Antetokounmpo marked his 32nd birthday by sharing a video of himself dancing in a black leather jacket in a 'Grease'-inspired look. The clip was behind-the-scenes footage from a June ad shoot.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T07:25:20+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-bro-goin-actor-nba-greek-lightning-fans-go-wild-as-giannis-antetokounmpo-channels-elvis-presley-on-his-birthday",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-cisse-assigned-legends",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズへ派遣",
+      "headlineEn": "Mavericks assign Moussa Cisse to G League's Texas Legends",
+      "date": "2026-12-07",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/06/the-dallas-mavericks-have-assigned-center-moussa-cisse/93122443007/",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスは、センターのムサ・シセをGリーグのテキサス・レジェンズへ派遣したと発表した。発表はチームPRによるもので、HoopsHypeが伝えた。",
+      "summaryEn": "The Mavericks assigned center Moussa Cisse to the G League's Texas Legends. The move was announced by the team's PR account and relayed by HoopsHype."
+    },
+    {
       "id": "gh-20261206-nba-cup-semifinals-set",
       "level": "reported",
       "teams": [
@@ -550,40 +623,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "セルティックスがピストンズを117-103で破り、グリズリーズがブレイザーズを102-88で破って、NBAカップ準決勝進出を決めた。セルティックスはジェイソン・テイタムが27得点、グリズリーズはキャム・スペンサーが24得点を挙げた。準決勝は日本時間9日（水）にセルティックス対ホークス、スパーズ対グリズリーズが行われ、決勝は12日（土）にインディアナポリスで開催される。",
       "summaryEn": "The Celtics beat the Pistons 117-103 and the Grizzlies beat the Trail Blazers 102-88 to advance to the NBA Cup semifinals. Jayson Tatum led Boston with 27 points, while Cam Spencer scored 24 for Memphis. Boston will travel to Atlanta and Memphis will host San Antonio in Tuesday's semifinals, with the final on Friday in Indianapolis."
-    },
-    {
-      "id": "gh-20261206-gossip-curry-canon-cain",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、息子カノンの“推し”は父ではなくジャマル・ケイン",
-      "headlineEn": "Stephen Curry says son Canon's favorite player is Jamal Cain, not him",
-      "summary": "カリーは8歳の息子カノンの一番好きな選手が、昨季のプレーインでダンクを見て以来、オーランドのジャマル・ケインだと明かした。先月ケイン本人にも伝えると、ケインは「会って挨拶したい」と喜んでいたという。",
-      "summaryEn": "Curry revealed that his 8-year-old son Canon's favorite player is Orlando's Jamal Cain, ever since seeing Cain dunk in last season's play-in. When Curry told Cain last month, Cain said he wanted to meet Canon and say hello.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T20:52:00+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-he-dunked-on-somebody-stephen-curry-reveals-son-canons-unexpected-nba-favorite-over-his-superstar-dad/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-avdija-lillard-bench",
-      "level": "gossip",
-      "teams": [
-        "POR"
-      ],
-      "headline": "デニ・アヴディヤとデイミアン・リラード、ベンチで激しいやり取り",
-      "headlineEn": "Deni Avdija and Damian Lillard in tense bench exchange during Blazers loss",
-      "summary": "グリズリーズ戦第3クオーターのタイムアウト中、欠場中のリラードがアヴディヤに身振りを交えて話し、アヴディヤも苛立ちを見せた。拡散した映像の字幕ではリラードが「フリースローを決めてくれ」と言ったとされるが、実際の発言は両選手とも確認していない。アヴディヤはこの試合でフリースロー1/6だった。",
-      "summaryEn": "During a third-quarter timeout against Memphis, the sidelined Lillard spoke animatedly to Avdija, who looked visibly frustrated. A caption on the circulating clip claimed Lillard said 'We need you to make those damn free throws,' but neither player has confirmed what was said. Avdija finished 1-of-6 from the line.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T17:55:16+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/make-those-damn-free-throws-damian-lillards-intense-exchange-with-deni-avdija-catches-attention-in-blazers-loss-12424666",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261206-murray-hurt-trade-request",
@@ -677,57 +716,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261206-gossip-hill-brunson-apology",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジェメレ・ヒル、ジェイレン・ブランソンにも謝罪要求「母にも謝るべき」",
-      "headlineEn": "Jemele Hill says Jalen Brunson also owes his mother an apology",
-      "summary": "「ルームメイツ・ショー」での発言をめぐり、ジェメレ・ヒルがジェイレン・ブランソンにも謝罪を求めた。「母は黒人だから慣れている」との発言は、母親を「扱いにくい」と呼んだも同然だと指摘した。ジョシュ・ハートは金曜に謝罪したが、ブランソンはまだコメントしていない。",
-      "summaryEn": "Jemele Hill said Jalen Brunson also owes his mother an apology over the Roommates Show exchange, arguing his \"my mom is Black, so I'm used to it\" line implied calling her difficult. Josh Hart apologized on Friday; Brunson has not commented.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T10:44:17+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-owes-his-mother-an-apology-jemele-hill-calls-out-knicks-star-amid-josh-hart-controversy/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
-      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
-      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
-      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T09:34:23+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-boosie-lebron-3years",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ブージー「レブロン・ジェームズはあと3年プレーすると聞いた」と主張、本人は未確認",
-      "headlineEn": "Boosie claims LeBron James told him he will play 3 more years; unconfirmed",
-      "summary": "ラッパーのブージーが動画で、レブロン・ジェームズ本人から「あと3年プレーする」と聞いたと主張した。ただしレブロン本人も代理人もこの主張を確認しておらず、ファンからは懐疑的な声も上がっている。",
-      "summaryEn": "Rapper Boosie claimed in a video that LeBron James personally told him he will play three more years. Neither James nor his representatives have confirmed the claim, and fans reacted skeptically.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T08:22:21+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-s-retiring-curry-it-came-horse-s-mouth-fans-go-wild-as-lebron-james-allegedly-tells-rapper-boosie-his-retirement-plans",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261206-josh-green-ankle-reeval",
       "level": "reported",
       "teams": [
@@ -782,23 +770,6 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
       "sourceName": "NBA公式レポート",
       "minor": true,
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-lebron-bryce-msg",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
-      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
-      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
-      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T04:37:56+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
-      "genre": "キラキラ",
       "top": false
     },
     {
@@ -912,6 +883,195 @@ window.NBA_FEED = {
       "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
     },
     {
+      "id": "gh-20261206-gossip-arenas-shaq-johnson",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ギルバート・アリーナス、シャキール・オニールの比較に反撃「運転していたのは俺だ」",
+      "headlineEn": "Gilbert Arenas fires back at Shaquille O'Neal: 'I drove the whip'",
+      "summary": "シャキール・オニールが通算成績でエディ・ジョンソンを上とした投稿に、ギルバート・アリーナスが配信で反撃した。アリーナスはオールスター選出回数などを挙げ、「後部座席ではなく、運転していたのは俺だ」と主張した。",
+      "summaryEn": "Gilbert Arenas hit back on a livestream after Shaquille O'Neal sided with Eddie Johnson on career totals, citing his All-Star selections and saying he was the driver, not a backseat passenger.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T12:57:30+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-drove-the-whip-gilbert-arenas-fires-back-at-shaquille-oneal-over-eddie-johnson-comparison-with-career-breakdown/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-curry-canon-cain",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、息子カノンの“推し”は父ではなくジャマル・ケイン",
+      "headlineEn": "Stephen Curry says son Canon's favorite player is Jamal Cain, not him",
+      "summary": "カリーは8歳の息子カノンの一番好きな選手が、昨季のプレーインでダンクを見て以来、オーランドのジャマル・ケインだと明かした。先月ケイン本人にも伝えると、ケインは「会って挨拶したい」と喜んでいたという。",
+      "summaryEn": "Curry revealed that his 8-year-old son Canon's favorite player is Orlando's Jamal Cain, ever since seeing Cain dunk in last season's play-in. When Curry told Cain last month, Cain said he wanted to meet Canon and say hello.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T20:52:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-he-dunked-on-somebody-stephen-curry-reveals-son-canons-unexpected-nba-favorite-over-his-superstar-dad/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-avdija-lillard-bench",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デニ・アヴディヤとデイミアン・リラード、ベンチで激しいやり取り",
+      "headlineEn": "Deni Avdija and Damian Lillard in tense bench exchange during Blazers loss",
+      "summary": "グリズリーズ戦第3クオーターのタイムアウト中、欠場中のリラードがアヴディヤに身振りを交えて話し、アヴディヤも苛立ちを見せた。拡散した映像の字幕ではリラードが「フリースローを決めてくれ」と言ったとされるが、実際の発言は両選手とも確認していない。アヴディヤはこの試合でフリースロー1/6だった。",
+      "summaryEn": "During a third-quarter timeout against Memphis, the sidelined Lillard spoke animatedly to Avdija, who looked visibly frustrated. A caption on the circulating clip claimed Lillard said 'We need you to make those damn free throws,' but neither player has confirmed what was said. Avdija finished 1-of-6 from the line.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T17:55:16+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/make-those-damn-free-throws-damian-lillards-intense-exchange-with-deni-avdija-catches-attention-in-blazers-loss-12424666",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-hill-brunson-apology",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェメレ・ヒル、ジェイレン・ブランソンにも謝罪要求「母にも謝るべき」",
+      "headlineEn": "Jemele Hill says Jalen Brunson also owes his mother an apology",
+      "summary": "「ルームメイツ・ショー」での発言をめぐり、ジェメレ・ヒルがジェイレン・ブランソンにも謝罪を求めた。「母は黒人だから慣れている」との発言は、母親を「扱いにくい」と呼んだも同然だと指摘した。ジョシュ・ハートは金曜に謝罪したが、ブランソンはまだコメントしていない。",
+      "summaryEn": "Jemele Hill said Jalen Brunson also owes his mother an apology over the Roommates Show exchange, arguing his \"my mom is Black, so I'm used to it\" line implied calling her difficult. Josh Hart apologized on Friday; Brunson has not commented.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T10:44:17+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-owes-his-mother-an-apology-jemele-hill-calls-out-knicks-star-amid-josh-hart-controversy/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
+      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
+      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
+      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T09:34:23+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-boosie-lebron-3years",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ブージー「レブロン・ジェームズはあと3年プレーすると聞いた」と主張、本人は未確認",
+      "headlineEn": "Boosie claims LeBron James told him he will play 3 more years; unconfirmed",
+      "summary": "ラッパーのブージーが動画で、レブロン・ジェームズ本人から「あと3年プレーする」と聞いたと主張した。ただしレブロン本人も代理人もこの主張を確認しておらず、ファンからは懐疑的な声も上がっている。",
+      "summaryEn": "Rapper Boosie claimed in a video that LeBron James personally told him he will play three more years. Neither James nor his representatives have confirmed the claim, and fans reacted skeptically.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T08:22:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-s-retiring-curry-it-came-horse-s-mouth-fans-go-wild-as-lebron-james-allegedly-tells-rapper-boosie-his-retirement-plans",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-lebron-bryce-msg",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
+      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
+      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
+      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T04:37:56+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-pritchard-joy",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
+      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
+      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
+      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
+      "date": "2026-12-06",
+      "sourceName": "CelticsBlog",
+      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-lakers-plane-tornado",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
+      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
+      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
+      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
+      "date": "2026-12-06",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-gossip-paul-george-fan",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "DET"
+      ],
+      "headline": "ポール・ジョージ、コートサイドの観客と口論「一線を越えた」",
+      "headlineEn": "Paul George clashes with courtside fan: 'He crossed a line'",
+      "summary": "NBAカップ準々決勝のピストンズ戦で、ポール・ジョージがコートサイドの観客と言い合いになった。ジョージは「試合中ずっと言い続けていた。他の場面では言えないようなことを言い、一線を越えた」と説明した。観客は一度退場させられたが、後に席に戻ったという。",
+      "summaryEn": "Paul George got into a courtside exchange with a Pistons fan during the NBA Cup quarterfinal, saying the fan had been chirping all game and crossed a line. The fan was escorted out but later returned to his seat.",
+      "date": "2026-12-06",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/2026/12/05/paul-george-fan-argument-celtics-pistons/93110048007/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261206-kings-trio-no-trade-interest",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス3選手、現時点で大きなトレード関心なし　アミックが見立て示す",
+      "headlineEn": "No significant trade interest yet in Kings' LaVine, Sabonis, Monk, Amick says",
+      "date": "2026-12-06",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/no-significant-trade-interest-yet-in-domantas-sabonis-malik-monk-or-zach-lavine/93107045007/",
+      "reporter": "Sam Amick",
+      "category": "トレード",
+      "top": false,
+      "summary": "サム・アミック記者は、キングスが放出可能とされるドマンタス・サボニス、マリク・モンク、ザック・ラビーンの3人について、現時点で具体的な関心を示すチームの話は聞いていないと述べた。3人の大型契約がチームのキャップを圧迫し、球団は整理を進めたい考えだが、全国メディアの報道は既知の内容の繰り返しに過ぎないとの見方も示した。ラビーンについては今後数週間で動きが出る可能性もあるとした。",
+      "summaryEn": "Sam Amick said he is not hearing of any real trade interest yet in Domantas Sabonis, Malik Monk and Zach LaVine, the three Kings veterans reported to be available. Their large contracts are clogging Sacramento's cap and the team wants to move on, Amick noted, adding that recent national reports mostly repeated what was already known. He added that the LaVine situation could get more interesting in the weeks ahead.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
+        }
+      ]
+    },
+    {
       "category": "怪我",
       "date": "2026-12-05",
       "headline": "カイリー・アービング、背中を打撲か　スパーズ戦で観客席へダイブ",
@@ -930,23 +1090,6 @@ window.NBA_FEED = {
       "top": false,
       "ts": "2026-12-05T23:41:30+09:00",
       "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html"
-    },
-    {
-      "id": "gh-20261205-gossip-hart-lebron-book",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョシュ・ハート、レブロン・ジェームズ本の題名を「とんでもない」と批判",
-      "headlineEn": "Josh Hart calls LeBron James book title 'The King James Bible' outrageous",
-      "summary": "ブライアン・ウィンドホーストとジョー・バードンの共著『The King James Bible: The Greatest NBA Story Ever Told』の発表を受け、ハートはXで「本のコンセプトはいい。ただ、題名はとんでもない」と投稿した。聖書をもじった題名をめぐり、ファンの間でも賛否が分かれている。",
-      "summaryEn": "After Brian Windhorst and Joe Vardon announced their book 'The King James Bible: The Greatest NBA Story Ever Told,' Hart posted on X: 'Cool concept for a book. Respectfully….the name of this book is outrageous.' Fans are split over the biblical wordplay in the title.",
-      "date": "2026-12-05",
-      "ts": "2026-12-05T23:03:56+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-nba-fans-have-plenty-to-say-after-josh-hart-calls-out-new-lebron-james-books-outrageous-title/",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "category": "分析",
@@ -987,23 +1130,6 @@ window.NBA_FEED = {
       "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html"
     },
     {
-      "date": "2026-12-05",
-      "genre": "舞台裏",
-      "headline": "マリク・モンク、出場拒否について初言及「足首が張っていた」",
-      "headlineEn": "Malik Monk breaks silence on refusal to play: 'My ankle got tight'",
-      "id": "gh-20261205-gossip-monk-breaks-silence",
-      "level": "gossip",
-      "sourceName": "Basketball Network",
-      "summary": "出場拒否で罰金処分を受けたキングスのマリク・モンクが初めて口を開き、足首が張って準備ができていなかったため出場を断ったと説明した。「自分の責任なら受け入れる」とも語ったが、GMのスコット・ペリー氏は「出場を求められたら出るのが仕事だ」と処分の正当性を強調している。",
-      "summaryEn": "Kings guard Malik Monk has spoken for the first time about the fine he received for refusing to check in, saying his ankle had tightened up and he was not ready to play. 'If it's my fault, I'll take the blame,' he said, while GM Scott Perry stressed that 'if you're asked to go into the game, that's your job.'",
-      "teams": [
-        "SAC"
-      ],
-      "top": false,
-      "ts": "2026-12-05T13:10:53+09:00",
-      "url": "https://www.basketballnetwork.net/latest-news/malik-monk-breaks-silence-on-kings-fine-after-refusing-to-play"
-    },
-    {
       "category": "怪我",
       "date": "2026-12-05",
       "headline": "ディーン・ウェイド、左ハムストリングから復帰間近　実戦練習を経て復帰へ",
@@ -1021,23 +1147,6 @@ window.NBA_FEED = {
       "top": false,
       "ts": "2026-12-05T11:36:23+09:00",
       "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
-    },
-    {
-      "date": "2026-12-05",
-      "genre": "ドロドロ",
-      "headline": "キャム・ニュートン、謝罪のジョシュ・ハートをジョーダンのミームでいじり倒す",
-      "headlineEn": "Cam Newton trolls Josh Hart's apology with a Michael Jordan meme",
-      "id": "gh-20261205-gossip-newton-trolls-hart",
-      "level": "gossip",
-      "sourceName": "Sportskeeda",
-      "summary": "ポッドキャスト発言を謝罪したニックスのジョシュ・ハートに、元NFL MVPのキャム・ニュートンがマイケル・ジョーダンのミームを添えて謝罪ポストを引用し、いじり倒した。ハートの妻シャノンさんは同じタイミングでPeople誌の取材にポッドキャスト「Same But Different」の立ち上げを明かし、初回は12月18日に配信される。",
-      "summaryEn": "Former NFL MVP Cam Newton trolled Knicks guard Josh Hart by resharing his apology post with a Michael Jordan meme. Around the same time, Hart's wife Shannon told People she is launching her own podcast, 'Same But Different,' with the first episode arriving December 18.",
-      "teams": [
-        "NYK"
-      ],
-      "top": false,
-      "ts": "2026-12-05T11:23:02+09:00",
-      "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-mvp-trolls-josh-hart-with-michael-jordan-meme-for-apologizing-to-wife-shannon-hart-after-knicks-star-s-podcast-blunder"
     },
     {
       "category": "怪我",
@@ -1240,21 +1349,6 @@ window.NBA_FEED = {
       "url": "https://www.si.com/nba/spurs/onsi/when-will-tobias-harris-make-season-debut-san-antonio-spurs-forward-inching-closer-to-playing"
     },
     {
-      "date": "2026-12-05",
-      "genre": "舞台裏",
-      "headline": "ジョンテイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
-      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
-      "id": "gh-20261205-gossip-porter-60minutes-confession",
-      "level": "gossip",
-      "sourceName": "Basketball Network",
-      "summary": "賭博関与で永久追放されたジョンテイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
-      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
-      "teams": [],
-      "top": false,
-      "ts": "2026-12-05T04:11:00+09:00",
-      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet"
-    },
-    {
       "category": "怪我",
       "date": "2026-12-05",
       "headline": "ジョニー・ファーフィー、Gリーグ復帰戦で14得点　次の予定は未定",
@@ -1417,38 +1511,203 @@ window.NBA_FEED = {
       "url": "https://basketball.realgm.com/wiretap/288496/Domantas-Sabonis-Malik-Monk-Pushed-For-Doug-Christie-Over-Mike-Brown"
     },
     {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
-      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
-      "id": "gh-20261205-gossip-strus-swift-suite",
+      "id": "gh-20261205-gossip-hart-lebron-book",
       "level": "gossip",
-      "sourceName": "Sportskeeda",
-      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
-      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
       "teams": [
-        "LAC"
+        "NYK"
       ],
-      "top": false,
-      "ts": "2026-12-04T17:34:37+09:00",
-      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams"
+      "headline": "ジョシュ・ハート、レブロン・ジェームズ本の題名を「とんでもない」と批判",
+      "headlineEn": "Josh Hart calls LeBron James book title 'The King James Bible' outrageous",
+      "summary": "ブライアン・ウィンドホーストとジョー・バードンの共著『The King James Bible: The Greatest NBA Story Ever Told』の発表を受け、ハートはXで「本のコンセプトはいい。ただ、題名はとんでもない」と投稿した。聖書をもじった題名をめぐり、ファンの間でも賛否が分かれている。",
+      "summaryEn": "After Brian Windhorst and Joe Vardon announced their book 'The King James Bible: The Greatest NBA Story Ever Told,' Hart posted on X: 'Cool concept for a book. Respectfully….the name of this book is outrageous.' Fans are split over the biblical wordplay in the title.",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T23:03:56+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-nba-fans-have-plenty-to-say-after-josh-hart-calls-out-new-lebron-james-books-outrageous-title/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
-      "date": "2026-12-04",
-      "genre": "ドロドロ",
-      "headline": "ロン・ハーパー、S・A・スミスのニックス“ホワイトハウス説”に反論「選手に選択肢はないのか」",
-      "headlineEn": "Ron Harper fires back at Stephen A. Smith's Knicks White House theory",
-      "id": "gh-20261204-gossip-harper-knicks-white-house",
+      "date": "2026-12-05",
+      "genre": "舞台裏",
+      "headline": "マリク・モンク、出場拒否について初言及「足首が張っていた」",
+      "headlineEn": "Malik Monk breaks silence on refusal to play: 'My ankle got tight'",
+      "id": "gh-20261205-gossip-monk-breaks-silence",
       "level": "gossip",
-      "sourceName": "Yardbarker",
-      "summary": "ESPN「ファースト・テイク」でスティーブン・A・スミスが、ニックスのホワイトハウス訪問辞退とカール＝アンソニー・タウンズの契約延長停滞を結びつける持論を展開したのに対し、5度の優勝経験を持つロン・ハーパーがXで「選手に選択肢はないのか」と反論した。契約交渉の停滞は訪問辞退の決定より前に報じられており、時系列が合わないとの指摘も出ている。",
-      "summaryEn": "After Stephen A. Smith suggested on ESPN's First Take that the Knicks' decision to skip a White House visit chilled Karl-Anthony Towns' extension talks, five-time champion Ron Harper fired back on X, asking whether players no longer have a choice. Others noted the timeline doesn't add up — the stalled talks were reported before the visit decision was made.",
+      "sourceName": "Basketball Network",
+      "summary": "出場拒否で罰金処分を受けたキングスのマリク・モンクが初めて口を開き、足首が張って準備ができていなかったため出場を断ったと説明した。「自分の責任なら受け入れる」とも語ったが、GMのスコット・ペリー氏は「出場を求められたら出るのが仕事だ」と処分の正当性を強調している。",
+      "summaryEn": "Kings guard Malik Monk has spoken for the first time about the fine he received for refusing to check in, saying his ankle had tightened up and he was not ready to play. 'If it's my fault, I'll take the blame,' he said, while GM Scott Perry stressed that 'if you're asked to go into the game, that's your job.'",
+      "teams": [
+        "SAC"
+      ],
+      "top": false,
+      "ts": "2026-12-05T13:10:53+09:00",
+      "url": "https://www.basketballnetwork.net/latest-news/malik-monk-breaks-silence-on-kings-fine-after-refusing-to-play"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "ドロドロ",
+      "headline": "キャム・ニュートン、謝罪のジョシュ・ハートをジョーダンのミームでいじり倒す",
+      "headlineEn": "Cam Newton trolls Josh Hart's apology with a Michael Jordan meme",
+      "id": "gh-20261205-gossip-newton-trolls-hart",
+      "level": "gossip",
+      "sourceName": "Sportskeeda",
+      "summary": "ポッドキャスト発言を謝罪したニックスのジョシュ・ハートに、元NFL MVPのキャム・ニュートンがマイケル・ジョーダンのミームを添えて謝罪ポストを引用し、いじり倒した。ハートの妻シャノンさんは同じタイミングでPeople誌の取材にポッドキャスト「Same But Different」の立ち上げを明かし、初回は12月18日に配信される。",
+      "summaryEn": "Former NFL MVP Cam Newton trolled Knicks guard Josh Hart by resharing his apology post with a Michael Jordan meme. Around the same time, Hart's wife Shannon told People she is launching her own podcast, 'Same But Different,' with the first episode arriving December 18.",
       "teams": [
         "NYK"
       ],
       "top": false,
-      "ts": "2026-12-04T13:24:11+09:00",
-      "url": "https://www.yardbarker.com/nba/articles/ron_harper_questions_knicks_white_house_controversy_after_stephen_a_smith_links_it_to_karl_anthony_towns_contract/s1_17730_44661396"
+      "ts": "2026-12-05T11:23:02+09:00",
+      "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-mvp-trolls-josh-hart-with-michael-jordan-meme-for-apologizing-to-wife-shannon-hart-after-knicks-star-s-podcast-blunder"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "舞台裏",
+      "headline": "ジョンテイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
+      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
+      "id": "gh-20261205-gossip-porter-60minutes-confession",
+      "level": "gossip",
+      "sourceName": "Basketball Network",
+      "summary": "賭博関与で永久追放されたジョンテイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
+      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
+      "teams": [],
+      "top": false,
+      "ts": "2026-12-05T04:11:00+09:00",
+      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet"
+    },
+    {
+      "id": "gh-20261205-gossip-klay-allen-ig",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、レイ・アレンの祝福投稿に感激「どんなトロフィーより価値がある」",
+      "headlineEn": "Klay Thompson says Ray Allen's congratulatory post means more than any trophy",
+      "summary": "通算3ポイント成功数で歴代3位に浮上したクレイ・トンプソンが、幼い頃の憧れだったレイ・アレンからの祝福の投稿に感激した。「先人からの敬意はめったに得られない感覚で、どんなトロフィーや個人の栄誉よりも価値がある」と語った。",
+      "summaryEn": "After passing childhood idol Ray Allen for third on the all-time three-point list, Klay Thompson said Allen's congratulatory Instagram post meant more than any trophy — respect from those who paved the way is \"a feeling that is very rare to come by.\"",
+      "date": "2026-12-05",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/klay-thompson-reveals-why-ray-allens-ig-post-for-his-historic-achievement-is-better-than-any-trophy/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "ドロドロ",
+      "headline": "ホークス、レブロンの翼セレブレーションを“お返し”　会場全体でやり返す",
+      "headlineEn": "Hawks troll LeBron by throwing his wing celebration back at him",
+      "id": "gh-20261205-gossip-hawks-troll-lebron",
+      "level": "gossip",
+      "sourceName": "Hoops Wire",
+      "summary": "NBAカップ準々決勝で、76ersのレブロン・ジェームズが3ポイント後に繰り返した“翼を広げる”セレブレーションを、逆転勝利を決めたホークスの選手と会場の1万7756人のファンがそろってまねてやり返した。レブロンはシーズン最多の28得点を挙げたが、チームは107-98で敗れ、カップ敗退となった。",
+      "summaryEn": "After LeBron James repeatedly broke out a hawk-wing celebration in the NBA Cup quarterfinal, the Hawks bench and all 17,756 fans in the arena threw it right back at him once Atlanta sealed its 107-98 comeback win. LeBron scored a season-high 28 points, but the 76ers were eliminated from the Cup.",
+      "teams": [
+        "ATL",
+        "PHI"
+      ],
+      "top": false,
+      "url": "https://hoopswire.com/lebron-james-celebration-comes-back-to-haunt-him-in-sixers-loss-to-hawks/"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "キラキラ",
+      "headline": "ウェンバンヤマ40点、フラッグ38点の“世代対決”にファン熱狂「まるで映画」",
+      "headlineEn": "Wembanyama and Flagg's 40-38 duel leaves fans calling it 'cinema'",
+      "id": "gh-20261205-gossip-wemby-flagg-duel",
+      "level": "gossip",
+      "sourceName": "Pro Football Network",
+      "summary": "NBAカップ準々決勝でウェンバンヤマが40点、クーパー・フラッグが38点と譲らない点の取り合いに、SNSでは「まるで映画」「過小評価されたライバル関係」と大盛り上がり。フラッグはレブロン・ジェームズに次ぐ史上2人目の10代での通算2000得点到達。試合はスパーズが129-122で勝利した。",
+      "summaryEn": "Wembanyama's 40 points and Cooper Flagg's 38 had fans raving during the NBA Cup quarterfinal, with reactions ranging from 'CINEMA!' to 'underrated rivalry.' Flagg became just the second teenager ever to reach 2,000 career points, after LeBron James. The Spurs won 129-122.",
+      "teams": [
+        "SAS",
+        "DAL"
+      ],
+      "top": false,
+      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-cooper-flagg-fans-nba-cup-duel/"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "キラキラ",
+      "headline": "ダニエル・ガフォード、ウェンバンヤマの上から豪快ダンク　ファン騒然「ついに被害者じゃない」",
+      "headlineEn": "Daniel Gafford dunks all over Wembanyama — and fans can't believe it",
+      "id": "gh-20261205-gossip-gafford-poster-wemby",
+      "level": "gossip",
+      "sourceName": "Pro Football Network",
+      "summary": "NBAカップ準々決勝で、マーベリックスのダニエル・ガフォードが序盤に昨季DPOのビクター・ウェンバンヤマの上から豪快なダンクを決めた。これまで何度もダンクの被害者になってきたガフォードだけに、SNSでは「ついに被害者側じゃない」と大盛り上がり。ガフォードは自己最多の32得点を挙げたが、試合はスパーズが129-122で勝利した。",
+      "summaryEn": "In the NBA Cup quarterfinal, Mavericks big man Daniel Gafford threw down a huge dunk over reigning Defensive Player of the Year Victor Wembanyama. Having been on the wrong end of so many posters himself, fans erupted with 'finally not the one getting dunked on.' Gafford finished with a season-high 32 points, though the Spurs won 129-122.",
+      "teams": [
+        "DAL",
+        "SAS"
+      ],
+      "top": false,
+      "url": "https://www.profootballnetwork.com/nba/gafford-dunk-wembanyama-fans-react/"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "ドロドロ",
+      "headline": "ジョシュ・ハート、ポッドキャスト発言を謝罪「間違っていた」",
+      "headlineEn": "Josh Hart apologizes for podcast remark about his wife",
+      "id": "gh-20261205-gossip-hart-apology",
+      "level": "gossip",
+      "sourceName": "USA Today",
+      "summary": "ニックスのジョシュ・ハートが、ジェイレン・ブランソンとのポッドキャスト「ルームメイツ・ショー」での妻シャノンさんをめぐる発言について、Xで謝罪した。「妻シャノンに心から謝りたい。黒人女性にも謝罪が必要だ。私の発言は偏見を助長するものだった」と述べ、問題の箇所は番組から編集で削除された。",
+      "summaryEn": "Knicks guard Josh Hart apologized on X for a remark about his wife Shannon on the \"Roommates Show\" podcast with Jalen Brunson. \"I want to sincerely apologize to my wife Shannon... My comment reinforced a stereotype that's used to dismiss and disrespect Black women. It was wrong, and I'm sorry,\" he wrote; the segment has since been edited out of the episode.",
+      "teams": [
+        "NYK"
+      ],
+      "top": false,
+      "url": "https://www.usatoday.com/story/sports/nba/knicks/2026/12/04/josh-hart-apology-podcast-wife-black-women/93091581007/"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-05",
+      "headline": "レイカーズ新オーナーのボブ・アイガー氏が練習を訪問　ペリンカGMらと談笑",
+      "headlineEn": "Incoming Lakers owner Bob Iger visits team practice",
+      "id": "gh-20261205-iger-visits-lakers-practice",
+      "level": "reported",
+      "reporter": "Khobi Price",
+      "sourceName": "HoopsHype",
+      "summary": "レイカーズの新オーナーとなるボブ・アイガー氏がチームの練習を訪れ、練習後にロブ・ペリンカGMとJJ・レディックHCと談笑した。地元紙カリフォルニア・ポストのコビ・プライス記者が伝えた。",
+      "summaryEn": "Incoming Lakers owner Bob Iger visited the team's practice and chatted with general manager Rob Pelinka and head coach JJ Redick afterward, Khobi Price of the California Post reported.",
+      "teams": [
+        "LAL"
+      ],
+      "top": false,
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/incoming-lakers-owner-bob-iger-visits-team-practice/93090893007/"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-05",
+      "headline": "サンズ、ピートとフレミングをGリーグからリコール",
+      "headlineEn": "Suns recall Koa Peat and Rasheer Fleming from G League",
+      "id": "gh-20261205-suns-peat-fleming-recalled",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "HoopsHype",
+      "summary": "サンズが、バレー・サンズへ派遣していたピートとフレミングを公式にリコールした。ピートは派遣先でのGリーグ戦で23得点・10リバウンドのダブルダブル、フレミングは14得点・6リバウンド・2アシスト・3スティール・2ブロックを記録していた。",
+      "summaryEn": "The Suns officially recalled Peat and Fleming from the Valley Suns. Peat posted a 23-point, 10-rebound double-double in the G League game, while Fleming recorded 14 points, six rebounds, two assists, three steals and two blocks.",
+      "teams": [
+        "PHX"
+      ],
+      "top": false,
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/the-suns-have-recalled-rasheer-fleming-and-koa-peat/93086784007/"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-05",
+      "headline": "エンビード、過去2年は「バスケのそばにいたくなかった」と明かす",
+      "headlineEn": "Embiid says he 'didn't want to be around basketball' over past couple of years",
+      "id": "gh-20261205-embiid-didnt-want-basketball",
+      "level": "reported",
+      "sourceName": "HoopsHype",
+      "summary": "エンビードはホークスとのNBAカップ準々決勝を前に、過去2年間は怪我の影響でバスケやジムのそばにいたくなかったと明かした。一方で今季のシクサーズについては「このグループには独特の絆がある」と語り、「勝ちたい、正しいプレーをしたい選手たちのちょうどいい組み合わせ」があると話した。",
+      "summaryEn": "Embiid said ahead of the Sixers' NBA Cup quarterfinal against the Hawks that for the past couple of years he \"didn't want to be around basketball\" or the gym because of what he was dealing with injury-wise. He said the new-look Sixers have \"a unique bond\" and \"the right mix of guys that want to win and play the right way.\"",
+      "teams": [
+        "PHI"
+      ],
+      "top": false,
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/"
     },
     {
       "category": "怪我",
@@ -1469,42 +1728,6 @@ window.NBA_FEED = {
       "top": false,
       "ts": "2026-12-04T11:16:00+09:00",
       "url": "https://www.rotowire.com/basketball/player/pelle-larsson-6013"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "ドロドロ",
-      "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
-      "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
-      "id": "gh-20261204-gossip-monk-facetime-westbrook",
-      "level": "gossip",
-      "sourceName": "Heavy",
-      "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
-      "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
-      "teams": [
-        "SAC"
-      ],
-      "top": false,
-      "ts": "2026-12-04T10:35:37+09:00",
-      "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "レブロンそっくりさんらがマニラで競演　名シューターとシュート対決",
-      "headlineEn": "LeBron, Curry and Brunson lookalikes team up for a fun shootaround in Manila",
-      "id": "gh-20261204-gossip-lethal-shooter-manila",
-      "level": "gossip",
-      "sourceName": "Fastbreak",
-      "summary": "有名シューティングコーチのクリス・マシューズ（リーサル・シューター）がフィリピン・マニラを訪れ、レブロン・ジェームズ、ステフィン・カリー、ジェイレン・ブランソンのそっくりさん3人と軽快なシュートセッションを行った。「レブロング・ジェームズ」「ステッピング・カリー」「ピノ・ブランソン」と名乗る3人は、各選手の決めポーズも交えて観客を沸かせた。",
-      "summaryEn": "Shooting coach Chris Matthews, better known as Lethal Shooter, flew to Manila for a lighthearted shooting session with Filipino lookalikes of LeBron James, Stephen Curry and Jalen Brunson — playfully dubbed 'LebWrong James,' 'Stepping Curry' and 'Pinot Brunson.' The trio hit shots and broke into each star's signature gestures as the crowd cheered.",
-      "teams": [
-        "LAL",
-        "GSW",
-        "NYK"
-      ],
-      "top": false,
-      "ts": "2026-12-04T10:03:45+09:00",
-      "url": "https://fastbreak.com.ph/lethal-shooter-trains-filipino-nba-lookalikes-in-fun-manila-shooting-session/hoop-snoop/"
     },
     {
       "category": "怪我",
@@ -1698,23 +1921,6 @@ window.NBA_FEED = {
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
     },
     {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
-      "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
-      "id": "gh-20261204-gossip-draya-michele-504",
-      "level": "gossip",
-      "sourceName": "EssentiallySports",
-      "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
-      "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
-      "teams": [
-        "NOP"
-      ],
-      "top": false,
-      "ts": "2026-12-04T00:09:18+09:00",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/"
-    },
-    {
       "category": "怪我",
       "date": "2026-12-04",
       "headline": "ジョシュ・ハート、左ふくらはぎの張りから復帰",
@@ -1734,176 +1940,163 @@ window.NBA_FEED = {
       "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html"
     },
     {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "ダリアス・ガーランド、鼠径部を痛めて途中退場　ティンバーウルブズ戦で復帰せず",
-      "headlineEn": "Darius Garland exits vs. Timberwolves with groin injury, does not return",
-      "id": "gh-20261203-garland-groin-out-timberwolves",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        }
-      ],
-      "reporter": "Ohm Youngmisuk",
-      "sourceName": "RotoWire",
-      "summary": "クリッパーズのダリアス・ガーランドがティンバーウルブズ戦の第3クォーターに鼠径部を痛めて退場し、そのまま復帰しなかった。ESPNのオーム・ヤングミスク記者が報じた。ガーランドは退場するまでに20分出場し、8得点・8アシストを記録していた。",
-      "summaryEn": "Clippers guard Darius Garland left Wednesday's game against the Timberwolves in the third quarter with a groin injury and did not return, ESPN's Ohm Youngmisuk reports. Garland had 8 points and 8 assists in 20 minutes before exiting.",
+      "date": "2026-12-04",
+      "genre": "キラキラ",
+      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
+      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
+      "id": "gh-20261205-gossip-strus-swift-suite",
+      "level": "gossip",
+      "sourceName": "Sportskeeda",
+      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
+      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
       "teams": [
         "LAC"
       ],
-      "time": "14:47",
       "top": false,
-      "ts": "2026-12-03T14:47:00+09:00",
-      "url": "https://www.rotowire.com/basketball/headlines/darius-garland-injury-questionable-to-return-wednesday-542205"
+      "ts": "2026-12-04T17:34:37+09:00",
+      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams"
     },
     {
-      "category": "トレード",
-      "date": "2026-12-03",
-      "headline": "サンズ、アンソニー・デイビス獲得に関心なしと地元記者が報道",
-      "headlineEn": "Suns have no interest in trading for Anthony Davis, local reporter says",
-      "id": "gh-20261203-suns-no-interest-davis",
-      "level": "rumor",
-      "minor": true,
-      "related": [
-        {
-          "label": "X（John Gambadoro）",
-          "url": "https://x.com/Gambo987/status/2128247921711911105"
-        }
-      ],
-      "reporter": "John Gambadoro",
-      "sourceName": "Hoops Rumors",
-      "summary": "アリゾナ・スポーツのジョン・ガンボドーロ記者によると、ウィザーズがアンソニー・デイビスを放出する場合でも、サンズに獲得の関心はない。理由は年齢・怪我歴・契約で、デイビスは今季約5840万ドル、2027-28シーズンに約6270万ドルのプレーヤーオプションを持つ。",
-      "summaryEn": "According to John Gambadoro of Arizona Sports, the Suns would have no interest in trading for Anthony Davis even if the Wizards make him available, citing his age, injury history and contract. Davis is earning about $58.4 million this season and holds a $62.7 million player option for 2027-28.",
+      "date": "2026-12-04",
+      "genre": "ドロドロ",
+      "headline": "ロン・ハーパー、S・A・スミスのニックス“ホワイトハウス説”に反論「選手に選択肢はないのか」",
+      "headlineEn": "Ron Harper fires back at Stephen A. Smith's Knicks White House theory",
+      "id": "gh-20261204-gossip-harper-knicks-white-house",
+      "level": "gossip",
+      "sourceName": "Yardbarker",
+      "summary": "ESPN「ファースト・テイク」でスティーブン・A・スミスが、ニックスのホワイトハウス訪問辞退とカール＝アンソニー・タウンズの契約延長停滞を結びつける持論を展開したのに対し、5度の優勝経験を持つロン・ハーパーがXで「選手に選択肢はないのか」と反論した。契約交渉の停滞は訪問辞退の決定より前に報じられており、時系列が合わないとの指摘も出ている。",
+      "summaryEn": "After Stephen A. Smith suggested on ESPN's First Take that the Knicks' decision to skip a White House visit chilled Karl-Anthony Towns' extension talks, five-time champion Ron Harper fired back on X, asking whether players no longer have a choice. Others noted the timeline doesn't add up — the stalled talks were reported before the visit decision was made.",
       "teams": [
-        "PHX",
-        "WAS"
+        "NYK"
       ],
-      "time": "14:03",
       "top": false,
-      "ts": "2026-12-03T14:03:08+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html"
+      "ts": "2026-12-04T13:24:11+09:00",
+      "url": "https://www.yardbarker.com/nba/articles/ron_harper_questions_knicks_white_house_controversy_after_stephen_a_smith_links_it_to_karl_anthony_towns_contract/s1_17730_44661396"
     },
     {
-      "category": "トレード",
-      "date": "2026-12-03",
-      "headline": "サンズ、ジェイレン・グリーンをペリカンズへトレード　デジョンテ・マレー＋指名権と交換",
-      "headlineEn": "Suns trade Jalen Green to Pelicans for Dejounte Murray, picks",
-      "id": "gh-20261203-green-murray-trade",
-      "level": "official",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/suns-trade-jalen-green-to-pelicans-for-dejounte-murray-second-round-draft-capital/93064086007/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288431/Dejounte-Murray-Traded-to-Suns"
-        },
-        {
-          "label": "SI",
-          "url": "https://www.si.com/nba/suns/onsi/phoenix-suns-trade-jalen-green-new-orleans-pelicans"
-        },
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n3qp3cbau22b"
-        }
-      ],
-      "reporter": "Shams Charania",
-      "sourceName": "NBA公式",
-      "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと2巡目指名権、2巡目交換権を獲得するトレードが成立した。NBA公式のトランザクション記録で正式に確定した（ESPNのシャムズ・シャラニア記者が先に報じていた）。グリーンはデュラントとの大型トレードで加入してからわずか1年半での移籍で、サンズではブッカーとの相性に苦しみ、ペリカンズではフィアーズと並ぶシューティングガードに戻る見通し。マレーは11月にペリカンズへトレードを要求していた。サンズは現金300万ドルもペリカンズへ送る。",
-      "summaryEn": "The Phoenix Suns have traded Jalen Green to the New Orleans Pelicans for Dejounte Murray, a second-round pick and a second-round pick swap, the NBA's official transactions log confirms; ESPN's Shams Charania first reported the deal. Green moves just a year and a half after arriving from Houston in the Kevin Durant blockbuster, having struggled to fit alongside Devin Booker; in New Orleans he is expected to return to his natural shooting guard spot next to Jeremiah Fears. Murray requested a trade from the Pelicans in November. Phoenix is also sending $3 million in cash to New Orleans.",
+      "date": "2026-12-04",
+      "genre": "ドロドロ",
+      "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
+      "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
+      "id": "gh-20261204-gossip-monk-facetime-westbrook",
+      "level": "gossip",
+      "sourceName": "Heavy",
+      "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
+      "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
       "teams": [
-        "PHX",
+        "SAC"
+      ],
+      "top": false,
+      "ts": "2026-12-04T10:35:37+09:00",
+      "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/"
+    },
+    {
+      "date": "2026-12-04",
+      "genre": "キラキラ",
+      "headline": "レブロンそっくりさんらがマニラで競演　名シューターとシュート対決",
+      "headlineEn": "LeBron, Curry and Brunson lookalikes team up for a fun shootaround in Manila",
+      "id": "gh-20261204-gossip-lethal-shooter-manila",
+      "level": "gossip",
+      "sourceName": "Fastbreak",
+      "summary": "有名シューティングコーチのクリス・マシューズ（リーサル・シューター）がフィリピン・マニラを訪れ、レブロン・ジェームズ、ステフィン・カリー、ジェイレン・ブランソンのそっくりさん3人と軽快なシュートセッションを行った。「レブロング・ジェームズ」「ステッピング・カリー」「ピノ・ブランソン」と名乗る3人は、各選手の決めポーズも交えて観客を沸かせた。",
+      "summaryEn": "Shooting coach Chris Matthews, better known as Lethal Shooter, flew to Manila for a lighthearted shooting session with Filipino lookalikes of LeBron James, Stephen Curry and Jalen Brunson — playfully dubbed 'LebWrong James,' 'Stepping Curry' and 'Pinot Brunson.' The trio hit shots and broke into each star's signature gestures as the crowd cheered.",
+      "teams": [
+        "LAL",
+        "GSW",
+        "NYK"
+      ],
+      "top": false,
+      "ts": "2026-12-04T10:03:45+09:00",
+      "url": "https://fastbreak.com.ph/lethal-shooter-trains-filipino-nba-lookalikes-in-fun-manila-shooting-session/hoop-snoop/"
+    },
+    {
+      "date": "2026-12-04",
+      "genre": "キラキラ",
+      "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
+      "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
+      "id": "gh-20261204-gossip-draya-michele-504",
+      "level": "gossip",
+      "sourceName": "EssentiallySports",
+      "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
+      "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
+      "teams": [
         "NOP"
       ],
-      "time": "14:01",
       "top": false,
-      "tradeId": "trade-20261203-green-murray",
-      "ts": "2026-12-03T14:01:01+09:00",
-      "url": "https://www.nba.com/players/transactions"
+      "ts": "2026-12-04T00:09:18+09:00",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/"
     },
     {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "エイジェイ・ミッチェル、ネッツ戦で途中退場し戻らず　理由は非公表",
-      "headlineEn": "Ajay Mitchell does not return in Wednesday's loss to Nets; reason undisclosed",
-      "id": "gh-20261203-mitchell-not-return-nets",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "RotoWire",
-      "summary": "ミッチェルはネッツ戦で31分出場し13得点、2リバウンド、4アシストを記録したが、途中で退場して戻らなかった。サンダーは111-119で敗れた。退場の理由は非公表とされている。",
-      "summaryEn": "Mitchell played 31 minutes in Wednesday's 119-111 loss to the Nets, finishing with 13 points, two rebounds and four assists, but did not return after leaving the game. The reason for his exit was not disclosed.",
-      "teams": [
-        "OKC"
-      ],
-      "time": "13:06",
-      "top": false,
-      "ts": "2026-12-03T13:06:00+09:00",
-      "url": "https://www.rotowire.com//basketball/player/ajay-mitchell-6289"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "デイミアン・リラード、右ふくらはぎの張りでジャズ戦も欠場 4試合連続",
-      "headlineEn": "Damian Lillard to miss fourth straight game Thursday vs. Jazz with calf tightness",
-      "id": "gh-20261203-lillard-out-jazz-calf",
+      "category": "話題",
+      "date": "2026-12-04",
+      "headline": "クレイ・トンプソン、通算3P成功数でレイ・アレンを抜き歴代3位に　2,974本目",
+      "headlineEn": "Klay Thompson passes Ray Allen for third all-time in three-pointers made",
+      "id": "gh-20261204-thompson-passes-allen-threes",
       "level": "reported",
       "related": [
         {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/damian-lillard-will-remain-out-on-thursday"
-        },
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sports/basketball/trail-blazers-seeking-spacing-without-damian-lillard-take-on-jazz--flm-2026-12-03/"
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-game-vs-wizards-021123832.html"
         }
       ],
-      "sourceName": "Blazer's Edge",
-      "summary": "デイミアン・リラードが右ふくらはぎの張りのため、ジャズ戦（日本時間4日）を欠場する。チームの負傷者リストで欠場とされ、これで4試合連続の欠場となる。ヘッドコーチのミカ・ノリは長期化を過度に心配しておらず、復帰は「時間の問題」との見方を示している。",
-      "summaryEn": "Damian Lillard will miss Thursday's game against the Jazz with right calf injury management, his fourth straight absence, according to the team's injury report. Head coach Micah Nori said he is not overly concerned about the tightness becoming a long-term issue and called the return a matter of time. Lillard has sat out the past three games with the right calf injury.",
+      "sourceName": "theScore",
+      "summary": "ヒートのクレイ・トンプソンがワシントン戦で通算2,974本目の3ポイントを決め、レイ・アレンを抜いてNBA歴代3位に浮上した。第3クォーターにアレンに並び、その後コーナーからの1本で抜いた。歴代1位はステフィン・カリー、2位はジェームズ・ハーデン。",
+      "summaryEn": "Heat guard Klay Thompson hit the 2,974th three-pointer of his career against Washington, passing Ray Allen for third on the NBA's all-time list. He tied Allen in the third quarter, then moved past him with a corner three. Only Stephen Curry and James Harden sit ahead of him.",
+      "teams": [
+        "MIA"
+      ],
+      "top": false,
+      "url": "https://www.thescore.com/nba/news/3673013/klay-overtakes-ray-allen-for-3-rd-on-nb-as-3-point-list"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-04",
+      "headline": "ディロン・ブルックスのテクニカル取り消し　12月2日キングス戦4Qの判定",
+      "headlineEn": "Dillon Brooks' technical foul rescinded after review of Dec. 2 game vs. Kings",
+      "id": "gh-20261204-brooks-tech-rescinded",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "HoopsHype",
+      "summary": "NBAがリーグの見直しにより、12月2日のキングス戦第4クォーター残り4分18秒にディロン・ブルックスへ科されたテクニカルファウルを取り消した。ブルックスの今季のテクニカルファウル数が1つ減る。",
+      "summaryEn": "The NBA rescinded the technical foul assessed to Dillon Brooks with 4:18 left in the fourth quarter of the Dec. 2 game against the Kings after a league office review, reducing Brooks' technical foul total for the season by one.",
+      "teams": [
+        "PHX"
+      ],
+      "top": false,
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/dillon-brooks-phx-technical-foul-at-418-in-the/93077353007/"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-04",
+      "headline": "ブレイザーズのオーナーグループが公開書簡　移転憶測を否定し、ポートランド残留への長期リースを明言",
+      "headlineEn": "Blazers Ownership Group Denies Relocation Speculation, Commits to Long-Term Portland Lease",
+      "id": "gh-20261204-blazers-ownership-letter",
+      "level": "official",
+      "sourceName": "Instagram",
+      "summary": "ブレイザーズのオーナーグループ「Rip City Rising」がファン宛ての公開書簡を発表した。14勝7敗の好発進に触れたうえで、モダ・センターの長期リースと改修資金をめぐる市との交渉状況を説明し、移転憶測を否定。3月に州・市・郡と原則合意した税収の還元案の後、市側が新たな金銭要求を上乗せしたとしつつ、「全員の責任ある対応があれば合意は可能」との立場を示した。",
+      "summaryEn": "The Trail Blazers' ownership group, Rip City Rising, published an open letter to fans. After celebrating the team's 14-7 start, it addressed the Moda Center lease and renovation talks, denying relocation speculation and stating the group is working on a long-term lease to keep the team in Portland, while saying a deal remains possible with mutual accountability.",
       "teams": [
         "POR"
       ],
-      "time": "12:27",
       "top": false,
-      "ts": "2026-12-03T12:27:30+09:00",
-      "url": "https://www.blazersedge.com/trail-blazers-news/119217/portland-trail-blazers-utah-jazz-injury-report"
+      "url": "https://www.instagram.com/p/Dgfgv0Pmx9o/"
     },
     {
-      "category": "怪我",
-      "date": "2026-12-03",
-      "headline": "クエントン・ジャクソン、ジョーンズ骨折と診断　10〜12週間離脱へ",
-      "headlineEn": "Quenton Jackson diagnosed with Jones fracture, out 10-12 weeks",
-      "id": "gh-20261203-jackson-questionable-hawks",
+      "category": "話題",
+      "date": "2026-12-04",
+      "headline": "サンズ、ピートとフレミングをGリーグのバレー・サンズへアサイン",
+      "headlineEn": "Suns assign Peat, Fleming to G League's Valley Suns",
+      "id": "gh-20261204-suns-peat-fleming-assigned",
       "level": "reported",
       "minor": true,
-      "related": [
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3qemz3sj226"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html"
-        }
-      ],
-      "sourceName": "NBC Sports",
-      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦で痛めた左足の精密検査で第5中足骨基部の骨折（ジョーンズ骨折）と診断された。試合後のX線検査は陰性だったが、その後の検査で判明した。金曜の練習はウォーキングブーツ姿で、カーライルHCは10〜12週間の離脱を見込んでおり、治療方針は検討中だ。",
-      "summaryEn": "Pacers guard Quenton Jackson has been diagnosed with a Jones fracture — a break near the base of the fifth metatarsal in his left foot — after further evaluation of the injury he suffered against the Hawks. X-rays taken after the game were negative, but the fracture was found in follow-up testing. Jackson wore a walking boot at Friday's practice, and head coach Rick Carlisle estimated a 10-to-12-week absence while treatment options are still being evaluated.",
+      "sourceName": "WiseVoter",
+      "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
+      "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games.",
       "teams": [
-        "IND"
+        "PHX"
       ],
-      "time": "12:05",
       "top": false,
-      "ts": "2026-12-03T12:05:44+09:00",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/quenton-jackson-questionable-to-return-vs-hawks"
+      "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/03/suns-assign-koa-peat-rasheer-fleming-valley-suns"
     },
     {
       "category": "話題",
@@ -2007,333 +2200,6 @@ window.NBA_FEED = {
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
     },
     {
-      "date": "2026-11-17",
-      "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
-      "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
-      "id": "gh-20261117-feature-tatum-cover",
-      "level": "feature",
-      "sourceName": "Boardroom",
-      "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
-      "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
-      "teams": [
-        "BOS"
-      ],
-      "time": "01:02",
-      "top": false,
-      "ts": "2026-11-17T01:02:14+09:00",
-      "url": "https://boardroom.tv/jayson-tatum-cover-story/",
-      "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261206-gossip-pritchard-joy",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
-      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
-      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
-      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
-      "date": "2026-12-06",
-      "sourceName": "CelticsBlog",
-      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-lakers-plane-tornado",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
-      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
-      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
-      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
-      "date": "2026-12-06",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-paul-george-fan",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "DET"
-      ],
-      "headline": "ポール・ジョージ、コートサイドの観客と口論「一線を越えた」",
-      "headlineEn": "Paul George clashes with courtside fan: 'He crossed a line'",
-      "summary": "NBAカップ準々決勝のピストンズ戦で、ポール・ジョージがコートサイドの観客と言い合いになった。ジョージは「試合中ずっと言い続けていた。他の場面では言えないようなことを言い、一線を越えた」と説明した。観客は一度退場させられたが、後に席に戻ったという。",
-      "summaryEn": "Paul George got into a courtside exchange with a Pistons fan during the NBA Cup quarterfinal, saying the fan had been chirping all game and crossed a line. The fan was escorted out but later returned to his seat.",
-      "date": "2026-12-06",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/05/paul-george-fan-argument-celtics-pistons/93110048007/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-kings-trio-no-trade-interest",
-      "level": "rumor",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス3選手、現時点で大きなトレード関心なし　アミックが見立て示す",
-      "headlineEn": "No significant trade interest yet in Kings' LaVine, Sabonis, Monk, Amick says",
-      "date": "2026-12-06",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/no-significant-trade-interest-yet-in-domantas-sabonis-malik-monk-or-zach-lavine/93107045007/",
-      "reporter": "Sam Amick",
-      "category": "トレード",
-      "top": false,
-      "summary": "サム・アミック記者は、キングスが放出可能とされるドマンタス・サボニス、マリク・モンク、ザック・ラビーンの3人について、現時点で具体的な関心を示すチームの話は聞いていないと述べた。3人の大型契約がチームのキャップを圧迫し、球団は整理を進めたい考えだが、全国メディアの報道は既知の内容の繰り返しに過ぎないとの見方も示した。ラビーンについては今後数週間で動きが出る可能性もあるとした。",
-      "summaryEn": "Sam Amick said he is not hearing of any real trade interest yet in Domantas Sabonis, Malik Monk and Zach LaVine, the three Kings veterans reported to be available. Their large contracts are clogging Sacramento's cap and the team wants to move on, Amick noted, adding that recent national reports mostly repeated what was already known. He added that the LaVine situation could get more interesting in the weeks ahead.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261205-gossip-klay-allen-ig",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "クレイ・トンプソン、レイ・アレンの祝福投稿に感激「どんなトロフィーより価値がある」",
-      "headlineEn": "Klay Thompson says Ray Allen's congratulatory post means more than any trophy",
-      "summary": "通算3ポイント成功数で歴代3位に浮上したクレイ・トンプソンが、幼い頃の憧れだったレイ・アレンからの祝福の投稿に感激した。「先人からの敬意はめったに得られない感覚で、どんなトロフィーや個人の栄誉よりも価値がある」と語った。",
-      "summaryEn": "After passing childhood idol Ray Allen for third on the all-time three-point list, Klay Thompson said Allen's congratulatory Instagram post meant more than any trophy — respect from those who paved the way is \"a feeling that is very rare to come by.\"",
-      "date": "2026-12-05",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/klay-thompson-reveals-why-ray-allens-ig-post-for-his-historic-achievement-is-better-than-any-trophy/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "date": "2026-12-05",
-      "genre": "ドロドロ",
-      "headline": "ホークス、レブロンの翼セレブレーションを“お返し”　会場全体でやり返す",
-      "headlineEn": "Hawks troll LeBron by throwing his wing celebration back at him",
-      "id": "gh-20261205-gossip-hawks-troll-lebron",
-      "level": "gossip",
-      "sourceName": "Hoops Wire",
-      "summary": "NBAカップ準々決勝で、76ersのレブロン・ジェームズが3ポイント後に繰り返した“翼を広げる”セレブレーションを、逆転勝利を決めたホークスの選手と会場の1万7756人のファンがそろってまねてやり返した。レブロンはシーズン最多の28得点を挙げたが、チームは107-98で敗れ、カップ敗退となった。",
-      "summaryEn": "After LeBron James repeatedly broke out a hawk-wing celebration in the NBA Cup quarterfinal, the Hawks bench and all 17,756 fans in the arena threw it right back at him once Atlanta sealed its 107-98 comeback win. LeBron scored a season-high 28 points, but the 76ers were eliminated from the Cup.",
-      "teams": [
-        "ATL",
-        "PHI"
-      ],
-      "top": false,
-      "url": "https://hoopswire.com/lebron-james-celebration-comes-back-to-haunt-him-in-sixers-loss-to-hawks/"
-    },
-    {
-      "date": "2026-12-05",
-      "genre": "キラキラ",
-      "headline": "ウェンバンヤマ40点、フラッグ38点の“世代対決”にファン熱狂「まるで映画」",
-      "headlineEn": "Wembanyama and Flagg's 40-38 duel leaves fans calling it 'cinema'",
-      "id": "gh-20261205-gossip-wemby-flagg-duel",
-      "level": "gossip",
-      "sourceName": "Pro Football Network",
-      "summary": "NBAカップ準々決勝でウェンバンヤマが40点、クーパー・フラッグが38点と譲らない点の取り合いに、SNSでは「まるで映画」「過小評価されたライバル関係」と大盛り上がり。フラッグはレブロン・ジェームズに次ぐ史上2人目の10代での通算2000得点到達。試合はスパーズが129-122で勝利した。",
-      "summaryEn": "Wembanyama's 40 points and Cooper Flagg's 38 had fans raving during the NBA Cup quarterfinal, with reactions ranging from 'CINEMA!' to 'underrated rivalry.' Flagg became just the second teenager ever to reach 2,000 career points, after LeBron James. The Spurs won 129-122.",
-      "teams": [
-        "SAS",
-        "DAL"
-      ],
-      "top": false,
-      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-cooper-flagg-fans-nba-cup-duel/"
-    },
-    {
-      "date": "2026-12-05",
-      "genre": "キラキラ",
-      "headline": "ダニエル・ガフォード、ウェンバンヤマの上から豪快ダンク　ファン騒然「ついに被害者じゃない」",
-      "headlineEn": "Daniel Gafford dunks all over Wembanyama — and fans can't believe it",
-      "id": "gh-20261205-gossip-gafford-poster-wemby",
-      "level": "gossip",
-      "sourceName": "Pro Football Network",
-      "summary": "NBAカップ準々決勝で、マーベリックスのダニエル・ガフォードが序盤に昨季DPOのビクター・ウェンバンヤマの上から豪快なダンクを決めた。これまで何度もダンクの被害者になってきたガフォードだけに、SNSでは「ついに被害者側じゃない」と大盛り上がり。ガフォードは自己最多の32得点を挙げたが、試合はスパーズが129-122で勝利した。",
-      "summaryEn": "In the NBA Cup quarterfinal, Mavericks big man Daniel Gafford threw down a huge dunk over reigning Defensive Player of the Year Victor Wembanyama. Having been on the wrong end of so many posters himself, fans erupted with 'finally not the one getting dunked on.' Gafford finished with a season-high 32 points, though the Spurs won 129-122.",
-      "teams": [
-        "DAL",
-        "SAS"
-      ],
-      "top": false,
-      "url": "https://www.profootballnetwork.com/nba/gafford-dunk-wembanyama-fans-react/"
-    },
-    {
-      "date": "2026-12-05",
-      "genre": "ドロドロ",
-      "headline": "ジョシュ・ハート、ポッドキャスト発言を謝罪「間違っていた」",
-      "headlineEn": "Josh Hart apologizes for podcast remark about his wife",
-      "id": "gh-20261205-gossip-hart-apology",
-      "level": "gossip",
-      "sourceName": "USA Today",
-      "summary": "ニックスのジョシュ・ハートが、ジェイレン・ブランソンとのポッドキャスト「ルームメイツ・ショー」での妻シャノンさんをめぐる発言について、Xで謝罪した。「妻シャノンに心から謝りたい。黒人女性にも謝罪が必要だ。私の発言は偏見を助長するものだった」と述べ、問題の箇所は番組から編集で削除された。",
-      "summaryEn": "Knicks guard Josh Hart apologized on X for a remark about his wife Shannon on the \"Roommates Show\" podcast with Jalen Brunson. \"I want to sincerely apologize to my wife Shannon... My comment reinforced a stereotype that's used to dismiss and disrespect Black women. It was wrong, and I'm sorry,\" he wrote; the segment has since been edited out of the episode.",
-      "teams": [
-        "NYK"
-      ],
-      "top": false,
-      "url": "https://www.usatoday.com/story/sports/nba/knicks/2026/12/04/josh-hart-apology-podcast-wife-black-women/93091581007/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-05",
-      "headline": "レイカーズ新オーナーのボブ・アイガー氏が練習を訪問　ペリンカGMらと談笑",
-      "headlineEn": "Incoming Lakers owner Bob Iger visits team practice",
-      "id": "gh-20261205-iger-visits-lakers-practice",
-      "level": "reported",
-      "reporter": "Khobi Price",
-      "sourceName": "HoopsHype",
-      "summary": "レイカーズの新オーナーとなるボブ・アイガー氏がチームの練習を訪れ、練習後にロブ・ペリンカGMとJJ・レディックHCと談笑した。地元紙カリフォルニア・ポストのコビ・プライス記者が伝えた。",
-      "summaryEn": "Incoming Lakers owner Bob Iger visited the team's practice and chatted with general manager Rob Pelinka and head coach JJ Redick afterward, Khobi Price of the California Post reported.",
-      "teams": [
-        "LAL"
-      ],
-      "top": false,
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/incoming-lakers-owner-bob-iger-visits-team-practice/93090893007/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-05",
-      "headline": "サンズ、ピートとフレミングをGリーグからリコール",
-      "headlineEn": "Suns recall Koa Peat and Rasheer Fleming from G League",
-      "id": "gh-20261205-suns-peat-fleming-recalled",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "HoopsHype",
-      "summary": "サンズが、バレー・サンズへ派遣していたピートとフレミングを公式にリコールした。ピートは派遣先でのGリーグ戦で23得点・10リバウンドのダブルダブル、フレミングは14得点・6リバウンド・2アシスト・3スティール・2ブロックを記録していた。",
-      "summaryEn": "The Suns officially recalled Peat and Fleming from the Valley Suns. Peat posted a 23-point, 10-rebound double-double in the G League game, while Fleming recorded 14 points, six rebounds, two assists, three steals and two blocks.",
-      "teams": [
-        "PHX"
-      ],
-      "top": false,
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/the-suns-have-recalled-rasheer-fleming-and-koa-peat/93086784007/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-05",
-      "headline": "エンビード、過去2年は「バスケのそばにいたくなかった」と明かす",
-      "headlineEn": "Embiid says he 'didn't want to be around basketball' over past couple of years",
-      "id": "gh-20261205-embiid-didnt-want-basketball",
-      "level": "reported",
-      "sourceName": "HoopsHype",
-      "summary": "エンビードはホークスとのNBAカップ準々決勝を前に、過去2年間は怪我の影響でバスケやジムのそばにいたくなかったと明かした。一方で今季のシクサーズについては「このグループには独特の絆がある」と語り、「勝ちたい、正しいプレーをしたい選手たちのちょうどいい組み合わせ」があると話した。",
-      "summaryEn": "Embiid said ahead of the Sixers' NBA Cup quarterfinal against the Hawks that for the past couple of years he \"didn't want to be around basketball\" or the gym because of what he was dealing with injury-wise. He said the new-look Sixers have \"a unique bond\" and \"the right mix of guys that want to win and play the right way.\"",
-      "teams": [
-        "PHI"
-      ],
-      "top": false,
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "クレイ・トンプソン、通算3P成功数でレイ・アレンを抜き歴代3位に　2,974本目",
-      "headlineEn": "Klay Thompson passes Ray Allen for third all-time in three-pointers made",
-      "id": "gh-20261204-thompson-passes-allen-threes",
-      "level": "reported",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-game-vs-wizards-021123832.html"
-        }
-      ],
-      "sourceName": "theScore",
-      "summary": "ヒートのクレイ・トンプソンがワシントン戦で通算2,974本目の3ポイントを決め、レイ・アレンを抜いてNBA歴代3位に浮上した。第3クォーターにアレンに並び、その後コーナーからの1本で抜いた。歴代1位はステフィン・カリー、2位はジェームズ・ハーデン。",
-      "summaryEn": "Heat guard Klay Thompson hit the 2,974th three-pointer of his career against Washington, passing Ray Allen for third on the NBA's all-time list. He tied Allen in the third quarter, then moved past him with a corner three. Only Stephen Curry and James Harden sit ahead of him.",
-      "teams": [
-        "MIA"
-      ],
-      "top": false,
-      "url": "https://www.thescore.com/nba/news/3673013/klay-overtakes-ray-allen-for-3-rd-on-nb-as-3-point-list"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "ディロン・ブルックスのテクニカル取り消し　12月2日キングス戦4Qの判定",
-      "headlineEn": "Dillon Brooks' technical foul rescinded after review of Dec. 2 game vs. Kings",
-      "id": "gh-20261204-brooks-tech-rescinded",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "HoopsHype",
-      "summary": "NBAがリーグの見直しにより、12月2日のキングス戦第4クォーター残り4分18秒にディロン・ブルックスへ科されたテクニカルファウルを取り消した。ブルックスの今季のテクニカルファウル数が1つ減る。",
-      "summaryEn": "The NBA rescinded the technical foul assessed to Dillon Brooks with 4:18 left in the fourth quarter of the Dec. 2 game against the Kings after a league office review, reducing Brooks' technical foul total for the season by one.",
-      "teams": [
-        "PHX"
-      ],
-      "top": false,
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/dillon-brooks-phx-technical-foul-at-418-in-the/93077353007/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "ブレイザーズのオーナーグループが公開書簡　移転憶測を否定し、ポートランド残留への長期リースを明言",
-      "headlineEn": "Blazers Ownership Group Denies Relocation Speculation, Commits to Long-Term Portland Lease",
-      "id": "gh-20261204-blazers-ownership-letter",
-      "level": "official",
-      "sourceName": "Instagram",
-      "summary": "ブレイザーズのオーナーグループ「Rip City Rising」がファン宛ての公開書簡を発表した。14勝7敗の好発進に触れたうえで、モダ・センターの長期リースと改修資金をめぐる市との交渉状況を説明し、移転憶測を否定。3月に州・市・郡と原則合意した税収の還元案の後、市側が新たな金銭要求を上乗せしたとしつつ、「全員の責任ある対応があれば合意は可能」との立場を示した。",
-      "summaryEn": "The Trail Blazers' ownership group, Rip City Rising, published an open letter to fans. After celebrating the team's 14-7 start, it addressed the Moda Center lease and renovation talks, denying relocation speculation and stating the group is working on a long-term lease to keep the team in Portland, while saying a deal remains possible with mutual accountability.",
-      "teams": [
-        "POR"
-      ],
-      "top": false,
-      "url": "https://www.instagram.com/p/Dgfgv0Pmx9o/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "サンズ、ピートとフレミングをGリーグのバレー・サンズへアサイン",
-      "headlineEn": "Suns assign Peat, Fleming to G League's Valley Suns",
-      "id": "gh-20261204-suns-peat-fleming-assigned",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "WiseVoter",
-      "summary": "サンズが1巡目指名の新人コア・ピートとラシール・フレミングを、Gリーグ傘下のバレー・サンズへアサインした。出場機会の少ない2人に実戦経験を積ませる狙い。ピートは11月15日以降、1試合で4分を超える出場がなく、フレミングも直近11試合で計6分強の出場にとどまっていた。",
-      "summaryEn": "The Suns assigned first-round rookie Koa Peat and Rasheer Fleming to the Valley Suns, their G League affiliate, to get the two little-used rookies playing time. Peat has not played more than four minutes in a game since Nov. 15, while Fleming has played just over six minutes across the past 11 games.",
-      "teams": [
-        "PHX"
-      ],
-      "top": false,
-      "url": "https://wisevoter.com/world/us/az/phoenix/2026/12/03/suns-assign-koa-peat-rasheer-fleming-valley-suns"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "ドンチッチとスキップ・ベイレスが絵文字で“和解”　ファン騒然「何が起きてるんだ」",
-      "headlineEn": "Doncic and Skip Bayless trade emojis as fans ask: 'What is happening?'",
-      "id": "gh-20261204-gossip-doncic-bayless-emoji",
-      "level": "gossip",
-      "sourceName": "Pro Football Network",
-      "summary": "ペリカンズ戦で45得点のトリプルダブルを記録したルカ・ドンチッチをスキップ・ベイレスがXで「MVP級」と絶賛すると、ドンチッチがサングラスの絵文字で返信し、ベイレスも同じ絵文字で返した。かつてドンチッチを酷評してきたベイレスとの意外なやり取りに、ファンからは驚きの声が上がっている。",
-      "summaryEn": "After Skip Bayless praised Luka Doncic's 45-point triple-double against the Pelicans as an 'MVP game' on X, Doncic replied with a sunglasses emoji — and Bayless returned it. Fans were stunned by the cordial exchange with a pundit who has long ripped Doncic.",
-      "teams": [
-        "LAL"
-      ],
-      "top": false,
-      "url": "https://www.profootballnetwork.com/nba/luka-doncic-skip-bayless-emoji-exchange/"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "ハートのブランソンいじりがバズる　「人生交換」トークが80万回再生",
-      "headlineEn": "Hart's Brunson roast goes viral as life-swap joke tops 800K views",
-      "id": "gh-20261204-gossip-hart-brunson-roommates",
-      "level": "gossip",
-      "sourceName": "Heavy",
-      "summary": "ニックスのジョシュ・ハートとジェイレン・ブランソンが共同ホストを務めるポッドキャスト「ザ・ルームメイツ・ショー」で、コメディアンのジョン・スチュワートをゲストに迎えた「1週間人生を交換したら」というやり取りの動画がXで80万回以上再生され拡散した。ハートの「ブランソンなら黒人の妻と暮らすのが一番大変だ」という一言に賛否が分かれたが、ブランソンも母親にからめたジョークで切り返した。",
-      "summaryEn": "A clip from 'The Roommates Show' — the podcast co-hosted by Knicks teammates Josh Hart and Jalen Brunson, with comedian Jon Stewart as guest — has topped 800,000 views on X. Asked who would struggle more swapping lives for a week, Hart joked Brunson would have it worse because he'd 'have to deal with a Black wife'; Brunson fired back with a joke about his own mother. Reactions are split between calling it disrespectful and an inside joke blown out of proportion.",
-      "teams": [
-        "NYK"
-      ],
-      "top": false,
-      "url": "https://heavy.com/sports/nba/new-york-knicks/josh-hart-comment-to-brunson-goes-viral-after-podcast-life-swap-joke/"
-    },
-    {
       "date": "2026-11-25",
       "genre": "キラキラ",
       "headline": "八村塁、テレ朝「木梨憲武のスポーツKING！」に初出演　1月2日放送",
@@ -2367,92 +2233,22 @@ window.NBA_FEED = {
       "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
     },
     {
-      "id": "gh-20261207-cisse-assigned-legends",
-      "level": "reported",
+      "date": "2026-11-17",
+      "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+      "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+      "id": "gh-20261117-feature-tatum-cover",
+      "level": "feature",
+      "sourceName": "Boardroom",
+      "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+      "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
       "teams": [
-        "DAL"
+        "BOS"
       ],
-      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズへ派遣",
-      "headlineEn": "Mavericks assign Moussa Cisse to G League's Texas Legends",
-      "date": "2026-12-07",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/06/the-dallas-mavericks-have-assigned-center-moussa-cisse/93122443007/",
-      "category": "話題",
-      "minor": true,
+      "time": "01:02",
       "top": false,
-      "summary": "マーベリックスは、センターのムサ・シセをGリーグのテキサス・レジェンズへ派遣したと発表した。発表はチームPRによるもので、HoopsHypeが伝えた。",
-      "summaryEn": "The Mavericks assigned center Moussa Cisse to the G League's Texas Legends. The move was announced by the team's PR account and relayed by HoopsHype."
-    },
-    {
-      "id": "gh-20261207-rss-central-notes-wilson",
-      "level": "rumor",
-      "teams": [
-        "CHI",
-        "DET",
-        "IND"
-      ],
-      "headline": "ブルズ、ケイレブ・ウィルソン不在でも上昇　ピストンズはアサー・トンプソンに攻撃を委ねる　ペイサーズはクエントン・ジャクソン離脱で層に課題",
-      "headlineEn": "Bulls rise without Caleb Wilson; Pistons lean on Ausar Thompson; Pacers' depth tested by Quenton Jackson injury",
-      "date": "2026-12-07",
-      "time": "12:04",
-      "ts": "2026-12-07T12:04:58+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ブルズは右手を骨折したケイレブ・ウィルソンを欠きながら直近10試合で6勝4敗と調子を上げている。ピストンズはケイド・カニングハム不在時にアサー・トンプソンへ攻撃の起点を任せ、トンプソンは18得点、13リバウンド、10アシストを記録した。ペイサーズはジョーンズ骨折で10〜12週間の離脱が見込まれるクエントン・ジャクソンの穴埋めとして、ケリー・ウーブレJr.を控えのシューティングガードに回す見通しだ。",
-      "summaryEn": "The Bulls have gone 6-4 in their last 10 games despite Caleb Wilson being sidelined with a broken right hand. The Pistons have let Ausar Thompson drive the offense during Cade Cunningham's absence, and Thompson responded with 18 points, 13 rebounds and 10 assists. Indiana plans to use Kelly Oubre Jr. as its backup shooting guard while Quenton Jackson misses an expected 10 to 12 weeks with a Jones fracture.",
-      "roomHeads": {
-        "CHI": "ブルズ、ケイレブ・ウィルソン不在でも直近10試合で6勝4敗",
-        "DET": "ピストンズ、アサー・トンプソンに攻撃の起点を委ねる",
-        "IND": "ペイサーズ、クエントン・ジャクソン離脱でバックコートの層に課題"
-      },
-      "roomHeadsEn": {
-        "CHI": "Bulls go 6-4 in last 10 without Caleb Wilson",
-        "DET": "Pistons let Ausar Thompson drive the offense",
-        "IND": "Pacers' backcourt depth tested by Quenton Jackson injury"
-      }
-    },
-    {
-      "id": "gh-20261207-fischer-latest-mathurin-lopez",
-      "level": "rumor",
-      "teams": [
-        "NOP",
-        "MIL",
-        "TOR",
-        "LAC",
-        "PHI",
-        "GSW"
-      ],
-      "headline": "ベネディクト・マサリンはトレード候補筆頭か　ラプターズはブルック・ロペスらセンター補強に関心　マイルズ・ターナーはあと5週間以上欠場見込み",
-      "headlineEn": "Bennedict Mathurin could be a top trade candidate; Raptors eye Brook Lopez and other centers; Myles Turner expected out at least five more weeks",
-      "date": "2026-12-07",
-      "time": "11:59",
-      "ts": "2026-12-07T11:59:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-      "reporter": "Jake Fischer",
-      "category": "怪我",
-      "top": false,
-      "summary": "ジェイク・フィッシャー記者によると、ジェイレン・グリーン獲得で役割が重なるベネディクト・マサリンは、12月15日から2月11日のトレード期限にかけてペリカンズのトレード候補筆頭とみられる。グリーンは来夏に3600万ドルの選手オプションを行使する可能性が高いという。マイルズ・ターナーはMCL捻挫で少なくともあと5週間欠場する見込みで、負傷前にセンター補強候補としていたラプターズは、満了契約900万ドルのブルック・ロペスにも関心を示している。シクサーズはケビン・ラブと関連付けられ、ウォリアーズはクリスタプス・ポルジンギスのサラリーを使って大型の複数年契約を引き受けることには消極的とされる。",
-      "summaryEn": "Jake Fischer writes that Bennedict Mathurin, whose role overlaps with newly acquired Jalen Green, is likely to be considered a top trade candidate for the Pelicans between December 15 and the February 11 deadline, while Green appears likely to pick up his $36MM player option next summer. Myles Turner is expected to miss at least five more weeks with a sprained MCL, and the Raptors, who had Turner on their list of center upgrades before the injury, have also expressed interest in Brook Lopez and his expiring $9MM deal. The Sixers have been linked to Kevin Love, and the Warriors remain reluctant to use Kristaps Porzingis' salary to take back major multi-year money.",
-      "roomHeads": {
-        "NOP": "ベネディクト・マサリンはトレード候補筆頭か　ジェイレン・グリーンは選手オプション行使の可能性",
-        "MIL": "マイルズ・ターナー、MCL捻挫で少なくともあと5週間欠場見込み",
-        "TOR": "ラプターズ、センター補強でマイルズ・ターナーとブルック・ロペスに関心",
-        "LAC": "ブルック・ロペス、ラプターズが関心　満了契約900万ドル",
-        "PHI": "シクサーズ、フロントコート補強でケビン・ラブと関連付け",
-        "GSW": "ウォリアーズ、ポルジンギスのサラリーで大型複数年契約は引き受ける意向なし"
-      },
-      "roomHeadsEn": {
-        "NOP": "Bennedict Mathurin could be a top trade candidate; Jalen Green likely to pick up player option",
-        "MIL": "Myles Turner expected out at least five more weeks with sprained MCL",
-        "TOR": "Raptors eye Myles Turner and Brook Lopez for center upgrade",
-        "LAC": "Raptors interested in Brook Lopez on expiring $9MM deal",
-        "PHI": "Sixers linked to Kevin Love for frontcourt depth",
-        "GSW": "Warriors reluctant to use Porzingis salary for major multi-year money"
-      }
+      "ts": "2026-11-17T01:02:14+09:00",
+      "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+      "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
     }
   ],
   "retracted": [
