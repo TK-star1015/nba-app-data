@@ -2251,6 +2251,23 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261207-rss-nba-euroleague-deal",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBAとユーロリーグの合意は困難との見方　ユーロリーグ側の対案はシルバーコミッショナーの期待に届かず",
+      "headlineEn": "Deal between NBA and EuroLeague appears unlikely as counteroffer falls short of Adam Silver's expectations",
+      "date": "2026-12-07",
+      "time": "23:59",
+      "ts": "2026-12-07T23:59:41+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/deal-between-nba-euroleague-appears-unlikely.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ユーロリーグがNBAに提示した最近の対案は、アダム・シルバーコミッショナーの期待には遠く及ばないという。ファンや資金、チーム、選手を巡る激しい争いを招かない形での合意は、もはや想像しにくいとの見方が伝えられている。",
+      "summaryEn": "A recent counteroffer the EuroLeague made to the NBA reportedly falls far short of commissioner Adam Silver's expectations. It is now difficult to envision an agreement that would not set off a fractious battle over fans, money, teams and players."
     }
   ],
   "retracted": [
@@ -2298,6 +2315,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T23:22:42+09:00",
+  "updatedAt": "2026-12-08T00:03:15+09:00",
   "version": 1
 };
