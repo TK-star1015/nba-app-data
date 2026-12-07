@@ -260,6 +260,23 @@ window.NBA_FEED = {
       "minor": true
     },
     {
+      "id": "gh-20261207-gossip-stephen-a-lebron-fight",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "S・A・スミス、レブロン・ジェームズと殴り合わない理由を力説「誰とも戦う気はない」",
+      "headlineEn": "Stephen A. Smith explains why he won't fight LeBron James: 'I ain't trying to fight nobody'",
+      "summary": "ESPNのスティーブン・A・スミスがポッドキャストで、レブロン・ジェームズを怖がってはいないとしつつ、206cmの相手と殴り合う気はないと語った。ブロニー・ジェームズへの論評を巡る確執が再燃した形だ。",
+      "summaryEn": "ESPN's Stephen A. Smith said on a podcast that he is not scared of LeBron James but has no intention of fighting the 6-foot-9 forward. The remarks revived their feud over Smith's commentary about Bronny James.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T07:35:00+09:00",
+      "sourceName": "SportsGossip",
+      "url": "https://www.sportsgossip.com/stephen-a-smith-runs-the-numbers-on-lebron-james/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261207-mcdaniels-questionable-clippers",
       "date": "2026-12-07",
       "time": "07:30",
@@ -2331,6 +2348,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T23:08:52+09:00",
+  "updatedAt": "2026-12-07T23:22:42+09:00",
   "version": 1
 };
