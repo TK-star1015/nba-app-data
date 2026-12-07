@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-jamal-murray-ankle-exit",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ジャマール・マレー、左足首をひねりキングス戦を途中退場　復帰せず",
+      "headlineEn": "Jamal Murray exits Kings game after rolling left ankle, does not return",
+      "date": "2026-12-07",
+      "time": "13:26",
+      "ts": "2026-12-07T13:26:38+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/jamal-murray-ankle-exits-during-fourth-quarter",
+      "category": "怪我",
+      "top": true,
+      "summary": "ナゲッツのジャマール・マレーは日本時間月曜のキングス戦で、第4クォーター残り約6分にドマンタス・サボニスの足を踏んで左足首をひねり、そのまま復帰しなかった。退場までに15得点、6アシストを記録していた。ナゲッツの次戦は日本時間金曜のウォリアーズ戦で、離脱期間は公表されていない。",
+      "summaryEn": "Nuggets guard Jamal Murray rolled his left ankle after stepping on Domantas Sabonis' foot with about six minutes left in the fourth quarter of Sunday's game against the Kings and did not return. He had 15 points and six assists before exiting. Denver is off until Thursday's game against the Warriors, and no absence timeline has been announced."
+    },
+    {
       "id": "gh-20261207-davis-wizards-available-fischer",
       "level": "rumor",
       "teams": [
@@ -1015,7 +1033,7 @@
         "ATL"
       ],
       "time": "09:57",
-      "top": true,
+      "top": false,
       "ts": "2026-12-05T09:57:05+09:00",
       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/lu-dort-shoulder-questionable-to-return-friday"
     },
@@ -2437,6 +2455,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T13:43:31+09:00",
+  "updatedAt": "2026-12-07T13:53:07+09:00",
   "version": 1
 }
