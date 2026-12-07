@@ -2,6 +2,210 @@
   "version": 1,
   "articles": [
     {
+      "date": "2026-12-04",
+      "genre": "キラキラ",
+      "headline": "ドンチッチとスキップ・ベイレスが絵文字で“和解”　ファン騒然「何が起きてるんだ」",
+      "headlineEn": "Doncic and Skip Bayless trade emojis as fans ask: 'What is happening?'",
+      "id": "gh-20261204-gossip-doncic-bayless-emoji",
+      "level": "gossip",
+      "sourceName": "Pro Football Network",
+      "summary": "ペリカンズ戦で45得点のトリプルダブルを記録したルカ・ドンチッチをスキップ・ベイレスがXで「MVP級」と絶賛すると、ドンチッチがサングラスの絵文字で返信し、ベイレスも同じ絵文字で返した。かつてドンチッチを酷評してきたベイレスとの意外なやり取りに、ファンからは驚きの声が上がっている。",
+      "summaryEn": "After Skip Bayless praised Luka Doncic's 45-point triple-double against the Pelicans as an 'MVP game' on X, Doncic replied with a sunglasses emoji — and Bayless returned it. Fans were stunned by the cordial exchange with a pundit who has long ripped Doncic.",
+      "teams": [
+        "LAL"
+      ],
+      "top": false,
+      "url": "https://www.profootballnetwork.com/nba/luka-doncic-skip-bayless-emoji-exchange/"
+    },
+    {
+      "date": "2026-12-04",
+      "genre": "キラキラ",
+      "headline": "ハートのブランソンいじりがバズる　「人生交換」トークが80万回再生",
+      "headlineEn": "Hart's Brunson roast goes viral as life-swap joke tops 800K views",
+      "id": "gh-20261204-gossip-hart-brunson-roommates",
+      "level": "gossip",
+      "sourceName": "Heavy",
+      "summary": "ニックスのジョシュ・ハートとジェイレン・ブランソンが共同ホストを務めるポッドキャスト「ザ・ルームメイツ・ショー」で、コメディアンのジョン・スチュワートをゲストに迎えた「1週間人生を交換したら」というやり取りの動画がXで80万回以上再生され拡散した。ハートの「ブランソンなら黒人の妻と暮らすのが一番大変だ」という一言に賛否が分かれたが、ブランソンも母親にからめたジョークで切り返した。",
+      "summaryEn": "A clip from 'The Roommates Show' — the podcast co-hosted by Knicks teammates Josh Hart and Jalen Brunson, with comedian Jon Stewart as guest — has topped 800,000 views on X. Asked who would struggle more swapping lives for a week, Hart joked Brunson would have it worse because he'd 'have to deal with a Black wife'; Brunson fired back with a joke about his own mother. Reactions are split between calling it disrespectful and an inside joke blown out of proportion.",
+      "teams": [
+        "NYK"
+      ],
+      "top": false,
+      "url": "https://heavy.com/sports/nba/new-york-knicks/josh-hart-comment-to-brunson-goes-viral-after-podcast-life-swap-joke/"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "ダリアス・ガーランド、鼠径部を痛めて途中退場　ティンバーウルブズ戦で復帰せず",
+      "headlineEn": "Darius Garland exits vs. Timberwolves with groin injury, does not return",
+      "id": "gh-20261203-garland-groin-out-timberwolves",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ],
+      "reporter": "Ohm Youngmisuk",
+      "sourceName": "RotoWire",
+      "summary": "クリッパーズのダリアス・ガーランドがティンバーウルブズ戦の第3クォーターに鼠径部を痛めて退場し、そのまま復帰しなかった。ESPNのオーム・ヤングミスク記者が報じた。ガーランドは退場するまでに20分出場し、8得点・8アシストを記録していた。",
+      "summaryEn": "Clippers guard Darius Garland left Wednesday's game against the Timberwolves in the third quarter with a groin injury and did not return, ESPN's Ohm Youngmisuk reports. Garland had 8 points and 8 assists in 20 minutes before exiting.",
+      "teams": [
+        "LAC"
+      ],
+      "time": "14:47",
+      "top": false,
+      "ts": "2026-12-03T14:47:00+09:00",
+      "url": "https://www.rotowire.com/basketball/headlines/darius-garland-injury-questionable-to-return-wednesday-542205"
+    },
+    {
+      "category": "トレード",
+      "date": "2026-12-03",
+      "headline": "サンズ、アンソニー・デイビス獲得に関心なしと地元記者が報道",
+      "headlineEn": "Suns have no interest in trading for Anthony Davis, local reporter says",
+      "id": "gh-20261203-suns-no-interest-davis",
+      "level": "rumor",
+      "minor": true,
+      "related": [
+        {
+          "label": "X（John Gambadoro）",
+          "url": "https://x.com/Gambo987/status/2128247921711911105"
+        }
+      ],
+      "reporter": "John Gambadoro",
+      "sourceName": "Hoops Rumors",
+      "summary": "アリゾナ・スポーツのジョン・ガンボドーロ記者によると、ウィザーズがアンソニー・デイビスを放出する場合でも、サンズに獲得の関心はない。理由は年齢・怪我歴・契約で、デイビスは今季約5840万ドル、2027-28シーズンに約6270万ドルのプレーヤーオプションを持つ。",
+      "summaryEn": "According to John Gambadoro of Arizona Sports, the Suns would have no interest in trading for Anthony Davis even if the Wizards make him available, citing his age, injury history and contract. Davis is earning about $58.4 million this season and holds a $62.7 million player option for 2027-28.",
+      "teams": [
+        "PHX",
+        "WAS"
+      ],
+      "time": "14:03",
+      "top": false,
+      "ts": "2026-12-03T14:03:08+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-notes-starting-lineup-green-trade-talks-davis-kennard.html"
+    },
+    {
+      "category": "トレード",
+      "date": "2026-12-03",
+      "headline": "サンズ、ジェイレン・グリーンをペリカンズへトレード　デジョンテ・マレー＋指名権と交換",
+      "headlineEn": "Suns trade Jalen Green to Pelicans for Dejounte Murray, picks",
+      "id": "gh-20261203-green-murray-trade",
+      "level": "official",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/suns-trade-jalen-green-to-pelicans-for-dejounte-murray-second-round-draft-capital/93064086007/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/suns-trading-jalen-green-to-pelicans-for-dejounte-murray-draft-picks.html"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288431/Dejounte-Murray-Traded-to-Suns"
+        },
+        {
+          "label": "SI",
+          "url": "https://www.si.com/nba/suns/onsi/phoenix-suns-trade-jalen-green-new-orleans-pelicans"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n3qp3cbau22b"
+        }
+      ],
+      "reporter": "Shams Charania",
+      "sourceName": "NBA公式",
+      "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと2巡目指名権、2巡目交換権を獲得するトレードが成立した。NBA公式のトランザクション記録で正式に確定した（ESPNのシャムズ・シャラニア記者が先に報じていた）。グリーンはデュラントとの大型トレードで加入してからわずか1年半での移籍で、サンズではブッカーとの相性に苦しみ、ペリカンズではフィアーズと並ぶシューティングガードに戻る見通し。マレーは11月にペリカンズへトレードを要求していた。サンズは現金300万ドルもペリカンズへ送る。",
+      "summaryEn": "The Phoenix Suns have traded Jalen Green to the New Orleans Pelicans for Dejounte Murray, a second-round pick and a second-round pick swap, the NBA's official transactions log confirms; ESPN's Shams Charania first reported the deal. Green moves just a year and a half after arriving from Houston in the Kevin Durant blockbuster, having struggled to fit alongside Devin Booker; in New Orleans he is expected to return to his natural shooting guard spot next to Jeremiah Fears. Murray requested a trade from the Pelicans in November. Phoenix is also sending $3 million in cash to New Orleans.",
+      "teams": [
+        "PHX",
+        "NOP"
+      ],
+      "time": "14:01",
+      "top": false,
+      "tradeId": "trade-20261203-green-murray",
+      "ts": "2026-12-03T14:01:01+09:00",
+      "url": "https://www.nba.com/players/transactions"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "エイジェイ・ミッチェル、ネッツ戦で途中退場し戻らず　理由は非公表",
+      "headlineEn": "Ajay Mitchell does not return in Wednesday's loss to Nets; reason undisclosed",
+      "id": "gh-20261203-mitchell-not-return-nets",
+      "level": "reported",
+      "minor": true,
+      "sourceName": "RotoWire",
+      "summary": "ミッチェルはネッツ戦で31分出場し13得点、2リバウンド、4アシストを記録したが、途中で退場して戻らなかった。サンダーは111-119で敗れた。退場の理由は非公表とされている。",
+      "summaryEn": "Mitchell played 31 minutes in Wednesday's 119-111 loss to the Nets, finishing with 13 points, two rebounds and four assists, but did not return after leaving the game. The reason for his exit was not disclosed.",
+      "teams": [
+        "OKC"
+      ],
+      "time": "13:06",
+      "top": false,
+      "ts": "2026-12-03T13:06:00+09:00",
+      "url": "https://www.rotowire.com//basketball/player/ajay-mitchell-6289"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "デイミアン・リラード、右ふくらはぎの張りでジャズ戦も欠場 4試合連続",
+      "headlineEn": "Damian Lillard to miss fourth straight game Thursday vs. Jazz with calf tightness",
+      "id": "gh-20261203-lillard-out-jazz-calf",
+      "level": "reported",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/damian-lillard-will-remain-out-on-thursday"
+        },
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sports/basketball/trail-blazers-seeking-spacing-without-damian-lillard-take-on-jazz--flm-2026-12-03/"
+        }
+      ],
+      "sourceName": "Blazer's Edge",
+      "summary": "デイミアン・リラードが右ふくらはぎの張りのため、ジャズ戦（日本時間4日）を欠場する。チームの負傷者リストで欠場とされ、これで4試合連続の欠場となる。ヘッドコーチのミカ・ノリは長期化を過度に心配しておらず、復帰は「時間の問題」との見方を示している。",
+      "summaryEn": "Damian Lillard will miss Thursday's game against the Jazz with right calf injury management, his fourth straight absence, according to the team's injury report. Head coach Micah Nori said he is not overly concerned about the tightness becoming a long-term issue and called the return a matter of time. Lillard has sat out the past three games with the right calf injury.",
+      "teams": [
+        "POR"
+      ],
+      "time": "12:27",
+      "top": false,
+      "ts": "2026-12-03T12:27:30+09:00",
+      "url": "https://www.blazersedge.com/trail-blazers-news/119217/portland-trail-blazers-utah-jazz-injury-report"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-03",
+      "headline": "クエントン・ジャクソン、ジョーンズ骨折と診断　10〜12週間離脱へ",
+      "headlineEn": "Quenton Jackson diagnosed with Jones fracture, out 10-12 weeks",
+      "id": "gh-20261203-jackson-questionable-hawks",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n3qemz3sj226"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html"
+        }
+      ],
+      "sourceName": "NBC Sports",
+      "summary": "ペイサーズのクエントン・ジャクソンが、ホークス戦で痛めた左足の精密検査で第5中足骨基部の骨折（ジョーンズ骨折）と診断された。試合後のX線検査は陰性だったが、その後の検査で判明した。金曜の練習はウォーキングブーツ姿で、カーライルHCは10〜12週間の離脱を見込んでおり、治療方針は検討中だ。",
+      "summaryEn": "Pacers guard Quenton Jackson has been diagnosed with a Jones fracture — a break near the base of the fifth metatarsal in his left foot — after further evaluation of the injury he suffered against the Hawks. X-rays taken after the game were negative, but the fracture was found in follow-up testing. Jackson wore a walking boot at Friday's practice, and head coach Rick Carlisle estimated a 10-to-12-week absence while treatment options are still being evaluated.",
+      "teams": [
+        "IND"
+      ],
+      "time": "12:05",
+      "top": false,
+      "ts": "2026-12-03T12:05:44+09:00",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/quenton-jackson-questionable-to-return-vs-hawks"
+    },
+    {
       "category": "怪我",
       "date": "2026-12-03",
       "headline": "マティス・サイブル、肋骨を痛めて木曜ペリカンズ戦に復帰せず",
