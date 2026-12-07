@@ -1,23 +1,15 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T03:15:00+09:00",
- "edition": "2026-12-07_01_15PM",
+ "updatedAt": "2026-12-08T07:30:00+09:00",
+ "edition": "2026-12-07_05_30PM",
  "teams": {
   "MIA": [
    {
     "name": "ヤニス・アデトクンボ",
     "nameEn": "Giannis Antetokounmpo",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "Left Toe Soreness",
     "reasonJa": "左つま先の痛み",
-    "lastSeen": "2026-12-08"
-   },
-   {
-    "name": "ペレ・ラーソン",
-    "nameEn": "Pelle Larsson",
-    "status": "Probable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
     "lastSeen": "2026-12-08"
    }
   ],
@@ -265,6 +257,58 @@
     "reason": "Left Achilles Soreness",
     "reasonJa": "左アキレス腱の痛み",
     "lastSeen": "2026-12-08"
+   }
+  ],
+  "ATL": [
+   {
+    "name": "エイサ・ニューウェル",
+    "nameEn": "Asa Newell",
+    "status": "Out",
+    "reason": "Left Great Toe Surgery",
+    "reasonJa": "左母趾の手術",
+    "lastSeen": "2026-12-08",
+    "outlook": "左母趾の手術で、再評価は2027年3月17日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around March 17, 2027 after left great toe surgery (ESPN estimate)"
+   },
+   {
+    "name": "CJ・マッカラム",
+    "nameEn": "CJ McCollum",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-08",
+    "outlook": "少なくとも4週間の離脱、復帰は12月19日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 19 after missing at least four weeks (ESPN estimate)"
+   },
+   {
+    "name": "ヘンリ・ヴェーサル",
+    "nameEn": "Henri Veesaar",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-08",
+    "outlook": "右前十字靭帯断裂で今季絶望",
+    "outlookEn": "Out for the season with a torn right ACL"
+   },
+   {
+    "name": "ルーゲンツ・ドート",
+    "nameEn": "Luguentz Dort",
+    "status": "Out",
+    "reason": "Left Shoulder AC Joint Sprain",
+    "reasonJa": "左肩AC関節捻挫",
+    "lastSeen": "2026-12-08",
+    "outlook": "12月15〜18日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Dec. 15-18"
+   },
+   {
+    "name": "ムハメド・ゲイェ",
+    "nameEn": "Mouhamed Gueye",
+    "status": "Out",
+    "reason": "Left Foot Fracture",
+    "reasonJa": "左足の骨折",
+    "lastSeen": "2026-12-08",
+    "outlook": "12月12日頃に再評価の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around Dec. 12 (ESPN estimate)"
    }
   ],
   "PHX": [
@@ -851,48 +895,6 @@
     "reason": "Low Back/Sciatica Management",
     "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-03"
-   }
-  ],
-  "ATL": [
-   {
-    "name": "エイサ・ニューウェル",
-    "nameEn": "Asa Newell",
-    "status": "Out",
-    "reason": "Left Great Toe Surgery",
-    "reasonJa": "左母趾の手術",
-    "lastSeen": "2026-12-05",
-    "outlook": "左母趾の手術で、再評価は2027年3月17日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around March 17, 2027 after left great toe surgery (ESPN estimate)"
-   },
-   {
-    "name": "CJ・マッカラム",
-    "nameEn": "CJ McCollum",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-05",
-    "outlook": "少なくとも4週間の離脱、復帰は12月19日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 19 after missing at least four weeks (ESPN estimate)"
-   },
-   {
-    "name": "ヘンリ・ヴェーサル",
-    "nameEn": "Henri Veesaar",
-    "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
-    "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-05",
-    "outlook": "右前十字靭帯断裂で今季絶望",
-    "outlookEn": "Out for the season with a torn right ACL"
-   },
-   {
-    "name": "ムハメド・ゲイェ",
-    "nameEn": "Mouhamed Gueye",
-    "status": "Out",
-    "reason": "Left Foot Fracture",
-    "reasonJa": "左足の骨折",
-    "lastSeen": "2026-12-05",
-    "outlook": "12月12日頃に再評価の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around Dec. 12 (ESPN estimate)"
    }
   ],
   "SAS": [
