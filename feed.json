@@ -2394,8 +2394,14 @@
    "category": "怪我",
    "minor": true,
    "top": false,
-   "summary": "ティンバーウルブズのジェイレン・クラーク（ハムストリング）とドンテ・ディビンチェンゾ（アキレス腱）が、Gリーグのアイオワ・ウルブズへ派遣された。RotoWireが米月曜（日本時間8日火曜）の動きとして伝えた。復帰時期は示されていない。",
-   "summaryEn": "Timberwolves guards Jaylen Clark (hamstring) and Donte DiVincenzo (Achilles) were assigned to the G League's Iowa Wolves on Monday, according to RotoWire. No return timeline was given."
+   "summary": "ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習する。チームが発表したもので、両者とも近いうちにリコールされる見込みとされる。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
+   "summaryEn": "Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both are expected to be recalled in the near future. DiVincenzo is reportedly targeting a return sometime in January.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
+    }
+   ]
   },
   {
    "id": "gh-20261208-trayce-jackson-davis-ankle",
@@ -2468,6 +2474,6 @@
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-08T03:24:16+09:00",
+ "updatedAt": "2026-12-08T04:32:56+09:00",
  "version": 1
 }
