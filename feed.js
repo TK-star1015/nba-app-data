@@ -1,6 +1,38 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261206-gossip-arenas-shaq-johnson",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ギルバート・アリーナス、シャキール・オニールの比較に反撃「運転していたのは俺だ」",
+      "headlineEn": "Gilbert Arenas fires back at Shaquille O'Neal: 'I drove the whip'",
+      "summary": "シャキール・オニールが通算成績でエディ・ジョンソンを上とした投稿に、ギルバート・アリーナスが配信で反撃した。アリーナスはオールスター選出回数などを挙げ、「後部座席ではなく、運転していたのは俺だ」と主張した。",
+      "summaryEn": "Gilbert Arenas hit back on a livestream after Shaquille O'Neal sided with Eddie Johnson on career totals, citing his All-Star selections and saying he was the driver, not a backseat passenger.",
+      "date": "2026-12-06",
+      "ts": "2026-12-06T12:57:30+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-drove-the-whip-gilbert-arenas-fires-back-at-shaquille-oneal-over-eddie-johnson-comparison-with-career-breakdown/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-gossip-sengun-mvp-chants",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "アルペレン・シェングン、35得点で「MVP」コール「ファンは一年中素晴らしい」",
+      "headlineEn": "Alperen Sengun hears MVP chants after 35 points: 'Fans have been amazing'",
+      "summary": "サンズ戦で35得点12リバウンド8アシストを記録したアルペレン・シェングンに、ロケッツファンから「MVP」コールが送られた。シェングンは「ファンはホームでもアウェーでも一年中素晴らしい。勝ててうれしい」と語った。",
+      "summaryEn": "Rockets fans showered Alperen Sengun with MVP chants after his 35-point, 12-rebound, 8-assist game against the Suns. Sengun said the fans have been amazing all year, home and away.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T11:05:09+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/houston-rockets/alperen-sengun-reacts-to-mvp-chants/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261207-jamal-murray-ankle-exit",
       "level": "reported",
       "teams": [
@@ -2468,6 +2500,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T16:27:00+09:00",
+  "updatedAt": "2026-12-07T17:22:23+09:00",
   "version": 1
 };
