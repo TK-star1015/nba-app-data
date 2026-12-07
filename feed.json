@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-davis-defends-trae-young",
+      "level": "reported",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、トレイ・ヤングを擁護　「勝っていれば批判はなかった」",
+      "headlineEn": "Anthony Davis defends Trae Young: criticism would not exist if Wizards were winning",
+      "date": "2026-12-07",
+      "time": "11:50",
+      "ts": "2026-12-07T11:50:00+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n42d656pls2f",
+      "reporter": "Michael Scotto",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "アンソニー・デイビスはトレイ・ヤングについて、チームが負け越しているから批判されているだけで、勝ちが多ければ言われていなかったはずだと擁護した。その流れは自分たちで変えるとし、ロッカールームはヤングの価値を分かっていると語った。",
+      "summaryEn": "Anthony Davis defended Trae Young, saying the criticism exists only because the team is losing and would not be there if they were winning more games. Davis said they will change that narrative and that the locker room knows what it has in Young."
+    },
+    {
       "id": "gh-20261207-doncic-exits-thunder",
       "level": "reported",
       "teams": [
@@ -2325,6 +2345,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T11:42:56+09:00",
+  "updatedAt": "2026-12-07T12:07:57+09:00",
   "version": 1
 }
