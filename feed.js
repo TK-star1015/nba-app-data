@@ -1,6 +1,34 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-players-of-week-sengun-wagner",
+      "date": "2026-12-08",
+      "time": "05:36",
+      "ts": "2026-12-08T05:36:00+09:00",
+      "level": "reported",
+      "category": "話題",
+      "teams": [
+        "HOU",
+        "ORL"
+      ],
+      "headline": "アルペレン・シェングンが西地区、フランツ・ワグナーが東地区の週間MVPに選出",
+      "headlineEn": "Alperen Sengun, Franz Wagner named Players of the Week",
+      "summary": "ロケッツのアルペレン・シェングンが西地区、マジックのフランツ・ワグナーが東地区の週間MVP（第7週、11月30日〜12月6日）に選ばれた。シェングンは平均27.0得点・8.3リバウンド・8.0アシストでチームの3勝に貢献し、ワグナーは平均31.5得点・9.5リバウンド・6.5アシストでマジックを2勝0敗に導いた。",
+      "summaryEn": "Rockets center Alperen Sengun was named Western Conference Player of the Week and Magic forward Franz Wagner won the award in the East for Week 7 (Nov. 30-Dec. 6). Sengun averaged 27.0 points, 8.3 rebounds and 8.0 assists in three wins, while Wagner averaged 31.5 points, 9.5 rebounds and 6.5 assists as Orlando went 2-0.",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/alperen-sengun-franz-wagner-named-players-of-the-week.html",
+      "reporter": "Rory Maher",
+      "top": false,
+      "roomHeads": {
+        "HOU": "アルペレン・シェングンが西地区の週間MVPに選出",
+        "ORL": "フランツ・ワグナーが東地区の週間MVPに選出"
+      },
+      "roomHeadsEn": {
+        "HOU": "Alperen Sengun named Western Conference Player of the Week",
+        "ORL": "Franz Wagner named Eastern Conference Player of the Week"
+      }
+    },
+    {
       "id": "gh-20261208-plumlee-waived-kings",
       "level": "reported",
       "teams": [
@@ -2284,6 +2312,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T05:42:49+09:00",
+  "updatedAt": "2026-12-08T06:42:00+09:00",
   "version": 1
 };
