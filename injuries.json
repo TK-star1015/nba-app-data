@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T08:15:00+09:00",
- "edition": "2026-12-07_06_15PM",
+ "updatedAt": "2026-12-08T08:45:00+09:00",
+ "edition": "2026-12-07_06_45PM",
  "teams": {
   "MIA": [
    {
@@ -79,14 +79,6 @@
     "lastSeen": "2026-12-08",
     "outlook": "12月12日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 12"
-   },
-   {
-    "name": "コービー・ホワイト",
-    "nameEn": "Coby White",
-    "status": "Questionable",
-    "reason": "Low Back Soreness",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2026-12-08"
    }
   ],
   "TOR": [
@@ -187,7 +179,7 @@
    {
     "name": "ジョシュ・ギディ",
     "nameEn": "Josh Giddey",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-08"
