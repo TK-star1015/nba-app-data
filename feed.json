@@ -2298,6 +2298,37 @@
       "top": false,
       "summary": "マーベリックスは、センターのムサ・シセをGリーグのテキサス・レジェンズへ派遣したと発表した。発表はチームPRによるもので、HoopsHypeが伝えた。",
       "summaryEn": "The Mavericks assigned center Moussa Cisse to the G League's Texas Legends. The move was announced by the team's PR account and relayed by HoopsHype."
+    },
+    {
+      "id": "gh-20261207-rss-central-notes-wilson",
+      "level": "rumor",
+      "teams": [
+        "CHI",
+        "DET",
+        "IND"
+      ],
+      "headline": "ブルズ、ケイレブ・ウィルソン不在でも上昇　ピストンズはアサー・トンプソンに攻撃を委ねる　ペイサーズはクエントン・ジャクソン離脱で層に課題",
+      "headlineEn": "Bulls rise without Caleb Wilson; Pistons lean on Ausar Thompson; Pacers' depth tested by Quenton Jackson injury",
+      "date": "2026-12-07",
+      "time": "12:04",
+      "ts": "2026-12-07T12:04:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ブルズは右手を骨折したケイレブ・ウィルソンを欠きながら直近10試合で6勝4敗と調子を上げている。ピストンズはケイド・カニングハム不在時にアサー・トンプソンへ攻撃の起点を任せ、トンプソンは18得点、13リバウンド、10アシストを記録した。ペイサーズはジョーンズ骨折で10〜12週間の離脱が見込まれるクエントン・ジャクソンの穴埋めとして、ケリー・ウーブレJr.を控えのシューティングガードに回す見通しだ。",
+      "summaryEn": "The Bulls have gone 6-4 in their last 10 games despite Caleb Wilson being sidelined with a broken right hand. The Pistons have let Ausar Thompson drive the offense during Cade Cunningham's absence, and Thompson responded with 18 points, 13 rebounds and 10 assists. Indiana plans to use Kelly Oubre Jr. as its backup shooting guard while Quenton Jackson misses an expected 10 to 12 weeks with a Jones fracture.",
+      "roomHeads": {
+        "CHI": "ブルズ、ケイレブ・ウィルソン不在でも直近10試合で6勝4敗",
+        "DET": "ピストンズ、アサー・トンプソンに攻撃の起点を委ねる",
+        "IND": "ペイサーズ、クエントン・ジャクソン離脱でバックコートの層に課題"
+      },
+      "roomHeadsEn": {
+        "CHI": "Bulls go 6-4 in last 10 without Caleb Wilson",
+        "DET": "Pistons let Ausar Thompson drive the offense",
+        "IND": "Pacers' backcourt depth tested by Quenton Jackson injury"
+      }
     }
   ],
   "retracted": [
@@ -2345,6 +2376,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T12:07:57+09:00",
+  "updatedAt": "2026-12-07T12:35:42+09:00",
   "version": 1
 }
