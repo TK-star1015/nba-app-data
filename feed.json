@@ -1,6 +1,22 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-jordan-legacy-fund-donation",
+      "level": "reported",
+      "teams": [],
+      "headline": "マイケル・ジョーダン、元選手支援基金に2000万ドル寄付　「The Jordan Assist」創設",
+      "headlineEn": "Michael Jordan donates $20 million to NBA Players Legacy Fund, launching The Jordan Assist",
+      "date": "2026-12-07",
+      "time": "22:01",
+      "ts": "2026-12-07T22:01:51+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/michael-jordan-donates-20-million-130151493.html",
+      "category": "話題",
+      "top": false,
+      "summary": "マイケル・ジョーダンは、NBAと選手会などが運営するNBA Players Legacy Fundに2000万ドルを寄付した。「The Jordan Assist」と名付けられた取り組みでは、元選手向けの予防的健康診断やメンタルヘルス支援を始め、基金のデジタル基盤も刷新する。寄付はジョーダン自身がNBAと選手会に提案したものだという。",
+      "summaryEn": "Michael Jordan donated $20 million to the NBA Players Legacy Fund, jointly funded by the NBA and the players association. The initiative, called The Jordan Assist, will launch preventative health screenings and dedicated mental health support for former players and overhaul the fund's digital system. Jordan approached both groups with the idea himself."
+    },
+    {
       "id": "gh-20261207-jamal-murray-ankle-exit",
       "level": "reported",
       "teams": [
@@ -2296,6 +2312,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T17:22:23+09:00",
+  "updatedAt": "2026-12-07T22:40:44+09:00",
   "version": 1
 }
