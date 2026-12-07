@@ -2261,6 +2261,23 @@ window.NBA_FEED = {
       ],
       "top": false,
       "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
+      "id": "gh-20261207-cisse-assigned-legends",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズへ派遣",
+      "headlineEn": "Mavericks assign Moussa Cisse to G League's Texas Legends",
+      "date": "2026-12-07",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/06/the-dallas-mavericks-have-assigned-center-moussa-cisse/93122443007/",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスは、センターのムサ・シセをGリーグのテキサス・レジェンズへ派遣したと発表した。発表はチームPRによるもので、HoopsHypeが伝えた。",
+      "summaryEn": "The Mavericks assigned center Moussa Cisse to the G League's Texas Legends. The move was announced by the team's PR account and relayed by HoopsHype."
     }
   ],
   "retracted": [
@@ -2308,7 +2325,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T11:36:11+09:00",
+  "updatedAt": "2026-12-07T11:42:56+09:00",
   "version": 1
-}
-;
+};
