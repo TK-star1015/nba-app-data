@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-rss-pacific-notes",
+      "level": "rumor",
+      "teams": [
+        "SAC",
+        "PHX",
+        "GSW"
+      ],
+      "headline": "キングス、マイク・ウッドソン暫定HCが立て直しへ　サンズGMはマイルズ・ブリッジスの貢献を評価",
+      "headlineEn": "Kings interim coach Mike Woodson tasked with turnaround; Suns GM praises Miles Bridges' impact",
+      "date": "2026-12-07",
+      "time": "09:00",
+      "ts": "2026-12-07T09:00:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ダグ・クリスティHC解任を受けてキングスの暫定HCに就いたマイク・ウッドソンは、残りのシーズンでチームを立て直す役割を担い、若手ダリウス・エイカフJr.の育成とベテランのリーダーシップを求めている。サンズのブライアン・グレゴリーGMは、数字は落ちているもののマイルズ・ブリッジスの守備リバウンドなどでの貢献に満足していると語った。デジョンテ・マレー獲得はサンズのポイントガード探しの限界を示すものだったとの分析も紹介されている。ステフィン・カリーは腹斜筋の肉離れで約1か月欠場していたが、月曜の復帰が見込まれている。",
+      "summaryEn": "Mike Woodson, named the Kings' interim head coach after Doug Christie's dismissal, is tasked with getting the most out of the roster for the rest of the season, developing rookie Darius Acuff Jr. and demanding leadership from the veterans. Suns general manager Brian Gregory said the team is pleased with Miles Bridges' impact, especially on the defensive glass, despite his numbers being down. The Dejounte Murray trade is also analyzed as showing how limited Phoenix was in its search for a starting point guard. Stephen Curry is expected to return Monday after missing nearly a month with an oblique abdominal tear.",
+      "roomHeads": {
+        "SAC": "キングス、マイク・ウッドソン暫定HCが立て直しへ",
+        "PHX": "サンズGM、マイルズ・ブリッジスの貢献を評価　マレー獲得の分析も",
+        "GSW": "ステフィン・カリー、月曜の復帰見込み"
+      },
+      "roomHeadsEn": {
+        "SAC": "Kings interim coach Mike Woodson tasked with turnaround",
+        "PHX": "Suns GM praises Miles Bridges' impact; Murray trade analyzed",
+        "GSW": "Stephen Curry expected to return Monday"
+      }
+    },
+    {
       "id": "gh-20261207-rss-atlantic-notes",
       "level": "rumor",
       "teams": [
@@ -2416,6 +2447,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T08:18:20+09:00",
+  "updatedAt": "2026-12-07T10:08:05+09:00",
   "version": 1
 }
