@@ -1,6 +1,202 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-plumlee-waived-kings",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、メイソン・プラムリーを解雇",
+      "headlineEn": "Kings waive Mason Plumlee",
+      "date": "2026-12-08",
+      "time": "05:31",
+      "ts": "2026-12-08T05:31:16+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n446hte5as2p",
+      "reporter": "Michael Scotto",
+      "category": "契約",
+      "top": false,
+      "summary": "サクラメント・キングスは、センターのメイソン・プラムリーを解雇したと発表した。マイケル・スコット記者が伝えた。プラムリーの契約は無保証だった。",
+      "summaryEn": "The Sacramento Kings announced they have waived center Mason Plumlee, Michael Scotto reported. Plumlee’s contract was non-guaranteed.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-waive-mason-plumlee.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-rss-heat-notes",
+      "level": "rumor",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート、デイビオン・ミッチェルの次契約は今季年俸の2倍超か　ライアン・コンウェルがローテーション入り　ティム・ハーダウェイJr.は出場機会減",
+      "headlineEn": "Heat's Davion Mitchell could more than double his salary on next deal; Ryan Conwell joins rotation; Tim Hardaway Jr. playing less",
+      "date": "2026-12-08",
+      "time": "05:00",
+      "ts": "2026-12-08T05:00:42+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/heat-notes-mitchell-conwell-hardaway-larsson-giannis.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "デイビオン・ミッチェルは21試合で平均16.7得点、8.9アシストとキャリア最高の滑り出しで、今季1240万ドルから2027年の次契約では年俸が2倍を超え、3倍に近づく可能性もあるとされる。ルーキーのライアン・コンウェルはエネルギーと守備、外角のシュートでローテーション入りし、ティム・ハーダウェイJr.の出場機会は想定より減っているという。",
+      "summaryEn": "Davion Mitchell is off to a career-best start, averaging 16.7 points and 8.9 assists through 21 games, and could more than double his current $12.4MM salary on his next contract in 2027. Rookie Ryan Conwell has become part of Miami's rotation with his energy, defense and floor spacing, while Tim Hardaway Jr. has played less than expected."
+    },
+    {
+      "id": "gh-20261208-trayce-jackson-davis-ankle",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "トレイス・ジャクソン＝デイビス、左足首捻挫で少なくとも2週間離脱　2週間後に再評価",
+      "headlineEn": "Trayce Jackson-Davis out at least two weeks with left ankle sprain, re-evaluated in two weeks",
+      "date": "2026-12-08",
+      "time": "02:46",
+      "ts": "2026-12-08T02:46:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-trayce-jackson-davis-ankle-out-at-least-two-weeks.html",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのトレイス・ジャクソン＝デイビスは、スパーズ戦で左足首を捻挫し、少なくとも2週間欠場する。チーム発表をスポーツネットのマイケル・グレンジ記者が伝えたもので、2週間後に再評価を受ける。今季は15試合で平均3.3得点、2.9リバウンドを記録し、主に控えビッグとして起用されている。",
+      "summaryEn": "Raptors big man Trayce Jackson-Davis will miss at least two weeks after suffering a left ankle sprain in the loss to the Spurs, the team announced, according to Sportsnet's Michael Grange. He will be re-evaluated in two weeks. Jackson-Davis is averaging 3.3 points and 2.9 rebounds in 15 games this season, playing primarily as a backup big.",
+      "related": [
+        {
+          "label": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nba/article/raptors-trayce-jackson-davis-to-miss-at-least-two-weeks-with-ankle-injury/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-mathurin-matkovic-out-warriors",
+      "date": "2026-12-08",
+      "time": "02:30",
+      "ts": "2026-12-08T02:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CHI",
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場　ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ",
+      "headlineEn": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out; Norman Powell out for Monday vs. Nets with right hamstring strain",
+      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）が、米月曜（日本時間8日火曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）でクエスチョナブルからアウトに格下げされ、カルロ・マトコビッチ（左アキレス腱の痛み）もプロバブルからアウトとなった。 ブルズのノーマン・パウエル（右ハムストリングの肉離れ）が、米月曜（日本時間8日火曜）のネッツ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）で、ダウトフルからアウトに格下げされた。",
+      "summaryEn": "Pelicans swingman Bennedict Mathurin (left plantar fasciitis) will miss Monday's game against Golden State (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded Mathurin from questionable to out, and Karlo Matkovic (left Achilles soreness) from probable to out. Bulls swingman Norman Powell (right hamstring strain) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded him from doubtful to out.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf",
+      "top": false,
+      "minor": true,
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場",
+        "CHI": "ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out",
+        "CHI": "Norman Powell out for Monday vs. Nets with right hamstring strain"
+      }
+    },
+    {
+      "id": "gh-20261208-rss-sixers-notes",
+      "level": "rumor",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "シクサーズ、VJ・エッジコムは補完役でも将来の柱　マキシーとサイモンズの同時起用は課題　次戦はフルロスターの可能性",
+      "headlineEn": "Sixers see VJ Edgecombe as future cornerstone in complementary role; Maxey-Simons pairing questioned; full roster possible next game",
+      "date": "2026-12-08",
+      "time": "01:59",
+      "ts": "2026-12-08T01:59:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-edgecombe-simons-injuries-bona.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "VJ・エッジコムは著名なチームメートの横で補完的な役割を担いながら、ジョエル・エンビードから将来の柱と評価されている。タイリース・マキシーとアンファニー・サイモンズの同時起用時はネットレーティングがマイナス6.9、100ポゼッション当たり119.7失点で、起用時間の制限が提言された。アリエル・ハクポーティを除けば日本時間金曜のピストンズ戦にフルロスターで臨める可能性があり、アデム・ボナは首の捻挫から復帰後に改善しているという。",
+      "summaryEn": "VJ Edgecombe has settled into a complementary role alongside Philadelphia's more heralded players, with Joel Embiid calling him the future of the organization. Lineups featuring Tyrese Maxey and Anfernee Simons together have a minus-6.9 net rating and allow 119.7 points per 100 possessions, prompting a suggestion to limit their shared minutes. Aside from Ariel Hukporti, the Sixers could have a full roster Thursday against Detroit, and Adem Bona has improved since returning from a neck sprain."
+    },
+    {
+      "id": "gh-20261206-larsson-court-work",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ペレ・ラーソン、8日（火）ペイサーズ戦はプロバブルに格上げ　右足首捻挫から復帰へ",
+      "headlineEn": "Pelle Larsson upgraded to probable for Monday at Pacers after right ankle sprain",
+      "date": "2026-12-08",
+      "time": "01:15",
+      "ts": "2026-12-08T01:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_11_15AM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのペレ・ラーソン（右足首捻挫）が、米月曜（日本時間8日火曜）のペイサーズ戦でプロバブルに格上げされた。NBA公式インジャリーレポート（米東部時間12月7日午前11時15分版）で、クエスチョナブルから引き上げられた。ラーソンは練習でコートワークに復帰しており、復帰が見込まれていた。",
+      "summaryEn": "Heat swingman Pelle Larsson (right ankle sprain) has been upgraded to probable for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (11:15 a.m. ET edition, Dec. 7) raised him from questionable. Larsson had returned to court work in practice and was expected to play.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-dort-ac-joint-sprain",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ルーゲンツ・ドート、左肩AC関節捻挫と診断　7〜10日後に再評価",
+      "headlineEn": "Luguentz Dort diagnosed with left shoulder AC joint sprain, re-evaluated in 7-10 days",
+      "date": "2026-12-08",
+      "time": "01:04",
+      "ts": "2026-12-08T01:04:07+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": true,
+      "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
+      "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/luguentz-dort-to-miss-at-least-7-10-days-with-shoulder-sprain.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-lively-noncontact-practice",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、チーム練習の非接触部分に参加　2週間後に再評価へ",
+      "headlineEn": "Dereck Lively II progresses to non-contact portions of team practice, to be re-evaluated in two weeks",
+      "date": "2026-12-08",
+      "time": "00:05",
+      "ts": "2026-12-08T00:05:10+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43maoyehc2z",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスによると、デレック・ライブリー2世は個人のオンコートワークアウトを続けてきたが、チーム練習の非接触部分に参加できる段階まで進んだ。2週間後に改めて再評価を受ける予定だ。",
+      "summaryEn": "The Mavericks say Dereck Lively II had been participating in individual on-court workouts and has now progressed to non-contact portions of team practices. He will be re-evaluated again in two weeks.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261208-gossip-quickley-viral-video",
       "level": "gossip",
       "teams": [
@@ -52,83 +248,44 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261208-mathurin-matkovic-out-warriors",
-      "date": "2026-12-08",
-      "time": "02:30",
-      "ts": "2026-12-08T02:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CHI",
-        "NOP"
-      ],
-      "headline": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場　ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ",
-      "headlineEn": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out; Norman Powell out for Monday vs. Nets with right hamstring strain",
-      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）が、米月曜（日本時間8日火曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）でクエスチョナブルからアウトに格下げされ、カルロ・マトコビッチ（左アキレス腱の痛み）もプロバブルからアウトとなった。 ブルズのノーマン・パウエル（右ハムストリングの肉離れ）が、米月曜（日本時間8日火曜）のネッツ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）で、ダウトフルからアウトに格下げされた。",
-      "summaryEn": "Pelicans swingman Bennedict Mathurin (left plantar fasciitis) will miss Monday's game against Golden State (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded Mathurin from questionable to out, and Karlo Matkovic (left Achilles soreness) from probable to out. Bulls swingman Norman Powell (right hamstring strain) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded him from doubtful to out.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf",
-      "top": false,
-      "minor": true,
-      "roomHeads": {
-        "NOP": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場",
-        "CHI": "ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ"
-      },
-      "roomHeadsEn": {
-        "NOP": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out",
-        "CHI": "Norman Powell out for Monday vs. Nets with right hamstring strain"
-      }
-    },
-    {
-      "id": "gh-20261206-larsson-court-work",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ペレ・ラーソン、8日（火）ペイサーズ戦はプロバブルに格上げ　右足首捻挫から復帰へ",
-      "headlineEn": "Pelle Larsson upgraded to probable for Monday at Pacers after right ankle sprain",
-      "date": "2026-12-08",
-      "time": "01:15",
-      "ts": "2026-12-08T01:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_11_15AM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ヒートのペレ・ラーソン（右足首捻挫）が、米月曜（日本時間8日火曜）のペイサーズ戦でプロバブルに格上げされた。NBA公式インジャリーレポート（米東部時間12月7日午前11時15分版）で、クエスチョナブルから引き上げられた。ラーソンは練習でコートワークに復帰しており、復帰が見込まれていた。",
-      "summaryEn": "Heat swingman Pelle Larsson (right ankle sprain) has been upgraded to probable for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (11:15 a.m. ET edition, Dec. 7) raised him from questionable. Larsson had returned to court work in practice and was expected to play.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-lively-noncontact-practice",
+      "id": "gh-20261208-clark-divincenzo-iowa-assignment",
       "level": "reported",
       "teams": [
-        "DAL"
+        "MIN"
       ],
-      "headline": "デレック・ライブリー2世、チーム練習の非接触部分に参加　2週間後に再評価へ",
-      "headlineEn": "Dereck Lively II progresses to non-contact portions of team practice, to be re-evaluated in two weeks",
+      "headline": "ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣",
+      "headlineEn": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves",
       "date": "2026-12-08",
-      "time": "00:05",
-      "ts": "2026-12-08T00:05:10+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43maoyehc2z",
-      "reporter": "Michael Scotto",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
       "category": "怪我",
-      "top": false,
       "minor": true,
-      "summary": "マーベリックスによると、デレック・ライブリー2世は個人のオンコートワークアウトを続けてきたが、チーム練習の非接触部分に参加できる段階まで進んだ。2週間後に改めて再評価を受ける予定だ。",
-      "summaryEn": "The Mavericks say Dereck Lively II had been participating in individual on-court workouts and has now progressed to non-contact portions of team practices. He will be re-evaluated again in two weeks.",
+      "top": false,
+      "summary": "ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習した。練習後、両者ともリコールされたとチームが確認した。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
+      "summaryEn": "Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both were recalled following the practice, the team confirmed. DiVincenzo is reportedly targeting a return sometime in January.",
       "related": [
         {
           "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
+          "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261207-rss-nba-euroleague-deal",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBAとユーロリーグの合意は困難との見方　ユーロリーグ側の対案はシルバーコミッショナーの期待に届かず",
+      "headlineEn": "Deal between NBA and EuroLeague appears unlikely as counteroffer falls short of Adam Silver's expectations",
+      "date": "2026-12-07",
+      "time": "23:59",
+      "ts": "2026-12-07T23:59:41+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/deal-between-nba-euroleague-appears-unlikely.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ユーロリーグがNBAに提示した最近の対案は、アダム・シルバーコミッショナーの期待には遠く及ばないという。ファンや資金、チーム、選手を巡る激しい争いを招かない形での合意は、もはや想像しにくいとの見方が伝えられている。",
+      "summaryEn": "A recent counteroffer the EuroLeague made to the NBA reportedly falls far short of commissioner Adam Silver's expectations. It is now difficult to envision an agreement that would not set off a fractious battle over fans, money, teams and players."
     },
     {
       "id": "gh-20261207-rss-nuggets-notes",
@@ -1931,281 +2088,6 @@ window.NBA_FEED = {
     },
     {
       "category": "話題",
-      "date": "2026-12-04",
-      "headline": "キングスがマリク・モンクに罰金処分　月曜ペリカンズ戦で出場を拒否とシャムズ報道",
-      "headlineEn": "Kings fined Malik Monk after he refused to check into Monday's game vs. Pelicans, per Shams",
-      "id": "gh-20261204-malik-monk-fined",
-      "level": "reported",
-      "minor": false,
-      "related": [
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288488/Kings-GM-Scott-Perry-Calls-Refusing-To-Enter-Game-Not-Acceptable-Amid-Malik-Monk-Report"
-        },
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/jameshamnba.bsky.social/post/3n3uryg3u2c25"
-        },
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50687617/tight-ankle-kept-kings-g-monk-entering-christie-finale"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
-        }
-      ],
-      "reporter": "Shams Charania",
-      "sourceName": "Hoops Rumors",
-      "summary": "ESPNのシャムズ・シャラニア記者によると、キングスのマリク・モンクは月曜のペリカンズ戦で途中出場を拒否し、チームから「軽微な」罰金を科された。モンクはその試合と水曜のサンズ戦を欠場し、今季初のDNP-CDが2試合続いた。今季のモンクは平均8.2得点、フィールドゴール成功率38.3%とルーキーイヤー以来の低調で、2024年に結んだ4年7800万ドルの契約3年目を迎えている。GMのスコット・ペリー氏は木曜、試合への出場拒否は「受け入れられない」と述べ、モンクの処遇は新任のウッドソン暫定HCに委ねるとした。モンク本人は、足首が張って出場する準備ができていないと感じ、「チームのためにならないと思い、断ってウォームアップの時間をくれと伝えた」と説明している。その後モンクは、ファンとサクラメントの街へ謝罪し、番号を呼ばれたら出場するのが仕事だと述べた。",
-      "summaryEn": "According to ESPN's Shams Charania, Kings guard Malik Monk refused to check into Monday's game against the Pelicans, and the team assessed him a 'minimal' fine. Monk sat out that game and Wednesday's contest in Phoenix, his first two DNP-CDs of the season. He is averaging just 8.2 points on 38.3% shooting, his lowest scoring output since his rookie year, in the third season of the four-year, $78 million contract he signed in 2024. Kings GM Scott Perry said Thursday that refusing to enter a game is 'not acceptable,' adding that Monk's role now rests with interim coach Mike Woodson. Monk himself said his ankle had tightened up, he did not feel ready to play, and he asked for time to warm up instead. Monk later apologized to Kings fans and the city of Sacramento, saying it is his job to enter the game when his number is called.",
-      "teams": [
-        "SAC"
-      ],
-      "time": "06:05",
-      "top": false,
-      "ts": "2026-12-04T06:05:26+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/malik-monk-reportedly-fined-by-kings.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-04",
-      "headline": "ロバート・ウィリアムズ3世、金曜ジャズ戦は欠場へ　胃腸炎のため　クリス・ヤングブラッド、金曜ジャズ戦は出場可能へ　右かかとの打撲から",
-      "headlineEn": "Robert Williams III out for Thursday vs. Jazz with gastrointestinal illness; Chris Youngblood available for Thursday vs. Jazz after right heel contusion",
-      "id": "gh-20261204-williams-out-jazz",
-      "level": "official",
-      "minor": true,
-      "sourceName": "NBA公式レポート",
-      "summary": "ブレイザーズのロバート・ウィリアムズ3世が胃腸炎のため、米木曜（日本時間金曜）のジャズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月3日午後4時版）で出場可否未定から欠場へ格下げされた。 ブレイザーズのクリス・ヤングブラッドが右かかとの打撲／骨挫傷から、米木曜（日本時間金曜）のジャズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後4時版）で出場可否未定から格上げされた。",
-      "summaryEn": "Trail Blazers center Robert Williams III is out for Thursday's game against the Jazz (Friday JST) with a gastrointestinal illness, downgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 3). Trail Blazers guard Chris Youngblood is available for Thursday's game against the Jazz (Friday JST) after a right heel contusion / bone bruise, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 3).",
-      "teams": [
-        "POR"
-      ],
-      "time": "06:00",
-      "top": false,
-      "ts": "2026-12-04T06:00:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_04_00PM.pdf"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-04",
-      "headline": "レナード・ミラー、金曜キャバリアーズ戦は出場可能へ　ハムストリングの負傷から",
-      "headlineEn": "Leonard Miller available for Thursday vs. Cavaliers after hamstring injury",
-      "id": "gh-20261203-miller-questionable-cavaliers",
-      "level": "official",
-      "minor": true,
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/leonard-miller-injury-probable-for-thursday-542100"
-        }
-      ],
-      "sourceName": "NBA公式レポート",
-      "summary": "ブルズのレナード・ミラーがハムストリングの負傷のため、米木曜（日本時間金曜）のキャバリアーズ戦は出場可能となった。NBA公式インジャリーレポート（米東部時間12月3日午後1時版）で出場見込みから格上げされた。同じ試合ではノーマン・パウエルも右ハムストリングの肉離れで欠場が決まっている。",
-      "summaryEn": "Bulls forward Leonard Miller is available for Thursday's game against the Cavaliers (Friday JST) after a hamstring injury, upgraded from probable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 3). Norman Powell has already been ruled out of the same game with a right hamstring strain.",
-      "teams": [
-        "CHI"
-      ],
-      "time": "03:00",
-      "top": false,
-      "ts": "2026-12-04T03:00:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-03_01_00PM.pdf"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "キングス、ダグ・クリスティHCを解任　2勝19敗でリーグ最下位　マイク・ウッドソン氏が暫定HCへ",
-      "headlineEn": "Kings fire head coach Doug Christie after 2-19 start; Mike Woodson named interim coach",
-      "id": "gh-20261204-kings-fire-doug-christie",
-      "level": "official",
-      "minor": false,
-      "related": [
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n3rr2jkh2g26"
-        },
-        {
-          "label": "X",
-          "url": "https://x.com/TheDougChristie/status/2128555965566099907"
-        },
-        {
-          "label": "NBC Sports Bay Area",
-          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/scott-perry-doug-christie-firing/1985423/"
-        }
-      ],
-      "sourceName": "キングス公式",
-      "summary": "キングスがダグ・クリスティHCの解任を正式に発表した。アソシエイトHCのマイク・ウッドソン氏が暫定HCに就く。キングスは2勝19敗でリーグ最下位に沈み、直近14試合で13敗と低迷していた。GMのスコット・ペリー氏はシーズン終了後に正式な後任探しを本格化させる見通しで、ESPNのシャムズ・シャラニア記者によるとトム・シボドー氏が有力候補とされている。クリスティ氏は解任後にSNSで声明を出し、選手・HCとして25年以上関わったサクラメントへの感謝を綴った。ペリー氏は解任の説明の中で、新人ダリウス・エイカフJr.について「彼を中心にチームを作ることが最優先だ」と明言し、その方針が後任探しの大きな指針になるとも語った。",
-      "summaryEn": "The Kings have officially announced the firing of head coach Doug Christie and named associate head coach Mike Woodson interim head coach. Sacramento is 2-19, worst in the league, having lost 13 of its last 14 games. General manager Scott Perry is expected to conduct an extensive search for a full-time replacement after the season, with Tom Thibodeau considered a strong candidate, according to ESPN's Shams Charania. Christie later posted a farewell letter on social media, thanking the team, the fans and the city of Sacramento. Explaining the decision, Perry said of rookie Darius Acuff Jr. that \"building around him is going to be our top priority,\" adding that it will help guide a big part of the coaching search.",
-      "teams": [
-        "SAC"
-      ],
-      "time": "02:53",
-      "top": false,
-      "ts": "2026-12-04T02:53:00+09:00",
-      "url": "https://www.nba.com/kings/news/doug-christie-relieved-as-kings-head-coach"
-    },
-    {
-      "category": "トレード",
-      "date": "2026-12-04",
-      "headline": "キングス、ラビーン、サボニス、モンクの3人をトレードで放出可能に　ダリウス・エイカフJr.中心に再建へ",
-      "headlineEn": "Kings expected to make LaVine, Sabonis and Monk available before trade deadline",
-      "id": "gh-20261204-kings-veterans-available",
-      "level": "rumor",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/11/zach-lavine-denies-report-that-he-wants-to-leave-kings.html"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288487/Kings-To-Shop-LaVine-Sabonis-Monk-As-Rebuild-Centers-On-Darius-Acuff-Jr"
-        },
-        {
-          "label": "TalkBasket",
-          "url": "https://www.talkbasket.net/231947-kings-gm-addresses-trade-rumors-involving-sabonis-lavine"
-        }
-      ],
-      "sourceName": "HoopsHype",
-      "summary": "クリスティHCの解任後もキングスの方針は変わらず、ダリウス・エイカフJr.を中心とした全面的な再建モードに入っている。ESPNによると、リーグ関係者はザック・ラビーン（今季約4,890万ドルの満了契約）、ドマンタス・サボニス（来季約4,860万ドルが残る）、マリク・モンク（来季約2,150万ドルの選手オプション付き）の3人がトレード期限までに放出可能とみており、GMのスコット・ペリー氏がロースターの再編を次の段階へ進めている。なおラビーン本人は11月28日に退団希望の報道を自ら否定している。GMのペリー氏は会見で、トレードに関する報道の多くは「フィクションだ」と述べ、3人の放出について肯定も否定もしなかった。",
-      "summaryEn": "The Kings remain in full rebuild mode around Darius Acuff Jr. even after firing Doug Christie. According to ESPN, league sources expect Zach LaVine (on an expiring deal worth about $48.9 million), Domantas Sabonis (owed about $48.6 million next season) and Malik Monk (holding a player option worth about $21.5 million for next season) to be available in trade talks leading up to the deadline, as GM Scott Perry moves the roster into the next stage of a rebuild. LaVine himself denied reports that he wants out on November 28. GM Scott Perry responded at a press conference, calling much of the trade speculation 'fictional' while neither confirming nor denying that the three veterans will be moved.",
-      "teams": [
-        "SAC"
-      ],
-      "time": "02:25",
-      "top": false,
-      "ts": "2026-12-04T02:25:00+09:00",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-04",
-      "headline": "ジョシュ・ハート、左ふくらはぎの張りから復帰",
-      "headlineEn": "Josh Hart returns from left calf tightness",
-      "id": "gh-20261204-hart-returns-calf",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "Hoops Rumors",
-      "summary": "左ふくらはぎの張りで2試合を欠場していたニックスのジョシュ・ハートが、12月3日（日本時間）のバックス戦で復帰した。ニックスは先発5人が7試合連続で揃っておらず、タウンズも同戦を直前で欠場した。",
-      "summaryEn": "Knicks guard Josh Hart returned against the Bucks on December 3 (Japan time) after missing two games with left calf tightness. New York has now gone seven straight games without its full starting lineup intact, and Karl-Anthony Towns was also a late scratch for the same game.",
-      "teams": [
-        "NYK"
-      ],
-      "time": "00:00",
-      "top": false,
-      "ts": "2026-12-04T00:00:52+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-brown-towns-wiseman-anunoby.html"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "マックス・ストラス、スウィフトのVIP席に出現しSNS騒然",
-      "headlineEn": "Max Strus spotted in Taylor Swift's suite, leaving fans baffled",
-      "id": "gh-20261205-gossip-strus-swift-suite",
-      "level": "gossip",
-      "sourceName": "Sportskeeda",
-      "summary": "チーフス対ラムズ戦のVIP席で、テイラー・スウィフトらのすぐ後ろにクリッパーズのマックス・ストラスが座っている姿が中継に映り、SNSで「なぜストラスがスウィフトの席に？」と話題になった。チーフスが17-10で勝利。クリーブランドつながりが理由ではとの声もあるが、真相は明かされていない。",
-      "summaryEn": "Clippers guard Max Strus was spotted sitting right behind Taylor Swift and fellow celebrities in a suite at the Chiefs-Rams game, and fans online couldn't stop asking why he was there. The Chiefs won 17-10; some pointed to a Cleveland connection, but no explanation has been offered.",
-      "teams": [
-        "LAC"
-      ],
-      "top": false,
-      "ts": "2026-12-04T17:34:37+09:00",
-      "url": "https://www.sportskeeda.com/basketball/news-why-is-max-strus-in-the-same-box-as-taylor-swift-nba-fans-baffled-see-clippers-wing-sitting-behind-pop-star-chiefs-rams"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "ドロドロ",
-      "headline": "ロン・ハーパー、S・A・スミスのニックス“ホワイトハウス説”に反論「選手に選択肢はないのか」",
-      "headlineEn": "Ron Harper fires back at Stephen A. Smith's Knicks White House theory",
-      "id": "gh-20261204-gossip-harper-knicks-white-house",
-      "level": "gossip",
-      "sourceName": "Yardbarker",
-      "summary": "ESPN「ファースト・テイク」でスティーブン・A・スミスが、ニックスのホワイトハウス訪問辞退とカール＝アンソニー・タウンズの契約延長停滞を結びつける持論を展開したのに対し、5度の優勝経験を持つロン・ハーパーがXで「選手に選択肢はないのか」と反論した。契約交渉の停滞は訪問辞退の決定より前に報じられており、時系列が合わないとの指摘も出ている。",
-      "summaryEn": "After Stephen A. Smith suggested on ESPN's First Take that the Knicks' decision to skip a White House visit chilled Karl-Anthony Towns' extension talks, five-time champion Ron Harper fired back on X, asking whether players no longer have a choice. Others noted the timeline doesn't add up — the stalled talks were reported before the visit decision was made.",
-      "teams": [
-        "NYK"
-      ],
-      "top": false,
-      "ts": "2026-12-04T13:24:11+09:00",
-      "url": "https://www.yardbarker.com/nba/articles/ron_harper_questions_knicks_white_house_controversy_after_stephen_a_smith_links_it_to_karl_anthony_towns_contract/s1_17730_44661396"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "ドロドロ",
-      "headline": "マリク・モンク、ロッカールームでウェストブルックと通話しチームを酷評と報道",
-      "headlineEn": "Malik Monk reportedly trashed Kings on FaceTime call with Westbrook in locker room",
-      "id": "gh-20261204-gossip-monk-facetime-westbrook",
-      "level": "gossip",
-      "sourceName": "Heavy",
-      "summary": "サクラメントの地元ラジオESPN 1320の報道によると、キングスのマリク・モンクは試合後のロッカールームで元チームメートのラッセル・ウェストブルックにFaceTimeをかけ、チームメートやコーチ陣を周囲に聞こえる中で酷評したという。出場拒否と罰金処分に続く騒動で、チームとの関係悪化があらわになった。",
-      "summaryEn": "Per Sacramento radio station ESPN 1320, Kings guard Malik Monk FaceTimed former teammate Russell Westbrook in the locker room after a game and trashed his teammates and coaches within earshot of everyone. The report follows Monk's refusal to check in and the fine that came with it, laying bare his fractured relationship with the team.",
-      "teams": [
-        "SAC"
-      ],
-      "top": false,
-      "ts": "2026-12-04T10:35:37+09:00",
-      "url": "https://heavy.com/sports/nba/sacramento-kings/kings-malik-monk-reportedly-blasted-teammates-during-westbrook-call/"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "レブロンそっくりさんらがマニラで競演　名シューターとシュート対決",
-      "headlineEn": "LeBron, Curry and Brunson lookalikes team up for a fun shootaround in Manila",
-      "id": "gh-20261204-gossip-lethal-shooter-manila",
-      "level": "gossip",
-      "sourceName": "Fastbreak",
-      "summary": "有名シューティングコーチのクリス・マシューズ（リーサル・シューター）がフィリピン・マニラを訪れ、レブロン・ジェームズ、ステフィン・カリー、ジェイレン・ブランソンのそっくりさん3人と軽快なシュートセッションを行った。「レブロング・ジェームズ」「ステッピング・カリー」「ピノ・ブランソン」と名乗る3人は、各選手の決めポーズも交えて観客を沸かせた。",
-      "summaryEn": "Shooting coach Chris Matthews, better known as Lethal Shooter, flew to Manila for a lighthearted shooting session with Filipino lookalikes of LeBron James, Stephen Curry and Jalen Brunson — playfully dubbed 'LebWrong James,' 'Stepping Curry' and 'Pinot Brunson.' The trio hit shots and broke into each star's signature gestures as the crowd cheered.",
-      "teams": [
-        "LAL",
-        "GSW",
-        "NYK"
-      ],
-      "top": false,
-      "ts": "2026-12-04T10:03:45+09:00",
-      "url": "https://fastbreak.com.ph/lethal-shooter-trains-filipino-nba-lookalikes-in-fun-manila-shooting-session/hoop-snoop/"
-    },
-    {
-      "date": "2026-12-04",
-      "genre": "キラキラ",
-      "headline": "ジェイレン・グリーンの恋人、トレード決定にダンス動画で反応「504」",
-      "headlineEn": "Jalen Green's girlfriend reacts to trade with dancing meme: '504'",
-      "id": "gh-20261204-gossip-draya-michele-504",
-      "level": "gossip",
-      "sourceName": "EssentiallySports",
-      "summary": "サンズからペリカンズへのトレードが決まったジェイレン・グリーンの恋人、ドレイヤ・ミシェルがインスタグラムのストーリーにダンス動画を投稿し、ニューオーリンズの市外局番「504」とだけ添えた。移籍への軽やかな反応としてファンの話題を呼んでいる。",
-      "summaryEn": "After Jalen Green's trade from the Suns to the Pelicans was agreed, his girlfriend Draya Michele posted a dancing meme to her Instagram story, captioned only with '504' — the New Orleans area code. The lighthearted reaction has fans talking.",
-      "teams": [
-        "NOP"
-      ],
-      "top": false,
-      "ts": "2026-12-04T00:09:18+09:00",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-greens-girlfriend-draya-michele-reacts-to-phoenix-suns-new-orleans-pelicans-trade-involving-dejounte-murray/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-04",
-      "headline": "クレイ・トンプソン、通算3P成功数でレイ・アレンを抜き歴代3位に　2,974本目",
-      "headlineEn": "Klay Thompson passes Ray Allen for third all-time in three-pointers made",
-      "id": "gh-20261204-thompson-passes-allen-threes",
-      "level": "reported",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-passes-ray-allen-sits-in-third-on-nbas-all-time-3-pointers-list-in-game-vs-wizards-021123832.html"
-        }
-      ],
-      "sourceName": "theScore",
-      "summary": "ヒートのクレイ・トンプソンがワシントン戦で通算2,974本目の3ポイントを決め、レイ・アレンを抜いてNBA歴代3位に浮上した。第3クォーターにアレンに並び、その後コーナーからの1本で抜いた。歴代1位はステフィン・カリー、2位はジェームズ・ハーデン。",
-      "summaryEn": "Heat guard Klay Thompson hit the 2,974th three-pointer of his career against Washington, passing Ray Allen for third on the NBA's all-time list. He tied Allen in the third quarter, then moved past him with a corner three. Only Stephen Curry and James Harden sit ahead of him.",
-      "teams": [
-        "MIA"
-      ],
-      "top": false,
-      "url": "https://www.thescore.com/nba/news/3673013/klay-overtakes-ray-allen-for-3-rd-on-nb-as-3-point-list"
-    },
-    {
-      "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
       "headlineEn": "Nets owner Joe Tsai at center of Jensen Huang chip-smuggling scandal",
@@ -2355,163 +2237,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261207-rss-nba-euroleague-deal",
-      "level": "rumor",
-      "teams": [],
-      "headline": "NBAとユーロリーグの合意は困難との見方　ユーロリーグ側の対案はシルバーコミッショナーの期待に届かず",
-      "headlineEn": "Deal between NBA and EuroLeague appears unlikely as counteroffer falls short of Adam Silver's expectations",
-      "date": "2026-12-07",
-      "time": "23:59",
-      "ts": "2026-12-07T23:59:41+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/deal-between-nba-euroleague-appears-unlikely.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ユーロリーグがNBAに提示した最近の対案は、アダム・シルバーコミッショナーの期待には遠く及ばないという。ファンや資金、チーム、選手を巡る激しい争いを招かない形での合意は、もはや想像しにくいとの見方が伝えられている。",
-      "summaryEn": "A recent counteroffer the EuroLeague made to the NBA reportedly falls far short of commissioner Adam Silver's expectations. It is now difficult to envision an agreement that would not set off a fractious battle over fans, money, teams and players."
-    },
-    {
-      "id": "gh-20261208-dort-ac-joint-sprain",
-      "level": "reported",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ルーゲンツ・ドート、左肩AC関節捻挫と診断　7〜10日後に再評価",
-      "headlineEn": "Luguentz Dort diagnosed with left shoulder AC joint sprain, re-evaluated in 7-10 days",
-      "date": "2026-12-08",
-      "time": "01:04",
-      "ts": "2026-12-08T01:04:07+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
-      "reporter": "Michael Scotto",
-      "category": "怪我",
-      "top": true,
-      "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
-      "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/luguentz-dort-to-miss-at-least-7-10-days-with-shoulder-sprain.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-rss-sixers-notes",
-      "level": "rumor",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "シクサーズ、VJ・エッジコムは補完役でも将来の柱　マキシーとサイモンズの同時起用は課題　次戦はフルロスターの可能性",
-      "headlineEn": "Sixers see VJ Edgecombe as future cornerstone in complementary role; Maxey-Simons pairing questioned; full roster possible next game",
-      "date": "2026-12-08",
-      "time": "01:59",
-      "ts": "2026-12-08T01:59:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-edgecombe-simons-injuries-bona.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "VJ・エッジコムは著名なチームメートの横で補完的な役割を担いながら、ジョエル・エンビードから将来の柱と評価されている。タイリース・マキシーとアンファニー・サイモンズの同時起用時はネットレーティングがマイナス6.9、100ポゼッション当たり119.7失点で、起用時間の制限が提言された。アリエル・ハクポーティを除けば日本時間金曜のピストンズ戦にフルロスターで臨める可能性があり、アデム・ボナは首の捻挫から復帰後に改善しているという。",
-      "summaryEn": "VJ Edgecombe has settled into a complementary role alongside Philadelphia's more heralded players, with Joel Embiid calling him the future of the organization. Lineups featuring Tyrese Maxey and Anfernee Simons together have a minus-6.9 net rating and allow 119.7 points per 100 possessions, prompting a suggestion to limit their shared minutes. Aside from Ariel Hukporti, the Sixers could have a full roster Thursday against Detroit, and Adem Bona has improved since returning from a neck sprain."
-    },
-    {
-      "id": "gh-20261208-clark-divincenzo-iowa-assignment",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣",
-      "headlineEn": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves",
-      "date": "2026-12-08",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習した。練習後、両者ともリコールされたとチームが確認した。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
-      "summaryEn": "Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both were recalled following the practice, the team confirmed. DiVincenzo is reportedly targeting a return sometime in January.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-trayce-jackson-davis-ankle",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "トレイス・ジャクソン＝デイビス、左足首捻挫で少なくとも2週間離脱　2週間後に再評価",
-      "headlineEn": "Trayce Jackson-Davis out at least two weeks with left ankle sprain, re-evaluated in two weeks",
-      "date": "2026-12-08",
-      "time": "02:46",
-      "ts": "2026-12-08T02:46:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/raptors-trayce-jackson-davis-ankle-out-at-least-two-weeks.html",
-      "reporter": "Michael Grange",
-      "category": "怪我",
-      "top": false,
-      "summary": "ラプターズのトレイス・ジャクソン＝デイビスは、スパーズ戦で左足首を捻挫し、少なくとも2週間欠場する。チーム発表をスポーツネットのマイケル・グレンジ記者が伝えたもので、2週間後に再評価を受ける。今季は15試合で平均3.3得点、2.9リバウンドを記録し、主に控えビッグとして起用されている。",
-      "summaryEn": "Raptors big man Trayce Jackson-Davis will miss at least two weeks after suffering a left ankle sprain in the loss to the Spurs, the team announced, according to Sportsnet's Michael Grange. He will be re-evaluated in two weeks. Jackson-Davis is averaging 3.3 points and 2.9 rebounds in 15 games this season, playing primarily as a backup big.",
-      "related": [
-        {
-          "label": "Sportsnet",
-          "url": "https://www.sportsnet.ca/nba/article/raptors-trayce-jackson-davis-to-miss-at-least-two-weeks-with-ankle-injury/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-plumlee-waived-kings",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス、メイソン・プラムリーを解雇",
-      "headlineEn": "Kings waive Mason Plumlee",
-      "date": "2026-12-08",
-      "time": "05:31",
-      "ts": "2026-12-08T05:31:16+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n446hte5as2p",
-      "reporter": "Michael Scotto",
-      "category": "契約",
-      "top": false,
-      "summary": "サクラメント・キングスは、センターのメイソン・プラムリーを解雇したと発表した。マイケル・スコット記者が伝えた。プラムリーの契約は無保証だった。",
-      "summaryEn": "The Sacramento Kings announced they have waived center Mason Plumlee, Michael Scotto reported. Plumlee’s contract was non-guaranteed.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/kings-waive-mason-plumlee.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-rss-heat-notes",
-      "level": "rumor",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヒート、デイビオン・ミッチェルの次契約は今季年俸の2倍超か　ライアン・コンウェルがローテーション入り　ティム・ハーダウェイJr.は出場機会減",
-      "headlineEn": "Heat's Davion Mitchell could more than double his salary on next deal; Ryan Conwell joins rotation; Tim Hardaway Jr. playing less",
-      "date": "2026-12-08",
-      "time": "05:00",
-      "ts": "2026-12-08T05:00:42+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/heat-notes-mitchell-conwell-hardaway-larsson-giannis.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "デイビオン・ミッチェルは21試合で平均16.7得点、8.9アシストとキャリア最高の滑り出しで、今季1240万ドルから2027年の次契約では年俸が2倍を超え、3倍に近づく可能性もあるとされる。ルーキーのライアン・コンウェルはエネルギーと守備、外角のシュートでローテーション入りし、ティム・ハーダウェイJr.の出場機会は想定より減っているという。",
-      "summaryEn": "Davion Mitchell is off to a career-best start, averaging 16.7 points and 8.9 assists through 21 games, and could more than double his current $12.4MM salary on his next contract in 2027. Rookie Ryan Conwell has become part of Miami's rotation with his energy, defense and floor spacing, while Tim Hardaway Jr. has played less than expected."
     }
   ],
   "retracted": [
