@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": "gh-20261207-davis-wizards-available-fischer",
+      "level": "rumor",
+      "teams": [
+        "WAS",
+        "TOR",
+        "POR"
+      ],
+      "headline": "ウィザーズ、アンソニー・デイビスをいずれ放出可能にするとの見方　ラプターズとブレイザーズが関心か",
+      "headlineEn": "Wizards expected to eventually make Anthony Davis available; Raptors and Blazers mentioned as interested",
+      "date": "2026-12-07",
+      "time": "13:06",
+      "ts": "2026-12-07T13:06:07+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288595/Anthony-Davis-Expected-To-Ultimately-Be-Made-Available-By-Wizards",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "summary": "ジェイク・フィッシャー記者によると、リーグ内の多くのチームは、ウィザーズが最終的にアンソニー・デイビスをトレード市場に出すと見ている。ラプターズとブレイザーズが獲得に関心を持つチームとして挙げられている。デイビスは来季6300万ドルの選手オプションを持ち、今季は平均25.6得点、10.6リバウンドを記録している。",
+      "summaryEn": "Teams around the league expect the Wizards to ultimately make Anthony Davis available in trades, according to Jake Fischer. The Raptors and Blazers have been mentioned as teams with potential interest in adding Davis. Davis holds a $63 million player option for next season and is averaging 25.6 points and 10.6 rebounds this year.",
+      "top": false
+    },
+    {
       "id": "gh-20261207-davis-defends-trae-young",
       "level": "reported",
       "teams": [
@@ -2416,6 +2437,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-07T13:03:12+09:00",
+  "updatedAt": "2026-12-07T13:43:31+09:00",
   "version": 1
 }
