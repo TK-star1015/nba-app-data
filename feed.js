@@ -4,10 +4,11 @@ window.NBA_FEED = {
       "id": "gh-20261208-haliburton-right-hand-locker-room",
       "level": "reported",
       "teams": [
-        "IND"
+        "IND",
+        "MIN"
       ],
-      "headline": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰",
-      "headlineEn": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat",
+      "headline": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰　ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣",
+      "headlineEn": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat; Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves",
       "date": "2026-12-08",
       "time": "10:05",
       "ts": "2026-12-08T10:05:00+09:00",
@@ -16,14 +17,26 @@ window.NBA_FEED = {
       "reporter": "Alex Golden",
       "category": "怪我",
       "top": false,
-      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場し、21分で33得点を記録してこの日の出場を終えた。",
-      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers and finished with 33 points in 21 minutes before being shut down for the rest of the night.",
+      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場し、21分で33得点を記録してこの日の出場を終えた。 ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習した。練習後、両者ともリコールされたとチームが確認した。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
+      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers and finished with 33 points in 21 minutes before being shut down for the rest of the night. Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both were recalled following the practice, the team confirmed. DiVincenzo is reportedly targeting a return sometime in January.",
       "related": [
         {
           "label": "IndyStar",
           "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/07/tyrese-haliburton-injury-update-pacers-star-leaves-floor-vs-heat-holding-arm/93137307007/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
         }
-      ]
+      ],
+      "roomHeads": {
+        "IND": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰",
+        "MIN": "ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣"
+      },
+      "roomHeadsEn": {
+        "IND": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat",
+        "MIN": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves"
+      }
     },
     {
       "id": "gh-20261208-quenton-jackson-surgery",
@@ -317,29 +330,6 @@ window.NBA_FEED = {
       "url": "https://www.poundingtherock.com/spurs-discussion-threads/111531/open-thread-jordan-mclaughlins-message-to-a-heartbroken-spurs-fan",
       "genre": "ほのぼの",
       "top": false
-    },
-    {
-      "id": "gh-20261208-clark-divincenzo-iowa-assignment",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣",
-      "headlineEn": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves",
-      "date": "2026-12-08",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習した。練習後、両者ともリコールされたとチームが確認した。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
-      "summaryEn": "Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both were recalled following the practice, the team confirmed. DiVincenzo is reportedly targeting a return sometime in January.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
-        }
-      ]
     },
     {
       "id": "gh-20261207-rss-nba-euroleague-deal",
@@ -2322,29 +2312,11 @@ window.NBA_FEED = {
       "id": "gh-20261208-giannis-doubtful-pacers",
       "level": "official",
       "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、8日（火）ペイサーズ戦は欠場へ　左足指の痛み",
-      "headlineEn": "Giannis Antetokounmpo ruled out for Monday at Pacers with left toe soreness",
-      "date": "2026-12-08",
-      "time": "07:30",
-      "ts": "2026-12-08T07:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米月曜（日本時間8日火曜）のペイサーズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）で、出場困難（ダウトフル）からアウトに格下げされた。離脱期間や復帰見通しはレポートに示されていない。",
-      "summaryEn": "Heat star Giannis Antetokounmpo (left toe soreness) has been ruled out for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) downgraded him from doubtful to out. The report gives no absence timeline or return outlook."
-    },
-    {
-      "id": "gh-20261208-barrett-doubtful-hornets",
-      "level": "official",
-      "teams": [
+        "MIA",
         "TOR"
       ],
-      "headline": "RJ・バレット、8日（火）ホーネッツ戦は欠場へ　11日（金）バックス戦で復帰の可能性",
-      "headlineEn": "RJ Barrett out Monday vs. Hornets, could return Thursday vs. Bucks",
+      "headline": "ヤニス・アデトクンボ、8日（火）ペイサーズ戦は欠場へ　左足指の痛み　RJ・バレット、8日（火）ホーネッツ戦は欠場へ　11日（金）バックス戦で復帰の可能性",
+      "headlineEn": "Giannis Antetokounmpo ruled out for Monday at Pacers with left toe soreness; RJ Barrett out Monday vs. Hornets, could return Thursday vs. Bucks",
       "date": "2026-12-08",
       "time": "07:30",
       "ts": "2026-12-08T07:30:00+09:00",
@@ -2353,8 +2325,16 @@ window.NBA_FEED = {
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "ラプターズのRJ・バレットが、米月曜（日本時間8日火曜）のホーネッツ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）の理由は「復帰に向けたコンディション調整」で、出場困難（ダウトフル）からアウトに格下げされた。バレットは右ハムストリングの肉離れで7試合を欠場していた。ダルコ・ラヤコビッチHCは回復が順調で、プレーグループに参加して反応も良かったと述べ、米木曜（日本時間11日金曜）のバックス戦で出場できる可能性が高いと報じられた。",
-      "summaryEn": "Raptors forward RJ Barrett has been ruled out for Monday's game against Charlotte (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) lists the reason as return to competition reconditioning and downgraded him from doubtful to out. Barrett had missed seven games with a right hamstring strain. Head coach Darko Rajakovic said Barrett is progressing well and reacted well to play-group work, and he reportedly has a good chance of suiting up Thursday against Milwaukee.",
+      "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米月曜（日本時間8日火曜）のペイサーズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）で、出場困難（ダウトフル）からアウトに格下げされた。離脱期間や復帰見通しはレポートに示されていない。 ラプターズのRJ・バレットが、米月曜（日本時間8日火曜）のホーネッツ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）の理由は「復帰に向けたコンディション調整」で、出場困難（ダウトフル）からアウトに格下げされた。バレットは右ハムストリングの肉離れで7試合を欠場していた。ダルコ・ラヤコビッチHCは回復が順調で、プレーグループに参加して反応も良かったと述べ、米木曜（日本時間11日金曜）のバックス戦で出場できる可能性が高いと報じられた。",
+      "summaryEn": "Heat star Giannis Antetokounmpo (left toe soreness) has been ruled out for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) downgraded him from doubtful to out. The report gives no absence timeline or return outlook. Raptors forward RJ Barrett has been ruled out for Monday's game against Charlotte (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) lists the reason as return to competition reconditioning and downgraded him from doubtful to out. Barrett had missed seven games with a right hamstring strain. Head coach Darko Rajakovic said Barrett is progressing well and reacted well to play-group work, and he reportedly has a good chance of suiting up Thursday against Milwaukee.",
+      "roomHeads": {
+        "MIA": "ヤニス・アデトクンボ、8日（火）ペイサーズ戦は欠場へ　左足指の痛み",
+        "TOR": "RJ・バレット、8日（火）ホーネッツ戦は欠場へ　11日（金）バックス戦で復帰の可能性"
+      },
+      "roomHeadsEn": {
+        "MIA": "Giannis Antetokounmpo ruled out for Monday at Pacers with left toe soreness",
+        "TOR": "RJ Barrett out Monday vs. Hornets, could return Thursday vs. Bucks"
+      },
       "related": [
         {
           "label": "Hoops Rumors",
@@ -2565,7 +2545,8 @@ window.NBA_FEED = {
     "gh-20261201-melton-questionable-jazz",
     "gh-20261201-mcconnell-questionable-cavaliers",
     "gh-20261203-gobert-questionable-clippers",
-    "gh-20261203-rss-mvp-rankings"
+    "gh-20261203-rss-mvp-rankings",
+    "gh-20261205-rss-nets-notes"
   ],
   "updatedAt": "2026-12-08T11:22:18+09:00",
   "version": 1
