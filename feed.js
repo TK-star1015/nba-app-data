@@ -2303,6 +2303,25 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261208-rss-zion-williamson-guardian",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ザイオン・ウィリアムソン、コート内外の問題が続く現状をガーディアンが分析",
+      "headlineEn": "The Guardian analyzes Zion Williamson's on- and off-court problems",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "ts": "2026-12-08T19:30:56+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+      "category": "分析",
+      "top": false,
+      "summary": "The Guardianのコラムが、ペリカンズのザイオン・ウィリアムソンについて、コート内外で問題を抱えてきた経緯を振り返り、世代級の才能と期待されながら現状が混迷している点を分析している。事実の速報ではなく、見解中心の記事である。",
+      "summaryEn": "A Guardian column looks back on Pelicans forward Zion Williamson's problems on and off the court and analyzes how the generational talent's career has become messy. It is an opinion piece, not a news report."
     }
   ],
   "retracted": [
@@ -2351,6 +2370,6 @@ window.NBA_FEED = {
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T17:22:06+09:00",
+  "updatedAt": "2026-12-08T19:57:01+09:00",
   "version": 1
 };
