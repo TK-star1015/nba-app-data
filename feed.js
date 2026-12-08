@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-buss-family-lakers-stake-kushner",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "バス家、レイカーズ株17.8％をクシュナー／アイガー組へ売却合意へ　クシュナーがガバナー就任見通し",
+      "headlineEn": "Buss family expected to agree to sell remaining 17.8% Lakers stake to Kushner and Iger; Kushner to become governor",
+      "date": "2026-12-08",
+      "time": "13:09",
+      "ts": "2026-12-08T13:09:20+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "バス家はレイカーズ株の残り17.8％をジョシュ・クシュナーとボブ・アイガーへ売却することで合意する見通しだと、関係者の話としてESPNが報じた。NBAが取引を正式化した後、クシュナーがチームの新たなガバナー兼支配株主になるという。",
+      "summaryEn": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN. Kushner would become the team's new governor and controlling owner after the NBA formalizes the transaction."
+    },
+    {
       "id": "gh-20261208-rss-pacific-notes-reaves",
       "level": "rumor",
       "teams": [
@@ -2382,6 +2401,6 @@ window.NBA_FEED = {
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T11:32:50+09:00",
+  "updatedAt": "2026-12-08T13:33:15+09:00",
   "version": 1
 };
