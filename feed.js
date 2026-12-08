@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-haliburton-right-hand-locker-room",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、ヒート戦第2クオーターに右手負傷でロッカールームへ",
+      "headlineEn": "Tyrese Haliburton heads to locker room with apparent right hand injury vs. Heat",
+      "date": "2026-12-08",
+      "time": "10:05",
+      "ts": "2026-12-08T10:05:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Alex Golden",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに、右手の負傷とみられる状態でロッカールームへ下がったと、SI.comのアレックス・ゴールデンが報じた。試合への復帰可否や負傷の程度はまだ報じられていない。",
+      "summaryEn": "Pacers guard Tyrese Haliburton went to the locker room during the second quarter of Monday's game against the Heat due to an apparent right hand injury, Alex Golden of SI.com reports. Whether he will return to the game has not yet been reported."
+    },
+    {
       "id": "gh-20261208-quenton-jackson-surgery",
       "level": "reported",
       "teams": [
@@ -2486,6 +2505,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T09:37:48+09:00",
+  "updatedAt": "2026-12-08T10:12:46+09:00",
   "version": 1
 };
