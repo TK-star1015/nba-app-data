@@ -2408,6 +2408,57 @@
       "minor": true,
       "summary": "シクサーズによると、ジェイレン・ブラウンとディーン・ウェイドはハムストリングの問題で月曜の練習に参加しなかった。週末には施設で個人ワークアウトを行っていたという。ウェイドは体調不良でも練習を欠席した。",
       "summaryEn": "The Sixers said Jaylen Brown and Dean Wade did not practice Monday because of ongoing hamstring issues. Both did individual workouts at the facility over the weekend. Wade was also absent due to illness."
+    },
+    {
+      "id": "gh-20261208-gossip-zubac-carlisle-bump",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "イビツァ・ズバッツ、交代時にリック・カーライルHCへ肩をぶつけたように見え話題",
+      "headlineEn": "Ivica Zubac appears to bump Rick Carlisle after being subbed out",
+      "summary": "ヒート戦の後半、交代を告げられたイビツァ・ズバッツがベンチへ向かう際にリック・カーライルHCへ肩をぶつけたように見える場面が動画で拡散した。ペイサーズは138対110で勝利した。",
+      "summaryEn": "Video spread of Ivica Zubac appearing to bump head coach Rick Carlisle with his shoulder on his way to the bench after being subbed out in the second half against Miami. Indiana won 138-110.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T11:48:22+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/ivica_zubac_appears_to_intentionally_bump_head_coach_rick_carlisle/s1_127_44680358",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-kawamura-fan-selfie",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、負傷欠場でも試合後にファンと笑顔で自撮り交流",
+      "headlineEn": "Yuki Kawamura smiles for selfies with fans despite injury absence",
+      "summary": "右足首の負傷で欠場中の河村勇輝が、サンディエゴ・クリッパーズの勝利後にコートサイドでファンの求めに応じ、笑顔で自撮りに収まる様子をチーム公式が公開した。",
+      "summaryEn": "The San Diego Clippers shared a photo of Yuki Kawamura, sidelined by a right ankle injury, smiling for selfies with courtside fans after the team's win.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T12:30:00+09:00",
+      "sourceName": "日テレNEWS NNN",
+      "url": "https://news.ntv.co.jp/category/sports/e36e5684a45340739d10329b07260f5f",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261207-gossip-mitchell-defends-atkinson",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ドノバン・ミッチェル、不振の責任は選手側とケニー・アトキンソンHCを擁護",
+      "headlineEn": "Donovan Mitchell defends Kenny Atkinson, puts blame on players",
+      "summary": "直近6試合で5敗のキャバリアーズで、ドノバン・ミッチェルは「責任は選手側にある」と語り、ケニー・アトキンソンHCを擁護した。チームは10勝13敗となっている。",
+      "summaryEn": "With Cleveland having lost five of six to fall to 10-13, Donovan Mitchell said the blame lies with the players and publicly defended head coach Kenny Atkinson.",
+      "date": "2026-12-07",
+      "ts": "2026-12-07T12:45:53+09:00",
+      "sourceName": "Fear The Sword",
+      "url": "https://www.fearthesword.com/cavs-features-profiles/55209/cavs-kenny-atkinson-cleveland-cavaliers-donovan-mitchell-peyton-watson-orlando-magic",
+      "genre": "舞台裏",
+      "top": false
     }
   ],
   "retracted": [
@@ -2456,6 +2507,6 @@
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T15:29:19+09:00",
+  "updatedAt": "2026-12-08T17:22:06+09:00",
   "version": 1
 }
