@@ -2464,6 +2464,24 @@
       "minor": true,
       "summary": "ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結ぶ予定だと、マイケル・スコット記者が伝えた。ウコマドゥには複数のツーウェイ契約のオファーがあったという。枠を空けるため、ウィザーズはリース・ビークマンを解雇する予定。",
       "summaryEn": "The Washington Wizards plan to sign John Ukomadu to a two-way deal, Michael Scotto reported. Ukomadu had multiple two-way offers on the table before choosing Washington. To create room, the Wizards plan to waive Reece Beekman."
+    },
+    {
+      "id": "gh-20261208-klay-thompson-left-ankle-out",
+      "level": "rumor",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、左足首をひねりペイサーズ戦は復帰せず",
+      "headlineEn": "Klay Thompson ruled out for remainder vs. Pacers after rolling left ankle",
+      "date": "2026-12-08",
+      "time": "10:57",
+      "ts": "2026-12-08T10:57:41+09:00",
+      "sourceName": "Office Chair Sports",
+      "url": "https://ocsportshq.com/2026/12/07/klay-thompson-ruled-out-for-remainder-of-heat-vs-pacers-after-ankle-injury/",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのクレイ・トンプソンが8日（火）のペイサーズ戦で左足首をひねり、この試合には復帰しないと報じられた。ヒートの公式な負傷更新を引いた報道で、診断や離脱期間は示されていない。次戦への出場可否は不明とされている。",
+      "summaryEn": "Miami's Klay Thompson rolled his left ankle during Monday's game against Indiana and will not return, according to a report citing the Heat's official injury update. No diagnosis or absence timeline was given, and his availability for Miami's next game remains unclear."
     }
   ],
   "retracted": [
@@ -2511,6 +2529,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T10:27:56+09:00",
+  "updatedAt": "2026-12-08T11:03:09+09:00",
   "version": 1
 }
