@@ -80,7 +80,7 @@ window.NBA_FEED = {
       "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
       "date": "2026-12-09",
       "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
       "reporter": "Ky Carlin",
       "category": "怪我",
       "minor": true,
@@ -419,15 +419,9 @@ window.NBA_FEED = {
       "summary": "グリズリーズのタイ・ジェローム（右ハムストリングの肉離れ）が、米火曜（日本時間9日水曜）のスパーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月8日午後1時版）で、クエスチョナブルから欠場（アウト）へ格下げされた。ジェラミ・グラント（左ふくらはぎの肉離れ）とスコッティ・ピッペンJr.（腰椎椎間板ヘルニア）は前回掲載時の欠場からクエスチョナブルへ格上げされ、セドリック・カワード（右ふくらはぎの痛み）もクエスチョナブルで、ジェロームの離脱期間や復帰見通しはレポートに示されていない。",
       "summaryEn": "Memphis' Ty Jerome (right hamstring strain) will miss Tuesday's game against San Antonio (Wednesday JST). The NBA's official injury report (1:00 p.m. ET edition, Dec. 8) downgraded him from questionable to out. Jerami Grant (left calf strain) and Scotty Pippen Jr. (lumbar disc herniation) were upgraded from out in their previous listing to questionable, Cedric Coward (right calf soreness) is also questionable, and the report gives no absence timeline or return outlook for Jerome.",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_15PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_00PM.pdf",
       "top": false,
-      "minor": true,
-      "related": [
-        {
-          "label": "NBA公式レポート",
-          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_00PM.pdf"
-        }
-      ]
+      "minor": true
     },
     {
       "id": "gh-20261208-giddey-questionable-nets",
@@ -2431,7 +2425,7 @@ window.NBA_FEED = {
       "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
       "date": "2026-12-09",
       "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines",
+      "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
       "category": "話題",
       "minor": true,
       "top": false,
