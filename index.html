@@ -2721,7 +2721,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     <div class="side-col">
       <div class="section-head" id="secSources"><div><h2 data-i18n="insH">速報ソース</h2></div></div>
       <section class="card">
-        <button type="button" class="picker-toggle" id="insiderPickerBtn" aria-expanded="false" aria-controls="insiderPickerList"><span data-i18n="pickerBtn">記者リスト</span><span class="picker-chev" aria-hidden="true"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <button type="button" class="picker-toggle" id="insiderPickerBtn" aria-expanded="false" aria-controls="insiderPickerList"><span data-i18n="pickerBtn">情報源リスト</span><span class="picker-chev" aria-hidden="true"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
         <div class="insider-picker" id="insiderPickerList" hidden></div>
         <div id="insiderPanel" style="margin-top:16px"></div>
         <div id="insiderList"></div>
@@ -2803,7 +2803,7 @@ var UI={
   tAll:"全種類", tTrade:"トレード", tContract:"契約", tInjury:"怪我", tAnalysis:"分析", tBuzz:"話題",
   pAll:"すべて", pToday:"今日", pDays3:"3日間", pDays7:"1週間", favOnly:"お気に入りチームのみ",
   insH:"速報ソース",
-  pickerBtn:"記者リスト", pickerNow:"表示中",
+  pickerBtn:"情報源リスト", pickerNow:"表示中",
   embedFallback:"Xで開く",
   opinionChip:"分析・意見", latestAnalysis:"最新の分析・コメント",
   rumorChip:"噂・未確認", latestRumor:"最新の噂・発信",
@@ -2883,7 +2883,7 @@ var UI={
   tAll:"All types", tTrade:"Trade", tContract:"Contract", tInjury:"Injury", tAnalysis:"Analysis", tBuzz:"Buzz",
   pAll:"All", pToday:"Today", pDays3:"3 days", pDays7:"1 week", favOnly:"Favorite teams only",
   insH:"Breaking Sources",
-  pickerBtn:"Reporter list", pickerNow:"Showing",
+  pickerBtn:"Source list", pickerNow:"Showing",
   embedFallback:"Open on X",
   opinionChip:"Analysis / Opinion", latestAnalysis:"Latest analysis & commentary",
   rumorChip:"Rumor · Unconfirmed", latestRumor:"Latest rumors & posts",
@@ -3197,7 +3197,7 @@ var ANALYSIS_REPORTERS=[
 ];
 /* ===== v37：地元ライター枠（意見・分析寄り。速報の一次ソースではない。地元枠の中だけに表示し、フィード・TOP NEWSには入れない） ===== */
 var LOCAL_REPORTERS=[
- {name:"John Gambadoro",ini:"JG",color:"#92400e",handle:"Gambo987",abbr:"PHX",tagsJa:["チーム内情","地元インサイダー"],tagsEn:["Team intel","Local insider"],outletJa:"Arizona Sports 98.7 FM「Burns & Gambo」ホスト ・ PHXサンズ担当",outletEn:"Arizona Sports 98.7 FM — host of \u201CBurns & Gambo\u201D · Phoenix Suns",descJa:"Arizona Sports 98.7 FMのホスト。サンズの地元インサイダー。",descEn:"Arizona Sports 98.7 FM host and Suns local insider."}
+ {name:"John Gambadoro",ini:"JG",color:"#92400e",handle:"Gambo987",abbr:"PHX",tagsJa:["ラジオホスト","地元インサイダー"],tagsEn:["Radio host","Local insider"],outletJa:"Arizona Sports 98.7 FM「Burns & Gambo」ホスト ・ PHXサンズ担当",outletEn:"Arizona Sports 98.7 FM — host of \u201CBurns & Gambo\u201D · Phoenix Suns",descJa:"Arizona Sports 98.7 FM「Burns & Gambo」のラジオホスト。記者ではなく、サンズの地元インサイダー。",descEn:"Radio host of \u201CBurns & Gambo\u201D on Arizona Sports 98.7 FM \u2014 a Suns local insider, not a reporter."}
 ];
 /* ===== v66：全30チームの地元ライター（記者一覧と同じカード形式：得意分野タグ＋所属メディア入りの1行紹介）。
    所属・担当はメディア候補一覧に記録済みの事実の範囲だけ。ポストカードは作らない（確認済みの個別ポストがないため）。
@@ -3219,6 +3219,7 @@ var LOCAL_DIRECTORY=[
  {abbr:"MIA",name:"Eric Nehm",ini:"EN",handle:"eric_nehm",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのHeat番記者。",descEn:"Heat beat writer at The Athletic."},
  {abbr:"MIL",name:"Jim Owczarski",ini:"JO",handle:"JimOwczarski",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Milwaukee Journal Sentinel",outletEn:"Milwaukee Journal Sentinel",descJa:"Milwaukee Journal SentinelのBucks番記者。",descEn:"Bucks beat writer at the Milwaukee Journal Sentinel."},
  {abbr:"NYK",name:"James L. Edwards III",ini:"JE",handle:"JLEdwardsIII",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのKnicks番記者。",descEn:"Knicks beat writer at The Athletic."},
+ {abbr:"NYK",name:"Jared Schwartz",ini:"JS",handle:"jschwartz115",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"New York Post",outletEn:"New York Post",descJa:"New York PostのKnicks担当記者。",descEn:"Knicks reporter at the New York Post."},
  {abbr:"NYK",name:"Ian Begley",ini:"IB",handle:"IanBegley",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"SNY",outletEn:"SNY",descJa:"SNYのKnicks番記者。",descEn:"Knicks beat writer at SNY."},
  {abbr:"ORL",name:"Jason Beede",ini:"JB",handle:"therealBeede",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Orlando Sentinel",outletEn:"Orlando Sentinel",descJa:"Orlando SentinelのMagic番記者。",descEn:"Magic beat writer at the Orlando Sentinel."},
  {abbr:"PHI",name:"Gina Mizell",ini:"GM",handle:"ginamizell",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Philadelphia Inquirer",outletEn:"The Philadelphia Inquirer",descJa:"The Philadelphia Inquirerの76ers番記者。",descEn:"76ers beat writer at The Philadelphia Inquirer."},
@@ -3226,9 +3227,11 @@ var LOCAL_DIRECTORY=[
  {abbr:"PHI",name:"Tony Jones",ini:"TJ",handle:"Tjonesonthenba",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The Athleticの76ers番記者。",descEn:"76ers beat writer at The Athletic."},
  {abbr:"TOR",name:"Josh Lewenberg",ini:"JL",handle:"JLew1050",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"TSN / TSN 1050 Radio",outletEn:"TSN / TSN 1050 Radio",descJa:"TSN / TSN 1050 RadioのRaptors番記者。",descEn:"Raptors beat writer at TSN / TSN 1050 Radio."},
  {abbr:"TOR",name:"Doug Smith",ini:"DS",handle:"SmithRaps",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Toronto Star",outletEn:"Toronto Star",descJa:"Toronto StarのRaptors番記者。",descEn:"Raptors beat writer at the Toronto Star."},
+ {abbr:"TOR",name:"Michael Grange",ini:"MG",handle:"michaelgrange",tagsJa:["コラムニスト"],tagsEn:["Columnist"],outletJa:"Sportsnet",outletEn:"Sportsnet",descJa:"SportsnetのRaptors／NBAコラムニスト。",descEn:"Raptors/NBA columnist at Sportsnet."},
  {abbr:"WAS",name:"Josh Robbins",ini:"JR",handle:"JoshuaBRobbins",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのWizards担当シニアライター。",descEn:"Senior writer covering the Wizards at The Athletic."},
  {abbr:"DAL",name:"Brad Townsend",ini:"BT",handle:"townbrad",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Dallas Morning News",outletEn:"The Dallas Morning News",descJa:"The Dallas Morning NewsのMavericks／NBA担当。",descEn:"Covers the Mavericks and the NBA for The Dallas Morning News."},
  {abbr:"DAL",name:"Mike Curtis",ini:"MC",handle:"MikeACurtis2",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Dallas Morning News",outletEn:"The Dallas Morning News",descJa:"The Dallas Morning NewsのMavericks番記者。",descEn:"Mavericks beat writer at The Dallas Morning News."},
+ {abbr:"DAL",name:"Grant Afseth",ini:"GA",handle:"GrantAfseth",tagsJa:["番記者","独立系"],tagsEn:["Beat writer","Independent"],outletJa:"Dallas Hoops Journal",outletEn:"Dallas Hoops Journal",descJa:"Dallas Hoops JournalのMavericks番記者。",descEn:"Mavericks beat writer at Dallas Hoops Journal."},
  {abbr:"DEN",name:"Bennett Durando",ini:"BD",handle:"BennettDurando",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Denver Post",outletEn:"Denver Post",descJa:"Denver PostのNuggets番記者。",descEn:"Nuggets beat writer at the Denver Post."},
  {abbr:"DEN",name:"Vinny Benedetto",ini:"VB",handle:"VBenedetto",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Denver Gazette",outletEn:"Denver Gazette",descJa:"Denver GazetteのNuggets番記者。",descEn:"Nuggets beat writer at the Denver Gazette."},
  {abbr:"GSW",name:"Anthony Slater",ini:"AS",handle:"anthonyVslater",tagsJa:["番記者","全国担当"],tagsEn:["Beat writer","National"],outletJa:"ESPN",outletEn:"ESPN",descJa:"ESPNのシニアNBAライター。Warriors中心に全国も担当。",descEn:"ESPN senior NBA writer, focused on the Warriors with national coverage."},
@@ -3238,6 +3241,7 @@ var LOCAL_DIRECTORY=[
  {abbr:"LAL",name:"Dave McMenamin",ini:"DM",handle:"mcten",tagsJa:["番記者","全国担当"],tagsEn:["Beat writer","National"],outletJa:"ESPN",outletEn:"ESPN",descJa:"ESPNのLakers番記者。",descEn:"Lakers beat writer at ESPN."},
  {abbr:"LAL",name:"Dan Woike",ini:"DW",handle:"DanWoikeSports",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのLakers番記者。",descEn:"Lakers beat writer at The Athletic."},
  {abbr:"LAL",name:"Khobi Price",ini:"KP",handle:"khobi_price",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"California Post",outletEn:"California Post",descJa:"California PostのLakers番記者。",descEn:"Lakers beat writer at the California Post."},
+ {abbr:"LAL",name:"Benjamin Royer",ini:"BR",handle:"thebenroyer",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Orange County Register / Southern California News Group",outletEn:"Orange County Register / Southern California News Group",descJa:"Orange County Register（SCNG）のLakers番記者。",descEn:"Lakers beat writer at the Orange County Register (SCNG)."},
  {abbr:"MEM",name:"Damichael Cole",ini:"DC",handle:"DamichaelC",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Commercial Appeal",outletEn:"The Commercial Appeal",descJa:"The Commercial AppealのGrizzlies番記者。",descEn:"Grizzlies beat writer at The Commercial Appeal."},
  {abbr:"MEM",name:"Geoff Calkins",ini:"GC",handle:"geoff_calkins",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Daily Memphian",outletEn:"The Daily Memphian",descJa:"The Daily MemphianのGrizzlies番記者。",descEn:"Grizzlies beat writer at The Daily Memphian."},
  {abbr:"MIN",name:"Sarah Todd",ini:"ST",handle:"NBASarah",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Minnesota Star Tribune",outletEn:"Minnesota Star Tribune",descJa:"Minnesota Star TribuneのTimberwolves記者。",descEn:"Covers the Timberwolves for the Minnesota Star Tribune."},
@@ -3245,12 +3249,15 @@ var LOCAL_DIRECTORY=[
  {abbr:"NOP",name:"Will Guillory",ini:"WG",handle:"WillGuillory",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのPelicans番記者。",descEn:"Pelicans beat writer at The Athletic."},
  {abbr:"OKC",name:"Justin Martinez",ini:"JM",handle:"Justintohoops",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Oklahoman",outletEn:"The Oklahoman",descJa:"The OklahomanのThunder／NBA担当。",descEn:"Covers the Thunder and the NBA for The Oklahoman."},
  {abbr:"PHX",name:"Duane Rankin",ini:"DR",handle:"DuaneRankin",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Arizona Republic / azcentral",outletEn:"Arizona Republic / azcentral",descJa:"Arizona Republic / azcentralのSuns番記者。",descEn:"Suns beat writer at the Arizona Republic / azcentral."},
+ {abbr:"PHX",name:"Dana Scott",ini:"DS",handle:"mr_danascott",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"Arizona Republic / azcentral",outletEn:"Arizona Republic / azcentral",descJa:"Arizona Republic / azcentralのSuns担当記者。",descEn:"Suns reporter at the Arizona Republic / azcentral."},
  {abbr:"POR",name:"Sean Highkin",ini:"SH",handle:"highkin",tagsJa:["番記者","独立系"],tagsEn:["Beat writer","Independent"],outletJa:"Rose Garden Report（独立系Substack）／ Rip City Radio 620",outletEn:"Rose Garden Report (independent Substack) / Rip City Radio 620",descJa:"Rose Garden Report（独立系Substack）のBlazers番記者。Rip City Radio 620でも発信。",descEn:"Blazers beat writer at Rose Garden Report (independent Substack) and Rip City Radio 620."},
  {abbr:"POR",name:"Jason Quick",ini:"JQ",handle:"jwquick",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのTrail Blazers番記者。",descEn:"Trail Blazers beat writer at The Athletic."},
+ {abbr:"POR",name:"Joe Freeman",ini:"JF",handle:"BlazerFreeman",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Oregonian / OregonLive",outletEn:"The Oregonian / OregonLive",descJa:"The Oregonian / OregonLiveのTrail Blazers担当シニアライター。",descEn:"Senior writer covering the Trail Blazers at The Oregonian / OregonLive."},
  {abbr:"SAC",name:"James Ham",ini:"JH",handle:"James_HamNBA",tagsJa:["インサイダー"],tagsEn:["Insider"],outletJa:"ESPN 1320 Sacramento / The Kings Beat",outletEn:"ESPN 1320 Sacramento / The Kings Beat",descJa:"ESPN 1320 Sacramento / The Kings BeatのKings Insider。",descEn:"Kings Insider at ESPN 1320 Sacramento / The Kings Beat."},
  {abbr:"SAC",name:"Jason Jones",ini:"JJ",handle:"mr_jasonjones",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Athletic",outletEn:"The Athletic",descJa:"The AthleticのKings番記者。",descEn:"Kings beat writer at The Athletic."},
  {abbr:"SAS",name:"Jeff McDonald",ini:"JM",handle:"JMcDonald_SAEN",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"San Antonio Express-News",outletEn:"San Antonio Express-News",descJa:"San Antonio Express-NewsのリードSpurs番記者。",descEn:"Lead Spurs beat writer at the San Antonio Express-News."},
  {abbr:"SAS",name:"Mike Finger",ini:"MF",handle:"mikefinger",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"San Antonio Express-News",outletEn:"San Antonio Express-News",descJa:"San Antonio Express-NewsのSpurs番記者。",descEn:"Spurs beat writer at the San Antonio Express-News."},
+ {abbr:"SAS",name:"Tom Orsborn",ini:"TO",handle:"tom_orsborn",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"San Antonio Express-News",outletEn:"San Antonio Express-News",descJa:"San Antonio Express-NewsのSpurs番記者。",descEn:"Spurs beat writer at the San Antonio Express-News."},
  {abbr:"UTA",name:"Shreyas Laddha",ini:"SL",handle:"shre98",tagsJa:["番記者"],tagsEn:["Beat writer"],outletJa:"The Salt Lake Tribune",outletEn:"The Salt Lake Tribune",descJa:"The Salt Lake TribuneのJazz番記者。",descEn:"Jazz beat writer at The Salt Lake Tribune."}
 ];
 function teamColorMap(){
