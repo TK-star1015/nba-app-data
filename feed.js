@@ -1,55 +1,178 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261209-gossip-dolan-trump-ring",
-      "level": "gossip",
+      "id": "gh-20261209-knueppel-individual-activity",
+      "level": "reported",
       "teams": [
-        "NYK"
+        "CHA"
       ],
-      "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
-      "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
-      "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
-      "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
+      "headline": "コン・カニップル、個人練習に移行　復帰は2週間以内の見立て",
+      "headlineEn": "Kon Knueppel progresses to individual basketball activity, return guessed within two weeks",
       "date": "2026-12-09",
-      "ts": "2026-12-09T03:44:00+09:00",
-      "sourceName": "The Spun",
-      "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
-      "genre": "ドロドロ",
-      "top": false
+      "time": "05:40",
+      "ts": "2026-12-09T05:40:10+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/rodboone.bsky.social/post/3n46pgniovk2s",
+      "reporter": "Rod Boone",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左ハムストリングの肉離れから回復中のコン・カニップルは、個人練習に移行できる段階まで回復したとホーネッツが発表した。ロッド・ブーン記者は復帰まで2週間以内と見立てるが、試合レベルに戻るにはチーム練習やコンタクト練習を経る必要があるという。",
+      "summaryEn": "Kon Knueppel has progressed to individual basketball activity in his recovery from a left hamstring strain, the Hornets said. Rod Boone guessed a return within two weeks, noting Knueppel still needs team drills and contact work before ramping up to game levels.",
+      "related": [
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/charlotte-hornets/hornets-kon-knueppel-injury-update-hamstring-return/"
+        }
+      ]
     },
     {
-      "id": "gh-20261208-gossip-stephen-a-defends-hart",
-      "level": "gossip",
+      "id": "gh-20261209-doncic-reaves-miss-practice",
+      "level": "reported",
       "teams": [
-        "NYK"
+        "LAL"
       ],
-      "headline": "S・A・スミス、物議のジョシュ・ハートを擁護「無礼な意図はなかった」",
-      "headlineEn": "Stephen A. Smith defends Josh Hart over controversial podcast comments",
-      "summary": "ジョシュ・ハートはポッドキャストでの発言について妻シャノンと黒人女性に謝罪したが、S・A・スミスは「説明が足りなかっただけで、無礼な意図はなかった」と擁護した。問題の場面は番組の動画から削除されている。",
-      "summaryEn": "Josh Hart apologized to his wife Shannon and to Black women for his podcast comments, but Stephen A. Smith defended him, saying he simply failed to elaborate and meant no disrespect. The exchange was cut from the show's video upload.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T19:56:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/stephen-a-smith-defends-josh-hart-over-black-wife-comments",
-      "genre": "ドロドロ",
-      "top": false
+      "headline": "ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みで練習に参加せず",
+      "headlineEn": "Luka Doncic (contusion) and Austin Reaves (heel soreness) miss practice",
+      "date": "2026-12-09",
+      "time": "05:28",
+      "ts": "2026-12-09T05:28:31+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n46orslgy22s",
+      "reporter": "Law Murray",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "JJ・レディックHCによると、ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みのため、いずれも練習に参加しなかった。クエンティン・グライムズは私用で離れていたが、夜にチームへ合流する予定という。",
+      "summaryEn": "Luka Doncic has a contusion and Austin Reaves had heel soreness, with both sitting out practice, coach JJ Redick said. Quentin Grimes was away for personal reasons but will join the team tonight.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/austin-reaves-injury-misses-tuesdays-practice-542808"
+        }
+      ]
     },
     {
-      "id": "gh-20261208-gossip-pinson-rips-cavs",
-      "level": "gossip",
+      "id": "gh-20261209-becky-bonner-fever-gm",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "マジック幹部ベッキー・ボナー、WNBAインディアナ・フィーバーのGMに就任へ",
+      "headlineEn": "Magic executive Becky Bonner to become Indiana Fever GM",
+      "date": "2026-12-09",
+      "time": "05:24",
+      "ts": "2026-12-09T05:24:40+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/becky-bonner-leaving-magic-to-become-indiana-fevers-gm.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "WNBAのインディアナ・フィーバーが、マジック幹部のベッキー・ボナーを新たなGMとして採用するとESPNが報じた。ボナーは過去10年間オーランドで働き、直近では選手人事・バスケットボール運営部門のディレクターを務めていた。",
+      "summaryEn": "The WNBA's Indiana Fever are hiring Magic executive Becky Bonner as their new general manager, ESPN reported. Bonner has spent the past decade in Orlando, most recently serving as the Magic's director of player personnel and basketball operations."
+    },
+    {
+      "id": "gh-20261209-evan-mobley-full-practice",
+      "level": "reported",
       "teams": [
         "CLE"
       ],
-      "headline": "テオ・ピンソン、キャバリアーズの弱腰を批判「いい人ばかりのチーム」",
-      "headlineEn": "Theo Pinson rips Cavaliers for lack of toughness: 'A bunch of nice guys'",
-      "summary": "テオ・ピンソンは、アンソニー・ブラックがドノバン・ミッチェルを倒して跨いでも誰も反応しなかった場面を挙げ、「このチームにはタフさがない。いい人ばかりだ」とポッドキャストで批判した。",
-      "summaryEn": "Theo Pinson pointed to Anthony Black knocking Donovan Mitchell down and stepping over him with no response, saying on a podcast that the Cavaliers have no toughness and are 'a bunch of nice guys.'",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T22:38:48+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/theo_pinson_rips_cavs_for_lack_of_toughness_a_bunch_of_nice_guys/s1_17038_44681812",
-      "genre": "ドロドロ",
+      "headline": "エバン・モーブリー、練習にフル参加　復帰近づく",
+      "headlineEn": "Evan Mobley participates in practice as return nears",
+      "date": "2026-12-09",
+      "time": "05:08",
+      "ts": "2026-12-09T05:08:02+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-nearing-200802737.html",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "つま先の負傷で11月中旬から離脱中のエバン・モーブリーは、フル出場に向けた活動を許可され、火曜朝のキャバリアーズの練習に参加した。ケニー・アトキンソンHCは順調に回復していると述べ、モーブリー本人はヒート戦での出場を望んでいるが、出場可否は確定していない。",
+      "summaryEn": "Evan Mobley, sidelined since mid-November with a toe injury, has been cleared for full basketball activities and participated in the Cavaliers' Tuesday morning practice. Coach Kenny Atkinson said Mobley is trending well, and Mobley hopes to play against Miami, though his status is not confirmed."
+    },
+    {
+      "id": "gh-20261209-feature-lakers-sale-vote",
+      "level": "feature",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ売却、理事会の承認投票は数週間以内か　年内に臨時会合の可能性も",
+      "headlineEn": "Lakers sale nears finish line; Board of Governors vote expected in coming weeks",
+      "summary": "ジョシュ・クシュナー組によるレイカーズ買収（評価額125億ドル）は最終段階に入り、NBA理事会の承認投票が数週間以内に行われる見通しだとFront Office Sportsが報じた。12月16日の会合は拡張が主題で投票は行われず、年内に臨時のオンライン会合を開く可能性があるという。少数株主候補の審査もリーグで進んでおり、承認投票が取引完了への最後の関門となる。",
+      "summaryEn": "Josh Kushner's group buying the Lakers at a $12.5 billion valuation is nearing the finish line, with the NBA Board of Governors expected to vote on approval in the coming weeks, Front Office Sports reported. The Dec. 16 meeting will focus on expansion rather than the vote, and a standalone virtual meeting could be called before the end of the year. Prospective minority owners are being vetted by the league, and board approval is the final step before the deal can close.",
+      "date": "2026-12-09",
+      "time": "05:05",
+      "ts": "2026-12-09T05:05:13+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
+      "category": "話題",
       "top": false
+    },
+    {
+      "id": "gh-20261209-anunoby-full-practice",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "OG・アヌノビー、練習にフル参加　翌日も参加見通し",
+      "headlineEn": "OG Anunoby fully practicing, expected to practice again Wednesday",
+      "date": "2026-12-09",
+      "time": "04:45",
+      "ts": "2026-12-09T04:45:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/og-anunoby-injury-fully-practicing-542799",
+      "reporter": "Ian Begley",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "右ハムストリングの張りでウィザーズ戦を欠場していたOG・アヌノビーが、練習にフル参加した。翌日の練習にも参加する見通しと、SportsNet New Yorkのイアン・ベグリー記者が伝えた。",
+      "summaryEn": "OG Anunoby, who missed the Wizards game with right hamstring tightness, fully participated in practice. He is also expected to practice Wednesday, per Ian Begley of SportsNet New York."
+    },
+    {
+      "id": "gh-20261209-jamal-murray-misses-practice",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ジャマール・マレー、左足首の負傷で練習に参加せず",
+      "headlineEn": "Jamal Murray misses Tuesday's practice with ankle injury",
+      "date": "2026-12-09",
+      "time": "04:45",
+      "ts": "2026-12-09T04:45:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jamal-murray-injury-misses-tuesdays-practice-542800",
+      "reporter": "Bennett Durando",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左足首を負傷しデイ・トゥ・デイとされているジャマール・マレーは、練習に参加しなかった。デンバー・ポストのベネット・デュランド記者が伝えた。",
+      "summaryEn": "Jamal Murray, listed as day-to-day with a left ankle injury, did not participate in Tuesday's practice, per Bennett Durando of The Denver Post."
+    },
+    {
+      "id": "gh-20261209-markkanen-jackson-partial-practice",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ラウリ・マルカネンとジャレン・ジャクソンJr.、練習に部分参加へ",
+      "headlineEn": "Lauri Markkanen and Jaren Jackson Jr. participating in portions of practice",
+      "date": "2026-12-09",
+      "time": "04:12",
+      "ts": "2026-12-09T04:12:14+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797",
+      "reporter": "Ben Anderson",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ジャズは、右手骨折で離脱中のラウリ・マルカネンと右膝MCL断裂で離脱中のジャレン・ジャクソンJr.が、ともに回復が進み練習の一部に参加できるようになったと発表した。復帰時期は示されていない。",
+      "summaryEn": "The Jazz announced that Lauri Markkanen, sidelined by a right hand fracture, and Jaren Jackson Jr., sidelined by a torn right MCL, continue to progress and are now participating in portions of practice. No return timeline was given.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796"
+        }
+      ]
     },
     {
       "id": "gh-20261209-kornet-out-grizzlies",
@@ -69,24 +192,6 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_15PM.pdf",
       "top": false,
       "minor": true
-    },
-    {
-      "id": "gh-20261209-jaylen-brown-partial-practice",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
-      "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
-      "date": "2026-12-09",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
-      "reporter": "Ky Carlin",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
-      "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
     },
     {
       "id": "gh-20261209-rss-atlantic-notes-barnes",
@@ -121,6 +226,58 @@ window.NBA_FEED = {
         "BKN": "Egor Demin's progress a concern for Nets; Mikel Brown Jr. impresses",
         "PHI": "Sixers not expected to rush backup-center trade"
       }
+    },
+    {
+      "id": "gh-20261209-gossip-dolan-trump-ring",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
+      "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
+      "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
+      "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T03:44:00+09:00",
+      "sourceName": "The Spun",
+      "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-jaylen-brown-partial-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
+      "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
+      "date": "2026-12-09",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
+      "reporter": "Ky Carlin",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
+      "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
+    },
+    {
+      "id": "gh-20261209-cisse-recalled-legends",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズからリコール",
+      "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
+      "date": "2026-12-09",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
+      "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
     },
     {
       "id": "gh-20261208-rss-tatum-playmaking",
@@ -782,6 +939,40 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261208-gossip-stephen-a-defends-hart",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "S・A・スミス、物議のジョシュ・ハートを擁護「無礼な意図はなかった」",
+      "headlineEn": "Stephen A. Smith defends Josh Hart over controversial podcast comments",
+      "summary": "ジョシュ・ハートはポッドキャストでの発言について妻シャノンと黒人女性に謝罪したが、S・A・スミスは「説明が足りなかっただけで、無礼な意図はなかった」と擁護した。問題の場面は番組の動画から削除されている。",
+      "summaryEn": "Josh Hart apologized to his wife Shannon and to Black women for his podcast comments, but Stephen A. Smith defended him, saying he simply failed to elaborate and meant no disrespect. The exchange was cut from the show's video upload.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T19:56:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/stephen-a-smith-defends-josh-hart-over-black-wife-comments",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-pinson-rips-cavs",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "テオ・ピンソン、キャバリアーズの弱腰を批判「いい人ばかりのチーム」",
+      "headlineEn": "Theo Pinson rips Cavaliers for lack of toughness: 'A bunch of nice guys'",
+      "summary": "テオ・ピンソンは、アンソニー・ブラックがドノバン・ミッチェルを倒して跨いでも誰も反応しなかった場面を挙げ、「このチームにはタフさがない。いい人ばかりだ」とポッドキャストで批判した。",
+      "summaryEn": "Theo Pinson pointed to Anthony Black knocking Donovan Mitchell down and stepping over him with no response, saying on a podcast that the Cavaliers have no toughness and are 'a bunch of nice guys.'",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T22:38:48+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/theo_pinson_rips_cavs_for_lack_of_toughness_a_bunch_of_nice_guys/s1_17038_44681812",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261208-gossip-poole-green-embrace",
@@ -1983,287 +2174,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261206-gossip-boosie-lebron-3years",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ブージー「レブロン・ジェームズはあと3年プレーすると聞いた」と主張、本人は未確認",
-      "headlineEn": "Boosie claims LeBron James told him he will play 3 more years; unconfirmed",
-      "summary": "ラッパーのブージーが動画で、レブロン・ジェームズ本人から「あと3年プレーする」と聞いたと主張した。ただしレブロン本人も代理人もこの主張を確認しておらず、ファンからは懐疑的な声も上がっている。",
-      "summaryEn": "Rapper Boosie claimed in a video that LeBron James personally told him he will play three more years. Neither James nor his representatives have confirmed the claim, and fans reacted skeptically.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T08:22:21+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-s-retiring-curry-it-came-horse-s-mouth-fans-go-wild-as-lebron-james-allegedly-tells-rapper-boosie-his-retirement-plans",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-lebron-bryce-msg",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライスの試合観戦でMSGに　実況のヘリいじりとブーイング",
-      "headlineEn": "LeBron James booed at MSG watching son Bryce as commentators joke about helicopter",
-      "summary": "シクサーズのレブロン・ジェームズが、息子ブライスとアリゾナ大の試合をマディソン・スクエア・ガーデンで観戦した。実況陣が「車で来たはずがない。ヘリだろう」と移動手段をいじり、名前が紹介されたジェームズには会場からブーイングが起きた。",
-      "summaryEn": "Sixers star LeBron James watched his son Bryce and Arizona at Madison Square Garden. Broadcasters joked about how he got to New York — \"Probably a helicopter\" — and the MSG crowd booed when James's name was announced.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T04:37:56+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-ncaa-commentators-joke-about-lebron-james-as-sixers-star-gets-booed-at-son-bryces-game/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-pritchard-joy",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ペイトン・プリチャード、失っていた“楽しさ”を取り戻す「誰かに奪われていた」",
-      "headlineEn": "Payton Pritchard gets his joy back: 'Someone robbed me of it'",
-      "summary": "ピストンズ戦で23得点し、第3クォーター終了間際のブザービーター後に客席へ吠えたプリチャードは、マッズーラHCから「楽しさを奪われたようだ」と言われていたと明かした。その感情こそが自分のリーダーシップだと語った。",
-      "summaryEn": "After scoring 23 and barking at the Detroit crowd following a third-quarter buzzer-beater, Pritchard said coach Joe Mazzulla felt someone had robbed him of his joy. He called that emotion his form of leadership.",
-      "date": "2026-12-06",
-      "sourceName": "CelticsBlog",
-      "url": "https://www.celticsblog.com/boston-celtics-news/151635/payton-pritchard-best-game-came-when-the-boston-celtics-needed-it-nba-cup-quarterfinals-detriot-pistons",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-lakers-plane-tornado",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ機、竜巻警報でカンザスシティへ迂回　機内で4時間待機",
-      "headlineEn": "Lakers' plane diverted by tornado warning, stuck on tarmac for four hours",
-      "summary": "オクラホマシティへ向かっていたレイカーズの専用機が、嵐と竜巻警報のため土曜にカンザスシティへ迂回し、滑走路上で4時間待機した。チームは現地時間午後11時ごろに到着した。",
-      "summaryEn": "The Lakers' charter to Oklahoma City was diverted to Kansas City on Saturday because of a storm and tornado warning, then sat on the tarmac for four hours. The team arrived around 11 p.m. local time.",
-      "date": "2026-12-06",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/lakers-plane-diverted-tornado-threat/781308",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-paul-george-fan",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "DET"
-      ],
-      "headline": "ポール・ジョージ、コートサイドの観客と口論「一線を越えた」",
-      "headlineEn": "Paul George clashes with courtside fan: 'He crossed a line'",
-      "summary": "NBAカップ準々決勝のピストンズ戦で、ポール・ジョージがコートサイドの観客と言い合いになった。ジョージは「試合中ずっと言い続けていた。他の場面では言えないようなことを言い、一線を越えた」と説明した。観客は一度退場させられたが、後に席に戻ったという。",
-      "summaryEn": "Paul George got into a courtside exchange with a Pistons fan during the NBA Cup quarterfinal, saying the fan had been chirping all game and crossed a line. The fan was escorted out but later returned to his seat.",
-      "date": "2026-12-06",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/05/paul-george-fan-argument-celtics-pistons/93110048007/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-kings-trio-no-trade-interest",
-      "level": "rumor",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス3選手、現時点で大きなトレード関心なし　アミックが見立て示す",
-      "headlineEn": "No significant trade interest yet in Kings' LaVine, Sabonis, Monk, Amick says",
-      "date": "2026-12-06",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/no-significant-trade-interest-yet-in-domantas-sabonis-malik-monk-or-zach-lavine/93107045007/",
-      "reporter": "Sam Amick",
-      "category": "トレード",
-      "top": false,
-      "summary": "サム・アミック記者は、キングスが放出可能とされるドマンタス・サボニス、マリク・モンク、ザック・ラビーンの3人について、現時点で具体的な関心を示すチームの話は聞いていないと述べた。3人の大型契約がチームのキャップを圧迫し、球団は整理を進めたい考えだが、全国メディアの報道は既知の内容の繰り返しに過ぎないとの見方も示した。ラビーンについては今後数週間で動きが出る可能性もあるとした。",
-      "summaryEn": "Sam Amick said he is not hearing of any real trade interest yet in Domantas Sabonis, Malik Monk and Zach LaVine, the three Kings veterans reported to be available. Their large contracts are clogging Sacramento's cap and the team wants to move on, Amick noted, adding that recent national reports mostly repeated what was already known. He added that the LaVine situation could get more interesting in the weeks ahead.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/kings-expected-make-zach-lavine-domantas-sabonis-malik-monk-available-leading-up-to-trade-deadline/93070206007/"
-        }
-      ]
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "カイリー・アービング、背中を打撲か　スパーズ戦で観客席へダイブ",
-      "headlineEn": "Kyrie Irving suffers apparent back contusion diving into stands vs. Spurs",
-      "id": "gh-20261205-irving-back-contusion",
-      "level": "reported",
-      "minor": true,
-      "reporter": "Grant Afseth",
-      "sourceName": "Hoops Rumors",
-      "summary": "スパーズとのNBAカップ準々決勝でルーズボールを追って観客席へ飛び込み、背中を負傷した。ダスティ・メイHCは「おそらく背中の打撲」と説明している。アービングは30分出場して16得点・4リバウンド・8アシストを記録し、試合を最後までプレーした。",
-      "summaryEn": "Kyrie Irving hurt his back diving into the stands for a loose ball in the NBA Cup quarterfinal against the Spurs. Head coach Dusty May described it as \"probably (a) back contusion.\" Irving played 30 minutes, finishing with 16 points, four rebounds and eight assists, and stayed in the game until the end.",
-      "teams": [
-        "DAL"
-      ],
-      "time": "23:41",
-      "top": false,
-      "ts": "2026-12-05T23:41:30+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-irving-flagg-wembanyama-fox-sengun.html"
-    },
-    {
-      "category": "分析",
-      "date": "2026-12-05",
-      "headline": "マイケル・クーパーが絶賛　クーパー・フラッグはバード級の逸材に",
-      "headlineEn": "Michael Cooper: Cooper Flagg could reach Larry Bird's level",
-      "id": "gh-20261205-rss-cooper-flagg-bird",
-      "level": "reported",
-      "provisional": true,
-      "sourceName": "Yahoo Sports",
-      "summary": "ショータイム・レイカーズのマイケル・クーパーが、ラリー・バードを「これまで見た中で最も完成された選手」と評した上で、18歳のクーパー・フラッグについて「バード級、あるいはどのNBA選手にも匹敵する選手になる可能性がある」と述べた。筆者はバードのパッシングは別格だとしつつ、フラッグの守備とポイントガードとしてのプレーを評価している。動画紹介を中心とした見解記事で、事実の速報ではない。",
-      "summaryEn": "Showtime Lakers guard Michael Cooper called Larry Bird the most complete player he has ever seen, then said 18-year-old Cooper Flagg could reach Bird's level or match any NBA player. The author partly disagrees, noting Bird's passing is in a class of its own, while praising Flagg's defense and point-guard play. An opinion piece built around a video, not a news report.",
-      "teams": [
-        "DAL"
-      ],
-      "time": "20:16",
-      "top": false,
-      "ts": "2026-12-05T20:16:00+09:00",
-      "url": "https://sports.yahoo.com/nba/articles/youtube-gold-michael-cooper-goes-111600186.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "パオロ・バンケロ、右足首捻挫で18試合欠場中　個別練習を開始も復帰時期は未定",
-      "headlineEn": "Paolo Banchero starts individual workouts after 18 missed games, return timeline still unclear",
-      "id": "gh-20261205-banchero-individual-workout",
-      "level": "reported",
-      "reporter": "Rory Maher",
-      "sourceName": "Hoops Rumors",
-      "summary": "マジックのパオロ・バンケロが、右足首の重度の捻挫で18試合欠場している中、土曜の練習後に個別ワークアウトを行った。ショーン・スウィーニーHCは「順調に進んでいる。コートにも出ているが、復帰時期は未定で、まだ段階を踏んでいる」と説明した。同じく離脱中のノア・ペンダ（ハムストリング）はフルコートのスクリメージに参加し、ジョナサン・アイザック（膝）も個別シュート練習を行ったが、2人とも今季デビューはまだない。",
-      "summaryEn": "Magic forward Paolo Banchero went through an individual workout after Saturday's practice while sidelined 18 games with a high right ankle sprain. Head coach Sean Sweeney said Banchero is \"progressing well\" and has been on the court some, but added there is no timetable yet and he is \"still just ramping up.\" Fellow absentees Noah Penda (hamstring) took part in a full-court scrimmage and Jonathan Isaac (knee) did individual shooting work, though neither has made his season debut yet.",
-      "teams": [
-        "ORL"
-      ],
-      "time": "13:13",
-      "top": false,
-      "ts": "2026-12-05T13:13:07+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/magic-notes-wagner-da-silva-bane-banchero-penda-more.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "ディーン・ウェイド、左ハムストリングから復帰間近　実戦練習を経て復帰へ",
-      "headlineEn": "Dean Wade nearing return from hamstring injury, needs live work first",
-      "id": "gh-20261205-wade-hamstring-near-return",
-      "level": "reported",
-      "minor": true,
-      "sourceName": "Hoops Rumors",
-      "summary": "左ハムストリングの負傷で離脱しているディーン・ウェイドは、復帰が近いとニック・ナースHCが明かした。オンコートでの練習は行っているが、復帰の前には実戦形式の練習を1〜2回こなす必要があるという。76ersの次の試合は早くて日本時間の水曜日以降となるため、回復のための時間は確保できる。",
-      "summaryEn": "Dean Wade is close to returning from his left hamstring injury, head coach Nick Nurse said. Wade has been doing on-court work, but the 76ers want him to get through at least one live scrimmage before he plays again. Philadelphia's next game comes no earlier than Tuesday, giving him extra days to recover.",
-      "teams": [
-        "PHI"
-      ],
-      "time": "11:36",
-      "top": false,
-      "ts": "2026-12-05T11:36:23+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "ケイレブ・マーティンとマーカス・サッサー、土曜スパーズ戦を欠場へ",
-      "headlineEn": "Caleb Martin and Marcus Sasser out for Friday's game vs. Spurs",
-      "id": "gh-20261205-martin-sasser-out-spurs",
-      "level": "official",
-      "minor": true,
-      "sourceName": "NBA公式レポート",
-      "summary": "ケイレブ・マーティン（左足首の捻挫）とマーカス・サッサー（左後脛骨筋の腱障害）は、NBAの公式インジャリーレポート（米東部時間12月4日午後8時45分版）でともに「出場困難」から「欠場」へ格下げされた。日本時間12月5日（土）のスパーズ戦を欠場する。マーティンは11月28日から左足首の負傷で欠場が続いている。",
-      "summaryEn": "Caleb Martin (left ankle sprain) and Marcus Sasser (left tibialis posterior tendinopathy) were both downgraded from doubtful to out in the NBA's official injury report (8:45 p.m. ET edition, Dec. 4). They will miss Friday's game against the Spurs. Martin has been sidelined with the ankle injury since Nov. 28.",
-      "teams": [
-        "DAL"
-      ],
-      "time": "10:45",
-      "top": false,
-      "ts": "2026-12-05T10:45:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-04_08_45PM.pdf"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "ルーゲンツ・ドート、左肩打撲で76ers戦を途中退場",
-      "headlineEn": "Luguentz Dort exits 76ers game with left shoulder contusion",
-      "id": "gh-20261205-dort-shoulder-out",
-      "level": "reported",
-      "related": [
-        {
-          "label": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/nba/hawks/2026/12/04/luguentz-dort-injury-update-hawks-76ers-nba-cup/93094942007/"
-        }
-      ],
-      "sourceName": "NBC Sports",
-      "summary": "NBAカップ準々決勝の76ers戦、第1クォーターにジャバリ・ウォーカーのスクリーンに衝突して左肩を押さえ、ロッカールームへ下がった。ホークスは左肩打撲と発表し、その後の試合には戻らなかった。",
-      "summaryEn": "Dort collided with Jabari Walker's screen in the first quarter of the NBA Cup quarterfinal against the 76ers, grabbed his left shoulder and headed to the locker room. The Hawks announced a left shoulder contusion, and he did not return to the game.",
-      "teams": [
-        "ATL"
-      ],
-      "time": "09:57",
-      "top": false,
-      "ts": "2026-12-05T09:57:05+09:00",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-04/lu-dort-shoulder-questionable-to-return-friday"
-    },
-    {
-      "category": "分析",
-      "date": "2026-12-05",
-      "headline": "ネッツ番記者が提言　ブラウン中心の攻撃へ転換を",
-      "headlineEn": "Nets beat writer: build the offense around Brown",
-      "id": "gh-20261205-rss-nets-notes",
-      "level": "rumor",
-      "provisional": true,
-      "sourceName": "Hoops Rumors",
-      "summary": "水曜のサンダー戦でマイケル・ポーターJr.が35得点、新人ミケル・ブラウンJr.がキャリアベストの24得点を挙げて勝利に貢献した。ニューヨーク・ポストのブライアン・ルイスは、ブラウンの活躍を受けてネッツはブラウンを中心に据え、ジュリアス・ランドルのアイソレーション偏重から脱するべきだと主張している。ヘッドコーチのジョルディ・フェルナンデスは、ブラウンとエゴール・デミンを同時に起用しない理由についても説明した。",
-      "summaryEn": "Michael Porter Jr. scored 35 and rookie Mikel Brown Jr. had a career-best 24 in Wednesday's win over the Thunder. New York Post's Brian Lewis argues the Nets should build the offense around Brown and move away from Julius Randle's iso-heavy style. Head coach Jordi Fernandez also explained why he hasn't paired Brown with Egor Demin yet.",
-      "teams": [
-        "BKN"
-      ],
-      "time": "07:26",
-      "top": false,
-      "ts": "2026-12-05T07:26:05+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-porter-brown-wolf-demin.html"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "カワイ・レナード、実戦形式の練習参加が許可　12月中の復帰見通し",
-      "headlineEn": "Kawhi Leonard Cleared for Live Contact Practice, Eyes December Return",
-      "id": "gh-20261205-kawhi-leonard-cleared-contact",
-      "level": "reported",
-      "reporter": "Shams Charania",
-      "sourceName": "Heavy",
-      "summary": "10月23日以降、左膝の腫れで離脱中のカワイ・レナードについて、シャムズ・シャラニア記者がESPN「NBA Today」で、実戦形式の接触を伴う練習への参加が許可されたと報じた。ラプターズのラヤコビッチHCも今週中の許可見込みを示していた。シャムズは「今後数週間以内、確実に12月中の復帰」に楽観的な見方を示しているが、具体的な復帰戦は未定。",
-      "summaryEn": "Shams Charania reported on ESPN's \"NBA Today\" that Kawhi Leonard, sidelined since October 23 with swelling in his left knee, has been cleared for live-contact practice and scrimmaging. Charania added there is belief and optimism Leonard will return within the coming weeks, certainly at some point in December, though no specific game has been identified.",
-      "teams": [
-        "TOR"
-      ],
-      "time": "06:04",
-      "top": false,
-      "ts": "2026-12-05T06:04:32+09:00",
-      "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-kawhi-leonard-return-date-update/"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-05",
-      "headline": "ローリー・グループ、ラスベガス拡張チームの最有力候補に　入札額は120億ドル規模",
-      "headlineEn": "Laurie Group Emerges as Frontrunner for Las Vegas Expansion Team",
-      "id": "gh-20261205-laurie-group-vegas-expansion",
-      "level": "reported",
-      "reporter": "Luke Adams",
-      "sourceName": "Hoops Rumors",
-      "summary": "ブルームバーグの報道によると、ウォルマート創業家の一員ナンシー・ウォルトン・ローリー氏と夫のビル・ローリー氏が率いるローリー・グループが、ラスベガスのNBA拡張チームの最有力候補に浮上した。入札額はチームと新アリーナを含め120億ドル規模とされる。関係筋は1月までの合意と2027年初頭の理事会による承認投票を見込んでいるが、最終決定はまだで、他の候補が逆転する可能性も残っている。",
-      "summaryEn": "Per Bloomberg, the Laurie Group — led by Nancy Walton Laurie and her husband Bill Laurie — has emerged as the leading contender for a new Las Vegas NBA franchise, with a bid worth around $12 billion including a new arena. Sources expect an agreement before January and a Board of Governors vote in early 2027, though the process is still ongoing and another bidder could still win.",
-      "teams": [],
-      "time": "06:00",
-      "top": false,
-      "ts": "2026-12-05T06:00:56+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/laurie-group-emerges-as-frontrunner-for-vegas-expansion-team.html"
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2414,197 +2324,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261209-cisse-recalled-legends",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズからリコール",
-      "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
-      "date": "2026-12-09",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
-      "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
-    },
-    {
-      "id": "gh-20261209-markkanen-jackson-partial-practice",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ラウリ・マルカネンとジャレン・ジャクソンJr.、練習に部分参加へ",
-      "headlineEn": "Lauri Markkanen and Jaren Jackson Jr. participating in portions of practice",
-      "date": "2026-12-09",
-      "time": "04:12",
-      "ts": "2026-12-09T04:12:14+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797",
-      "reporter": "Ben Anderson",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ジャズは、右手骨折で離脱中のラウリ・マルカネンと右膝MCL断裂で離脱中のジャレン・ジャクソンJr.が、ともに回復が進み練習の一部に参加できるようになったと発表した。復帰時期は示されていない。",
-      "summaryEn": "The Jazz announced that Lauri Markkanen, sidelined by a right hand fracture, and Jaren Jackson Jr., sidelined by a torn right MCL, continue to progress and are now participating in portions of practice. No return timeline was given.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-anunoby-full-practice",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "OG・アヌノビー、練習にフル参加　翌日も参加見通し",
-      "headlineEn": "OG Anunoby fully practicing, expected to practice again Wednesday",
-      "date": "2026-12-09",
-      "time": "04:45",
-      "ts": "2026-12-09T04:45:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/og-anunoby-injury-fully-practicing-542799",
-      "reporter": "Ian Begley",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "右ハムストリングの張りでウィザーズ戦を欠場していたOG・アヌノビーが、練習にフル参加した。翌日の練習にも参加する見通しと、SportsNet New Yorkのイアン・ベグリー記者が伝えた。",
-      "summaryEn": "OG Anunoby, who missed the Wizards game with right hamstring tightness, fully participated in practice. He is also expected to practice Wednesday, per Ian Begley of SportsNet New York."
-    },
-    {
-      "id": "gh-20261209-jamal-murray-misses-practice",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ジャマール・マレー、左足首の負傷で練習に参加せず",
-      "headlineEn": "Jamal Murray misses Tuesday's practice with ankle injury",
-      "date": "2026-12-09",
-      "time": "04:45",
-      "ts": "2026-12-09T04:45:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/jamal-murray-injury-misses-tuesdays-practice-542800",
-      "reporter": "Bennett Durando",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左足首を負傷しデイ・トゥ・デイとされているジャマール・マレーは、練習に参加しなかった。デンバー・ポストのベネット・デュランド記者が伝えた。",
-      "summaryEn": "Jamal Murray, listed as day-to-day with a left ankle injury, did not participate in Tuesday's practice, per Bennett Durando of The Denver Post."
-    },
-    {
-      "id": "gh-20261209-feature-lakers-sale-vote",
-      "level": "feature",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ売却、理事会の承認投票は数週間以内か　年内に臨時会合の可能性も",
-      "headlineEn": "Lakers sale nears finish line; Board of Governors vote expected in coming weeks",
-      "summary": "ジョシュ・クシュナー組によるレイカーズ買収（評価額125億ドル）は最終段階に入り、NBA理事会の承認投票が数週間以内に行われる見通しだとFront Office Sportsが報じた。12月16日の会合は拡張が主題で投票は行われず、年内に臨時のオンライン会合を開く可能性があるという。少数株主候補の審査もリーグで進んでおり、承認投票が取引完了への最後の関門となる。",
-      "summaryEn": "Josh Kushner's group buying the Lakers at a $12.5 billion valuation is nearing the finish line, with the NBA Board of Governors expected to vote on approval in the coming weeks, Front Office Sports reported. The Dec. 16 meeting will focus on expansion rather than the vote, and a standalone virtual meeting could be called before the end of the year. Prospective minority owners are being vetted by the league, and board approval is the final step before the deal can close.",
-      "date": "2026-12-09",
-      "time": "05:05",
-      "ts": "2026-12-09T05:05:13+09:00",
-      "sourceName": "Front Office Sports",
-      "url": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
-      "category": "話題",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-evan-mobley-full-practice",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "エバン・モーブリー、練習にフル参加　復帰近づく",
-      "headlineEn": "Evan Mobley participates in practice as return nears",
-      "date": "2026-12-09",
-      "time": "05:08",
-      "ts": "2026-12-09T05:08:02+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-nearing-200802737.html",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "つま先の負傷で11月中旬から離脱中のエバン・モーブリーは、フル出場に向けた活動を許可され、火曜朝のキャバリアーズの練習に参加した。ケニー・アトキンソンHCは順調に回復していると述べ、モーブリー本人はヒート戦での出場を望んでいるが、出場可否は確定していない。",
-      "summaryEn": "Evan Mobley, sidelined since mid-November with a toe injury, has been cleared for full basketball activities and participated in the Cavaliers' Tuesday morning practice. Coach Kenny Atkinson said Mobley is trending well, and Mobley hopes to play against Miami, though his status is not confirmed."
-    },
-    {
-      "id": "gh-20261209-becky-bonner-fever-gm",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "マジック幹部ベッキー・ボナー、WNBAインディアナ・フィーバーのGMに就任へ",
-      "headlineEn": "Magic executive Becky Bonner to become Indiana Fever GM",
-      "date": "2026-12-09",
-      "time": "05:24",
-      "ts": "2026-12-09T05:24:40+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/becky-bonner-leaving-magic-to-become-indiana-fevers-gm.html",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "WNBAのインディアナ・フィーバーが、マジック幹部のベッキー・ボナーを新たなGMとして採用するとESPNが報じた。ボナーは過去10年間オーランドで働き、直近では選手人事・バスケットボール運営部門のディレクターを務めていた。",
-      "summaryEn": "The WNBA's Indiana Fever are hiring Magic executive Becky Bonner as their new general manager, ESPN reported. Bonner has spent the past decade in Orlando, most recently serving as the Magic's director of player personnel and basketball operations."
-    },
-    {
-      "id": "gh-20261209-doncic-reaves-miss-practice",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みで練習に参加せず",
-      "headlineEn": "Luka Doncic (contusion) and Austin Reaves (heel soreness) miss practice",
-      "date": "2026-12-09",
-      "time": "05:28",
-      "ts": "2026-12-09T05:28:31+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n46orslgy22s",
-      "reporter": "Law Murray",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "JJ・レディックHCによると、ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みのため、いずれも練習に参加しなかった。クエンティン・グライムズは私用で離れていたが、夜にチームへ合流する予定という。",
-      "summaryEn": "Luka Doncic has a contusion and Austin Reaves had heel soreness, with both sitting out practice, coach JJ Redick said. Quentin Grimes was away for personal reasons but will join the team tonight.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/austin-reaves-injury-misses-tuesdays-practice-542808"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-knueppel-individual-activity",
-      "level": "reported",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "コン・カニップル、個人練習に移行　復帰は2週間以内の見立て",
-      "headlineEn": "Kon Knueppel progresses to individual basketball activity, return guessed within two weeks",
-      "date": "2026-12-09",
-      "time": "05:40",
-      "ts": "2026-12-09T05:40:10+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/rodboone.bsky.social/post/3n46pgniovk2s",
-      "reporter": "Rod Boone",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左ハムストリングの肉離れから回復中のコン・カニップルは、個人練習に移行できる段階まで回復したとホーネッツが発表した。ロッド・ブーン記者は復帰まで2週間以内と見立てるが、試合レベルに戻るにはチーム練習やコンタクト練習を経る必要があるという。",
-      "summaryEn": "Kon Knueppel has progressed to individual basketball activity in his recovery from a left hamstring strain, the Hornets said. Rod Boone guessed a return within two weeks, noting Knueppel still needs team drills and contact work before ramping up to game levels.",
-      "related": [
-        {
-          "label": "Heavy",
-          "url": "https://heavy.com/sports/nba/charlotte-hornets/hornets-kon-knueppel-injury-update-hamstring-return/"
-        }
-      ]
     }
   ],
   "retracted": [
