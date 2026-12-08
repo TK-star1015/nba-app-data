@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261208-rss-and-ones-porter-russell",
+      "level": "rumor",
+      "teams": [],
+      "headline": "ジョンテイ・ポーター「3年で約5億ドル賭けた」　NBAは把握していたとの主張を否定　ディアンジェロ・ラッセルは上海と決別か　オールスター投票は12月15日開始",
+      "headlineEn": "Jontay Porter says he wagered about $500MM over three years, NBA disputes claim it knew; D'Angelo Russell reportedly parts with Shanghai; All-Star voting begins Dec. 15",
+      "date": "2026-12-08",
+      "time": "13:57",
+      "ts": "2026-12-08T13:57:53+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-j-porter-d-lo-jordan-all-star-voting-more.html",
+      "category": "話題",
+      "provisional": true,
+      "top": false,
+      "summary": "賭博関与で永久追放されたジョンテイ・ポーターはCBS「60 Minutes」で、2021〜24年の3年間に約5億ドルをスポーツに賭けたと主張した。ポーターはラプターズと契約する前からNBAが賭博問題を把握していたとも述べたが、NBA広報は不正行為前に依存症や賭けの規模・頻度を把握していた事実はないと否定した。上海シャークスでプレーしていたディアンジェロ・ラッセルは同チームと双方合意で決別したと報じられ、複数のユーロリーグ球団に紹介されているという。NBAはオールスター投票を12月15日から5週間実施し、1月19日に締め切ると発表した。",
+      "summaryEn": "Banned former forward Jontay Porter claimed on CBS' '60 Minutes' that he wagered approximately $500MM on sports over three years from 2021-24. Porter also said the NBA knew about his gambling problems before he signed with Toronto, a claim the league disputed, saying it was not aware of his addiction or the volume and frequency of his bets before his misconduct. D'Angelo Russell has reportedly mutually agreed to part ways with the Shanghai Sharks and has been offered to multiple EuroLeague clubs. The NBA announced All-Star voting will begin December 15 and run for five weeks, wrapping up January 19."
+    },
+    {
       "id": "gh-20261208-buss-family-lakers-stake-kushner",
       "level": "reported",
       "teams": [
@@ -2401,6 +2418,6 @@
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T13:33:15+09:00",
+  "updatedAt": "2026-12-08T14:07:57+09:00",
   "version": 1
 }
