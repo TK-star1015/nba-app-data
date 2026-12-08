@@ -6,8 +6,8 @@ window.NBA_FEED = {
       "teams": [
         "IND"
       ],
-      "headline": "タイリース・ハリバートン、ヒート戦第2クオーターに右手負傷でロッカールームへ",
-      "headlineEn": "Tyrese Haliburton heads to locker room with apparent right hand injury vs. Heat",
+      "headline": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰",
+      "headlineEn": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat",
       "date": "2026-12-08",
       "time": "10:05",
       "ts": "2026-12-08T10:05:00+09:00",
@@ -16,8 +16,14 @@ window.NBA_FEED = {
       "reporter": "Alex Golden",
       "category": "怪我",
       "top": false,
-      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに、右手の負傷とみられる状態でロッカールームへ下がったと、SI.comのアレックス・ゴールデンが報じた。試合への復帰可否や負傷の程度はまだ報じられていない。",
-      "summaryEn": "Pacers guard Tyrese Haliburton went to the locker room during the second quarter of Monday's game against the Heat due to an apparent right hand injury, Alex Golden of SI.com reports. Whether he will return to the game has not yet been reported."
+      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場した。前半は17得点を記録していた。",
+      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers after scoring 17 points in the first half.",
+      "related": [
+        {
+          "label": "IndyStar",
+          "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/07/tyrese-haliburton-injury-update-pacers-star-leaves-floor-vs-heat-holding-arm/93137307007/"
+        }
+      ]
     },
     {
       "id": "gh-20261208-quenton-jackson-surgery",
@@ -2505,6 +2511,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T10:12:46+09:00",
+  "updatedAt": "2026-12-08T10:27:56+09:00",
   "version": 1
 };
