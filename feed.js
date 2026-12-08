@@ -2370,6 +2370,44 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261208-hachimura-clippers-shop",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、八村塁をトレード市場に出す見通しと報道",
+      "headlineEn": "Clippers expected to shop Rui Hachimura in trade season, per report",
+      "date": "2026-12-08",
+      "time": "06:49",
+      "ts": "2026-12-08T06:49:31+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-rui-hachimura-trade-news-reunion/",
+      "category": "トレード",
+      "top": false,
+      "summary": "Sportandoの報道として、クリッパーズが今後のトレードシーズンに八村塁を市場に出す見通しだと伝えられた。八村は残留を望んでいるとされる一方、チームは資産集めを重視しているという。契約は1400万ドルで、2027-28シーズンにチームオプションが付く。",
+      "summaryEn": "Sportando reported that the Clippers will shop Rui Hachimura during the upcoming trade season. Hachimura reportedly prefers to stay in Los Angeles, while the team is focused on collecting assets. He is on a $14 million deal with a team option for 2027-28."
+    },
+    {
+      "id": "gh-20261208-brown-wade-no-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、ハムストリングで練習不参加",
+      "headlineEn": "Jaylen Brown and Dean Wade miss practice with hamstring issues",
+      "date": "2026-12-08",
+      "time": "02:51",
+      "ts": "2026-12-08T02:51:53+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n43vkt5x4s2u",
+      "reporter": "Gina Mizell",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "シクサーズによると、ジェイレン・ブラウンとディーン・ウェイドはハムストリングの問題で月曜の練習に参加しなかった。週末には施設で個人ワークアウトを行っていたという。ウェイドは体調不良でも練習を欠席した。",
+      "summaryEn": "The Sixers said Jaylen Brown and Dean Wade did not practice Monday because of ongoing hamstring issues. Both did individual workouts at the facility over the weekend. Wade was also absent due to illness."
     }
   ],
   "retracted": [
@@ -2418,6 +2456,6 @@ window.NBA_FEED = {
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T14:07:57+09:00",
+  "updatedAt": "2026-12-08T15:29:19+09:00",
   "version": 1
 };
