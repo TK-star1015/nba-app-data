@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-03T17:32:00+09:00",
+ "updatedAt": "2026-12-08T22:41:00+09:00",
  "notices": [
+  {
+   "id": "n20261208-room-density",
+   "date": "2026-12-08",
+   "title": "ルームの情報量を選べるようになりました",
+   "titleEn": "Choose how much each room shows",
+   "body": "チームルーム上部の「− 標準 ＋」で、表示する情報量を切り替えられるようになりました。「少なめ」は公式・主要な報道・怪我情報だけ、「全部」は噂やオフコートの話題まで表示します。オフコート記事は右側の吹き出しで届きます。ホーム画面に追加して使っている方は、表示が古いままのときはアプリを一度閉じて開き直してください。",
+   "bodyEn": "You can now switch how much a team room shows with the − Std + control at the top. Less shows only official news, major reports and injury updates. All adds rumors and off-court stories, which now arrive as bubbles on the right. If you use the app from your home screen and things look out of date, please close and reopen the app."
+  },
   {
    "id": "n20261203-trade-room",
    "date": "2026-12-03",
