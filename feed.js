@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261209-kornet-out-grizzlies",
+   "date": "2026-12-09",
+   "time": "03:15",
+   "ts": "2026-12-09T03:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ルーク・コーネット、9日（水）グリズリーズ戦は私用で欠場へ",
+   "headlineEn": "Luke Kornet out for Tuesday vs. Grizzlies for personal reasons",
+   "summary": "スパーズのルーク・コーネットが、米火曜（日本時間9日水曜）のグリズリーズ戦を私用で欠場する。NBA公式インジャリーレポート（米東部時間12月8日午後1時15分版）に、欠場（アウト）として新規掲載された。離脱期間や復帰見通しはレポートに示されていない。",
+   "summaryEn": "San Antonio's Luke Kornet will miss Tuesday's game against Memphis (Wednesday JST) for personal reasons. He was newly listed as out on the NBA's official injury report (1:15 p.m. ET edition, Dec. 8). The report gives no absence timeline or return outlook.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_15PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261209-jaylen-brown-partial-practice",
    "level": "reported",
    "teams": [
@@ -2416,6 +2435,6 @@ window.NBA_FEED = {
   "gh-20261205-rss-nets-notes",
   "gh-20261205-rss-cooper-flagg-bird"
  ],
- "updatedAt": "2026-12-09T03:09:02+09:00",
+ "updatedAt": "2026-12-09T03:19:26+09:00",
  "version": 1
 };
