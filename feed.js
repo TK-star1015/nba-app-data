@@ -2371,7 +2371,8 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes",
-    "gh-20261205-rss-cooper-flagg-bird"
+    "gh-20261205-rss-cooper-flagg-bird",
+    "gh-20261206-rss-sixers-notes"
   ],
   "updatedAt": "2026-12-09T05:48:07+09:00",
   "version": 1
