@@ -1,6 +1,24 @@
 {
   "articles": [
     {
+      "id": "gh-20261209-jaylen-brown-partial-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
+      "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
+      "date": "2026-12-09",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Ky Carlin",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
+      "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
+    },
+    {
       "id": "gh-20261209-rss-atlantic-notes-barnes",
       "level": "rumor",
       "teams": [
@@ -2392,6 +2410,6 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T02:28:04+09:00",
+  "updatedAt": "2026-12-09T03:08:07+09:00",
   "version": 1
 }
