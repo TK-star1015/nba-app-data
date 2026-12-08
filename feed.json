@@ -2521,6 +2521,44 @@
       "url": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
       "category": "話題",
       "top": false
+    },
+    {
+      "id": "gh-20261209-evan-mobley-full-practice",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "エバン・モーブリー、練習にフル参加　復帰近づく",
+      "headlineEn": "Evan Mobley participates in practice as return nears",
+      "date": "2026-12-09",
+      "time": "05:08",
+      "ts": "2026-12-09T05:08:02+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-nearing-200802737.html",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "つま先の負傷で11月中旬から離脱中のエバン・モーブリーは、フル出場に向けた活動を許可され、火曜朝のキャバリアーズの練習に参加した。ケニー・アトキンソンHCは順調に回復していると述べ、モーブリー本人はヒート戦での出場を望んでいるが、出場可否は確定していない。",
+      "summaryEn": "Evan Mobley, sidelined since mid-November with a toe injury, has been cleared for full basketball activities and participated in the Cavaliers' Tuesday morning practice. Coach Kenny Atkinson said Mobley is trending well, and Mobley hopes to play against Miami, though his status is not confirmed."
+    },
+    {
+      "id": "gh-20261209-becky-bonner-fever-gm",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "マジック幹部ベッキー・ボナー、WNBAインディアナ・フィーバーのGMに就任へ",
+      "headlineEn": "Magic executive Becky Bonner to become Indiana Fever GM",
+      "date": "2026-12-09",
+      "time": "05:24",
+      "ts": "2026-12-09T05:24:40+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/becky-bonner-leaving-magic-to-become-indiana-fevers-gm.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "WNBAのインディアナ・フィーバーが、マジック幹部のベッキー・ボナーを新たなGMとして採用するとESPNが報じた。ボナーは過去10年間オーランドで働き、直近では選手人事・バスケットボール運営部門のディレクターを務めていた。",
+      "summaryEn": "The WNBA's Indiana Fever are hiring Magic executive Becky Bonner as their new general manager, ESPN reported. Bonner has spent the past decade in Orlando, most recently serving as the Magic's director of player personnel and basketball operations."
     }
   ],
   "retracted": [
@@ -2570,6 +2608,6 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T05:22:36+09:00",
+  "updatedAt": "2026-12-09T05:28:25+09:00",
   "version": 1
 }
