@@ -2559,6 +2559,58 @@ window.NBA_FEED = {
       "top": false,
       "summary": "WNBAのインディアナ・フィーバーが、マジック幹部のベッキー・ボナーを新たなGMとして採用するとESPNが報じた。ボナーは過去10年間オーランドで働き、直近では選手人事・バスケットボール運営部門のディレクターを務めていた。",
       "summaryEn": "The WNBA's Indiana Fever are hiring Magic executive Becky Bonner as their new general manager, ESPN reported. Bonner has spent the past decade in Orlando, most recently serving as the Magic's director of player personnel and basketball operations."
+    },
+    {
+      "id": "gh-20261209-doncic-reaves-miss-practice",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みで練習に参加せず",
+      "headlineEn": "Luka Doncic (contusion) and Austin Reaves (heel soreness) miss practice",
+      "date": "2026-12-09",
+      "time": "05:28",
+      "ts": "2026-12-09T05:28:31+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n46orslgy22s",
+      "reporter": "Law Murray",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "JJ・レディックHCによると、ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みのため、いずれも練習に参加しなかった。クエンティン・グライムズは私用で離れていたが、夜にチームへ合流する予定という。",
+      "summaryEn": "Luka Doncic has a contusion and Austin Reaves had heel soreness, with both sitting out practice, coach JJ Redick said. Quentin Grimes was away for personal reasons but will join the team tonight.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/austin-reaves-injury-misses-tuesdays-practice-542808"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261209-knueppel-individual-activity",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コン・カニップル、個人練習に移行　復帰は2週間以内の見立て",
+      "headlineEn": "Kon Knueppel progresses to individual basketball activity, return guessed within two weeks",
+      "date": "2026-12-09",
+      "time": "05:40",
+      "ts": "2026-12-09T05:40:10+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/rodboone.bsky.social/post/3n46pgniovk2s",
+      "reporter": "Rod Boone",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左ハムストリングの肉離れから回復中のコン・カニップルは、個人練習に移行できる段階まで回復したとホーネッツが発表した。ロッド・ブーン記者は復帰まで2週間以内と見立てるが、試合レベルに戻るにはチーム練習やコンタクト練習を経る必要があるという。",
+      "summaryEn": "Kon Knueppel has progressed to individual basketball activity in his recovery from a left hamstring strain, the Hornets said. Rod Boone guessed a return within two weeks, noting Knueppel still needs team drills and contact work before ramping up to game levels.",
+      "related": [
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/charlotte-hornets/hornets-kon-knueppel-injury-update-hamstring-return/"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2608,6 +2660,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T05:28:25+09:00",
+  "updatedAt": "2026-12-09T05:48:07+09:00",
   "version": 1
 };
