@@ -2,6 +2,96 @@
   "version": 1,
   "articles": [
     {
+      "category": "トレード",
+      "date": "2026-12-05",
+      "headline": "アンソニー・デイビス、ウィザーズとの去就が岐路に　クリスマス前に会談へ",
+      "headlineEn": "Anthony Davis, Wizards at crossroads; meeting planned before Christmas",
+      "id": "gh-20261205-davis-wizards-crossroads",
+      "level": "rumor",
+      "reporter": "Shams Charania",
+      "sourceName": "TalkBasket",
+      "summary": "ESPNのシャムズ・シャラニア記者によると、ウィザーズは12月中旬からクリスマスにかけてアンソニー・デイビスと代理人のリッチ・ポール氏と会談し、長期契約かトレードかを話し合う見通し。2月のトレード時に長期的な約束はなく、8月に25〜30試合後に再検討することで合意していたという。トレードする場合は1巡目指名権2枚と即戦力選手を求めるとの報道もある一方、デイビスは球団に判断を委ねる姿勢とされ、今季は平均25.6得点、10.1リバウンド。年俸は約5840万ドルで、2027-28シーズンに約6270万ドルのプレーヤーオプションを持つ。",
+      "summaryEn": "According to ESPN's Shams Charania, the Wizards are expected to meet with Anthony Davis and his agent Rich Paul between mid-December and Christmas to discuss whether to commit long term or explore a trade. The February trade came with no long-term commitment, and the sides agreed in August to revisit the situation after roughly 25 to 30 games. If Washington trades him, it is reportedly seeking two first-round picks and a useful player, while Davis is said to be leaving the decision to the team; he is averaging 25.6 points and 10.1 rebounds this season on a roughly $58.4 million salary, with a $62.8 million player option for 2027-28.",
+      "teams": [
+        "WAS"
+      ],
+      "time": "01:10",
+      "top": false,
+      "ts": "2026-12-05T01:10:54+09:00",
+      "url": "https://www.talkbasket.net/231994-anthony-davis-nears-contract-crossroads-with-wizards"
+    },
+    {
+      "category": "話題",
+      "date": "2026-12-05",
+      "headline": "ケビン・ラブ、「半引退状態」と明かす　NBAからのオファーを待つ",
+      "headlineEn": "Kevin Love says he's \"semi-retired\" while waiting for an NBA offer",
+      "id": "gh-20261205-kevin-love-semi-retired",
+      "level": "reported",
+      "sourceName": "HoopsHype",
+      "summary": "ケビン・ラブ（38）がAP通信のインタビューで「半引退状態（semi-retired）」だと語った。引退はしておらず、トレーニングを続けながらNBAからのオファーを待っている。「良い状況からの電話がかかってくれば、そこに行って準備はできている」と話した。5度のオールスター選出で、昨季はジャズでプレーした。",
+      "summaryEn": "Kevin Love, 38, told The Associated Press he is \"semi-retired\" while waiting for an NBA offer. The five-time All-Star said he has not retired and continues to train, adding that if a call comes \"in a good situation, I'll be there and I'll be ready.\" He spent last season with the Jazz.",
+      "teams": [],
+      "time": "01:01",
+      "top": false,
+      "ts": "2026-12-05T01:01:00+09:00",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/kevin-love-says-hes-semi-retired-while-waiting-for-an-nba-offer/93085573007/"
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-05",
+      "headline": "レナード・ミラーがローテーション復帰　ニック・クラクストンはセカンドユニット継続へ",
+      "headlineEn": "Leonard Miller back in Bulls rotation; Claxton to stay in second unit",
+      "id": "gh-20261205-miller-returns-cavaliers",
+      "level": "reported",
+      "minor": true,
+      "related": [
+        {
+          "label": "Yardbarker",
+          "url": "https://www.yardbarker.com/nba/articles/bulls_21_turnovers_jarrett_allens_22_points_end_four_game_win_streak_in_116_104_loss_to_cavaliers/s1_16931_44661658"
+        },
+        {
+          "label": "Bleacher Nation",
+          "url": "https://www.bleachernation.com/bulls/2026/12/02/splitter-progress-report/"
+        }
+      ],
+      "reporter": "Joe Cowley",
+      "sourceName": "Hoops Rumors",
+      "summary": "ブルズのレナード・ミラーがキャバリアーズ戦でローテーションに復帰した。5試合連続のDNP-CDと右ハムストリングの痛みによる1試合欠場を経て、11月18日以来の出場で9分プレーし、4得点・4リバウンド・2アシストでプラスマイナス＋9を記録した。ブルズは104-116で敗れた。一方、ハムストリングの負傷から復帰したニック・クラクストンは先発に戻さず、セカンドユニットでの起用を続ける方針。代わりに先発を務めるジェイレン・スミスの好調を受け、ティアゴ・スプリッターHCは当面スミスを先発に据え置く。",
+      "summaryEn": "Bulls forward Leonard Miller returned to the rotation against the Cavaliers. After five straight DNP-CDs and a one-game absence with right hamstring soreness, he played nine minutes in his first action since November 18, finishing with four points, four rebounds and two assists and a plus-9. The Bulls lost 116-104. Meanwhile, the Bulls will keep Nic Claxton in the second unit rather than restoring him to the starting lineup after his return from a hamstring injury. Jalen Smith has played well as the starter, so head coach Tiago Splitter is sticking with Smith for now.",
+      "teams": [
+        "CHI"
+      ],
+      "time": "00:26",
+      "top": false,
+      "ts": "2026-12-05T00:26:27+09:00",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-splitter-buzelis-giddey-powell-more.html"
+    },
+    {
+      "category": "分析",
+      "date": "2026-12-05",
+      "headline": "サボニスとモンク、ブラウン解任時にクリスティ昇格を後押しと報道",
+      "headlineEn": "Sabonis and Monk pushed for Christie to replace Brown, per report",
+      "id": "gh-20261205-sabonis-monk-pushed-christie",
+      "level": "reported",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-notes-christie-monk-sabonis-brown-ranadive-more.html"
+        }
+      ],
+      "reporter": "Anthony Slater",
+      "sourceName": "RealGM",
+      "summary": "ESPNのアンソニー・スレイター記者によると、キングスが2024年12月にマイク・ブラウンHCを解任した際、ドマンタス・サボニスとマリク・モンクがダグ・クリスティ氏の昇格を後押しした。モンクはブラウン構想のベンチスコアラーではなく大きな役割を望み、サボニスはクリスティ氏をワークアウトコーチとして信頼していたという。だが両者とクリスティ氏の関係はその後悪化し、モンクの出場時間も昨季平均22分から今季16.7分に減少。GMのスコット・ペリー氏は2勝19敗のスタートを受けてクリスティ氏を解任し、両人事の責任を認めた。",
+      "summaryEn": "Per ESPN's Anthony Slater, Domantas Sabonis and Malik Monk pushed for Doug Christie to replace Mike Brown when the Kings fired Brown in December 2024. Monk wanted a bigger role than Brown's bench-scorer plan, while Sabonis trusted Christie as his workout coach. Their relationships with Christie later soured, and Monk's minutes fell from 22.0 last season to 16.7 this season. GM Scott Perry fired Christie after a 2-19 start and took responsibility for both hires.",
+      "teams": [
+        "SAC"
+      ],
+      "time": "00:15",
+      "top": false,
+      "ts": "2026-12-05T00:15:36+09:00",
+      "url": "https://basketball.realgm.com/wiretap/288496/Domantas-Sabonis-Malik-Monk-Pushed-For-Doug-Christie-Over-Mike-Brown"
+    },
+    {
       "id": "gh-20261205-gossip-klay-allen-ig",
       "level": "gossip",
       "teams": [
@@ -133,6 +223,72 @@
       ],
       "top": false,
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/joel-embiid-in-the-last-couple-of-years-i-didnt-want-to-be-around-basketball/93086790007/"
+    },
+    {
+      "id": "gh-20261205-gossip-hart-lebron-book",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、レブロン・ジェームズ本の題名を「とんでもない」と批判",
+      "headlineEn": "Josh Hart calls LeBron James book title 'The King James Bible' outrageous",
+      "summary": "ブライアン・ウィンドホーストとジョー・バードンの共著『The King James Bible: The Greatest NBA Story Ever Told』の発表を受け、ハートはXで「本のコンセプトはいい。ただ、題名はとんでもない」と投稿した。聖書をもじった題名をめぐり、ファンの間でも賛否が分かれている。",
+      "summaryEn": "After Brian Windhorst and Joe Vardon announced their book 'The King James Bible: The Greatest NBA Story Ever Told,' Hart posted on X: 'Cool concept for a book. Respectfully….the name of this book is outrageous.' Fans are split over the biblical wordplay in the title.",
+      "date": "2026-12-05",
+      "ts": "2026-12-05T23:03:56+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-nba-fans-have-plenty-to-say-after-josh-hart-calls-out-new-lebron-james-books-outrageous-title/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "舞台裏",
+      "headline": "マリク・モンク、出場拒否について初言及「足首が張っていた」",
+      "headlineEn": "Malik Monk breaks silence on refusal to play: 'My ankle got tight'",
+      "id": "gh-20261205-gossip-monk-breaks-silence",
+      "level": "gossip",
+      "sourceName": "Basketball Network",
+      "summary": "出場拒否で罰金処分を受けたキングスのマリク・モンクが初めて口を開き、足首が張って準備ができていなかったため出場を断ったと説明した。「自分の責任なら受け入れる」とも語ったが、GMのスコット・ペリー氏は「出場を求められたら出るのが仕事だ」と処分の正当性を強調している。",
+      "summaryEn": "Kings guard Malik Monk has spoken for the first time about the fine he received for refusing to check in, saying his ankle had tightened up and he was not ready to play. 'If it's my fault, I'll take the blame,' he said, while GM Scott Perry stressed that 'if you're asked to go into the game, that's your job.'",
+      "teams": [
+        "SAC"
+      ],
+      "top": false,
+      "ts": "2026-12-05T13:10:53+09:00",
+      "url": "https://www.basketballnetwork.net/latest-news/malik-monk-breaks-silence-on-kings-fine-after-refusing-to-play"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "ドロドロ",
+      "headline": "キャム・ニュートン、謝罪のジョシュ・ハートをジョーダンのミームでいじり倒す",
+      "headlineEn": "Cam Newton trolls Josh Hart's apology with a Michael Jordan meme",
+      "id": "gh-20261205-gossip-newton-trolls-hart",
+      "level": "gossip",
+      "sourceName": "Sportskeeda",
+      "summary": "ポッドキャスト発言を謝罪したニックスのジョシュ・ハートに、元NFL MVPのキャム・ニュートンがマイケル・ジョーダンのミームを添えて謝罪ポストを引用し、いじり倒した。ハートの妻シャノンさんは同じタイミングでPeople誌の取材にポッドキャスト「Same But Different」の立ち上げを明かし、初回は12月18日に配信される。",
+      "summaryEn": "Former NFL MVP Cam Newton trolled Knicks guard Josh Hart by resharing his apology post with a Michael Jordan meme. Around the same time, Hart's wife Shannon told People she is launching her own podcast, 'Same But Different,' with the first episode arriving December 18.",
+      "teams": [
+        "NYK"
+      ],
+      "top": false,
+      "ts": "2026-12-05T11:23:02+09:00",
+      "url": "https://www.sportskeeda.com/basketball/news-ex-nfl-mvp-trolls-josh-hart-with-michael-jordan-meme-for-apologizing-to-wife-shannon-hart-after-knicks-star-s-podcast-blunder"
+    },
+    {
+      "date": "2026-12-05",
+      "genre": "舞台裏",
+      "headline": "ジョンテイ・ポーター、賭博関与の初回を告白「トイレで吐いた」",
+      "headlineEn": "Jontay Porter: 'I threw up' after first fixing a game for a bet",
+      "id": "gh-20261205-gossip-porter-60minutes-confession",
+      "level": "gossip",
+      "sourceName": "Basketball Network",
+      "summary": "賭博関与で永久追放されたジョンテイ・ポーターが「60ミニッツ」初のテレビインタビューで、賭けのために初めてプレーを操作した夜のことを告白した。「気分が悪かったんじゃない。自分がしたことに吐き気がした」と語り、「大罪を犯したと分かっていた。一生背負っていく」と振り返った。",
+      "summaryEn": "Jontay Porter, banned for life over gambling, gave his first TV interview to '60 Minutes' and described the night he first manipulated his play for a bet: 'I go to the bathroom and I throw up in the toilet... I was so sick to my stomach with what I just did.' He called it 'the cardinal sin' — 'something I'll have to live with till the day I die.'",
+      "teams": [],
+      "top": false,
+      "ts": "2026-12-05T04:11:00+09:00",
+      "url": "https://www.basketballnetwork.net/latest-news/jontay-porter-on-the-first-time-he-changed-his-play-for-a-sports-bet"
     },
     {
       "category": "怪我",
