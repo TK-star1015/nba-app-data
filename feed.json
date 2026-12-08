@@ -27,8 +27,8 @@
       ],
       "headline": "シャムズInside Pass：アンソニー・デイビスのトレード先候補と拡張・ペリカンズ動向",
       "headlineEn": "Shams' Inside Pass: Anthony Davis suitors, expansion and Pelicans buzz",
-      "summary": "ウィザーズとアンソニー・デイビスの間に延長交渉はなく、トレード探索へ進む見方が強まっている。ウォリアーズ、ラプターズ、ホークスが有力候補とされるほか、ラスベガス拡張は105億ドル超の評価額と約20億ドルのアリーナ費用が焦点。ペリカンズはトレイ・マーフィーを筆頭にベテランへのオファーを聞いているという。",
-      "summaryEn": "With no extension talks between the Wizards and Anthony Davis, a trade exploration is looking increasingly likely, with the Warriors, Raptors and Hawks seen as leading suitors. Las Vegas expansion is valued at over $10.5 billion with an arena costing around $2 billion, while the Pelicans are listening to offers for veterans headlined by Trey Murphy III.",
+      "summary": "ウィザーズとアンソニー・デイビスの間に延長交渉はなく、トレード探索へ進む見方が強まっている。ウォリアーズ、ラプターズ、ホークスが有力候補とされるほか、ラスベガス拡張は105億ドル超の評価額と約20億ドルのアリーナ費用が焦点。ペリカンズはザイオン・ウィリアムソンのトレード交渉には応じておらず、トレイ・マーフィーを筆頭に他のベテランへのオファーを聞いているという。",
+      "summaryEn": "With no extension talks between the Wizards and Anthony Davis, a trade exploration is looking increasingly likely, with the Warriors, Raptors and Hawks seen as leading suitors. Las Vegas expansion is valued at over $10.5 billion with an arena costing around $2 billion, while the Pelicans have not engaged in Zion Williamson trade talks and are listening to offers for other veterans headlined by Trey Murphy III.",
       "date": "2026-12-08",
       "time": "21:28",
       "ts": "2026-12-08T21:28:36+09:00",
@@ -40,6 +40,10 @@
         {
           "label": "Hoops Rumors",
           "url": "https://www.hoopsrumors.com/2026/12/no-extension-talks-expected-for-anthony-davis-wizards.html"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pelicans-not-engaging-in-zion-trade-talks-open-to-offers-on-several-others.html"
         }
       ]
     },
@@ -2328,6 +2332,6 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-08T23:23:02+09:00",
+  "updatedAt": "2026-12-09T00:08:32+09:00",
   "version": 1
 }
