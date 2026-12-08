@@ -2324,6 +2324,46 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261209-dean-wade-illness-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ディーン・ウェイド、体調不良で2日連続の練習欠席",
+      "headlineEn": "Dean Wade misses second straight practice due to illness",
+      "date": "2026-12-09",
+      "time": "06:52",
+      "ts": "2026-12-09T06:52:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+      "reporter": "Kris Rhim",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左ハムストリングの張りで直近5試合を欠場しているディーン・ウェイドは、体調不良のため2日連続で練習に参加しなかった。ESPNのクリス・リーム記者が伝えた。",
+      "summaryEn": "Dean Wade, who has missed the past five games with a left hamstring strain, missed a second straight practice due to an illness. ESPN's Kris Rhim reported the update."
+    },
+    {
+      "id": "gh-20261209-caleb-martin-kyrie-practice",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調",
+      "headlineEn": "Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury",
+      "date": "2026-12-09",
+      "time": "06:52",
+      "ts": "2026-12-09T06:52:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+      "reporter": "Grant Afseth",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
+      "summaryEn": "Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland."
     }
   ],
   "retracted": [
@@ -2374,6 +2414,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T05:48:07+09:00",
+  "updatedAt": "2026-12-09T06:58:11+09:00",
   "version": 1
 };
