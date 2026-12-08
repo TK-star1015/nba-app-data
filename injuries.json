@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T03:15:00+09:00",
- "edition": "2026-12-08_01_15PM",
+ "updatedAt": "2026-12-09T06:45:00+09:00",
+ "edition": "2026-12-08_04_45PM",
  "teams": {
   "ATL": [
    {
@@ -144,8 +144,8 @@
     "name": "スコッティ・ピッペンJr.",
     "nameEn": "Scotty Pippen Jr.",
     "status": "Questionable",
-    "reason": "Lumbar Disc",
-    "reasonJa": "腰椎椎間板の負傷",
+    "reason": "Lumbar Disc Herniation",
+    "reasonJa": "腰椎椎間板ヘルニア",
     "lastSeen": "2026-12-09"
    }
   ],
