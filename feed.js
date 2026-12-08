@@ -2452,6 +2452,24 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "左足首を負傷しデイ・トゥ・デイとされているジャマール・マレーは、練習に参加しなかった。デンバー・ポストのベネット・デュランド記者が伝えた。",
       "summaryEn": "Jamal Murray, listed as day-to-day with a left ankle injury, did not participate in Tuesday's practice, per Bennett Durando of The Denver Post."
+    },
+    {
+      "id": "gh-20261209-feature-lakers-sale-vote",
+      "level": "feature",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ売却、理事会の承認投票は数週間以内か　年内に臨時会合の可能性も",
+      "headlineEn": "Lakers sale nears finish line; Board of Governors vote expected in coming weeks",
+      "summary": "ジョシュ・クシュナー組によるレイカーズ買収（評価額125億ドル）は最終段階に入り、NBA理事会の承認投票が数週間以内に行われる見通しだとFront Office Sportsが報じた。12月16日の会合は拡張が主題で投票は行われず、年内に臨時のオンライン会合を開く可能性があるという。少数株主候補の審査もリーグで進んでおり、承認投票が取引完了への最後の関門となる。",
+      "summaryEn": "Josh Kushner's group buying the Lakers at a $12.5 billion valuation is nearing the finish line, with the NBA Board of Governors expected to vote on approval in the coming weeks, Front Office Sports reported. The Dec. 16 meeting will focus on expansion rather than the vote, and a standalone virtual meeting could be called before the end of the year. Prospective minority owners are being vetted by the league, and board approval is the final step before the deal can close.",
+      "date": "2026-12-09",
+      "time": "05:05",
+      "ts": "2026-12-09T05:05:13+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
+      "category": "話題",
+      "top": false
     }
   ],
   "retracted": [
@@ -2501,6 +2519,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T04:58:31+09:00",
+  "updatedAt": "2026-12-09T05:08:17+09:00",
   "version": 1
 };
