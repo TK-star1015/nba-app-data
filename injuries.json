@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-08T14:00:00+09:00",
- "edition": "2026-12-08_12_00AM",
+ "updatedAt": "2026-12-09T03:00:00+09:00",
+ "edition": "2026-12-08_01_00PM",
  "teams": {
   "ATL": [
    {
@@ -10,7 +10,7 @@
     "status": "Out",
     "reason": "Left Great Toe Surgery",
     "reasonJa": "左母趾の手術",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "左母趾の手術で、再評価は2027年3月17日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around March 17, 2027 after left great toe surgery (ESPN estimate)"
    },
@@ -20,7 +20,7 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "少なくとも4週間の離脱、復帰は12月19日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 19 after missing at least four weeks (ESPN estimate)"
    },
@@ -30,7 +30,7 @@
     "status": "Out",
     "reason": "Right ACL Repair / Surgery",
     "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "右前十字靭帯断裂で今季絶望",
     "outlookEn": "Out for the season with a torn right ACL"
    },
@@ -40,7 +40,7 @@
     "status": "Out",
     "reason": "Left Shoulder AC Joint Sprain",
     "reasonJa": "左肩AC関節捻挫",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "12月15〜18日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 15-18"
    },
@@ -50,7 +50,7 @@
     "status": "Out",
     "reason": "Left Foot Fracture",
     "reasonJa": "左足の骨折",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "12月12日頃に再評価の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around Dec. 12 (ESPN estimate)"
    }
@@ -62,7 +62,7 @@
     "status": "Out",
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "右膝の手術後、復帰は12月13日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 13 after right knee surgery (ESPN estimate)"
    },
@@ -80,7 +80,7 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
    }
   ],
   "MEM": [
@@ -90,7 +90,7 @@
     "status": "Out",
     "reason": "Right Medial Ankle Sprain",
     "reasonJa": "右足首内側の捻挫",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "12月21日頃に再評価",
     "outlookEn": "To be re-evaluated around Dec. 21"
    },
@@ -100,7 +100,7 @@
     "status": "Out",
     "reason": "Left 5th Metatarsal Fracture",
     "reasonJa": "左第5中足骨の骨折",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "左足の手術で、再評価は1月18日頃の見通し",
     "outlookEn": "To be re-evaluated around Jan. 18 after left foot surgery"
    },
@@ -110,9 +110,17 @@
     "status": "Out",
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "右膝の手術で、再評価は1月18日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around Jan. 18 after right knee surgery (ESPN estimate)"
+   },
+   {
+    "name": "タイ・ジェローム",
+    "nameEn": "Ty Jerome",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-09"
    },
    {
     "name": "セドリック・カワード",
@@ -120,7 +128,7 @@
     "status": "Questionable",
     "reason": "Right Calf Soreness",
     "reasonJa": "右ふくらはぎの痛み",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
    },
    {
     "name": "ジェラミ・グラント",
@@ -128,7 +136,7 @@
     "status": "Questionable",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-08",
+    "lastSeen": "2026-12-09",
     "outlook": "12月6日頃に再評価、復帰は12月12日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around Dec. 6; expected back around Dec. 12 (ESPN estimate)"
    },
@@ -138,15 +146,7 @@
     "status": "Questionable",
     "reason": "Lumbar Disc Herniation",
     "reasonJa": "腰椎椎間板ヘルニア",
-    "lastSeen": "2026-12-08"
-   },
-   {
-    "name": "タイ・ジェローム",
-    "nameEn": "Ty Jerome",
-    "status": "Questionable",
-    "reason": "Right Hamstring Soreness",
-    "reasonJa": "右ハムストリングの痛み",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-09"
    }
   ],
   "MIA": [
