@@ -751,7 +751,7 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 #playerPickerSheet .sheet-body{flex:1;min-height:0}
 /* 選手ルームの削除ボタン（ルームヘッダー。チームルームでは出さない）。
    1回目のタップで確認状態（赤い文字ボタン）に変わり、2回目で削除する */
-.room-del{flex:none;height:36px;min-width:36px;margin-right:-6px;padding:0 8px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:999px;font:inherit;font-size:var(--fs-chip);font-weight:700;transition:scale .15s ease-out}
+.room-del{flex:none;height:36px;min-width:36px;margin-left:auto;margin-right:-6px;padding:0 8px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:999px;font:inherit;font-size:var(--fs-chip);font-weight:700;transition:scale .15s ease-out}
 .room-del .ic{width:18px;height:18px}
 .room-del:not(:disabled):active{scale:.96}
 .room-del.confirm{color:#fff;background:var(--c-official,#d9232e);padding:0 12px}
@@ -866,6 +866,9 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
    寸法は全チップ共通仕様（11px／700／3px 9px）に揃え、角だけ紙面らしく
    小さく（2px）する */
 .genre-chip{display:inline-flex;align-items:center;padding:3px 9px;border-radius:2px;font-size:var(--fs-chip);font-weight:700;line-height:var(--lh-meta);white-space:nowrap;letter-spacing:var(--ls-en-s);border:1.5px solid var(--paper-ink);background:var(--paper-card);color:var(--paper-ink);box-shadow:inset 0 0 0 1px var(--paper-card),inset 0 0 0 2.5px var(--paper-ink);transform:rotate(-1.2deg)}
+/* トークルーム内だけはスタンプ風をやめ、クリーム地・角丸の静かなチップにする。
+   オフコート欄そのものの紙面デザインは従来どおり */
+.room-bubble .genre-chip{border:0;border-radius:6px;background:var(--paper);color:var(--paper-ink);box-shadow:none;transform:none;padding:4px 8px}
 .cat-teaminfo{color:var(--c-info-tx);border-color:var(--c-info)}
 .cat-new{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
 /* 仮分類チップ：破線枠＋（仮） */
@@ -1077,18 +1080,28 @@ body.room-open{overflow-x:clip}
 @media (prefers-reduced-motion: reduce){
   #roomView{transition:none}
 }
-.room-head{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:8px 12px;background:var(--room-bar);border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0}
+.room-head{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;background:var(--room-bar);border-bottom:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0}
 .room-back{flex:none;width:36px;height:36px;margin-left:-6px;border:0;background:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
 .room-back:active{background:var(--line)}
 .room-badge{flex:none;width:36px;height:36px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .room-badge img{width:100%;height:100%;object-fit:cover;display:block}
-.room-title{flex:1;min-width:0;margin:0;font-size:var(--fs-h3);font-weight:700;line-height:1.3;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.room-title{flex:0 1 auto;min-width:0;margin:0;font-size:var(--fs-h3);font-weight:700;line-height:1.3;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 /* ヘッダー右端のお気に入り星：そのチームのトグルとして実際に効くものだけを置く。
    見た目は一覧の星（.fav）と揃え、ON は金色＋塗りつぶし */
-.room-fav{flex:none;width:36px;height:36px;margin-right:-6px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
+.room-fav{flex:none;width:36px;height:36px;margin-left:auto;margin-right:-6px;border:0;background:none;color:var(--faint);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border-radius:50%;transition:scale .15s ease-out}
 .room-fav:active{background:var(--line)}
 .room-fav.on{color:var(--gold)}
 .room-fav.on .ic{fill:currentColor}
+/* 情報量（候補）：チーム名の横で少なめ／標準／全部を切り替える小さなピル。
+   −／＋で1段階ずつ増減し、中央に現在の状態だけを出す */
+.room-density{flex:none;display:inline-flex;align-items:center;height:30px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);overflow:hidden}
+.room-density[hidden]{display:none}
+.room-density-btn{flex:none;width:26px;height:28px;padding:0;border:0;background:none;color:var(--muted);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font:inherit;font-size:16px;line-height:1;transition:scale .15s ease-out,background-color .15s ease-out,color .15s ease-out;-webkit-tap-highlight-color:transparent}
+.room-density-btn:not(:disabled):active{scale:.96;background:var(--surface2)}
+.room-density-btn:disabled{opacity:.28;cursor:default}
+.room-density-btn:focus-visible{outline:2px solid var(--link);outline-offset:-2px}
+@media (hover:hover){.room-density-btn:not(:disabled):hover{background:var(--surface2);color:var(--ink)}}
+.room-density-label{min-width:38px;text-align:center;font-size:12px;font-weight:700;line-height:1;white-space:nowrap}
 /* 吹き出しタップで記事へ飛ぶことの案内：ルームは最新（最下部）から開くため
    流れの先頭ではなく、粘着ヘッダーの中の小さな1行として常時見える所に置く */
 .room-hint{flex:0 0 100%;display:flex;align-items:center;justify-content:center;gap:5px;margin-top:2px;font-size:var(--fs-chip);font-weight:500;line-height:1.4;color:var(--room-sub)}
@@ -1214,6 +1227,8 @@ body.room-open{overflow-x:clip}
 .room-msg.msg-in{animation:room-msg-in .28s ease-out both}
 .room-avatar{flex:none;width:40px;height:40px;border-radius:50%;overflow:hidden;align-self:flex-start;display:flex;align-items:center;justify-content:center}
 .room-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.room-avatar-offcourt{background:var(--paper);color:var(--paper-ink)}
+.room-avatar svg{width:24px;height:24px;display:block}
 .room-col{flex:1;min-width:0}
 /* 名前行の上端＝アイコンの上端に揃える（基準は吹き出し列で、アイコンは
    全吹き出しに同じ位置関係で付随させる。TK決定 2026-11-27）ため
@@ -2526,6 +2541,11 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
       <button class="room-back" id="roomBackBtn" type="button" data-i18n-title="pastTopBack" title="戻る" aria-label="戻る"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
       <span class="room-badge" id="roomBadge"></span>
       <h2 class="room-title" id="roomTitle"></h2>
+      <div class="room-density" id="roomDensity" role="group" aria-label="情報量：標準">
+        <button class="room-density-btn" id="roomDensityLess" type="button" aria-label="情報を減らす">−</button>
+        <span class="room-density-label" id="roomDensityLabel" aria-live="polite">標準</span>
+        <button class="room-density-btn" id="roomDensityMore" type="button" aria-label="情報を増やす">＋</button>
+      </div>
       <button class="room-fav" id="roomFavBtn" type="button" data-i18n-title="favTitle" title="お気に入り" aria-label="お気に入り"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></button>
       <button class="room-del" id="roomDelBtn" type="button" hidden data-i18n-title="roomDelete" title="この選手のルームを削除" aria-label="この選手のルームを削除"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><span class="room-del-label" hidden></span></button>
       <div class="room-hint"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h6v6"/><path d="m10 14 11-11"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg><span data-i18n="roomTapHint">吹き出しをタップで詳細を表示</span><button class="room-inj-btn" id="roomInjBtn" type="button" hidden></button></div>
@@ -2825,7 +2845,7 @@ var UI={
   detailEmptySub:"新しい報道が出たらここに追加されます。",
   detailLatestEmpty:"いま表示できる最新情報はありません。", detailLatestEmptySub:"「すべて」タブで過去の記事が見られます。",
   detailSeeAll:"すべて見る", inFeed:"フィードで見る",
-  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点", tradeCorner:"トレード", tradeOut:"放出", tradeIn:"獲得", tradePicksIn:"受け取る指名権", tradePicksOut:"出す指名権", tradeSalary:"チームサラリー",tradeDelta:"差額", tradeUnlikely:"未達成見込みボーナス", tradeApronTotal:"エプロン総額", tradeTo:"まで",tradeCash:"現金",tradeBreakdown:"内訳を見る", tradeBefore:"前", tradeAfter:"後", tradeTax:"TAXライン", tradeApron1:"第1エプロン", tradeApron2:"第2エプロン", tradeCashOut:"現金送付", tradeCashIn:"現金受領",
+  roomNewFrom:"ここから新しい記事", minorUpdates:"細かい動き", roomDensityLabel:"情報量", roomDensityLess:"少なめ", roomDensityStandard:"標準", roomDensityAll:"全部", roomDensityDecrease:"情報を減らす", roomDensityIncrease:"情報を増やす", roomTapHint:"吹き出しをタップで詳細を表示", yesterdayLabel:"昨日", injBtn:"怪我人", injOf:"の怪我人", injNote:"出典：NBA公式インジャリーレポート", injOutlook:"復帰目安", injOut:"欠場", injDoubtful:"出場困難", injQuestionable:"クエスチョナブル", injProbable:"出場見込み", injAsOfSuffix:" 時点", tradeCorner:"トレード", tradeOut:"放出", tradeIn:"獲得", tradePicksIn:"受け取る指名権", tradePicksOut:"出す指名権", tradeSalary:"チームサラリー",tradeDelta:"差額", tradeUnlikely:"未達成見込みボーナス", tradeApronTotal:"エプロン総額", tradeTo:"まで",tradeCash:"現金",tradeBreakdown:"内訳を見る", tradeBefore:"前", tradeAfter:"後", tradeTax:"TAXライン", tradeApron1:"第1エプロン", tradeApron2:"第2エプロン", tradeCashOut:"現金送付", tradeCashIn:"現金受領",
   playersH:"選手", playersGuide:"＋ボタンから、好きな選手のルームを作れます。",
   pickerTitle:"選手を選ぶ", pickerSearchPh:"選手名で検索", pickerRecent:"最近の記事に出てくる選手", pickerAll:"選手一覧", pickerEmpty:"見つかりませんでした",
   roomDelete:"この選手のルームを削除", roomDeleteConfirm:"削除する",
@@ -2905,7 +2925,7 @@ var UI={
   detailEmptySub:"New reporting will appear here.",
   detailLatestEmpty:"No latest updates to show right now.", detailLatestEmptySub:"See past stories in the All tab.",
   detailSeeAll:"See all", inFeed:"View in feed",
-  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"", tradeCorner:"Trades", tradeOut:"Outgoing", tradeIn:"Incoming", tradePicksIn:"Picks received", tradePicksOut:"Picks sent out", tradeSalary:"Team salary",tradeDelta:"Net change", tradeUnlikely:"Unlikely bonuses", tradeApronTotal:"Apron total", tradeTo:"",tradeCash:"Cash",tradeBreakdown:"See breakdown", tradeBefore:"Before", tradeAfter:"After", tradeTax:"Tax line", tradeApron1:"First apron", tradeApron2:"Second apron", tradeCashOut:"Cash sent", tradeCashIn:"Cash received",
+  roomNewFrom:"New articles from here", minorUpdates:"Minor updates", roomDensityLabel:"Detail level", roomDensityLess:"Less", roomDensityStandard:"Std", roomDensityAll:"All", roomDensityDecrease:"Show less information", roomDensityIncrease:"Show more information", roomTapHint:"Tap a bubble for details", yesterdayLabel:"Yesterday", injBtn:"Injuries", injOf:" injuries", injNote:"Source: NBA official injury report", injOutlook:"Outlook", injOut:"Out", injDoubtful:"Doubtful", injQuestionable:"Questionable", injProbable:"Probable", injAsOfSuffix:"", tradeCorner:"Trades", tradeOut:"Outgoing", tradeIn:"Incoming", tradePicksIn:"Picks received", tradePicksOut:"Picks sent out", tradeSalary:"Team salary",tradeDelta:"Net change", tradeUnlikely:"Unlikely bonuses", tradeApronTotal:"Apron total", tradeTo:"",tradeCash:"Cash",tradeBreakdown:"See breakdown", tradeBefore:"Before", tradeAfter:"After", tradeTax:"Tax line", tradeApron1:"First apron", tradeApron2:"Second apron", tradeCashOut:"Cash sent", tradeCashIn:"Cash received",
   playersH:"Players", playersGuide:"Use + to create a room for a favorite player.",
   pickerTitle:"Choose a player", pickerSearchPh:"Search players", pickerRecent:"Players in recent articles", pickerAll:"All players", pickerEmpty:"No players found",
   roomDelete:"Delete this player's room", roomDeleteConfirm:"Delete",
@@ -2922,12 +2942,13 @@ var UI={
  }
 };
 var TYPE_LABEL={ja:{"トレード":"トレード","契約":"契約","怪我":"怪我","分析":"分析","話題":"話題"},en:{"トレード":"Trade","契約":"Contract","怪我":"Injury","分析":"Analysis","話題":"Buzz"}};
-var CAT_LABEL={ja:{important:"公式",rumor:"噂",gossip:"ゴシップ",teaminfo:"チーム情報・記事",feature:"特集"},en:{important:"Official",rumor:"Rumor",gossip:"Gossip",teaminfo:"Team News",feature:"FEATURE"}};
+var CAT_LABEL={ja:{important:"公式",rumor:"噂",gossip:"オフコート",teaminfo:"チーム情報・記事",feature:"特集"},en:{important:"Official",rumor:"Rumor",gossip:"Off Court",teaminfo:"Team News",feature:"FEATURE"}};
 var CERT_LABEL={ja:{confirmed:"公式",almost:"報道",rumor:"噂"},en:{confirmed:"Official",almost:"Reported",rumor:"Rumor"}};
-/* ゴシップのジャンル（4種）：キーは feed.json の genre フィールド／組み込みデータで使う
-   日本語名そのもの。表示ラベルだけを言語で切り替える（ゴシップコーナー専用で、
-   公式／報道／噂の分類には一切影響させない） */
-var GOSSIP_GENRE_LABEL={ja:{"ドロドロ":"ドロドロ","舞台裏":"舞台裏","キラキラ":"キラキラ","ほのぼの":"ほのぼの"},en:{"ドロドロ":"Drama","舞台裏":"Behind the Scenes","キラキラ":"Spotlight","ほのぼの":"Feel-Good"}};
+/* オフコートの表示ジャンル（4種）：データ側の旧genre名はそのままに、
+   表示だけを 話題／こぼれ話／サイドストーリー／オフコート に置き換える。
+   対応は ドロドロ→話題、舞台裏→こぼれ話、ほのぼの→サイドストーリー、
+   キラキラ→オフコート。公式／報道／噂の分類には一切影響させない */
+var GOSSIP_GENRE_LABEL={ja:{"ドロドロ":"話題","舞台裏":"こぼれ話","キラキラ":"オフコート","ほのぼの":"サイドストーリー"},en:{"ドロドロ":"Buzz","舞台裏":"Inside Story","キラキラ":"Off Court","ほのぼの":"Side Story"}};
 var TEAM_FULL_EN={ATL:"Atlanta Hawks",BOS:"Boston Celtics",BKN:"Brooklyn Nets",CHA:"Charlotte Hornets",CHI:"Chicago Bulls",CLE:"Cleveland Cavaliers",DAL:"Dallas Mavericks",DEN:"Denver Nuggets",DET:"Detroit Pistons",GSW:"Golden State Warriors",HOU:"Houston Rockets",IND:"Indiana Pacers",LAC:"LA Clippers",LAL:"Los Angeles Lakers",MEM:"Memphis Grizzlies",MIA:"Miami Heat",MIL:"Milwaukee Bucks",MIN:"Minnesota Timberwolves",NOP:"New Orleans Pelicans",NYK:"New York Knicks",OKC:"Oklahoma City Thunder",ORL:"Orlando Magic",PHI:"Philadelphia 76ers",PHX:"Phoenix Suns",POR:"Portland Trail Blazers",SAC:"Sacramento Kings",SAS:"San Antonio Spurs",TOR:"Toronto Raptors",UTA:"Utah Jazz",WAS:"Washington Wizards"};
 
 /* ステータス・未読・最終更新は、今回の実ニュース（11/8〜23）があるチームだけに付けている */
@@ -3328,6 +3349,7 @@ var state={teamTab:"all",q:"",type:"all",level:"all",period:"all",cat:"all",sele
 var themeMode="light"; /* 標準テーマはライト（TK決定 2026-11-26）。保存済みの選択があればそちらが優先される */
 var bgChoice=""; /* 背景色：""＝デフォルト（テーマ連動）、それ以外は #rrggbb */
 var roomSoundOn=true; /* 入室音（トークルーム入室時のポップ音）：デフォルトON */
+var roomDensity="standard"; /* ルーム情報量：less=公式・主要報道・怪我のみ／standard=従来どおり噂まで／all=ゴシップも含める */
 var readSet={};
 var readMark={};
 /* 保存した記事の id 集合（詳細シートの保存ボタンで付け外しする。
@@ -3345,7 +3367,7 @@ var followPlayers=[];
 /* お気に入り・フィルター・言語・テーマ・既読を端末に保存して次回も引き継ぐ */
 var STORE_KEY="nbaHubV1Prefs";
 function savePrefs(){
-  try{localStorage.setItem(STORE_KEY,JSON.stringify({fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fplayers:followPlayers,fontsize:fontSizeChoice}));}catch(e){}
+  try{localStorage.setItem(STORE_KEY,JSON.stringify({fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fplayers:followPlayers,fontsize:fontSizeChoice,roomDensity:roomDensity}));}catch(e){}
 }
 function loadPrefs(){
   try{
@@ -3369,6 +3391,7 @@ function loadPrefs(){
     if(typeof p.bg==="string")bgChoice=p.bg.toLowerCase();
     if(typeof p.sound==="boolean")roomSoundOn=p.sound;
     if(p.fontsize==="small"||p.fontsize==="normal"||p.fontsize==="large")fontSizeChoice=p.fontsize;
+    if(p.roomDensity==="less"||p.roomDensity==="standard"||p.roomDensity==="all")roomDensity=p.roomDensity;
     if(p.read&&p.read.forEach)p.read.forEach(function(a){readSet[a]=true;});
     if(p.readMark&&typeof p.readMark==="object"){
       Object.keys(p.readMark).forEach(function(a){
@@ -4179,11 +4202,12 @@ function gossipGenreOf(n){
 }
 /* カード1行目のチップは1つだけにする：チーム情報・記事はそのチップ、
    それ以外は3段階ステータス（公式／報道／噂）のチップを出す。
-   オフコート（旧ゴシップ）のカードには分類チップを付けず、ジャンルチップだけを出す */
+   オフコート記事は表示ジャンル（話題／こぼれ話／サイドストーリー／
+   オフコート）のチップだけを出す。判定できない分はオフコートに寄せる */
 function cardChipHTML(n){
   if(n.cat==="gossip"){
     var gg=gossipGenreOf(n);
-    return gg?'<span class="genre-chip">'+GOSSIP_GENRE_LABEL[state.lang][gg]+'</span>':'';
+    return '<span class="genre-chip">'+(gg?GOSSIP_GENRE_LABEL[state.lang][gg]:CAT_LABEL[state.lang].gossip)+'</span>';
   }
   if(n.cat==="feature")return '<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>';
   if(n.cat==="teaminfo")return '<span class="cat-chip cat-teaminfo">'+CAT_LABEL[state.lang].teaminfo+'</span>';
@@ -4549,8 +4573,8 @@ function gossipSheetItemFor(n){
   var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
   var gg=gossipGenreOf(n);
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
-    chip:'<span class="cat-chip cat-gossip">'+CAT_LABEL[state.lang].gossip+'</span>',
-    genreChip:gg?'<span class="genre-chip">'+GOSSIP_GENRE_LABEL[state.lang][gg]+'</span>':'',
+    chip:'<span class="genre-chip">'+(gg?GOSSIP_GENRE_LABEL[state.lang][gg]:CAT_LABEL[state.lang].gossip)+'</span>',
+    genreChip:'',
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
     videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
@@ -5806,6 +5830,40 @@ var roomAnimate=false; /* 入室直後の1回だけ吹き出しの出現アニ�
 var roomMinorOpen=false; /* 「細かい動き」の畳み行の展開状態（v46）。
                             renderRoom の再描画（言語切替・データ更新）でも
                             維持し、部屋を開き直した時だけ false に戻す */
+var roomPrevReadMark=null; /* 入室前の既読印。情報量を切り替えて表示対象が
+                              変わっても「ここから新しい記事」の境界を保つ */
+var roomPrevReadSet=false;
+/* 少なめ表示の対象：公式、主要な報道、怪我情報だけ。噂・ゴシップ・特集・
+   チーム情報・分析・仮分類は出さない。怪我は細かい動きでも残す */
+function roomArticleIsEssential(n){
+  if(!n||n.provisional||n.cat==="gossip"||n.cat==="feature"||n.cat==="teaminfo")return false;
+  if(n.s==="confirmed")return true;
+  if(n.s!=="almost")return false;
+  if(n.type==="怪我")return true;
+  return !n.minor&&n.type!=="分析";
+}
+/* 全部表示で足すゴシップ：組み込み分と feed.json 分を重複なく集める。
+   オフコート側の種類フィルターはルームには効かせない */
+function roomGossipArticles(abbr){
+  if(isPlayerRoomKey(abbr))return [];
+  var seenId={},seenUrl={},seenTitle={},out=[];
+  function push(n){
+    if(!n||(n.teams||[]).indexOf(abbr)<0)return;
+    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
+    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    out.push(n);
+  }
+  activeArticles().filter(function(n){return n.cat==="gossip";}).forEach(push);
+  ghGossipArticles().forEach(push);
+  return out;
+}
+function roomDisplayArticles(abbr){
+  var arts=teamArticles(abbr);
+  if(isPlayerRoomKey(abbr))return arts;
+  if(roomDensity==="less")return arts.filter(roomArticleIsEssential);
+  if(roomDensity==="all")return arts.concat(roomGossipArticles(abbr));
+  return arts;
+}
 function statusRank(s){return s==="confirmed"?0:s==="almost"?1:2;}
 function newsDateKey(n){return Math.floor(n.ord);}
 /* RSS新着のうち、このチームに確実に紐づいたものだけを返す（紐づけは detectRssTeam で判定済み） */
@@ -5867,7 +5925,7 @@ function roomSummary(raw,titleText,limit){
 /* ルームに流す全アイテム（掲載記事＋紐づけRSS新着）を時系列の配列にする */
 function roomFlowItems(abbr){
   var items=[];
-  teamArticles(abbr).forEach(function(n){
+  roomDisplayArticles(abbr).forEach(function(n){
     /* 日付区切り・並び・吹き出し脇の時刻はすべて表示用の部品で作る
        （ts があれば表示タイムゾーンへ変換後の日付・時刻になる） */
     var p=articleDispParts(n);
@@ -5876,8 +5934,8 @@ function roomFlowItems(abbr){
     /* 公式スタンプは「分類チップが公式発表になる記事」だけに付ける
        （確定の公式発表のみ。仮分類・チーム情報・ゴシップは対象外） */
     var official=!n.provisional&&n.cat!=="teaminfo"&&n.cat!=="gossip"&&n.s==="confirmed";
-    /* 噂（仮分類の噂を含む）はルームでは「自分の送信」として右から出す。
-       ゴシップ（ジャンルチップ表示）とチーム情報は分類が噂ではないため対象外 */
+    /* 噂（仮分類の噂を含む）とオフコートは、ルームでは右から出す。
+       チーム情報は分類が噂ではないため左のまま */
     var rumor=n.cat!=="gossip"&&n.cat!=="teaminfo"&&n.s==="rumor";
     items.push({id:String(n.id||""),day:p.y*10000+p.mo*100+p.d,y:p.y,mo:p.mo,d:p.d,mins:mins,ord:n.ord,
       chip:cardChipHTML(n),title:phraseHTML(n.title),
@@ -5885,7 +5943,7 @@ function roomFlowItems(abbr){
          それに差し替える。シート（it.title を読む）は全文のまま */
       roomTitle:(n.roomHeads&&n.roomHeads[abbr])?phraseHTML(n.roomHeads[abbr]):null,
       url:articlePrimaryUrl(n),time:timeStr,
-      summary:roomSummary(n.body,n.title),official:official,rumor:rumor,minor:!!n.minor,
+      summary:roomSummary(n.body,n.title),official:official,rumor:rumor,offcourt:n.cat==="gossip",minor:!!n.minor,
       sender:String(n.src||n.media||""),
       /* 詳細シート用（試作 2026-11-28）：要約はシート向けに長めに取り、
          出典名は media（sourceName）を優先。関連リンクは生データを渡し、
@@ -5897,7 +5955,7 @@ function roomFlowItems(abbr){
   /* 特集の部屋配信（2026-12-01 TK指示）：該当チームの特集記事も吹き出しに
      する。チップは「特集」、シートには要約と管理人の一言感想（note）を載せ、
      特集ゾーンのシートと同じ中身にする。噂様式（右寄せ）にはしない */
-  roomFeatureArticles(abbr).forEach(function(n){
+  (roomDensity==="less"?[]:roomFeatureArticles(abbr)).forEach(function(n){
     var p=articleDispParts(n);
     var mins=p.hasTime?(p.hh*60+p.mm):-1;
     var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
@@ -5912,7 +5970,7 @@ function roomFlowItems(abbr){
       videoId:(n&&n.videoId)?n.videoId:"",tradeId:(n&&n.tradeId)?n.tradeId:"",
       related:(Array.isArray(n.related)&&n.related.length)?n.related:null});
   });
-  rssItemsForTeam(abbr).forEach(function(it){
+  (roomDensity==="less"?[]:rssItemsForTeam(abbr)).forEach(function(it){
     var dt=(it.pubDate&&!isNaN(it.pubDate.getTime()))?it.pubDate:null;
     /* RSS新着も ts 相当：pubDate を表示タイムゾーンへ変換して日付・時刻を作る */
     var dp=dt?dispParts(dt):null;
@@ -5961,6 +6019,7 @@ function renderRoom(){
     delBtn.hidden=!pl;
     if(pl)resetRoomDelBtn();
   }
+  syncRoomDensityBtn(pl);
   /* 怪我人チップ（v69）：チームの部屋で injuries.json にそのチームの
      怪我人がいる時だけ出す。選手ルームでは出さない */
   try{syncRoomInjBtn();}catch(e){}
@@ -5976,9 +6035,9 @@ function renderRoom(){
      roomMinorSheetItems＋data-sheet-minor-idx（前後ナビは開いた元の
      リストの中でだけ移動する） */
   var minorItems=items.filter(function(it){return it.minor;});
-  /* 選手ルームはフォローして追っている選手の部屋なので、お気に入り
-     チームの部屋と同じく minor も畳まず全部表示する */
-  var foldMinor=!pl&&!favorites[abbr]&&minorItems.length>0;
+  /* 細かい動きの畳みは標準表示だけの流儀。少なめは対象を絞った分をそのまま、
+     全部は minor も時系列に混ぜて出す。選手ルームは従来どおり全部表示 */
+  var foldMinor=roomDensity==="standard"&&!pl&&!favorites[abbr]&&minorItems.length>0;
   var mainItems=foldMinor?items.filter(function(it){return !it.minor;}):items;
   roomSheetItems=mainItems;
   roomMinorSheetItems=foldMinor?minorItems:[];
@@ -5988,10 +6047,20 @@ function renderRoom(){
     reconcileList(body,[{key:"__empty",html:emptyHTML(pl?L().playerRoomEmpty:L().detailEmpty,pl?L().playerRoomEmptySub:L().detailEmptySub)}]);
     return;
   }
-  /* 「ここから新しい記事」の境界：入室時点で未読だった件数ぶんを末尾
-     （最新側）から数えた位置。全既読で入った時（roomNewCount=0）は出さない。
-     件数は主要の流れの中だけで数える（v46） */
-  var newStart=roomNewCount>0?Math.max(0,mainItems.length-roomNewCount):-1;
+  /* 「ここから新しい記事」の境界：入室前の既読印より新しい、表示中の
+     主要アイテムの先頭。情報量の切り替えで対象が変わっても境界がずれない。
+     印が無い初回入室だけ、従来どおり未読件数を末尾から数える */
+  var newStart=-1;
+  if(roomPrevReadMark){
+    for(var ni=0;ni<mainItems.length;ni++){
+      var nit=mainItems[ni];
+      if(!nit.id)continue;
+      var nk=Math.floor(nit.ord||0);
+      if(nk>roomPrevReadMark.d||(nk===roomPrevReadMark.d&&roomPrevReadMark.ids.indexOf(String(nit.id))<0)){newStart=ni;break;}
+    }
+  }else if(!roomPrevReadSet&&roomNewCount>0){
+    newStart=Math.max(0,mainItems.length-roomNewCount);
+  }
   var animate=roomAnimate; roomAnimate=false;
   var segs=[],lastDay=null,usedKeys={};
   function uniqKey(k){if(!usedKeys[k]){usedKeys[k]=1;return k;}var i=2;while(usedKeys[k+"#"+i])i++;usedKeys[k+"#"+i]=1;return k+"#"+i;}
@@ -6001,12 +6070,12 @@ function renderRoom(){
      （room-msg-minor）にする */
   function pushMsg(it,idx,sheetAttr,listLen,isMinor){
     var doAnim=animate&&!isMinor;
-    /* 噂は LINE の自分の送信メッセージ様式で右から出す：吹き出しを
-       右端に寄せる（並び替えと尻尾は .is-own の CSS 側）。吹き出しの
-       右側には、左側の公式・報道に付くチームアバターと対になる位置に、
-       人影シルエットの丸アイコン（記者アイコンと同じ系統）を置く。
+    /* 噂とオフコートは LINE の自分の送信メッセージ様式で右から出す：
+       吹き出しを右端に寄せる（並び替えと尻尾は .is-own の CSS 側）。
+       吹き出しの右側には、左側の公式・報道に付くチームアバターと対に
+       なる位置に、人影シルエットの丸アイコンを置く。
        公式・報道は従来どおり左寄せ */
-    var own=!!it.rumor;
+    var own=!!it.rumor||!!it.offcourt;
     /* アイコンと名前の出し方（TK指示 2026-11-27 で規律を改定）：
        アイコンは同日内の続きも含め全吹き出しに必ず付ける（左＝チーム
        アイコン、右＝インサイダーの人影アイコン）。揃え方は「吹き出しを
@@ -6015,7 +6084,7 @@ function renderRoom(){
        （右寄せは右ライン）とアイコンとの位置関係は全吹き出しで同一に
        なる。名前も有無を混ぜず全吹き出しに出し、位置は左右とも
        吹き出しの真上（右寄せは右ライン揃え）で統一する */
-    var icon=own
+    var icon=it.offcourt?'<span class="room-avatar room-avatar-offcourt" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h12v14H6a2 2 0 0 1-2-2V5z"/><path d="M16 8h2.5A1.5 1.5 0 0 1 20 9.5V17a2 2 0 0 1-2 2"/><path d="M7 8h6M7 11h6M7 14h6M7 17h4"/></svg></span>':own
       ?'<span class="room-avatar"><img src="data:image/png;base64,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" alt="" loading="lazy" onerror="this.remove()"></span>'
       :(pl
         ?'<span class="room-avatar"><img src="assets/icons/people-insider-breaking.png" alt="" loading="lazy" onerror="this.remove()"></span>'
@@ -6023,7 +6092,7 @@ function renderRoom(){
     /* 送信者名は全吹き出しの上に小さなグレーで出す：左はチーム名、
        右はインサイダー名（記事の発信者。特定できなければ総称）。
        分類チップは見出しの先頭に同じ行で付け、吹き出しを1段低くする */
-    var senderName=own?(it.sender||(state.lang==="en"?"Insider":"インサイダー")):(pl?playerDispName(pl):teamName(t));
+    var senderName=own?(it.sender||(it.offcourt?CAT_LABEL[state.lang].gossip:(state.lang==="en"?"Insider":"インサイダー"))):(pl?playerDispName(pl):teamName(t));
     var sender='<div class="room-sender">'+escapeHtml(senderName)+'</div>';
     /* 吹き出しは見出しだけにする（TK承認 2026-11-27）：グレーの要約文は
        出さない。ジャンル別ニュースのカード側の要約表示は対象外 */
@@ -6123,6 +6192,8 @@ function selectTeam(abbr,open,markRead){
     /* 区切り位置は「前回読んだ後に届いた件数」で決める（2回目以降の
        入室でも新しい記事の直前に区切りが出る）。既読化は、現時点までの
        記事を読んだものとして印（readMark）を進める */
+    roomPrevReadMark=readMark[abbr]?{d:readMark[abbr].d,ids:(readMark[abbr].ids||[]).slice()}:null;
+    roomPrevReadSet=!!readSet[abbr];
     roomNewCount=markRead?(pl?playerUnreadCount(pl):teamRoomNewCount(t)):0;
     if(markRead){
       if(t)t[6]=0;
@@ -6236,6 +6307,8 @@ function finishCloseRoom(){
   roomEl.hidden=true;
   roomOpen=false;
   roomNewCount=0;
+  roomPrevReadMark=null;
+  roomPrevReadSet=false;
   document.body.classList.remove("room-open");
   instantScrollTo(roomScrollY);
   var row=document.querySelector('#teamList [data-team="'+roomAbbr+'"], #playerRoomList [data-player="'+roomAbbr+'"]');
@@ -6678,6 +6751,47 @@ document.getElementById("roomFavBtn").addEventListener("click",function(){
   favorites[roomAbbr]=!favorites[roomAbbr];
   savePrefs(); renderRoom(); renderGrid(); renderFeed();
 });
+/* 情報量ボタン：チーム名の横の −／＋ で少なめ／標準／全部を1段階ずつ切り替える。
+   設定は全チームルーム共通で端末に保存する。選手ルームでは出さない */
+var ROOM_DENSITY_ORDER=["less","standard","all"];
+function syncRoomDensityBtn(pl){
+  var box=document.getElementById("roomDensity");
+  if(!box)return;
+  box.hidden=!!pl;
+  var label=roomDensity==="less"?L().roomDensityLess:(roomDensity==="all"?L().roomDensityAll:L().roomDensityStandard);
+  var labelEl=document.getElementById("roomDensityLabel");
+  if(labelEl)labelEl.textContent=label;
+  box.setAttribute("aria-label",L().roomDensityLabel+"："+label);
+  var lessBtn=document.getElementById("roomDensityLess");
+  var moreBtn=document.getElementById("roomDensityMore");
+  if(lessBtn){lessBtn.disabled=roomDensity==="less";lessBtn.setAttribute("aria-label",L().roomDensityDecrease);}
+  if(moreBtn){moreBtn.disabled=roomDensity==="all";moreBtn.setAttribute("aria-label",L().roomDensityIncrease);}
+}
+function stepRoomDensity(delta){
+  var i=ROOM_DENSITY_ORDER.indexOf(roomDensity);
+  var next=ROOM_DENSITY_ORDER[Math.max(0,Math.min(ROOM_DENSITY_ORDER.length-1,i+delta))];
+  if(next===roomDensity)return;
+  /* 最新付近を見ている時は、対象が増減しても最下部に留まる */
+  var roomEl=document.getElementById("roomView");
+  var desktop=isDesktopLayout()&&roomPane;
+  var nearBottom=desktop
+    ?(roomEl.scrollHeight-roomEl.scrollTop-roomEl.clientHeight<=120)
+    :(document.documentElement.scrollHeight-window.scrollY-window.innerHeight<=120);
+  roomDensity=next;
+  roomMinorOpen=false;
+  savePrefs();
+  renderRoom();
+  if(nearBottom){
+    var toBottom=function(){
+      if(desktop)roomEl.scrollTop=roomEl.scrollHeight;
+      else instantScrollTo(document.documentElement.scrollHeight);
+    };
+    toBottom();
+    if(window.requestAnimationFrame)requestAnimationFrame(toBottom);
+  }
+}
+document.getElementById("roomDensityLess").addEventListener("click",function(){stepRoomDensity(-1);});
+document.getElementById("roomDensityMore").addEventListener("click",function(){stepRoomDensity(1);});
 /* ===== 選手ピッカーと選手ルームの追加・削除（2026-11-30）=====
    候補は表記表の辞書（PLAYER_NAME_DICT）が正。検索は検索機能と同じ
    正規化＋辞書引き（feedTokenNeedles）で日英どちらでも引ける。
@@ -7788,7 +7902,7 @@ if(settingsToggleBtn){
    背景色・入室音）を1つのコードにして手渡しできるようにする。
    コードの中身は保存形式 nbaHubV1Prefs と同じ形のJSONを Base64 化したもの */
 function prefsSnapshot(){
-  return {fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fontsize:fontSizeChoice};
+  return {fav:favorites,teamTab:state.teamTab,type:state.type,level:state.level,cat:state.cat,lang:state.lang,theme:themeMode,bg:bgChoice,sound:roomSoundOn,read:Object.keys(readSet),readMark:readMark,saved:Object.keys(savedSet),noticesSeen:noticesSeen,fontsize:fontSizeChoice,roomDensity:roomDensity};
 }
 function encodePrefsCode(){
   return "NBABEAT1."+btoa(unescape(encodeURIComponent(JSON.stringify(prefsSnapshot()))));
