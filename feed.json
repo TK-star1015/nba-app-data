@@ -545,7 +545,7 @@
       "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
       "reporter": "Benjamin Royer",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "レイカーズのルカ・ドンチッチは日本時間月曜のサンダー戦で脚の不調により途中退場したが、その後コートに戻って27得点、10リバウンド、8アシストを記録した。試合後、右ふくらはぎを膝で打たれたと明かし、「おそらく大丈夫」と見通しを語った。正式な診断や離脱期間は公表されていない。",
       "summaryEn": "Lakers star Luka Doncic exited Sunday's game against the Thunder with a leg issue but returned to finish with 27 points, 10 rebounds and eight assists. After the game, he said he was kneed in his right calf and that he 'probably should be fine.' No formal diagnosis or absence timeline has been announced.",
       "related": [
@@ -2467,7 +2467,7 @@
     },
     {
       "id": "gh-20261208-klay-thompson-left-ankle-out",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "MIA"
       ],
@@ -2476,12 +2476,18 @@
       "date": "2026-12-08",
       "time": "10:57",
       "ts": "2026-12-08T10:57:41+09:00",
-      "sourceName": "Office Chair Sports",
-      "url": "https://ocsportshq.com/2026/12/07/klay-thompson-ruled-out-for-remainder-of-heat-vs-pacers-after-ankle-injury/",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/klay-thompson-ankle-will-not-return-monday",
       "category": "怪我",
-      "top": false,
-      "summary": "ヒートのクレイ・トンプソンが8日（火）のペイサーズ戦で左足首をひねり、この試合には復帰しないと報じられた。ヒートの公式な負傷更新を引いた報道で、診断や離脱期間は示されていない。次戦への出場可否は不明とされている。",
-      "summaryEn": "Miami's Klay Thompson rolled his left ankle during Monday's game against Indiana and will not return, according to a report citing the Heat's official injury update. No diagnosis or absence timeline was given, and his availability for Miami's next game remains unclear."
+      "top": true,
+      "summary": "ヒートのクレイ・トンプソンが8日（火）のペイサーズ戦第3クオーター序盤に左足首を捻挫し、この試合には復帰しないと報じられた。19分出場で6得点、1リバウンド、4アシストを記録していた。診断や離脱期間は示されていない。",
+      "summaryEn": "Miami's Klay Thompson sprained his left ankle early in the third quarter of Monday's game against Indiana and will not return. He had six points, one rebound and four assists in 19 minutes. No diagnosis or absence timeline was given.",
+      "related": [
+        {
+          "label": "Office Chair Sports",
+          "url": "https://ocsportshq.com/2026/12/07/klay-thompson-ruled-out-for-remainder-of-heat-vs-pacers-after-ankle-injury/"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2529,6 +2535,6 @@
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T11:03:09+09:00",
+  "updatedAt": "2026-12-08T11:07:53+09:00",
   "version": 1
 }
