@@ -2488,6 +2488,38 @@ window.NBA_FEED = {
           "url": "https://ocsportshq.com/2026/12/07/klay-thompson-ruled-out-for-remainder-of-heat-vs-pacers-after-ankle-injury/"
         }
       ]
+    },
+    {
+      "id": "gh-20261208-gossip-dybantsa-margiela-msg",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "エイジェイ・ダイバンツァ、MSGデビューはマルジェラ全身コーデで登場",
+      "headlineEn": "AJ Dybantsa makes MSG debut in head-to-toe Margiela",
+      "summary": "GQによると、ドラフト全体1位のダイバンツァはマディソン・スクエア・ガーデン初出場の試合前、メゾン・マルジェラの巨大なオリーブ色パーカに黒いスニーカーと手袋を合わせた装いで登場した。試合でも22得点を挙げ、ウィザーズの勝利に貢献した。",
+      "summaryEn": "According to GQ, No. 1 pick AJ Dybantsa arrived for his Madison Square Garden debut in a mammoth olive Maison Margiela parka with black sneakers and gloves. He also scored 22 points in the Wizards' win.",
+      "date": "2026-12-08",
+      "sourceName": "GQ",
+      "url": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-adelman-defends-jokic",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デビッド・アデルマンHC、批判浴びるニコラ・ヨキッチを擁護「チームに集中している」",
+      "headlineEn": "David Adelman defends Nikola Jokic: 'Very locked in with this team'",
+      "summary": "ヨキッチの意欲を疑問視する声が上がる中、アデルマンHCは「何を言われようと、3度のMVPはこのチームにしっかり集中している」と擁護した。ヨキッチはキングス戦でコート外へ飛び込んでルーズボールを救うプレーでも話題になった。",
+      "summaryEn": "Amid questions about Jokic's effort, Adelman said the three-time MVP is 'very locked in with this team' whatever people say. Jokic also went viral for diving out of bounds to save a loose ball against Sacramento.",
+      "date": "2026-12-08",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/nuggets_coach_david_adelman_defends_nikola_jokic_after_critics_accuse_him_of_not_caring_anymore/s1_17664_44677321",
+      "genre": "舞台裏",
+      "top": false
     }
   ],
   "retracted": [
@@ -2535,7 +2567,6 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T11:13:23+09:00",
+  "updatedAt": "2026-12-08T11:22:18+09:00",
   "version": 1
-}
-;
+};
