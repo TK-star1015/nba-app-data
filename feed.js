@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261209-jaylin-williams-back-progress",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
+      "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
+      "date": "2026-12-09",
+      "sourceName": "The Oklahoman",
+      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
+      "reporter": "Justin Martinez",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
+      "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
+    },
+    {
       "id": "gh-20261209-knueppel-individual-activity",
       "level": "reported",
       "teams": [
@@ -2431,7 +2449,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T07:27:08+09:00",
+  "updatedAt": "2026-12-09T08:03:16+09:00",
   "version": 1
-}
-;
+};
