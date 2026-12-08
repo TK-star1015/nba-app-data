@@ -1,6 +1,57 @@
 {
   "articles": [
     {
+      "id": "gh-20261209-gossip-dolan-trump-ring",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
+      "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
+      "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
+      "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T03:44:00+09:00",
+      "sourceName": "The Spun",
+      "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-stephen-a-defends-hart",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "S・A・スミス、物議のジョシュ・ハートを擁護「無礼な意図はなかった」",
+      "headlineEn": "Stephen A. Smith defends Josh Hart over controversial podcast comments",
+      "summary": "ジョシュ・ハートはポッドキャストでの発言について妻シャノンと黒人女性に謝罪したが、S・A・スミスは「説明が足りなかっただけで、無礼な意図はなかった」と擁護した。問題の場面は番組の動画から削除されている。",
+      "summaryEn": "Josh Hart apologized to his wife Shannon and to Black women for his podcast comments, but Stephen A. Smith defended him, saying he simply failed to elaborate and meant no disrespect. The exchange was cut from the show's video upload.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T19:56:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/stephen-a-smith-defends-josh-hart-over-black-wife-comments",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-pinson-rips-cavs",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "テオ・ピンソン、キャバリアーズの弱腰を批判「いい人ばかりのチーム」",
+      "headlineEn": "Theo Pinson rips Cavaliers for lack of toughness: 'A bunch of nice guys'",
+      "summary": "テオ・ピンソンは、アンソニー・ブラックがドノバン・ミッチェルを倒して跨いでも誰も反応しなかった場面を挙げ、「このチームにはタフさがない。いい人ばかりだ」とポッドキャストで批判した。",
+      "summaryEn": "Theo Pinson pointed to Anthony Black knocking Donovan Mitchell down and stepping over him with no response, saying on a podcast that the Cavaliers have no toughness and are 'a bunch of nice guys.'",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T22:38:48+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/theo_pinson_rips_cavs_for_lack_of_toughness_a_bunch_of_nice_guys/s1_17038_44681812",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261209-kornet-out-grizzlies",
       "date": "2026-12-09",
       "time": "03:15",
@@ -2519,6 +2570,6 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T05:08:17+09:00",
+  "updatedAt": "2026-12-09T05:22:36+09:00",
   "version": 1
 }
