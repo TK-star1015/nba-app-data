@@ -2336,8 +2336,8 @@ window.NBA_FEED = {
    "date": "2026-12-08",
    "time": "21:28",
    "ts": "2026-12-08T21:28:36+09:00",
-   "sourceName": "TSN",
-   "url": "https://www.tsn.ca/nba/article/nba-buzz-on-davis-trade-watch-pelicans-expansion-and-more-n1-50700327/",
+   "sourceName": "ESPN",
+   "url": "https://global.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
    "reporter": "Shams Charania",
    "top": false
   }
@@ -2388,7 +2388,7 @@ window.NBA_FEED = {
   "gh-20261203-rss-mvp-rankings",
   "gh-20261205-rss-nets-notes"
  ],
- "updatedAt": "2026-12-08T22:32:55+09:00",
+ "updatedAt": "2026-12-08T22:36:49+09:00",
  "version": 1
 }
 ;
