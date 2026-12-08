@@ -2412,6 +2412,46 @@
           "url": "https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796"
         }
       ]
+    },
+    {
+      "id": "gh-20261209-anunoby-full-practice",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "OG・アヌノビー、練習にフル参加　翌日も参加見通し",
+      "headlineEn": "OG Anunoby fully practicing, expected to practice again Wednesday",
+      "date": "2026-12-09",
+      "time": "04:45",
+      "ts": "2026-12-09T04:45:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/og-anunoby-injury-fully-practicing-542799",
+      "reporter": "Ian Begley",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "右ハムストリングの張りでウィザーズ戦を欠場していたOG・アヌノビーが、練習にフル参加した。翌日の練習にも参加する見通しと、SportsNet New Yorkのイアン・ベグリー記者が伝えた。",
+      "summaryEn": "OG Anunoby, who missed the Wizards game with right hamstring tightness, fully participated in practice. He is also expected to practice Wednesday, per Ian Begley of SportsNet New York."
+    },
+    {
+      "id": "gh-20261209-jamal-murray-misses-practice",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ジャマール・マレー、左足首の負傷で練習に参加せず",
+      "headlineEn": "Jamal Murray misses Tuesday's practice with ankle injury",
+      "date": "2026-12-09",
+      "time": "04:45",
+      "ts": "2026-12-09T04:45:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jamal-murray-injury-misses-tuesdays-practice-542800",
+      "reporter": "Bennett Durando",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "左足首を負傷しデイ・トゥ・デイとされているジャマール・マレーは、練習に参加しなかった。デンバー・ポストのベネット・デュランド記者が伝えた。",
+      "summaryEn": "Jamal Murray, listed as day-to-day with a left ankle injury, did not participate in Tuesday's practice, per Bennett Durando of The Denver Post."
     }
   ],
   "retracted": [
@@ -2461,6 +2501,6 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T04:47:45+09:00",
+  "updatedAt": "2026-12-09T04:58:31+09:00",
   "version": 1
 }
