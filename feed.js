@@ -1,6 +1,37 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261208-rss-pacific-notes-reaves",
+      "level": "rumor",
+      "teams": [
+        "LAL",
+        "GSW",
+        "PHX"
+      ],
+      "headline": "オースティン・リーブスの契約交渉は難航していたと報道　モーゼス・ムーディーはジミー・バトラーより復帰に近いとカーHC　サンズは新先発5人が好調",
+      "headlineEn": "Reaves' contract talks with Lakers reportedly rocky; Kerr says Moody ahead of Butler in recovery; Suns' new starting five thriving",
+      "date": "2026-12-08",
+      "time": "11:19",
+      "ts": "2026-12-08T11:19:42+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-reaves-kerr-richard-suns.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ESPNの特集記事によると、レイカーズとオースティン・リーブスの2026年オフの契約交渉は順調ではなかった。レイカーズは当初5年約1億5000万ドルを提示していたが、ピストンズがアイザイア・スチュワートを放出してサラリーキャップに空きを作ると、最大の4年1億8500万ドルまで引き上げ、最終的に代理人側が柔軟性のため4年1億8000万ドルに減額したという。ウォリアーズのスティーブ・カーHCは、モーゼス・ムーディーはジミー・バトラーより少し復帰に近く、間もなく5対5の練習に入り、その後さらに1か月ほど調整が必要との見通しを示した。サンズはジェイレン・グリーン放出後の2試合でコリン・ギレスピーとカマン・マルアチを先発に起用し、その5人のネットレーティングはプラス19.7となっている。",
+      "summaryEn": "ESPN's feature on Austin Reaves reports his 2026 offseason negotiations with the Lakers did not go smoothly: Los Angeles initially offered around $150MM over five years, raised it to the $185MM four-year max after Detroit traded Isaiah Stewart to open cap space, and Reaves' agents later reduced the deal to four years and $180MM for flexibility. Warriors coach Steve Kerr said Moses Moody is a little ahead of Jimmy Butler in recovery, should be playing five-on-five before long, and would then need about another month of build-up. Phoenix's new starting five with Collin Gillespie and Khaman Maluach has posted a plus-19.7 net rating over the past two games since the Jalen Green trade.",
+      "roomHeads": {
+        "LAL": "オースティン・リーブスの契約交渉は難航していたと報道　当初提示は5年約1億5000万ドル",
+        "GSW": "モーゼス・ムーディーはジミー・バトラーより復帰に近いとカーHC　5対5練習後に約1か月の調整",
+        "PHX": "サンズ、ギレスピーとマルアチを先発に起用した新5人が好調　直近2試合でネットレーティング+19.7"
+      },
+      "roomHeadsEn": {
+        "LAL": "Reaves' contract talks with Lakers reportedly rocky; initial offer around $150MM over five years",
+        "GSW": "Kerr: Moody ahead of Butler in recovery; about a month of build-up after five-on-five work",
+        "PHX": "Suns' new starting five with Gillespie and Maluach thriving, plus-19.7 net rating over two games"
+      }
+    },
+    {
       "id": "gh-20261208-klay-thompson-left-ankle-out",
       "level": "reported",
       "teams": [
@@ -2351,6 +2382,6 @@ window.NBA_FEED = {
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T11:22:18+09:00",
+  "updatedAt": "2026-12-08T11:32:50+09:00",
   "version": 1
 };
