@@ -2462,7 +2462,8 @@ window.NBA_FEED = {
     "gh-20261201-mcconnell-questionable-cavaliers",
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings",
-    "gh-20261205-rss-nets-notes"
+    "gh-20261205-rss-nets-notes",
+    "gh-20261205-rss-cooper-flagg-bird"
   ],
   "updatedAt": "2026-12-08T23:23:02+09:00",
   "version": 1
