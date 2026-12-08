@@ -1559,12 +1559,16 @@
   },
   {
    "category": "怪我",
-   "date": "2026-12-05",
-   "headline": "カリー、8日（火）のペリカンズ戦で復帰へ",
-   "headlineEn": "Curry to return Monday vs. Pelicans",
+   "date": "2026-12-08",
+   "headline": "ステフィン・カリー、8日（火）ペリカンズ戦は出場可能へ　右腹斜筋断裂から9試合ぶり復帰",
+   "headlineEn": "Stephen Curry available Tuesday vs. Pelicans, set to return after nine games out with right oblique tear",
    "id": "gh-20261205-curry-back-practice",
-   "level": "reported",
+   "level": "official",
    "related": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+    },
     {
      "label": "NBC Sports Bay Area",
      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-return-practice-injury/1985672/"
@@ -1582,17 +1586,16 @@
      "url": "https://www.hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html"
     }
    ],
-   "reporter": "AP通信",
-   "sourceName": "ESPN",
-   "summary": "ステフィン・カリーが12月4日（金）の練習に復帰し、スクリメージに参加した。11月11日のロケッツ戦で右腹斜筋を断裂して以来、直近9試合を欠場していた。シャムズ・シャラニアの報道（ESPN）では土曜の本格的なスクリメージも問題なく終え、12月8日（火）のペリカンズ戦での復帰が見込まれ、日曜の遠征フライトに同行する。カー監督は月曜の試合でクエスチョナブル登録とするが、出場の見込みは明確と述べた。カー監督は、復帰戦では出場時間を30分程度に制限する見込みだとも述べた。",
-   "summaryEn": "Stephen Curry returned to practice on Friday and took part in a scrimmage. He has missed the last nine games since tearing his right oblique muscle against Houston on Nov. 11. Per Shams Charania (ESPN), Curry came through a more demanding scrimmage on Saturday without issue and is expected to return in Monday's game at New Orleans, traveling with the team on Sunday. Coach Steve Kerr said Curry will be listed as questionable for Monday but that the expectation is he will play. Coach Steve Kerr added that Curry will likely be capped at about 30 minutes if he plays on Monday.",
+   "sourceName": "NBA公式レポート",
+   "summary": "ステフィン・カリーはNBA公式インジャリーレポートで、8日（火）のペリカンズ戦についてクエスチョナブルから出場可能（Available）に格上げされた。11月11日のロケッツ戦で右腹斜筋を断裂して以来9試合を欠場しており、復帰戦となる。カー監督は復帰戦の出場時間を30分程度に制限する見込みだと述べていた。",
+   "summaryEn": "Stephen Curry was upgraded from questionable to available on the NBA's official injury report for Tuesday's game against the Pelicans. He is set to return after missing nine games since tearing his right oblique muscle against Houston on Nov. 11. Coach Steve Kerr had said Curry would likely be capped at about 30 minutes in his return.",
    "teams": [
     "GSW"
    ],
-   "time": "07:22",
+   "time": "09:00",
    "top": true,
-   "ts": "2026-12-05T07:22:00+09:00",
-   "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+   "ts": "2026-12-08T09:00:00+09:00",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_00PM.pdf"
   },
   {
    "category": "怪我",
@@ -2433,6 +2436,6 @@
   "gh-20261203-gobert-questionable-clippers",
   "gh-20261203-rss-mvp-rankings"
  ],
- "updatedAt": "2026-12-08T08:50:13+09:00",
+ "updatedAt": "2026-12-08T09:04:25+09:00",
  "version": 1
 }
