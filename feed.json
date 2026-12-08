@@ -280,6 +280,23 @@
       "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
     },
     {
+      "id": "gh-20261208-beekman-waived-wizards",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、リース・ビークマンを解雇",
+      "headlineEn": "Wizards waive Reece Beekman",
+      "date": "2026-12-08",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。",
+      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract."
+    },
+    {
       "id": "gh-20261208-rss-tatum-playmaking",
       "level": "rumor",
       "provisional": true,
@@ -2414,6 +2431,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T06:58:11+09:00",
+  "updatedAt": "2026-12-09T07:27:08+09:00",
   "version": 1
 }
