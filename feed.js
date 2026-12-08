@@ -2399,6 +2399,25 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
       "summaryEn": "Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland."
+    },
+    {
+      "id": "gh-20261209-rss-spurs-notes-harper",
+      "level": "rumor",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スパーズ、ディラン・ハーパー加入の先発5人がリーグ最効率　ネットレーティング+30.7　タリス・リードJr.はGリーグから復帰",
+      "headlineEn": "Spurs' starting five with Dylan Harper is league's most productive at +30.7 net rating; Tarris Reed Jr. back from G League",
+      "date": "2026-12-09",
+      "time": "08:36",
+      "ts": "2026-12-09T08:36:15+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ディラン・ハーパーが先発に加わったスパーズの5人は、60分以上起用されたラインナップの中でリーグ最高のネットレーティング+30.7を記録している。100ポゼッション当たり122.1得点を挙げ、失点は91.4にとどまる。タリス・リードJr.はGリーグのオースティン・スパーズでの短い滞在を終えてチームに戻り、ハーパーはデビン・バッセルを何でもできる選手と評価した。",
+      "summaryEn": "The Spurs' starting five with Dylan Harper has a league-best +30.7 net rating among lineups logging at least 60 minutes together, scoring 122.1 points per 100 possessions and allowing 91.4. Tarris Reed Jr. has returned to the team after a brief stay with the G League's Austin Spurs, and Harper labelled Devin Vassell the team's Swiss army knife for his versatility."
     }
   ],
   "retracted": [
@@ -2449,6 +2468,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T08:03:16+09:00",
+  "updatedAt": "2026-12-09T08:42:47+09:00",
   "version": 1
 };
