@@ -1,55 +1,66 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261208-gossip-poole-green-embrace",
-      "level": "gossip",
+      "id": "gh-20261208-rss-tatum-playmaking",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "NOP",
-        "GSW"
+        "BOS"
       ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーン、試合後に抱擁　ファンは復帰を期待",
-      "headlineEn": "Jordan Poole and Draymond Green embrace after game as fans hope for a Warriors return",
-      "summary": "ウォリアーズ戦の試合後、ジョーダン・プールとドレイモンド・グリーンがコート上で握手と抱擁を交わした。4年以上前の練習中の殴打事件を経た2人の姿に、ファンからはウォリアーズ復帰を期待する声が上がった。",
-      "summaryEn": "Jordan Poole and Draymond Green exchanged a dap and a hug on the court after the Warriors-Pelicans game. More than four years after Green punched Poole at practice, fans reacted by hoping for a Warriors homecoming.",
+      "headline": "ジェイソン・テイタムのプレーメイクがセルティックス好調の鍵とYahoo分析　平均6.9アシストはキャリアハイ",
+      "headlineEn": "Yahoo: Jayson Tatum's playmaking is key to Celtics' success; career-high 6.9 assists per game",
       "date": "2026-12-08",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/fans-predict-jordan-poole-warriors-return/",
-      "genre": "舞台裏",
-      "top": false
+      "time": "22:59",
+      "ts": "2026-12-08T22:59:59+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、セルティックスの攻撃がジェイソン・テイタムのプレーメイクを軸に回っている点を分析している。テイタムは今季平均6.9アシストとキャリアハイを記録しており、マーカス・スマートも、相手の注意を引きつける立場で味方の好機を作る重要性を指摘した。",
+      "summaryEn": "Yahoo Sports analyzes how the Celtics' offense runs through Jayson Tatum's playmaking. Tatum is averaging a career-high 6.9 assists per game this season, and Marcus Smart noted the importance of creating chances for teammates while drawing defensive attention."
     },
     {
-      "id": "gh-20261208-gossip-haliburton-finger-plea",
-      "level": "gossip",
+      "id": "gh-20261208-feature-shams-inside-pass-davis",
+      "level": "feature",
       "teams": [
-        "IND"
+        "WAS"
       ],
-      "headline": "タイリース・ハリバートン、中指を立て話題に「罰金はやめて」と弁明",
-      "headlineEn": "Tyrese Haliburton pleads 'don't fine me' after viral middle-finger moment",
-      "summary": "タイリース・ハリバートンは3ポイント成功後に中指を立てて話題になったが、試合後に「ベンチに指が大丈夫だと見せていただけ。罰金はやめてほしい」と笑って弁明した。指は第2クォーターに痛めて包帯を巻いていた。",
-      "summaryEn": "Tyrese Haliburton went viral for raising his middle finger after a 3-pointer, then jokingly pleaded after the game that he was only showing the bench his finger was fine and asked the NBA not to fine him. He had hurt the finger in the second quarter and returned with it wrapped.",
+      "headline": "シャムズInside Pass：アンソニー・デイビスのトレード先候補と拡張・ペリカンズ動向",
+      "headlineEn": "Shams' Inside Pass: Anthony Davis suitors, expansion and Pelicans buzz",
+      "summary": "ウィザーズとアンソニー・デイビスの間に延長交渉はなく、トレード探索へ進む見方が強まっている。ウォリアーズ、ラプターズ、ホークスが有力候補とされるほか、ラスベガス拡張は105億ドル超の評価額と約20億ドルのアリーナ費用が焦点。ペリカンズはトレイ・マーフィーを筆頭にベテランへのオファーを聞いているという。",
+      "summaryEn": "With no extension talks between the Wizards and Anthony Davis, a trade exploration is looking increasingly likely, with the Warriors, Raptors and Hawks seen as leading suitors. Las Vegas expansion is valued at over $10.5 billion with an arena costing around $2 billion, while the Pelicans are listening to offers for veterans headlined by Trey Murphy III.",
       "date": "2026-12-08",
-      "ts": "2026-12-08T14:40:32+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/indiana-pacers/tyrese-haliburton-makes-hilarious-plea-to-nba-after-viral-middle-finger-moment/",
-      "genre": "キラキラ",
-      "top": false
+      "time": "21:28",
+      "ts": "2026-12-08T21:28:36+09:00",
+      "sourceName": "ESPN",
+      "url": "https://global.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
+      "reporter": "Shams Charania",
+      "top": false,
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/no-extension-talks-expected-for-anthony-davis-wizards.html"
+        }
+      ]
     },
     {
-      "id": "gh-20261208-gossip-avdija-lillard-healthy",
-      "level": "gossip",
+      "id": "gh-20261208-rss-zion-williamson-guardian",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "POR"
+        "NOP"
       ],
-      "headline": "デニ・アヴディヤ、デイミアン・リラードとの口論は「健全な議論」と説明",
-      "headlineEn": "Deni Avdija calls sideline blow-up with Damian Lillard a 'healthy' discussion",
-      "summary": "デニ・アヴディヤは、タイムアウト中にデイミアン・リラードと激しく言い合った場面について「家族のようなもので、健全な議論や口論もある。アリーナがうるさくて立ち上がった」と説明した。2人とも勝ちたい気持ちは同じだと語った。",
-      "summaryEn": "Deni Avdija downplayed his heated timeout exchange with Damian Lillard, calling the team a family where healthy discussions and arguments happen and saying he stood up because the gym was loud. He added that both of them want to win.",
+      "headline": "ザイオン・ウィリアムソン、コート内外の問題が続く現状をガーディアンが分析",
+      "headlineEn": "The Guardian analyzes Zion Williamson's on- and off-court problems",
       "date": "2026-12-08",
-      "ts": "2026-12-08T10:08:44+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/deni_avdija_speaks_out_on_his_sideline_blow_up_with_damian_lillard/s1_127_44680073",
-      "genre": "舞台裏",
-      "top": false
+      "time": "19:30",
+      "ts": "2026-12-08T19:30:56+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+      "category": "分析",
+      "top": false,
+      "summary": "The Guardianのコラムが、ペリカンズのザイオン・ウィリアムソンについて、コート内外で問題を抱えてきた経緯を振り返り、世代級の才能と期待されながら現状が混迷している点を分析している。事実の速報ではなく、見解中心の記事である。",
+      "summaryEn": "A Guardian column looks back on Pelicans forward Zion Williamson's problems on and off the court and analyzes how the generational talent's career has become messy. It is an opinion piece, not a news report."
     },
     {
       "id": "gh-20261208-rss-and-ones-porter-russell",
@@ -636,6 +647,57 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261208-gossip-poole-green-embrace",
+      "level": "gossip",
+      "teams": [
+        "NOP",
+        "GSW"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーン、試合後に抱擁　ファンは復帰を期待",
+      "headlineEn": "Jordan Poole and Draymond Green embrace after game as fans hope for a Warriors return",
+      "summary": "ウォリアーズ戦の試合後、ジョーダン・プールとドレイモンド・グリーンがコート上で握手と抱擁を交わした。4年以上前の練習中の殴打事件を経た2人の姿に、ファンからはウォリアーズ復帰を期待する声が上がった。",
+      "summaryEn": "Jordan Poole and Draymond Green exchanged a dap and a hug on the court after the Warriors-Pelicans game. More than four years after Green punched Poole at practice, fans reacted by hoping for a Warriors homecoming.",
+      "date": "2026-12-08",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/fans-predict-jordan-poole-warriors-return/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-haliburton-finger-plea",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、中指を立て話題に「罰金はやめて」と弁明",
+      "headlineEn": "Tyrese Haliburton pleads 'don't fine me' after viral middle-finger moment",
+      "summary": "タイリース・ハリバートンは3ポイント成功後に中指を立てて話題になったが、試合後に「ベンチに指が大丈夫だと見せていただけ。罰金はやめてほしい」と笑って弁明した。指は第2クォーターに痛めて包帯を巻いていた。",
+      "summaryEn": "Tyrese Haliburton went viral for raising his middle finger after a 3-pointer, then jokingly pleaded after the game that he was only showing the bench his finger was fine and asked the NBA not to fine him. He had hurt the finger in the second quarter and returned with it wrapped.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T14:40:32+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/indiana-pacers/tyrese-haliburton-makes-hilarious-plea-to-nba-after-viral-middle-finger-moment/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-avdija-lillard-healthy",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デニ・アヴディヤ、デイミアン・リラードとの口論は「健全な議論」と説明",
+      "headlineEn": "Deni Avdija calls sideline blow-up with Damian Lillard a 'healthy' discussion",
+      "summary": "デニ・アヴディヤは、タイムアウト中にデイミアン・リラードと激しく言い合った場面について「家族のようなもので、健全な議論や口論もある。アリーナがうるさくて立ち上がった」と説明した。2人とも勝ちたい気持ちは同じだと語った。",
+      "summaryEn": "Deni Avdija downplayed his heated timeout exchange with Damian Lillard, calling the team a family where healthy discussions and arguments happen and saying he stood up because the gym was loud. He added that both of them want to win.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T10:08:44+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/deni_avdija_speaks_out_on_his_sideline_blow_up_with_damian_lillard/s1_127_44680073",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261208-gossip-quickley-viral-video",
@@ -2068,143 +2130,6 @@ window.NBA_FEED = {
     },
     {
       "category": "話題",
-      "date": "2026-12-05",
-      "headline": "ブレイザーズのデウェイン・ハンクインズ社長が月末で退任へ　5年間在職",
-      "headlineEn": "Trail Blazers president Dewayne Hankins to step down at month's end",
-      "id": "gh-20261205-hankins-steps-down",
-      "level": "reported",
-      "reporter": "Joe Freeman",
-      "sourceName": "Hoops Rumors",
-      "summary": "ブレイザーズが、デウェイン・ハンクインズ社長の退任を発表文で正式に認めた。12月31日付で組織を離れ、ジョー・ルーミスCFO兼副社長が暫定で事業部門を率いる。ジ・オレゴニアンのジョー・フリーマン記者は、チーム関係者の話としてNFLへの転職と伝えている。",
-      "summaryEn": "The Trail Blazers confirmed in a press release that president Dewayne Hankins is leaving the organization, effective December 31, with CFO and executive vice president Joe Loomis leading business operations on an interim basis. Joe Freeman of The Oregonian reports, citing a team source, that Hankins is taking a job in the NFL.",
-      "teams": [
-        "POR"
-      ],
-      "time": "05:28",
-      "top": false,
-      "ts": "2026-12-05T05:28:51+09:00",
-      "url": "https://www.hoopsrumors.com/2026/12/blazers-president-dewayne-hankins-stepping-down.html"
-    },
-    {
-      "category": "話題",
-      "date": "2026-12-05",
-      "headline": "ブロニー・ジェームズ、Gリーグからレイカーズに復帰",
-      "headlineEn": "Bronny James recalled by Lakers from G League",
-      "id": "gh-20261205-bronny-recalled-lakers",
-      "level": "reported",
-      "minor": true,
-      "reporter": "Ryan Ward",
-      "sourceName": "Athlon Sports",
-      "summary": "レイカーズがガードのブロニー・ジェームズをGリーグのコーチェラバレー・レイカーズから呼び戻した。スポーツ・イラストレイテッドのライアン・ウォード記者がXで報じた。ジェームズはレイカーズの直近6試合を欠場し、Gリーグでは3試合に出場して平均17.3得点、3.7リバウンド、6.7アシストを記録していた。",
-      "summaryEn": "The Lakers have recalled guard Bronny James Jr. from the G League's Coachella Valley Lakers, Sports Illustrated's Ryan Ward reported on X. James missed the Lakers' last six games and averaged 17.3 points, 3.7 rebounds and 6.7 assists in three G League games.",
-      "teams": [
-        "LAL"
-      ],
-      "time": "04:41",
-      "top": false,
-      "ts": "2026-12-05T04:41:00+09:00",
-      "url": "https://athlonsports.com/nba/los-angeles-lakers/lakers-announce-bronny-james-decision-after-6-missed-games"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "トバイアス・ハリス、Gリーグでリハビリ練習　今朝のシュートアラウンドにフル参加",
-      "headlineEn": "Tobias Harris practices with Austin Spurs, fully joins shootaround",
-      "id": "gh-20261205-harris-gleague-practice",
-      "level": "reported",
-      "minor": true,
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-dort-harris-sixers-trail-blazers.html"
-        }
-      ],
-      "reporter": "Tom Orsborn",
-      "sourceName": "Sports Illustrated",
-      "summary": "スパーズのトバイアス・ハリスが、Gリーグのオースティン・スパーズに派遣されて木曜日に練習し、チームとともにダラスへ移動して金曜朝のシュートアラウンドにフル参加した。ミッチ・ジョンソンHCはデビューが「近い」との見通しを示したが、正式な復帰時期はまだない。左ふくらはぎの肉離れで今季未出場のまま、金曜のマーベリックス戦も24試合連続で欠場する。金曜夕方の時点で、ジョンソンHCはハリスがふくらはぎの負傷から完全に回復したと明かし、現在は復帰へ向けたコンディション調整を進めていると説明した。具体的な復帰目標日はまだ決まっていない。",
-      "summaryEn": "Spurs forward Tobias Harris practiced with the G League's Austin Spurs on Thursday, traveled with the team to Dallas and fully participated in Friday morning's shootaround. Head coach Mitch Johnson said his debut is near, but there is still no official return timeline. Harris has yet to play this season because of a left calf strain and will miss his 24th straight game Friday against the Mavericks. On Friday evening, Johnson said Harris is fully recovered from the calf injury and is now building up his conditioning to return, with no target date set.",
-      "teams": [
-        "SAS"
-      ],
-      "time": "04:39",
-      "top": false,
-      "ts": "2026-12-05T04:39:18+09:00",
-      "url": "https://www.si.com/nba/spurs/onsi/when-will-tobias-harris-make-season-debut-san-antonio-spurs-forward-inching-closer-to-playing"
-    },
-    {
-      "category": "怪我",
-      "date": "2026-12-05",
-      "headline": "ジョニー・ファーフィー、Gリーグ復帰戦で14得点　次の予定は未定",
-      "headlineEn": "Johnny Furphy scores 14 in G League return, next step undecided",
-      "id": "gh-20261205-furphy-boom-game",
-      "level": "reported",
-      "minor": true,
-      "reporter": "Dustin Dopirak",
-      "sourceName": "HoopsHype",
-      "summary": "ペイサーズのジョニー・ファーフィーが米日曜（日本時間月曜）、Gリーグのノーブルズビル・ブームで先発し、前半14分で14得点（7本中7本成功）、6リバウンド、2アシストを記録した。2月の右膝前十字靭帯断裂以来の実戦復帰で、後半は出場しなかった。本人は身体面では問題ないとし、今後もブームでプレーする予定だが、次の段階の具体的な計画はまだ決まっていない。",
-      "summaryEn": "Pacers wing Johnny Furphy started for the G League Noblesville Boom on Sunday and had 14 points on 7-of-7 shooting, six rebounds and two assists in 14 first-half minutes. It was his first game since tearing his right ACL in February, and he did not play in the second half. Furphy said he feels fine physically and will play more for the Boom, but there is no set plan for the next step.",
-      "teams": [
-        "IND"
-      ],
-      "time": "03:46",
-      "top": false,
-      "ts": "2026-12-05T03:46:00+09:00",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/johnny-furphy-is-expecting-to-play-for-the-boom/93088922007/",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-furphy-powell-d-murray-harris-monk-thybulle.html"
-        }
-      ]
-    },
-    {
-      "category": "契約",
-      "date": "2026-12-05",
-      "headline": "ウォリアーズ、バトラーとの長期契約も視野　復帰後の活躍が条件",
-      "headlineEn": "Warriors open to long-term deal with Jimmy Butler if he returns to form",
-      "id": "gh-20261205-butler-longterm-warriors",
-      "level": "rumor",
-      "reporter": "Anthony Slater",
-      "sourceName": "HoopsHype",
-      "summary": "ウォリアーズが、ジミー・バトラーとの長期契約も視野に入れていると、ESPNのアンソニー・スレイター記者が動画番組で語った。バトラーを慎重に扱ってきた理由の一つは、復帰後に本来の力を発揮できるという見立てがあるためで、5200万ドルの満了契約を抱えるバトラーが活躍すれば長期的な関係もあり得るという。バトラーは1月に右膝前十字靭帯を断裂し、復帰を目指している。",
-      "summaryEn": "The Warriors are open to a long-term partnership with Jimmy Butler if he returns to impactful form, ESPN's Anthony Slater said on a video show. Slater said part of the reason Golden State has been protective of Butler is the belief he can return to form, and with Butler on a $52 million expiring deal, a long-term partnership is possible if he does. Butler tore his right ACL in January and is working toward a return.",
-      "teams": [
-        "GSW"
-      ],
-      "time": "03:40",
-      "top": false,
-      "ts": "2026-12-05T03:40:00+09:00",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/04/warriors-open-to-long-term-partnership-with-jimmy-butler-if-he-returns-to-impactful-form/93088816007/"
-    },
-    {
-      "category": "トレード",
-      "date": "2026-12-05",
-      "headline": "ジェイソン・クイック氏、ブレイザーズがアンソニー・デイビス獲得に動くと予測",
-      "headlineEn": "Jason Quick predicts Blazers will make a move for Anthony Davis",
-      "id": "gh-20261205-davis-blazers-quick",
-      "level": "rumor",
-      "related": [
-        {
-          "label": "Larry Brown Sports",
-          "url": "https://larrybrownsports.com/basketball/anthony-davis-linked-team-trade-rumors-blazers/781128"
-        }
-      ],
-      "reporter": "Jason Quick",
-      "sourceName": "Dallas Sports Journal",
-      "summary": "The Athleticのブレイザーズ番記者ジェイソン・クイック氏が、ラジオ番組「Dirt & Sprague」でブレイザーズがウィザーズのアンソニー・デイビス獲得に動くとの予測を示した。「ブレイザーズはアンソニー・デイビス獲得に動くと思う。本当にそう思う」と述べ、オーナーのトム・ダンドン氏がGMのジョー・クローニン氏の動きを妨げないとの見方も示した。チーム間の交渉の具体的な内容には触れておらず、あくまでクイック氏の予測・見方にとどまる。デイビスは今季平均24.9得点、10.3リバウンドで、年俸約5840万ドル、2027-28シーズンに約6280万ドルのプレーヤーオプションを持つ。",
-      "summaryEn": "The Athletic's Trail Blazers beat writer Jason Quick said on the radio show \"Dirt & Sprague\" that he believes Portland will make a move for Wizards star Anthony Davis. \"I think the Blazers are going to make a move for Anthony Davis. I really do,\" Quick said, adding that owner Tom Dundon would not stand in the way of GM Joe Cronin. Quick offered no details on any talks between the teams, so this remains his prediction rather than a report of negotiations. Davis is averaging 24.9 points and 10.3 rebounds this season on a roughly $58.4 million salary, with a $62.8 million player option for 2027-28.",
-      "teams": [
-        "POR",
-        "WAS"
-      ],
-      "time": "02:04",
-      "top": false,
-      "ts": "2026-12-05T02:04:24+09:00",
-      "url": "https://dallassportsjournal.com/anthony-davis-trail-blazers-trade-prediction-jason-quick/",
-      "video": "https://www.youtube.com/watch?v=qEnHO-Y2va4"
-    },
-    {
-      "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
       "headlineEn": "Nets owner Joe Tsai at center of Jensen Huang chip-smuggling scandal",
@@ -2354,68 +2279,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261208-rss-zion-williamson-guardian",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ザイオン・ウィリアムソン、コート内外の問題が続く現状をガーディアンが分析",
-      "headlineEn": "The Guardian analyzes Zion Williamson's on- and off-court problems",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "ts": "2026-12-08T19:30:56+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
-      "category": "分析",
-      "top": false,
-      "summary": "The Guardianのコラムが、ペリカンズのザイオン・ウィリアムソンについて、コート内外で問題を抱えてきた経緯を振り返り、世代級の才能と期待されながら現状が混迷している点を分析している。事実の速報ではなく、見解中心の記事である。",
-      "summaryEn": "A Guardian column looks back on Pelicans forward Zion Williamson's problems on and off the court and analyzes how the generational talent's career has become messy. It is an opinion piece, not a news report."
-    },
-    {
-      "id": "gh-20261208-feature-shams-inside-pass-davis",
-      "level": "feature",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "シャムズInside Pass：アンソニー・デイビスのトレード先候補と拡張・ペリカンズ動向",
-      "headlineEn": "Shams' Inside Pass: Anthony Davis suitors, expansion and Pelicans buzz",
-      "summary": "ウィザーズとアンソニー・デイビスの間に延長交渉はなく、トレード探索へ進む見方が強まっている。ウォリアーズ、ラプターズ、ホークスが有力候補とされるほか、ラスベガス拡張は105億ドル超の評価額と約20億ドルのアリーナ費用が焦点。ペリカンズはトレイ・マーフィーを筆頭にベテランへのオファーを聞いているという。",
-      "summaryEn": "With no extension talks between the Wizards and Anthony Davis, a trade exploration is looking increasingly likely, with the Warriors, Raptors and Hawks seen as leading suitors. Las Vegas expansion is valued at over $10.5 billion with an arena costing around $2 billion, while the Pelicans are listening to offers for veterans headlined by Trey Murphy III.",
-      "date": "2026-12-08",
-      "time": "21:28",
-      "ts": "2026-12-08T21:28:36+09:00",
-      "sourceName": "ESPN",
-      "url": "https://global.espn.com/nba/story/_/id/50700327/shams-nba-pass-trade-buzz-expansion",
-      "reporter": "Shams Charania",
-      "top": false,
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/no-extension-talks-expected-for-anthony-davis-wizards.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-rss-tatum-playmaking",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタムのプレーメイクがセルティックス好調の鍵とYahoo分析　平均6.9アシストはキャリアハイ",
-      "headlineEn": "Yahoo: Jayson Tatum's playmaking is key to Celtics' success; career-high 6.9 assists per game",
-      "date": "2026-12-08",
-      "time": "22:59",
-      "ts": "2026-12-08T22:59:59+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、セルティックスの攻撃がジェイソン・テイタムのプレーメイクを軸に回っている点を分析している。テイタムは今季平均6.9アシストとキャリアハイを記録しており、マーカス・スマートも、相手の注意を引きつける立場で味方の好機を作る重要性を指摘した。",
-      "summaryEn": "Yahoo Sports analyzes how the Celtics' offense runs through Jayson Tatum's playmaking. Tatum is averaging a career-high 6.9 assists per game this season, and Marcus Smart noted the importance of creating chances for teammates while drawing defensive attention."
     }
   ],
   "retracted": [
