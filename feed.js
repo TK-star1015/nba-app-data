@@ -201,23 +201,28 @@ window.NBA_FEED = {
     },
     {
       "id": "gh-20261208-ukomadu-two-way-wizards",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "WAS"
       ],
-      "headline": "ウィザーズ、ジョン・ウコマドゥとツーウェイ契約へ　リース・ビークマンを解雇予定",
-      "headlineEn": "Wizards to sign John Ukomadu to two-way deal, waive Reece Beekman",
+      "headline": "ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
+      "headlineEn": "Wizards officially sign John Ukomadu to two-way contract",
       "date": "2026-12-08",
       "time": "09:22",
       "ts": "2026-12-08T09:22:05+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z",
-      "reporter": "Michael Scotto",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結ぶ予定だと、マイケル・スコット記者が伝えた。ウコマドゥには複数のツーウェイ契約のオファーがあったという。枠を空けるため、ウィザーズはリース・ビークマンを解雇する予定。",
-      "summaryEn": "The Washington Wizards plan to sign John Ukomadu to a two-way deal, Michael Scotto reported. Ukomadu had multiple two-way offers on the table before choosing Washington. To create room, the Wizards plan to waive Reece Beekman."
+      "summary": "ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
+      "summaryEn": "The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
+      "related": [
+        {
+          "label": "Michael Scotto",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
+        }
+      ]
     },
     {
       "category": "怪我",
@@ -2353,6 +2358,7 @@ window.NBA_FEED = {
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T01:57:56+09:00",
+  "updatedAt": "2026-12-09T02:11:42+09:00",
   "version": 1
-};
+}
+;
