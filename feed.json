@@ -1,6 +1,57 @@
 {
   "articles": [
     {
+      "id": "gh-20261208-gossip-poole-green-embrace",
+      "level": "gossip",
+      "teams": [
+        "NOP",
+        "GSW"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーン、試合後に抱擁　ファンは復帰を期待",
+      "headlineEn": "Jordan Poole and Draymond Green embrace after game as fans hope for a Warriors return",
+      "summary": "ウォリアーズ戦の試合後、ジョーダン・プールとドレイモンド・グリーンがコート上で握手と抱擁を交わした。4年以上前の練習中の殴打事件を経た2人の姿に、ファンからはウォリアーズ復帰を期待する声が上がった。",
+      "summaryEn": "Jordan Poole and Draymond Green exchanged a dap and a hug on the court after the Warriors-Pelicans game. More than four years after Green punched Poole at practice, fans reacted by hoping for a Warriors homecoming.",
+      "date": "2026-12-08",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/fans-predict-jordan-poole-warriors-return/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-haliburton-finger-plea",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、中指を立て話題に「罰金はやめて」と弁明",
+      "headlineEn": "Tyrese Haliburton pleads 'don't fine me' after viral middle-finger moment",
+      "summary": "タイリース・ハリバートンは3ポイント成功後に中指を立てて話題になったが、試合後に「ベンチに指が大丈夫だと見せていただけ。罰金はやめてほしい」と笑って弁明した。指は第2クォーターに痛めて包帯を巻いていた。",
+      "summaryEn": "Tyrese Haliburton went viral for raising his middle finger after a 3-pointer, then jokingly pleaded after the game that he was only showing the bench his finger was fine and asked the NBA not to fine him. He had hurt the finger in the second quarter and returned with it wrapped.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T14:40:32+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/indiana-pacers/tyrese-haliburton-makes-hilarious-plea-to-nba-after-viral-middle-finger-moment/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-avdija-lillard-healthy",
+      "level": "gossip",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デニ・アヴディヤ、デイミアン・リラードとの口論は「健全な議論」と説明",
+      "headlineEn": "Deni Avdija calls sideline blow-up with Damian Lillard a 'healthy' discussion",
+      "summary": "デニ・アヴディヤは、タイムアウト中にデイミアン・リラードと激しく言い合った場面について「家族のようなもので、健全な議論や口論もある。アリーナがうるさくて立ち上がった」と説明した。2人とも勝ちたい気持ちは同じだと語った。",
+      "summaryEn": "Deni Avdija downplayed his heated timeout exchange with Damian Lillard, calling the team a family where healthy discussions and arguments happen and saying he stood up because the gym was loud. He added that both of them want to win.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T10:08:44+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/deni_avdija_speaks_out_on_his_sideline_blow_up_with_damian_lillard/s1_127_44680073",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261208-rss-and-ones-porter-russell",
       "level": "rumor",
       "teams": [],
@@ -2413,6 +2464,6 @@
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes"
   ],
-  "updatedAt": "2026-12-08T23:05:00+09:00",
+  "updatedAt": "2026-12-08T23:23:02+09:00",
   "version": 1
 }
