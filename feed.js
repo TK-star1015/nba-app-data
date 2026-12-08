@@ -16,8 +16,8 @@ window.NBA_FEED = {
       "reporter": "Alex Golden",
       "category": "怪我",
       "top": false,
-      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場した。前半は17得点を記録していた。",
-      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers after scoring 17 points in the first half.",
+      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場し、21分で33得点を記録してこの日の出場を終えた。",
+      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers and finished with 33 points in 21 minutes before being shut down for the rest of the night.",
       "related": [
         {
           "label": "IndyStar",
@@ -2535,6 +2535,7 @@ window.NBA_FEED = {
     "gh-20261203-gobert-questionable-clippers",
     "gh-20261203-rss-mvp-rankings"
   ],
-  "updatedAt": "2026-12-08T11:07:53+09:00",
+  "updatedAt": "2026-12-08T11:13:23+09:00",
   "version": 1
-};
+}
+;
