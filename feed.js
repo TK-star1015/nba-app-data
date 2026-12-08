@@ -1,6 +1,40 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261209-rss-atlantic-notes-barnes",
+      "level": "rumor",
+      "teams": [
+        "TOR",
+        "NYK",
+        "BKN",
+        "PHI"
+      ],
+      "headline": "スコッティ・バーンズ、自己最多54得点でラプターズ記録に並ぶ　ニックスは期限前トレードの見方　ネッツはエゴール・デミンの伸び悩み指摘",
+      "headlineEn": "Scottie Barnes ties Raptors record with career-high 54; Knicks trade debate, Nets' Egor Demin concerns",
+      "date": "2026-12-09",
+      "time": "02:17",
+      "ts": "2026-12-09T02:17:34+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "スコッティ・バーンズはホーネッツ戦で前半31得点、自己最多の54得点を記録し、ラプターズの1試合最多得点記録に並んだ。今季平均29.1得点で、チームメートのジャマール・シェッドはMVPや最優秀守備選手賞の議論に入るべきだと評価した。ニックスについては2月の期限前にトレードを行う可能性が指摘され、ネッツではエゴール・デミンの伸び悩みが今季最大の失望とされる一方、ミケル・ブラウンJr.の出だしは好評だという。シクサーズは控えセンター補強を急がない見通しとされる。",
+      "summaryEn": "Scottie Barnes scored 31 points in the first half and a career-high 54 against Charlotte, tying the Raptors' single-game scoring record. He is averaging 29.1 points this season, and teammate Jamal Shead said he belongs in MVP and Defensive Player of the Year discussions. The Knicks are viewed as likely to make a trade before February's deadline, while Egor Demin's lack of progress has been called the Nets' biggest disappointment, even as Mikel Brown Jr. has made a promising start. The Sixers are not expected to rush a trade for backup center help.",
+      "roomHeads": {
+        "TOR": "スコッティ・バーンズ、自己最多54得点でラプターズ記録に並ぶ",
+        "NYK": "ニックス、期限前トレードの可能性を議論",
+        "BKN": "ネッツ、エゴール・デミンの伸び悩み指摘　ミケル・ブラウンJr.は好印象",
+        "PHI": "シクサーズ、控えセンター補強を急がない見通し"
+      },
+      "roomHeadsEn": {
+        "TOR": "Scottie Barnes ties Raptors record with career-high 54",
+        "NYK": "Knicks' deadline trade possibilities debated",
+        "BKN": "Egor Demin's progress a concern for Nets; Mikel Brown Jr. impresses",
+        "PHI": "Sixers not expected to rush backup-center trade"
+      }
+    },
+    {
       "id": "gh-20261208-rss-tatum-playmaking",
       "level": "rumor",
       "provisional": true,
@@ -2358,7 +2392,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird"
   ],
-  "updatedAt": "2026-12-09T02:11:42+09:00",
+  "updatedAt": "2026-12-09T02:28:04+09:00",
   "version": 1
-}
-;
+};
