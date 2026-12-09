@@ -2667,6 +2667,57 @@
       "top": false,
       "summary": "ハムストリングの負傷で離脱中のノーマン・パウエルが、水曜のブルズの練習にフル参加した。シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が伝えた。",
       "summaryEn": "Norman Powell, sidelined by a hamstring injury, was a full participant in Wednesday's Bulls practice, K.C. Johnson of Chicago Sports Network reported."
+    },
+    {
+      "id": "gh-20261209-gossip-toppin-bikes",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "オビ・トッピン、地元の子供100人に自転車とヘルメットを贈呈",
+      "headlineEn": "Obi Toppin gives bikes and helmets to 100 local kids",
+      "summary": "オビ・トッピンは12月8日、インディアナポリスのボーイズ＆ガールズクラブで子供100人に自転車とヘルメットを贈った。「インディアナは今の自分の家」と語り、地域への恩返しを続けている。",
+      "summaryEn": "Obi Toppin gave bicycles and helmets to 100 children at a Boys & Girls Club in Indianapolis on Dec. 8. He called Indiana his home now and said he wants to keep giving back to the community.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T23:30:07+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/indiana-pacers/pacers-obi-toppin-indiana-home/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-hart-locker-room-brothers",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、周囲の騒動に「ロッカールームは兄弟であり家族」",
+      "headlineEn": "Josh Hart on distractions: 'We're brothers, we're family'",
+      "summary": "ポッドキャスト発言やホワイトハウス訪問をめぐる騒動を問われたジョシュ・ハートは、バスケットボールが自分の避難場所だと説明した。ロッカールームの仲間は「兄弟であり家族」で、互いに頼り合う時だと語った。",
+      "summaryEn": "Asked about the podcast, White House and contract distractions, Josh Hart called basketball his safe haven. He said the locker room is made up of brothers and family who need to rely on each other.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T22:57:36+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/opens-up-on-distractions-amid-losing-streak/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-strus-swift-suite",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "マックス・ストラス、テイラー・スウィフトの真後ろでバズり同席者も裏話披露",
+      "headlineEn": "Max Strus goes viral behind Taylor Swift as suite mate tells story",
+      "summary": "マックス・ストラスが12月3日のNFLの試合でテイラー・スウィフトの真後ろに座り話題になった件で、同席していたチャンドラー・パーソンズが裏話を披露した。自分は後方のバー付近にいたため映らず、「あれ以来彼に会っていない」と冗談を言った。",
+      "summaryEn": "Chandler Parsons revealed he was also in the suite when Max Strus went viral sitting directly behind Taylor Swift at an NFL game on Dec. 3. Parsons joked he was back by the bar and has not seen Strus since.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T13:32:40+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-draft-i-havent-seen-him-since-ex-mavs-star-reveals-inside-details-of-max-strus-viral-moment-with-taylor-swift/",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2717,6 +2768,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T04:38:48+09:00",
+  "updatedAt": "2026-12-10T05:23:09+09:00",
   "version": 1
 }
