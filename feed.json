@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "MEM"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
+      "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
+      "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
+      "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T17:12:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-beasley-cameo",
+      "level": "gossip",
+      "teams": [],
+      "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
+      "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
+      "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
+      "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T15:57:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-robinson-free-throws-bench",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
+      "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
+      "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
+      "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
+      "date": "2026-12-09",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261209-nba-cup-final-celtics-spurs",
       "level": "reported",
       "teams": [
@@ -2398,6 +2447,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T17:37:06+09:00",
+  "updatedAt": "2026-12-09T23:22:30+09:00",
   "version": 1
 }
