@@ -23,6 +23,35 @@ window.NBA_FEED = {
       "summaryEn": "The Celtics beat the Hawks 111-97 and the Spurs beat the Grizzlies 109-91 to advance to the NBA Cup final. Jayson Tatum led Boston with 33 points and 10 rebounds, while Victor Wembanyama led San Antonio with 35 points and 14 rebounds. The final will be played Friday at Hinkle Fieldhouse in Indianapolis."
     },
     {
+      "id": "gh-20261209-keldon-johnson-hamstring-exit",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケルドン・ジョンソン、右ハムストリング負傷でグリズリーズ戦は復帰せず",
+      "headlineEn": "Keldon Johnson will not return vs. Grizzlies with right hamstring injury",
+      "date": "2026-12-09",
+      "time": "14:08",
+      "ts": "2026-12-09T14:08:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-wont-return-vs-memphis-542824",
+      "reporter": "Michael C. Wright",
+      "category": "怪我",
+      "top": true,
+      "summary": "スパーズのケルドン・ジョンソンはグリズリーズ戦の第4クォーターに右ハムストリングを負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのマイケル・C・ライト記者の報道をRotoWireが伝えた。離脱期間は示されていない。",
+      "summaryEn": "Spurs forward Keldon Johnson injured his right hamstring in the fourth quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Michael C. Wright. No absence timeline was given.",
+      "related": [
+        {
+          "label": "Commercial Appeal",
+          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/08/grizzlies-spurs-score-updates-nba-cup-highlights-victor-wembanyama--live/93149896007/"
+        },
+        {
+          "label": "USA TODAY",
+          "url": "https://www.usatoday.com/story/sports/nba/2026/12/08/nba-cup-semifinals-analysis-celtics-hawks-spurs-grizzlies/93152485007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261209-southwest-notes-harris",
       "level": "reported",
       "category": "怪我",
@@ -41,6 +70,60 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "今季未出場のスパーズのトバイアス・ハリスは、ふくらはぎの負傷から復帰に近づいているとサンアントニオ・エクスプレス・ニュースのトム・オーズボーンが伝えた。ミッチ・ジョンソンHCはNBAカップの試合であるため出場させず、本人が快適に出場できる状態に整えることが重要だと話した。",
       "summaryEn": "Spurs forward Tobias Harris, sidelined all season by a calf injury, is getting closer to returning, Tom Orsborn of the San Antonio Express-News reports. Coach Mitch Johnson said Harris would not play in the NBA Cup game because the priority is having him ready and comfortable."
+    },
+    {
+      "id": "gh-20261209-dylan-harper-ankle-exit",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディラン・ハーパー、右足首負傷でグリズリーズ戦は復帰せず　X線検査は陰性",
+      "headlineEn": "Dylan Harper will not return vs. Grizzlies with right ankle injury; initial X-rays negative",
+      "date": "2026-12-09",
+      "time": "12:43",
+      "ts": "2026-12-09T12:43:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-wont-return-tuesday-542822",
+      "reporter": "Vanessa Richardson",
+      "category": "怪我",
+      "top": true,
+      "summary": "スパーズのディラン・ハーパーはグリズリーズ戦の第1クォーターに右足首を負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのヴァネッサ・リチャードソン記者の報道をRotoWireが伝えた。NBC Sportsによると当初のX線検査は陰性で、離脱期間は示されていない。",
+      "summaryEn": "Spurs guard Dylan Harper injured his right ankle in the first quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Vanessa Richardson. NBC Sports reported initial X-rays came back negative; no absence timeline was given.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261209-pacific-notes-murray-clippers",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "PHX",
+        "LAC"
+      ],
+      "headline": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進　クリッパーズは八村塁ら複数選手に強い関心",
+      "headlineEn": "Dejounte Murray full practice, trending toward Thursday Suns debut; Clippers drawing strong interest in Hachimura and others",
+      "roomHeads": {
+        "PHX": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進",
+        "LAC": "クリッパーズは八村塁ら複数選手に強い関心"
+      },
+      "roomHeadsEn": {
+        "PHX": "Dejounte Murray full practice, trending toward Thursday Suns debut",
+        "LAC": "Clippers drawing strong interest in Hachimura and others"
+      },
+      "date": "2026-12-09",
+      "time": "11:47",
+      "ts": "2026-12-09T11:47:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-curry-podziemski-green-poole-clippers.html",
+      "reporter": "Duane Rankin",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのデジョンテ・マレーは火曜の練習にフル参加し、米木曜（日本時間金曜）のサンダー戦でのサンズデビューへ前進しているとアリゾナ・リパブリックのデュエイン・ランキンが伝えた。ジョーダン・オットHCは「彼と行った中で最大の練習だった」とし、順調に進めば木曜は良い状態になると話した。またESPNのシャムズ・シャラニアによると、クリッパーズの八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストゥルースに強い関心が集まっており、ドラフト資産と引き換えに複数選手を動かす立場にあるという。",
+      "summaryEn": "Suns guard Dejounte Murray went through a full practice Tuesday and is trending toward making his Suns debut Thursday against Oklahoma City, Duane Rankin of the Arizona Republic reports. Coach Jordan Ott called it the biggest practice they have had with Murray and said they will be in a good place Thursday if progress continues. ESPN's Shams Charania also reports strong interest in Clippers role players Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus, putting Los Angeles in position to move several for draft capital."
     },
     {
       "id": "gh-20261209-kawhi-leonard-progress-day-to-day",
@@ -445,6 +528,38 @@ window.NBA_FEED = {
       "top": false,
       "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
       "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
+    },
+    {
+      "id": "gh-20261209-gossip-stewart-brothers-confrontation",
+      "level": "gossip",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワート、退場後に審判へ詰め寄り話題に",
+      "headlineEn": "Isaiah Stewart confronts referee after ejection",
+      "summary": "グリズリーズのアイザイア・スチュワートはNBAカップ準決勝で退場となった後、審判のトニー・ブラザーズへ詰め寄るような動きを見せ、ブラザーズが身を引く場面があった。スチュワートはその後も言葉を浴びせたように見えたという。",
+      "summaryEn": "After being ejected in the NBA Cup semifinal, Grizzlies forward Isaiah Stewart charged toward referee Tony Brothers, causing Brothers to flinch. Stewart then appeared to shout insults before walking off.",
+      "date": "2026-12-09",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/2026/12/09/isaiah-stewart-ejected-from-spurs-vs-grizzlies-nba-cup-semifinal/93156070007/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-tatum-tunnel-celebration",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタムら、NBAカップ勝利後にトンネルで大はしゃぎ",
+      "headlineEn": "Jayson Tatum and Celtics celebrate wildly in tunnel after Cup win",
+      "summary": "セルティックス公式SNSが公開した動画では、NBAカップ準決勝勝利後、ジェイソン・テイタムとチームメート2人がアリーナのトンネルで喜びを爆発させ、一人がもう一人の背中に飛び乗る場面も映っていた。",
+      "summaryEn": "A video shared by the Celtics showed Jayson Tatum and two teammates celebrating in the arena tunnel after their NBA Cup semifinal win, with one player jumping onto another's back.",
+      "date": "2026-12-09",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/boston-celtics/celtics-jayson-tatum-tunnel-celebration-payday/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261208-rss-tatum-playmaking",
@@ -2087,160 +2202,6 @@ window.NBA_FEED = {
       "summaryEn": "In a Basketball King report from Los Angeles, Rui Hachimura said he is feeling confident about his strong play. He credited talks with head coach Tyronn Lue that let him play more freely within the flow, and he scored in double figures in eight straight games through the Suns game, averaging 17.4 points and 6.4 rebounds in that span. He also pointed to the team's defensive confusion as an issue and said he wants to reduce his own mistakes to have more impact."
     },
     {
-      "id": "gh-20261206-javonte-green-groin-out",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ジャボンテ・グリーン、左鼠径部の張りで途中退場　セルティックス戦に復帰せず",
-      "headlineEn": "Javonte Green exits vs. Celtics with left groin tightness, does not return",
-      "date": "2026-12-06",
-      "time": "11:33",
-      "ts": "2026-12-06T11:33:06+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-05/javonte-green-groin-exits-during-second-quarter",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ピストンズのジャボンテ・グリーンがセルティックス戦の第2クォーターに左鼠径部の張りを訴えて退場し、この試合に復帰しないことが決まった。出場は3分未満で、ケビン・ハーターの出場時間が増えた。ピストンズPRも、残り試合の欠場を発表している。",
-      "summaryEn": "Pistons guard Javonte Green left Saturday's game against the Celtics in the second quarter with left groin tightness and did not return. He played less than three minutes, with Kevin Huerter seeing increased playing time. The Pistons also announced Green would miss the remainder of the game.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/javonte-green-left-groin-tightness-will-be-out-for/93110114007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261206-paul-reed-ankle-out",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ポール・リード、右足首捻挫で途中退場　セルティックス戦に復帰せず",
-      "headlineEn": "Paul Reed exits vs. Celtics with right ankle sprain, does not return",
-      "date": "2026-12-06",
-      "time": "11:17",
-      "ts": "2026-12-06T11:17:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/paul-reed-5124",
-      "reporter": "Bobby Krivitsky",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ピストンズのポール・リードがセルティックス戦で右足首を捻ってロッカールームへ下がり、この試合に復帰しなかったと、フォーブスのボビー・クリビツキー記者が伝えた。出場12分で2得点・1リバウンド・2アシストだった。ピストンズPRは右足首捻挫で残り試合の欠場を発表している。",
-      "summaryEn": "Pistons center Paul Reed twisted his right ankle against the Celtics, headed to the locker room and did not return, according to Bobby Krivitsky of Forbes. He finished with two points, one rebound and two assists in 12 minutes. The Pistons announced Reed would miss the remainder of the game with a right ankle sprain.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/paul-reed-right-ankle-sprain-will-not-return-to/93110536007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261206-josh-green-ankle-reeval",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジョシュ・グリーン、右足首捻挫で10日後に再評価へ",
-      "headlineEn": "Josh Green to be re-evaluated in 10 days after right ankle sprain",
-      "date": "2026-12-06",
-      "time": "06:27",
-      "ts": "2026-12-06T06:27:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ユタ・ジャズのジョシュ・グリーンが、ウォリアーズ戦で痛めた右足首の捻挫について、10日後に再評価を受けることになった。ブレイザーズ戦は欠場しており、ブライス・センサボーとジョシュ・オコギーが代わりに出場時間を増やす見込み。",
-      "summaryEn": "Utah Jazz guard Josh Green will be re-evaluated in 10 days after spraining his right ankle against the Warriors. He sat out the game against the Trail Blazers, with Brice Sensabaugh and Josh Okogie expected to see more minutes in his absence."
-    },
-    {
-      "id": "gh-20261206-rss-sixers-notes",
-      "level": "rumor",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "マキシーがシクサーズの中心に　ESPNが今季の働きを評価",
-      "headlineEn": "Maxey emerging as Sixers' go-to star, ESPN notes",
-      "date": "2026-12-06",
-      "time": "06:15",
-      "ts": "2026-12-06T06:15:50+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ESPNのクリス・ライムは、今季のタイリース・マキシーをシクサーズの「中心」と評価した。23試合で平均24.7得点、クラッチタイムの得点でもチームを引っ張っている。一方でチームは15人目の枠に余裕ができたものの、当面は空席のままトレード期限近くまで待つ見込み。ジェイク・フィッシャーは、シクサーズがエンビードの控えとなるベテランのビッグマンを探していると伝えた。",
-      "summaryEn": "ESPN's Kris Rhim called Tyrese Maxey the Sixers' go-to star this season, averaging 24.7 points through 23 games and leading the team in clutch scoring. Philadelphia now has room to sign a 15th man but is likely to wait until near the trade deadline. Jake Fischer reported the Sixers are looking for a veteran big man to back up Joel Embiid."
-    },
-    {
-      "id": "gh-20261206-holiday-out-grizzlies",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "POR"
-      ],
-      "headline": "ジュルー・ホリデー、日曜グリズリーズ戦は欠場へ　左肩の炎症のため　ロバート・ウィリアムズ3世、日曜グリズリーズ戦は出場可能へ　胃腸炎から",
-      "headlineEn": "Jrue Holiday out for Saturday vs. Grizzlies with left shoulder inflammation; Robert Williams III available for Saturday vs. Grizzlies after gastrointestinal illness",
-      "summary": "ブレイザーズのジュルー・ホリデーが左肩の炎症／痛みのため、米土曜（日本時間日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から欠場へ格下げされた。ブレイザーズのロバート・ウィリアムズ3世が胃腸炎から、米土曜（日本時間日曜）のグリズリーズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から格上げされた。",
-      "summaryEn": "Trail Blazers guard Jrue Holiday is out for Saturday's game against the Grizzlies (Sunday JST) with left shoulder inflammation / soreness, downgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5). Trail Blazers center Robert Williams III is available for Saturday's game against the Grizzlies (Sunday JST) after a gastrointestinal illness, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5).",
-      "date": "2026-12-06",
-      "time": "06:00",
-      "ts": "2026-12-06T06:00:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "minor": true,
-      "top": false
-    },
-    {
-      "id": "gh-20261206-towns-practices-saturday",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "カール＝アンソニー・タウンズ、練習に復帰　7日（月）ウィザーズ戦での復帰へ前進",
-      "headlineEn": "Karl-Anthony Towns returns to practice, trending toward return vs. Wizards on Sunday",
-      "date": "2026-12-06",
-      "time": "03:36",
-      "ts": "2026-12-06T03:36:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
-      "reporter": "Jared Schwartz",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "アキレス腱の痛みで3日（木）のバックス戦を直前で欠場したカール＝アンソニー・タウンズが、練習に参加した。ニューヨーク・ポストのジャレッド・シュワルツ記者が伝えた。タウンズは12月3日の負傷者リストでデイ・トゥ・デイに格上げされており、7日（月）のウィザーズ戦での復帰が見込まれている。",
-      "summaryEn": "Karl-Anthony Towns, who was a late scratch for Wednesday's game against the Bucks with Achilles soreness, participated in practice, per Jared Schwartz of the New York Post. Towns was upgraded to day-to-day on the Dec. 3 injury report, and a return is expected for Sunday's game against the Wizards."
-    },
-    {
-      "id": "gh-20261206-barrett-hamstring-progress",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "RJ・バレット、ハムストリングからの回復順調　8日（火）ホーネッツ戦で復帰の可能性　スコッティ・バーンズ、右肘と右膝は問題なし　8日（火）に復帰へ",
-      "headlineEn": "RJ Barrett progressing well from hamstring strain, could return Monday vs. Hornets; Scottie Barnes cleared to return Monday as elbow and knee check out fine",
-      "date": "2026-12-06",
-      "time": "02:58",
-      "ts": "2026-12-06T02:58:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html",
-      "reporter": "Michael Grange",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "右ハムストリングの軽度の肉離れで7試合を欠場しているRJ・バレットについて、ラプターズのダーコ・ラヤコビッチHCは土曜、回復は順調だが復帰の許可まであと数段階あると述べた。バレットは12月3日に練習への復帰が許可されており、スポーツネットのマイケル・グレンジ記者によると日本時間8日（火）のホーネッツ戦での復帰の可能性がある。今季は14試合で平均20.9得点、6.4リバウンド、4.3アシスト。ラプターズのスコッティ・バーンズは、12月2日（水）のロケッツ戦第4クォーターで右膝を負傷し、翌3日（木）のスパーズ戦は右肘の打撲もあって欠場した。土曜、ラヤコビッチHCは肘も膝も問題ないと明かし、バーンズは日本時間8日（火）のホーネッツ戦で復帰する見通し。バーンズは今季15試合で平均27.5得点と自己最高のペースで得点を伸ばしている。",
-      "summaryEn": "Raptors forward RJ Barrett is progressing well from the mild right hamstring strain that has kept him out for seven games, head coach Darko Rajakovic said Saturday, though he still has a few more steps to complete before being cleared to play. Barrett was cleared to practice on Dec. 3 and could return as soon as Monday's game against the Hornets, per Sportsnet's Michael Grange. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists this season. Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and missed Wednesday's game in San Antonio with a right elbow contusion as well. Head coach Darko Rajakovic said Saturday that both the elbow and knee are fine, and Barnes will be back in action Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html"
-        }
-      ]
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2391,121 +2352,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261209-pacific-notes-murray-clippers",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "PHX",
-        "LAC"
-      ],
-      "headline": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進　クリッパーズは八村塁ら複数選手に強い関心",
-      "headlineEn": "Dejounte Murray full practice, trending toward Thursday Suns debut; Clippers drawing strong interest in Hachimura and others",
-      "roomHeads": {
-        "PHX": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進",
-        "LAC": "クリッパーズは八村塁ら複数選手に強い関心"
-      },
-      "roomHeadsEn": {
-        "PHX": "Dejounte Murray full practice, trending toward Thursday Suns debut",
-        "LAC": "Clippers drawing strong interest in Hachimura and others"
-      },
-      "date": "2026-12-09",
-      "time": "11:47",
-      "ts": "2026-12-09T11:47:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-curry-podziemski-green-poole-clippers.html",
-      "reporter": "Duane Rankin",
-      "top": false,
-      "minor": true,
-      "summary": "サンズのデジョンテ・マレーは火曜の練習にフル参加し、米木曜（日本時間金曜）のサンダー戦でのサンズデビューへ前進しているとアリゾナ・リパブリックのデュエイン・ランキンが伝えた。ジョーダン・オットHCは「彼と行った中で最大の練習だった」とし、順調に進めば木曜は良い状態になると話した。またESPNのシャムズ・シャラニアによると、クリッパーズの八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストゥルースに強い関心が集まっており、ドラフト資産と引き換えに複数選手を動かす立場にあるという。",
-      "summaryEn": "Suns guard Dejounte Murray went through a full practice Tuesday and is trending toward making his Suns debut Thursday against Oklahoma City, Duane Rankin of the Arizona Republic reports. Coach Jordan Ott called it the biggest practice they have had with Murray and said they will be in a good place Thursday if progress continues. ESPN's Shams Charania also reports strong interest in Clippers role players Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus, putting Los Angeles in position to move several for draft capital."
-    },
-    {
-      "id": "gh-20261209-dylan-harper-ankle-exit",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ディラン・ハーパー、右足首負傷でグリズリーズ戦は復帰せず　X線検査は陰性",
-      "headlineEn": "Dylan Harper will not return vs. Grizzlies with right ankle injury; initial X-rays negative",
-      "date": "2026-12-09",
-      "time": "12:43",
-      "ts": "2026-12-09T12:43:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-wont-return-tuesday-542822",
-      "reporter": "Vanessa Richardson",
-      "category": "怪我",
-      "top": true,
-      "summary": "スパーズのディラン・ハーパーはグリズリーズ戦の第1クォーターに右足首を負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのヴァネッサ・リチャードソン記者の報道をRotoWireが伝えた。NBC Sportsによると当初のX線検査は陰性で、離脱期間は示されていない。",
-      "summaryEn": "Spurs guard Dylan Harper injured his right ankle in the first quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Vanessa Richardson. NBC Sports reported initial X-rays came back negative; no absence timeline was given.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-keldon-johnson-hamstring-exit",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケルドン・ジョンソン、右ハムストリング負傷でグリズリーズ戦は復帰せず",
-      "headlineEn": "Keldon Johnson will not return vs. Grizzlies with right hamstring injury",
-      "date": "2026-12-09",
-      "time": "14:08",
-      "ts": "2026-12-09T14:08:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-wont-return-vs-memphis-542824",
-      "reporter": "Michael C. Wright",
-      "category": "怪我",
-      "top": true,
-      "summary": "スパーズのケルドン・ジョンソンはグリズリーズ戦の第4クォーターに右ハムストリングを負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのマイケル・C・ライト記者の報道をRotoWireが伝えた。離脱期間は示されていない。",
-      "summaryEn": "Spurs forward Keldon Johnson injured his right hamstring in the fourth quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Michael C. Wright. No absence timeline was given.",
-      "related": [
-        {
-          "label": "Commercial Appeal",
-          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/08/grizzlies-spurs-score-updates-nba-cup-highlights-victor-wembanyama--live/93149896007/"
-        },
-        {
-          "label": "USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nba/2026/12/08/nba-cup-semifinals-analysis-celtics-hawks-spurs-grizzlies/93152485007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-gossip-stewart-brothers-confrontation",
-      "level": "gossip",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "アイザイア・スチュワート、退場後に審判へ詰め寄り話題に",
-      "headlineEn": "Isaiah Stewart confronts referee after ejection",
-      "summary": "グリズリーズのアイザイア・スチュワートはNBAカップ準決勝で退場となった後、審判のトニー・ブラザーズへ詰め寄るような動きを見せ、ブラザーズが身を引く場面があった。スチュワートはその後も言葉を浴びせたように見えたという。",
-      "summaryEn": "After being ejected in the NBA Cup semifinal, Grizzlies forward Isaiah Stewart charged toward referee Tony Brothers, causing Brothers to flinch. Stewart then appeared to shout insults before walking off.",
-      "date": "2026-12-09",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/09/isaiah-stewart-ejected-from-spurs-vs-grizzlies-nba-cup-semifinal/93156070007/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-tatum-tunnel-celebration",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタムら、NBAカップ勝利後にトンネルで大はしゃぎ",
-      "headlineEn": "Jayson Tatum and Celtics celebrate wildly in tunnel after Cup win",
-      "summary": "セルティックス公式SNSが公開した動画では、NBAカップ準決勝勝利後、ジェイソン・テイタムとチームメート2人がアリーナのトンネルで喜びを爆発させ、一人がもう一人の背中に飛び乗る場面も映っていた。",
-      "summaryEn": "A video shared by the Celtics showed Jayson Tatum and two teammates celebrating in the arena tunnel after their NBA Cup semifinal win, with one player jumping onto another's back.",
-      "date": "2026-12-09",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/boston-celtics/celtics-jayson-tatum-tunnel-celebration-payday/",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
