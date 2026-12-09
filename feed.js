@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261209-kawhi-leonard-progress-day-to-day",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、膝の負傷から前進　復帰時期はデイ・トゥ・デイ",
+      "headlineEn": "Kawhi Leonard progressing from knee injury, return timeline day-to-day",
+      "date": "2026-12-09",
+      "time": "10:06",
+      "ts": "2026-12-09T10:06:39+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-leonard-davis-green-edgecombe-hart.html",
+      "reporter": "Josh Lewenberg",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "膝の負傷で離脱中のカワイ・レナードは、復帰時期はまだ分からないものの、ここ1週間ほどで順調に前進していると述べた。負荷を上げながらデイ・トゥ・デイで状態を見ており、10月23日以降は出場していない。",
+      "summaryEn": "Kawhi Leonard, sidelined by a knee injury, said he is still unsure how soon he will return but has been making progress over the past week or so. He is ramping up on a day-to-day basis and has not played since Oct. 23."
+    },
+    {
       "id": "gh-20261209-jaylin-williams-back-progress",
       "level": "reported",
       "teams": [
@@ -2468,6 +2488,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T08:42:47+09:00",
+  "updatedAt": "2026-12-09T10:13:26+09:00",
   "version": 1
 };
