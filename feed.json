@@ -2372,6 +2372,25 @@
       "minor": true,
       "summary": "サンズのデジョンテ・マレーは火曜の練習にフル参加し、米木曜（日本時間金曜）のサンダー戦でのサンズデビューへ前進しているとアリゾナ・リパブリックのデュエイン・ランキンが伝えた。ジョーダン・オットHCは「彼と行った中で最大の練習だった」とし、順調に進めば木曜は良い状態になると話した。またESPNのシャムズ・シャラニアによると、クリッパーズの八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストゥルースに強い関心が集まっており、ドラフト資産と引き換えに複数選手を動かす立場にあるという。",
       "summaryEn": "Suns guard Dejounte Murray went through a full practice Tuesday and is trending toward making his Suns debut Thursday against Oklahoma City, Duane Rankin of the Arizona Republic reports. Coach Jordan Ott called it the biggest practice they have had with Murray and said they will be in a good place Thursday if progress continues. ESPN's Shams Charania also reports strong interest in Clippers role players Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus, putting Los Angeles in position to move several for draft capital."
+    },
+    {
+      "id": "gh-20261209-dylan-harper-ankle-exit",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディラン・ハーパー、右足首の負傷でグリズリーズ戦の第1クォーターに途中退場",
+      "headlineEn": "Dylan Harper exits in first quarter vs. Grizzlies with apparent right ankle injury",
+      "date": "2026-12-09",
+      "time": "12:09",
+      "ts": "2026-12-09T12:09:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Michael C. Wright",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのディラン・ハーパーはグリズリーズ戦の第1クォーター、右足首の負傷とみられる状態でロッカールームへ下がった。ESPNのマイケル・C・ライト記者の報道をRotoWireが伝えたもので、復帰可否や離脱期間はこの時点では示されていない。",
+      "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the first quarter against the Grizzlies with an apparent right ankle injury. RotoWire cited ESPN's Michael C. Wright; no return status or absence timeline was given at that point."
     }
   ],
   "retracted": [
@@ -2422,6 +2441,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T11:53:22+09:00",
+  "updatedAt": "2026-12-09T12:15:00+09:00",
   "version": 1
 }
