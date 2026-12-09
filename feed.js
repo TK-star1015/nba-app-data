@@ -224,7 +224,7 @@ window.NBA_FEED = {
       "category": "分析",
       "provisional": true,
       "top": false,
-      "summary": "ハリバートンはハムストリング負傷からの復帰後も出場時間制限が続き、ヒート戦は指の負傷で一時退場しながら21分で33得点を挙げた。ジョニー・ファーフィーはACL手術からの回復後、日曜にGリーグでデビューしたが、今季のNBAデビューまでにはまだ段階が残るという。まとめではキャバリアーズへの苦言や、ジョシュ・ギディー欠場時のブルズの起用も取り上げている。",
+      "summary": "ハリバートンはハムストリング負傷からの復帰後も出場時間制限が続き、ヒート戦は指の負傷で一時退場しながら21分で33得点を挙げた。ジョニー・ファーフィーはACL手術からの回復後、日曜にGリーグでデビューしたが、今季のNBAデビューまでにはまだ段階が残るという。まとめではキャバリアーズへの苦言や、ジョシュ・ギディ欠場時のブルズの起用も取り上げている。",
       "summaryEn": "Haliburton remains on a minutes limit after returning from a hamstring injury and scored 33 points in 21 minutes against Miami despite briefly leaving with a finger injury. Johnny Furphy debuted in the G League on Sunday after ACL surgery but still has steps to take before his NBA season debut. The roundup also covers criticism within the Cavaliers and Chicago's rotation with Josh Giddey out.",
       "roomHeads": {
         "IND": "タイリース・ハリバートン、出場時間制限下で33得点　ジョニー・ファーフィーはACL手術後Gリーグデビュー",
@@ -2367,7 +2367,8 @@ window.NBA_FEED = {
     "gh-20261203-rss-mvp-rankings",
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird",
-    "gh-20261206-rss-sixers-notes"
+    "gh-20261206-rss-sixers-notes",
+    "gh-20261207-rss-southeast-notes"
   ],
   "updatedAt": "2026-12-10T05:23:09+09:00",
   "version": 1
