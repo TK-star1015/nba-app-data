@@ -5,19 +5,10 @@
       "level": "reported",
       "category": "怪我",
       "teams": [
-        "SAS",
-        "NOP"
+        "SAS"
       ],
-      "headline": "トバイアス・ハリス、ふくらはぎの負傷から復帰接近　ジェイレン・グリーンはペリカンズデビューで19得点",
-      "headlineEn": "Tobias Harris nearing return from calf injury; Jalen Green scores 19 in Pelicans debut",
-      "roomHeads": {
-        "SAS": "トバイアス・ハリス、ふくらはぎの負傷から復帰接近",
-        "NOP": "ジェイレン・グリーン、ペリカンズデビューで19得点"
-      },
-      "roomHeadsEn": {
-        "SAS": "Tobias Harris nearing return from calf injury",
-        "NOP": "Jalen Green scores 19 in Pelicans debut"
-      },
+      "headline": "トバイアス・ハリス、ふくらはぎの負傷から復帰接近",
+      "headlineEn": "Tobias Harris nearing return from calf injury",
       "date": "2026-12-09",
       "time": "13:05",
       "ts": "2026-12-09T13:05:11+09:00",
@@ -26,8 +17,8 @@
       "reporter": "Tom Orsborn",
       "top": false,
       "minor": true,
-      "summary": "今季未出場のスパーズのトバイアス・ハリスは、ふくらはぎの負傷から復帰に近づいているとサンアントニオ・エクスプレス・ニュースのトム・オーズボーンが伝えた。ミッチ・ジョンソンHCはNBAカップの試合であるため出場させず、本人が快適に出場できる状態に整えることが重要だと話した。またペリカンズのジェイレン・グリーンはデビュー戦で27分出場し19得点を挙げ、2番ポジションが本来の位置で快適だったと話した。",
-      "summaryEn": "Spurs forward Tobias Harris, sidelined all season by a calf injury, is getting closer to returning, Tom Orsborn of the San Antonio Express-News reports. Coach Mitch Johnson said Harris would not play in the NBA Cup game because the priority is having him ready and comfortable. Pelicans guard Jalen Green also scored 19 points in 27 minutes in his debut and said playing the two-guard spot felt like his natural position."
+      "summary": "今季未出場のスパーズのトバイアス・ハリスは、ふくらはぎの負傷から復帰に近づいているとサンアントニオ・エクスプレス・ニュースのトム・オーズボーンが伝えた。ミッチ・ジョンソンHCはNBAカップの試合であるため出場させず、本人が快適に出場できる状態に整えることが重要だと話した。",
+      "summaryEn": "Spurs forward Tobias Harris, sidelined all season by a calf injury, is getting closer to returning, Tom Orsborn of the San Antonio Express-News reports. Coach Mitch Johnson said Harris would not play in the NBA Cup game because the priority is having him ready and comfortable."
     },
     {
       "id": "gh-20261209-kawhi-leonard-progress-day-to-day",
@@ -2476,6 +2467,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T13:07:41+09:00",
+  "updatedAt": "2026-12-09T13:09:11+09:00",
   "version": 1
 }
