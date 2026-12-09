@@ -425,7 +425,13 @@
       "category": "話題",
       "top": false,
       "summary": "TIME誌がジェイレン・ブランソンを2026年のアスリート・オブ・ザ・イヤーに選出した。ブランソンはニックスを53年ぶりのNBA優勝に導いたことが評価された。",
-      "summaryEn": "TIME named Jalen Brunson its 2026 Athlete of the Year. Brunson was honored after leading the Knicks to their first NBA championship in 53 years."
+      "summaryEn": "TIME named Jalen Brunson its 2026 Athlete of the Year. Brunson was honored after leading the Knicks to their first NBA championship in 53 years.",
+      "related": [
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year"
+        }
+      ]
     },
     {
       "id": "gh-20261210-rss-and-ones-franchise-valuations",
@@ -2523,8 +2529,9 @@
     "gh-20261205-rss-nets-notes",
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes",
-    "gh-20261207-rss-southeast-notes"
+    "gh-20261207-rss-southeast-notes",
+    "gh-20261210-jalen-brunson-time-athlete-year"
   ],
-  "updatedAt": "2026-12-10T07:13:28+09:00",
+  "updatedAt": "2026-12-10T07:14:26+09:00",
   "version": 1
 }
