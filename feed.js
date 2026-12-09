@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261210-brunson-time-athlete-year",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、TIME誌の2026年アスリート・オブ・ザ・イヤーに選出",
+      "headlineEn": "Jalen Brunson named TIME's 2026 Athlete of the Year",
+      "date": "2026-12-10",
+      "time": "00:19",
+      "ts": "2026-12-10T00:19:32+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/jalen-brunson-named-times-2026-athlete-of-the-year-after-helping-knicks-end-53-year-nba-title-drought-151932910.html",
+      "category": "話題",
+      "top": false,
+      "summary": "TIME誌がジェイレン・ブランソンを2026年のアスリート・オブ・ザ・イヤーに選出した。ブランソンはニックスを53年ぶりのNBA優勝に導いたことが評価された。",
+      "summaryEn": "TIME named Jalen Brunson its 2026 Athlete of the Year. Brunson was honored after leading the Knicks to their first NBA championship in 53 years."
+    },
+    {
       "id": "gh-20261210-rss-and-ones-franchise-valuations",
       "level": "rumor",
       "teams": [
@@ -2445,6 +2463,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T00:37:48+09:00",
+  "updatedAt": "2026-12-10T01:29:42+09:00",
   "version": 1
 };
