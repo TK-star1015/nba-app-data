@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-dejounte-murray-suns-debut",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デジョンテ・マレー、金曜サンダー戦でサンズデビューへ",
+      "headlineEn": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+      "date": "2026-12-10",
+      "time": "05:29",
+      "ts": "2026-12-10T05:29:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dejounte-murray-news-will-make-team-debut-thursday-542901",
+      "reporter": "John Gambadoro",
+      "top": false,
+      "summary": "コンディション調整中だったデジョンテ・マレーは、米木曜（日本時間金曜）のサンダー戦でサンズデビューを果たすと、アリゾナ・スポーツ98.7FMのジョン・ガンボドーロが伝えた。トレード加入後、調整を経て初の出場となる。",
+      "summaryEn": "Dejounte Murray, who had been reconditioning, will make his Suns debut in Thursday's game against Oklahoma City, John Gambadoro of Arizona Sports 98.7 FM reports. It will be his first appearance since joining Phoenix in a trade."
+    },
+    {
       "id": "gh-20261210-doncic-miss-practice-wed",
       "level": "reported",
       "teams": [
@@ -2410,6 +2429,6 @@
     "gh-20261206-rss-sixers-notes",
     "gh-20261207-rss-southeast-notes"
   ],
-  "updatedAt": "2026-12-10T05:38:22+09:00",
+  "updatedAt": "2026-12-10T05:57:56+09:00",
   "version": 1
 }
