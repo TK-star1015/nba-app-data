@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T07:00:00+09:00",
- "edition": "2026-12-09_05_00PM",
+ "updatedAt": "2026-12-10T07:30:00+09:00",
+ "edition": "2026-12-09_05_30PM",
  "teams": {
   "CHI": [
    {
@@ -431,6 +431,134 @@
     "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
+  "DAL": [
+   {
+    "name": "デレック・ライブリー2世",
+    "nameEn": "Dereck Lively II",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-10",
+    "outlook": "復帰は12月14日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to return around Dec. 14 (ESPN estimate)"
+   },
+   {
+    "name": "セルヒオ・デ・ラレア",
+    "nameEn": "Sergio de Larrea",
+    "status": "Out",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-10"
+   },
+   {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Out",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-10"
+   },
+   {
+    "name": "マーカス・サッサー",
+    "nameEn": "Marcus Sasser",
+    "status": "Doubtful",
+    "reason": "Left Tibialis Posterior Tendinopathy",
+    "reasonJa": "左後脛骨筋の腱障害",
+    "lastSeen": "2026-12-05"
+   },
+   {
+    "name": "P.J.・ワシントン",
+    "nameEn": "P.J. Washington",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-10"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Questionable",
+    "reason": "Right Groin Strain",
+    "reasonJa": "右鼠径部の肉離れ",
+    "lastSeen": "2026-12-05"
+   },
+   {
+    "name": "ウォルター・クレイトンJr.",
+    "nameEn": "Walter Clayton Jr.",
+    "status": "Questionable",
+    "reason": "Left Knee Sprain",
+    "reasonJa": "左膝の捻挫",
+    "lastSeen": "2026-12-10"
+   }
+  ],
+  "TOR": [
+   {
+    "name": "コリン・マリー＝ボイルズ",
+    "nameEn": "Collin Murray-Boyles",
+    "status": "Out",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "イマニュエル・クイックリー",
+    "nameEn": "Immanuel Quickley",
+    "status": "Out",
+    "reason": "Right Plantar fasciitis - injury management",
+    "reasonJa": "右足底筋膜炎（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "カワイ・レナード",
+    "nameEn": "Kawhi Leonard",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-08",
+    "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
+    "outlookEn": "Not expected to return before Dec. 26 at Orlando"
+   },
+   {
+    "name": "RJ・バレット",
+    "nameEn": "RJ Barrett",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-03",
+    "outlook": "11日（金）バックス戦は出場微妙",
+    "outlookEn": "Questionable for Dec. 10 at Milwaukee"
+   },
+   {
+    "name": "スコッティ・バーンズ",
+    "nameEn": "Scottie Barnes",
+    "status": "Out",
+    "reason": "Right Elbow Contusion",
+    "reasonJa": "右肘の打撲",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トレイス・ジャクソン＝デイビス",
+    "nameEn": "Trayce Jackson-Davis",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-10",
+    "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
+    "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
+   }
+  ],
+  "MIL": [
+   {
+    "name": "マイルズ・ターナー",
+    "nameEn": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
+    "reasonJa": "右内側側副靭帯の捻挫",
+    "lastSeen": "2026-12-10",
+    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
+    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
+   }
+  ],
   "GSW": [
    {
     "name": "ジミー・バトラー",
@@ -617,60 +745,6 @@
     "lastSeen": "2026-12-09"
    }
   ],
-  "TOR": [
-   {
-    "name": "コリン・マリー＝ボイルズ",
-    "nameEn": "Collin Murray-Boyles",
-    "status": "Out",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "イマニュエル・クイックリー",
-    "nameEn": "Immanuel Quickley",
-    "status": "Out",
-    "reason": "Right Plantar fasciitis - injury management",
-    "reasonJa": "右足底筋膜炎（経過観察）",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "カワイ・レナード",
-    "nameEn": "Kawhi Leonard",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-08",
-    "outlook": "復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 13 (ESPN estimate)"
-   },
-   {
-    "name": "RJ・バレット",
-    "nameEn": "RJ Barrett",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-03",
-    "outlook": "復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 13 (ESPN estimate)"
-   },
-   {
-    "name": "スコッティ・バーンズ",
-    "nameEn": "Scottie Barnes",
-    "status": "Out",
-    "reason": "Right Elbow Contusion",
-    "reasonJa": "右肘の打撲",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "トレイス・ジャクソン＝デイビス",
-    "nameEn": "Trayce Jackson-Davis",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-08"
-   }
-  ],
   "PHX": [
    {
     "name": "ジェイレン・グリーン",
@@ -689,18 +763,6 @@
     "lastSeen": "2026-12-07",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   }
-  ],
-  "MIL": [
-   {
-    "name": "マイルズ・ターナー",
-    "nameEn": "Myles Turner",
-    "status": "Out",
-    "reason": "Right MCL Sprain",
-    "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2026-12-07",
-    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
-    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
    }
   ],
   "UTA": [
@@ -979,58 +1041,6 @@
     "reason": "Right Heel Contusion / Bone Bruise",
     "reasonJa": "右かかとの打撲・骨挫傷",
     "lastSeen": "2026-12-04"
-   }
-  ],
-  "DAL": [
-   {
-    "name": "デレック・ライブリー2世",
-    "nameEn": "Dereck Lively II",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-05",
-    "outlook": "復帰は12月14日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 14 (ESPN estimate)"
-   },
-   {
-    "name": "セルヒオ・デ・ラレア",
-    "nameEn": "Sergio de Larrea",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-05"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Out",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-05"
-   },
-   {
-    "name": "ケイレブ・マーティン",
-    "nameEn": "Caleb Martin",
-    "status": "Doubtful",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-05"
-   },
-   {
-    "name": "マーカス・サッサー",
-    "nameEn": "Marcus Sasser",
-    "status": "Doubtful",
-    "reason": "Left Tibialis Posterior Tendinopathy",
-    "reasonJa": "左後脛骨筋の腱障害",
-    "lastSeen": "2026-12-05"
-   },
-   {
-    "name": "トビ・ラワル",
-    "nameEn": "Tobi Lawal",
-    "status": "Questionable",
-    "reason": "Right Groin Strain",
-    "reasonJa": "右鼠径部の肉離れ",
-    "lastSeen": "2026-12-05"
    }
   ]
  }
