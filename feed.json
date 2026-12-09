@@ -373,16 +373,28 @@
       "teams": [
         "WAS"
       ],
-      "headline": "ウィザーズ、リース・ビークマンを解雇",
-      "headlineEn": "Wizards waive Reece Beekman",
+      "headline": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
+      "headlineEn": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract",
       "date": "2026-12-08",
       "sourceName": "NBA公式",
       "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。",
-      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract."
+      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。 ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
+      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract. The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
+      "roomHeads": {
+        "WAS": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表"
+      },
+      "roomHeadsEn": {
+        "WAS": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract"
+      },
+      "related": [
+        {
+          "label": "Michael Scotto",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
+        }
+      ]
     },
     {
       "id": "gh-20261208-rss-tatum-playmaking",
@@ -582,31 +594,6 @@
         "IND": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat",
         "MIN": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves"
       }
-    },
-    {
-      "id": "gh-20261208-ukomadu-two-way-wizards",
-      "level": "official",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
-      "headlineEn": "Wizards officially sign John Ukomadu to two-way contract",
-      "date": "2026-12-08",
-      "time": "09:22",
-      "ts": "2026-12-08T09:22:05+09:00",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "category": "契約",
-      "top": false,
-      "minor": true,
-      "summary": "ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
-      "summaryEn": "The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
-      "related": [
-        {
-          "label": "Michael Scotto",
-          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
-        }
-      ]
     },
     {
       "category": "怪我",
@@ -2434,10 +2421,11 @@
       "id": "gh-20261209-dean-wade-illness-practice",
       "level": "reported",
       "teams": [
+        "DAL",
         "PHI"
       ],
-      "headline": "ディーン・ウェイド、体調不良で2日連続の練習欠席",
-      "headlineEn": "Dean Wade misses second straight practice due to illness",
+      "headline": "ディーン・ウェイド、体調不良で2日連続の練習欠席　ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調",
+      "headlineEn": "Dean Wade misses second straight practice due to illness; Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury",
       "date": "2026-12-09",
       "time": "06:52",
       "ts": "2026-12-09T06:52:56+09:00",
@@ -2447,28 +2435,16 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "左ハムストリングの張りで直近5試合を欠場しているディーン・ウェイドは、体調不良のため2日連続で練習に参加しなかった。ESPNのクリス・リーム記者が伝えた。",
-      "summaryEn": "Dean Wade, who has missed the past five games with a left hamstring strain, missed a second straight practice due to an illness. ESPN's Kris Rhim reported the update."
-    },
-    {
-      "id": "gh-20261209-caleb-martin-kyrie-practice",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調",
-      "headlineEn": "Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury",
-      "date": "2026-12-09",
-      "time": "06:52",
-      "ts": "2026-12-09T06:52:56+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
-      "reporter": "Grant Afseth",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
-      "summaryEn": "Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland."
+      "summary": "左ハムストリングの張りで直近5試合を欠場しているディーン・ウェイドは、体調不良のため2日連続で練習に参加しなかった。ESPNのクリス・リーム記者が伝えた。 左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
+      "summaryEn": "Dean Wade, who has missed the past five games with a left hamstring strain, missed a second straight practice due to an illness. ESPN's Kris Rhim reported the update. Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland.",
+      "roomHeads": {
+        "PHI": "ディーン・ウェイド、体調不良で2日連続の練習欠席",
+        "DAL": "ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調"
+      },
+      "roomHeadsEn": {
+        "PHI": "Dean Wade misses second straight practice due to illness",
+        "DAL": "Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury"
+      }
     },
     {
       "id": "gh-20261209-rss-spurs-notes-harper",
