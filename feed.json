@@ -2602,6 +2602,26 @@
       "top": false,
       "summary": "ペイサーズ戦で左足首をひねって途中退場したクレイ・トンプソンが、水曜のヒートの練習では別メニューで調整した。スポールストラHCは次戦の出場可否について試合直前に判断するとし、マイアミ・ヘラルドのアンソニー・チャン記者が伝えた。",
       "summaryEn": "Klay Thompson, who exited against Indiana after rolling his left ankle, worked off to the side during Wednesday's Heat practice. Coach Erik Spoelstra said his status would be clearer closer to game time, Anthony Chiang of the Miami Herald reported."
+    },
+    {
+      "id": "gh-20261210-norman-powell-full-practice",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ノーマン・パウエル、ハムストリングから練習にフル参加",
+      "headlineEn": "Norman Powell practices in full amid hamstring recovery",
+      "date": "2026-12-10",
+      "time": "02:58",
+      "ts": "2026-12-10T02:58:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/norman-powell-3726",
+      "reporter": "K.C. Johnson",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ハムストリングの負傷で離脱中のノーマン・パウエルが、水曜のブルズの練習にフル参加した。シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が伝えた。",
+      "summaryEn": "Norman Powell, sidelined by a hamstring injury, was a full participant in Wednesday's Bulls practice, K.C. Johnson of Chicago Sports Network reported."
     }
   ],
   "retracted": [
@@ -2652,6 +2672,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T03:19:04+09:00",
+  "updatedAt": "2026-12-10T03:28:33+09:00",
   "version": 1
 }
