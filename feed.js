@@ -2462,6 +2462,26 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261210-jaylen-brown-full-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、左ハムストリングから練習にフル参加",
+      "headlineEn": "Jaylen Brown practices in full amid left hamstring recovery",
+      "date": "2026-12-10",
+      "time": "02:27",
+      "ts": "2026-12-10T02:27:03+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-practices-in-full-wednesday-542867",
+      "reporter": "Ky Carlin",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左ハムストリングの負傷でシクサーズの直近5試合を欠場しているジェイレン・ブラウンが、練習にフル参加した。USA Todayのカイ・カーリン記者が伝えた。前日は部分参加にとどまっており、復帰に向けて前進している。",
+      "summaryEn": "Jaylen Brown, who has missed the 76ers' last five games with a left hamstring injury, was a full participant in Wednesday's practice, Ky Carlin of USA Today reported. Brown had participated in portions of Tuesday's practice and is trending in the right direction."
     }
   ],
   "retracted": [
@@ -2512,6 +2532,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T01:38:52+09:00",
+  "updatedAt": "2026-12-10T02:38:26+09:00",
   "version": 1
 };
