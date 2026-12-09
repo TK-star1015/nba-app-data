@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T07:30:00+09:00",
- "edition": "2026-12-09_05_30PM",
+ "updatedAt": "2026-12-10T08:00:00+09:00",
+ "edition": "2026-12-09_06_00PM",
  "teams": {
   "CHI": [
    {
@@ -431,6 +431,60 @@
     "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
+  "POR": [
+   {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Out",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-10"
+   },
+   {
+    "name": "ヤン・ハンセン",
+    "nameEn": "Hansen Yang",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-06"
+   },
+   {
+    "name": "ジュルー・ホリデー",
+    "nameEn": "Jrue Holiday",
+    "status": "Out",
+    "reason": "Left Shoulder Inflammation / Soreness",
+    "reasonJa": "左肩の炎症・痛み",
+    "lastSeen": "2026-12-10"
+   },
+   {
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
+    "status": "Out",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2026-12-10",
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
+   },
+   {
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2026-12-10",
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   },
+   {
+    "name": "クリス・ヤングブラッド",
+    "nameEn": "Chris Youngblood",
+    "status": "Questionable",
+    "reason": "Right Heel Contusion / Bone Bruise",
+    "reasonJa": "右かかとの打撲・骨挫傷",
+    "lastSeen": "2026-12-04"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -574,8 +628,8 @@
     "name": "モーゼス・ムーディー",
     "nameEn": "Moses Moody",
     "status": "Out",
-    "reason": "Left Patellar Tendon Repair / Surgery",
-    "reasonJa": "左膝蓋腱の修復手術",
+    "reason": "Left Patellar Tendon",
+    "reasonJa": "左膝蓋腱の負傷",
     "lastSeen": "2026-12-10",
     "outlook": "12月〜1月の復帰に向けて調整中",
     "outlookEn": "Progressing toward a return between December and January"
@@ -987,60 +1041,6 @@
     "reason": "Left Thumb Sprain",
     "reasonJa": "左親指の捻挫",
     "lastSeen": "2026-12-07"
-   }
-  ],
-  "POR": [
-   {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Out",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-06"
-   },
-   {
-    "name": "ヤン・ハンセン",
-    "nameEn": "Hansen Yang",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-06"
-   },
-   {
-    "name": "ジュルー・ホリデー",
-    "nameEn": "Jrue Holiday",
-    "status": "Out",
-    "reason": "Left Shoulder Inflammation / Soreness",
-    "reasonJa": "左肩の炎症・痛み",
-    "lastSeen": "2026-12-06"
-   },
-   {
-    "name": "シェイドン・シャープ",
-    "nameEn": "Shaedon Sharpe",
-    "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-06",
-    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
-    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
-   },
-   {
-    "name": "ビト・クレイチ",
-    "nameEn": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-06",
-    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
-    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   },
-   {
-    "name": "クリス・ヤングブラッド",
-    "nameEn": "Chris Youngblood",
-    "status": "Questionable",
-    "reason": "Right Heel Contusion / Bone Bruise",
-    "reasonJa": "右かかとの打撲・骨挫傷",
-    "lastSeen": "2026-12-04"
    }
   ]
  }
