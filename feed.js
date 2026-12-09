@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261209-rss-yahoo-nba-cup-final-preview",
+      "level": "rumor",
+      "teams": [
+        "BOS",
+        "SAS"
+      ],
+      "headline": "セルティックス対スパーズのNBAカップ決勝プレビュー　名門同士の対戦に注目",
+      "headlineEn": "Celtics vs. Spurs NBA Cup final preview: storied franchises meet",
+      "date": "2026-12-09",
+      "time": "23:43",
+      "ts": "2026-12-09T23:43:33+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/celtics-vs-spurs-nba-cup-144333698.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "Yahoo Sportsは、インディアナで日本時間12月12日（土）に行われるNBAカップ決勝のセルティックス対スパーズをプレビューした。優勝を狙う名門同士の対戦で、リーグにとっても理想的な決勝カードだとしている。",
+      "summaryEn": "Yahoo Sports previewed the NBA Cup final between the Celtics and Spurs in Indiana on Friday. The matchup pits two storied franchises with championship aspirations against each other."
+    },
+    {
+      "id": "gh-20261209-rss-espn-25-under-25",
+      "level": "rumor",
+      "teams": [],
+      "headline": "ESPNが「25歳未満」ランキングを更新　若手スターの顔ぶれが大きく入れ替わる",
+      "headlineEn": "ESPN updates 25 under 25 rankings with major overhaul",
+      "date": "2026-12-09",
+      "time": "23:28",
+      "ts": "2026-12-09T23:28:44+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50715077/ranking-wembanyama-flagg-dybantsa-25-25",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ESPNは「25歳未満」ランキングの2026年版を発表した。前回から顔ぶれが大きく入れ替わり、リーグを代表する若手スターが上位に並んでいる。",
+      "summaryEn": "ESPN released its 2026 update of the 25 under 25 rankings. The list received a significant overhaul, with the league's top young stars headlining the rankings."
+    },
+    {
       "id": "gh-20261209-nba-cup-final-celtics-spurs",
       "level": "reported",
       "teams": [
@@ -2386,6 +2423,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T23:22:30+09:00",
+  "updatedAt": "2026-12-09T23:58:28+09:00",
   "version": 1
 };
