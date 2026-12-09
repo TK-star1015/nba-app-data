@@ -2343,6 +2343,35 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261209-pacific-notes-murray-clippers",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "PHX",
+        "LAC"
+      ],
+      "headline": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進　クリッパーズは八村塁ら複数選手に強い関心",
+      "headlineEn": "Dejounte Murray full practice, trending toward Thursday Suns debut; Clippers drawing strong interest in Hachimura and others",
+      "roomHeads": {
+        "PHX": "デジョンテ・マレー、練習にフル参加　金曜サンダー戦デビューへ前進",
+        "LAC": "クリッパーズは八村塁ら複数選手に強い関心"
+      },
+      "roomHeadsEn": {
+        "PHX": "Dejounte Murray full practice, trending toward Thursday Suns debut",
+        "LAC": "Clippers drawing strong interest in Hachimura and others"
+      },
+      "date": "2026-12-09",
+      "time": "11:47",
+      "ts": "2026-12-09T11:47:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-curry-podziemski-green-poole-clippers.html",
+      "reporter": "Duane Rankin",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのデジョンテ・マレーは火曜の練習にフル参加し、米木曜（日本時間金曜）のサンダー戦でのサンズデビューへ前進しているとアリゾナ・リパブリックのデュエイン・ランキンが伝えた。ジョーダン・オットHCは「彼と行った中で最大の練習だった」とし、順調に進めば木曜は良い状態になると話した。またESPNのシャムズ・シャラニアによると、クリッパーズの八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストゥルースに強い関心が集まっており、ドラフト資産と引き換えに複数選手を動かす立場にあるという。",
+      "summaryEn": "Suns guard Dejounte Murray went through a full practice Tuesday and is trending toward making his Suns debut Thursday against Oklahoma City, Duane Rankin of the Arizona Republic reports. Coach Jordan Ott called it the biggest practice they have had with Murray and said they will be in a good place Thursday if progress continues. ESPN's Shams Charania also reports strong interest in Clippers role players Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus, putting Los Angeles in position to move several for draft capital."
     }
   ],
   "retracted": [
@@ -2393,6 +2422,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T11:22:27+09:00",
+  "updatedAt": "2026-12-09T11:53:22+09:00",
   "version": 1
 }
