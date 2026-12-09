@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-doncic-miss-practice-wed",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、右ふくらはぎ打撲で2日連続練習欠席　少なくとも1試合欠場の可能性",
+      "headlineEn": "Luka Doncic misses second straight practice with right calf contusion, could miss at least one game",
+      "date": "2026-12-10",
+      "time": "05:21",
+      "ts": "2026-12-10T05:21:23+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-09/luka-doncic-calf-misses-practice-wednesday",
+      "reporter": "Jovan Buha",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ルカ・ドンチッチは右ふくらはぎの打撲で水曜の練習も欠席し、日本時間12月11日（金）のジャズ戦に向けインジャリーレポートに掲載される見通しとなった。ジョバン・ブハ記者によると、少なくとも1試合を欠場する可能性がある。一方、かかとの痛みで火曜の練習を欠席していたオースティン・リーブスは練習に復帰した。",
+      "summaryEn": "Luka Doncic missed Wednesday's practice with a right calf contusion and will be on the injury report ahead of Thursday's matchup with Utah. According to Jovan Buha, the injury could cost him at least one game. Austin Reaves returned to practice after missing Tuesday's session with heel soreness."
+    },
+    {
+      "id": "gh-20261210-rss-new-york-notes-wolf-hart",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BKN",
+        "NYK"
+      ],
+      "headline": "ダニー・ウルフ、3P成功率50.7%でリーグ首位　ジョシュ・ハートはエナジー不足を認める",
+      "headlineEn": "Danny Wolf leads NBA at 50.7% from three; Josh Hart admits Knicks need more energy",
+      "date": "2026-12-10",
+      "time": "05:32",
+      "ts": "2026-12-10T05:32:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ネッツのダニー・ウルフは先発12試合で平均10.4得点、3ポイント成功率はリーグ首位の50.7%を記録している。エゴール・デミンは先発を外れてから平均9得点にとどまるが、ジョルディ・フェルナンデスHCは数字以上に良くなっていると評価した。ニックスのジョシュ・ハートは5連敗の中で自身を含めエナジーが足りないと認めた。",
+      "summaryEn": "Nets forward Danny Wolf is averaging 10.4 points in 12 starts and leads the NBA at 50.7% from three-point range. Egor Demin is averaging nine points since leaving the starting lineup, but coach Jordi Fernandez said he has played better than the raw stats show. Knicks guard Josh Hart said he and the team need to pick up their energy level amid a five-game losing streak."
+    },
+    {
       "id": "gh-20261210-giddey-probable-magic",
       "date": "2026-12-10",
       "time": "04:30",
@@ -2370,6 +2410,6 @@
     "gh-20261206-rss-sixers-notes",
     "gh-20261207-rss-southeast-notes"
   ],
-  "updatedAt": "2026-12-10T05:23:09+09:00",
+  "updatedAt": "2026-12-10T05:38:22+09:00",
   "version": 1
 }
