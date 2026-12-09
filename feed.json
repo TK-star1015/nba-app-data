@@ -1,56 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261209-gossip-hyland-weather",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ボーンズ・ハイランド、地元テレビで天気予報に挑戦し名物ダンスも披露",
-      "headlineEn": "Bones Hyland tries weather forecasting on local TV, teaches his signature dance",
-      "summary": "ボーンズ・ハイランドは地元局KARE 11を訪れ、気象キャスターのジョン・ジーグラーと一緒に天気予報を担当した。名物の「スケリー・セリー」ダンスもジーグラーに教え、局からは好評だったという。",
-      "summaryEn": "Bones Hyland visited local station KARE 11 and joined chief meteorologist John Zeigler for a weather presentation. He also taught Zeigler his signature 'Skelly Celly' dance, earning praise from the station.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T07:07:24+09:00",
-      "sourceName": "OpenCourt Basketball",
-      "url": "https://www.opencourt-basketball.com/2026/12/09/from-downtown-to-the-weather-map-bones-hyland-tries-his-hand-at-meteorology/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-edgecombe-brown-bond",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "VJ・エッジコム、ジェイレン・ブラウンとの仲良しぶり披露「本当に近い存在」",
-      "headlineEn": "VJ Edgecombe opens up on close bond with Jaylen Brown: 'We're really close'",
-      "summary": "VJ・エッジコムはジェイレン・ブラウンについて「コート外でも素晴らしい人で、冒険好きなところが好き。いろいろ質問して、波長が合う」と語った。取材後にはブラウンに忍び寄って抱きつき、じゃれ合う場面もあった。",
-      "summaryEn": "VJ Edgecombe said Jaylen Brown is a great person off the floor and adventurous, adding that he asks him lots of questions and they click. Afterward, Edgecombe snuck up on Brown, bear-hugged him and wrestled him to the ground in the gym.",
-      "date": "2026-12-09",
-      "sourceName": "Sixers Wire",
-      "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/08/sixers-vj-edgecombe-gives-insight-into-relationship-with-jaylen-brown/93148843007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-flagg-unc-prank",
-      "level": "gossip",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "クーパー・フラッグ、ライバル校ユニフォーム姿の写真に「ゴミだ」と即捨て",
-      "headlineEn": "Cooper Flagg tosses photo of himself in rival North Carolina colors: 'Garbage'",
-      "summary": "マーベリックスの動画企画で、選手たちは大学時代のライバル校ユニフォーム姿に加工された自分の写真を混ぜられた。デューク出身のクーパー・フラッグはノースカロライナ色の写真を見て「ゴミだ」と言い、すぐに捨てた。",
-      "summaryEn": "In a Mavericks video gimmick, players signing photos found doctored images of themselves in their college rivals' uniforms mixed in. Former Duke star Cooper Flagg saw himself in North Carolina colors, said 'Garbage,' and immediately tossed it.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T21:20:17+09:00",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/cooper-flagg-pissed-off-mavericks-social-media-team-gimmick/781538",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261209-kawhi-leonard-progress-day-to-day",
       "level": "reported",
       "teams": [
@@ -71,22 +21,52 @@
       "summaryEn": "Kawhi Leonard, sidelined by a knee injury, said he is still unsure how soon he will return but has been making progress over the past week or so. He is ramping up on a day-to-day basis and has not played since Oct. 23."
     },
     {
-      "id": "gh-20261209-jaylin-williams-back-progress",
+      "id": "gh-20261209-rss-spurs-notes-harper",
+      "level": "rumor",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スパーズ、ディラン・ハーパー加入の先発5人がリーグ最効率　ネットレーティング+30.7　タリス・リードJr.はGリーグから復帰",
+      "headlineEn": "Spurs' starting five with Dylan Harper is league's most productive at +30.7 net rating; Tarris Reed Jr. back from G League",
+      "date": "2026-12-09",
+      "time": "08:36",
+      "ts": "2026-12-09T08:36:15+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ディラン・ハーパーが先発に加わったスパーズの5人は、60分以上起用されたラインナップの中でリーグ最高のネットレーティング+30.7を記録している。100ポゼッション当たり122.1得点を挙げ、失点は91.4にとどまる。タリス・リードJr.はGリーグのオースティン・スパーズでの短い滞在を終えてチームに戻り、ハーパーはデビン・バッセルを何でもできる選手と評価した。",
+      "summaryEn": "The Spurs' starting five with Dylan Harper has a league-best +30.7 net rating among lineups logging at least 60 minutes together, scoring 122.1 points per 100 possessions and allowing 91.4. Tarris Reed Jr. has returned to the team after a brief stay with the G League's Austin Spurs, and Harper labelled Devin Vassell the team's Swiss army knife for his versatility."
+    },
+    {
+      "id": "gh-20261209-dean-wade-illness-practice",
       "level": "reported",
       "teams": [
-        "OKC"
+        "DAL",
+        "PHI"
       ],
-      "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
-      "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
+      "headline": "ディーン・ウェイド、体調不良で2日連続の練習欠席　ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調",
+      "headlineEn": "Dean Wade misses second straight practice due to illness; Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury",
       "date": "2026-12-09",
-      "sourceName": "The Oklahoman",
-      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
-      "reporter": "Justin Martinez",
+      "time": "06:52",
+      "ts": "2026-12-09T06:52:56+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
+      "reporter": "Kris Rhim",
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
-      "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
+      "summary": "左ハムストリングの張りで直近5試合を欠場しているディーン・ウェイドは、体調不良のため2日連続で練習に参加しなかった。ESPNのクリス・リーム記者が伝えた。 左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
+      "summaryEn": "Dean Wade, who has missed the past five games with a left hamstring strain, missed a second straight practice due to an illness. ESPN's Kris Rhim reported the update. Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland.",
+      "roomHeads": {
+        "PHI": "ディーン・ウェイド、体調不良で2日連続の練習欠席",
+        "DAL": "ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調"
+      },
+      "roomHeadsEn": {
+        "PHI": "Dean Wade misses second straight practice due to illness",
+        "DAL": "Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury"
+      }
     },
     {
       "id": "gh-20261209-knueppel-individual-activity",
@@ -316,6 +296,57 @@
       }
     },
     {
+      "id": "gh-20261209-gossip-hyland-weather",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ボーンズ・ハイランド、地元テレビで天気予報に挑戦し名物ダンスも披露",
+      "headlineEn": "Bones Hyland tries weather forecasting on local TV, teaches his signature dance",
+      "summary": "ボーンズ・ハイランドは地元局KARE 11を訪れ、気象キャスターのジョン・ジーグラーと一緒に天気予報を担当した。名物の「スケリー・セリー」ダンスもジーグラーに教え、局からは好評だったという。",
+      "summaryEn": "Bones Hyland visited local station KARE 11 and joined chief meteorologist John Zeigler for a weather presentation. He also taught Zeigler his signature 'Skelly Celly' dance, earning praise from the station.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T07:07:24+09:00",
+      "sourceName": "OpenCourt Basketball",
+      "url": "https://www.opencourt-basketball.com/2026/12/09/from-downtown-to-the-weather-map-bones-hyland-tries-his-hand-at-meteorology/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-edgecombe-brown-bond",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "VJ・エッジコム、ジェイレン・ブラウンとの仲良しぶり披露「本当に近い存在」",
+      "headlineEn": "VJ Edgecombe opens up on close bond with Jaylen Brown: 'We're really close'",
+      "summary": "VJ・エッジコムはジェイレン・ブラウンについて「コート外でも素晴らしい人で、冒険好きなところが好き。いろいろ質問して、波長が合う」と語った。取材後にはブラウンに忍び寄って抱きつき、じゃれ合う場面もあった。",
+      "summaryEn": "VJ Edgecombe said Jaylen Brown is a great person off the floor and adventurous, adding that he asks him lots of questions and they click. Afterward, Edgecombe snuck up on Brown, bear-hugged him and wrestled him to the ground in the gym.",
+      "date": "2026-12-09",
+      "sourceName": "Sixers Wire",
+      "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/08/sixers-vj-edgecombe-gives-insight-into-relationship-with-jaylen-brown/93148843007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-jaylin-williams-back-progress",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
+      "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
+      "date": "2026-12-09",
+      "sourceName": "The Oklahoman",
+      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
+      "reporter": "Justin Martinez",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
+      "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
+    },
+    {
       "id": "gh-20261209-gossip-dolan-trump-ring",
       "level": "gossip",
       "teams": [
@@ -366,35 +397,6 @@
       "top": false,
       "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
       "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
-    },
-    {
-      "id": "gh-20261208-beekman-waived-wizards",
-      "level": "official",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
-      "headlineEn": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract",
-      "date": "2026-12-08",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "category": "契約",
-      "top": false,
-      "minor": true,
-      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。 ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
-      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract. The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
-      "roomHeads": {
-        "WAS": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表"
-      },
-      "roomHeadsEn": {
-        "WAS": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract"
-      },
-      "related": [
-        {
-          "label": "Michael Scotto",
-          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
-        }
-      ]
     },
     {
       "id": "gh-20261208-rss-tatum-playmaking",
@@ -1029,6 +1031,52 @@
         {
           "label": "Hoops Rumors",
           "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-gossip-flagg-unc-prank",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、ライバル校ユニフォーム姿の写真に「ゴミだ」と即捨て",
+      "headlineEn": "Cooper Flagg tosses photo of himself in rival North Carolina colors: 'Garbage'",
+      "summary": "マーベリックスの動画企画で、選手たちは大学時代のライバル校ユニフォーム姿に加工された自分の写真を混ぜられた。デューク出身のクーパー・フラッグはノースカロライナ色の写真を見て「ゴミだ」と言い、すぐに捨てた。",
+      "summaryEn": "In a Mavericks video gimmick, players signing photos found doctored images of themselves in their college rivals' uniforms mixed in. Former Duke star Cooper Flagg saw himself in North Carolina colors, said 'Garbage,' and immediately tossed it.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T21:20:17+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/cooper-flagg-pissed-off-mavericks-social-media-team-gimmick/781538",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-beekman-waived-wizards",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
+      "headlineEn": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract",
+      "date": "2026-12-08",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。 ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
+      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract. The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
+      "roomHeads": {
+        "WAS": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表"
+      },
+      "roomHeadsEn": {
+        "WAS": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract"
+      },
+      "related": [
+        {
+          "label": "Michael Scotto",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
         }
       ]
     },
@@ -2145,127 +2193,6 @@
       ]
     },
     {
-      "category": "怪我",
-      "date": "2026-12-06",
-      "headline": "エブカ・オコーリエ、日曜セルティックス戦は出場可能へ　左腹斜筋の肉離れから回復",
-      "headlineEn": "Ebuka Okorie available for Saturday's game vs. Celtics after left oblique strain",
-      "id": "gh-20261206-okorie-available-celtics",
-      "level": "official",
-      "minor": true,
-      "sourceName": "NBA公式レポート",
-      "summary": "NBA公式インジャリーレポート（米東部時間12月5日午後0時45分版）で、ピストンズのエブカ・オコーリエが左腹斜筋の肉離れによる「出場微妙」から「出場可能」へ格上げされた。日本時間12月6日（日）午前9時30分開始のセルティックス戦に出場できる見通しとなった。ドラフト1巡目17位指名の19歳ルーキー。",
-      "summaryEn": "Ebuka Okorie has been upgraded from questionable to available in the NBA's official injury report (12:45 p.m. ET edition, Dec. 5) after dealing with a left oblique strain. He is expected to be available for Saturday's game against the Celtics, tipping off at 7:30 p.m. ET. The 19-year-old rookie was the 17th overall pick in the draft.",
-      "teams": [
-        "DET"
-      ],
-      "time": "02:45",
-      "top": false,
-      "ts": "2026-12-06T02:45:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_12_45PM.pdf"
-    },
-    {
-      "id": "gh-20261206-swain-recalled",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ブルズ、デイリン・スウェインをGリーグからリコール",
-      "headlineEn": "Bulls recall Dailyn Swain from G League",
-      "date": "2026-12-06",
-      "time": "01:16",
-      "ts": "2026-12-06T01:16:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-542408",
-      "category": "話題",
-      "minor": true,
-      "top": false,
-      "summary": "ブルズは、Gリーグのウィンディシティ・ブルズに派遣していたルーキーのデイリン・スウェインをリコールしたと発表した。前日のアイオワ戦では23得点・11アシストを記録していた。2026年ドラフト全体15位指名のスウェインは、今季に入ってGリーグとの往復を繰り返している。",
-      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls, the team announced. Swain posted 23 points and 11 assists against Iowa the day before. The 15th overall pick in the 2026 draft has shuttled between the Bulls and their G League affiliate several times this season."
-    },
-    {
-      "id": "gh-20261206-gossip-arenas-shaq-johnson",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ギルバート・アリーナス、シャキール・オニールの比較に反撃「運転していたのは俺だ」",
-      "headlineEn": "Gilbert Arenas fires back at Shaquille O'Neal: 'I drove the whip'",
-      "summary": "シャキール・オニールが通算成績でエディ・ジョンソンを上とした投稿に、ギルバート・アリーナスが配信で反撃した。アリーナスはオールスター選出回数などを挙げ、「後部座席ではなく、運転していたのは俺だ」と主張した。",
-      "summaryEn": "Gilbert Arenas hit back on a livestream after Shaquille O'Neal sided with Eddie Johnson on career totals, citing his All-Star selections and saying he was the driver, not a backseat passenger.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T12:57:30+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-drove-the-whip-gilbert-arenas-fires-back-at-shaquille-oneal-over-eddie-johnson-comparison-with-career-breakdown/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-curry-canon-cain",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、息子カノンの“推し”は父ではなくジャマル・ケイン",
-      "headlineEn": "Stephen Curry says son Canon's favorite player is Jamal Cain, not him",
-      "summary": "カリーは8歳の息子カノンの一番好きな選手が、昨季のプレーインでダンクを見て以来、オーランドのジャマル・ケインだと明かした。先月ケイン本人にも伝えると、ケインは「会って挨拶したい」と喜んでいたという。",
-      "summaryEn": "Curry revealed that his 8-year-old son Canon's favorite player is Orlando's Jamal Cain, ever since seeing Cain dunk in last season's play-in. When Curry told Cain last month, Cain said he wanted to meet Canon and say hello.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T20:52:00+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-he-dunked-on-somebody-stephen-curry-reveals-son-canons-unexpected-nba-favorite-over-his-superstar-dad/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-avdija-lillard-bench",
-      "level": "gossip",
-      "teams": [
-        "POR"
-      ],
-      "headline": "デニ・アヴディヤとデイミアン・リラード、ベンチで激しいやり取り",
-      "headlineEn": "Deni Avdija and Damian Lillard in tense bench exchange during Blazers loss",
-      "summary": "グリズリーズ戦第3クオーターのタイムアウト中、欠場中のリラードがアヴディヤに身振りを交えて話し、アヴディヤも苛立ちを見せた。拡散した映像の字幕ではリラードが「フリースローを決めてくれ」と言ったとされるが、実際の発言は両選手とも確認していない。アヴディヤはこの試合でフリースロー1/6だった。",
-      "summaryEn": "During a third-quarter timeout against Memphis, the sidelined Lillard spoke animatedly to Avdija, who looked visibly frustrated. A caption on the circulating clip claimed Lillard said 'We need you to make those damn free throws,' but neither player has confirmed what was said. Avdija finished 1-of-6 from the line.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T17:55:16+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/make-those-damn-free-throws-damian-lillards-intense-exchange-with-deni-avdija-catches-attention-in-blazers-loss-12424666",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-hill-brunson-apology",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジェメレ・ヒル、ジェイレン・ブランソンにも謝罪要求「母にも謝るべき」",
-      "headlineEn": "Jemele Hill says Jalen Brunson also owes his mother an apology",
-      "summary": "「ルームメイツ・ショー」での発言をめぐり、ジェメレ・ヒルがジェイレン・ブランソンにも謝罪を求めた。「母は黒人だから慣れている」との発言は、母親を「扱いにくい」と呼んだも同然だと指摘した。ジョシュ・ハートは金曜に謝罪したが、ブランソンはまだコメントしていない。",
-      "summaryEn": "Jemele Hill said Jalen Brunson also owes his mother an apology over the Roommates Show exchange, arguing his \"my mom is Black, so I'm used to it\" line implied calling her difficult. Josh Hart apologized on Friday; Brunson has not commented.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T10:44:17+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jalen-brunson-owes-his-mother-an-apology-jemele-hill-calls-out-knicks-star-amid-josh-hart-controversy/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261206-gossip-curry-nicklaus-pebble",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、ペブルビーチでニックラウスの名写真を再現　レブロンら反応",
-      "headlineEn": "Stephen Curry recreates Jack Nicklaus' Pebble Beach photo, drawing LeBron's reaction",
-      "summary": "カリーがペブルビーチ18番ティーで、2000年の全米オープンでジャック・ニックラウスが柵に足をかけた写真のポーズを再現して投稿した。レブロン・ジェームズとドレイモンド・グリーンが炎の絵文字で反応した。",
-      "summaryEn": "Curry posted a photo at Pebble Beach's 18th tee recreating Jack Nicklaus' 2000 U.S. Open pose with one foot on the rail. LeBron James and Draymond Green reacted with fire emojis.",
-      "date": "2026-12-06",
-      "ts": "2026-12-06T09:34:23+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-pebble-beach-tribute-instagram/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2416,54 +2343,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261209-dean-wade-illness-practice",
-      "level": "reported",
-      "teams": [
-        "DAL",
-        "PHI"
-      ],
-      "headline": "ディーン・ウェイド、体調不良で2日連続の練習欠席　ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調",
-      "headlineEn": "Dean Wade misses second straight practice due to illness; Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury",
-      "date": "2026-12-09",
-      "time": "06:52",
-      "ts": "2026-12-09T06:52:56+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-jjj-markkanen-knueppel-mobley-sixers-mavs.html",
-      "reporter": "Kris Rhim",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左ハムストリングの張りで直近5試合を欠場しているディーン・ウェイドは、体調不良のため2日連続で練習に参加しなかった。ESPNのクリス・リーム記者が伝えた。 左足首の捻挫で直近3試合を欠場したケイレブ・マーティンは練習に参加し、ダスティ・メイHCは今週の出場を見込んでいる。メイHCは、ルーズボールを追って背中を痛めたカイリー・アービングについても順調だと述べたが、11日（金）のブレイザーズ戦に出場するかは明言しなかった。",
-      "summaryEn": "Dean Wade, who has missed the past five games with a left hamstring strain, missed a second straight practice due to an illness. ESPN's Kris Rhim reported the update. Caleb Martin, who missed the past three games with a left ankle sprain, practiced Tuesday, and head coach Dusty May expects him to play this week. May also said Kyrie Irving is doing well after hurting his back chasing a loose ball, though he did not confirm whether Irving will be active Thursday against Portland.",
-      "roomHeads": {
-        "PHI": "ディーン・ウェイド、体調不良で2日連続の練習欠席",
-        "DAL": "ケイレブ・マーティン、練習参加で今週の出場見通し　カイリー・アービングは背中の負傷後も順調"
-      },
-      "roomHeadsEn": {
-        "PHI": "Dean Wade misses second straight practice due to illness",
-        "DAL": "Caleb Martin practices, expected to play this week; Kyrie Irving doing well after back injury"
-      }
-    },
-    {
-      "id": "gh-20261209-rss-spurs-notes-harper",
-      "level": "rumor",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "スパーズ、ディラン・ハーパー加入の先発5人がリーグ最効率　ネットレーティング+30.7　タリス・リードJr.はGリーグから復帰",
-      "headlineEn": "Spurs' starting five with Dylan Harper is league's most productive at +30.7 net rating; Tarris Reed Jr. back from G League",
-      "date": "2026-12-09",
-      "time": "08:36",
-      "ts": "2026-12-09T08:36:15+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-harper-reed-vassell-castle.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ディラン・ハーパーが先発に加わったスパーズの5人は、60分以上起用されたラインナップの中でリーグ最高のネットレーティング+30.7を記録している。100ポゼッション当たり122.1得点を挙げ、失点は91.4にとどまる。タリス・リードJr.はGリーグのオースティン・スパーズでの短い滞在を終えてチームに戻り、ハーパーはデビン・バッセルを何でもできる選手と評価した。",
-      "summaryEn": "The Spurs' starting five with Dylan Harper has a league-best +30.7 net rating among lineups logging at least 60 minutes together, scoring 122.1 points per 100 possessions and allowing 91.4. Tarris Reed Jr. has returned to the team after a brief stay with the G League's Austin Spurs, and Harper labelled Devin Vassell the team's Swiss army knife for his versatility."
     }
   ],
   "retracted": [
