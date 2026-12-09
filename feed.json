@@ -2482,6 +2482,26 @@
       "top": false,
       "summary": "左ハムストリングの負傷でシクサーズの直近5試合を欠場しているジェイレン・ブラウンが、練習にフル参加した。USA Todayのカイ・カーリン記者が伝えた。前日は部分参加にとどまっており、復帰に向けて前進している。",
       "summaryEn": "Jaylen Brown, who has missed the 76ers' last five games with a left hamstring injury, was a full participant in Wednesday's practice, Ky Carlin of USA Today reported. Brown had participated in portions of Tuesday's practice and is trending in the right direction."
+    },
+    {
+      "id": "gh-20261210-rj-barrett-full-practice",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、ハムストリングから練習にフル参加",
+      "headlineEn": "RJ Barrett practices in full amid hamstring recovery",
+      "date": "2026-12-10",
+      "time": "02:53",
+      "ts": "2026-12-10T02:53:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/rj-barrett-4767",
+      "reporter": "Ryan Wolstat",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ハムストリングの負傷で離脱中のRJ・バレットが、水曜のラプターズの練習にフル参加した。トロント・サンのライアン・ウォルスタット記者が伝えた。",
+      "summaryEn": "RJ Barrett, sidelined by a hamstring injury, was a full participant in Wednesday's Raptors practice, Ryan Wolstat of the Toronto Sun reported."
     }
   ],
   "retracted": [
@@ -2532,6 +2552,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T02:38:26+09:00",
+  "updatedAt": "2026-12-10T02:58:29+09:00",
   "version": 1
 }
