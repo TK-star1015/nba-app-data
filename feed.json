@@ -1,55 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "MEM"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
-      "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
-      "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
-      "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T17:12:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-beasley-cameo",
-      "level": "gossip",
-      "teams": [],
-      "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
-      "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
-      "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
-      "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T15:57:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-robinson-free-throws-bench",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
-      "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
-      "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
-      "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
-      "date": "2026-12-09",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261209-nba-cup-final-celtics-spurs",
       "level": "reported",
       "teams": [
@@ -474,6 +425,55 @@
         "BKN": "Egor Demin's progress a concern for Nets; Mikel Brown Jr. impresses",
         "PHI": "Sixers not expected to rush backup-center trade"
       }
+    },
+    {
+      "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "MEM"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
+      "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
+      "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
+      "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T17:12:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-beasley-cameo",
+      "level": "gossip",
+      "teams": [],
+      "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
+      "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
+      "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
+      "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
+      "date": "2026-12-09",
+      "ts": "2026-12-09T15:57:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-robinson-free-throws-bench",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
+      "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
+      "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
+      "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
+      "date": "2026-12-09",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261209-gossip-hyland-weather",
@@ -2184,67 +2184,6 @@
       "url": "https://www.fearthesword.com/cavs-features-profiles/55209/cavs-kenny-atkinson-cleveland-cavaliers-donovan-mitchell-peyton-watson-orlando-magic",
       "genre": "舞台裏",
       "top": false
-    },
-    {
-      "id": "gh-20261206-nba-cup-semifinals-set",
-      "level": "reported",
-      "teams": [
-        "BOS",
-        "MEM",
-        "ATL",
-        "SAS"
-      ],
-      "headline": "セルティックスとグリズリーズがNBAカップ準決勝進出、9日（水）にホークス／スパーズと対戦",
-      "headlineEn": "Celtics, Grizzlies advance to NBA Cup semifinals, face Hawks and Spurs on Tuesday",
-      "date": "2026-12-06",
-      "time": "23:27",
-      "ts": "2026-12-06T23:27:58+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nba-cup-semifinals-set-as-celtics-grizzlies-advance.html",
-      "category": "話題",
-      "top": false,
-      "summary": "セルティックスがピストンズを117-103で破り、グリズリーズがブレイザーズを102-88で破って、NBAカップ準決勝進出を決めた。セルティックスはジェイソン・テイタムが27得点、グリズリーズはキャム・スペンサーが24得点を挙げた。準決勝は日本時間9日（水）にセルティックス対ホークス、スパーズ対グリズリーズが行われ、決勝は12日（土）にインディアナポリスで開催される。",
-      "summaryEn": "The Celtics beat the Pistons 117-103 and the Grizzlies beat the Trail Blazers 102-88 to advance to the NBA Cup semifinals. Jayson Tatum led Boston with 27 points, while Cam Spencer scored 24 for Memphis. Boston will travel to Atlanta and Memphis will host San Antonio in Tuesday's semifinals, with the final on Friday in Indianapolis."
-    },
-    {
-      "id": "gh-20261206-murray-hurt-trade-request",
-      "level": "reported",
-      "teams": [
-        "PHX",
-        "NOP"
-      ],
-      "headline": "デジョンテ・マレー、トレード要求への反応に「傷ついた」　出場時間への不安は否定",
-      "headlineEn": "Dejounte Murray says he was 'hurt' by reaction to trade request, denies playing-time concern",
-      "date": "2026-12-06",
-      "time": "14:02",
-      "ts": "2026-12-06T14:02:38+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/dejounte-murray-hurt-by-reaction-to-trade-request.html",
-      "reporter": "Dana Scott",
-      "category": "トレード",
-      "top": false,
-      "summary": "サンズへ移籍したデジョンテ・マレーがフェニックスでのメディア対応で、ペリカンズ時代にトレードを要求した経緯への反応に「傷ついた」と語った。人格へのコメントが家族も傷つけたとし、誤解があると主張した。ジェレマイア・フィアーズの後ろでプレーすることへの不安は否定し、先発起用を自ら提案したと明かした。体調は「素晴らしい」としつつ、月曜（日本時間）のロケッツ戦に出場するかは分からないとした。",
-      "summaryEn": "Dejounte Murray, speaking to reporters in Phoenix after his trade to the Suns, said he was hurt by the reaction to the circumstances that led him to request a trade from New Orleans, adding that comments about his character hurt his family and that there is a misperception about what happened. He denied being worried about playing behind Jeremiah Fears, saying he was the one who suggested Fears should start. Murray said he feels great but is not sure whether he will play in Sunday's game at Houston."
-    },
-    {
-      "id": "gh-20261206-hachimura-king-report",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁「手応えはある」　ルーHCとの対話で好調、8試合連続2桁得点",
-      "headlineEn": "Rui Hachimura feeling confident amid strong run after talks with Tyronn Lue",
-      "date": "2026-12-06",
-      "time": "12:56",
-      "ts": "2026-12-06T12:56:48+09:00",
-      "sourceName": "バスケットボールキング",
-      "url": "https://news.yahoo.co.jp/articles/57ebb0ff83dd08d404676e8fc735cad231be3311",
-      "reporter": "山脇明子",
-      "category": "分析",
-      "top": false,
-      "minor": true,
-      "summary": "バスケットボールキングのLA取材で、八村塁は好調の手応えを語った。ティロン・ルーHCと話して流れの中で自由にプレーできるようになったことが理由で、サンズ戦までの8試合連続2桁得点、その間平均17.4得点・6.4リバウンドを記録した。一方でチームの守備の混乱を課題に挙げ、自身のミスを減らすことで影響力を高めたいとした。",
-      "summaryEn": "In a Basketball King report from Los Angeles, Rui Hachimura said he is feeling confident about his strong play. He credited talks with head coach Tyronn Lue that let him play more freely within the flow, and he scored in double figures in eight straight games through the Suns game, averaging 17.4 points and 6.4 rebounds in that span. He also pointed to the team's defensive confusion as an issue and said he wants to reduce his own mistakes to have more impact."
     },
     {
       "category": "話題",
