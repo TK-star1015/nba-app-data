@@ -26,8 +26,8 @@
       "teams": [
         "TOR"
       ],
-      "headline": "カワイ・レナード、膝の負傷から前進　復帰時期はデイ・トゥ・デイ",
-      "headlineEn": "Kawhi Leonard progressing from knee injury, return timeline day-to-day",
+      "headline": "カワイ・レナード、膝の負傷から前進　復帰は日本時間12月27日のマジック戦以降の見通し",
+      "headlineEn": "Kawhi Leonard progressing from knee injury, not expected back before Dec. 26 at Orlando",
       "date": "2026-12-09",
       "time": "10:06",
       "ts": "2026-12-09T10:06:39+09:00",
@@ -37,8 +37,14 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "膝の負傷で離脱中のカワイ・レナードは、復帰時期はまだ分からないものの、ここ1週間ほどで順調に前進していると述べた。負荷を上げながらデイ・トゥ・デイで状態を見ており、10月23日以降は出場していない。",
-      "summaryEn": "Kawhi Leonard, sidelined by a knee injury, said he is still unsure how soon he will return but has been making progress over the past week or so. He is ramping up on a day-to-day basis and has not played since Oct. 23."
+      "summary": "膝の負傷で離脱中のカワイ・レナードは、ここ1週間ほどで順調に前進していると述べた一方、復帰は日本時間12月27日のマジック戦より前にはならない見通しを示した。負荷を上げながらデイ・トゥ・デイで状態を見ており、10月23日以降は出場していない。",
+      "summaryEn": "Kawhi Leonard, sidelined by a knee injury, said he has been making progress over the past week or so but does not expect to return before the Dec. 26 game at Orlando. He is ramping up on a day-to-day basis and has not played since Oct. 23.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288661/Kawhi-Leonard-Frustrated-By-Knee-Swelling-Wont-Return-Before-Dec-26"
+        }
+      ]
     },
     {
       "id": "gh-20261209-rss-spurs-notes-harper",
@@ -1014,7 +1020,7 @@
       "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
       "reporter": "Michael Scotto",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
       "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
       "related": [
@@ -2417,6 +2423,35 @@
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
         }
       ]
+    },
+    {
+      "id": "gh-20261209-keldon-johnson-hamstring-exit",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケルドン・ジョンソン、右ハムストリング負傷でグリズリーズ戦は復帰せず",
+      "headlineEn": "Keldon Johnson will not return vs. Grizzlies with right hamstring injury",
+      "date": "2026-12-09",
+      "time": "14:08",
+      "ts": "2026-12-09T14:08:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Michael C. Wright",
+      "category": "怪我",
+      "top": true,
+      "summary": "スパーズのケルドン・ジョンソンはグリズリーズ戦の第4クォーターに右ハムストリングを負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのマイケル・C・ライト記者の報道をRotoWireが伝えた。離脱期間は示されていない。",
+      "summaryEn": "Spurs forward Keldon Johnson injured his right hamstring in the fourth quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Michael C. Wright. No absence timeline was given.",
+      "related": [
+        {
+          "label": "Commercial Appeal",
+          "url": "https://www.commercialappeal.com/story/sports/nba/grizzlies/2026/12/08/grizzlies-spurs-score-updates-nba-cup-highlights-victor-wembanyama--live/93149896007/"
+        },
+        {
+          "label": "USA TODAY",
+          "url": "https://www.usatoday.com/story/sports/nba/2026/12/08/nba-cup-semifinals-analysis-celtics-hawks-spurs-grizzlies/93152485007/"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2467,6 +2502,6 @@
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T13:09:11+09:00",
+  "updatedAt": "2026-12-09T14:17:52+09:00",
   "version": 1
 }
