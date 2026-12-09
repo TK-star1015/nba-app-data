@@ -2,6 +2,160 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261206-javonte-green-groin-out",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジャボンテ・グリーン、左鼠径部の張りで途中退場　セルティックス戦に復帰せず",
+      "headlineEn": "Javonte Green exits vs. Celtics with left groin tightness, does not return",
+      "date": "2026-12-06",
+      "time": "11:33",
+      "ts": "2026-12-06T11:33:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-05/javonte-green-groin-exits-during-second-quarter",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズのジャボンテ・グリーンがセルティックス戦の第2クォーターに左鼠径部の張りを訴えて退場し、この試合に復帰しないことが決まった。出場は3分未満で、ケビン・ハーターの出場時間が増えた。ピストンズPRも、残り試合の欠場を発表している。",
+      "summaryEn": "Pistons guard Javonte Green left Saturday's game against the Celtics in the second quarter with left groin tightness and did not return. He played less than three minutes, with Kevin Huerter seeing increased playing time. The Pistons also announced Green would miss the remainder of the game.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/javonte-green-left-groin-tightness-will-be-out-for/93110114007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261206-paul-reed-ankle-out",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ポール・リード、右足首捻挫で途中退場　セルティックス戦に復帰せず",
+      "headlineEn": "Paul Reed exits vs. Celtics with right ankle sprain, does not return",
+      "date": "2026-12-06",
+      "time": "11:17",
+      "ts": "2026-12-06T11:17:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/paul-reed-5124",
+      "reporter": "Bobby Krivitsky",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ピストンズのポール・リードがセルティックス戦で右足首を捻ってロッカールームへ下がり、この試合に復帰しなかったと、フォーブスのボビー・クリビツキー記者が伝えた。出場12分で2得点・1リバウンド・2アシストだった。ピストンズPRは右足首捻挫で残り試合の欠場を発表している。",
+      "summaryEn": "Pistons center Paul Reed twisted his right ankle against the Celtics, headed to the locker room and did not return, according to Bobby Krivitsky of Forbes. He finished with two points, one rebound and two assists in 12 minutes. The Pistons announced Reed would miss the remainder of the game with a right ankle sprain.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/05/paul-reed-right-ankle-sprain-will-not-return-to/93110536007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261206-josh-green-ankle-reeval",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジョシュ・グリーン、右足首捻挫で10日後に再評価へ",
+      "headlineEn": "Josh Green to be re-evaluated in 10 days after right ankle sprain",
+      "date": "2026-12-06",
+      "time": "06:27",
+      "ts": "2026-12-06T06:27:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ユタ・ジャズのジョシュ・グリーンが、ウォリアーズ戦で痛めた右足首の捻挫について、10日後に再評価を受けることになった。ブレイザーズ戦は欠場しており、ブライス・センサボーとジョシュ・オコギーが代わりに出場時間を増やす見込み。",
+      "summaryEn": "Utah Jazz guard Josh Green will be re-evaluated in 10 days after spraining his right ankle against the Warriors. He sat out the game against the Trail Blazers, with Brice Sensabaugh and Josh Okogie expected to see more minutes in his absence."
+    },
+    {
+      "id": "gh-20261206-rss-sixers-notes",
+      "level": "rumor",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "マキシーがシクサーズの中心に　ESPNが今季の働きを評価",
+      "headlineEn": "Maxey emerging as Sixers' go-to star, ESPN notes",
+      "date": "2026-12-06",
+      "time": "06:15",
+      "ts": "2026-12-06T06:15:50+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-15th-man-backup-center-embiid.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ESPNのクリス・ライムは、今季のタイリース・マキシーをシクサーズの「中心」と評価した。23試合で平均24.7得点、クラッチタイムの得点でもチームを引っ張っている。一方でチームは15人目の枠に余裕ができたものの、当面は空席のままトレード期限近くまで待つ見込み。ジェイク・フィッシャーは、シクサーズがエンビードの控えとなるベテランのビッグマンを探していると伝えた。",
+      "summaryEn": "ESPN's Kris Rhim called Tyrese Maxey the Sixers' go-to star this season, averaging 24.7 points through 23 games and leading the team in clutch scoring. Philadelphia now has room to sign a 15th man but is likely to wait until near the trade deadline. Jake Fischer reported the Sixers are looking for a veteran big man to back up Joel Embiid."
+    },
+    {
+      "id": "gh-20261206-holiday-out-grizzlies",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジュルー・ホリデー、日曜グリズリーズ戦は欠場へ　左肩の炎症のため　ロバート・ウィリアムズ3世、日曜グリズリーズ戦は出場可能へ　胃腸炎から",
+      "headlineEn": "Jrue Holiday out for Saturday vs. Grizzlies with left shoulder inflammation; Robert Williams III available for Saturday vs. Grizzlies after gastrointestinal illness",
+      "summary": "ブレイザーズのジュルー・ホリデーが左肩の炎症／痛みのため、米土曜（日本時間日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から欠場へ格下げされた。ブレイザーズのロバート・ウィリアムズ3世が胃腸炎から、米土曜（日本時間日曜）のグリズリーズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月5日午後4時版）で出場可否未定から格上げされた。",
+      "summaryEn": "Trail Blazers guard Jrue Holiday is out for Saturday's game against the Grizzlies (Sunday JST) with left shoulder inflammation / soreness, downgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5). Trail Blazers center Robert Williams III is available for Saturday's game against the Grizzlies (Sunday JST) after a gastrointestinal illness, upgraded from questionable in the NBA's official injury report (4:00 p.m. ET edition, Dec. 5).",
+      "date": "2026-12-06",
+      "time": "06:00",
+      "ts": "2026-12-06T06:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-05_04_00PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "minor": true,
+      "top": false
+    },
+    {
+      "id": "gh-20261206-towns-practices-saturday",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カール＝アンソニー・タウンズ、練習に復帰　7日（月）ウィザーズ戦での復帰へ前進",
+      "headlineEn": "Karl-Anthony Towns returns to practice, trending toward return vs. Wizards on Sunday",
+      "date": "2026-12-06",
+      "time": "03:36",
+      "ts": "2026-12-06T03:36:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/karl-anthony-towns-3741",
+      "reporter": "Jared Schwartz",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "アキレス腱の痛みで3日（木）のバックス戦を直前で欠場したカール＝アンソニー・タウンズが、練習に参加した。ニューヨーク・ポストのジャレッド・シュワルツ記者が伝えた。タウンズは12月3日の負傷者リストでデイ・トゥ・デイに格上げされており、7日（月）のウィザーズ戦での復帰が見込まれている。",
+      "summaryEn": "Karl-Anthony Towns, who was a late scratch for Wednesday's game against the Bucks with Achilles soreness, participated in practice, per Jared Schwartz of the New York Post. Towns was upgraded to day-to-day on the Dec. 3 injury report, and a return is expected for Sunday's game against the Wizards."
+    },
+    {
+      "id": "gh-20261206-barrett-hamstring-progress",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、ハムストリングからの回復順調　8日（火）ホーネッツ戦で復帰の可能性　スコッティ・バーンズ、右肘と右膝は問題なし　8日（火）に復帰へ",
+      "headlineEn": "RJ Barrett progressing well from hamstring strain, could return Monday vs. Hornets; Scottie Barnes cleared to return Monday as elbow and knee check out fine",
+      "date": "2026-12-06",
+      "time": "02:58",
+      "ts": "2026-12-06T02:58:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barrett-barnes-jackson-davis.html",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右ハムストリングの軽度の肉離れで7試合を欠場しているRJ・バレットについて、ラプターズのダーコ・ラヤコビッチHCは土曜、回復は順調だが復帰の許可まであと数段階あると述べた。バレットは12月3日に練習への復帰が許可されており、スポーツネットのマイケル・グレンジ記者によると日本時間8日（火）のホーネッツ戦での復帰の可能性がある。今季は14試合で平均20.9得点、6.4リバウンド、4.3アシスト。ラプターズのスコッティ・バーンズは、12月2日（水）のロケッツ戦第4クォーターで右膝を負傷し、翌3日（木）のスパーズ戦は右肘の打撲もあって欠場した。土曜、ラヤコビッチHCは肘も膝も問題ないと明かし、バーンズは日本時間8日（火）のホーネッツ戦で復帰する見通し。バーンズは今季15試合で平均27.5得点と自己最高のペースで得点を伸ばしている。",
+      "summaryEn": "Raptors forward RJ Barrett is progressing well from the mild right hamstring strain that has kept him out for seven games, head coach Darko Rajakovic said Saturday, though he still has a few more steps to complete before being cleared to play. Barrett was cleared to practice on Dec. 3 and could return as soon as Monday's game against the Hornets, per Sportsnet's Michael Grange. He is averaging 20.9 points, 6.4 rebounds and 4.3 assists this season. Raptors star Scottie Barnes suffered a right knee injury in the fourth quarter of Tuesday's loss in Houston, landing straight-legged before falling. He called the knee \"pretty solid\" and missed Wednesday's game in San Antonio with a right elbow contusion as well. Head coach Darko Rajakovic said Saturday that both the elbow and knee are fine, and Barnes will be back in action Monday against Charlotte. Barnes is averaging a career-high 27.5 points per game through 15 games this season.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/raptors-share-injury-updates-on-barnes-barrett-cmb-more.html"
+        }
+      ]
+    },
+    {
       "category": "怪我",
       "date": "2026-12-06",
       "headline": "エブカ・オコーリエ、日曜セルティックス戦は出場可能へ　左腹斜筋の肉離れから回復",
