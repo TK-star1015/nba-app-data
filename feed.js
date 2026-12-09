@@ -1,6 +1,28 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261210-rss-and-ones-franchise-valuations",
+      "level": "rumor",
+      "teams": [
+        "GSW",
+        "NYK",
+        "LAL"
+      ],
+      "headline": "スポーティコの球団価値ランキング、NBA30球団すべてトップ80入り　ウォリアーズ145億ドルで最高",
+      "headlineEn": "All 30 NBA teams in Sportico top 80 valuations; Warriors highest at $14.5 billion",
+      "date": "2026-12-10",
+      "time": "00:12",
+      "ts": "2026-12-10T00:12:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-franchise-valuations-vegas-injuries-bal.html",
+      "reporter": "Luke Adams",
+      "category": "話題",
+      "provisional": true,
+      "top": false,
+      "summary": "Sporticoが更新した世界100大スポーツ球団の価値ランキングで、NBAの30球団すべてがトップ80に入った。ウォリアーズが145億ドル、ニックスが128億ドル、レイカーズが125億ドルでいずれもトップ5に入っている。記事ではラスベガスの拡張候補地を視察したアダム・シルバーコミッショナーの動きなどもまとめている。",
+      "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
+    },
+    {
       "id": "gh-20261209-rss-yahoo-nba-cup-final-preview",
       "level": "rumor",
       "teams": [
@@ -2423,6 +2445,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-09T23:58:28+09:00",
+  "updatedAt": "2026-12-10T00:37:48+09:00",
   "version": 1
 };
