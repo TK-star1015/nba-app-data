@@ -2502,6 +2502,106 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ハムストリングの負傷で離脱中のRJ・バレットが、水曜のラプターズの練習にフル参加した。トロント・サンのライアン・ウォルスタット記者が伝えた。",
       "summaryEn": "RJ Barrett, sidelined by a hamstring injury, was a full participant in Wednesday's Raptors practice, Ryan Wolstat of the Toronto Sun reported."
+    },
+    {
+      "id": "gh-20261210-giddey-partial-practice",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、ハムストリングから練習に一部参加",
+      "headlineEn": "Josh Giddey participates in portions of practice amid hamstring recovery",
+      "date": "2026-12-10",
+      "time": "02:54",
+      "ts": "2026-12-10T02:54:14+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/josh-giddey-injury-participates-in-portions-of-practice-542876",
+      "reporter": "K.C. Johnson",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ハムストリングの負傷でネッツ戦を直前に欠場したジョシュ・ギディが、ブルズの練習に一部参加した。デイ・トゥ・デイとされ、シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が伝えた。",
+      "summaryEn": "Josh Giddey, a late scratch against Brooklyn with a hamstring injury, participated in portions of Bulls practice. He is considered day-to-day, K.C. Johnson of Chicago Sports Network reported."
+    },
+    {
+      "id": "gh-20261210-anunoby-full-practice-wed",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "OG・アヌノビー、練習に2日連続フル参加",
+      "headlineEn": "OG Anunoby full participant in Wednesday practice",
+      "date": "2026-12-10",
+      "time": "02:55",
+      "ts": "2026-12-10T02:55:59+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/og-anunoby-injury-full-participant-in-wednesdays-practice-542877",
+      "reporter": "Steve Popper",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右ハムストリングの痛みでウィザーズ戦を欠場していたOG・アヌノビーが、水曜のニックスの練習にもフル参加した。ニューズデイのスティーブ・ポッパー記者が伝えた。",
+      "summaryEn": "OG Anunoby, held out against Washington with right hamstring soreness, was a full participant in Wednesday's Knicks practice, Steve Popper of Newsday reported."
+    },
+    {
+      "id": "gh-20261210-yang-hansen-gleague",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ヤン・ハンセン、Gリーグへアサイン　足首のリハビリ",
+      "headlineEn": "Yang Hansen assigned to G League amid ankle recovery",
+      "date": "2026-12-10",
+      "time": "03:02",
+      "ts": "2026-12-10T03:02:43+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/yang-hansen-injury-assigned-to-g-league-542880",
+      "reporter": "",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "トレイルブレイザーズが、足首の捻挫から回復中のヤン・ハンセンをGリーグのリップシティ・リミックスへアサインした。11月下旬から離脱しており、復帰に向けGリーグで練習する見通し。",
+      "summaryEn": "Portland assigned Yang Hansen, recovering from a sprained ankle, to the G League's Rip City Remix. Sidelined since late November, he may practice with the affiliate as he nears a return."
+    },
+    {
+      "id": "gh-20261210-giannis-side-work",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、左足指痛で練習は別メニュー",
+      "headlineEn": "Giannis Antetokounmpo works off to side with toe soreness",
+      "date": "2026-12-10",
+      "time": "03:07",
+      "ts": "2026-12-10T03:07:58+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-works-off-to-side-542881",
+      "reporter": "Anthony Chiang",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左足指の痛みが続くヤニス・アデトクンボが、水曜のヒートの練習では別メニューで調整した。スポールストラHCは次戦の出場可否について試合直前に判断するとし、マイアミ・ヘラルドのアンソニー・チャン記者が伝えた。",
+      "summaryEn": "Giannis Antetokounmpo, still battling left toe soreness, worked off to the side during Wednesday's Heat practice. Coach Erik Spoelstra said his status would be clearer closer to game time, Anthony Chiang of the Miami Herald reported."
+    },
+    {
+      "id": "gh-20261210-klay-thompson-side-work",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、左足首痛で練習は別メニュー",
+      "headlineEn": "Klay Thompson works off to side with ankle injury",
+      "date": "2026-12-10",
+      "time": "03:10",
+      "ts": "2026-12-10T03:10:26+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/klay-thompson-injury-working-on-side-542882",
+      "reporter": "Anthony Chiang",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ペイサーズ戦で左足首をひねって途中退場したクレイ・トンプソンが、水曜のヒートの練習では別メニューで調整した。スポールストラHCは次戦の出場可否について試合直前に判断するとし、マイアミ・ヘラルドのアンソニー・チャン記者が伝えた。",
+      "summaryEn": "Klay Thompson, who exited against Indiana after rolling his left ankle, worked off to the side during Wednesday's Heat practice. Coach Erik Spoelstra said his status would be clearer closer to game time, Anthony Chiang of the Miami Herald reported."
     }
   ],
   "retracted": [
@@ -2552,6 +2652,6 @@ window.NBA_FEED = {
     "gh-20261205-rss-cooper-flagg-bird",
     "gh-20261206-rss-sixers-notes"
   ],
-  "updatedAt": "2026-12-10T02:58:29+09:00",
+  "updatedAt": "2026-12-10T03:19:04+09:00",
   "version": 1
 };
