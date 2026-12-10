@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-gossip-brunson-wemby-toast",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "SAS"
+      ],
+      "headline": "ジェイレン・ブランソン、ビクター・ウェンバンヤマへの暴言乾杯映像に「肯定も否定もしない」",
+      "headlineEn": "Jalen Brunson on viral profane toast aimed at Victor Wembanyama: 'I cannot confirm or deny'",
+      "summary": "ファイナル優勝後に拡散した、ビクター・ウェンバンヤマへ向けた暴言入りの乾杯を主導したとされる映像について、ジェイレン・ブランソンはTime誌の取材に「あれが自分だとは肯定も否定もしない」と答えた。一方で「彼を尊敬している。コートでは何ができるか分かっている」とも語った。",
+      "summaryEn": "Asked about a viral clip seemingly showing him leading a profanity-laced toast against Victor Wembanyama after the Finals win, Jalen Brunson told Time, 'I cannot confirm or deny that was me that said that.' He added that he respects Wembanyama and knows what he is capable of on the court.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T17:21:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/jalen-brunson-addresses-viral-f-wemby-toast-after-finals-win",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-mourning-boo-yah-gala",
+      "level": "gossip",
+      "teams": [],
+      "headline": "アロンゾ・モーニング、慈善活動とがん研究支援でV Foundationのガラで表彰",
+      "headlineEn": "Alonzo Mourning honored at V Foundation Boo-Yah Gala for philanthropy and cancer advocacy",
+      "summary": "殿堂入り選手で前立腺がんのサバイバーでもあるアロンゾ・モーニングが、ニューヨークで開かれたV Foundationの年次Boo-Yahガラで、慈善活動とがん研究の啓発への貢献をたたえられ表彰された。",
+      "summaryEn": "Hall of Famer and prostate cancer survivor Alonzo Mourning was honored at the V Foundation's annual Boo-Yah Gala in Midtown Manhattan for his philanthropy and cancer research advocacy.",
+      "date": "2026-12-10",
+      "sourceName": "Spokane Tribune",
+      "url": "https://spokanetribune.com/stories/nba-legend-alonzo-mourning-honored-at-v-foundation-boo-yah-gala,2330857",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-duncan-food-bank",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ティム・ダンカン、地元フードバンクへ寄付を2倍マッチ　1ドルで21食分に",
+      "headlineEn": "Tim Duncan matches San Antonio Food Bank donations 2-for-1, turning $1 into 21 meals",
+      "summary": "ティム・ダンカンはホリデーシーズンにサンアントニオ・フードバンクと連携し、12月中の寄付を2倍にマッチする。寄付1ドルで地元の困窮家庭へ21食分を提供できるという。",
+      "summaryEn": "Tim Duncan is teaming up with the San Antonio Food Bank this holiday season and will match December donations 2-for-1, so every $1 donated provides 21 meals for local families in need.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T03:45:33+09:00",
+      "sourceName": "Spurs In Focus",
+      "url": "https://spursinfocus.substack.com/p/victor-wembanyama-makes-ny-times",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
       "level": "rumor",
       "teams": [],
@@ -2398,6 +2447,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T22:48:11+09:00",
+  "updatedAt": "2026-12-10T23:22:38+09:00",
   "version": 1
 }
