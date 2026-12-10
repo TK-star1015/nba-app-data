@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "id": "gh-20261211-giannis-probable-cavaliers",
+   "date": "2026-12-11",
+   "time": "08:30",
+   "ts": "2026-12-11T08:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ヤニス・アデトクンボ、11日（金）キャバリアーズ戦は出場見込みに格上げ　左足指の痛み",
+   "headlineEn": "Giannis Antetokounmpo upgraded to probable for Thursday vs. Cavaliers with left toe soreness",
+   "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米木曜（日本時間11日金曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）から出場見込み（プロバブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後6時30分版）でステータスが変更されたものである。",
+   "summaryEn": "Miami's Giannis Antetokounmpo (left toe soreness) has been upgraded from questionable to probable for Thursday's game against Cleveland (Friday JST). His status was changed on the NBA's official injury report (6:30 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
+   "id": "gh-20261211-matkovic-jordan-questionable-nets",
+   "date": "2026-12-11",
+   "time": "08:30",
+   "ts": "2026-12-11T08:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、11日（金）ネッツ戦は欠場へ　デアンドレ・ジョーダンは出場可能に",
+   "headlineEn": "Bennedict Mathurin, Karlo Matkovic out Thursday at Nets; DeAndre Jordan available",
+   "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱の痛み）が、米木曜（日本時間11日金曜）のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後6時30分版）で、両名とも出場微妙（クエスチョナブル）から欠場（Out）に格下げされた。一方、体調不良で出場微妙だったデアンドレ・ジョーダンは出場可能（アベイラブル）に格上げされた。",
+   "summaryEn": "New Orleans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles soreness) will miss Thursday's game at Brooklyn (Friday JST). Both were downgraded from questionable to out on the NBA's official injury report (6:30 p.m. ET edition, Dec. 10). DeAndre Jordan, who had been questionable with an illness, was upgraded to available.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261211-dybantsa-questionable-pacers",
    "date": "2026-12-11",
    "time": "08:00",
@@ -346,25 +384,6 @@
      "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-star-keldon-johnson-to-reportedly-miss-a-few-weeks-due-to-hamstring-injury-162104186.html"
     }
    ]
-  },
-  {
-   "id": "gh-20261211-matkovic-jordan-questionable-nets",
-   "date": "2026-12-11",
-   "time": "00:45",
-   "ts": "2026-12-11T00:45:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "NOP"
-   ],
-   "headline": "カルロ・マトコビッチ、11日（金）ネッツ戦は出場微妙に格下げ　左アキレス腱の痛み　デアンドレ・ジョーダンも体調不良で出場微妙",
-   "headlineEn": "Karlo Matkovic downgraded to questionable for Thursday at Nets with left Achilles soreness; DeAndre Jordan also questionable with illness",
-   "summary": "ペリカンズのカルロ・マトコビッチ（左アキレス腱の痛み）が、米木曜（日本時間11日金曜）のネッツ戦で出場見込み（プロバブル）から出場微妙（クエスチョナブル）に格下げされた。NBA公式インジャリーレポート（米東部時間12月10日午前10時45分版）では、デアンドレ・ジョーダン（体調不良）も新たに掲載され出場微妙となっている。ベネディクト・マサリン（左足底筋膜炎）も同戦は出場微妙のままとなっている。",
-   "summaryEn": "New Orleans' Karlo Matkovic (left Achilles soreness) was downgraded from probable to questionable for Thursday's game at Brooklyn (Friday JST). On the NBA's official injury report (10:45 a.m. ET edition, Dec. 10), DeAndre Jordan (illness) was also newly listed as questionable. Bennedict Mathurin (left plantar fasciitis) remains questionable for the game.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_45AM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261211-gossip-celtics-cup-jackets",
@@ -2489,6 +2508,6 @@
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T08:04:31+09:00",
+ "updatedAt": "2026-12-11T08:35:01+09:00",
  "version": 1
 }
