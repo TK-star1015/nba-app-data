@@ -1,54 +1,57 @@
 {
   "articles": [
     {
-      "id": "gh-20261210-gossip-eason-plaqueboymax",
-      "level": "gossip",
+      "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
+      "level": "rumor",
       "teams": [
-        "HOU"
+        "NOP",
+        "DAL"
       ],
-      "headline": "タリ・イーソン、人気配信者との1対1にあっさり2-0勝利",
-      "headlineEn": "Tari Eason quickly beats streamer PlaqueBoyMax 2-0 in 1-on-1",
-      "summary": "人気配信者PlaqueBoyMaxがアメン・トンプソンやタリ・イーソンらと配信で対面し、イーソンとの1対1に0-2で敗れた。イーソンが好チームにスパーズと答えたMaxの背中にボールを投げる場面もあった。",
-      "summaryEn": "Streamer PlaqueBoyMax met Amen Thompson and Tari Eason on stream and lost a 1-on-1 to Eason 2-0. Eason also threw a ball at Max's back after Max named the Spurs as his favorite team.",
+      "headline": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か　デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道",
+      "headlineEn": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole; Mavericks quietly hoping Dereck Lively II can return sometime in January",
       "date": "2026-12-10",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/us-streamers/plaqueboymax-grabs-the-rim-to-prove-lethal-shooter-wrong-then-loses-2-0-to-rockets-star-tari-eason-12442877",
-      "genre": "キラキラ",
-      "top": false
+      "time": "14:01",
+      "ts": "2026-12-10T14:01:54+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "マーク・スタインによると、7勝17敗のペリカンズはトレイ・マーフィーへの問い合わせを受け付けているものの、対価の要求水準は依然として非常に高く、満たすチームは現れていない。マーフィーとハーブ・ジョーンズへの関心が最も強い一方、球団が優先して放出したいのはベネディクト・マサリンとジョーダン・プールとされる。 マーク・スタインによると、マーベリックス内ではデレック・ライブリー2世が1月中のどこかで復帰できるのではないかという密かな期待がある。ライブリーは昨年12月にシーズン終了となる足の手術を受け、最近は非接触ドリルへの参加を許可された。",
+      "summaryEn": "According to Marc Stein, the 7-17 Pelicans are accepting calls on Trey Murphy but still have a very high trade threshold that no team has met. Murphy and Herbert Jones are drawing the most interest, while New Orleans would prefer to move Bennedict Mathurin and Jordan Poole. According to Marc Stein, there is a whispered hope within the Mavericks that Dereck Lively II can return sometime in January. Lively underwent season-ending foot surgery last December and was recently cleared for non-contact drills.",
+      "roomHeads": {
+        "NOP": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か",
+        "DAL": "デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道"
+      },
+      "roomHeadsEn": {
+        "NOP": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole",
+        "DAL": "Mavericks quietly hoping Dereck Lively II can return sometime in January"
+      }
     },
     {
-      "id": "gh-20261210-gossip-kerr-gambling-abuse",
-      "level": "gossip",
+      "id": "gh-20261210-brook-lopez-asking-price-stein",
+      "level": "rumor",
       "teams": [
-        "GSW"
+        "LAC"
       ],
-      "headline": "スティーブ・カーHC、賭け絡みのSNS中傷に「ひどいものだ」",
-      "headlineEn": "Steve Kerr calls gambling-fueled social media abuse 'terrible'",
-      "summary": "スティーブ・カーHCは、試合に賭けた人々から選手へ届くSNSの悪質な投稿について「ひどいものだ」と語った。自身も交代策で賭けを台無しにされたと責めるメールを受け取ったという。",
-      "summaryEn": "Steve Kerr called the nasty social media posts players receive from people who bet on games 'terrible.' He said he has also received emails blaming his substitution patterns for ruining bets.",
+      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を要求と報道",
+      "headlineEn": "Clippers seeking first-round pick for Brook Lopez, per report",
       "date": "2026-12-10",
-      "ts": "2026-12-10T10:27:00+09:00",
-      "sourceName": "Golden State Of Mind",
-      "url": "https://www.goldenstateofmind.com/warriors-news/24481003/steve-kerr-comments-on-sports-gambling-its-terrible",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-lebron-december-promise",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、キャンプで冗談「12月まで持たせてくれ」",
-      "headlineEn": "LeBron joked in camp: 'Just give me to December'",
-      "summary": "ケンタビアス・コールドウェル＝ポープによると、レブロン・ジェームズはトレーニングキャンプで冗談交じりに「12月まで持たせてくれれば大丈夫だ」と話していたという。",
-      "summaryEn": "Kentavious Caldwell-Pope said LeBron James jokingly told teammates in training camp to just give him until December and he would be alright.",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T15:43:07+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/kentavious-caldwell-pope-recalls-lebron-james-training-camp-promise-to-sixers",
-      "genre": "舞台裏",
-      "top": false
+      "time": "13:28",
+      "ts": "2026-12-10T13:28:29+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/clippers-asking-price-brook-lopez/781787",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリッパーズはブルック・ロペスのトレード対価として1巡目指名権を求めていると、マーク・スタイン記者が報じた。同チームは2月11日のトレード期限に向けて売り手に回ることが確実視されている。ロペスは契約最終年で年俸920万ドル、今季平均14.0得点・5.5リバウンドを記録している。",
+      "summaryEn": "The Clippers are seeking a first-round draft pick in exchange for Brook Lopez, Marc Stein reported. The team is expected to be a certain seller ahead of the Feb. 11 trade deadline. Lopez is in the final year of his contract at $9.2 million and is averaging 14.0 points and 5.5 rebounds this season.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
+        }
+      ]
     },
     {
       "id": "gh-20261210-jalen-smith-bulls-asking-price",
@@ -98,6 +101,44 @@
           "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261210-chris-paul-lakers-front-office",
+      "level": "rumor",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "クリス・ポール、レイカーズのフロント入りが見込まれると報道",
+      "headlineEn": "Chris Paul expected to join Lakers front office, per report",
+      "date": "2026-12-10",
+      "time": "11:51",
+      "ts": "2026-12-10T11:51:04+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/chris-paul-join-nba-team-lakers/781768",
+      "reporter": "John Ireland",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPN LAのジョン・アイルランド氏によると、引退したクリス・ポールはレイカーズのフロント入りが見込まれている。ポールは新共同オーナー就任見通しのボブ・アイガー氏と親しく、業界ではレイカーズがポールに役職を用意すると見られている。正式発表は出ていない。",
+      "summaryEn": "Chris Paul is expected to join the Los Angeles Lakers' front office, according to John Ireland of ESPN LA. Paul is close with incoming co-owner Bob Iger, and the industry expectation is that the Lakers will find a role for him. No official announcement has been made."
+    },
+    {
+      "id": "gh-20261210-rss-jazz-notes-hardy-george",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャズのウィル・ハーディーHC、6勝18敗で勝利への重圧　キヨンテ・ジョージは信頼を表明",
+      "headlineEn": "Jazz coach Will Hardy feeling pressure amid 6-18 start; Keyonte George backs him",
+      "date": "2026-12-10",
+      "time": "11:36",
+      "ts": "2026-12-10T11:36:05+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jazz-notes-hardy-george-markkanen-sales-tax.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ジャズは6勝18敗と苦しみ、ウィル・ハーディーHCは5年目で初めて勝利を期待される立場となり、重圧は日常にあると話した。一方でキヨンテ・ジョージは選手たちがハーディーHCへの信頼を失っていないと述べ、別のHCは望まないと語った。直近4試合で3勝し、守備レーティングは昨季29位から18位へ改善している。",
+      "summaryEn": "The Jazz are 6-18, and coach Will Hardy said pressure is part of the job in his fifth season, the first in which he has really been expected to win. Keyonte George said the players have not lost faith in Hardy and would not ask for another head coach. Utah has won three of its last four games and climbed to 18th in defensive rating after ranking 29th last season."
     },
     {
       "id": "gh-20261210-lauri-markkanen-questionable-lakers",
@@ -687,6 +728,56 @@
       "top": false,
       "summary": "Sporticoが更新した世界100大スポーツ球団の価値ランキングで、NBAの30球団すべてがトップ80に入った。ウォリアーズが145億ドル、ニックスが128億ドル、レイカーズが125億ドルでいずれもトップ5に入っている。記事ではラスベガスの拡張候補地を視察したアダム・シルバーコミッショナーの動きなどもまとめている。",
       "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
+    },
+    {
+      "id": "gh-20261210-gossip-eason-plaqueboymax",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "タリ・イーソン、人気配信者との1対1にあっさり2-0勝利",
+      "headlineEn": "Tari Eason quickly beats streamer PlaqueBoyMax 2-0 in 1-on-1",
+      "summary": "人気配信者PlaqueBoyMaxがアメン・トンプソンやタリ・イーソンらと配信で対面し、イーソンとの1対1に0-2で敗れた。イーソンが好チームにスパーズと答えたMaxの背中にボールを投げる場面もあった。",
+      "summaryEn": "Streamer PlaqueBoyMax met Amen Thompson and Tari Eason on stream and lost a 1-on-1 to Eason 2-0. Eason also threw a ball at Max's back after Max named the Spurs as his favorite team.",
+      "date": "2026-12-10",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/us-streamers/plaqueboymax-grabs-the-rim-to-prove-lethal-shooter-wrong-then-loses-2-0-to-rockets-star-tari-eason-12442877",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-kerr-gambling-abuse",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "スティーブ・カーHC、賭け絡みのSNS中傷に「ひどいものだ」",
+      "headlineEn": "Steve Kerr calls gambling-fueled social media abuse 'terrible'",
+      "summary": "スティーブ・カーHCは、試合に賭けた人々から選手へ届くSNSの悪質な投稿について「ひどいものだ」と語った。自身も交代策で賭けを台無しにされたと責めるメールを受け取ったという。",
+      "summaryEn": "Steve Kerr called the nasty social media posts players receive from people who bet on games 'terrible.' He said he has also received emails blaming his substitution patterns for ruining bets.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T10:27:00+09:00",
+      "sourceName": "Golden State Of Mind",
+      "url": "https://www.goldenstateofmind.com/warriors-news/24481003/steve-kerr-comments-on-sports-gambling-its-terrible",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-lebron-december-promise",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、キャンプで冗談「12月まで持たせてくれ」",
+      "headlineEn": "LeBron joked in camp: 'Just give me to December'",
+      "summary": "ケンタビアス・コールドウェル＝ポープによると、レブロン・ジェームズはトレーニングキャンプで冗談交じりに「12月まで持たせてくれれば大丈夫だ」と話していたという。",
+      "summaryEn": "Kentavious Caldwell-Pope said LeBron James jokingly told teammates in training camp to just give him until December and he would be alright.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T15:43:07+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/kentavious-caldwell-pope-recalls-lebron-james-training-camp-promise-to-sixers",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261210-gossip-brunson-mom-wembanyama",
@@ -2086,171 +2177,6 @@
       "top": false
     },
     {
-      "id": "gh-20261208-beekman-waived-wizards",
-      "level": "official",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表",
-      "headlineEn": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract",
-      "date": "2026-12-08",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "category": "契約",
-      "top": false,
-      "minor": true,
-      "summary": "ワシントン・ウィザーズはガードのリース・ビークマンを解雇したと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ジョン・ウコマドゥとのツーウェイ契約に向け、枠を空けるためビークマンを解雇する予定だと伝えていた。 ワシントン・ウィザーズはジョン・ウコマドゥとツーウェイ契約を結んだと、NBA公式トランザクションに記録された。マイケル・スコット記者は先に、ウコマドゥに複数のツーウェイ契約のオファーがあったこと、枠を空けるためリース・ビークマンを解雇する予定だと伝えていた。",
-      "summaryEn": "The Washington Wizards have waived guard Reece Beekman, according to the NBA's official transactions log. Michael Scotto previously reported that Washington planned to waive Beekman to create room for John Ukomadu's two-way contract. The Washington Wizards have signed John Ukomadu to a two-way contract, according to the NBA's official transactions log. Michael Scotto previously reported that Ukomadu had multiple two-way offers and that Washington planned to waive Reece Beekman to create room.",
-      "roomHeads": {
-        "WAS": "ウィザーズ、リース・ビークマンを解雇　ウィザーズ、ジョン・ウコマドゥとツーウェイ契約を正式発表"
-      },
-      "roomHeadsEn": {
-        "WAS": "Wizards waive Reece Beekman; Wizards officially sign John Ukomadu to two-way contract"
-      },
-      "related": [
-        {
-          "label": "Michael Scotto",
-          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n44lekikms2z"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-gossip-stephen-a-defends-hart",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "S・A・スミス、物議のジョシュ・ハートを擁護「無礼な意図はなかった」",
-      "headlineEn": "Stephen A. Smith defends Josh Hart over controversial podcast comments",
-      "summary": "ジョシュ・ハートはポッドキャストでの発言について妻シャノンと黒人女性に謝罪したが、S・A・スミスは「説明が足りなかっただけで、無礼な意図はなかった」と擁護した。問題の場面は番組の動画から削除されている。",
-      "summaryEn": "Josh Hart apologized to his wife Shannon and to Black women for his podcast comments, but Stephen A. Smith defended him, saying he simply failed to elaborate and meant no disrespect. The exchange was cut from the show's video upload.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T19:56:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/stephen-a-smith-defends-josh-hart-over-black-wife-comments",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-pinson-rips-cavs",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "テオ・ピンソン、キャバリアーズの弱腰を批判「いい人ばかりのチーム」",
-      "headlineEn": "Theo Pinson rips Cavaliers for lack of toughness: 'A bunch of nice guys'",
-      "summary": "テオ・ピンソンは、アンソニー・ブラックがドノバン・ミッチェルを倒して跨いでも誰も反応しなかった場面を挙げ、「このチームにはタフさがない。いい人ばかりだ」とポッドキャストで批判した。",
-      "summaryEn": "Theo Pinson pointed to Anthony Black knocking Donovan Mitchell down and stepping over him with no response, saying on a podcast that the Cavaliers have no toughness and are 'a bunch of nice guys.'",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T22:38:48+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/theo_pinson_rips_cavs_for_lack_of_toughness_a_bunch_of_nice_guys/s1_17038_44681812",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-poole-green-embrace",
-      "level": "gossip",
-      "teams": [
-        "NOP",
-        "GSW"
-      ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーン、試合後に抱擁　ファンは復帰を期待",
-      "headlineEn": "Jordan Poole and Draymond Green embrace after game as fans hope for a Warriors return",
-      "summary": "ウォリアーズ戦の試合後、ジョーダン・プールとドレイモンド・グリーンがコート上で握手と抱擁を交わした。4年以上前の練習中の殴打事件を経た2人の姿に、ファンからはウォリアーズ復帰を期待する声が上がった。",
-      "summaryEn": "Jordan Poole and Draymond Green exchanged a dap and a hug on the court after the Warriors-Pelicans game. More than four years after Green punched Poole at practice, fans reacted by hoping for a Warriors homecoming.",
-      "date": "2026-12-08",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/fans-predict-jordan-poole-warriors-return/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-haliburton-finger-plea",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、中指を立て話題に「罰金はやめて」と弁明",
-      "headlineEn": "Tyrese Haliburton pleads 'don't fine me' after viral middle-finger moment",
-      "summary": "タイリース・ハリバートンは3ポイント成功後に中指を立てて話題になったが、試合後に「ベンチに指が大丈夫だと見せていただけ。罰金はやめてほしい」と笑って弁明した。指は第2クォーターに痛めて包帯を巻いていた。",
-      "summaryEn": "Tyrese Haliburton went viral for raising his middle finger after a 3-pointer, then jokingly pleaded after the game that he was only showing the bench his finger was fine and asked the NBA not to fine him. He had hurt the finger in the second quarter and returned with it wrapped.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T14:40:32+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/indiana-pacers/tyrese-haliburton-makes-hilarious-plea-to-nba-after-viral-middle-finger-moment/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-avdija-lillard-healthy",
-      "level": "gossip",
-      "teams": [
-        "POR"
-      ],
-      "headline": "デニ・アヴディヤ、デイミアン・リラードとの口論は「健全な議論」と説明",
-      "headlineEn": "Deni Avdija calls sideline blow-up with Damian Lillard a 'healthy' discussion",
-      "summary": "デニ・アヴディヤは、タイムアウト中にデイミアン・リラードと激しく言い合った場面について「家族のようなもので、健全な議論や口論もある。アリーナがうるさくて立ち上がった」と説明した。2人とも勝ちたい気持ちは同じだと語った。",
-      "summaryEn": "Deni Avdija downplayed his heated timeout exchange with Damian Lillard, calling the team a family where healthy discussions and arguments happen and saying he stood up because the gym was loud. He added that both of them want to win.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T10:08:44+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/deni_avdija_speaks_out_on_his_sideline_blow_up_with_damian_lillard/s1_127_44680073",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-quickley-viral-video",
-      "level": "gossip",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "イマニュエル・クイックリー、深夜外出の動画拡散で批判　警備員は撮影者に削除要求",
-      "headlineEn": "Immanuel Quickley faces backlash over viral late-night video as security asks filmer to delete it",
-      "summary": "トロントで女性3人を黒いSUVへ案内する様子とみられる動画が拡散し、撮影に気づいたイマニュエル・クイックリーが警備員を向かわせたと報じられた。警備員は動画の削除と配信終了を求めたが、女性たちとの関係やチーム規定違反は確認されておらず、本人とラプターズの公の反応も月曜午後時点でなかった。",
-      "summaryEn": "A widely shared video appeared to show Immanuel Quickley ushering three women into a black SUV in Toronto before directing security toward the person filming. Security asked for the video to be deleted and the livestream ended, but the footage did not establish Quickley's relationship with the women or any team-policy violation, and neither he nor the Raptors had publicly responded by Monday afternoon.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T03:17:31+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/toronto-raptors/raptors-immanuel-quickley-viral-video-controversy/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-ayesha-curry-broadway",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "アイーシャ・カリー、ブロードウェイ『シカゴ』主演へ　ステフィン・カリーも応援",
-      "headlineEn": "Ayesha Curry to make Broadway debut starring in 'Chicago,' with Stephen Curry cheering her on",
-      "summary": "ステフィン・カリーの妻アイーシャ・カリーが、2027年2月8日から3月21日までブロードウェイ『シカゴ』で主役ロキシー・ハートを演じ、舞台デビューすることが発表された。ステフィン・カリーもInstagramで妻を応援する投稿をした。",
-      "summaryEn": "Ayesha Curry will make her Broadway debut as Roxie Hart in Chicago from Feb. 8 to March 21, 2027. Her husband, Stephen Curry, also posted on Instagram to support her.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T02:24:00+09:00",
-      "sourceName": "Parade",
-      "url": "https://parade.com/news/ayesha-curry-to-make-broadway-debut-in-chicago",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-mclaughlin-heartbroken-fan",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ジョーダン・マクラフリン、失恋したスパーズファンへ慰めのメッセージ",
-      "headlineEn": "Jordan McLaughlin sends consolation message to heartbroken Spurs fan",
-      "summary": "失恋したスパーズファンの母親がCameoを通じて依頼し、ジョーダン・マクラフリンが慰めのメッセージを送った。ファンはそのメッセージをXで共有した。",
-      "summaryEn": "Jordan McLaughlin sent a consolation message through Cameo after the mother of a heartbroken Spurs fan requested one. The fan shared the message on X.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T00:15:56+09:00",
-      "sourceName": "Pounding The Rock",
-      "url": "https://www.poundingtherock.com/spurs-discussion-threads/111531/open-thread-jordan-mclaughlins-message-to-a-heartbroken-spurs-fan",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "category": "話題",
       "date": "2026-12-02",
       "headline": "ネッツのオーナー、ツァイ氏がAIチップ密輸疑惑の中心に　FOSが調査報道",
@@ -2401,97 +2327,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261210-rss-jazz-notes-hardy-george",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジャズのウィル・ハーディーHC、6勝18敗で勝利への重圧　キヨンテ・ジョージは信頼を表明",
-      "headlineEn": "Jazz coach Will Hardy feeling pressure amid 6-18 start; Keyonte George backs him",
-      "date": "2026-12-10",
-      "time": "11:36",
-      "ts": "2026-12-10T11:36:05+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/jazz-notes-hardy-george-markkanen-sales-tax.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ジャズは6勝18敗と苦しみ、ウィル・ハーディーHCは5年目で初めて勝利を期待される立場となり、重圧は日常にあると話した。一方でキヨンテ・ジョージは選手たちがハーディーHCへの信頼を失っていないと述べ、別のHCは望まないと語った。直近4試合で3勝し、守備レーティングは昨季29位から18位へ改善している。",
-      "summaryEn": "The Jazz are 6-18, and coach Will Hardy said pressure is part of the job in his fifth season, the first in which he has really been expected to win. Keyonte George said the players have not lost faith in Hardy and would not ask for another head coach. Utah has won three of its last four games and climbed to 18th in defensive rating after ranking 29th last season."
-    },
-    {
-      "id": "gh-20261210-chris-paul-lakers-front-office",
-      "level": "rumor",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "クリス・ポール、レイカーズのフロント入りが見込まれると報道",
-      "headlineEn": "Chris Paul expected to join Lakers front office, per report",
-      "date": "2026-12-10",
-      "time": "11:51",
-      "ts": "2026-12-10T11:51:04+09:00",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/chris-paul-join-nba-team-lakers/781768",
-      "reporter": "John Ireland",
-      "category": "話題",
-      "top": false,
-      "summary": "ESPN LAのジョン・アイルランド氏によると、引退したクリス・ポールはレイカーズのフロント入りが見込まれている。ポールは新共同オーナー就任見通しのボブ・アイガー氏と親しく、業界ではレイカーズがポールに役職を用意すると見られている。正式発表は出ていない。",
-      "summaryEn": "Chris Paul is expected to join the Los Angeles Lakers' front office, according to John Ireland of ESPN LA. Paul is close with incoming co-owner Bob Iger, and the industry expectation is that the Lakers will find a role for him. No official announcement has been made."
-    },
-    {
-      "id": "gh-20261210-brook-lopez-asking-price-stein",
-      "level": "rumor",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を要求と報道",
-      "headlineEn": "Clippers seeking first-round pick for Brook Lopez, per report",
-      "date": "2026-12-10",
-      "time": "13:28",
-      "ts": "2026-12-10T13:28:29+09:00",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/clippers-asking-price-brook-lopez/781787",
-      "reporter": "Marc Stein",
-      "category": "トレード",
-      "top": false,
-      "summary": "クリッパーズはブルック・ロペスのトレード対価として1巡目指名権を求めていると、マーク・スタイン記者が報じた。同チームは2月11日のトレード期限に向けて売り手に回ることが確実視されている。ロペスは契約最終年で年俸920万ドル、今季平均14.0得点・5.5リバウンドを記録している。",
-      "summaryEn": "The Clippers are seeking a first-round draft pick in exchange for Brook Lopez, Marc Stein reported. The team is expected to be a certain seller ahead of the Feb. 11 trade deadline. Lopez is in the final year of his contract at $9.2 million and is averaging 14.0 points and 5.5 rebounds this season.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
-      "level": "rumor",
-      "teams": [
-        "NOP",
-        "DAL"
-      ],
-      "headline": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か　デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道",
-      "headlineEn": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole; Mavericks quietly hoping Dereck Lively II can return sometime in January",
-      "date": "2026-12-10",
-      "time": "14:01",
-      "ts": "2026-12-10T14:01:54+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
-      "reporter": "Marc Stein",
-      "category": "トレード",
-      "top": false,
-      "summary": "マーク・スタインによると、7勝17敗のペリカンズはトレイ・マーフィーへの問い合わせを受け付けているものの、対価の要求水準は依然として非常に高く、満たすチームは現れていない。マーフィーとハーブ・ジョーンズへの関心が最も強い一方、球団が優先して放出したいのはベネディクト・マサリンとジョーダン・プールとされる。 マーク・スタインによると、マーベリックス内ではデレック・ライブリー2世が1月中のどこかで復帰できるのではないかという密かな期待がある。ライブリーは昨年12月にシーズン終了となる足の手術を受け、最近は非接触ドリルへの参加を許可された。",
-      "summaryEn": "According to Marc Stein, the 7-17 Pelicans are accepting calls on Trey Murphy but still have a very high trade threshold that no team has met. Murphy and Herbert Jones are drawing the most interest, while New Orleans would prefer to move Bennedict Mathurin and Jordan Poole. According to Marc Stein, there is a whispered hope within the Mavericks that Dereck Lively II can return sometime in January. Lively underwent season-ending foot surgery last December and was recently cleared for non-contact drills.",
-      "roomHeads": {
-        "NOP": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か",
-        "DAL": "デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道"
-      },
-      "roomHeadsEn": {
-        "NOP": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole",
-        "DAL": "Mavericks quietly hoping Dereck Lively II can return sometime in January"
-      }
     }
   ],
   "retracted": [
