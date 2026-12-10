@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T04:15:00+09:00",
- "edition": "2026-12-10_02_15PM",
+ "updatedAt": "2026-12-11T04:45:00+09:00",
+ "edition": "2026-12-10_02_45PM",
  "teams": {
   "CHI": [
    {
@@ -771,6 +771,14 @@
     "lastSeen": "2026-12-11"
    },
    {
+    "name": "ジョアン・ベリンガー",
+    "nameEn": "Joan Beringer",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-11"
+   },
+   {
     "name": "ラメロ・ボール",
     "nameEn": "LaMelo Ball",
     "status": "Out",
@@ -789,22 +797,6 @@
     "lastSeen": "2026-12-03",
     "outlook": "復帰は12月6日頃の見通し（ESPN推定）",
     "outlookEn": "Expected to return around Dec. 6 (ESPN estimate)"
-   },
-   {
-    "name": "ジョアン・ベリンガー",
-    "nameEn": "Joan Beringer",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "テレンス・シャノンJr.",
-    "nameEn": "Terrence Shannon Jr",
-    "status": "Questionable",
-    "reason": "Left Knee Contusion / Bone Bruise",
-    "reasonJa": "左膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-11"
    }
   ],
   "SAC": [
