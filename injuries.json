@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T05:45:00+09:00",
- "edition": "2026-12-10_03_45PM",
+ "updatedAt": "2026-12-11T06:45:00+09:00",
+ "edition": "2026-12-10_04_45PM",
  "teams": {
   "CHI": [
    {
@@ -66,7 +66,9 @@
     "status": "Out",
     "reason": "Right Knee Tendinopathy",
     "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-11",
+    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
    },
    {
     "name": "ジェイレン・デューレン",
@@ -287,7 +289,7 @@
    {
     "name": "OG・アヌノビー",
     "nameEn": "OG Anunoby",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Hamstring Tightness",
     "reasonJa": "右ハムストリングの張り",
     "lastSeen": "2026-12-11"
