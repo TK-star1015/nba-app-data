@@ -1,6 +1,84 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261210-klay-thompson-side-work",
+   "level": "official",
+   "teams": [
+    "MIA",
+    "CLE"
+   ],
+   "headline": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫　マリーク・トーマスは欠場",
+   "headlineEn": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain; Meleek Thomas out",
+   "date": "2026-12-11",
+   "time": "08:45",
+   "ts": "2026-12-11T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "ヒートのクレイ・トンプソン（左足首の捻挫）が、NBA公式インジャリーレポートで出場微妙から出場可能（アベイラブル）に格上げされた。ペイサーズ戦で左足首をひねって途中退場し、前日の練習は別メニューで調整していた。キャバリアーズではマリーク・トーマス（体調不良）が出場困難から欠場（アウト）に格下げされた（米東部時間12月10日午後6時45分版）。",
+   "summaryEn": "Miami's Klay Thompson (left ankle sprain) was upgraded from questionable to available on the NBA's official injury report for Thursday's game against Cleveland. He had exited against Indiana after rolling his left ankle and worked off to the side at the previous day's practice. For Cleveland, Meleek Thomas (illness) was downgraded from doubtful to out (6:45 p.m. ET edition, Dec. 10).",
+   "roomHeads": {
+    "MIA": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫",
+    "CLE": "マリーク・トーマス、11日（金）ヒート戦は欠場　体調不良"
+   },
+   "roomHeadsEn": {
+    "MIA": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain",
+    "CLE": "Meleek Thomas out Thursday at Heat with illness"
+   },
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/klay-thompson-injury-working-on-side-542882"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261210-rj-barrett-questionable-bucks",
+   "date": "2026-12-11",
+   "time": "08:45",
+   "ts": "2026-12-11T08:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "RJ・バレット、11日（金）バックス戦は出場可能へ　復帰に向けたコンディション調整",
+   "headlineEn": "RJ Barrett available Thursday at Bucks in return-to-competition reconditioning",
+   "summary": "ラプターズのRJ・バレット（復帰に向けたコンディション調整）が、NBA公式インジャリーレポート（米東部時間12月10日午後6時45分版）で出場微妙から出場可能（アベイラブル）に格上げされた。右ハムストリングの肉離れで離脱し、水曜の練習にはフル参加していた。米木曜（日本時間11日金曜）のバックス戦で復帰できる見通しとなった。",
+   "summaryEn": "Toronto's RJ Barrett (return to competition reconditioning) was upgraded from questionable to available on the NBA's official injury report (6:45 p.m. ET edition, Dec. 10). He had missed time with a right hamstring strain and practiced in full on Wednesday, and is now set to return Thursday at Milwaukee (Friday JST).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
+   "id": "gh-20261210-mobley-probable-mathurin-questionable",
+   "date": "2026-12-11",
+   "time": "08:45",
+   "ts": "2026-12-11T08:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モーブリー、11日（金）ヒート戦は出場可能へ　左足親指の捻挫",
+   "headlineEn": "Evan Mobley available Thursday at Heat with left great toe sprain",
+   "summary": "キャバリアーズのエバン・モーブリー（左足親指の捻挫）が、NBA公式インジャリーレポート（米東部時間12月10日午後6時45分版）で出場見込みから出場可能（アベイラブル）に格上げされた。米木曜（日本時間11日金曜）のヒート戦に出場できる見通しとなった。",
+   "summaryEn": "Cleveland's Evan Mobley (left great toe sprain) was upgraded from probable to available on the NBA's official injury report (6:45 p.m. ET edition, Dec. 10) for Thursday's game at Miami (Friday JST).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+   "top": false,
+   "minor": true,
+   "roomHeads": {
+    "CLE": "エバン・モーブリー、11日（金）ヒート戦は出場可能へ　左足親指の捻挫"
+   },
+   "roomHeadsEn": {
+    "CLE": "Evan Mobley available Thursday at Heat with left great toe sprain"
+   }
+  },
+  {
    "id": "gh-20261211-giannis-probable-cavaliers",
    "date": "2026-12-11",
    "time": "08:30",
@@ -58,24 +136,43 @@ window.NBA_FEED = {
    "minor": true
   },
   {
-   "id": "gh-20261211-caleb-wilson-not-cleared-contact",
+   "id": "gh-20261211-knueppel-no-return-timeline",
    "level": "reported",
    "teams": [
-    "CHI"
+    "CHA"
    ],
-   "headline": "ケイレブ・ウィルソン、右手骨折から1週間以上ドリブル・シュート等の調整も接触練習は未許可",
-   "headlineEn": "Caleb Wilson doing dribbling, shooting and conditioning for over a week but not yet cleared for contact",
+   "headline": "コン・カニップル、左ハムストリング負傷の復帰時期は未定とリーHC",
+   "headlineEn": "Kon Knueppel has no return timeline from left hamstring injury, coach Lee says",
    "date": "2026-12-11",
-   "time": "01:41",
-   "ts": "2026-12-11T01:41:46+09:00",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956",
-   "reporter": "K.C. Johnson",
+   "time": "07:37",
+   "ts": "2026-12-11T07:37:50+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/lee-knueppel-hamstring-lacks-return-timeline",
+   "reporter": "Charles Lee",
    "category": "怪我",
-   "minor": true,
    "top": false,
-   "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Sports NetworkのK.C.ジョンソン記者が伝えた。接触練習に進んでいないため、復帰時期は週単位の見通しにとどまる。",
-   "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reported. With contact work still ahead, Wilson can be considered week-to-week."
+   "minor": true,
+   "summary": "ホーネッツのチャールズ・リーHCは、左ハムストリングを痛めているコン・カニップルについて、復帰時期は未定だと明かした。カニップルはトレーニングキャンプを欠場し、11月4日のシーズンデビュー戦で同じ箇所を再負傷して以降、試合に出ていない。",
+   "summaryEn": "Hornets head coach Charles Lee said Kon Knueppel has no return timeline as he recovers from a left hamstring injury. Knueppel missed training camp, re-injured the hamstring in his season debut on November 4, and has not played since."
+  },
+  {
+   "id": "gh-20261211-adem-bona-available-pistons",
+   "date": "2026-12-11",
+   "time": "07:30",
+   "ts": "2026-12-11T07:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "アデム・ボナ、11日（金）ピストンズ戦は出場可能へ　頸椎の痛み",
+   "headlineEn": "Adem Bona available Thursday vs. Pistons with cervical spine soreness",
+   "summary": "76ersのアデム・ボナが、頸椎の痛みを抱えながらも米木曜（日本時間11日金曜）のピストンズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月10日午後5時30分版）で、出場見込み（Probable）から出場可能（Available）に格上げされた。",
+   "summaryEn": "The 76ers' Adem Bona is available for Thursday's game against Detroit (Friday JST) despite cervical spine soreness. He was upgraded from probable to available on the NBA's official injury report (5:30 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30PM.pdf",
+   "top": false,
+   "minor": true
   },
   {
    "id": "gh-20261211-jaylen-brown-not-quite-ready-nurse",
@@ -96,25 +193,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "シクサーズのニック・ナーセHCは試合前、ジェイレン・ブラウンとディーン・ウェイドがこの日ワークアウトを行ったと明かした。ブラウンは前日の練習を「かなり良い」状態で終えたものの、左ハムストリング負傷からの復帰は「まだ少し早い」という。ウェイドは体調不良で直近3日間欠場しており、ナーセHCは早期の復帰を期待している。",
    "summaryEn": "76ers head coach Nick Nurse said before the game that Jaylen Brown and Dean Wade worked out on Thursday. Brown came out of Wednesday's practice \"pretty good\" but is \"just not quite ready yet\" to return from his left hamstring injury. Wade had been out the previous three days with an illness, and Nurse hopes he is back soon."
-  },
-  {
-   "id": "gh-20261211-adem-bona-available-pistons",
-   "date": "2026-12-11",
-   "time": "07:30",
-   "ts": "2026-12-11T07:30:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "アデム・ボナ、11日（金）ピストンズ戦は出場可能へ　頸椎の痛み",
-   "headlineEn": "Adem Bona available Thursday vs. Pistons with cervical spine soreness",
-   "summary": "76ersのアデム・ボナが、頸椎の痛みを抱えながらも米木曜（日本時間11日金曜）のピストンズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月10日午後5時30分版）で、出場見込み（Probable）から出場可能（Available）に格上げされた。",
-   "summaryEn": "The 76ers' Adem Bona is available for Thursday's game against Detroit (Friday JST) despite cervical spine soreness. He was upgraded from probable to available on the NBA's official injury report (5:30 p.m. ET edition, Dec. 10).",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261211-og-anunoby-out-hornets",
@@ -272,6 +350,23 @@ window.NBA_FEED = {
    ]
   },
   {
+   "id": "gh-20261211-gossip-celtics-cup-jackets",
+   "level": "gossip",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ジェイソン・テイタムらセルティックス、NBAカップ決勝前に特製レターマンジャケットを受け取る",
+   "headlineEn": "Jayson Tatum and Celtics receive custom NBA Cup letterman jackets before final",
+   "summary": "ジェイソン・テイタムらセルティックスは、NBAカップ決勝の舞台インディアナポリスに到着した際、特製のNBAカップ・レターマンジャケットを受け取った。決勝ではスパーズと対戦し、球団初のNBAカップ制覇を目指す。",
+   "summaryEn": "Jayson Tatum and the Celtics received customized NBA Cup letterman jackets upon arriving in Indianapolis for the NBA Cup championship game. Boston will face the Spurs with a chance at the franchise's first NBA Cup title.",
+   "date": "2026-12-11",
+   "ts": "2026-12-11T03:52:00+09:00",
+   "sourceName": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/boston-celtics/jayson-tatum-celtics-get-special-surprise-ahead-of-nba-cup-finals",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "id": "gh-20261211-rss-rookie-rankings-lendeborg-dybantsa-acuff",
    "level": "rumor",
    "provisional": true,
@@ -287,40 +382,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "シーズンの4分の1が終わった時点で、Yahoo SportsがNBAルーキーランキングのトップ10を更新した。ヤクセル・レンデボルグ、AJ・ディバンサ、ダリウス・エイカフJr.が順位を上げているとしている。",
    "summaryEn": "With one quarter of the season complete, Yahoo Sports updated its NBA rookie top 10. Yaxel Lendeborg, AJ Dybantsa and Darius Acuff Jr. are on the rise in the rankings."
-  },
-  {
-   "id": "gh-20261210-klay-thompson-side-work",
-   "level": "official",
-   "teams": [
-    "MIA",
-    "CLE"
-   ],
-   "headline": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫　マリーク・トーマスは出場困難",
-   "headlineEn": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain; Meleek Thomas doubtful",
-   "date": "2026-12-11",
-   "time": "03:00",
-   "ts": "2026-12-11T03:00:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_01_00PM.pdf",
-   "category": "怪我",
-   "minor": true,
-   "top": false,
-   "summary": "ヒートのクレイ・トンプソン（左足首の捻挫）が、NBA公式インジャリーレポート（米東部時間12月10日午後1時版）で出場微妙から出場可能（アベイラブル）に格上げされた。ペイサーズ戦で左足首をひねって途中退場し、前日の練習は別メニューで調整していた。キャバリアーズではマリーク・トーマス（体調不良）が出場微妙から出場困難（ダウトフル）に格下げされた。",
-   "summaryEn": "Miami's Klay Thompson (left ankle sprain) was upgraded from questionable to available on the NBA's official injury report (1 p.m. ET edition, Dec. 10) for Thursday's game against Cleveland. He had exited against Indiana after rolling his left ankle and worked off to the side at the previous day's practice. For Cleveland, Meleek Thomas (illness) was downgraded from questionable to doubtful.",
-   "roomHeads": {
-    "MIA": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫",
-    "CLE": "マリーク・トーマス、11日（金）ヒート戦は出場困難へ　体調不良"
-   },
-   "roomHeadsEn": {
-    "MIA": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain",
-    "CLE": "Meleek Thomas doubtful Thursday at Heat with illness"
-   },
-   "related": [
-    {
-     "label": "RotoWire",
-     "url": "https://www.rotowire.com/basketball/headlines/klay-thompson-injury-working-on-side-542882"
-    }
-   ]
   },
   {
    "id": "gh-20261211-isaiah-stewart-fined-60000-no-suspension",
@@ -361,6 +422,26 @@ window.NBA_FEED = {
    "minor": true
   },
   {
+   "id": "gh-20261211-caleb-wilson-not-cleared-contact",
+   "level": "reported",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ケイレブ・ウィルソン、右手骨折から1週間以上ドリブル・シュート等の調整も接触練習は未許可",
+   "headlineEn": "Caleb Wilson doing dribbling, shooting and conditioning for over a week but not yet cleared for contact",
+   "date": "2026-12-11",
+   "time": "01:41",
+   "ts": "2026-12-11T01:41:46+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956",
+   "reporter": "K.C. Johnson",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Sports NetworkのK.C.ジョンソン記者が伝えた。接触練習に進んでいないため、復帰時期は週単位の見通しにとどまる。",
+   "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reported. With contact work still ahead, Wilson can be considered week-to-week."
+  },
+  {
    "id": "gh-20261211-keldon-johnson-hamstring-strain-weeks",
    "level": "reported",
    "teams": [
@@ -386,44 +467,6 @@ window.NBA_FEED = {
    ]
   },
   {
-   "id": "gh-20261211-gossip-celtics-cup-jackets",
-   "level": "gossip",
-   "teams": [
-    "BOS"
-   ],
-   "headline": "ジェイソン・テイタムらセルティックス、NBAカップ決勝前に特製レターマンジャケットを受け取る",
-   "headlineEn": "Jayson Tatum and Celtics receive custom NBA Cup letterman jackets before final",
-   "summary": "ジェイソン・テイタムらセルティックスは、NBAカップ決勝の舞台インディアナポリスに到着した際、特製のNBAカップ・レターマンジャケットを受け取った。決勝ではスパーズと対戦し、球団初のNBAカップ制覇を目指す。",
-   "summaryEn": "Jayson Tatum and the Celtics received customized NBA Cup letterman jackets upon arriving in Indianapolis for the NBA Cup championship game. Boston will face the Spurs with a chance at the franchise's first NBA Cup title.",
-   "date": "2026-12-11",
-   "ts": "2026-12-11T03:52:00+09:00",
-   "sourceName": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/boston-celtics/jayson-tatum-celtics-get-special-surprise-ahead-of-nba-cup-finals",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261211-jazz-interest-jones-smith-dieng-jaquez-demin",
-   "level": "rumor",
-   "teams": [
-    "UTA",
-    "CHI",
-    "MIL",
-    "BKN",
-    "LAC"
-   ],
-   "headline": "ジャズ、トレ・ジョーンズら複数選手に関心　クリッパーズとは八村塁らについて協議済みと報道",
-   "headlineEn": "Jazz interested in Tre Jones and others, previously discussed Rui Hachimura with Clippers",
-   "date": "2026-12-11",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/jazz-have-shown-interest-in-tre-jones-jalen-smith-ousmane-dieng-jaime-jaquez-and-egor-demin/93174201007/",
-   "reporter": "Shreyas Laddha",
-   "category": "トレード",
-   "top": false,
-   "summary": "The Salt Lake TribuneのShreyas Laddhaによると、ジャズはボールハンドラーとつなぎ役のウイングを最優先に、ブルズのトレ・ジョーンズとジェイレン・スミス、バックスのウスマン・ジェンとハイメ・ハケスJr.、ネッツのエゴール・デミンらに程度の差はあるものの関心を示している。ジャズは以前、クリッパーズともブルック・ロペス、クリス・ダン、八村塁ら複数選手について協議したとされる。",
-   "summaryEn": "According to Shreyas Laddha of The Salt Lake Tribune, the Jazz are prioritizing ball handlers and connective wings and have shown varying levels of interest in Tre Jones and Jalen Smith of Chicago, Ousmane Dieng and Jaime Jaquez Jr. of Milwaukee, and Egor Demin of Brooklyn. Utah also previously discussed several Clippers players, including Brook Lopez, Kris Dunn and Rui Hachimura."
-  },
-  {
    "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
    "level": "reported",
    "teams": [],
@@ -439,6 +482,58 @@ window.NBA_FEED = {
    "top": false,
    "summary": "シャムズ・シャラニアとラモーナ・シェルバーンによると、NBAの拡張委員会は、ラスベガス新球団についてウォルマート創業家出身のナンシー・ウォルトン・ローリーと夫ビル・ローリーの入札案をオーナー側へ推薦している。球団と新アリーナを合わせた総額は130億ドルで、近く承認される見通しだという。ローリー夫妻のグループは今週初めの時点でも最有力とされ、125億ドル規模と報じられていた。",
    "summaryEn": "According to Shams Charania and Ramona Shelburne, the NBA's expansion committee is recommending Nancy Walton Laurie and Bill Laurie's bid for the Las Vegas expansion franchise to the owners. The bid totals $13 billion for the team and a new arena, and approval is expected soon. The Laurie group had already emerged as the frontrunner earlier this week at around $12.5 billion."
+  },
+  {
+   "id": "gh-20261210-gossip-durant-stan-debate",
+   "level": "gossip",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ケビン・デュラント、推しファン文化論争で「ゲームを殺してなんかいない」",
+   "headlineEn": "Kevin Durant in stan-culture debate: 'There's nothing killing the game'",
+   "summary": "ケビン・デュラントはXで、選手個人を推すファン文化がNBAを壊しているとの声に反論した。「ゲームを殺してなんかいない。大げさだ」とし、ファンを無視して楽しむのは簡単だと語った。",
+   "summaryEn": "Kevin Durant pushed back on X against claims that stan culture is ruining the NBA. 'There's nothing killing the game. You are exaggerating,' he wrote, saying it is easy to ignore fans and enjoy the experience.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T20:08:08+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/kevin_durant_tells_fan_to_stop_complaining_after_debate_over_one_factor_thats_killing_the_nba/s1_17664_44691197",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-brunson-wemby-toast",
+   "level": "gossip",
+   "teams": [
+    "NYK",
+    "SAS"
+   ],
+   "headline": "ジェイレン・ブランソン、ビクター・ウェンバンヤマへの暴言乾杯映像に「肯定も否定もしない」",
+   "headlineEn": "Jalen Brunson on viral profane toast aimed at Victor Wembanyama: 'I cannot confirm or deny'",
+   "summary": "ファイナル優勝後に拡散した、ビクター・ウェンバンヤマへ向けた暴言入りの乾杯を主導したとされる映像について、ジェイレン・ブランソンはTime誌の取材に「あれが自分だとは肯定も否定もしない」と答えた。一方で「彼を尊敬している。コートでは何ができるか分かっている」とも語った。",
+   "summaryEn": "Asked about a viral clip seemingly showing him leading a profanity-laced toast against Victor Wembanyama after the Finals win, Jalen Brunson told Time, 'I cannot confirm or deny that was me that said that.' He added that he respects Wembanyama and knows what he is capable of on the court.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T17:21:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/jalen-brunson-addresses-viral-f-wemby-toast-after-finals-win",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-lebron-december-promise",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズ、キャンプで冗談「12月まで持たせてくれ」",
+   "headlineEn": "LeBron joked in camp: 'Just give me to December'",
+   "summary": "ケンタビアス・コールドウェル＝ポープによると、レブロン・ジェームズはトレーニングキャンプで冗談交じりに「12月まで持たせてくれれば大丈夫だ」と話していたという。",
+   "summaryEn": "Kentavious Caldwell-Pope said LeBron James jokingly told teammates in training camp to just give him until December and he would be alright.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T15:43:07+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/kentavious-caldwell-pope-recalls-lebron-james-training-camp-promise-to-sixers",
+   "genre": "舞台裏",
+   "top": false
   },
   {
    "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
@@ -581,6 +676,23 @@ window.NBA_FEED = {
    "summaryEn": "The Jazz are 6-18, and coach Will Hardy said pressure is part of the job in his fifth season, the first in which he has really been expected to win. Keyonte George said the players have not lost faith in Hardy and would not ask for another head coach. Utah has won three of its last four games and climbed to 18th in defensive rating after ranking 29th last season."
   },
   {
+   "id": "gh-20261210-gossip-kerr-gambling-abuse",
+   "level": "gossip",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "スティーブ・カーHC、賭け絡みのSNS中傷に「ひどいものだ」",
+   "headlineEn": "Steve Kerr calls gambling-fueled social media abuse 'terrible'",
+   "summary": "スティーブ・カーHCは、試合に賭けた人々から選手へ届くSNSの悪質な投稿について「ひどいものだ」と語った。自身も交代策で賭けを台無しにされたと責めるメールを受け取ったという。",
+   "summaryEn": "Steve Kerr called the nasty social media posts players receive from people who bet on games 'terrible.' He said he has also received emails blaming his substitution patterns for ruining bets.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T10:27:00+09:00",
+   "sourceName": "Golden State Of Mind",
+   "url": "https://www.goldenstateofmind.com/warriors-news/24481003/steve-kerr-comments-on-sports-gambling-its-terrible",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
    "id": "gh-20261210-lauri-markkanen-questionable-lakers",
    "date": "2026-12-10",
    "time": "10:15",
@@ -676,25 +788,6 @@ window.NBA_FEED = {
    ]
   },
   {
-   "id": "gh-20261210-rj-barrett-questionable-bucks",
-   "date": "2026-12-10",
-   "time": "07:30",
-   "ts": "2026-12-10T07:30:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "TOR"
-   ],
-   "headline": "RJ・バレット、11日（金）バックス戦は出場微妙　復帰に向けたコンディション調整",
-   "headlineEn": "RJ Barrett questionable for Thursday at Bucks in return-to-competition reconditioning",
-   "summary": "ラプターズのRJ・バレット（復帰に向けたコンディション調整）が、米木曜（日本時間11日金曜）のバックス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後5時30分版）に掲載されたもので、右ハムストリングの肉離れで離脱し、水曜の練習にはフル参加していた。トレイス・ジャクソン＝デイビス（左足首捻挫）とカワイ・レナード（Gリーグ派遣）は同戦を欠場する。",
-   "summaryEn": "Toronto's RJ Barrett (return to competition reconditioning) is questionable for Thursday's game at Milwaukee (Friday JST). He was listed on the NBA's official injury report (5:30 p.m. ET edition, Dec. 9) after missing time with a right hamstring strain and practicing in full on Wednesday. Trayce Jackson-Davis (left ankle sprain) and Kawhi Leonard (G League assignment) are out for the game.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_05_30PM.pdf",
-   "top": false,
-   "minor": true
-  },
-  {
    "id": "gh-20261210-kings-randle-interest-scotto",
    "level": "rumor",
    "teams": [
@@ -783,34 +876,6 @@ window.NBA_FEED = {
    ]
   },
   {
-   "id": "gh-20261210-mobley-probable-mathurin-questionable",
-   "date": "2026-12-10",
-   "time": "06:45",
-   "ts": "2026-12-10T06:45:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "CLE",
-    "NOP"
-   ],
-   "headline": "エバン・モーブリー、11日（金）ヒート戦は出場見込み　左足親指の捻挫　ベネディクト・マサリンはネッツ戦出場微妙",
-   "headlineEn": "Evan Mobley probable for Thursday at Heat with left great toe sprain; Bennedict Mathurin questionable at Nets",
-   "summary": "キャバリアーズのエバン・モーブリー（左足親指の捻挫）が、米木曜（日本時間11日金曜）のヒート戦で出場見込み（プロバブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後4時45分版）では、クレイグ・ポーターJr.（体調不良）とネイクワン・トムリン（腰のストレス反応）が欠場、マリーク・トーマス（体調不良）が出場微妙（クエスチョナブル）となっている。ペリカンズではベネディクト・マサリン（左足底筋膜炎）が同日のネッツ戦で出場微妙、カルロ・マトコビッチ（左アキレス腱の痛み）が出場見込みとなった。",
-   "summaryEn": "Cleveland's Evan Mobley (left great toe sprain) is probable for Thursday's game at Miami (Friday JST). On the NBA's official injury report (4:45 p.m. ET edition, Dec. 9), Craig Porter Jr. (illness) and Nae'Qwan Tomlin (low back stress reaction) are out, and Meleek Thomas (illness) is questionable. For New Orleans, Bennedict Mathurin (left plantar fasciitis) is questionable for Thursday at Brooklyn, and Karlo Matkovic (left Achilles soreness) is probable.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_04_45PM.pdf",
-   "top": false,
-   "minor": true,
-   "roomHeads": {
-    "CLE": "エバン・モーブリー、11日（金）ヒート戦は出場見込み　左足親指の捻挫　クレイグ・ポーターJr.とネイクワン・トムリンは欠場",
-    "NOP": "ベネディクト・マサリン、11日（金）ネッツ戦は出場微妙　左足底筋膜炎　カルロ・マトコビッチは出場見込み"
-   },
-   "roomHeadsEn": {
-    "CLE": "Evan Mobley probable for Thursday at Heat with left great toe sprain; Craig Porter Jr. and Nae'Qwan Tomlin out",
-    "NOP": "Bennedict Mathurin questionable for Thursday at Nets with left plantar fasciitis; Karlo Matkovic probable"
-   }
-  },
-  {
    "id": "gh-20261210-rss-new-york-notes-wolf-hart",
    "level": "rumor",
    "provisional": true,
@@ -894,6 +959,23 @@ window.NBA_FEED = {
      "url": "https://www.rotowire.com//basketball/player/kawhi-leonard-3195"
     }
    ]
+  },
+  {
+   "id": "gh-20261210-gossip-duncan-food-bank",
+   "level": "gossip",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ティム・ダンカン、地元フードバンクへ寄付を2倍マッチ　1ドルで21食分に",
+   "headlineEn": "Tim Duncan matches San Antonio Food Bank donations 2-for-1, turning $1 into 21 meals",
+   "summary": "ティム・ダンカンはホリデーシーズンにサンアントニオ・フードバンクと連携し、12月中の寄付を2倍にマッチする。寄付1ドルで地元の困窮家庭へ21食分を提供できるという。",
+   "summaryEn": "Tim Duncan is teaming up with the San Antonio Food Bank this holiday season and will match December donations 2-for-1, so every $1 donated provides 21 meals for local families in need.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T03:45:33+09:00",
+   "sourceName": "Spurs In Focus",
+   "url": "https://spursinfocus.substack.com/p/victor-wembanyama-makes-ny-times",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261210-giannis-side-work",
@@ -1016,6 +1098,21 @@ window.NBA_FEED = {
    "summaryEn": "RJ Barrett, sidelined by a hamstring injury, was a full participant in Wednesday's Raptors practice, Ryan Wolstat of the Toronto Sun reported."
   },
   {
+   "id": "gh-20261210-gossip-lebron-ipromise-bikes",
+   "level": "gossip",
+   "teams": [],
+   "headline": "レブロン・ジェームズのI PROMISE生徒100人超に自転車贈呈、映像が公開",
+   "headlineEn": "Over 100 LeBron James I PROMISE students receive new bikes in released video",
+   "summary": "レブロン・ジェームズの故郷アクロンのI PROMISEプログラムの小学4年生100人超が、Canyonのマウンテンバイクとヘルメットを受け取る映像が公開された。自転車は2026年8月にI PROMISEスクールで贈られたもので、ジェームズは「アクロンではすべてが自転車から始まった」と語った。",
+   "summaryEn": "A new video shows more than 100 fourth-grade students from LeBron James' I PROMISE program in his hometown of Akron receiving Canyon mountain bikes and helmets. The bikes were presented at the I PROMISE School in August 2026, and James said everything in Akron started with a bike.",
+   "date": "2026-12-10",
+   "ts": "2026-12-10T02:44:45+09:00",
+   "sourceName": "Canyon Newsroom",
+   "url": "http://media-centre.canyon.com/en-INT/278000-gifts-that-keep-on-giving-lebron-james-i-promise-students-receive-new-canyon-bikes/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261210-jaylen-brown-full-practice",
    "level": "reported",
    "teams": [
@@ -1131,186 +1228,6 @@ window.NBA_FEED = {
    "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
   },
   {
-   "id": "gh-20261210-gossip-kaari-morant-mic",
-   "level": "gossip",
-   "teams": [
-    "POR"
-   ],
-   "headline": "ジャ・モラントの娘カーリ、マイク映像の「Call 12. Press 1.」がバズる",
-   "headlineEn": "Ja Morant's daughter Kaari goes viral mic'd up: 'Call 12. Press 1.'",
-   "summary": "トレイルブレイザーズが公開した、父ジャ・モラントの試合を観戦する娘カーリのマイク付き映像が話題になった。カーリの「Call 12. Press 1.」という一言が拡散し、元の投稿は100万回以上再生されたという。",
-   "summaryEn": "A Trail Blazers video of Ja Morant's daughter Kaari wearing a microphone while watching her dad play went viral. Her line 'Call 12. Press 1.' spread widely, with the original post passing a million views on X.",
-   "date": "2026-12-10",
-   "sourceName": "Clips You Missed",
-   "url": "https://clipsyoumissed.com/posts/kaari-morant-mic-d-up-call-12-press-1/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-durant-stan-debate",
-   "level": "gossip",
-   "teams": [
-    "HOU"
-   ],
-   "headline": "ケビン・デュラント、推しファン文化論争で「ゲームを殺してなんかいない」",
-   "headlineEn": "Kevin Durant in stan-culture debate: 'There's nothing killing the game'",
-   "summary": "ケビン・デュラントはXで、選手個人を推すファン文化がNBAを壊しているとの声に反論した。「ゲームを殺してなんかいない。大げさだ」とし、ファンを無視して楽しむのは簡単だと語った。",
-   "summaryEn": "Kevin Durant pushed back on X against claims that stan culture is ruining the NBA. 'There's nothing killing the game. You are exaggerating,' he wrote, saying it is easy to ignore fans and enjoy the experience.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T20:08:08+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/kevin_durant_tells_fan_to_stop_complaining_after_debate_over_one_factor_thats_killing_the_nba/s1_17664_44691197",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-brunson-wemby-toast",
-   "level": "gossip",
-   "teams": [
-    "NYK",
-    "SAS"
-   ],
-   "headline": "ジェイレン・ブランソン、ビクター・ウェンバンヤマへの暴言乾杯映像に「肯定も否定もしない」",
-   "headlineEn": "Jalen Brunson on viral profane toast aimed at Victor Wembanyama: 'I cannot confirm or deny'",
-   "summary": "ファイナル優勝後に拡散した、ビクター・ウェンバンヤマへ向けた暴言入りの乾杯を主導したとされる映像について、ジェイレン・ブランソンはTime誌の取材に「あれが自分だとは肯定も否定もしない」と答えた。一方で「彼を尊敬している。コートでは何ができるか分かっている」とも語った。",
-   "summaryEn": "Asked about a viral clip seemingly showing him leading a profanity-laced toast against Victor Wembanyama after the Finals win, Jalen Brunson told Time, 'I cannot confirm or deny that was me that said that.' He added that he respects Wembanyama and knows what he is capable of on the court.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T17:21:00+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/jalen-brunson-addresses-viral-f-wemby-toast-after-finals-win",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-mourning-boo-yah-gala",
-   "level": "gossip",
-   "teams": [],
-   "headline": "アロンゾ・モーニング、慈善活動とがん研究支援でV Foundationのガラで表彰",
-   "headlineEn": "Alonzo Mourning honored at V Foundation Boo-Yah Gala for philanthropy and cancer advocacy",
-   "summary": "殿堂入り選手で前立腺がんのサバイバーでもあるアロンゾ・モーニングが、ニューヨークで開かれたV Foundationの年次Boo-Yahガラで、慈善活動とがん研究の啓発への貢献をたたえられ表彰された。",
-   "summaryEn": "Hall of Famer and prostate cancer survivor Alonzo Mourning was honored at the V Foundation's annual Boo-Yah Gala in Midtown Manhattan for his philanthropy and cancer research advocacy.",
-   "date": "2026-12-10",
-   "sourceName": "Spokane Tribune",
-   "url": "https://spokanetribune.com/stories/nba-legend-alonzo-mourning-honored-at-v-foundation-boo-yah-gala,2330857",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-duncan-food-bank",
-   "level": "gossip",
-   "teams": [
-    "SAS"
-   ],
-   "headline": "ティム・ダンカン、地元フードバンクへ寄付を2倍マッチ　1ドルで21食分に",
-   "headlineEn": "Tim Duncan matches San Antonio Food Bank donations 2-for-1, turning $1 into 21 meals",
-   "summary": "ティム・ダンカンはホリデーシーズンにサンアントニオ・フードバンクと連携し、12月中の寄付を2倍にマッチする。寄付1ドルで地元の困窮家庭へ21食分を提供できるという。",
-   "summaryEn": "Tim Duncan is teaming up with the San Antonio Food Bank this holiday season and will match December donations 2-for-1, so every $1 donated provides 21 meals for local families in need.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T03:45:33+09:00",
-   "sourceName": "Spurs In Focus",
-   "url": "https://spursinfocus.substack.com/p/victor-wembanyama-makes-ny-times",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-eason-plaqueboymax",
-   "level": "gossip",
-   "teams": [
-    "HOU"
-   ],
-   "headline": "タリ・イーソン、人気配信者との1対1にあっさり2-0勝利",
-   "headlineEn": "Tari Eason quickly beats streamer PlaqueBoyMax 2-0 in 1-on-1",
-   "summary": "人気配信者PlaqueBoyMaxがアメン・トンプソンやタリ・イーソンらと配信で対面し、イーソンとの1対1に0-2で敗れた。イーソンが好チームにスパーズと答えたMaxの背中にボールを投げる場面もあった。",
-   "summaryEn": "Streamer PlaqueBoyMax met Amen Thompson and Tari Eason on stream and lost a 1-on-1 to Eason 2-0. Eason also threw a ball at Max's back after Max named the Spurs as his favorite team.",
-   "date": "2026-12-10",
-   "sourceName": "NDTV Sports",
-   "url": "https://sports.ndtv.com/us/us-streamers/plaqueboymax-grabs-the-rim-to-prove-lethal-shooter-wrong-then-loses-2-0-to-rockets-star-tari-eason-12442877",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-kerr-gambling-abuse",
-   "level": "gossip",
-   "teams": [
-    "GSW"
-   ],
-   "headline": "スティーブ・カーHC、賭け絡みのSNS中傷に「ひどいものだ」",
-   "headlineEn": "Steve Kerr calls gambling-fueled social media abuse 'terrible'",
-   "summary": "スティーブ・カーHCは、試合に賭けた人々から選手へ届くSNSの悪質な投稿について「ひどいものだ」と語った。自身も交代策で賭けを台無しにされたと責めるメールを受け取ったという。",
-   "summaryEn": "Steve Kerr called the nasty social media posts players receive from people who bet on games 'terrible.' He said he has also received emails blaming his substitution patterns for ruining bets.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T10:27:00+09:00",
-   "sourceName": "Golden State Of Mind",
-   "url": "https://www.goldenstateofmind.com/warriors-news/24481003/steve-kerr-comments-on-sports-gambling-its-terrible",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-lebron-december-promise",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "レブロン・ジェームズ、キャンプで冗談「12月まで持たせてくれ」",
-   "headlineEn": "LeBron joked in camp: 'Just give me to December'",
-   "summary": "ケンタビアス・コールドウェル＝ポープによると、レブロン・ジェームズはトレーニングキャンプで冗談交じりに「12月まで持たせてくれれば大丈夫だ」と話していたという。",
-   "summaryEn": "Kentavious Caldwell-Pope said LeBron James jokingly told teammates in training camp to just give him until December and he would be alright.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T15:43:07+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/kentavious-caldwell-pope-recalls-lebron-james-training-camp-promise-to-sixers",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-brunson-mom-wembanyama",
-   "level": "gossip",
-   "teams": [
-    "NYK",
-    "SAS"
-   ],
-   "headline": "ジェイレン・ブランソンの母、ビクター・ウェンバンヤマのプッシュに「気持ち悪い。バスケじゃない」",
-   "headlineEn": "Jalen Brunson's mom on Victor Wembanyama's push: 'This is disgusting. That's not basketball'",
-   "summary": "ジェイレン・ブランソンの母サンドラは、Time誌のインタビューで、2026年NBAファイナル第3戦でビクター・ウェンバンヤマに押されて倒れた場面について「気持ち悪い。バスケットボールじゃない」と語った。ブランソン本人は「彼を尊敬している。コートでは何ができるか分かっている」と冷静に話した。",
-   "summaryEn": "Jalen Brunson's mother Sandra told Time she was disgusted by Victor Wembanyama's push that sent her son to the floor in Game 3 of the 2026 NBA Finals, saying, 'This is disgusting. That's not basketball.' Brunson himself stayed measured: 'I respect him. When he's on the court, you know what he's capable of.'",
-   "date": "2026-12-10",
-   "sourceName": "New York Post",
-   "url": "https://nypost.com/2026/12/09/sports/jalen-brunsons-mom-was-disgusted-with-victor-wembanyama-during-nba-finals/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-castle-fan-jersey",
-   "level": "gossip",
-   "teams": [
-    "SAS"
-   ],
-   "headline": "ステフォン・キャッスル、約束どおり少女ファンへサイン入りユニフォームを贈呈",
-   "headlineEn": "Stephon Castle keeps his promise, gives young fan his autographed jersey",
-   "summary": "ステフォン・キャッスルはNBAカップ準決勝の試合前、少女ファンから写真撮影と試合後のユニフォームをお願いされ、キャップにサインして「できるだけ頑張る」と約束した。試合後、キャッスルはサイン入りのユニフォームを渡し、少女は歓声を上げて大喜びした。",
-   "summaryEn": "Before the NBA Cup semifinal, a young fan asked Stephon Castle for a photo and his jersey after the game; he signed her cap and said he would do his best. After the final buzzer, Castle delivered his autographed jersey, and she squealed with excitement.",
-   "date": "2026-12-10",
-   "sourceName": "Spurs In Focus",
-   "url": "https://spursinfocus.substack.com/p/watch-spurs-stephon-castle-makes",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261210-gossip-lebron-ipromise-bikes",
-   "level": "gossip",
-   "teams": [],
-   "headline": "レブロン・ジェームズのI PROMISE生徒100人超に自転車贈呈、映像が公開",
-   "headlineEn": "Over 100 LeBron James I PROMISE students receive new bikes in released video",
-   "summary": "レブロン・ジェームズの故郷アクロンのI PROMISEプログラムの小学4年生100人超が、Canyonのマウンテンバイクとヘルメットを受け取る映像が公開された。自転車は2026年8月にI PROMISEスクールで贈られたもので、ジェームズは「アクロンではすべてが自転車から始まった」と語った。",
-   "summaryEn": "A new video shows more than 100 fourth-grade students from LeBron James' I PROMISE program in his hometown of Akron receiving Canyon mountain bikes and helmets. The bikes were presented at the I PROMISE School in August 2026, and James said everything in Akron started with a bike.",
-   "date": "2026-12-10",
-   "ts": "2026-12-10T02:44:45+09:00",
-   "sourceName": "Canyon Newsroom",
-   "url": "http://media-centre.canyon.com/en-INT/278000-gifts-that-keep-on-giving-lebron-james-i-promise-students-receive-new-canyon-bikes/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
    "id": "gh-20261209-rss-yahoo-nba-cup-final-preview",
    "level": "rumor",
    "teams": [
@@ -1331,6 +1248,23 @@ window.NBA_FEED = {
    "summaryEn": "Yahoo Sports previewed the NBA Cup final between the Celtics and Spurs in Indiana on Friday. The matchup pits two storied franchises with championship aspirations against each other."
   },
   {
+   "id": "gh-20261209-gossip-toppin-bikes",
+   "level": "gossip",
+   "teams": [
+    "IND"
+   ],
+   "headline": "オビ・トッピン、地元の子供100人に自転車とヘルメットを贈呈",
+   "headlineEn": "Obi Toppin gives bikes and helmets to 100 local kids",
+   "summary": "オビ・トッピンは12月8日、インディアナポリスのボーイズ＆ガールズクラブで子供100人に自転車とヘルメットを贈った。「インディアナは今の自分の家」と語り、地域への恩返しを続けている。",
+   "summaryEn": "Obi Toppin gave bicycles and helmets to 100 children at a Boys & Girls Club in Indianapolis on Dec. 8. He called Indiana his home now and said he wants to keep giving back to the community.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T23:30:07+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/indiana-pacers/pacers-obi-toppin-indiana-home/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261209-rss-espn-25-under-25",
    "level": "rumor",
    "teams": [],
@@ -1346,6 +1280,56 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ESPNは「25歳未満」ランキングの2026年版を発表した。前回から顔ぶれが大きく入れ替わり、リーグを代表する若手スターが上位に並んでいる。",
    "summaryEn": "ESPN released its 2026 update of the 25 under 25 rankings. The list received a significant overhaul, with the league's top young stars headlining the rankings."
+  },
+  {
+   "id": "gh-20261209-gossip-hart-locker-room-brothers",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジョシュ・ハート、周囲の騒動に「ロッカールームは兄弟であり家族」",
+   "headlineEn": "Josh Hart on distractions: 'We're brothers, we're family'",
+   "summary": "ポッドキャスト発言やホワイトハウス訪問をめぐる騒動を問われたジョシュ・ハートは、バスケットボールが自分の避難場所だと説明した。ロッカールームの仲間は「兄弟であり家族」で、互いに頼り合う時だと語った。",
+   "summaryEn": "Asked about the podcast, White House and contract distractions, Josh Hart called basketball his safe haven. He said the locker room is made up of brothers and family who need to rely on each other.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T22:57:36+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/new-york-knicks/opens-up-on-distractions-amid-losing-streak/",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
+   "level": "gossip",
+   "teams": [
+    "SAS",
+    "MEM"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
+   "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
+   "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
+   "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T17:12:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-gossip-beasley-cameo",
+   "level": "gossip",
+   "teams": [],
+   "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
+   "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
+   "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
+   "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T15:57:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
+   "genre": "舞台裏",
+   "top": false
   },
   {
    "id": "gh-20261209-nba-cup-final-celtics-spurs",
@@ -1397,6 +1381,23 @@ window.NBA_FEED = {
      "url": "https://www.usatoday.com/story/sports/nba/2026/12/08/nba-cup-semifinals-analysis-celtics-hawks-spurs-grizzlies/93152485007/"
     }
    ]
+  },
+  {
+   "id": "gh-20261209-gossip-strus-swift-suite",
+   "level": "gossip",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "マックス・ストラス、テイラー・スウィフトの真後ろでバズり同席者も裏話披露",
+   "headlineEn": "Max Strus goes viral behind Taylor Swift as suite mate tells story",
+   "summary": "マックス・ストラスが12月3日のNFLの試合でテイラー・スウィフトの真後ろに座り話題になった件で、同席していたチャンドラー・パーソンズが裏話を披露した。自分は後方のバー付近にいたため映らず、「あれ以来彼に会っていない」と冗談を言った。",
+   "summaryEn": "Chandler Parsons revealed he was also in the suite when Max Strus went viral sitting directly behind Taylor Swift at an NFL game on Dec. 3. Parsons joked he was back by the bar and has not seen Strus since.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T13:32:40+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-draft-i-havent-seen-him-since-ex-mavs-star-reveals-inside-details-of-max-strus-viral-moment-with-taylor-swift/",
+   "genre": "キラキラ",
+   "top": false
   },
   {
    "id": "gh-20261209-southwest-notes-harris",
@@ -1516,6 +1517,23 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ディラン・ハーパーが先発に加わったスパーズの5人は、60分以上起用されたラインナップの中でリーグ最高のネットレーティング+30.7を記録している。100ポゼッション当たり122.1得点を挙げ、失点は91.4にとどまる。タリス・リードJr.はGリーグのオースティン・スパーズでの短い滞在を終えてチームに戻り、ハーパーはデビン・バッセルを何でもできる選手と評価した。",
    "summaryEn": "The Spurs' starting five with Dylan Harper has a league-best +30.7 net rating among lineups logging at least 60 minutes together, scoring 122.1 points per 100 possessions and allowing 91.4. Tarris Reed Jr. has returned to the team after a brief stay with the G League's Austin Spurs, and Harper labelled Devin Vassell the team's Swiss army knife for his versatility."
+  },
+  {
+   "id": "gh-20261209-gossip-hyland-weather",
+   "level": "gossip",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ボーンズ・ハイランド、地元テレビで天気予報に挑戦し名物ダンスも披露",
+   "headlineEn": "Bones Hyland tries weather forecasting on local TV, teaches his signature dance",
+   "summary": "ボーンズ・ハイランドは地元局KARE 11を訪れ、気象キャスターのジョン・ジーグラーと一緒に天気予報を担当した。名物の「スケリー・セリー」ダンスもジーグラーに教え、局からは好評だったという。",
+   "summaryEn": "Bones Hyland visited local station KARE 11 and joined chief meteorologist John Zeigler for a weather presentation. He also taught Zeigler his signature 'Skelly Celly' dance, earning praise from the station.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T07:07:24+09:00",
+   "sourceName": "OpenCourt Basketball",
+   "url": "https://www.opencourt-basketball.com/2026/12/09/from-downtown-to-the-weather-map-bones-hyland-tries-his-hand-at-meteorology/",
+   "genre": "キラキラ",
+   "top": false
   },
   {
    "id": "gh-20261209-dean-wade-illness-practice",
@@ -1721,6 +1739,23 @@ window.NBA_FEED = {
    ]
   },
   {
+   "id": "gh-20261209-gossip-dolan-trump-ring",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
+   "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
+   "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
+   "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
+   "date": "2026-12-09",
+   "ts": "2026-12-09T03:44:00+09:00",
+   "sourceName": "The Spun",
+   "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261209-kornet-out-grizzlies",
    "date": "2026-12-09",
    "time": "03:15",
@@ -1772,241 +1807,6 @@ window.NBA_FEED = {
     "BKN": "Egor Demin's progress a concern for Nets; Mikel Brown Jr. impresses",
     "PHI": "Sixers not expected to rush backup-center trade"
    }
-  },
-  {
-   "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
-   "level": "gossip",
-   "teams": [
-    "SAS",
-    "MEM"
-   ],
-   "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
-   "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
-   "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
-   "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T17:12:00+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-beasley-cameo",
-   "level": "gossip",
-   "teams": [],
-   "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
-   "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
-   "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
-   "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T15:57:00+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-robinson-free-throws-bench",
-   "level": "gossip",
-   "teams": [
-    "BOS"
-   ],
-   "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
-   "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
-   "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
-   "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
-   "date": "2026-12-09",
-   "sourceName": "HITC",
-   "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-hyland-weather",
-   "level": "gossip",
-   "teams": [
-    "MIN"
-   ],
-   "headline": "ボーンズ・ハイランド、地元テレビで天気予報に挑戦し名物ダンスも披露",
-   "headlineEn": "Bones Hyland tries weather forecasting on local TV, teaches his signature dance",
-   "summary": "ボーンズ・ハイランドは地元局KARE 11を訪れ、気象キャスターのジョン・ジーグラーと一緒に天気予報を担当した。名物の「スケリー・セリー」ダンスもジーグラーに教え、局からは好評だったという。",
-   "summaryEn": "Bones Hyland visited local station KARE 11 and joined chief meteorologist John Zeigler for a weather presentation. He also taught Zeigler his signature 'Skelly Celly' dance, earning praise from the station.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T07:07:24+09:00",
-   "sourceName": "OpenCourt Basketball",
-   "url": "https://www.opencourt-basketball.com/2026/12/09/from-downtown-to-the-weather-map-bones-hyland-tries-his-hand-at-meteorology/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-edgecombe-brown-bond",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "VJ・エッジコム、ジェイレン・ブラウンとの仲良しぶり披露「本当に近い存在」",
-   "headlineEn": "VJ Edgecombe opens up on close bond with Jaylen Brown: 'We're really close'",
-   "summary": "VJ・エッジコムはジェイレン・ブラウンについて「コート外でも素晴らしい人で、冒険好きなところが好き。いろいろ質問して、波長が合う」と語った。取材後にはブラウンに忍び寄って抱きつき、じゃれ合う場面もあった。",
-   "summaryEn": "VJ Edgecombe said Jaylen Brown is a great person off the floor and adventurous, adding that he asks him lots of questions and they click. Afterward, Edgecombe snuck up on Brown, bear-hugged him and wrestled him to the ground in the gym.",
-   "date": "2026-12-09",
-   "sourceName": "Sixers Wire",
-   "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/08/sixers-vj-edgecombe-gives-insight-into-relationship-with-jaylen-brown/93148843007/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-jaylin-williams-back-progress",
-   "level": "reported",
-   "teams": [
-    "OKC"
-   ],
-   "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
-   "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
-   "date": "2026-12-09",
-   "sourceName": "The Oklahoman",
-   "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
-   "reporter": "Justin Martinez",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
-   "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
-  },
-  {
-   "id": "gh-20261209-gossip-dolan-trump-ring",
-   "level": "gossip",
-   "teams": [
-    "NYK"
-   ],
-   "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
-   "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
-   "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
-   "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T03:44:00+09:00",
-   "sourceName": "The Spun",
-   "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-jaylen-brown-partial-practice",
-   "level": "reported",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
-   "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
-   "date": "2026-12-09",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
-   "reporter": "Ky Carlin",
-   "category": "怪我",
-   "minor": true,
-   "top": false,
-   "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
-   "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
-  },
-  {
-   "id": "gh-20261209-cisse-recalled-legends",
-   "level": "reported",
-   "teams": [
-    "DAL"
-   ],
-   "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズからリコール",
-   "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
-   "date": "2026-12-09",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
-   "category": "話題",
-   "minor": true,
-   "top": false,
-   "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
-   "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
-  },
-  {
-   "id": "gh-20261209-gossip-stewart-brothers-confrontation",
-   "level": "gossip",
-   "teams": [
-    "MEM"
-   ],
-   "headline": "アイザイア・スチュワート、退場後に審判へ詰め寄り話題に",
-   "headlineEn": "Isaiah Stewart confronts referee after ejection",
-   "summary": "グリズリーズのアイザイア・スチュワートはNBAカップ準決勝で退場となった後、審判のトニー・ブラザーズへ詰め寄るような動きを見せ、ブラザーズが身を引く場面があった。スチュワートはその後も言葉を浴びせたように見えたという。",
-   "summaryEn": "After being ejected in the NBA Cup semifinal, Grizzlies forward Isaiah Stewart charged toward referee Tony Brothers, causing Brothers to flinch. Stewart then appeared to shout insults before walking off.",
-   "date": "2026-12-09",
-   "sourceName": "USA TODAY",
-   "url": "https://www.usatoday.com/story/sports/nba/2026/12/09/isaiah-stewart-ejected-from-spurs-vs-grizzlies-nba-cup-semifinal/93156070007/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-tatum-tunnel-celebration",
-   "level": "gossip",
-   "teams": [
-    "BOS"
-   ],
-   "headline": "ジェイソン・テイタムら、NBAカップ勝利後にトンネルで大はしゃぎ",
-   "headlineEn": "Jayson Tatum and Celtics celebrate wildly in tunnel after Cup win",
-   "summary": "セルティックス公式SNSが公開した動画では、NBAカップ準決勝勝利後、ジェイソン・テイタムとチームメート2人がアリーナのトンネルで喜びを爆発させ、一人がもう一人の背中に飛び乗る場面も映っていた。",
-   "summaryEn": "A video shared by the Celtics showed Jayson Tatum and two teammates celebrating in the arena tunnel after their NBA Cup semifinal win, with one player jumping onto another's back.",
-   "date": "2026-12-09",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/boston-celtics/celtics-jayson-tatum-tunnel-celebration-payday/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-toppin-bikes",
-   "level": "gossip",
-   "teams": [
-    "IND"
-   ],
-   "headline": "オビ・トッピン、地元の子供100人に自転車とヘルメットを贈呈",
-   "headlineEn": "Obi Toppin gives bikes and helmets to 100 local kids",
-   "summary": "オビ・トッピンは12月8日、インディアナポリスのボーイズ＆ガールズクラブで子供100人に自転車とヘルメットを贈った。「インディアナは今の自分の家」と語り、地域への恩返しを続けている。",
-   "summaryEn": "Obi Toppin gave bicycles and helmets to 100 children at a Boys & Girls Club in Indianapolis on Dec. 8. He called Indiana his home now and said he wants to keep giving back to the community.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T23:30:07+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/indiana-pacers/pacers-obi-toppin-indiana-home/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-hart-locker-room-brothers",
-   "level": "gossip",
-   "teams": [
-    "NYK"
-   ],
-   "headline": "ジョシュ・ハート、周囲の騒動に「ロッカールームは兄弟であり家族」",
-   "headlineEn": "Josh Hart on distractions: 'We're brothers, we're family'",
-   "summary": "ポッドキャスト発言やホワイトハウス訪問をめぐる騒動を問われたジョシュ・ハートは、バスケットボールが自分の避難場所だと説明した。ロッカールームの仲間は「兄弟であり家族」で、互いに頼り合う時だと語った。",
-   "summaryEn": "Asked about the podcast, White House and contract distractions, Josh Hart called basketball his safe haven. He said the locker room is made up of brothers and family who need to rely on each other.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T22:57:36+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/new-york-knicks/opens-up-on-distractions-amid-losing-streak/",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261209-gossip-strus-swift-suite",
-   "level": "gossip",
-   "teams": [
-    "LAC"
-   ],
-   "headline": "マックス・ストラス、テイラー・スウィフトの真後ろでバズり同席者も裏話披露",
-   "headlineEn": "Max Strus goes viral behind Taylor Swift as suite mate tells story",
-   "summary": "マックス・ストラスが12月3日のNFLの試合でテイラー・スウィフトの真後ろに座り話題になった件で、同席していたチャンドラー・パーソンズが裏話を披露した。自分は後方のバー付近にいたため映らず、「あれ以来彼に会っていない」と冗談を言った。",
-   "summaryEn": "Chandler Parsons revealed he was also in the suite when Max Strus went viral sitting directly behind Taylor Swift at an NFL game on Dec. 3. Parsons joked he was back by the bar and has not seen Strus since.",
-   "date": "2026-12-09",
-   "ts": "2026-12-09T13:32:40+09:00",
-   "sourceName": "EssentiallySports",
-   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-draft-i-havent-seen-him-since-ex-mavs-star-reveals-inside-details-of-max-strus-viral-moment-with-taylor-swift/",
-   "genre": "キラキラ",
-   "top": false
   },
   {
    "id": "gh-20261208-rss-tatum-playmaking",
@@ -2385,6 +2185,241 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
   },
   {
+   "date": "2026-11-17",
+   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+   "id": "gh-20261117-feature-tatum-cover",
+   "level": "feature",
+   "sourceName": "Boardroom",
+   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
+   "teams": [
+    "BOS"
+   ],
+   "time": "01:02",
+   "top": false,
+   "ts": "2026-11-17T01:02:14+09:00",
+   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261211-jazz-interest-jones-smith-dieng-jaquez-demin",
+   "level": "rumor",
+   "teams": [
+    "UTA",
+    "CHI",
+    "MIL",
+    "BKN",
+    "LAC"
+   ],
+   "headline": "ジャズ、トレ・ジョーンズら複数選手に関心　クリッパーズとは八村塁らについて協議済みと報道",
+   "headlineEn": "Jazz interested in Tre Jones and others, previously discussed Rui Hachimura with Clippers",
+   "date": "2026-12-11",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/jazz-have-shown-interest-in-tre-jones-jalen-smith-ousmane-dieng-jaime-jaquez-and-egor-demin/93174201007/",
+   "reporter": "Shreyas Laddha",
+   "category": "トレード",
+   "top": false,
+   "summary": "The Salt Lake TribuneのShreyas Laddhaによると、ジャズはボールハンドラーとつなぎ役のウイングを最優先に、ブルズのトレ・ジョーンズとジェイレン・スミス、バックスのウスマン・ジェンとハイメ・ハケスJr.、ネッツのエゴール・デミンらに程度の差はあるものの関心を示している。ジャズは以前、クリッパーズともブルック・ロペス、クリス・ダン、八村塁ら複数選手について協議したとされる。",
+   "summaryEn": "According to Shreyas Laddha of The Salt Lake Tribune, the Jazz are prioritizing ball handlers and connective wings and have shown varying levels of interest in Tre Jones and Jalen Smith of Chicago, Ousmane Dieng and Jaime Jaquez Jr. of Milwaukee, and Egor Demin of Brooklyn. Utah also previously discussed several Clippers players, including Brook Lopez, Kris Dunn and Rui Hachimura."
+  },
+  {
+   "id": "gh-20261210-gossip-kaari-morant-mic",
+   "level": "gossip",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジャ・モラントの娘カーリ、マイク映像の「Call 12. Press 1.」がバズる",
+   "headlineEn": "Ja Morant's daughter Kaari goes viral mic'd up: 'Call 12. Press 1.'",
+   "summary": "トレイルブレイザーズが公開した、父ジャ・モラントの試合を観戦する娘カーリのマイク付き映像が話題になった。カーリの「Call 12. Press 1.」という一言が拡散し、元の投稿は100万回以上再生されたという。",
+   "summaryEn": "A Trail Blazers video of Ja Morant's daughter Kaari wearing a microphone while watching her dad play went viral. Her line 'Call 12. Press 1.' spread widely, with the original post passing a million views on X.",
+   "date": "2026-12-10",
+   "sourceName": "Clips You Missed",
+   "url": "https://clipsyoumissed.com/posts/kaari-morant-mic-d-up-call-12-press-1/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-mourning-boo-yah-gala",
+   "level": "gossip",
+   "teams": [],
+   "headline": "アロンゾ・モーニング、慈善活動とがん研究支援でV Foundationのガラで表彰",
+   "headlineEn": "Alonzo Mourning honored at V Foundation Boo-Yah Gala for philanthropy and cancer advocacy",
+   "summary": "殿堂入り選手で前立腺がんのサバイバーでもあるアロンゾ・モーニングが、ニューヨークで開かれたV Foundationの年次Boo-Yahガラで、慈善活動とがん研究の啓発への貢献をたたえられ表彰された。",
+   "summaryEn": "Hall of Famer and prostate cancer survivor Alonzo Mourning was honored at the V Foundation's annual Boo-Yah Gala in Midtown Manhattan for his philanthropy and cancer research advocacy.",
+   "date": "2026-12-10",
+   "sourceName": "Spokane Tribune",
+   "url": "https://spokanetribune.com/stories/nba-legend-alonzo-mourning-honored-at-v-foundation-boo-yah-gala,2330857",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-eason-plaqueboymax",
+   "level": "gossip",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "タリ・イーソン、人気配信者との1対1にあっさり2-0勝利",
+   "headlineEn": "Tari Eason quickly beats streamer PlaqueBoyMax 2-0 in 1-on-1",
+   "summary": "人気配信者PlaqueBoyMaxがアメン・トンプソンやタリ・イーソンらと配信で対面し、イーソンとの1対1に0-2で敗れた。イーソンが好チームにスパーズと答えたMaxの背中にボールを投げる場面もあった。",
+   "summaryEn": "Streamer PlaqueBoyMax met Amen Thompson and Tari Eason on stream and lost a 1-on-1 to Eason 2-0. Eason also threw a ball at Max's back after Max named the Spurs as his favorite team.",
+   "date": "2026-12-10",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/us-streamers/plaqueboymax-grabs-the-rim-to-prove-lethal-shooter-wrong-then-loses-2-0-to-rockets-star-tari-eason-12442877",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-brunson-mom-wembanyama",
+   "level": "gossip",
+   "teams": [
+    "NYK",
+    "SAS"
+   ],
+   "headline": "ジェイレン・ブランソンの母、ビクター・ウェンバンヤマのプッシュに「気持ち悪い。バスケじゃない」",
+   "headlineEn": "Jalen Brunson's mom on Victor Wembanyama's push: 'This is disgusting. That's not basketball'",
+   "summary": "ジェイレン・ブランソンの母サンドラは、Time誌のインタビューで、2026年NBAファイナル第3戦でビクター・ウェンバンヤマに押されて倒れた場面について「気持ち悪い。バスケットボールじゃない」と語った。ブランソン本人は「彼を尊敬している。コートでは何ができるか分かっている」と冷静に話した。",
+   "summaryEn": "Jalen Brunson's mother Sandra told Time she was disgusted by Victor Wembanyama's push that sent her son to the floor in Game 3 of the 2026 NBA Finals, saying, 'This is disgusting. That's not basketball.' Brunson himself stayed measured: 'I respect him. When he's on the court, you know what he's capable of.'",
+   "date": "2026-12-10",
+   "sourceName": "New York Post",
+   "url": "https://nypost.com/2026/12/09/sports/jalen-brunsons-mom-was-disgusted-with-victor-wembanyama-during-nba-finals/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261210-gossip-castle-fan-jersey",
+   "level": "gossip",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ステフォン・キャッスル、約束どおり少女ファンへサイン入りユニフォームを贈呈",
+   "headlineEn": "Stephon Castle keeps his promise, gives young fan his autographed jersey",
+   "summary": "ステフォン・キャッスルはNBAカップ準決勝の試合前、少女ファンから写真撮影と試合後のユニフォームをお願いされ、キャップにサインして「できるだけ頑張る」と約束した。試合後、キャッスルはサイン入りのユニフォームを渡し、少女は歓声を上げて大喜びした。",
+   "summaryEn": "Before the NBA Cup semifinal, a young fan asked Stephon Castle for a photo and his jersey after the game; he signed her cap and said he would do his best. After the final buzzer, Castle delivered his autographed jersey, and she squealed with excitement.",
+   "date": "2026-12-10",
+   "sourceName": "Spurs In Focus",
+   "url": "https://spursinfocus.substack.com/p/watch-spurs-stephon-castle-makes",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-gossip-robinson-free-throws-bench",
+   "level": "gossip",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
+   "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
+   "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
+   "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
+   "date": "2026-12-09",
+   "sourceName": "HITC",
+   "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-gossip-edgecombe-brown-bond",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "VJ・エッジコム、ジェイレン・ブラウンとの仲良しぶり披露「本当に近い存在」",
+   "headlineEn": "VJ Edgecombe opens up on close bond with Jaylen Brown: 'We're really close'",
+   "summary": "VJ・エッジコムはジェイレン・ブラウンについて「コート外でも素晴らしい人で、冒険好きなところが好き。いろいろ質問して、波長が合う」と語った。取材後にはブラウンに忍び寄って抱きつき、じゃれ合う場面もあった。",
+   "summaryEn": "VJ Edgecombe said Jaylen Brown is a great person off the floor and adventurous, adding that he asks him lots of questions and they click. Afterward, Edgecombe snuck up on Brown, bear-hugged him and wrestled him to the ground in the gym.",
+   "date": "2026-12-09",
+   "sourceName": "Sixers Wire",
+   "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/08/sixers-vj-edgecombe-gives-insight-into-relationship-with-jaylen-brown/93148843007/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-jaylin-williams-back-progress",
+   "level": "reported",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
+   "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
+   "date": "2026-12-09",
+   "sourceName": "The Oklahoman",
+   "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
+   "reporter": "Justin Martinez",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
+   "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
+  },
+  {
+   "id": "gh-20261209-jaylen-brown-partial-practice",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
+   "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
+   "date": "2026-12-09",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
+   "reporter": "Ky Carlin",
+   "category": "怪我",
+   "minor": true,
+   "top": false,
+   "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
+   "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
+  },
+  {
+   "id": "gh-20261209-cisse-recalled-legends",
+   "level": "reported",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズからリコール",
+   "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
+   "date": "2026-12-09",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
+   "category": "話題",
+   "minor": true,
+   "top": false,
+   "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
+   "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
+  },
+  {
+   "id": "gh-20261209-gossip-stewart-brothers-confrontation",
+   "level": "gossip",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "アイザイア・スチュワート、退場後に審判へ詰め寄り話題に",
+   "headlineEn": "Isaiah Stewart confronts referee after ejection",
+   "summary": "グリズリーズのアイザイア・スチュワートはNBAカップ準決勝で退場となった後、審判のトニー・ブラザーズへ詰め寄るような動きを見せ、ブラザーズが身を引く場面があった。スチュワートはその後も言葉を浴びせたように見えたという。",
+   "summaryEn": "After being ejected in the NBA Cup semifinal, Grizzlies forward Isaiah Stewart charged toward referee Tony Brothers, causing Brothers to flinch. Stewart then appeared to shout insults before walking off.",
+   "date": "2026-12-09",
+   "sourceName": "USA TODAY",
+   "url": "https://www.usatoday.com/story/sports/nba/2026/12/09/isaiah-stewart-ejected-from-spurs-vs-grizzlies-nba-cup-semifinal/93156070007/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261209-gossip-tatum-tunnel-celebration",
+   "level": "gossip",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ジェイソン・テイタムら、NBAカップ勝利後にトンネルで大はしゃぎ",
+   "headlineEn": "Jayson Tatum and Celtics celebrate wildly in tunnel after Cup win",
+   "summary": "セルティックス公式SNSが公開した動画では、NBAカップ準決勝勝利後、ジェイソン・テイタムとチームメート2人がアリーナのトンネルで喜びを爆発させ、一人がもう一人の背中に飛び乗る場面も映っていた。",
+   "summaryEn": "A video shared by the Celtics showed Jayson Tatum and two teammates celebrating in the arena tunnel after their NBA Cup semifinal win, with one player jumping onto another's back.",
+   "date": "2026-12-09",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/boston-celtics/celtics-jayson-tatum-tunnel-celebration-payday/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "date": "2026-11-25",
    "genre": "キラキラ",
    "headline": "八村塁、テレ朝「木梨憲武のスポーツKING！」に初出演　1月2日放送",
@@ -2416,44 +2451,6 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "date": "2026-11-17",
-   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
-   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
-   "id": "gh-20261117-feature-tatum-cover",
-   "level": "feature",
-   "sourceName": "Boardroom",
-   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
-   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
-   "teams": [
-    "BOS"
-   ],
-   "time": "01:02",
-   "top": false,
-   "ts": "2026-11-17T01:02:14+09:00",
-   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
-   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-  },
-  {
-   "id": "gh-20261211-knueppel-no-return-timeline",
-   "level": "reported",
-   "teams": [
-    "CHA"
-   ],
-   "headline": "コン・カニップル、左ハムストリング負傷の復帰時期は未定とリーHC",
-   "headlineEn": "Kon Knueppel has no return timeline from left hamstring injury, coach Lee says",
-   "date": "2026-12-11",
-   "time": "07:37",
-   "ts": "2026-12-11T07:37:50+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/lee-knueppel-hamstring-lacks-return-timeline",
-   "reporter": "Charles Lee",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "ホーネッツのチャールズ・リーHCは、左ハムストリングを痛めているコン・カニップルについて、復帰時期は未定だと明かした。カニップルはトレーニングキャンプを欠場し、11月4日のシーズンデビュー戦で同じ箇所を再負傷して以降、試合に出ていない。",
-   "summaryEn": "Hornets head coach Charles Lee said Kon Knueppel has no return timeline as he recovers from a left hamstring injury. Knueppel missed training camp, re-injured the hamstring in his season debut on November 4, and has not played since."
   }
  ],
  "retracted": [
@@ -2508,6 +2505,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T08:35:01+09:00",
+ "updatedAt": "2026-12-11T08:54:32+09:00",
  "version": 1
 };
