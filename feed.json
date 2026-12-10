@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261211-thiero-available-jazz",
+   "date": "2026-12-11",
+   "time": "05:00",
+   "ts": "2026-12-11T05:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "アドゥ・ティエロ、11日（金）ジャズ戦は出場可能へ　体調不良から格上げ",
+   "headlineEn": "Adou Thiero available Thursday vs. Jazz after illness",
+   "summary": "レイカーズのアドゥ・ティエロが、体調不良のため出場微妙（クエスチョナブル）とされていた米木曜（日本時間11日金曜）のジャズ戦で、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後3時版）でステータスが更新されたものである。",
+   "summaryEn": "The Lakers' Adou Thiero was upgraded from questionable to available for Thursday's game against Utah (Friday JST) after being listed with an illness. His status was updated on the NBA's official injury report (3:00 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261211-rss-rookie-rankings-lendeborg-dybantsa-acuff",
    "level": "rumor",
    "provisional": true,
@@ -2528,6 +2547,6 @@
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T04:49:14+09:00",
+ "updatedAt": "2026-12-11T05:04:18+09:00",
  "version": 1
 }
