@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T06:45:00+09:00",
- "edition": "2026-12-10_04_45PM",
+ "updatedAt": "2026-12-11T07:30:00+09:00",
+ "edition": "2026-12-10_05_30PM",
  "teams": {
   "CHI": [
    {
@@ -157,14 +157,6 @@
     "reason": "Low Back/Sciatica Management",
     "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "アデム・ボナ",
-    "nameEn": "Adem Bona",
-    "status": "Probable",
-    "reason": "Cervical Spine Soreness",
-    "reasonJa": "頸椎の痛み",
-    "lastSeen": "2026-12-11"
    }
   ],
   "IND": [
