@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-gossip-brunson-mom-wembanyama",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "SAS"
+      ],
+      "headline": "ジェイレン・ブランソンの母、ビクター・ウェンバンヤマのプッシュに「気持ち悪い。バスケじゃない」",
+      "headlineEn": "Jalen Brunson's mom on Victor Wembanyama's push: 'This is disgusting. That's not basketball'",
+      "summary": "ジェイレン・ブランソンの母サンドラは、Time誌のインタビューで、2026年NBAファイナル第3戦でビクター・ウェンバンヤマに押されて倒れた場面について「気持ち悪い。バスケットボールじゃない」と語った。ブランソン本人は「彼を尊敬している。コートでは何ができるか分かっている」と冷静に話した。",
+      "summaryEn": "Jalen Brunson's mother Sandra told Time she was disgusted by Victor Wembanyama's push that sent her son to the floor in Game 3 of the 2026 NBA Finals, saying, 'This is disgusting. That's not basketball.' Brunson himself stayed measured: 'I respect him. When he's on the court, you know what he's capable of.'",
+      "date": "2026-12-10",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/09/sports/jalen-brunsons-mom-was-disgusted-with-victor-wembanyama-during-nba-finals/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-castle-fan-jersey",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ステフォン・キャッスル、約束どおり少女ファンへサイン入りユニフォームを贈呈",
+      "headlineEn": "Stephon Castle keeps his promise, gives young fan his autographed jersey",
+      "summary": "ステフォン・キャッスルはNBAカップ準決勝の試合前、少女ファンから写真撮影と試合後のユニフォームをお願いされ、キャップにサインして「できるだけ頑張る」と約束した。試合後、キャッスルはサイン入りのユニフォームを渡し、少女は歓声を上げて大喜びした。",
+      "summaryEn": "Before the NBA Cup semifinal, a young fan asked Stephon Castle for a photo and his jersey after the game; he signed her cap and said he would do his best. After the final buzzer, Castle delivered his autographed jersey, and she squealed with excitement.",
+      "date": "2026-12-10",
+      "sourceName": "Spurs In Focus",
+      "url": "https://spursinfocus.substack.com/p/watch-spurs-stephon-castle-makes",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-lebron-ipromise-bikes",
+      "level": "gossip",
+      "teams": [],
+      "headline": "レブロン・ジェームズのI PROMISE生徒100人超に自転車贈呈、映像が公開",
+      "headlineEn": "Over 100 LeBron James I PROMISE students receive new bikes in released video",
+      "summary": "レブロン・ジェームズの故郷アクロンのI PROMISEプログラムの小学4年生100人超が、Canyonのマウンテンバイクとヘルメットを受け取る映像が公開された。自転車は2026年8月にI PROMISEスクールで贈られたもので、ジェームズは「アクロンではすべてが自転車から始まった」と語った。",
+      "summaryEn": "A new video shows more than 100 fourth-grade students from LeBron James' I PROMISE program in his hometown of Akron receiving Canyon mountain bikes and helmets. The bikes were presented at the I PROMISE School in August 2026, and James said everything in Akron started with a bike.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T02:44:45+09:00",
+      "sourceName": "Canyon Newsroom",
+      "url": "http://media-centre.canyon.com/en-INT/278000-gifts-that-keep-on-giving-lebron-james-i-promise-students-receive-new-canyon-bikes/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261210-naz-reid-trade-request-peters",
       "level": "rumor",
       "teams": [
@@ -2662,6 +2710,6 @@
     "gh-20261207-rss-southeast-notes",
     "gh-20261210-jalen-brunson-time-athlete-year"
   ],
-  "updatedAt": "2026-12-10T10:52:59+09:00",
+  "updatedAt": "2026-12-10T11:22:36+09:00",
   "version": 1
 }
