@@ -1977,7 +1977,7 @@ window.NBA_FEED = {
       "sourceName": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "ペイサーズのクエントン・ジャクソンは左足のジョーンズ骨折のため、米月曜（日本時間8日）に手術を受けたとリック・カーライルHCが明かした。カーライルHCは、手術により再負傷のリスクは下がる一方で回復には時間がかかると説明しており、当初の10〜12週間という離脱見込みより長引く可能性がある。今季は21試合で平均9.1得点、21.0分出場していた。",
       "summaryEn": "Pacers guard Quenton Jackson underwent surgery on Monday for a Jones fracture in his left foot, head coach Rick Carlisle said. Carlisle explained that surgery improves the chance of avoiding re-injury but takes longer to recover from, suggesting the initial 10-to-12-week timeline might no longer apply. Jackson had averaged 9.1 points in 21.0 minutes over 21 games this season."
     },
@@ -2430,6 +2430,31 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261211-ty-jerome-hamstring-strain-reevaluate",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "タイ・ジェローム、中度のハムストリング肉離れで3週間後に再評価へ",
+      "headlineEn": "Ty Jerome out with moderate hamstring strain, to be re-evaluated in three weeks",
+      "date": "2026-12-11",
+      "time": "04:16",
+      "ts": "2026-12-11T04:16:23+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4dloosay22t",
+      "reporter": "Michael Scotto",
+      "top": true,
+      "summary": "グリズリーズはタイ・ジェロームが中度のハムストリング肉離れを負い、3週間後に再評価を受けると発表したとマイケル・スコット記者が伝えた。ジェロームは今季平均21.9得点、4.8アシスト、3.4リバウンド、1.1スティールを記録し、最優秀進歩賞の有力候補の一人とされている。",
+      "summaryEn": "The Grizzlies say Ty Jerome has suffered a moderate hamstring strain and will be re-evaluated in three weeks, according to Michael Scotto. Jerome has been one of the leading Most Improved Player candidates, averaging 21.9 points, 4.8 assists, 3.4 rebounds and 1.1 steals per game.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/ty-jerome-has-hamstring-strain-out-for-nba-cup-semifinal.html"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2484,6 +2509,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T03:23:10+09:00",
+  "updatedAt": "2026-12-11T04:23:12+09:00",
   "version": 1
 };
