@@ -1,55 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261210-gossip-brunson-wemby-toast",
-      "level": "gossip",
-      "teams": [
-        "NYK",
-        "SAS"
-      ],
-      "headline": "ジェイレン・ブランソン、ビクター・ウェンバンヤマへの暴言乾杯映像に「肯定も否定もしない」",
-      "headlineEn": "Jalen Brunson on viral profane toast aimed at Victor Wembanyama: 'I cannot confirm or deny'",
-      "summary": "ファイナル優勝後に拡散した、ビクター・ウェンバンヤマへ向けた暴言入りの乾杯を主導したとされる映像について、ジェイレン・ブランソンはTime誌の取材に「あれが自分だとは肯定も否定もしない」と答えた。一方で「彼を尊敬している。コートでは何ができるか分かっている」とも語った。",
-      "summaryEn": "Asked about a viral clip seemingly showing him leading a profanity-laced toast against Victor Wembanyama after the Finals win, Jalen Brunson told Time, 'I cannot confirm or deny that was me that said that.' He added that he respects Wembanyama and knows what he is capable of on the court.",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T17:21:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/jalen-brunson-addresses-viral-f-wemby-toast-after-finals-win",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-mourning-boo-yah-gala",
-      "level": "gossip",
-      "teams": [],
-      "headline": "アロンゾ・モーニング、慈善活動とがん研究支援でV Foundationのガラで表彰",
-      "headlineEn": "Alonzo Mourning honored at V Foundation Boo-Yah Gala for philanthropy and cancer advocacy",
-      "summary": "殿堂入り選手で前立腺がんのサバイバーでもあるアロンゾ・モーニングが、ニューヨークで開かれたV Foundationの年次Boo-Yahガラで、慈善活動とがん研究の啓発への貢献をたたえられ表彰された。",
-      "summaryEn": "Hall of Famer and prostate cancer survivor Alonzo Mourning was honored at the V Foundation's annual Boo-Yah Gala in Midtown Manhattan for his philanthropy and cancer research advocacy.",
-      "date": "2026-12-10",
-      "sourceName": "Spokane Tribune",
-      "url": "https://spokanetribune.com/stories/nba-legend-alonzo-mourning-honored-at-v-foundation-boo-yah-gala,2330857",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-duncan-food-bank",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ティム・ダンカン、地元フードバンクへ寄付を2倍マッチ　1ドルで21食分に",
-      "headlineEn": "Tim Duncan matches San Antonio Food Bank donations 2-for-1, turning $1 into 21 meals",
-      "summary": "ティム・ダンカンはホリデーシーズンにサンアントニオ・フードバンクと連携し、12月中の寄付を2倍にマッチする。寄付1ドルで地元の困窮家庭へ21食分を提供できるという。",
-      "summaryEn": "Tim Duncan is teaming up with the San Antonio Food Bank this holiday season and will match December donations 2-for-1, so every $1 donated provides 21 meals for local families in need.",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T03:45:33+09:00",
-      "sourceName": "Spurs In Focus",
-      "url": "https://spursinfocus.substack.com/p/victor-wembanyama-makes-ny-times",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
       "level": "rumor",
       "teams": [],
@@ -794,6 +745,55 @@ window.NBA_FEED = {
       "top": false,
       "summary": "Sporticoが更新した世界100大スポーツ球団の価値ランキングで、NBAの30球団すべてがトップ80に入った。ウォリアーズが145億ドル、ニックスが128億ドル、レイカーズが125億ドルでいずれもトップ5に入っている。記事ではラスベガスの拡張候補地を視察したアダム・シルバーコミッショナーの動きなどもまとめている。",
       "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
+    },
+    {
+      "id": "gh-20261210-gossip-brunson-wemby-toast",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "SAS"
+      ],
+      "headline": "ジェイレン・ブランソン、ビクター・ウェンバンヤマへの暴言乾杯映像に「肯定も否定もしない」",
+      "headlineEn": "Jalen Brunson on viral profane toast aimed at Victor Wembanyama: 'I cannot confirm or deny'",
+      "summary": "ファイナル優勝後に拡散した、ビクター・ウェンバンヤマへ向けた暴言入りの乾杯を主導したとされる映像について、ジェイレン・ブランソンはTime誌の取材に「あれが自分だとは肯定も否定もしない」と答えた。一方で「彼を尊敬している。コートでは何ができるか分かっている」とも語った。",
+      "summaryEn": "Asked about a viral clip seemingly showing him leading a profanity-laced toast against Victor Wembanyama after the Finals win, Jalen Brunson told Time, 'I cannot confirm or deny that was me that said that.' He added that he respects Wembanyama and knows what he is capable of on the court.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T17:21:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/jalen-brunson-addresses-viral-f-wemby-toast-after-finals-win",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-mourning-boo-yah-gala",
+      "level": "gossip",
+      "teams": [],
+      "headline": "アロンゾ・モーニング、慈善活動とがん研究支援でV Foundationのガラで表彰",
+      "headlineEn": "Alonzo Mourning honored at V Foundation Boo-Yah Gala for philanthropy and cancer advocacy",
+      "summary": "殿堂入り選手で前立腺がんのサバイバーでもあるアロンゾ・モーニングが、ニューヨークで開かれたV Foundationの年次Boo-Yahガラで、慈善活動とがん研究の啓発への貢献をたたえられ表彰された。",
+      "summaryEn": "Hall of Famer and prostate cancer survivor Alonzo Mourning was honored at the V Foundation's annual Boo-Yah Gala in Midtown Manhattan for his philanthropy and cancer research advocacy.",
+      "date": "2026-12-10",
+      "sourceName": "Spokane Tribune",
+      "url": "https://spokanetribune.com/stories/nba-legend-alonzo-mourning-honored-at-v-foundation-boo-yah-gala,2330857",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-duncan-food-bank",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ティム・ダンカン、地元フードバンクへ寄付を2倍マッチ　1ドルで21食分に",
+      "headlineEn": "Tim Duncan matches San Antonio Food Bank donations 2-for-1, turning $1 into 21 meals",
+      "summary": "ティム・ダンカンはホリデーシーズンにサンアントニオ・フードバンクと連携し、12月中の寄付を2倍にマッチする。寄付1ドルで地元の困窮家庭へ21食分を提供できるという。",
+      "summaryEn": "Tim Duncan is teaming up with the San Antonio Food Bank this holiday season and will match December donations 2-for-1, so every $1 donated provides 21 meals for local families in need.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T03:45:33+09:00",
+      "sourceName": "Spurs In Focus",
+      "url": "https://spursinfocus.substack.com/p/victor-wembanyama-makes-ny-times",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261210-gossip-eason-plaqueboymax",
@@ -2144,103 +2144,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "VJ・エッジコムは著名なチームメートの横で補完的な役割を担いながら、ジョエル・エンビードから将来の柱と評価されている。タイリース・マキシーとアンファニー・サイモンズの同時起用時はネットレーティングがマイナス6.9、100ポゼッション当たり119.7失点で、起用時間の制限が提言された。アリエル・ハクポーティを除けば日本時間金曜のピストンズ戦にフルロスターで臨める可能性があり、アデム・ボナは首の捻挫から復帰後に改善しているという。",
       "summaryEn": "VJ Edgecombe has settled into a complementary role alongside Philadelphia's more heralded players, with Joel Embiid calling him the future of the organization. Lineups featuring Tyrese Maxey and Anfernee Simons together have a minus-6.9 net rating and allow 119.7 points per 100 possessions, prompting a suggestion to limit their shared minutes. Aside from Ariel Hukporti, the Sixers could have a full roster Thursday against Detroit, and Adem Bona has improved since returning from a neck sprain."
-    },
-    {
-      "id": "gh-20261206-larsson-court-work",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ペレ・ラーソン、8日（火）ペイサーズ戦は出場可能へ　右足首捻挫から復帰",
-      "headlineEn": "Pelle Larsson available for Monday at Pacers after right ankle sprain",
-      "date": "2026-12-08",
-      "time": "01:15",
-      "ts": "2026-12-08T01:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "ヒートのペレ・ラーソン（右足首捻挫）が、米月曜（日本時間8日火曜）のペイサーズ戦で出場可能（アベイラブル）になった。NBA公式インジャリーレポート（米東部時間12月7日午後5時30分版）で、プロバブルから格上げされた。ラーソンは練習でコートワークに復帰しており、復帰が見込まれていた。",
-      "summaryEn": "Heat swingman Pelle Larsson (right ankle sprain) is available for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (5:30 p.m. ET edition, Dec. 7) upgraded him from probable. Larsson had returned to court work in practice and was expected to play.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-dort-ac-joint-sprain",
-      "level": "reported",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ルーゲンツ・ドート、左肩AC関節捻挫と診断　7〜10日後に再評価",
-      "headlineEn": "Luguentz Dort diagnosed with left shoulder AC joint sprain, re-evaluated in 7-10 days",
-      "date": "2026-12-08",
-      "time": "01:04",
-      "ts": "2026-12-08T01:04:07+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
-      "reporter": "Michael Scotto",
-      "category": "怪我",
-      "top": false,
-      "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
-      "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/luguentz-dort-to-miss-at-least-7-10-days-with-shoulder-sprain.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-lively-noncontact-practice",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "デレック・ライブリー2世、チーム練習の非接触部分に参加　2週間後に再評価へ",
-      "headlineEn": "Dereck Lively II progresses to non-contact portions of team practice, to be re-evaluated in two weeks",
-      "date": "2026-12-08",
-      "time": "00:05",
-      "ts": "2026-12-08T00:05:10+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43maoyehc2z",
-      "reporter": "Michael Scotto",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マーベリックスによると、デレック・ライブリー2世は個人のオンコートワークアウトを続けてきたが、チーム練習の非接触部分に参加できる段階まで進んだ。2週間後に改めて再評価を受ける予定だ。",
-      "summaryEn": "The Mavericks say Dereck Lively II had been participating in individual on-court workouts and has now progressed to non-contact portions of team practices. He will be re-evaluated again in two weeks.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261208-gossip-flagg-unc-prank",
-      "level": "gossip",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "クーパー・フラッグ、ライバル校ユニフォーム姿の写真に「ゴミだ」と即捨て",
-      "headlineEn": "Cooper Flagg tosses photo of himself in rival North Carolina colors: 'Garbage'",
-      "summary": "マーベリックスの動画企画で、選手たちは大学時代のライバル校ユニフォーム姿に加工された自分の写真を混ぜられた。デューク出身のクーパー・フラッグはノースカロライナ色の写真を見て「ゴミだ」と言い、すぐに捨てた。",
-      "summaryEn": "In a Mavericks video gimmick, players signing photos found doctored images of themselves in their college rivals' uniforms mixed in. Former Duke star Cooper Flagg saw himself in North Carolina colors, said 'Garbage,' and immediately tossed it.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T21:20:17+09:00",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/cooper-flagg-pissed-off-mavericks-social-media-team-gimmick/781538",
-      "genre": "舞台裏",
-      "top": false
     },
     {
       "category": "話題",
