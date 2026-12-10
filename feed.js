@@ -2375,6 +2375,26 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261211-knueppel-no-return-timeline",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コン・カニップル、左ハムストリング負傷の復帰時期は未定とリーHC",
+      "headlineEn": "Kon Knueppel has no return timeline from left hamstring injury, coach Lee says",
+      "date": "2026-12-11",
+      "time": "07:37",
+      "ts": "2026-12-11T07:37:50+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/lee-knueppel-hamstring-lacks-return-timeline",
+      "reporter": "Charles Lee",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホーネッツのチャールズ・リーHCは、左ハムストリングを痛めているコン・カニップルについて、復帰時期は未定だと明かした。カニップルはトレーニングキャンプを欠場し、11月4日のシーズンデビュー戦で同じ箇所を再負傷して以降、試合に出ていない。",
+      "summaryEn": "Hornets head coach Charles Lee said Kon Knueppel has no return timeline as he recovers from a left hamstring injury. Knueppel missed training camp, re-injured the hamstring in his season debut on November 4, and has not played since."
     }
   ],
   "retracted": [
@@ -2429,7 +2449,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T07:34:48+09:00",
+  "updatedAt": "2026-12-11T07:57:56+09:00",
   "version": 1
-}
-;
+};
