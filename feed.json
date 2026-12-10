@@ -617,7 +617,7 @@
       "roomHeads": {
         "IND": "タイリース・ハリバートン、出場時間制限下で33得点　ジョニー・ファーフィーはACL手術後Gリーグデビュー",
         "CLE": "ペイトン・ワトソン、キャバリアーズにもっと高い緊迫感を求める",
-        "CHI": "ジョシュ・ギディー欠場でルーキーにポイントガード役"
+        "CHI": "ジョシュ・ギディ欠場でルーキーにポイントガード役"
       },
       "roomHeadsEn": {
         "IND": "Tyrese Haliburton scores 33 on minutes limit; Johnny Furphy debuts in G League after ACL surgery",
@@ -2469,10 +2469,11 @@
       "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
       "level": "rumor",
       "teams": [
-        "NOP"
+        "NOP",
+        "DAL"
       ],
-      "headline": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か",
-      "headlineEn": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole",
+      "headline": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か　デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道",
+      "headlineEn": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole; Mavericks quietly hoping Dereck Lively II can return sometime in January",
       "date": "2026-12-10",
       "time": "14:01",
       "ts": "2026-12-10T14:01:54+09:00",
@@ -2481,27 +2482,16 @@
       "reporter": "Marc Stein",
       "category": "トレード",
       "top": false,
-      "summary": "マーク・スタインによると、7勝17敗のペリカンズはトレイ・マーフィーへの問い合わせを受け付けているものの、対価の要求水準は依然として非常に高く、満たすチームは現れていない。マーフィーとハーブ・ジョーンズへの関心が最も強い一方、球団が優先して放出したいのはベネディクト・マサリンとジョーダン・プールとされる。",
-      "summaryEn": "According to Marc Stein, the 7-17 Pelicans are accepting calls on Trey Murphy but still have a very high trade threshold that no team has met. Murphy and Herbert Jones are drawing the most interest, while New Orleans would prefer to move Bennedict Mathurin and Jordan Poole."
-    },
-    {
-      "id": "gh-20261210-lively-january-return-hope-stein",
-      "level": "rumor",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道",
-      "headlineEn": "Mavericks quietly hoping Dereck Lively II can return sometime in January",
-      "date": "2026-12-10",
-      "time": "14:01",
-      "ts": "2026-12-10T14:01:54+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
-      "reporter": "Marc Stein",
-      "category": "怪我",
-      "top": false,
-      "summary": "マーク・スタインによると、マーベリックス内ではデレック・ライブリー2世が1月中のどこかで復帰できるのではないかという密かな期待がある。ライブリーは昨年12月にシーズン終了となる足の手術を受け、最近は非接触ドリルへの参加を許可された。",
-      "summaryEn": "According to Marc Stein, there is a whispered hope within the Mavericks that Dereck Lively II can return sometime in January. Lively underwent season-ending foot surgery last December and was recently cleared for non-contact drills."
+      "summary": "マーク・スタインによると、7勝17敗のペリカンズはトレイ・マーフィーへの問い合わせを受け付けているものの、対価の要求水準は依然として非常に高く、満たすチームは現れていない。マーフィーとハーブ・ジョーンズへの関心が最も強い一方、球団が優先して放出したいのはベネディクト・マサリンとジョーダン・プールとされる。 マーク・スタインによると、マーベリックス内ではデレック・ライブリー2世が1月中のどこかで復帰できるのではないかという密かな期待がある。ライブリーは昨年12月にシーズン終了となる足の手術を受け、最近は非接触ドリルへの参加を許可された。",
+      "summaryEn": "According to Marc Stein, the 7-17 Pelicans are accepting calls on Trey Murphy but still have a very high trade threshold that no team has met. Murphy and Herbert Jones are drawing the most interest, while New Orleans would prefer to move Bennedict Mathurin and Jordan Poole. According to Marc Stein, there is a whispered hope within the Mavericks that Dereck Lively II can return sometime in January. Lively underwent season-ending foot surgery last December and was recently cleared for non-contact drills.",
+      "roomHeads": {
+        "NOP": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か",
+        "DAL": "デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道"
+      },
+      "roomHeadsEn": {
+        "NOP": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole",
+        "DAL": "Mavericks quietly hoping Dereck Lively II can return sometime in January"
+      }
     }
   ],
   "retracted": [
