@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T00:45:00+09:00",
- "edition": "2026-12-10_10_45AM",
+ "updatedAt": "2026-12-11T02:00:00+09:00",
+ "edition": "2026-12-10_12_00PM",
  "teams": {
   "CHI": [
    {
@@ -21,14 +21,6 @@
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-08"
-   },
-   {
-    "name": "ジョシュ・ギディ",
-    "nameEn": "Josh Giddey",
-    "status": "Probable",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
-    "lastSeen": "2026-12-11"
    }
   ],
   "ORL": [
@@ -80,11 +72,11 @@
     "name": "ジェイレン・デューレン",
     "nameEn": "Jalen Duren",
     "status": "Out",
-    "reason": "Right Hamstring",
-    "reasonJa": "右ハムストリングの負傷",
+    "reason": "Right Hamstring Strain; Left Ankle Sprain",
+    "reasonJa": "右ハムストリングの肉離れ、左足首の捻挫",
     "lastSeen": "2026-12-11",
-    "outlook": "12月9日頃に再評価",
-    "outlookEn": "To be re-evaluated around Dec. 9"
+    "outlook": "復帰は12月16日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 16 (ESPN estimate)"
    },
    {
     "name": "ジャボンテ・グリーン",
@@ -129,7 +121,7 @@
     "nameEn": "Dean Wade",
     "status": "Out",
     "reason": "Left Hamstring Injury Management; Illness",
-    "reasonJa": "左ハムストリングの負傷（経過観察）・体調不良",
+    "reasonJa": "左ハムストリングの負傷（経過観察）、体調不良",
     "lastSeen": "2026-12-11"
    },
    {
@@ -234,7 +226,7 @@
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
-    "reason": "Left ACL Repair / Surgery",
+    "reason": "Left ACL Repair /",
     "reasonJa": "左前十字靭帯の修復手術",
     "lastSeen": "2026-12-11",
     "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
