@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261210-lauri-markkanen-questionable-lakers",
+   "date": "2026-12-10",
+   "time": "10:15",
+   "ts": "2026-12-10T10:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ラウリ・マルカネン、11日（金）レイカーズ戦は出場微妙　右手骨折から復帰へ前進",
+   "headlineEn": "Lauri Markkanen questionable for Thursday at Lakers as he nears return from right hand fracture",
+   "summary": "ジャズのラウリ・マルカネン（右手骨折）が、米木曜（日本時間11日金曜）のレイカーズ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後8時15分版）に掲載されたもので、練習の一部に参加できるようになったと発表された直後の格上げとなる。ジャレン・ジャクソンJr.（右膝MCL断裂）、ジョシュ・グリーン（右足首捻挫）、スビ・ミハイリュク（左ふくらはぎの肉離れ）は同戦を欠場する。",
+   "summaryEn": "Utah's Lauri Markkanen (right hand fracture) is questionable for Thursday's game at the Lakers (Friday JST). He was listed on the NBA's official injury report (8:15 p.m. ET edition, Dec. 9), an upgrade shortly after the Jazz announced he had progressed to participating in portions of practice. Jaren Jackson Jr. (torn right MCL), Josh Green (right ankle sprain) and Svi Mykhailiuk (left calf strain) are out for the game.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_15PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261210-pistons-davis-interest-begley",
    "level": "rumor",
    "teams": [
@@ -2616,6 +2635,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-southeast-notes",
   "gh-20261210-jalen-brunson-time-athlete-year"
  ],
- "updatedAt": "2026-12-10T10:03:22+09:00",
+ "updatedAt": "2026-12-10T10:19:31+09:00",
  "version": 1
 };
