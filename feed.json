@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBA拡張委員会、ラスベガス新球団はローリー夫妻の130億ドル案をオーナー側へ推薦　近く承認見通しと報道",
+      "headlineEn": "NBA expansion committee recommending Laurie group's $13 billion Las Vegas bid to owners, approval expected soon",
+      "date": "2026-12-10",
+      "time": "22:40",
+      "ts": "2026-12-10T22:40:31+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/latest-on-potential-nba-expansion-2.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "シャムズ・シャラニアとラモーナ・シェルバーンによると、NBAの拡張委員会は、ラスベガス新球団についてウォルマート創業家出身のナンシー・ウォルトン・ローリーと夫ビル・ローリーの入札案をオーナー側へ推薦している。球団と新アリーナを合わせた総額は130億ドルで、近く承認される見通しだという。ローリー夫妻のグループは今週初めの時点でも最有力とされ、125億ドル規模と報じられていた。",
+      "summaryEn": "According to Shams Charania and Ramona Shelburne, the NBA's expansion committee is recommending Nancy Walton Laurie and Bill Laurie's bid for the Las Vegas expansion franchise to the owners. The bid totals $13 billion for the team and a new arena, and approval is expected soon. The Laurie group had already emerged as the frontrunner earlier this week at around $12.5 billion."
+    },
+    {
       "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
       "level": "rumor",
       "teams": [
@@ -2381,6 +2398,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T17:22:23+09:00",
+  "updatedAt": "2026-12-10T22:48:11+09:00",
   "version": 1
 }
