@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T05:00:00+09:00",
- "edition": "2026-12-10_03_00PM",
+ "updatedAt": "2026-12-11T05:15:00+09:00",
+ "edition": "2026-12-10_03_15PM",
  "teams": {
   "CHI": [
    {
@@ -11,8 +11,8 @@
     "reason": "Right Metacarpal Fracture",
     "reasonJa": "右中手骨の骨折",
     "lastSeen": "2026-12-11",
-    "outlook": "4〜6週間の離脱で、復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 13 after missing four to six weeks (ESPN estimate)"
+    "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
+    "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
    },
    {
     "name": "ノーマン・パウエル",
@@ -493,8 +493,8 @@
     "reason": "Right Foot Surgery",
     "reasonJa": "右足の手術",
     "lastSeen": "2026-12-11",
-    "outlook": "復帰は12月14日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 14 (ESPN estimate)"
+    "outlook": "ノンコンタクト練習に移行し12月21日頃に再評価、復帰は12月22日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to non-contact practice; to be re-evaluated around Dec. 21, expected back around Dec. 22 (ESPN estimate)"
    },
    {
     "name": "セルヒオ・デ・ラレア",
@@ -681,6 +681,14 @@
     "lastSeen": "2026-12-11",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   },
+   {
+    "name": "ルーク・ケナード",
+    "nameEn": "Luke Kennard",
+    "status": "Questionable",
+    "reason": "Cervical Thoracic Soreness",
+    "reasonJa": "頸部・胸部の痛み",
+    "lastSeen": "2026-12-11"
    }
   ],
   "DEN": [
@@ -829,8 +837,8 @@
     "reason": "Right MCL Tear",
     "reasonJa": "右内側側副靭帯の断裂",
     "lastSeen": "2026-12-11",
-    "outlook": "右膝MCL断裂で6〜8週間の離脱、復帰は12月14日頃の見通し",
-    "outlookEn": "Expected back around Dec. 14 after missing 6-8 weeks with a torn right MCL"
+    "outlook": "練習の一部に参加、復帰は12月23日頃の見通し（ESPN推定）",
+    "outlookEn": "Participating in portions of practice; expected back around Dec. 23 (ESPN estimate)"
    },
    {
     "name": "ジョシュ・グリーン",
@@ -932,7 +940,9 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-11"
+    "lastSeen": "2026-12-11",
+    "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
    },
    {
     "name": "ステフォン・キャッスル",
@@ -1056,7 +1066,9 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-09",
+    "outlook": "中度の右ハムストリング肉離れで、3週間後に再評価の見通し",
+    "outlookEn": "To be re-evaluated in three weeks with a moderate right hamstring strain"
    },
    {
     "name": "セドリック・カワード",
