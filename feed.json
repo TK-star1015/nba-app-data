@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-rss-celtics-notes-cup-tatum",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、NBAカップ決勝へ意欲　優勝賞金は1人60万ドル",
+      "headlineEn": "Jayson Tatum eager for NBA Cup final; winners to receive $600K each",
+      "date": "2026-12-10",
+      "time": "09:12",
+      "ts": "2026-12-10T09:12:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html",
+      "category": "分析",
+      "top": false,
+      "summary": "セルティックスは競争心と賞金の両面でNBAカップ決勝への意欲を高めており、ジェイソン・テイタムは一発勝負の大会を楽しんでいると話した。決勝進出チームの選手には1人24万ドルが保証され、優勝チームは1人60万ドルを受け取る。決勝会場のヒンクル・フィールドハウスは、ブラッド・スティーブンスがバトラー大学を率いていた本拠地でもある。",
+      "summaryEn": "The Celtics were motivated by both competition and prize money on their run to the NBA Cup final, with Jayson Tatum saying he enjoys the single-elimination setting. Players on both finalist rosters are guaranteed $240K each, while the winning roster will receive $600K per player. The final will be played at Hinkle Fieldhouse, where Brad Stevens coached Butler for six seasons."
+    },
+    {
       "id": "gh-20261210-kings-randle-interest-scotto",
       "level": "rumor",
       "teams": [
@@ -2571,6 +2590,6 @@
     "gh-20261207-rss-southeast-notes",
     "gh-20261210-jalen-brunson-time-athlete-year"
   ],
-  "updatedAt": "2026-12-10T07:37:51+09:00",
+  "updatedAt": "2026-12-10T09:28:08+09:00",
   "version": 1
 }
