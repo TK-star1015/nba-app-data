@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261210-giddey-probable-magic",
+   "date": "2026-12-11",
+   "time": "02:00",
+   "ts": "2026-12-11T02:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ジョシュ・ギディ、11日（金）マジック戦は出場可能へ　右ハムストリングの張り・痛みから格上げ",
+   "headlineEn": "Josh Giddey upgraded to available for Thursday at Magic after right hamstring tightness and soreness",
+   "summary": "ブルズのジョシュ・ギディが、米木曜（日本時間11日金曜）のマジック戦で出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日正午版）で理由欄は空欄となり、ギディは右ハムストリングの張り・痛みでネッツ戦を欠場していた。レポートにそれ以上の見通しは示されていない。",
+   "summaryEn": "Chicago's Josh Giddey was upgraded from probable to available for Thursday's game at Orlando (Friday JST). The NBA's official injury report (noon ET edition, Dec. 10) lists no reason for Giddey, who had missed the Nets game with right hamstring tightness and soreness. The report gives no further outlook.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261211-keldon-johnson-hamstring-strain-weeks",
    "level": "reported",
    "teams": [
@@ -510,25 +529,6 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "ルカ・ドンチッチは右ふくらはぎの打撲で水曜の練習も欠席し、日本時間12月11日（金）のジャズ戦に向けインジャリーレポートに掲載される見通しとなった。ジョバン・ブハ記者によると、少なくとも1試合を欠場する可能性がある。一方、かかとの痛みで火曜の練習を欠席していたオースティン・リーブスは練習に復帰した。",
    "summaryEn": "Luka Doncic missed Wednesday's practice with a right calf contusion and will be on the injury report ahead of Thursday's matchup with Utah. According to Jovan Buha, the injury could cost him at least one game. Austin Reaves returned to practice after missing Tuesday's session with heel soreness."
-  },
-  {
-   "id": "gh-20261210-giddey-probable-magic",
-   "date": "2026-12-10",
-   "time": "04:30",
-   "ts": "2026-12-10T04:30:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "CHI"
-   ],
-   "headline": "ジョシュ・ギディ、11日（金）マジック戦は出場見込み　右ハムストリングの張り・痛み",
-   "headlineEn": "Josh Giddey probable for Thursday at Magic with right hamstring tightness and soreness",
-   "summary": "ブルズのジョシュ・ギディ（右ハムストリングの張り・痛み）が、米木曜（日本時間11日金曜）のマジック戦で出場見込み（プロバブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後2時30分版）に掲載されたもので、ギディは同部位のためネッツ戦を欠場していた。レポートにそれ以上の復帰見通しは示されていない。",
-   "summaryEn": "Chicago's Josh Giddey (right hamstring tightness and soreness) is probable for Thursday's game at Orlando (Friday JST). He was listed on the NBA's official injury report (2:30 p.m. ET edition, Dec. 9) after missing the Nets game with the same issue. The report gives no further return outlook.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_02_30PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261210-kawhi-leonard-gleague-assignment",
@@ -2415,6 +2415,7 @@ window.NBA_FEED = {
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T01:28:15+09:00",
+ "updatedAt": "2026-12-11T02:09:53+09:00",
  "version": 1
-};
+}
+;
