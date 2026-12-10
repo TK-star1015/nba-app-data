@@ -2,7 +2,7 @@ window.NBA_FEED = {
   "articles": [
     {
       "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
-      "level": "rumor",
+      "level": "reported",
       "teams": [],
       "headline": "NBA拡張委員会、ラスベガス新球団はローリー夫妻の130億ドル案をオーナー側へ推薦　近く承認見通しと報道",
       "headlineEn": "NBA expansion committee recommending Laurie group's $13 billion Las Vegas bid to owners, approval expected soon",
@@ -2350,6 +2350,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T23:22:38+09:00",
+  "updatedAt": "2026-12-11T00:20:22+09:00",
   "version": 1
-};
+}
+;
