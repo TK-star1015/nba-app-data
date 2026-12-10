@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T09:00:00+09:00",
- "edition": "2026-12-09_07_00PM",
+ "updatedAt": "2026-12-10T09:15:00+09:00",
+ "edition": "2026-12-09_07_15PM",
  "teams": {
   "CHI": [
    {
@@ -663,6 +663,26 @@
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
    }
   ],
+  "PHX": [
+   {
+    "name": "ジェイレン・グリーン",
+    "nameEn": "Jalen Green",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-10",
+    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
+    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   }
+  ],
   "DEN": [
    {
     "name": "スペンサー・ジョーンズ",
@@ -857,26 +877,6 @@
     "reason": "Lumbar Disc Herniation",
     "reasonJa": "腰椎椎間板ヘルニア",
     "lastSeen": "2026-12-09"
-   }
-  ],
-  "PHX": [
-   {
-    "name": "ジェイレン・グリーン",
-    "nameEn": "Jalen Green",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "マーク・ウィリアムズ",
-    "nameEn": "Mark Williams",
-    "status": "Out",
-    "reason": "Left Shoulder Surgery",
-    "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-07",
-    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
-    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    }
   ],
   "UTA": [
