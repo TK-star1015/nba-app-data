@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T05:15:00+09:00",
- "edition": "2026-12-10_03_15PM",
+ "updatedAt": "2026-12-11T05:45:00+09:00",
+ "edition": "2026-12-10_03_45PM",
  "teams": {
   "CHI": [
    {
@@ -602,6 +602,14 @@
    }
   ],
   "MIL": [
+   {
+    "name": "ゲイリー・トレントJr.",
+    "nameEn": "Gary Trent Jr.",
+    "status": "Out",
+    "reason": "Left Adductor soreness",
+    "reasonJa": "左内転筋の痛み",
+    "lastSeen": "2026-12-11"
+   },
    {
     "name": "マイルズ・ターナー",
     "nameEn": "Myles Turner",
