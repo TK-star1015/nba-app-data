@@ -37,12 +37,16 @@
       "reporter": "Damien Peters",
       "category": "トレード",
       "top": false,
-      "summary": "Basketball NetworkのDamien Peters記者は、ナズ・リードがホーネッツに非公開でトレードを要求し、コーチ陣やフロントとの摩擦があると報じた。希望先はマイアミとロサンゼルスで、条件が合えばトレード期限までに移籍する見通しとされる。リード本人は報道を伝える投稿に「？？」とコメントし、反論とも取れる反応を示した。",
-      "summaryEn": "Basketball Network's Damien Peters reported that Naz Reid has privately requested a trade from the Hornets amid friction with the coaching staff and front office. Miami and Los Angeles are his preferred destinations, and he is expected to be moved by the trade deadline if the right price is met. Reid himself commented '??' on a post sharing the report, a reaction that could be read as pushback.",
+      "summary": "Basketball NetworkのDamien Peters記者は、ナズ・リードがホーネッツに非公開でトレードを要求し、コーチ陣やフロントとの摩擦があると報じた。希望先はマイアミとロサンゼルスで、条件が合えばトレード期限までに移籍する見通しとされる。リード本人は報道を伝える投稿に「？？」とコメントしたほか、「Damien Petersって誰だ」と投稿し、報道を明確に否定した。",
+      "summaryEn": "Basketball Network's Damien Peters reported that Naz Reid has privately requested a trade from the Hornets amid friction with the coaching staff and front office. Miami and Los Angeles are his preferred destinations, and he is expected to be moved by the trade deadline if the right price is met. Reid himself commented '??' on a post sharing the report and also posted 'Who the ---- is Damien Peters?', clearly denying the report.",
       "related": [
         {
           "label": "Heavy",
           "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-naz-reid-trade-demand-message/"
+        },
+        {
+          "label": "HITC",
+          "url": "https://www.hitc.com/naz-reid-reacts-to-trade-report-claiming-he-wants-to-leave-hornets-for-lakers-or-heat/"
         }
       ]
     },
@@ -2409,6 +2413,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T13:32:33+09:00",
+  "updatedAt": "2026-12-10T13:37:00+09:00",
   "version": 1
 }
