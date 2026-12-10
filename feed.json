@@ -1,52 +1,23 @@
 {
   "articles": [
     {
-      "id": "gh-20261210-gossip-brunson-mom-wembanyama",
-      "level": "gossip",
+      "id": "gh-20261210-lauri-markkanen-questionable-lakers",
+      "date": "2026-12-10",
+      "time": "10:15",
+      "ts": "2026-12-10T10:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
       "teams": [
-        "NYK",
-        "SAS"
+        "UTA"
       ],
-      "headline": "ジェイレン・ブランソンの母、ビクター・ウェンバンヤマのプッシュに「気持ち悪い。バスケじゃない」",
-      "headlineEn": "Jalen Brunson's mom on Victor Wembanyama's push: 'This is disgusting. That's not basketball'",
-      "summary": "ジェイレン・ブランソンの母サンドラは、Time誌のインタビューで、2026年NBAファイナル第3戦でビクター・ウェンバンヤマに押されて倒れた場面について「気持ち悪い。バスケットボールじゃない」と語った。ブランソン本人は「彼を尊敬している。コートでは何ができるか分かっている」と冷静に話した。",
-      "summaryEn": "Jalen Brunson's mother Sandra told Time she was disgusted by Victor Wembanyama's push that sent her son to the floor in Game 3 of the 2026 NBA Finals, saying, 'This is disgusting. That's not basketball.' Brunson himself stayed measured: 'I respect him. When he's on the court, you know what he's capable of.'",
-      "date": "2026-12-10",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/09/sports/jalen-brunsons-mom-was-disgusted-with-victor-wembanyama-during-nba-finals/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-castle-fan-jersey",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ステフォン・キャッスル、約束どおり少女ファンへサイン入りユニフォームを贈呈",
-      "headlineEn": "Stephon Castle keeps his promise, gives young fan his autographed jersey",
-      "summary": "ステフォン・キャッスルはNBAカップ準決勝の試合前、少女ファンから写真撮影と試合後のユニフォームをお願いされ、キャップにサインして「できるだけ頑張る」と約束した。試合後、キャッスルはサイン入りのユニフォームを渡し、少女は歓声を上げて大喜びした。",
-      "summaryEn": "Before the NBA Cup semifinal, a young fan asked Stephon Castle for a photo and his jersey after the game; he signed her cap and said he would do his best. After the final buzzer, Castle delivered his autographed jersey, and she squealed with excitement.",
-      "date": "2026-12-10",
-      "sourceName": "Spurs In Focus",
-      "url": "https://spursinfocus.substack.com/p/watch-spurs-stephon-castle-makes",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-lebron-ipromise-bikes",
-      "level": "gossip",
-      "teams": [],
-      "headline": "レブロン・ジェームズのI PROMISE生徒100人超に自転車贈呈、映像が公開",
-      "headlineEn": "Over 100 LeBron James I PROMISE students receive new bikes in released video",
-      "summary": "レブロン・ジェームズの故郷アクロンのI PROMISEプログラムの小学4年生100人超が、Canyonのマウンテンバイクとヘルメットを受け取る映像が公開された。自転車は2026年8月にI PROMISEスクールで贈られたもので、ジェームズは「アクロンではすべてが自転車から始まった」と語った。",
-      "summaryEn": "A new video shows more than 100 fourth-grade students from LeBron James' I PROMISE program in his hometown of Akron receiving Canyon mountain bikes and helmets. The bikes were presented at the I PROMISE School in August 2026, and James said everything in Akron started with a bike.",
-      "date": "2026-12-10",
-      "ts": "2026-12-10T02:44:45+09:00",
-      "sourceName": "Canyon Newsroom",
-      "url": "http://media-centre.canyon.com/en-INT/278000-gifts-that-keep-on-giving-lebron-james-i-promise-students-receive-new-canyon-bikes/",
-      "genre": "ほのぼの",
-      "top": false
+      "headline": "ラウリ・マルカネン、11日（金）レイカーズ戦は出場微妙　右手骨折から復帰へ前進",
+      "headlineEn": "Lauri Markkanen questionable for Thursday at Lakers as he nears return from right hand fracture",
+      "summary": "ジャズのラウリ・マルカネン（右手骨折）が、米木曜（日本時間11日金曜）のレイカーズ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後8時15分版）に掲載されたもので、練習の一部に参加できるようになったと発表された直後の格上げとなる。ジャレン・ジャクソンJr.（右膝MCL断裂）、ジョシュ・グリーン（右足首捻挫）、スビ・ミハイリュク（左ふくらはぎの肉離れ）は同戦を欠場する。",
+      "summaryEn": "Utah's Lauri Markkanen (right hand fracture) is questionable for Thursday's game at the Lakers (Friday JST). He was listed on the NBA's official injury report (8:15 p.m. ET edition, Dec. 9), an upgrade shortly after the Jazz announced he had progressed to participating in portions of practice. Jaren Jackson Jr. (torn right MCL), Josh Green (right ankle sprain) and Svi Mykhailiuk (left calf strain) are out for the game.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_15PM.pdf",
+      "top": false,
+      "minor": true
     },
     {
       "id": "gh-20261210-naz-reid-trade-request-peters",
@@ -76,23 +47,23 @@
       ]
     },
     {
-      "id": "gh-20261210-lauri-markkanen-questionable-lakers",
-      "date": "2026-12-10",
-      "time": "10:15",
-      "ts": "2026-12-10T10:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
+      "id": "gh-20261210-rss-celtics-notes-cup-tatum",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "UTA"
+        "BOS"
       ],
-      "headline": "ラウリ・マルカネン、11日（金）レイカーズ戦は出場微妙　右手骨折から復帰へ前進",
-      "headlineEn": "Lauri Markkanen questionable for Thursday at Lakers as he nears return from right hand fracture",
-      "summary": "ジャズのラウリ・マルカネン（右手骨折）が、米木曜（日本時間11日金曜）のレイカーズ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後8時15分版）に掲載されたもので、練習の一部に参加できるようになったと発表された直後の格上げとなる。ジャレン・ジャクソンJr.（右膝MCL断裂）、ジョシュ・グリーン（右足首捻挫）、スビ・ミハイリュク（左ふくらはぎの肉離れ）は同戦を欠場する。",
-      "summaryEn": "Utah's Lauri Markkanen (right hand fracture) is questionable for Thursday's game at the Lakers (Friday JST). He was listed on the NBA's official injury report (8:15 p.m. ET edition, Dec. 9), an upgrade shortly after the Jazz announced he had progressed to participating in portions of practice. Jaren Jackson Jr. (torn right MCL), Josh Green (right ankle sprain) and Svi Mykhailiuk (left calf strain) are out for the game.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_15PM.pdf",
+      "headline": "ジェイソン・テイタム、NBAカップ決勝へ意欲　優勝賞金は1人60万ドル",
+      "headlineEn": "Jayson Tatum eager for NBA Cup final; winners to receive $600K each",
+      "date": "2026-12-10",
+      "time": "09:12",
+      "ts": "2026-12-10T09:12:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html",
+      "category": "分析",
       "top": false,
-      "minor": true
+      "summary": "セルティックスは競争心と賞金の両面でNBAカップ決勝への意欲を高めており、ジェイソン・テイタムは一発勝負の大会を楽しんでいると話した。決勝進出チームの選手には1人24万ドルが保証され、優勝チームは1人60万ドルを受け取る。決勝会場のヒンクル・フィールドハウスは、ブラッド・スティーブンスがバトラー大学を率いていた本拠地でもある。",
+      "summaryEn": "The Celtics were motivated by both competition and prize money on their run to the NBA Cup final, with Jayson Tatum saying he enjoys the single-elimination setting. Players on both finalist rosters are guaranteed $240K each, while the winning roster will receive $600K per player. The final will be played at Hinkle Fieldhouse, where Brad Stevens coached Butler for six seasons."
     },
     {
       "id": "gh-20261210-pistons-davis-interest-begley",
@@ -121,23 +92,23 @@
       ]
     },
     {
-      "id": "gh-20261210-rss-celtics-notes-cup-tatum",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタム、NBAカップ決勝へ意欲　優勝賞金は1人60万ドル",
-      "headlineEn": "Jayson Tatum eager for NBA Cup final; winners to receive $600K each",
+      "id": "gh-20261210-rj-barrett-questionable-bucks",
       "date": "2026-12-10",
-      "time": "09:12",
-      "ts": "2026-12-10T09:12:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html",
-      "category": "分析",
+      "time": "07:30",
+      "ts": "2026-12-10T07:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "RJ・バレット、11日（金）バックス戦は出場微妙　復帰に向けたコンディション調整",
+      "headlineEn": "RJ Barrett questionable for Thursday at Bucks in return-to-competition reconditioning",
+      "summary": "ラプターズのRJ・バレット（復帰に向けたコンディション調整）が、米木曜（日本時間11日金曜）のバックス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後5時30分版）に掲載されたもので、右ハムストリングの肉離れで離脱し、水曜の練習にはフル参加していた。トレイス・ジャクソン＝デイビス（左足首捻挫）とカワイ・レナード（Gリーグ派遣）は同戦を欠場する。",
+      "summaryEn": "Toronto's RJ Barrett (return to competition reconditioning) is questionable for Thursday's game at Milwaukee (Friday JST). He was listed on the NBA's official injury report (5:30 p.m. ET edition, Dec. 9) after missing time with a right hamstring strain and practicing in full on Wednesday. Trayce Jackson-Davis (left ankle sprain) and Kawhi Leonard (G League assignment) are out for the game.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_05_30PM.pdf",
       "top": false,
-      "summary": "セルティックスは競争心と賞金の両面でNBAカップ決勝への意欲を高めており、ジェイソン・テイタムは一発勝負の大会を楽しんでいると話した。決勝進出チームの選手には1人24万ドルが保証され、優勝チームは1人60万ドルを受け取る。決勝会場のヒンクル・フィールドハウスは、ブラッド・スティーブンスがバトラー大学を率いていた本拠地でもある。",
-      "summaryEn": "The Celtics were motivated by both competition and prize money on their run to the NBA Cup final, with Jayson Tatum saying he enjoys the single-elimination setting. Players on both finalist rosters are guaranteed $240K each, while the winning roster will receive $600K per player. The final will be played at Hinkle Fieldhouse, where Brad Stevens coached Butler for six seasons."
+      "minor": true
     },
     {
       "id": "gh-20261210-kings-randle-interest-scotto",
@@ -158,25 +129,6 @@
       "top": false,
       "summary": "マイケル・スコットによると、キングスはネッツのフォワード、ジュリアス・ランドルに関心を持っている。スコットはSiriusXM NBA Radioの番組「Deals and Dunks」で同日に伝えた内容として紹介した。具体的な交渉の進展については触れていない。",
       "summaryEn": "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle, according to Michael Scotto. Scotto noted the interest was mentioned earlier on the SiriusXM NBA Radio show \"Deals and Dunks.\" No details on any negotiations were provided."
-    },
-    {
-      "id": "gh-20261210-rj-barrett-questionable-bucks",
-      "date": "2026-12-10",
-      "time": "07:30",
-      "ts": "2026-12-10T07:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "RJ・バレット、11日（金）バックス戦は出場微妙　復帰に向けたコンディション調整",
-      "headlineEn": "RJ Barrett questionable for Thursday at Bucks in return-to-competition reconditioning",
-      "summary": "ラプターズのRJ・バレット（復帰に向けたコンディション調整）が、米木曜（日本時間11日金曜）のバックス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月9日午後5時30分版）に掲載されたもので、右ハムストリングの肉離れで離脱し、水曜の練習にはフル参加していた。トレイス・ジャクソン＝デイビス（左足首捻挫）とカワイ・レナード（Gリーグ派遣）は同戦を欠場する。",
-      "summaryEn": "Toronto's RJ Barrett (return to competition reconditioning) is questionable for Thursday's game at Milwaukee (Friday JST). He was listed on the NBA's official injury report (5:30 p.m. ET edition, Dec. 9) after missing time with a right hamstring strain and practicing in full on Wednesday. Trayce Jackson-Davis (left ankle sprain) and Kawhi Leonard (G League assignment) are out for the game.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_05_30PM.pdf",
-      "top": false,
-      "minor": true
     },
     {
       "id": "gh-20261210-rss-southeast-notes-banchero-ayton",
@@ -275,6 +227,26 @@
       }
     },
     {
+      "id": "gh-20261210-rss-new-york-notes-wolf-hart",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BKN",
+        "NYK"
+      ],
+      "headline": "ダニー・ウルフ、3P成功率50.7%でリーグ首位　ジョシュ・ハートはエナジー不足を認める",
+      "headlineEn": "Danny Wolf leads NBA at 50.7% from three; Josh Hart admits Knicks need more energy",
+      "date": "2026-12-10",
+      "time": "05:32",
+      "ts": "2026-12-10T05:32:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ネッツのダニー・ウルフは先発12試合で平均10.4得点、3ポイント成功率はリーグ首位の50.7%を記録している。エゴール・デミンは先発を外れてから平均9得点にとどまるが、ジョルディ・フェルナンデスHCは数字以上に良くなっていると評価した。ニックスのジョシュ・ハートは5連敗の中で自身を含めエナジーが足りないと認めた。",
+      "summaryEn": "Nets forward Danny Wolf is averaging 10.4 points in 12 starts and leads the NBA at 50.7% from three-point range. Egor Demin is averaging nine points since leaving the starting lineup, but coach Jordi Fernandez said he has played better than the raw stats show. Knicks guard Josh Hart said he and the team need to pick up their energy level amid a five-game losing streak."
+    },
+    {
       "id": "gh-20261210-dejounte-murray-suns-debut",
       "level": "reported",
       "category": "怪我",
@@ -312,26 +284,6 @@
       "minor": true,
       "summary": "ルカ・ドンチッチは右ふくらはぎの打撲で水曜の練習も欠席し、日本時間12月11日（金）のジャズ戦に向けインジャリーレポートに掲載される見通しとなった。ジョバン・ブハ記者によると、少なくとも1試合を欠場する可能性がある。一方、かかとの痛みで火曜の練習を欠席していたオースティン・リーブスは練習に復帰した。",
       "summaryEn": "Luka Doncic missed Wednesday's practice with a right calf contusion and will be on the injury report ahead of Thursday's matchup with Utah. According to Jovan Buha, the injury could cost him at least one game. Austin Reaves returned to practice after missing Tuesday's session with heel soreness."
-    },
-    {
-      "id": "gh-20261210-rss-new-york-notes-wolf-hart",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BKN",
-        "NYK"
-      ],
-      "headline": "ダニー・ウルフ、3P成功率50.7%でリーグ首位　ジョシュ・ハートはエナジー不足を認める",
-      "headlineEn": "Danny Wolf leads NBA at 50.7% from three; Josh Hart admits Knicks need more energy",
-      "date": "2026-12-10",
-      "time": "05:32",
-      "ts": "2026-12-10T05:32:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ネッツのダニー・ウルフは先発12試合で平均10.4得点、3ポイント成功率はリーグ首位の50.7%を記録している。エゴール・デミンは先発を外れてから平均9得点にとどまるが、ジョルディ・フェルナンデスHCは数字以上に良くなっていると評価した。ニックスのジョシュ・ハートは5連敗の中で自身を含めエナジーが足りないと認めた。",
-      "summaryEn": "Nets forward Danny Wolf is averaging 10.4 points in 12 starts and leads the NBA at 50.7% from three-point range. Egor Demin is averaging nine points since leaving the starting lineup, but coach Jordi Fernandez said he has played better than the raw stats show. Knicks guard Josh Hart said he and the team need to pick up their energy level amid a five-game losing streak."
     },
     {
       "id": "gh-20261210-giddey-probable-magic",
@@ -632,6 +584,54 @@
       "top": false,
       "summary": "Sporticoが更新した世界100大スポーツ球団の価値ランキングで、NBAの30球団すべてがトップ80に入った。ウォリアーズが145億ドル、ニックスが128億ドル、レイカーズが125億ドルでいずれもトップ5に入っている。記事ではラスベガスの拡張候補地を視察したアダム・シルバーコミッショナーの動きなどもまとめている。",
       "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
+    },
+    {
+      "id": "gh-20261210-gossip-brunson-mom-wembanyama",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "SAS"
+      ],
+      "headline": "ジェイレン・ブランソンの母、ビクター・ウェンバンヤマのプッシュに「気持ち悪い。バスケじゃない」",
+      "headlineEn": "Jalen Brunson's mom on Victor Wembanyama's push: 'This is disgusting. That's not basketball'",
+      "summary": "ジェイレン・ブランソンの母サンドラは、Time誌のインタビューで、2026年NBAファイナル第3戦でビクター・ウェンバンヤマに押されて倒れた場面について「気持ち悪い。バスケットボールじゃない」と語った。ブランソン本人は「彼を尊敬している。コートでは何ができるか分かっている」と冷静に話した。",
+      "summaryEn": "Jalen Brunson's mother Sandra told Time she was disgusted by Victor Wembanyama's push that sent her son to the floor in Game 3 of the 2026 NBA Finals, saying, 'This is disgusting. That's not basketball.' Brunson himself stayed measured: 'I respect him. When he's on the court, you know what he's capable of.'",
+      "date": "2026-12-10",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/09/sports/jalen-brunsons-mom-was-disgusted-with-victor-wembanyama-during-nba-finals/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-castle-fan-jersey",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ステフォン・キャッスル、約束どおり少女ファンへサイン入りユニフォームを贈呈",
+      "headlineEn": "Stephon Castle keeps his promise, gives young fan his autographed jersey",
+      "summary": "ステフォン・キャッスルはNBAカップ準決勝の試合前、少女ファンから写真撮影と試合後のユニフォームをお願いされ、キャップにサインして「できるだけ頑張る」と約束した。試合後、キャッスルはサイン入りのユニフォームを渡し、少女は歓声を上げて大喜びした。",
+      "summaryEn": "Before the NBA Cup semifinal, a young fan asked Stephon Castle for a photo and his jersey after the game; he signed her cap and said he would do his best. After the final buzzer, Castle delivered his autographed jersey, and she squealed with excitement.",
+      "date": "2026-12-10",
+      "sourceName": "Spurs In Focus",
+      "url": "https://spursinfocus.substack.com/p/watch-spurs-stephon-castle-makes",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-lebron-ipromise-bikes",
+      "level": "gossip",
+      "teams": [],
+      "headline": "レブロン・ジェームズのI PROMISE生徒100人超に自転車贈呈、映像が公開",
+      "headlineEn": "Over 100 LeBron James I PROMISE students receive new bikes in released video",
+      "summary": "レブロン・ジェームズの故郷アクロンのI PROMISEプログラムの小学4年生100人超が、Canyonのマウンテンバイクとヘルメットを受け取る映像が公開された。自転車は2026年8月にI PROMISEスクールで贈られたもので、ジェームズは「アクロンではすべてが自転車から始まった」と語った。",
+      "summaryEn": "A new video shows more than 100 fourth-grade students from LeBron James' I PROMISE program in his hometown of Akron receiving Canyon mountain bikes and helmets. The bikes were presented at the I PROMISE School in August 2026, and James said everything in Akron started with a bike.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T02:44:45+09:00",
+      "sourceName": "Canyon Newsroom",
+      "url": "http://media-centre.canyon.com/en-INT/278000-gifts-that-keep-on-giving-lebron-james-i-promise-students-receive-new-canyon-bikes/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261209-rss-yahoo-nba-cup-final-preview",
@@ -2146,366 +2146,6 @@
       "url": "https://www.poundingtherock.com/spurs-discussion-threads/111531/open-thread-jordan-mclaughlins-message-to-a-heartbroken-spurs-fan",
       "genre": "ほのぼの",
       "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-dybantsa-margiela-msg",
-      "level": "gossip",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "エイジェイ・ダイバンツァ、MSGデビューはマルジェラ全身コーデで登場",
-      "headlineEn": "AJ Dybantsa makes MSG debut in head-to-toe Margiela",
-      "summary": "GQによると、ドラフト全体1位のダイバンツァはマディソン・スクエア・ガーデン初出場の試合前、メゾン・マルジェラの巨大なオリーブ色パーカに黒いスニーカーと手袋を合わせた装いで登場した。試合でも22得点を挙げ、ウィザーズの勝利に貢献した。",
-      "summaryEn": "According to GQ, No. 1 pick AJ Dybantsa arrived for his Madison Square Garden debut in a mammoth olive Maison Margiela parka with black sneakers and gloves. He also scored 22 points in the Wizards' win.",
-      "date": "2026-12-08",
-      "sourceName": "GQ",
-      "url": "https://www.gq.com/story/aj-dybantsa-msg-margiela-12-7-2026",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-adelman-defends-jokic",
-      "level": "gossip",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "デビッド・アデルマンHC、批判浴びるニコラ・ヨキッチを擁護「チームに集中している」",
-      "headlineEn": "David Adelman defends Nikola Jokic: 'Very locked in with this team'",
-      "summary": "ヨキッチの意欲を疑問視する声が上がる中、アデルマンHCは「何を言われようと、3度のMVPはこのチームにしっかり集中している」と擁護した。ヨキッチはキングス戦でコート外へ飛び込んでルーズボールを救うプレーでも話題になった。",
-      "summaryEn": "Amid questions about Jokic's effort, Adelman said the three-time MVP is 'very locked in with this team' whatever people say. Jokic also went viral for diving out of bounds to save a loose ball against Sacramento.",
-      "date": "2026-12-08",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/nuggets_coach_david_adelman_defends_nikola_jokic_after_critics_accuse_him_of_not_caring_anymore/s1_17664_44677321",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-zubac-carlisle-bump",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "イビツァ・ズバッツ、交代時にリック・カーライルHCへ肩をぶつけたように見え話題",
-      "headlineEn": "Ivica Zubac appears to bump Rick Carlisle after being subbed out",
-      "summary": "ヒート戦の後半、交代を告げられたイビツァ・ズバッツがベンチへ向かう際にリック・カーライルHCへ肩をぶつけたように見える場面が動画で拡散した。ペイサーズは138対110で勝利した。",
-      "summaryEn": "Video spread of Ivica Zubac appearing to bump head coach Rick Carlisle with his shoulder on his way to the bench after being subbed out in the second half against Miami. Indiana won 138-110.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T11:48:22+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/ivica_zubac_appears_to_intentionally_bump_head_coach_rick_carlisle/s1_127_44680358",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261208-gossip-kawamura-fan-selfie",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、負傷欠場でも試合後にファンと笑顔で自撮り交流",
-      "headlineEn": "Yuki Kawamura smiles for selfies with fans despite injury absence",
-      "summary": "右足首の負傷で欠場中の河村勇輝が、サンディエゴ・クリッパーズの勝利後にコートサイドでファンの求めに応じ、笑顔で自撮りに収まる様子をチーム公式が公開した。",
-      "summaryEn": "The San Diego Clippers shared a photo of Yuki Kawamura, sidelined by a right ankle injury, smiling for selfies with courtside fans after the team's win.",
-      "date": "2026-12-08",
-      "ts": "2026-12-08T12:30:00+09:00",
-      "sourceName": "日テレNEWS NNN",
-      "url": "https://news.ntv.co.jp/category/sports/e36e5684a45340739d10329b07260f5f",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261207-rss-nba-euroleague-deal",
-      "level": "rumor",
-      "teams": [],
-      "headline": "NBAとユーロリーグの合意は困難との見方　ユーロリーグ側の対案はシルバーコミッショナーの期待に届かず",
-      "headlineEn": "Deal between NBA and EuroLeague appears unlikely as counteroffer falls short of Adam Silver's expectations",
-      "date": "2026-12-07",
-      "time": "23:59",
-      "ts": "2026-12-07T23:59:41+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/deal-between-nba-euroleague-appears-unlikely.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ユーロリーグがNBAに提示した最近の対案は、アダム・シルバーコミッショナーの期待には遠く及ばないという。ファンや資金、チーム、選手を巡る激しい争いを招かない形での合意は、もはや想像しにくいとの見方が伝えられている。",
-      "summaryEn": "A recent counteroffer the EuroLeague made to the NBA reportedly falls far short of commissioner Adam Silver's expectations. It is now difficult to envision an agreement that would not set off a fractious battle over fans, money, teams and players."
-    },
-    {
-      "id": "gh-20261207-rss-nuggets-notes",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ナゲッツ、デビッド・アデルマンHCがローテーション見直し　ジャマール・マレーはデイ・トゥ・デイ　キャメロン・ジョンソンは体調不良とされ18分出場",
-      "headlineEn": "Nuggets' David Adelman reshapes rotation; Jamal Murray day-to-day; Cameron Johnson limited to 18 minutes by illness",
-      "date": "2026-12-07",
-      "time": "22:57",
-      "ts": "2026-12-07T22:57:35+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-rotation-changes-murray-jokic-johnson.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ナゲッツのデビッド・アデルマンHCは、スターターとベンチの組み合わせを見直し、控え中心の時間帯にもスターターを残す形を試した。ジャマール・マレーは左足首をひねりデイ・トゥ・デイとされている。キャメロン・ジョンソンは体調不良のため18分出場にとどまったとHCが説明したが、本人は体調は問題なかったと話したという。",
-      "summaryEn": "Nuggets coach David Adelman reassessed his substitution patterns and kept a starter on the floor with reserve-heavy units. Jamal Murray is considered day-to-day after rolling his left ankle. Adelman said Cameron Johnson was limited to 18 minutes by illness, though Johnson said he felt fine."
-    },
-    {
-      "id": "gh-20261207-jordan-legacy-fund-donation",
-      "level": "reported",
-      "teams": [],
-      "headline": "マイケル・ジョーダン、元選手支援基金に2000万ドル寄付　「The Jordan Assist」創設",
-      "headlineEn": "Michael Jordan donates $20 million to NBA Players Legacy Fund, launching The Jordan Assist",
-      "date": "2026-12-07",
-      "time": "22:01",
-      "ts": "2026-12-07T22:01:51+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/michael-jordan-donates-20-million-130151493.html",
-      "category": "話題",
-      "top": false,
-      "summary": "マイケル・ジョーダンは、NBAと選手会などが運営するNBA Players Legacy Fundに2000万ドルを寄付した。「The Jordan Assist」と名付けられた取り組みでは、元選手向けの予防的健康診断やメンタルヘルス支援を始め、基金のデジタル基盤も刷新する。寄付はジョーダン自身がNBAと選手会に提案したものだという。",
-      "summaryEn": "Michael Jordan donated $20 million to the NBA Players Legacy Fund, jointly funded by the NBA and the players association. The initiative, called The Jordan Assist, will launch preventative health screenings and dedicated mental health support for former players and overhaul the fund's digital system. Jordan approached both groups with the idea himself."
-    },
-    {
-      "id": "gh-20261207-jamal-murray-ankle-exit",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ジャマール・マレー、左足首負傷はデイ・トゥ・デイ　キングス戦で途中退場",
-      "headlineEn": "Jamal Murray considered day-to-day with ankle injury after exiting Kings game",
-      "date": "2026-12-07",
-      "time": "15:37",
-      "ts": "2026-12-07T15:37:07+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-06/jamal-murray-ankle-exits-during-fourth-quarter",
-      "category": "怪我",
-      "top": false,
-      "summary": "ナゲッツのジャマール・マレーは日本時間月曜のキングス戦で、第4クォーター残り約6分にドマンタス・サボニスの足を踏んで左足首をひねり、そのまま復帰しなかった。HoopsHypeのマイケル・スコット記者は関係者の話として、マレーがデイ・トゥ・デイとみられていると報じた。今季は平均26.1得点、5.3アシスト、4.6リバウンドを記録している。",
-      "summaryEn": "Nuggets guard Jamal Murray rolled his left ankle after stepping on Domantas Sabonis' foot with about six minutes left in the fourth quarter of Sunday's game against the Kings and did not return. Michael Scotto of HoopsHype reported, citing sources, that Murray is considered day-to-day. He is averaging 26.1 points, 5.3 assists and 4.6 rebounds this season.",
-      "reporter": "Michael Scotto",
-      "related": [
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n42puahbvc2j"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261207-davis-wizards-available-fischer",
-      "level": "rumor",
-      "teams": [
-        "WAS",
-        "TOR",
-        "POR"
-      ],
-      "headline": "ウィザーズ、アンソニー・デイビスをいずれ放出可能にするとの見方　ラプターズとブレイザーズが関心か",
-      "headlineEn": "Wizards expected to eventually make Anthony Davis available; Raptors and Blazers mentioned as interested",
-      "date": "2026-12-07",
-      "time": "13:06",
-      "ts": "2026-12-07T13:06:07+09:00",
-      "sourceName": "RealGM",
-      "url": "https://basketball.realgm.com/wiretap/288595/Anthony-Davis-Expected-To-Ultimately-Be-Made-Available-By-Wizards",
-      "reporter": "Jake Fischer",
-      "category": "トレード",
-      "summary": "ジェイク・フィッシャー記者によると、リーグ内の多くのチームは、ウィザーズが最終的にアンソニー・デイビスをトレード市場に出すと見ている。ラプターズとブレイザーズが獲得に関心を持つチームとして挙げられている。デイビスは来季6300万ドルの選手オプションを持ち、今季は平均25.6得点、10.6リバウンドを記録している。",
-      "summaryEn": "Teams around the league expect the Wizards to ultimately make Anthony Davis available in trades, according to Jake Fischer. The Raptors and Blazers have been mentioned as teams with potential interest in adding Davis. Davis holds a $63 million player option for next season and is averaging 25.6 points and 10.6 rebounds this year.",
-      "top": false
-    },
-    {
-      "id": "gh-20261207-rss-central-notes-wilson",
-      "level": "rumor",
-      "teams": [
-        "CHI",
-        "DET",
-        "IND"
-      ],
-      "headline": "ブルズ、ケイレブ・ウィルソン不在でも上昇　ピストンズはアサー・トンプソンに攻撃を委ねる　ペイサーズはクエントン・ジャクソン離脱で層に課題",
-      "headlineEn": "Bulls rise without Caleb Wilson; Pistons lean on Ausar Thompson; Pacers' depth tested by Quenton Jackson injury",
-      "date": "2026-12-07",
-      "time": "12:04",
-      "ts": "2026-12-07T12:04:58+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/central-notes-wilson-thompsonjackson-claxton.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ブルズは右手を骨折したケイレブ・ウィルソンを欠きながら直近10試合で6勝4敗と調子を上げている。ピストンズはケイド・カニングハム不在時にアサー・トンプソンへ攻撃の起点を任せ、トンプソンは18得点、13リバウンド、10アシストを記録した。ペイサーズはジョーンズ骨折で10〜12週間の離脱が見込まれるクエントン・ジャクソンの穴埋めとして、ケリー・ウーブレJr.を控えのシューティングガードに回す見通しだ。",
-      "summaryEn": "The Bulls have gone 6-4 in their last 10 games despite Caleb Wilson being sidelined with a broken right hand. The Pistons have let Ausar Thompson drive the offense during Cade Cunningham's absence, and Thompson responded with 18 points, 13 rebounds and 10 assists. Indiana plans to use Kelly Oubre Jr. as its backup shooting guard while Quenton Jackson misses an expected 10 to 12 weeks with a Jones fracture.",
-      "roomHeads": {
-        "CHI": "ブルズ、ケイレブ・ウィルソン不在でも直近10試合で6勝4敗",
-        "DET": "ピストンズ、アサー・トンプソンに攻撃の起点を委ねる",
-        "IND": "ペイサーズ、クエントン・ジャクソン離脱でバックコートの層に課題"
-      },
-      "roomHeadsEn": {
-        "CHI": "Bulls go 6-4 in last 10 without Caleb Wilson",
-        "DET": "Pistons let Ausar Thompson drive the offense",
-        "IND": "Pacers' backcourt depth tested by Quenton Jackson injury"
-      }
-    },
-    {
-      "id": "gh-20261207-fischer-latest-mathurin-lopez",
-      "level": "rumor",
-      "teams": [
-        "NOP",
-        "MIL",
-        "TOR",
-        "LAC",
-        "PHI",
-        "GSW"
-      ],
-      "headline": "ベネディクト・マサリンはトレード候補筆頭か　ラプターズはブルック・ロペスらセンター補強に関心　マイルズ・ターナーはあと5週間以上欠場見込み",
-      "headlineEn": "Bennedict Mathurin could be a top trade candidate; Raptors eye Brook Lopez and other centers; Myles Turner expected out at least five more weeks",
-      "date": "2026-12-07",
-      "time": "11:59",
-      "ts": "2026-12-07T11:59:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-green-mathurin-turner-lopez-love-warriors.html",
-      "reporter": "Jake Fischer",
-      "category": "怪我",
-      "top": false,
-      "summary": "ジェイク・フィッシャー記者によると、ジェイレン・グリーン獲得で役割が重なるベネディクト・マサリンは、12月15日から2月11日のトレード期限にかけてペリカンズのトレード候補筆頭とみられる。グリーンは来夏に3600万ドルの選手オプションを行使する可能性が高いという。マイルズ・ターナーはMCL捻挫で少なくともあと5週間欠場する見込みで、負傷前にセンター補強候補としていたラプターズは、満了契約900万ドルのブルック・ロペスにも関心を示している。シクサーズはケビン・ラブと関連付けられ、ウォリアーズはクリスタプス・ポルジンギスのサラリーを使って大型の複数年契約を引き受けることには消極的とされる。",
-      "summaryEn": "Jake Fischer writes that Bennedict Mathurin, whose role overlaps with newly acquired Jalen Green, is likely to be considered a top trade candidate for the Pelicans between December 15 and the February 11 deadline, while Green appears likely to pick up his $36MM player option next summer. Myles Turner is expected to miss at least five more weeks with a sprained MCL, and the Raptors, who had Turner on their list of center upgrades before the injury, have also expressed interest in Brook Lopez and his expiring $9MM deal. The Sixers have been linked to Kevin Love, and the Warriors remain reluctant to use Kristaps Porzingis' salary to take back major multi-year money.",
-      "roomHeads": {
-        "NOP": "ベネディクト・マサリンはトレード候補筆頭か　ジェイレン・グリーンは選手オプション行使の可能性",
-        "MIL": "マイルズ・ターナー、MCL捻挫で少なくともあと5週間欠場見込み",
-        "TOR": "ラプターズ、センター補強でマイルズ・ターナーとブルック・ロペスに関心",
-        "LAC": "ブルック・ロペス、ラプターズが関心　満了契約900万ドル",
-        "PHI": "シクサーズ、フロントコート補強でケビン・ラブと関連付け",
-        "GSW": "ウォリアーズ、ポルジンギスのサラリーで大型複数年契約は引き受ける意向なし"
-      },
-      "roomHeadsEn": {
-        "NOP": "Bennedict Mathurin could be a top trade candidate; Jalen Green likely to pick up player option",
-        "MIL": "Myles Turner expected out at least five more weeks with sprained MCL",
-        "TOR": "Raptors eye Myles Turner and Brook Lopez for center upgrade",
-        "LAC": "Raptors interested in Brook Lopez on expiring $9MM deal",
-        "PHI": "Sixers linked to Kevin Love for frontcourt depth",
-        "GSW": "Warriors reluctant to use Porzingis salary for major multi-year money"
-      }
-    },
-    {
-      "id": "gh-20261207-davis-defends-trae-young",
-      "level": "reported",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "アンソニー・デイビス、トレイ・ヤングを擁護　「勝っていれば批判はなかった」",
-      "headlineEn": "Anthony Davis defends Trae Young: criticism would not exist if Wizards were winning",
-      "date": "2026-12-07",
-      "time": "11:50",
-      "ts": "2026-12-07T11:50:00+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n42d656pls2f",
-      "reporter": "Michael Scotto",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "アンソニー・デイビスはトレイ・ヤングについて、チームが負け越しているから批判されているだけで、勝ちが多ければ言われていなかったはずだと擁護した。その流れは自分たちで変えるとし、ロッカールームはヤングの価値を分かっていると語った。",
-      "summaryEn": "Anthony Davis defended Trae Young, saying the criticism exists only because the team is losing and would not be there if they were winning more games. Davis said they will change that narrative and that the locker room knows what it has in Young."
-    },
-    {
-      "id": "gh-20261207-doncic-exits-thunder",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、脚の不調で途中退場もサンダー戦に復帰",
-      "headlineEn": "Luka Doncic returns to Thunder game after exiting with leg issue",
-      "date": "2026-12-07",
-      "time": "11:02",
-      "ts": "2026-12-07T11:02:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396",
-      "reporter": "Benjamin Royer",
-      "category": "怪我",
-      "top": false,
-      "summary": "レイカーズのルカ・ドンチッチは日本時間月曜のサンダー戦で脚の不調により途中退場したが、その後コートに戻って27得点、10リバウンド、8アシストを記録した。試合後、右ふくらはぎを膝で打たれたと明かし、「おそらく大丈夫」と見通しを語った。正式な診断や離脱期間は公表されていない。",
-      "summaryEn": "Lakers star Luka Doncic exited Sunday's game against the Thunder with a leg issue but returned to finish with 27 points, 10 rebounds and eight assists. After the game, he said he was kneed in his right calf and that he 'probably should be fine.' No formal diagnosis or absence timeline has been announced.",
-      "related": [
-        {
-          "label": "New York Post",
-          "url": "https://nypost.com/2026/12/07/sports/lakers-luka-doncic-update-painful-calf-injury/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261207-rss-pacific-notes",
-      "level": "rumor",
-      "teams": [
-        "SAC",
-        "PHX",
-        "GSW"
-      ],
-      "headline": "キングス、マイク・ウッドソン暫定HCが立て直しへ　サンズGMはマイルズ・ブリッジスの貢献を評価",
-      "headlineEn": "Kings interim coach Mike Woodson tasked with turnaround; Suns GM praises Miles Bridges' impact",
-      "date": "2026-12-07",
-      "time": "09:00",
-      "ts": "2026-12-07T09:00:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-woodson-bridges-murray-trade-curry.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "ダグ・クリスティHC解任を受けてキングスの暫定HCに就いたマイク・ウッドソンは、残りのシーズンでチームを立て直す役割を担い、若手ダリウス・エイカフJr.の育成とベテランのリーダーシップを求めている。サンズのブライアン・グレゴリーGMは、数字は落ちているもののマイルズ・ブリッジスの守備リバウンドなどでの貢献に満足していると語った。デジョンテ・マレー獲得はサンズのポイントガード探しの限界を示すものだったとの分析も紹介されている。ステフィン・カリーは腹斜筋の肉離れで約1か月欠場していたが、月曜の復帰が見込まれている。",
-      "summaryEn": "Mike Woodson, named the Kings' interim head coach after Doug Christie's dismissal, is tasked with getting the most out of the roster for the rest of the season, developing rookie Darius Acuff Jr. and demanding leadership from the veterans. Suns general manager Brian Gregory said the team is pleased with Miles Bridges' impact, especially on the defensive glass, despite his numbers being down. The Dejounte Murray trade is also analyzed as showing how limited Phoenix was in its search for a starting point guard. Stephen Curry is expected to return Monday after missing nearly a month with an oblique abdominal tear.",
-      "roomHeads": {
-        "SAC": "キングス、マイク・ウッドソン暫定HCが立て直しへ",
-        "PHX": "サンズGM、マイルズ・ブリッジスの貢献を評価　マレー獲得の分析も",
-        "GSW": "ステフィン・カリー、月曜の復帰見込み"
-      },
-      "roomHeadsEn": {
-        "SAC": "Kings interim coach Mike Woodson tasked with turnaround",
-        "PHX": "Suns GM praises Miles Bridges' impact; Murray trade analyzed",
-        "GSW": "Stephen Curry expected to return Monday"
-      }
-    },
-    {
-      "id": "gh-20261207-rss-atlantic-notes",
-      "level": "rumor",
-      "teams": [
-        "BOS",
-        "TOR",
-        "NYK"
-      ],
-      "headline": "ミッチェル・ロビンソン、セルティックスへの適応に苦戦　RJ・バレットは火曜ホーネッツ戦でクエスチョナブル",
-      "headlineEn": "Mitchell Robinson still adjusting to Celtics; RJ Barrett questionable for Monday vs. Hornets",
-      "date": "2026-12-07",
-      "time": "08:00",
-      "ts": "2026-12-07T08:00:47+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-pritchard-robinson-barrett-anunoby.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "セルティックスのペイトン・プリチャードはピストンズ戦で23得点し、マッズーラHCに「楽しさを奪われたようだ」と言われていたと明かした。ミッチェル・ロビンソンはニックス時代と役割が異なるセルティックスへの適応に苦戦しており、開幕時に万全のコンディションではなかったことも認めた。ラプターズのRJ・バレットはハムストリングのけがで7試合を欠場していたが、日本時間火曜のホーネッツ戦に向けてクエスチョナブルに格上げされた。ニックスのOG・アヌノビーはハムストリングの張りで今季5試合目の欠場となり、モハメド・ディアワラが今季初先発する見通し。",
-      "summaryEn": "Celtics guard Payton Pritchard scored 23 points against Detroit and said coach Joe Mazzulla had told him it looked like someone had robbed him of his joy. Mitchell Robinson has struggled to adjust to a different role in Boston after eight years with the Knicks and acknowledged he did not come into the season in top shape. Raptors forward RJ Barrett, out for seven games with a hamstring injury, was upgraded to questionable for Monday's game against Charlotte. Knicks forward OG Anunoby will miss his fifth game of the season with hamstring tightness, with Mohamed Diawara set for his first start of the season.",
-      "roomHeads": {
-        "BOS": "ペイトン・プリチャード、楽しさ取り戻す　ミッチェル・ロビンソンは適応に苦戦",
-        "TOR": "RJ・バレット、火曜ホーネッツ戦でクエスチョナブルに格上げ",
-        "NYK": "OG・アヌノビーは欠場、モハメド・ディアワラが今季初先発へ"
-      },
-      "roomHeadsEn": {
-        "BOS": "Payton Pritchard gets his joy back; Mitchell Robinson still adjusting",
-        "TOR": "RJ Barrett upgraded to questionable for Monday vs. Hornets",
-        "NYK": "OG Anunoby out, Mohamed Diawara to make first start of season"
-      }
-    },
-    {
-      "id": "gh-20261207-payton-out-pelicans",
-      "date": "2026-12-07",
-      "time": "08:00",
-      "ts": "2026-12-07T08:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ゲイリー・ペイトン2世、火曜ペリカンズ戦は欠場へ　左膝の腫れ",
-      "headlineEn": "Gary Payton II out for Monday at Pelicans with left knee effusion",
-      "summary": "ウォリアーズのゲイリー・ペイトン2世（左膝の腫れ）が、米月曜（日本時間火曜）のペリカンズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月6日午後6時版）に新たに掲載された。",
-      "summaryEn": "Warriors guard Gary Payton II (left knee effusion) will miss Monday's game at New Orleans (Tuesday JST), newly listed in the NBA's official injury report (6:00 p.m. ET edition, Dec. 6).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-06_06_00PM.pdf",
-      "top": false,
-      "minor": true
     },
     {
       "category": "話題",
