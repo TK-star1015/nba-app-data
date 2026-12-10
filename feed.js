@@ -2336,6 +2336,25 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ESPN LAのジョン・アイルランド氏によると、引退したクリス・ポールはレイカーズのフロント入りが見込まれている。ポールは新共同オーナー就任見通しのボブ・アイガー氏と親しく、業界ではレイカーズがポールに役職を用意すると見られている。正式発表は出ていない。",
       "summaryEn": "Chris Paul is expected to join the Los Angeles Lakers' front office, according to John Ireland of ESPN LA. Paul is close with incoming co-owner Bob Iger, and the industry expectation is that the Lakers will find a role for him. No official announcement has been made."
+    },
+    {
+      "id": "gh-20261210-brook-lopez-asking-price-stein",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を要求と報道",
+      "headlineEn": "Clippers seeking first-round pick for Brook Lopez, per report",
+      "date": "2026-12-10",
+      "time": "13:28",
+      "ts": "2026-12-10T13:28:29+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/clippers-asking-price-brook-lopez/781787",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリッパーズはブルック・ロペスのトレード対価として1巡目指名権を求めていると、マーク・スタイン記者が報じた。同チームは2月11日のトレード期限に向けて売り手に回ることが確実視されている。ロペスは契約最終年で年俸920万ドル、今季平均14.0得点・5.5リバウンドを記録している。",
+      "summaryEn": "The Clippers are seeking a first-round draft pick in exchange for Brook Lopez, Marc Stein reported. The team is expected to be a certain seller ahead of the Feb. 11 trade deadline. Lopez is in the final year of his contract at $9.2 million and is averaging 14.0 points and 5.5 rebounds this season."
     }
   ],
   "retracted": [
@@ -2390,6 +2409,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T13:12:57+09:00",
+  "updatedAt": "2026-12-10T13:32:33+09:00",
   "version": 1
 };
