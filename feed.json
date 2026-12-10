@@ -1,6 +1,56 @@
 {
   "articles": [
     {
+      "id": "gh-20261210-gossip-eason-plaqueboymax",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "タリ・イーソン、人気配信者との1対1にあっさり2-0勝利",
+      "headlineEn": "Tari Eason quickly beats streamer PlaqueBoyMax 2-0 in 1-on-1",
+      "summary": "人気配信者PlaqueBoyMaxがアメン・トンプソンやタリ・イーソンらと配信で対面し、イーソンとの1対1に0-2で敗れた。イーソンが好チームにスパーズと答えたMaxの背中にボールを投げる場面もあった。",
+      "summaryEn": "Streamer PlaqueBoyMax met Amen Thompson and Tari Eason on stream and lost a 1-on-1 to Eason 2-0. Eason also threw a ball at Max's back after Max named the Spurs as his favorite team.",
+      "date": "2026-12-10",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/us-streamers/plaqueboymax-grabs-the-rim-to-prove-lethal-shooter-wrong-then-loses-2-0-to-rockets-star-tari-eason-12442877",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-kerr-gambling-abuse",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "スティーブ・カーHC、賭け絡みのSNS中傷に「ひどいものだ」",
+      "headlineEn": "Steve Kerr calls gambling-fueled social media abuse 'terrible'",
+      "summary": "スティーブ・カーHCは、試合に賭けた人々から選手へ届くSNSの悪質な投稿について「ひどいものだ」と語った。自身も交代策で賭けを台無しにされたと責めるメールを受け取ったという。",
+      "summaryEn": "Steve Kerr called the nasty social media posts players receive from people who bet on games 'terrible.' He said he has also received emails blaming his substitution patterns for ruining bets.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T10:27:00+09:00",
+      "sourceName": "Golden State Of Mind",
+      "url": "https://www.goldenstateofmind.com/warriors-news/24481003/steve-kerr-comments-on-sports-gambling-its-terrible",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-lebron-december-promise",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、キャンプで冗談「12月まで持たせてくれ」",
+      "headlineEn": "LeBron joked in camp: 'Just give me to December'",
+      "summary": "ケンタビアス・コールドウェル＝ポープによると、レブロン・ジェームズはトレーニングキャンプで冗談交じりに「12月まで持たせてくれれば大丈夫だ」と話していたという。",
+      "summaryEn": "Kentavious Caldwell-Pope said LeBron James jokingly told teammates in training camp to just give him until December and he would be alright.",
+      "date": "2026-12-10",
+      "ts": "2026-12-10T15:43:07+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/kentavious-caldwell-pope-recalls-lebron-james-training-camp-promise-to-sixers",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261210-jalen-smith-bulls-asking-price",
       "level": "rumor",
       "teams": [
@@ -2506,6 +2556,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T14:07:57+09:00",
+  "updatedAt": "2026-12-10T17:22:23+09:00",
   "version": 1
 }
