@@ -2,6 +2,86 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261206-larsson-court-work",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ペレ・ラーソン、8日（火）ペイサーズ戦は出場可能へ　右足首捻挫から復帰",
+      "headlineEn": "Pelle Larsson available for Monday at Pacers after right ankle sprain",
+      "date": "2026-12-08",
+      "time": "01:15",
+      "ts": "2026-12-08T01:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_05_30PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのペレ・ラーソン（右足首捻挫）が、米月曜（日本時間8日火曜）のペイサーズ戦で出場可能（アベイラブル）になった。NBA公式インジャリーレポート（米東部時間12月7日午後5時30分版）で、プロバブルから格上げされた。ラーソンは練習でコートワークに復帰しており、復帰が見込まれていた。",
+      "summaryEn": "Heat swingman Pelle Larsson (right ankle sprain) is available for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (5:30 p.m. ET edition, Dec. 7) upgraded him from probable. Larsson had returned to court work in practice and was expected to play.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-dort-ac-joint-sprain",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ルーゲンツ・ドート、左肩AC関節捻挫と診断　7〜10日後に再評価",
+      "headlineEn": "Luguentz Dort diagnosed with left shoulder AC joint sprain, re-evaluated in 7-10 days",
+      "date": "2026-12-08",
+      "time": "01:04",
+      "ts": "2026-12-08T01:04:07+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43pk4ftbc24",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "summary": "ホークスのルーゲンツ・ドートは、MRI検査で左肩のAC関節捻挫と診断された。7〜10日後に再評価を受ける見通しで、復帰時期はその結果次第となる。",
+      "summaryEn": "Atlanta Hawks swingman Luguentz Dort has been diagnosed with a left shoulder AC joint sprain, an MRI revealed. He will be re-evaluated in 7-10 days.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/luguentz-dort-4808"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/luguentz-dort-to-miss-at-least-7-10-days-with-shoulder-sprain.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-lively-noncontact-practice",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、チーム練習の非接触部分に参加　2週間後に再評価へ",
+      "headlineEn": "Dereck Lively II progresses to non-contact portions of team practice, to be re-evaluated in two weeks",
+      "date": "2026-12-08",
+      "time": "00:05",
+      "ts": "2026-12-08T00:05:10+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n43maoyehc2z",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスによると、デレック・ライブリー2世は個人のオンコートワークアウトを続けてきたが、チーム練習の非接触部分に参加できる段階まで進んだ。2週間後に改めて再評価を受ける予定だ。",
+      "summaryEn": "The Mavericks say Dereck Lively II had been participating in individual on-court workouts and has now progressed to non-contact portions of team practices. He will be re-evaluated again in two weeks.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/dereck-lively-ii-cleared-for-non-contact-drills-update-expected-in-two-weeks.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261208-gossip-dybantsa-margiela-msg",
       "level": "gossip",
       "teams": [
@@ -230,6 +310,23 @@
       "sourceName": "Pounding The Rock",
       "url": "https://www.poundingtherock.com/spurs-discussion-threads/111531/open-thread-jordan-mclaughlins-message-to-a-heartbroken-spurs-fan",
       "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-gossip-flagg-unc-prank",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、ライバル校ユニフォーム姿の写真に「ゴミだ」と即捨て",
+      "headlineEn": "Cooper Flagg tosses photo of himself in rival North Carolina colors: 'Garbage'",
+      "summary": "マーベリックスの動画企画で、選手たちは大学時代のライバル校ユニフォーム姿に加工された自分の写真を混ぜられた。デューク出身のクーパー・フラッグはノースカロライナ色の写真を見て「ゴミだ」と言い、すぐに捨てた。",
+      "summaryEn": "In a Mavericks video gimmick, players signing photos found doctored images of themselves in their college rivals' uniforms mixed in. Former Duke star Cooper Flagg saw himself in North Carolina colors, said 'Garbage,' and immediately tossed it.",
+      "date": "2026-12-08",
+      "ts": "2026-12-08T21:20:17+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/cooper-flagg-pissed-off-mavericks-social-media-team-gimmick/781538",
+      "genre": "舞台裏",
       "top": false
     },
     {
