@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T07:30:00+09:00",
- "edition": "2026-12-10_05_30PM",
+ "updatedAt": "2026-12-11T08:00:00+09:00",
+ "edition": "2026-12-10_06_00PM",
  "teams": {
   "CHI": [
    {
@@ -243,14 +243,6 @@
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
     "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "AJ・ディバンサ",
-    "nameEn": "AJ Dybantsa",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-11"
    }
   ],
   "NYK": [
@@ -454,8 +446,8 @@
     "name": "シェイドン・シャープ",
     "nameEn": "Shaedon Sharpe",
     "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
+    "reason": "Right Meniscus",
+    "reasonJa": "右半月板の負傷",
     "lastSeen": "2026-12-11",
     "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
     "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
@@ -758,8 +750,8 @@
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
+    "reason": "Right Achilles Tendon",
+    "reasonJa": "右アキレス腱の負傷",
     "lastSeen": "2026-12-11",
     "outlook": "1月の復帰を目標に調整中",
     "outlookEn": "Targeting a return in January"
