@@ -2317,6 +2317,25 @@
       "top": false,
       "summary": "ジャズは6勝18敗と苦しみ、ウィル・ハーディーHCは5年目で初めて勝利を期待される立場となり、重圧は日常にあると話した。一方でキヨンテ・ジョージは選手たちがハーディーHCへの信頼を失っていないと述べ、別のHCは望まないと語った。直近4試合で3勝し、守備レーティングは昨季29位から18位へ改善している。",
       "summaryEn": "The Jazz are 6-18, and coach Will Hardy said pressure is part of the job in his fifth season, the first in which he has really been expected to win. Keyonte George said the players have not lost faith in Hardy and would not ask for another head coach. Utah has won three of its last four games and climbed to 18th in defensive rating after ranking 29th last season."
+    },
+    {
+      "id": "gh-20261210-chris-paul-lakers-front-office",
+      "level": "rumor",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "クリス・ポール、レイカーズのフロント入りが見込まれると報道",
+      "headlineEn": "Chris Paul expected to join Lakers front office, per report",
+      "date": "2026-12-10",
+      "time": "11:51",
+      "ts": "2026-12-10T11:51:04+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/chris-paul-join-nba-team-lakers/781768",
+      "reporter": "John Ireland",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPN LAのジョン・アイルランド氏によると、引退したクリス・ポールはレイカーズのフロント入りが見込まれている。ポールは新共同オーナー就任見通しのボブ・アイガー氏と親しく、業界ではレイカーズがポールに役職を用意すると見られている。正式発表は出ていない。",
+      "summaryEn": "Chris Paul is expected to join the Los Angeles Lakers' front office, according to John Ireland of ESPN LA. Paul is close with incoming co-owner Bob Iger, and the industry expectation is that the Lakers will find a role for him. No official announcement has been made."
     }
   ],
   "retracted": [
@@ -2371,6 +2390,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-10T11:42:41+09:00",
+  "updatedAt": "2026-12-10T13:12:57+09:00",
   "version": 1
 }
