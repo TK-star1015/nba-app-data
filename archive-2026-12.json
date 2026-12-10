@@ -2,6 +2,285 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261208-giddey-questionable-nets",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、8日（火）ネッツ戦は欠場へ　右ハムストリングの張り・痛み",
+      "headlineEn": "Josh Giddey out for Monday vs. Nets with right hamstring tightness and soreness",
+      "date": "2026-12-08",
+      "time": "08:00",
+      "ts": "2026-12-08T08:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_15PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ブルズのジョシュ・ギディ（右ハムストリングの張り・痛み）が、米月曜（日本時間8日火曜）のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月7日午後7時15分版）で、出場困難（ダウトフル）から欠場（アウト）へ格下げされた。離脱期間や復帰見通しはレポートに示されていない。",
+      "summaryEn": "Chicago's Josh Giddey (right hamstring tightness and soreness) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (7:15 p.m. ET edition, Dec. 7) downgraded him from doubtful to out. The report gives no absence timeline or return outlook.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-rss-knicks-notes",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス5連敗で12勝11敗　ジェイレン・ブランソン「多くは自分の責任」　マイク・ブラウンHCは立て直しに自信",
+      "headlineEn": "Knicks drop fifth straight to fall to 12-11; Jalen Brunson takes blame, Mike Brown confident in turnaround",
+      "date": "2026-12-08",
+      "time": "07:38",
+      "ts": "2026-12-08T07:38:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-losing-streak-brunson-brown-kat-diawara.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスは8勝15敗のウィザーズに敗れて5連敗となり、12勝11敗となった。ジェイレン・ブランソンは「多くは自分の責任」と述べ、マイク・ブラウンHCは立て直しに自信を示した。カール＝アンソニー・タウンズは開幕から21試合連続でダブルダブルを記録している。",
+      "summaryEn": "The Knicks lost to the 8-15 Wizards for their fifth straight defeat, falling to 12-11. Jalen Brunson said much of it was on him, while head coach Mike Brown expressed confidence the team will snap out of its funk. Karl-Anthony Towns has opened the season with 21 consecutive double-doubles."
+    },
+    {
+      "id": "gh-20261208-giannis-doubtful-pacers",
+      "level": "official",
+      "teams": [
+        "MIA",
+        "TOR"
+      ],
+      "headline": "ヤニス・アデトクンボ、8日（火）ペイサーズ戦は欠場へ　左足指の痛み　RJ・バレット、8日（火）ホーネッツ戦は欠場へ　11日（金）バックス戦で復帰の可能性",
+      "headlineEn": "Giannis Antetokounmpo ruled out for Monday at Pacers with left toe soreness; RJ Barrett out Monday vs. Hornets, could return Thursday vs. Bucks",
+      "date": "2026-12-08",
+      "time": "07:30",
+      "ts": "2026-12-08T07:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_06_00PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米月曜（日本時間8日火曜）のペイサーズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）で、出場困難（ダウトフル）からアウトに格下げされた。離脱期間や復帰見通しはレポートに示されていない。 ラプターズのRJ・バレットが、米月曜（日本時間8日火曜）のホーネッツ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月7日午後6時版）の理由は「復帰に向けたコンディション調整」で、出場困難（ダウトフル）からアウトに格下げされた。バレットは右ハムストリングの肉離れで7試合を欠場していた。ダルコ・ラヤコビッチHCは回復が順調で、プレーグループに参加して反応も良かったと述べ、米木曜（日本時間11日金曜）のバックス戦で出場できる可能性が高いと報じられた。",
+      "summaryEn": "Heat star Giannis Antetokounmpo (left toe soreness) has been ruled out for Monday's game at Indiana (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) downgraded him from doubtful to out. The report gives no absence timeline or return outlook. Raptors forward RJ Barrett has been ruled out for Monday's game against Charlotte (Tuesday JST). The NBA's official injury report (6 p.m. ET edition, Dec. 7) lists the reason as return to competition reconditioning and downgraded him from doubtful to out. Barrett had missed seven games with a right hamstring strain. Head coach Darko Rajakovic said Barrett is progressing well and reacted well to play-group work, and he reportedly has a good chance of suiting up Thursday against Milwaukee.",
+      "roomHeads": {
+        "MIA": "ヤニス・アデトクンボ、8日（火）ペイサーズ戦は欠場へ　左足指の痛み",
+        "TOR": "RJ・バレット、8日（火）ホーネッツ戦は欠場へ　11日（金）バックス戦で復帰の可能性"
+      },
+      "roomHeadsEn": {
+        "MIA": "Giannis Antetokounmpo ruled out for Monday at Pacers with left toe soreness",
+        "TOR": "RJ Barrett out Monday vs. Hornets, could return Thursday vs. Bucks"
+      },
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-giannis-curry-grizzlies-barrett-giddey.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-hachimura-clippers-shop",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、八村塁をトレード市場に出す見通しと報道",
+      "headlineEn": "Clippers expected to shop Rui Hachimura in trade season, per report",
+      "date": "2026-12-08",
+      "time": "06:49",
+      "ts": "2026-12-08T06:49:31+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-rui-hachimura-trade-news-reunion/",
+      "category": "トレード",
+      "top": false,
+      "summary": "Sportandoの報道として、クリッパーズが今後のトレードシーズンに八村塁を市場に出す見通しだと伝えられた。八村は残留を望んでいるとされる一方、チームは資産集めを重視しているという。契約は1400万ドルで、2027-28シーズンにチームオプションが付く。",
+      "summaryEn": "Sportando reported that the Clippers will shop Rui Hachimura during the upcoming trade season. Hachimura reportedly prefers to stay in Los Angeles, while the team is focused on collecting assets. He is on a $14 million deal with a team option for 2027-28."
+    },
+    {
+      "id": "gh-20261208-players-of-week-sengun-wagner",
+      "date": "2026-12-08",
+      "time": "05:36",
+      "ts": "2026-12-08T05:36:00+09:00",
+      "level": "reported",
+      "category": "話題",
+      "teams": [
+        "HOU",
+        "ORL"
+      ],
+      "headline": "アルペレン・シェングンが西地区、フランツ・ワグナーが東地区の週間MVPに選出",
+      "headlineEn": "Alperen Sengun, Franz Wagner named Players of the Week",
+      "summary": "ロケッツのアルペレン・シェングンが西地区、マジックのフランツ・ワグナーが東地区の週間MVP（第7週、11月30日〜12月6日）に選ばれた。シェングンは平均27.0得点・8.3リバウンド・8.0アシストでチームの3勝に貢献し、ワグナーは平均31.5得点・9.5リバウンド・6.5アシストでマジックを2勝0敗に導いた。",
+      "summaryEn": "Rockets center Alperen Sengun was named Western Conference Player of the Week and Magic forward Franz Wagner won the award in the East for Week 7 (Nov. 30-Dec. 6). Sengun averaged 27.0 points, 8.3 rebounds and 8.0 assists in three wins, while Wagner averaged 31.5 points, 9.5 rebounds and 6.5 assists as Orlando went 2-0.",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/alperen-sengun-franz-wagner-named-players-of-the-week.html",
+      "reporter": "Rory Maher",
+      "top": false,
+      "roomHeads": {
+        "HOU": "アルペレン・シェングンが西地区の週間MVPに選出",
+        "ORL": "フランツ・ワグナーが東地区の週間MVPに選出"
+      },
+      "roomHeadsEn": {
+        "HOU": "Alperen Sengun named Western Conference Player of the Week",
+        "ORL": "Franz Wagner named Eastern Conference Player of the Week"
+      }
+    },
+    {
+      "id": "gh-20261208-plumlee-waived-kings",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、メイソン・プラムリーを解雇",
+      "headlineEn": "Kings waive Mason Plumlee",
+      "date": "2026-12-08",
+      "time": "05:31",
+      "ts": "2026-12-08T05:31:16+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n446hte5as2p",
+      "reporter": "Michael Scotto",
+      "category": "契約",
+      "top": false,
+      "summary": "サクラメント・キングスは、センターのメイソン・プラムリーを解雇したと発表した。マイケル・スコット記者が伝えた。プラムリーの契約は無保証だった。",
+      "summaryEn": "The Sacramento Kings announced they have waived center Mason Plumlee, Michael Scotto reported. Plumlee’s contract was non-guaranteed.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kings-waive-mason-plumlee.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-rss-heat-notes",
+      "level": "rumor",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート、デイビオン・ミッチェルの次契約は今季年俸の2倍超か　ライアン・コンウェルがローテーション入り　ティム・ハーダウェイJr.は出場機会減",
+      "headlineEn": "Heat's Davion Mitchell could more than double his salary on next deal; Ryan Conwell joins rotation; Tim Hardaway Jr. playing less",
+      "date": "2026-12-08",
+      "time": "05:00",
+      "ts": "2026-12-08T05:00:42+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/heat-notes-mitchell-conwell-hardaway-larsson-giannis.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "デイビオン・ミッチェルは21試合で平均16.7得点、8.9アシストとキャリア最高の滑り出しで、今季1240万ドルから2027年の次契約では年俸が2倍を超え、3倍に近づく可能性もあるとされる。ルーキーのライアン・コンウェルはエネルギーと守備、外角のシュートでローテーション入りし、ティム・ハーダウェイJr.の出場機会は想定より減っているという。",
+      "summaryEn": "Davion Mitchell is off to a career-best start, averaging 16.7 points and 8.9 assists through 21 games, and could more than double his current $12.4MM salary on his next contract in 2027. Rookie Ryan Conwell has become part of Miami's rotation with his energy, defense and floor spacing, while Tim Hardaway Jr. has played less than expected."
+    },
+    {
+      "id": "gh-20261208-hukporti-underwater-treadmill",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "アリエル・ハクポーティ、アキレス腱手術から約2か月　水中トレッドミルでのランニングを開始",
+      "headlineEn": "Ariel Hukporti begins underwater treadmill running about two months after Achilles surgery",
+      "date": "2026-12-08",
+      "time": "03:41",
+      "ts": "2026-12-08T03:41:05+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n43ycrsx522u",
+      "reporter": "Gina Mizell",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "76ersのアリエル・ハクポーティが練習場に姿を見せ、ニック・ナースHCによるとアキレス腱手術から約2か月で水中トレッドミルでのランニングを開始した。具体的な復帰時期は示されていない。",
+      "summaryEn": "76ers center Ariel Hukporti was at practice, and head coach Nick Nurse said he has started running on an underwater treadmill about two months after Achilles surgery. No specific return timeline was given."
+    },
+    {
+      "id": "gh-20261208-brown-wade-no-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、ハムストリングで練習不参加",
+      "headlineEn": "Jaylen Brown and Dean Wade miss practice with hamstring issues",
+      "date": "2026-12-08",
+      "time": "02:51",
+      "ts": "2026-12-08T02:51:53+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n43vkt5x4s2u",
+      "reporter": "Gina Mizell",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "シクサーズによると、ジェイレン・ブラウンとディーン・ウェイドはハムストリングの問題で月曜の練習に参加しなかった。週末には施設で個人ワークアウトを行っていたという。ウェイドは体調不良でも練習を欠席した。",
+      "summaryEn": "The Sixers said Jaylen Brown and Dean Wade did not practice Monday because of ongoing hamstring issues. Both did individual workouts at the facility over the weekend. Wade was also absent due to illness."
+    },
+    {
+      "id": "gh-20261208-trayce-jackson-davis-ankle",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "トレイス・ジャクソン＝デイビス、左足首捻挫で少なくとも2週間離脱　2週間後に再評価",
+      "headlineEn": "Trayce Jackson-Davis out at least two weeks with left ankle sprain, re-evaluated in two weeks",
+      "date": "2026-12-08",
+      "time": "02:46",
+      "ts": "2026-12-08T02:46:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/raptors-trayce-jackson-davis-ankle-out-at-least-two-weeks.html",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのトレイス・ジャクソン＝デイビスは、スパーズ戦で左足首を捻挫し、少なくとも2週間欠場する。チーム発表をスポーツネットのマイケル・グレンジ記者が伝えたもので、2週間後に再評価を受ける。今季は15試合で平均3.3得点、2.9リバウンドを記録し、主に控えビッグとして起用されている。",
+      "summaryEn": "Raptors big man Trayce Jackson-Davis will miss at least two weeks after suffering a left ankle sprain in the loss to the Spurs, the team announced, according to Sportsnet's Michael Grange. He will be re-evaluated in two weeks. Jackson-Davis is averaging 3.3 points and 2.9 rebounds in 15 games this season, playing primarily as a backup big.",
+      "related": [
+        {
+          "label": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nba/article/raptors-trayce-jackson-davis-to-miss-at-least-two-weeks-with-ankle-injury/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-mathurin-matkovic-out-warriors",
+      "date": "2026-12-08",
+      "time": "02:30",
+      "ts": "2026-12-08T02:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CHI",
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場　ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ",
+      "headlineEn": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out; Norman Powell out for Monday vs. Nets with right hamstring strain",
+      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）が、米月曜（日本時間8日火曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）でクエスチョナブルからアウトに格下げされ、カルロ・マトコビッチ（左アキレス腱の痛み）もプロバブルからアウトとなった。 ブルズのノーマン・パウエル（右ハムストリングの肉離れ）が、米月曜（日本時間8日火曜）のネッツ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月7日午後0時30分版）で、ダウトフルからアウトに格下げされた。",
+      "summaryEn": "Pelicans swingman Bennedict Mathurin (left plantar fasciitis) will miss Monday's game against Golden State (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded Mathurin from questionable to out, and Karlo Matkovic (left Achilles soreness) from probable to out. Bulls swingman Norman Powell (right hamstring strain) will miss Monday's game against Brooklyn (Tuesday JST). The NBA's official injury report (12:30 p.m. ET edition, Dec. 7) downgraded him from doubtful to out.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_12_30PM.pdf",
+      "top": false,
+      "minor": true,
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリン、8日（火）ウォリアーズ戦は欠場へ　左足底筋膜炎　カルロ・マトコビッチも欠場",
+        "CHI": "ノーマン・パウエル、8日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れ"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin out for Monday vs. Warriors with left plantar fasciitis; Karlo Matkovic also out",
+        "CHI": "Norman Powell out for Monday vs. Nets with right hamstring strain"
+      }
+    },
+    {
+      "id": "gh-20261208-rss-sixers-notes",
+      "level": "rumor",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "シクサーズ、VJ・エッジコムは補完役でも将来の柱　マキシーとサイモンズの同時起用は課題　次戦はフルロスターの可能性",
+      "headlineEn": "Sixers see VJ Edgecombe as future cornerstone in complementary role; Maxey-Simons pairing questioned; full roster possible next game",
+      "date": "2026-12-08",
+      "time": "01:59",
+      "ts": "2026-12-08T01:59:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-edgecombe-simons-injuries-bona.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "VJ・エッジコムは著名なチームメートの横で補完的な役割を担いながら、ジョエル・エンビードから将来の柱と評価されている。タイリース・マキシーとアンファニー・サイモンズの同時起用時はネットレーティングがマイナス6.9、100ポゼッション当たり119.7失点で、起用時間の制限が提言された。アリエル・ハクポーティを除けば日本時間金曜のピストンズ戦にフルロスターで臨める可能性があり、アデム・ボナは首の捻挫から復帰後に改善しているという。",
+      "summaryEn": "VJ Edgecombe has settled into a complementary role alongside Philadelphia's more heralded players, with Joel Embiid calling him the future of the organization. Lineups featuring Tyrese Maxey and Anfernee Simons together have a minus-6.9 net rating and allow 119.7 points per 100 possessions, prompting a suggestion to limit their shared minutes. Aside from Ariel Hukporti, the Sixers could have a full roster Thursday against Detroit, and Adem Bona has improved since returning from a neck sprain."
+    },
+    {
       "id": "gh-20261206-larsson-court-work",
       "level": "official",
       "teams": [
