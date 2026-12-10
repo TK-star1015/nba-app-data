@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T04:45:00+09:00",
- "edition": "2026-12-10_02_45PM",
+ "updatedAt": "2026-12-11T05:00:00+09:00",
+ "edition": "2026-12-10_03_00PM",
  "teams": {
   "CHI": [
    {
@@ -866,14 +866,6 @@
     "status": "Out",
     "reason": "Right Calf Contusion",
     "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "アドゥ・ティエロ",
-    "nameEn": "Adou Thiero",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-11"
    }
   ],
