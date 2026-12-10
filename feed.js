@@ -1,6 +1,46 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261211-caleb-wilson-not-cleared-contact",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ケイレブ・ウィルソン、右手骨折から1週間以上ドリブル・シュート等の調整も接触練習は未許可",
+      "headlineEn": "Caleb Wilson doing dribbling, shooting and conditioning for over a week but not yet cleared for contact",
+      "date": "2026-12-11",
+      "time": "01:41",
+      "ts": "2026-12-11T01:41:46+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956",
+      "reporter": "K.C. Johnson",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Sports NetworkのK.C.ジョンソン記者が伝えた。接触練習に進んでいないため、復帰時期は週単位の見通しにとどまる。",
+      "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reported. With contact work still ahead, Wilson can be considered week-to-week."
+    },
+    {
+      "id": "gh-20261211-jaylen-brown-not-quite-ready-nurse",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、左ハムストリングから復帰は「まだ少し早い」とナーセHC　ディーン・ウェイドもワークアウト",
+      "headlineEn": "Jaylen Brown is 'just not quite ready yet' to return from left hamstring injury, coach Nurse says; Dean Wade also works out",
+      "date": "2026-12-11",
+      "time": "07:25",
+      "ts": "2026-12-11T07:25:12+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/noahlevick.bsky.social/post/3n4dwacbvgs2i",
+      "reporter": "Noah Levick",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "シクサーズのニック・ナーセHCは試合前、ジェイレン・ブラウンとディーン・ウェイドがこの日ワークアウトを行ったと明かした。ブラウンは前日の練習を「かなり良い」状態で終えたものの、左ハムストリング負傷からの復帰は「まだ少し早い」という。ウェイドは体調不良で直近3日間欠場しており、ナーセHCは早期の復帰を期待している。",
+      "summaryEn": "76ers head coach Nick Nurse said before the game that Jaylen Brown and Dean Wade worked out on Thursday. Brown came out of Wednesday's practice \"pretty good\" but is \"just not quite ready yet\" to return from his left hamstring injury. Wade had been out the previous three days with an illness, and Nurse hopes he is back soon."
+    },
+    {
       "id": "gh-20261211-adem-bona-available-pistons",
       "date": "2026-12-11",
       "time": "07:30",
@@ -2449,6 +2489,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T07:57:56+09:00",
+  "updatedAt": "2026-12-11T08:03:12+09:00",
   "version": 1
 };
