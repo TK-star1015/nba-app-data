@@ -1651,7 +1651,7 @@ window.NBA_FEED = {
       "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-wont-return-tuesday-542822",
       "reporter": "Vanessa Richardson",
       "category": "怪我",
-      "top": true,
+      "top": false,
       "summary": "スパーズのディラン・ハーパーはグリズリーズ戦の第1クォーターに右足首を負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのヴァネッサ・リチャードソン記者の報道をRotoWireが伝えた。NBC Sportsによると当初のX線検査は陰性で、離脱期間は示されていない。",
       "summaryEn": "Spurs guard Dylan Harper injured his right ankle in the first quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Vanessa Richardson. NBC Sports reported initial X-rays came back negative; no absence timeline was given.",
       "related": [
@@ -2414,6 +2414,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T14:08:05+09:00",
+  "updatedAt": "2026-12-11T14:09:17+09:00",
   "version": 1
 };
