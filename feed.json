@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261212-jaylen-brown-dean-wade-out-magic",
+   "date": "2026-12-12",
+   "time": "07:00",
+   "ts": "2026-12-12T07:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウンとディーン・ウェイド、13日（日）マジック戦は欠場へ　左ハムストリング負傷管理",
+   "headlineEn": "Jaylen Brown and Dean Wade out Saturday vs. Magic with left hamstring injury management",
+   "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドが、左ハムストリングの負傷管理のため米土曜（日本時間13日日曜）のマジック戦を欠場する。ウェイドは体調不良も理由に挙げられている。NBA公式インジャリーレポート（米東部時間12月11日午後5時版）に両名が欠場（アウト）として掲載され、右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。",
+   "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Saturday's game against Orlando (Sunday JST) for left hamstring injury management, with Wade also listed with an illness. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 11), as was Ariel Hukporti with a ruptured right Achilles tendon.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261212-zion-no-talks-herb-mathurin-offers-shams",
    "level": "rumor",
    "teams": [
@@ -2451,6 +2470,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T06:32:51+09:00",
+ "updatedAt": "2026-12-12T07:09:42+09:00",
  "version": 1
 }
