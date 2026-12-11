@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T09:45:00+09:00",
- "edition": "2026-12-10_07_45PM",
+ "updatedAt": "2026-12-11T10:00:00+09:00",
+ "edition": "2026-12-10_08_00PM",
  "teams": {
   "CHI": [
    {
@@ -661,14 +661,6 @@
     "lastSeen": "2026-12-11",
     "outlook": "12月〜1月の復帰に向けて調整中",
     "outlookEn": "Progressing toward a return between December and January"
-   },
-   {
-    "name": "ゲイリー・ペイトン2世",
-    "nameEn": "Gary Payton II",
-    "status": "Questionable",
-    "reason": "Left Knee Effusion / Swelling",
-    "reasonJa": "左膝の腫れ",
-    "lastSeen": "2026-12-11"
    },
    {
     "name": "ステフィン・カリー",
