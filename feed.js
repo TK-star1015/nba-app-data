@@ -1,6 +1,118 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261211-rss-atkinson-cavs-everything-on-table",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ケニー・アトキンソンHC、50点差大敗後に「すべてが検討対象」　キャバリアーズは10勝14敗",
+      "headlineEn": "Kenny Atkinson says 'everything is on the table' after Cavs' 50-point loss; Cleveland is 10-14",
+      "date": "2026-12-11",
+      "time": "23:04",
+      "ts": "2026-12-11T23:04:43+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atkinson-everything-is-on-the-table-as-cavs-seek-turnaround.html",
+      "category": "分析",
+      "top": false,
+      "summary": "キャバリアーズはヒートに89-139で大敗し、今季2番目に大きな点差の試合となった。ケニー・アトキンソンHCは試合後の会見で、ラインナップやローテーションを含め「すべてが検討対象」と述べ、立て直しに向けて見直しを行う考えを示した。チームは10勝14敗でイースト9位に沈んでいる。",
+      "summaryEn": "The Cavaliers lost 139-89 to the Heat in the second-most lopsided game of the NBA season. Coach Kenny Atkinson said after the game that 'everything is on the table' as Cleveland looks for a turnaround, without specifying lineup or rotation changes. The Cavs are 10-14 and ninth in the East."
+    },
+    {
+      "id": "gh-20261211-rss-nba-cup-money-plans",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS",
+        "SAS"
+      ],
+      "headline": "NBAカップ賞金の使い道を選手たちが語る　優勝チームは1人約60万ドル",
+      "headlineEn": "NBA players share plans for NBA Cup prize money, with winners earning about $605K each",
+      "date": "2026-12-11",
+      "time": "22:57",
+      "ts": "2026-12-11T22:57:08+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/what-do-nba-players-plan-to-do-with-their-nba-cup-money",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAカップ決勝の優勝チームは1人60万4985ドル、敗れたチームも24万1994ドルを受け取る。ミッチェル・ロビンソンは娘へのクリスマスプレゼントやトラック購入を挙げ、スター選手からはツーウェイ契約や最低年俸の選手、スタッフのために勝ちたいとの声も出ている。",
+      "summaryEn": "Each player on the winning NBA Cup final team will take home $604,985, while players on the losing team will receive $241,994. Mitchell Robinson mentioned Christmas gifts for his daughter and another truck, while star players also cited two-way and minimum-contract teammates and staff as motivation."
+    },
+    {
+      "id": "gh-20261211-rss-espn-trade-intel-davis-zion-herro",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPN、デイビスやザイオン、ヒーローら主要ターゲットのトレード市場を分析",
+      "headlineEn": "ESPN examines trade markets for Davis, Zion, Herro and other top targets",
+      "date": "2026-12-11",
+      "time": "22:14",
+      "ts": "2026-12-11T22:14:31+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
+      "reporter": "Brian Windhorst / Tim MacMahon",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのブライアン・ウィンドホーストとティム・マクマホンが、アンソニー・デイビス、ザイオン・ウィリアムソンらスター選手8人のトレード市場を分析した。成立した取引ではなく、各選手を巡る市場の見通しをまとめた記事である。",
+      "summaryEn": "ESPN's Brian Windhorst and Tim MacMahon examined the trade markets surrounding Anthony Davis, Zion Williamson and six more stars. It is an analysis of the market outlook, not a report of agreed deals."
+    },
+    {
+      "id": "gh-20261211-rss-spurs-nba-cup-final-return",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スパーズ、NBAカップ決勝に再び進出　雪辱以上の意味を持つ舞台へ",
+      "headlineEn": "Spurs return to NBA Cup final with more than revenge at stake",
+      "date": "2026-12-11",
+      "time": "22:07",
+      "ts": "2026-12-11T22:07:21+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
+      "category": "分析",
+      "top": false,
+      "summary": "サンアントニオ・スパーズはNBAカップ決勝に再び進出し、未完の仕事を終わらせる準備ができているとESPNが伝えた。決勝復帰は単なる雪辱以上の意味を持つと分析されている。",
+      "summaryEn": "The San Antonio Spurs are back in the NBA Cup final and ready to amend unfinished business, according to ESPN. The analysis says their return means more than revenge."
+    },
+    {
+      "id": "gh-20261211-rss-77-trade-candidates",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "全チームからトレード候補77人を選出　今季移籍の可能性がある選手を一覧化",
+      "headlineEn": "77 NBA trade candidates from every team listed",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "ts": "2026-12-11T22:00:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/77-nba-trade-candidates-every-130000479.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "Yahoo Sportsは、全チームから今季トレードされる可能性がある選手77人を候補として一覧化した。移籍が決まった選手ではなく、トレード市場で動く可能性のある選手をまとめた分析記事である。",
+      "summaryEn": "Yahoo Sports listed 77 players from every team who could get traded this season. It is an analysis of possible trade candidates, not a report of agreed deals."
+    },
+    {
+      "id": "gh-20261211-rss-wembanyama-mvp-race",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、NBAカップでの圧倒的な活躍でMVP争いの先頭を広げる",
+      "headlineEn": "Victor Wembanyama widens his lead in the NBA MVP race",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "ts": "2026-12-11T21:03:20+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-separating-himself-nba-120320024.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ビクター・ウェンバンヤマはNBAカップでの圧倒的なパフォーマンスにより、USA TODAY Sportsの最新MVPランキングで首位のリードを広げた。スパーズのスターとして、MVP争いで他選手との差を付けていると分析されている。",
+      "summaryEn": "Victor Wembanyama's dominant NBA Cup performances helped the San Antonio Spurs star widen his lead atop USA TODAY Sports' latest NBA MVP rankings. The analysis says he is separating himself from the rest of the MVP field."
+    },
+    {
       "id": "gh-20261211-hachimura-double-double-rockets",
       "level": "reported",
       "teams": [
@@ -804,6 +916,58 @@ window.NBA_FEED = {
       "top": false,
       "summary": "The Salt Lake TribuneのShreyas Laddhaによると、ジャズはボールハンドラーとつなぎ役のウイングを最優先に、ブルズのトレ・ジョーンズとジェイレン・スミス、バックスのウスマン・ジェンとハイメ・ハケスJr.、ネッツのエゴール・デミンらに程度の差はあるものの関心を示している。ジャズは以前、クリッパーズともブルック・ロペス、クリス・ダン、八村塁ら複数選手について協議したとされる。",
       "summaryEn": "According to Shreyas Laddha of The Salt Lake Tribune, the Jazz are prioritizing ball handlers and connective wings and have shown varying levels of interest in Tre Jones and Jalen Smith of Chicago, Ousmane Dieng and Jaime Jaquez Jr. of Milwaukee, and Egor Demin of Brooklyn. Utah also previously discussed several Clippers players, including Brook Lopez, Kris Dunn and Rui Hachimura."
+    },
+    {
+      "id": "gh-20261211-gossip-giannis-harden-flopping",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "CLE"
+      ],
+      "headline": "ヤニス・アデトクンボ、ジェームズ・ハーデンに「フロッピングはやめろ」",
+      "headlineEn": "Giannis Antetokounmpo tells James Harden: 'Stop flopping'",
+      "summary": "ヒート対キャバリアーズ戦の前半終盤、倒れたジェームズ・ハーデンを起こしたヤニス・アデトクンボが「フロッピングはやめろ」と声をかけた。ハーデンは「フロッピングじゃない」と言い返した。",
+      "summaryEn": "Late in the first half of Heat-Cavaliers, Giannis Antetokounmpo helped James Harden up and told him to stop flopping. Harden replied that he was not flopping.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T18:45:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpo-calls-out-james-harden-right-to-his-face",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-curry-bench-dance",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、グイ・サントスの3Pが入る前からベンチでダンス",
+      "headlineEn": "Stephen Curry dances on bench before Gui Santos' three drops",
+      "summary": "ナゲッツ戦第4クオーター終盤、ステフィン・カリーはグイ・サントスの3ポイントが決まる前からベンチで踊って喜んだ。NBA公式SNSもその映像を投稿した。",
+      "summaryEn": "Late in the fourth quarter against Denver, Stephen Curry broke into a bench dance before Gui Santos' three-pointer went in. The NBA's official social account shared the clip.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T17:40:50+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/did-stephen-curry-mock-denver-nba-shares-viral-bench-dance-clip-from-golden-state-s-142-117-blowout-12449448",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-gordon-jokic-frustration",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "アーロン・ゴードンがニコラ・ヨキッチへ不満あらわ、映像が拡散",
+      "headlineEn": "Aaron Gordon vents frustration at Nikola Jokic in viral clip",
+      "summary": "ウォリアーズに117-142で敗れたナゲッツで、アーロン・ゴードンがニコラ・ヨキッチに不満をぶつける様子の映像がオンラインで拡散した。記事は、ヨキッチが移籍を望んでいる兆候はないと伝えている。",
+      "summaryEn": "After Denver's 142-117 loss to Golden State, a clip of Aaron Gordon venting frustration toward Nikola Jokic circulated online. The report notes no indication Jokic wants out.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T21:00:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-aaron-gordon-blows-up-at-nikola-jokic-as-fans-predict-three-time-mvps-time-with-nuggets-coming-to-an-end/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
@@ -1905,70 +2069,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261209-doncic-reaves-miss-practice",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みで練習に参加せず",
-      "headlineEn": "Luka Doncic (contusion) and Austin Reaves (heel soreness) miss practice",
-      "date": "2026-12-09",
-      "time": "05:28",
-      "ts": "2026-12-09T05:28:31+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n46orslgy22s",
-      "reporter": "Law Murray",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "JJ・レディックHCによると、ルカ・ドンチッチは打撲、オースティン・リーブスはかかとの痛みのため、いずれも練習に参加しなかった。クエンティン・グライムズは私用で離れていたが、夜にチームへ合流する予定という。",
-      "summaryEn": "Luka Doncic has a contusion and Austin Reaves had heel soreness, with both sitting out practice, coach JJ Redick said. Quentin Grimes was away for personal reasons but will join the team tonight.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/austin-reaves-injury-misses-tuesdays-practice-542808"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-becky-bonner-fever-gm",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "マジック幹部ベッキー・ボナー、WNBAインディアナ・フィーバーのGMに就任へ",
-      "headlineEn": "Magic executive Becky Bonner to become Indiana Fever GM",
-      "date": "2026-12-09",
-      "time": "05:24",
-      "ts": "2026-12-09T05:24:40+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/becky-bonner-leaving-magic-to-become-indiana-fevers-gm.html",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "WNBAのインディアナ・フィーバーが、マジック幹部のベッキー・ボナーを新たなGMとして採用するとESPNが報じた。ボナーは過去10年間オーランドで働き、直近では選手人事・バスケットボール運営部門のディレクターを務めていた。",
-      "summaryEn": "The WNBA's Indiana Fever are hiring Magic executive Becky Bonner as their new general manager, ESPN reported. Bonner has spent the past decade in Orlando, most recently serving as the Magic's director of player personnel and basketball operations."
-    },
-    {
-      "id": "gh-20261209-evan-mobley-full-practice",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "エバン・モーブリー、練習にフル参加　復帰近づく",
-      "headlineEn": "Evan Mobley participates in practice as return nears",
-      "date": "2026-12-09",
-      "time": "05:08",
-      "ts": "2026-12-09T05:08:02+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/cavs-injury-evan-mobley-nearing-200802737.html",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "つま先の負傷で11月中旬から離脱中のエバン・モーブリーは、フル出場に向けた活動を許可され、火曜朝のキャバリアーズの練習に参加した。ケニー・アトキンソンHCは順調に回復していると述べ、モーブリー本人はヒート戦での出場を望んでいるが、出場可否は確定していない。",
-      "summaryEn": "Evan Mobley, sidelined since mid-November with a toe injury, has been cleared for full basketball activities and participated in the Cavaliers' Tuesday morning practice. Coach Kenny Atkinson said Mobley is trending well, and Mobley hopes to play against Miami, though his status is not confirmed."
-    },
-    {
       "id": "gh-20261209-feature-lakers-sale-vote",
       "level": "feature",
       "teams": [
@@ -1985,125 +2085,6 @@ window.NBA_FEED = {
       "url": "https://frontofficesports.com/article/lakers-sale-is-nearing-the-finish-line/",
       "category": "話題",
       "top": false
-    },
-    {
-      "id": "gh-20261209-anunoby-full-practice",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "OG・アヌノビー、練習にフル参加　翌日も参加見通し",
-      "headlineEn": "OG Anunoby fully practicing, expected to practice again Wednesday",
-      "date": "2026-12-09",
-      "time": "04:45",
-      "ts": "2026-12-09T04:45:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/og-anunoby-injury-fully-practicing-542799",
-      "reporter": "Ian Begley",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "右ハムストリングの張りでウィザーズ戦を欠場していたOG・アヌノビーが、練習にフル参加した。翌日の練習にも参加する見通しと、SportsNet New Yorkのイアン・ベグリー記者が伝えた。",
-      "summaryEn": "OG Anunoby, who missed the Wizards game with right hamstring tightness, fully participated in practice. He is also expected to practice Wednesday, per Ian Begley of SportsNet New York."
-    },
-    {
-      "id": "gh-20261209-jamal-murray-misses-practice",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ジャマール・マレー、左足首の負傷で練習に参加せず",
-      "headlineEn": "Jamal Murray misses Tuesday's practice with ankle injury",
-      "date": "2026-12-09",
-      "time": "04:45",
-      "ts": "2026-12-09T04:45:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/jamal-murray-injury-misses-tuesdays-practice-542800",
-      "reporter": "Bennett Durando",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "左足首を負傷しデイ・トゥ・デイとされているジャマール・マレーは、練習に参加しなかった。デンバー・ポストのベネット・デュランド記者が伝えた。",
-      "summaryEn": "Jamal Murray, listed as day-to-day with a left ankle injury, did not participate in Tuesday's practice, per Bennett Durando of The Denver Post."
-    },
-    {
-      "id": "gh-20261209-markkanen-jackson-partial-practice",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ラウリ・マルカネンとジャレン・ジャクソンJr.、練習に部分参加へ",
-      "headlineEn": "Lauri Markkanen and Jaren Jackson Jr. participating in portions of practice",
-      "date": "2026-12-09",
-      "time": "04:12",
-      "ts": "2026-12-09T04:12:14+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/lauri-markkanen-injury-limited-practice-participant-542797",
-      "reporter": "Ben Anderson",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ジャズは、右手骨折で離脱中のラウリ・マルカネンと右膝MCL断裂で離脱中のジャレン・ジャクソンJr.が、ともに回復が進み練習の一部に参加できるようになったと発表した。復帰時期は示されていない。",
-      "summaryEn": "The Jazz announced that Lauri Markkanen, sidelined by a right hand fracture, and Jaren Jackson Jr., sidelined by a torn right MCL, continue to progress and are now participating in portions of practice. No return timeline was given.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/jaren-jackson-injury-practicing-in-limited-fashion-542796"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261209-kornet-out-grizzlies",
-      "date": "2026-12-09",
-      "time": "03:15",
-      "ts": "2026-12-09T03:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ルーク・コーネット、9日（水）グリズリーズ戦は私用で欠場へ",
-      "headlineEn": "Luke Kornet out for Tuesday vs. Grizzlies for personal reasons",
-      "summary": "スパーズのルーク・コーネットが、米火曜（日本時間9日水曜）のグリズリーズ戦を私用で欠場する。NBA公式インジャリーレポート（米東部時間12月8日午後1時15分版）に、欠場（アウト）として新規掲載された。離脱期間や復帰見通しはレポートに示されていない。",
-      "summaryEn": "San Antonio's Luke Kornet will miss Tuesday's game against Memphis (Wednesday JST) for personal reasons. He was newly listed as out on the NBA's official injury report (1:15 p.m. ET edition, Dec. 8). The report gives no absence timeline or return outlook.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_01_15PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261209-rss-atlantic-notes-barnes",
-      "level": "rumor",
-      "teams": [
-        "TOR",
-        "NYK",
-        "BKN",
-        "PHI"
-      ],
-      "headline": "スコッティ・バーンズ、自己最多54得点でラプターズ記録に並ぶ　ニックスは期限前トレードの見方　ネッツはエゴール・デミンの伸び悩み指摘",
-      "headlineEn": "Scottie Barnes ties Raptors record with career-high 54; Knicks trade debate, Nets' Egor Demin concerns",
-      "date": "2026-12-09",
-      "time": "02:17",
-      "ts": "2026-12-09T02:17:34+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-barnes-knicks-nets-sixers.html",
-      "category": "分析",
-      "provisional": true,
-      "top": false,
-      "summary": "スコッティ・バーンズはホーネッツ戦で前半31得点、自己最多の54得点を記録し、ラプターズの1試合最多得点記録に並んだ。今季平均29.1得点で、チームメートのジャマール・シェッドはMVPや最優秀守備選手賞の議論に入るべきだと評価した。ニックスについては2月の期限前にトレードを行う可能性が指摘され、ネッツではエゴール・デミンの伸び悩みが今季最大の失望とされる一方、ミケル・ブラウンJr.の出だしは好評だという。シクサーズは控えセンター補強を急がない見通しとされる。",
-      "summaryEn": "Scottie Barnes scored 31 points in the first half and a career-high 54 against Charlotte, tying the Raptors' single-game scoring record. He is averaging 29.1 points this season, and teammate Jamal Shead said he belongs in MVP and Defensive Player of the Year discussions. The Knicks are viewed as likely to make a trade before February's deadline, while Egor Demin's lack of progress has been called the Nets' biggest disappointment, even as Mikel Brown Jr. has made a promising start. The Sixers are not expected to rush a trade for backup center help.",
-      "roomHeads": {
-        "TOR": "スコッティ・バーンズ、自己最多54得点でラプターズ記録に並ぶ",
-        "NYK": "ニックス、期限前トレードの可能性を議論",
-        "BKN": "ネッツ、エゴール・デミンの伸び悩み指摘　ミケル・ブラウンJr.は好印象",
-        "PHI": "シクサーズ、控えセンター補強を急がない見通し"
-      },
-      "roomHeadsEn": {
-        "TOR": "Scottie Barnes ties Raptors record with career-high 54",
-        "NYK": "Knicks' deadline trade possibilities debated",
-        "BKN": "Egor Demin's progress a concern for Nets; Mikel Brown Jr. impresses",
-        "PHI": "Sixers not expected to rush backup-center trade"
-      }
     },
     {
       "id": "gh-20261208-feature-shams-inside-pass-davis",
@@ -2288,170 +2269,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261211-rss-wembanyama-mvp-race",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、NBAカップでの圧倒的な活躍でMVP争いの先頭を広げる",
-      "headlineEn": "Victor Wembanyama widens his lead in the NBA MVP race",
-      "date": "2026-12-11",
-      "time": "21:03",
-      "ts": "2026-12-11T21:03:20+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-separating-himself-nba-120320024.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ビクター・ウェンバンヤマはNBAカップでの圧倒的なパフォーマンスにより、USA TODAY Sportsの最新MVPランキングで首位のリードを広げた。スパーズのスターとして、MVP争いで他選手との差を付けていると分析されている。",
-      "summaryEn": "Victor Wembanyama's dominant NBA Cup performances helped the San Antonio Spurs star widen his lead atop USA TODAY Sports' latest NBA MVP rankings. The analysis says he is separating himself from the rest of the MVP field."
-    },
-    {
-      "id": "gh-20261211-rss-77-trade-candidates",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "全チームからトレード候補77人を選出　今季移籍の可能性がある選手を一覧化",
-      "headlineEn": "77 NBA trade candidates from every team listed",
-      "date": "2026-12-11",
-      "time": "22:00",
-      "ts": "2026-12-11T22:00:00+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/77-nba-trade-candidates-every-130000479.html",
-      "category": "トレード",
-      "top": false,
-      "summary": "Yahoo Sportsは、全チームから今季トレードされる可能性がある選手77人を候補として一覧化した。移籍が決まった選手ではなく、トレード市場で動く可能性のある選手をまとめた分析記事である。",
-      "summaryEn": "Yahoo Sports listed 77 players from every team who could get traded this season. It is an analysis of possible trade candidates, not a report of agreed deals."
-    },
-    {
-      "id": "gh-20261211-rss-espn-trade-intel-davis-zion-herro",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "ESPN、デイビスやザイオン、ヒーローら主要ターゲットのトレード市場を分析",
-      "headlineEn": "ESPN examines trade markets for Davis, Zion, Herro and other top targets",
-      "date": "2026-12-11",
-      "time": "22:14",
-      "ts": "2026-12-11T22:14:31+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
-      "reporter": "Brian Windhorst / Tim MacMahon",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのブライアン・ウィンドホーストとティム・マクマホンが、アンソニー・デイビス、ザイオン・ウィリアムソンらスター選手8人のトレード市場を分析した。成立した取引ではなく、各選手を巡る市場の見通しをまとめた記事である。",
-      "summaryEn": "ESPN's Brian Windhorst and Tim MacMahon examined the trade markets surrounding Anthony Davis, Zion Williamson and six more stars. It is an analysis of the market outlook, not a report of agreed deals."
-    },
-    {
-      "id": "gh-20261211-rss-spurs-nba-cup-final-return",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAS"
-      ],
-      "headline": "スパーズ、NBAカップ決勝に再び進出　雪辱以上の意味を持つ舞台へ",
-      "headlineEn": "Spurs return to NBA Cup final with more than revenge at stake",
-      "date": "2026-12-11",
-      "time": "22:07",
-      "ts": "2026-12-11T22:07:21+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
-      "category": "分析",
-      "top": false,
-      "summary": "サンアントニオ・スパーズはNBAカップ決勝に再び進出し、未完の仕事を終わらせる準備ができているとESPNが伝えた。決勝復帰は単なる雪辱以上の意味を持つと分析されている。",
-      "summaryEn": "The San Antonio Spurs are back in the NBA Cup final and ready to amend unfinished business, according to ESPN. The analysis says their return means more than revenge."
-    },
-    {
-      "id": "gh-20261211-rss-nba-cup-money-plans",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS",
-        "SAS"
-      ],
-      "headline": "NBAカップ賞金の使い道を選手たちが語る　優勝チームは1人約60万ドル",
-      "headlineEn": "NBA players share plans for NBA Cup prize money, with winners earning about $605K each",
-      "date": "2026-12-11",
-      "time": "22:57",
-      "ts": "2026-12-11T22:57:08+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/nba/news/what-do-nba-players-plan-to-do-with-their-nba-cup-money",
-      "category": "話題",
-      "top": false,
-      "summary": "NBAカップ決勝の優勝チームは1人60万4985ドル、敗れたチームも24万1994ドルを受け取る。ミッチェル・ロビンソンは娘へのクリスマスプレゼントやトラック購入を挙げ、スター選手からはツーウェイ契約や最低年俸の選手、スタッフのために勝ちたいとの声も出ている。",
-      "summaryEn": "Each player on the winning NBA Cup final team will take home $604,985, while players on the losing team will receive $241,994. Mitchell Robinson mentioned Christmas gifts for his daughter and another truck, while star players also cited two-way and minimum-contract teammates and staff as motivation."
-    },
-    {
-      "id": "gh-20261211-rss-atkinson-cavs-everything-on-table",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ケニー・アトキンソンHC、50点差大敗後に「すべてが検討対象」　キャバリアーズは10勝14敗",
-      "headlineEn": "Kenny Atkinson says 'everything is on the table' after Cavs' 50-point loss; Cleveland is 10-14",
-      "date": "2026-12-11",
-      "time": "23:04",
-      "ts": "2026-12-11T23:04:43+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/atkinson-everything-is-on-the-table-as-cavs-seek-turnaround.html",
-      "category": "分析",
-      "top": false,
-      "summary": "キャバリアーズはヒートに89-139で大敗し、今季2番目に大きな点差の試合となった。ケニー・アトキンソンHCは試合後の会見で、ラインナップやローテーションを含め「すべてが検討対象」と述べ、立て直しに向けて見直しを行う考えを示した。チームは10勝14敗でイースト9位に沈んでいる。",
-      "summaryEn": "The Cavaliers lost 139-89 to the Heat in the second-most lopsided game of the NBA season. Coach Kenny Atkinson said after the game that 'everything is on the table' as Cleveland looks for a turnaround, without specifying lineup or rotation changes. The Cavs are 10-14 and ninth in the East."
-    },
-    {
-      "id": "gh-20261211-gossip-giannis-harden-flopping",
-      "level": "gossip",
-      "teams": [
-        "MIA",
-        "CLE"
-      ],
-      "headline": "ヤニス・アデトクンボ、ジェームズ・ハーデンに「フロッピングはやめろ」",
-      "headlineEn": "Giannis Antetokounmpo tells James Harden: 'Stop flopping'",
-      "summary": "ヒート対キャバリアーズ戦の前半終盤、倒れたジェームズ・ハーデンを起こしたヤニス・アデトクンボが「フロッピングはやめろ」と声をかけた。ハーデンは「フロッピングじゃない」と言い返した。",
-      "summaryEn": "Late in the first half of Heat-Cavaliers, Giannis Antetokounmpo helped James Harden up and told him to stop flopping. Harden replied that he was not flopping.",
-      "date": "2026-12-11",
-      "ts": "2026-12-11T18:45:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpo-calls-out-james-harden-right-to-his-face",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-gossip-curry-bench-dance",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、グイ・サントスの3Pが入る前からベンチでダンス",
-      "headlineEn": "Stephen Curry dances on bench before Gui Santos' three drops",
-      "summary": "ナゲッツ戦第4クオーター終盤、ステフィン・カリーはグイ・サントスの3ポイントが決まる前からベンチで踊って喜んだ。NBA公式SNSもその映像を投稿した。",
-      "summaryEn": "Late in the fourth quarter against Denver, Stephen Curry broke into a bench dance before Gui Santos' three-pointer went in. The NBA's official social account shared the clip.",
-      "date": "2026-12-11",
-      "ts": "2026-12-11T17:40:50+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/did-stephen-curry-mock-denver-nba-shares-viral-bench-dance-clip-from-golden-state-s-142-117-blowout-12449448",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-gossip-gordon-jokic-frustration",
-      "level": "gossip",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "アーロン・ゴードンがニコラ・ヨキッチへ不満あらわ、映像が拡散",
-      "headlineEn": "Aaron Gordon vents frustration at Nikola Jokic in viral clip",
-      "summary": "ウォリアーズに117-142で敗れたナゲッツで、アーロン・ゴードンがニコラ・ヨキッチに不満をぶつける様子の映像がオンラインで拡散した。記事は、ヨキッチが移籍を望んでいる兆候はないと伝えている。",
-      "summaryEn": "After Denver's 142-117 loss to Golden State, a clip of Aaron Gordon venting frustration toward Nikola Jokic circulated online. The report notes no indication Jokic wants out.",
-      "date": "2026-12-11",
-      "ts": "2026-12-11T21:00:00+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-aaron-gordon-blows-up-at-nikola-jokic-as-fans-predict-three-time-mvps-time-with-nuggets-coming-to-an-end/",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
