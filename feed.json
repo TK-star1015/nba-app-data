@@ -2451,6 +2451,31 @@
       "top": false,
       "summary": "ニックスのマイルズ・マクブライドは、昨季を棒に振ったスポーツヘルニアと同じ部位の負傷で離脱し、13日（日）のヒート戦を欠場する。前戦ホーネッツ戦では今季最多30分出場していた。昨季は手術で約2か月欠場し、プレーオフ直前に復帰したものの本来の調子には戻らなかった。",
       "summaryEn": "Knicks guard Miles McBride is sidelined with the same sports hernia injury that derailed his last season and will miss Sunday's game against the Heat. He had just logged a season-high 30 minutes against the Hornets. Last season he missed almost two months after surgery and returned just before the playoffs without regaining his pre-injury form."
+    },
+    {
+      "id": "gh-20261212-lamelo-ball-jaylen-clark-cleared-5on5",
+      "level": "official",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、5対5フルコンタクト練習解禁でデイ・トゥ・デイ　ジェイレン・クラークも解禁",
+      "headlineEn": "LaMelo Ball cleared for full-contact 5-on-5, day-to-day; Jaylen Clark also cleared",
+      "date": "2026-12-12",
+      "time": "08:49",
+      "ts": "2026-12-12T08:49:41+09:00",
+      "sourceName": "NBA.com",
+      "url": "https://www.nba.com/timberwolves/news/minnesota-timberwolves-injury-updates-2",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズは、左足首捻挫で6試合を欠場しているラメロ・ボールが5対5のフルコンタクト練習を解禁されたと発表した。13日（日）のサンズ戦は7試合連続の欠場となるが、状態はデイ・トゥ・デイとされた。11月14日から右ハムストリングを痛めて離脱中のジェイレン・クラークも同様に解禁され、サンズ戦は出場微妙とされている。",
+      "summaryEn": "The Timberwolves announced that LaMelo Ball, who has missed six games with a left ankle sprain, has been cleared for full-contact 5-on-5 work. He will miss a seventh straight game Saturday against Phoenix and is considered day-to-day. Jaylen Clark, out since November 14 with a right hamstring strain, has also been cleared and is questionable to play Saturday vs. the Suns.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2506,6 +2531,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T07:48:39.230424+09:00",
+  "updatedAt": "2026-12-12T08:54:10.871856+09:00",
   "version": 1
 }
