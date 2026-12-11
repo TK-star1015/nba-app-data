@@ -1,52 +1,30 @@
 {
   "articles": [
     {
-      "id": "gh-20261211-gossip-lebron-iverson-hug",
-      "level": "gossip",
+      "id": "gh-20261211-hachimura-double-double-rockets",
+      "level": "reported",
       "teams": [
-        "PHI"
+        "LAC"
       ],
-      "headline": "レブロン・ジェームズ、タイムアウト中にアレン・アイバーソンへ挨拶しハグ",
-      "headlineEn": "LeBron James greets Allen Iverson with a hug during timeout",
-      "summary": "76ersがタイムアウト中にアレン・アイバーソンを紹介すると、レブロン・ジェームズがベースラインまで歩いて握手とハグで挨拶した。映像はジョン・クラーク氏がXに投稿した。",
-      "summaryEn": "When the 76ers introduced Allen Iverson during a timeout, LeBron James walked to the baseline to greet him with a dap and a hug. John Clark shared video of the exchange on X.",
+      "headline": "八村塁、16得点11リバウンドで今季2度目のダブルダブル　クリッパーズはロケッツに敗れ3連敗",
+      "headlineEn": "Rui Hachimura posts 16 points and 11 rebounds for his second double-double of the season as Clippers lose third straight to Rockets",
       "date": "2026-12-11",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-lebron-james-allen-iverson-timeout-video/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-gossip-lendeborg-santa-curry",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ヤクセル・レンデボルグ、サンタに「ステフィン・カリーをあと4人」とお願い",
-      "headlineEn": "Yaxel Lendeborg asks Santa for four more Steph Currys",
-      "summary": "チェイス・センター外のスライブ・シティで開かれた児童向けイベントで、ヤクセル・レンデボルグはサンタの膝に座り「ステフィン・カリーをあと4人くらいもらえたら最高。助けが必要なんだ」と冗談交じりに頼んだ。サンタは「それはサンタの能力を超えているかもしれない」と返した。",
-      "summaryEn": "At a student event at Thrive City outside Chase Center, Yaxel Lendeborg sat on Santa's lap and joked, 'If we could get about four more Steph Currys, that would be great. I need some kind of help.' Santa replied that it might be beyond his capabilities.",
-      "date": "2026-12-11",
-      "sourceName": "NBC Sports Bay Area",
-      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/1987164/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261210-gossip-kerr-podziemski-curry",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "スティーブ・カーHC、ブランディン・ポジェムスキーの懸念に「BPの言うことは気にしない」",
-      "headlineEn": "Steve Kerr on Brandin Podziemski's Curry concern: 'I don't care what BP says'",
-      "summary": "ブランディン・ポジェムスキーがステフィン・カリーの爆発時に周囲が消極的になると明かしたことについて、スティーブ・カーHCは傾向自体は認めつつ「BPの言うことは気にしない。絶好調のステフならいつでも歓迎だ」と冗談交じりに語った。",
-      "summaryEn": "Asked about Brandin Podziemski saying teammates grow passive when Stephen Curry catches fire, Steve Kerr acknowledged the tendency but joked, 'I don't care what BP says. I'll take Steph on a heater any day.'",
-      "date": "2026-12-10",
-      "sourceName": "Warriors Wire",
-      "url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/10/steve-kerr-weighs-in-on-brandin-podziemskis-curry-concern/93172756007/",
-      "genre": "舞台裏",
-      "top": false
+      "time": "15:08",
+      "ts": "2026-12-11T15:08:00+09:00",
+      "sourceName": "THE DIGEST",
+      "url": "https://thedigestweb.com/basketball/detail_2/id=123818",
+      "reporter": "ダンクシュート編集部",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁はロケッツ戦で16得点11リバウンドを記録し、今季2度目のダブルダブルを達成した。豪快なアリウープも披露したが、クリッパーズは113対127で敗れて3連敗となった。",
+      "summaryEn": "Rui Hachimura recorded 16 points and 11 rebounds against the Rockets for his second double-double of the season. He also threw down a powerful alley-oop, but the Clippers lost 127-113 for their third straight defeat.",
+      "related": [
+        {
+          "label": "スポニチアネックス",
+          "url": "https://news.infoseek.co.jp/article/sponichin_20261211_0200/"
+        }
+      ]
     },
     {
       "id": "gh-20261211-nets-pelicans-murphy-poole-trade",
@@ -165,23 +143,6 @@
       "top": false,
       "summary": "アーロン・ゴードンは今季20試合で平均10.8得点と苦しんでいるが、デビッド・アデルマンHCは先発から外す考えはないと擁護した。現在の先発5人はリーグ最多の起用で、ネットレーティングはプラス13.1となっている。",
       "summaryEn": "Aaron Gordon is averaging 10.8 points through 20 games, but head coach David Adelman defended him and said he has no intention of removing him from the starting lineup. Denver's current starting five is the league's most-used lineup and has a plus-13.1 net rating."
-    },
-    {
-      "id": "gh-20261211-grant-nelson-ankle-will-not-return-pelicans",
-      "date": "2026-12-11",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "グラント・ネルソン、ペリカンズ戦で右足首を捻挫し途中退場　復帰せず",
-      "headlineEn": "Grant Nelson sprains right ankle vs. Pelicans, will not return",
-      "summary": "ネッツのグラント・ネルソンが、米木曜（日本時間11日金曜）のペリカンズ戦第4クォーター序盤、シュートブロックを試みた際に右足首を捻挫し、そのまま復帰しなかった。NBC Sportsが伝えた。離脱期間は未発表。",
-      "summaryEn": "The Nets' Grant Nelson sprained his right ankle early in the fourth quarter of Thursday's game against New Orleans (Friday JST) while attempting to block a shot and did not return, NBC Sports reported. No absence timeline has been announced.",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
-      "top": false,
-      "minor": true
     },
     {
       "id": "gh-20261211-deanthony-melton-out-nuggets",
@@ -707,6 +668,55 @@
           "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-star-keldon-johnson-to-reportedly-miss-a-few-weeks-due-to-hamstring-injury-162104186.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261211-gossip-lebron-iverson-hug",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、タイムアウト中にアレン・アイバーソンへ挨拶しハグ",
+      "headlineEn": "LeBron James greets Allen Iverson with a hug during timeout",
+      "summary": "76ersがタイムアウト中にアレン・アイバーソンを紹介すると、レブロン・ジェームズがベースラインまで歩いて握手とハグで挨拶した。映像はジョン・クラーク氏がXに投稿した。",
+      "summaryEn": "When the 76ers introduced Allen Iverson during a timeout, LeBron James walked to the baseline to greet him with a dap and a hug. John Clark shared video of the exchange on X.",
+      "date": "2026-12-11",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-lebron-james-allen-iverson-timeout-video/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-lendeborg-santa-curry",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、サンタに「ステフィン・カリーをあと4人」とお願い",
+      "headlineEn": "Yaxel Lendeborg asks Santa for four more Steph Currys",
+      "summary": "チェイス・センター外のスライブ・シティで開かれた児童向けイベントで、ヤクセル・レンデボルグはサンタの膝に座り「ステフィン・カリーをあと4人くらいもらえたら最高。助けが必要なんだ」と冗談交じりに頼んだ。サンタは「それはサンタの能力を超えているかもしれない」と返した。",
+      "summaryEn": "At a student event at Thrive City outside Chase Center, Yaxel Lendeborg sat on Santa's lap and joked, 'If we could get about four more Steph Currys, that would be great. I need some kind of help.' Santa replied that it might be beyond his capabilities.",
+      "date": "2026-12-11",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/1987164/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-grant-nelson-ankle-will-not-return-pelicans",
+      "date": "2026-12-11",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "グラント・ネルソン、ペリカンズ戦で右足首を捻挫し途中退場　復帰せず",
+      "headlineEn": "Grant Nelson sprains right ankle vs. Pelicans, will not return",
+      "summary": "ネッツのグラント・ネルソンが、米木曜（日本時間11日金曜）のペリカンズ戦第4クォーター序盤、シュートブロックを試みた際に右足首を捻挫し、そのまま復帰しなかった。NBC Sportsが伝えた。離脱期間は未発表。",
+      "summaryEn": "The Nets' Grant Nelson sprained his right ankle early in the fourth quarter of Thursday's game against New Orleans (Friday JST) while attempting to block a shot and did not return, NBC Sports reported. No absence timeline has been announced.",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "top": false,
+      "minor": true
     },
     {
       "id": "gh-20261211-gossip-kerr-poole-draymond-hug",
@@ -1437,6 +1447,22 @@
       "summaryEn": "All 30 NBA teams placed in the top 80 of Sportico's updated list of the 100 most valuable sports franchises. The Warriors ($14.5 billion), Knicks ($12.8 billion) and Lakers ($12.5 billion) all ranked in the top five. The roundup also notes commissioner Adam Silver touring possible Las Vegas arena sites."
     },
     {
+      "id": "gh-20261210-gossip-kerr-podziemski-curry",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "スティーブ・カーHC、ブランディン・ポジェムスキーの懸念に「BPの言うことは気にしない」",
+      "headlineEn": "Steve Kerr on Brandin Podziemski's Curry concern: 'I don't care what BP says'",
+      "summary": "ブランディン・ポジェムスキーがステフィン・カリーの爆発時に周囲が消極的になると明かしたことについて、スティーブ・カーHCは傾向自体は認めつつ「BPの言うことは気にしない。絶好調のステフならいつでも歓迎だ」と冗談交じりに語った。",
+      "summaryEn": "Asked about Brandin Podziemski saying teammates grow passive when Stephen Curry catches fire, Steve Kerr acknowledged the tendency but joked, 'I don't care what BP says. I'll take Steph on a heater any day.'",
+      "date": "2026-12-10",
+      "sourceName": "Warriors Wire",
+      "url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/10/steve-kerr-weighs-in-on-brandin-podziemskis-curry-concern/93172756007/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261210-gossip-durant-stan-debate",
       "level": "gossip",
       "teams": [
@@ -2080,192 +2106,6 @@
       }
     },
     {
-      "id": "gh-20261209-gossip-toppin-bikes",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "オビ・トッピン、地元の子供100人に自転車とヘルメットを贈呈",
-      "headlineEn": "Obi Toppin gives bikes and helmets to 100 local kids",
-      "summary": "オビ・トッピンは12月8日、インディアナポリスのボーイズ＆ガールズクラブで子供100人に自転車とヘルメットを贈った。「インディアナは今の自分の家」と語り、地域への恩返しを続けている。",
-      "summaryEn": "Obi Toppin gave bicycles and helmets to 100 children at a Boys & Girls Club in Indianapolis on Dec. 8. He called Indiana his home now and said he wants to keep giving back to the community.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T23:30:07+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/indiana-pacers/pacers-obi-toppin-indiana-home/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-hart-locker-room-brothers",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョシュ・ハート、周囲の騒動に「ロッカールームは兄弟であり家族」",
-      "headlineEn": "Josh Hart on distractions: 'We're brothers, we're family'",
-      "summary": "ポッドキャスト発言やホワイトハウス訪問をめぐる騒動を問われたジョシュ・ハートは、バスケットボールが自分の避難場所だと説明した。ロッカールームの仲間は「兄弟であり家族」で、互いに頼り合う時だと語った。",
-      "summaryEn": "Asked about the podcast, White House and contract distractions, Josh Hart called basketball his safe haven. He said the locker room is made up of brothers and family who need to rely on each other.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T22:57:36+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/new-york-knicks/opens-up-on-distractions-amid-losing-streak/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-wembanyama-man-amongst-kids",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "MEM"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、グリズリーズ5人を相手にしたプレーに「子供の中の大人みたい」",
-      "headlineEn": "Victor Wembanyama on battling five Grizzlies: 'Looks like a man amongst kids'",
-      "summary": "ビクター・ウェンバンヤマは、グリズリーズの5人全員と競ってオフェンスリバウンドを奪いダンクを決めたプレーについて、ザック・イーディーがファウルトラブルでベンチにいたことが理由だと説明した。「小さい選手が5人いて、子供の中の大人みたいに見える」と語った。",
-      "summaryEn": "Victor Wembanyama explained his play battling all five Grizzlies for offensive rebounds before dunking by noting Zach Edey was on the bench in foul trouble. 'It's five small guys on the court. Looks like a man amongst kids,' he said.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T17:12:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/victor-wembanyama-on-fending-off-all-five-grizzlies-on-one-play",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-beasley-cameo",
-      "level": "gossip",
-      "teams": [],
-      "headline": "マリク・ビーズリー、Cameoで動画メッセージ販売を開始　28ドルから",
-      "headlineEn": "Malik Beasley starts selling Cameo video messages from $28",
-      "summary": "NBAのロスターから離れているマリク・ビーズリーが、TikTokでCameoでの動画メッセージ販売を告知した。友人へのローストや誕生日、卒業のメッセージ、人生相談まで受け付けるといい、価格は28ドルからとなっている。",
-      "summaryEn": "Malik Beasley, currently off an NBA roster, announced on TikTok that he is selling personalized Cameo video messages. He is offering roasts, birthday and graduation greetings and even life advice, starting at $28.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T15:57:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/malik-beasley-announces-surprising-new-gig",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-strus-swift-suite",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "マックス・ストラス、テイラー・スウィフトの真後ろでバズり同席者も裏話披露",
-      "headlineEn": "Max Strus goes viral behind Taylor Swift as suite mate tells story",
-      "summary": "マックス・ストラスが12月3日のNFLの試合でテイラー・スウィフトの真後ろに座り話題になった件で、同席していたチャンドラー・パーソンズが裏話を披露した。自分は後方のバー付近にいたため映らず、「あれ以来彼に会っていない」と冗談を言った。",
-      "summaryEn": "Chandler Parsons revealed he was also in the suite when Max Strus went viral sitting directly behind Taylor Swift at an NFL game on Dec. 3. Parsons joked he was back by the bar and has not seen Strus since.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T13:32:40+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-draft-i-havent-seen-him-since-ex-mavs-star-reveals-inside-details-of-max-strus-viral-moment-with-taylor-swift/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-hyland-weather",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ボーンズ・ハイランド、地元テレビで天気予報に挑戦し名物ダンスも披露",
-      "headlineEn": "Bones Hyland tries weather forecasting on local TV, teaches his signature dance",
-      "summary": "ボーンズ・ハイランドは地元局KARE 11を訪れ、気象キャスターのジョン・ジーグラーと一緒に天気予報を担当した。名物の「スケリー・セリー」ダンスもジーグラーに教え、局からは好評だったという。",
-      "summaryEn": "Bones Hyland visited local station KARE 11 and joined chief meteorologist John Zeigler for a weather presentation. He also taught Zeigler his signature 'Skelly Celly' dance, earning praise from the station.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T07:07:24+09:00",
-      "sourceName": "OpenCourt Basketball",
-      "url": "https://www.opencourt-basketball.com/2026/12/09/from-downtown-to-the-weather-map-bones-hyland-tries-his-hand-at-meteorology/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-dolan-trump-ring",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックスのジェームズ・ドーランオーナー、トランプ大統領へ優勝リング贈呈でファン反発",
-      "headlineEn": "Knicks owner James Dolan faces fan backlash for giving President Trump a championship ring",
-      "summary": "ニックスがホワイトハウス訪問を見送る中、ジェームズ・ドーランオーナーは月曜にトランプ大統領へ優勝リングと背番号「45/47」のジャージーを贈った。アシスタントコーチがまだリングを受け取っていないこともあり、ファンからは反発の声が上がっている。",
-      "summaryEn": "While the Knicks will not visit the White House, owner James Dolan presented President Trump with a championship ring and a jersey bearing Nos. 45 and 47 on Monday. Fans reacted angrily, especially as assistant coaches are still waiting for their rings.",
-      "date": "2026-12-09",
-      "ts": "2026-12-09T03:44:00+09:00",
-      "sourceName": "The Spun",
-      "url": "https://thespun.com/nba/knicks-facing-backlash-for-special-gifts-given-to-president-trump",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-robinson-free-throws-bench",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ミッチェル・ロビンソンがフリースロー2本連続成功、セルティックスベンチが総立ちで大騒ぎ",
-      "headlineEn": "Celtics bench goes wild as Mitchell Robinson makes two straight free throws",
-      "summary": "フリースロー成功率に苦しむミッチェル・ロビンソンが第4クォーターに2本連続で決めると、セルティックスのベンチが総立ちで祝った。今季ここまで34.3％だったロビンソンの成功に、ファンからも驚きと笑いの声が上がった。",
-      "summaryEn": "When Mitchell Robinson, who has shot just 34.3% from the line this season, made two straight free throws in the fourth quarter, the Celtics bench rose to its feet to celebrate. Fans reacted with amusement at the rare moment becoming a highlight.",
-      "date": "2026-12-09",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/this-is-sad-nba-fans-react-as-celtics-bench-goes-wild-after-mitchell-robinson-makes-two-free-throws/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-gossip-edgecombe-brown-bond",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "VJ・エッジコム、ジェイレン・ブラウンとの仲良しぶり披露「本当に近い存在」",
-      "headlineEn": "VJ Edgecombe opens up on close bond with Jaylen Brown: 'We're really close'",
-      "summary": "VJ・エッジコムはジェイレン・ブラウンについて「コート外でも素晴らしい人で、冒険好きなところが好き。いろいろ質問して、波長が合う」と語った。取材後にはブラウンに忍び寄って抱きつき、じゃれ合う場面もあった。",
-      "summaryEn": "VJ Edgecombe said Jaylen Brown is a great person off the floor and adventurous, adding that he asks him lots of questions and they click. Afterward, Edgecombe snuck up on Brown, bear-hugged him and wrestled him to the ground in the gym.",
-      "date": "2026-12-09",
-      "sourceName": "Sixers Wire",
-      "url": "https://sixerswire.usatoday.com/story/sports/nba/sixers/2026/12/08/sixers-vj-edgecombe-gives-insight-into-relationship-with-jaylen-brown/93148843007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261209-jaylin-williams-back-progress",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイリン・ウィリアムズ、腰のけいれんからコート復帰へ前進　復帰時期は未定",
-      "headlineEn": "Jaylin Williams progressing from back spasms, no return timeline yet",
-      "date": "2026-12-09",
-      "sourceName": "The Oklahoman",
-      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/08/jaylin-williams-injury-update-okc-thunder-forward-feeling-much-better-low-back-spasms/93149934007/",
-      "reporter": "Justin Martinez",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "腰のけいれんで直近16試合中14試合を欠場しているジェイリン・ウィリアムズが、練習でシュートを打つ姿を見せた。マーク・デイグノートHCは「かなり良くなり、コートに戻ってきている」と説明したが、復帰時期は示さなかった。",
-      "summaryEn": "Jaylin Williams, who has missed 14 of Oklahoma City's last 16 games with low back spasms, was seen getting shots up at practice. Coach Mark Daigneault said he is feeling much better and back on the court, but gave no timeline for his return."
-    },
-    {
-      "id": "gh-20261209-jaylen-brown-partial-practice",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブラウン、ハムストリングから火曜の練習に部分参加",
-      "headlineEn": "Jaylen Brown partially participates in Tuesday practice amid hamstring recovery",
-      "date": "2026-12-09",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-participates-in-tuesdays-practice-542789",
-      "reporter": "Ky Carlin",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "左ハムストリングの問題で離脱中のジェイレン・ブラウンが、火曜のシクサーズの練習に部分参加した。USA Todayのカイ・カーリン記者が伝えた。前日の月曜は練習不参加だった。",
-      "summaryEn": "Jaylen Brown, sidelined by a left hamstring issue, was a partial participant in the 76ers' Tuesday practice, Ky Carlin of USA Today reported. Brown had not participated in Monday's practice."
-    },
-    {
       "id": "gh-20261208-feature-shams-inside-pass-davis",
       "level": "feature",
       "teams": [
@@ -2448,32 +2288,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261211-hachimura-double-double-rockets",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁、16得点11リバウンドで今季2度目のダブルダブル　クリッパーズはロケッツに敗れ3連敗",
-      "headlineEn": "Rui Hachimura posts 16 points and 11 rebounds for his second double-double of the season as Clippers lose third straight to Rockets",
-      "date": "2026-12-11",
-      "time": "15:08",
-      "ts": "2026-12-11T15:08:00+09:00",
-      "sourceName": "THE DIGEST",
-      "url": "https://thedigestweb.com/basketball/detail_2/id=123818",
-      "reporter": "ダンクシュート編集部",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "八村塁はロケッツ戦で16得点11リバウンドを記録し、今季2度目のダブルダブルを達成した。豪快なアリウープも披露したが、クリッパーズは113対127で敗れて3連敗となった。",
-      "summaryEn": "Rui Hachimura recorded 16 points and 11 rebounds against the Rockets for his second double-double of the season. He also threw down a powerful alley-oop, but the Clippers lost 127-113 for their third straight defeat.",
-      "related": [
-        {
-          "label": "スポニチアネックス",
-          "url": "https://news.infoseek.co.jp/article/sponichin_20261211_0200/"
-        }
-      ]
     }
   ],
   "retracted": [
