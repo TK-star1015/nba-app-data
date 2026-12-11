@@ -2361,6 +2361,26 @@
    "top": false,
    "summary": "サンアントニオ・スパーズはNBAカップ決勝に再び進出し、未完の仕事を終わらせる準備ができているとESPNが伝えた。決勝復帰は単なる雪辱以上の意味を持つと分析されている。",
    "summaryEn": "The San Antonio Spurs are back in the NBA Cup final and ready to amend unfinished business, according to ESPN. The analysis says their return means more than revenge."
+  },
+  {
+   "id": "gh-20261211-rss-nba-cup-money-plans",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "BOS",
+    "SAS"
+   ],
+   "headline": "NBAカップ賞金の使い道を選手たちが語る　優勝チームは1人約60万ドル",
+   "headlineEn": "NBA players share plans for NBA Cup prize money, with winners earning about $605K each",
+   "date": "2026-12-11",
+   "time": "22:57",
+   "ts": "2026-12-11T22:57:08+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/nba/news/what-do-nba-players-plan-to-do-with-their-nba-cup-money",
+   "category": "話題",
+   "top": false,
+   "summary": "NBAカップ決勝の優勝チームは1人60万4985ドル、敗れたチームも24万1994ドルを受け取る。ミッチェル・ロビンソンは娘へのクリスマスプレゼントやトラック購入を挙げ、スター選手からはツーウェイ契約や最低年俸の選手、スタッフのために勝ちたいとの声も出ている。",
+   "summaryEn": "Each player on the winning NBA Cup final team will take home $604,985, while players on the losing team will receive $241,994. Mitchell Robinson mentioned Christmas gifts for his daughter and another truck, while star players also cited two-way and minimum-contract teammates and staff as motivation."
   }
  ],
  "retracted": [
@@ -2416,6 +2436,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-11T22:37:00+09:00",
+ "updatedAt": "2026-12-11T23:12:00+09:00",
  "version": 1
 }
