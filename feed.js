@@ -1,6 +1,23 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261211-grant-nelson-ankle-will-not-return-pelicans",
+   "date": "2026-12-11",
+   "level": "reported",
+   "category": "怪我",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "グラント・ネルソン、ペリカンズ戦で右足首を捻挫し途中退場　復帰せず",
+   "headlineEn": "Grant Nelson sprains right ankle vs. Pelicans, will not return",
+   "summary": "ネッツのグラント・ネルソンが、米木曜（日本時間11日金曜）のペリカンズ戦第4クォーター序盤、シュートブロックを試みた際に右足首を捻挫し、そのまま復帰しなかった。NBC Sportsが伝えた。離脱期間は未発表。",
+   "summaryEn": "The Nets' Grant Nelson sprained his right ankle early in the fourth quarter of Thursday's game against New Orleans (Friday JST) while attempting to block a shot and did not return, NBC Sports reported. No absence timeline has been announced.",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261211-deanthony-melton-out-nuggets",
    "date": "2026-12-11",
    "time": "11:30",
@@ -2319,6 +2336,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T11:34:01+09:00",
+ "updatedAt": "2026-12-11T11:42:58+09:00",
  "version": 1
 };
