@@ -457,8 +457,14 @@
       "category": "怪我",
       "minor": true,
       "top": false,
-      "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Sports NetworkのK.C.ジョンソン記者が伝えた。接触練習に進んでいないため、復帰時期は週単位の見通しにとどまる。",
-      "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reported. With contact work still ahead, Wilson can be considered week-to-week."
+      "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、手術から4週間が経過し、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Tribuneのジュリア・ポー記者は、12月18〜23日の遠征が復帰の最有力時期になると見ている。",
+      "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, is four weeks removed from surgery and has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact work. Julia Poe of the Chicago Tribune suggests the December 18-23 road trip could be the likeliest reentry point.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-powell-giddey-wilson-grades-splitter.html"
+        }
+      ]
     },
     {
       "id": "gh-20261211-keldon-johnson-hamstring-strain-weeks",
@@ -2524,6 +2530,6 @@
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T09:49:22+09:00",
+  "updatedAt": "2026-12-11T10:02:56+09:00",
   "version": 1
 }
