@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261211-yanic-niederhauser-out-rockets",
+   "date": "2026-12-11",
+   "time": "11:15",
+   "ts": "2026-12-11T11:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ヤニック・コナン・ニーダーハウザー、11日（金）ロケッツ戦は欠場へ　右足指の負傷管理",
+   "headlineEn": "Yanic Konan Niederhauser out Thursday vs. Rockets with right toe injury management",
+   "summary": "クリッパーズのヤニック・コナン・ニーダーハウザーが、右足指の負傷管理のため米木曜（日本時間11日金曜）のロケッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後9時15分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。",
+   "summaryEn": "The Clippers' Yanic Konan Niederhauser will miss Thursday's game against Houston (Friday JST) due to right toe injury management. He was downgraded from questionable to out on the NBA's official injury report (9:15 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261210-lauri-markkanen-questionable-lakers",
    "date": "2026-12-11",
    "time": "10:45",
@@ -2575,6 +2594,6 @@
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T10:53:57+09:00",
+ "updatedAt": "2026-12-11T11:19:23+09:00",
  "version": 1
 }
