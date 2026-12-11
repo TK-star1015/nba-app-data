@@ -2400,6 +2400,58 @@ window.NBA_FEED = {
       "top": false,
       "summary": "キャバリアーズはヒートに89-139で大敗し、今季2番目に大きな点差の試合となった。ケニー・アトキンソンHCは試合後の会見で、ラインナップやローテーションを含め「すべてが検討対象」と述べ、立て直しに向けて見直しを行う考えを示した。チームは10勝14敗でイースト9位に沈んでいる。",
       "summaryEn": "The Cavaliers lost 139-89 to the Heat in the second-most lopsided game of the NBA season. Coach Kenny Atkinson said after the game that 'everything is on the table' as Cleveland looks for a turnaround, without specifying lineup or rotation changes. The Cavs are 10-14 and ninth in the East."
+    },
+    {
+      "id": "gh-20261211-gossip-giannis-harden-flopping",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "CLE"
+      ],
+      "headline": "ヤニス・アデトクンボ、ジェームズ・ハーデンに「フロッピングはやめろ」",
+      "headlineEn": "Giannis Antetokounmpo tells James Harden: 'Stop flopping'",
+      "summary": "ヒート対キャバリアーズ戦の前半終盤、倒れたジェームズ・ハーデンを起こしたヤニス・アデトクンボが「フロッピングはやめろ」と声をかけた。ハーデンは「フロッピングじゃない」と言い返した。",
+      "summaryEn": "Late in the first half of Heat-Cavaliers, Giannis Antetokounmpo helped James Harden up and told him to stop flopping. Harden replied that he was not flopping.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T18:45:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpo-calls-out-james-harden-right-to-his-face",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-curry-bench-dance",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、グイ・サントスの3Pが入る前からベンチでダンス",
+      "headlineEn": "Stephen Curry dances on bench before Gui Santos' three drops",
+      "summary": "ナゲッツ戦第4クオーター終盤、ステフィン・カリーはグイ・サントスの3ポイントが決まる前からベンチで踊って喜んだ。NBA公式SNSもその映像を投稿した。",
+      "summaryEn": "Late in the fourth quarter against Denver, Stephen Curry broke into a bench dance before Gui Santos' three-pointer went in. The NBA's official social account shared the clip.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T17:40:50+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/did-stephen-curry-mock-denver-nba-shares-viral-bench-dance-clip-from-golden-state-s-142-117-blowout-12449448",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-gordon-jokic-frustration",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "アーロン・ゴードンがニコラ・ヨキッチへ不満あらわ、映像が拡散",
+      "headlineEn": "Aaron Gordon vents frustration at Nikola Jokic in viral clip",
+      "summary": "ウォリアーズに117-142で敗れたナゲッツで、アーロン・ゴードンがニコラ・ヨキッチに不満をぶつける様子の映像がオンラインで拡散した。記事は、ヨキッチが移籍を望んでいる兆候はないと伝えている。",
+      "summaryEn": "After Denver's 142-117 loss to Golden State, a clip of Aaron Gordon venting frustration toward Nikola Jokic circulated online. The report notes no indication Jokic wants out.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T21:00:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-aaron-gordon-blows-up-at-nikola-jokic-as-fans-predict-three-time-mvps-time-with-nuggets-coming-to-an-end/",
+      "genre": "ドロドロ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2455,6 +2507,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-11T23:17:00+09:00",
+  "updatedAt": "2026-12-11T23:22:41+09:00",
   "version": 1
 };
