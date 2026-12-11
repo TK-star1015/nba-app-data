@@ -1,6 +1,23 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-pascal-siakam-pacers-decision-shams",
+      "level": "rumor",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ペイサーズ、契約残り1年のパスカル・シアカムの去就判断が鍵とシャムズ",
+      "headlineEn": "Pacers face key decision on Pascal Siakam with one year left on deal, per Shams",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/pascal-siakam-a-trade-candidate-if-pacers-dont-turn-things-around/93196223007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、ペイサーズはトレード期限に向けてパスカル・シアカムについて判断を迫られる立場だと述べた。シアカムの契約は今季のあと1年残っており、その将来がどうなるかが非常に重要だとしている。具体的な交渉や移籍合意を伝える報道ではない。",
+      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that the Pacers have to make decisions as the trade deadline approaches regarding Pascal Siakam. Siakam has one year left on his deal after this season, and Charania said what his future looks like will be very key. The remarks do not report specific talks or an agreed move."
+    },
+    {
       "id": "gh-20261212-kawhi-leonard-return-2-3-weeks-shams",
       "level": "reported",
       "teams": [
@@ -2363,6 +2380,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T05:48:32.891097+09:00",
+  "updatedAt": "2026-12-12T06:07:57+09:00",
   "version": 1
 };
