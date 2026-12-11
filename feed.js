@@ -2359,6 +2359,26 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "グリズリーズのキャメロン・ブーザーは、足首の負傷からのリハビリが順調に進んでいるが、再評価までは少なくとも1週間半かかる見通し。地元番記者ドリュー・ヒル氏の情報をNBC Sportsが伝えた。復帰時期は未定。",
       "summaryEn": "Grizzlies rookie Cameron Boozer is progressing well in rehab from his ankle injury but is still at least one and a half weeks away from re-evaluation, according to beat writer Drew Hill via NBC Sports. There is no firm timeline for his return."
+    },
+    {
+      "id": "gh-20261212-jerami-grant-nearing-return",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "ジェラミ・グラント、練習でほぼ全メニューを消化　ふくらはぎ負傷から復帰近し",
+      "headlineEn": "Jerami Grant doing 'almost everything' at practice, nearing return from calf injury",
+      "date": "2026-12-12",
+      "time": "05:49",
+      "ts": "2026-12-12T05:49:26+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/jerami-grant-calf-doing-almost-everything",
+      "reporter": "Drew Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのジェラミ・グラントは、ふくらはぎの負傷からの回復が進み、練習でほぼ全てのメニューをこなしていると地元番記者ドリュー・ヒル氏が伝えた。復帰が近づいているとみられるが、具体的な復帰日は示されていない。",
+      "summaryEn": "Grizzlies forward Jerami Grant is doing 'almost everything' at practice as he recovers from a calf injury and is nearing a return, according to beat reporter Drew Hill via NBC Sports. No specific return date was given."
     }
   ],
   "retracted": [
@@ -2414,6 +2434,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T06:18:03.908432+09:00",
+  "updatedAt": "2026-12-12T06:28:02.134765+09:00",
   "version": 1
 };
