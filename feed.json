@@ -2251,6 +2251,45 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261212-pistons-cunningham-reevaluate-duren-day-to-day",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ケイド・カニングハムは2週間後に再評価とピストンズが確認　ジェイレン・デューレンはコート上活動再開でデイ・トゥ・デイ",
+      "headlineEn": "Pistons confirm Cade Cunningham will be reevaluated in two weeks; Jalen Duren resumes on-court activity, day-to-day",
+      "date": "2026-12-12",
+      "time": "05:13",
+      "ts": "2026-12-12T05:13:31+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-expected-to-miss-at-least-two-more-weeks.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ピストンズは、右膝の腱障害で離脱中のケイド・カニングハムが2週間後に再評価を受けると発表した。ジェイレン・デューレンはハムストリングの回復過程で足首を捻挫していたが、コート上の活動を再開し、ジャボンテ・グリーン、ポール・リードとともにデイ・トゥ・デイとされた。",
+      "summaryEn": "The Pistons confirmed that Cade Cunningham, sidelined by right knee tendinopathy, will be reevaluated in two weeks. Jalen Duren has resumed on-court activities after spraining his ankle during his hamstring recovery and is day-to-day, along with Javonte Green and Paul Reed."
+    },
+    {
+      "id": "gh-20261212-mouhamed-gueye-reevaluated-3-4-weeks",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ムハメド・ゲイェ、左足骨折からの回復が進展　約3〜4週間後に再評価へ",
+      "headlineEn": "Mouhamed Gueye progressing in on-court activities, to be reevaluated in about three to four weeks",
+      "date": "2026-12-12",
+      "time": "05:12",
+      "ts": "2026-12-12T05:12:53+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-miss-at-least-three-more-weeks-543165",
+      "reporter": "Kevin Chouinard",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスのムハメド・ゲイェは、7月8日に負った左足骨折からの回復でコート上の活動が進展しており、約3〜4週間後に再評価を受ける。今季デビューまではなお数週間を要する見通しで、ホークス公式サイトのケビン・シュイナード記者が伝えた。",
+      "summaryEn": "Hawks big man Mouhamed Gueye is continuing to progress in his on-court activities as he recovers from the fractured left foot he sustained on July 8 and will be reevaluated in approximately three to four weeks. He remains several weeks from his season debut, according to Kevin Chouinard of the Hawks' official site."
     }
   ],
   "retracted": [
@@ -2306,6 +2345,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T05:23:26.793510+09:00",
+  "updatedAt": "2026-12-12T05:38:46.395098+09:00",
   "version": 1
 }
