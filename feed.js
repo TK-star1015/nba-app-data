@@ -43,8 +43,8 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "トレード",
    "top": true,
-   "summary": "ネッツはマイケル・ポーターJr.、テランス・マン、1巡目指名権2本、2巡目指名権2本をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得することで合意した。1巡目は2027年ニックス分（16位以内保護）と、2029年のロケッツ／サンズ／マーベリックス分で最も順位が低いもの。マーフィーには複数球団が関心を示し、交渉は直近24時間で加速、両チームの対戦直後にまとまったという。ネッツは今夏のキャップルームを保ち、将来の1巡目指名権10本と2巡目指名権17本をなお保有する。",
-   "summaryEn": "The Nets have agreed to send Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. The firsts are the 2027 Knicks pick (top-16 protected) and the least favorable of the Rockets', Suns' and Mavericks' 2029 firsts. Murphy had multiple suitors, talks accelerated over the previous 24 hours and were finalized shortly after the teams played in Brooklyn. Brooklyn preserves significant cap room this summer and still holds 10 future first-rounders and 17 second-rounders.",
+   "summary": "ネッツはマイケル・ポーターJr.、テランス・マン、1巡目指名権2本、2巡目指名権2本をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得することで合意した。1巡目は2027年ニックス分（16位以内保護）と2029年のロケッツ／サンズ／マーベリックス分で最も順位が低いもの、2巡目は2027年レイカーズ分と2028年ネッツ自身分。マーフィーには複数球団が関心を示し、交渉は直近24時間で加速、両チームの対戦直後にまとまったという。ネッツは今夏のキャップルームを保ち、将来の1巡目指名権10本と2巡目指名権17本をなお保有する。",
+   "summaryEn": "The Nets have agreed to send Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. The firsts are the 2027 Knicks pick (top-16 protected) and the least favorable of the Rockets', Suns' and Mavericks' 2029 firsts; the seconds are the 2027 Lakers pick and Brooklyn's own 2028 pick. Murphy had multiple suitors, talks accelerated over the previous 24 hours and were finalized shortly after the teams played in Brooklyn. Brooklyn preserves significant cap room this summer and still holds 10 future first-rounders and 17 second-rounders.",
    "related": [
     {
      "label": "Threads",
@@ -2451,6 +2451,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-11T14:10:00+09:00",
+ "updatedAt": "2026-12-11T14:14:41+09:00",
  "version": 1
 };
