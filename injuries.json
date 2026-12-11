@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T10:45:00+09:00",
- "edition": "2026-12-10_08_45PM",
+ "updatedAt": "2026-12-11T11:30:00+09:00",
+ "edition": "2026-12-10_09_30PM",
  "teams": {
   "CHI": [
    {
@@ -643,6 +643,14 @@
   ],
   "GSW": [
    {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Right Low Back Spasms",
+    "reasonJa": "右腰のけいれん",
+    "lastSeen": "2026-12-11"
+   },
+   {
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
     "status": "Out",
@@ -839,7 +847,7 @@
    {
     "name": "ヤニック・コナン・ニーダーハウザー",
     "nameEn": "Yanic Konan Niederhauser",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Toe Injury Management",
     "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-11"
