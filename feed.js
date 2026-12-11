@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261211-nets-pelicans-porter-murphy-trade",
+      "level": "reported",
+      "teams": [
+        "BKN",
+        "NOP"
+      ],
+      "headline": "ネッツ、マイケル・ポーターJr.とテレンス・マン＋1巡目指名権2件・2巡目指名権2件をペリカンズへ　トレイ・マーフィーとジョーダン・プールを獲得",
+      "headlineEn": "Nets trade Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to Pelicans for Trey Murphy III and Jordan Poole",
+      "date": "2026-12-11",
+      "time": "13:55",
+      "ts": "2026-12-11T13:55:13+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nets-trading-mpj-mann-draft-capital-to-pelicans-for-murphy-poole.html",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": true,
+      "summary": "ネッツはマイケル・ポーターJr.、テレンス・マン、1巡目指名権2件、2巡目指名権2件をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得することで合意したと、ESPNのシャムズ・シャラニア記者が報じた。シャラニア記者は続報で、26歳のマーフィーをリーグ最年少のロスターに加えるネッツは今夏のキャップルームを保ち、将来の1巡目指名権10件と2巡目指名権17件をなお保有すると伝えた。指名権の年次や保護条件は現時点で報じられていない。",
+      "summaryEn": "The Nets have agreed to send Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole, ESPN's Shams Charania reported. In a follow-up, Charania said Brooklyn adds the 26-year-old Murphy to the league's youngest roster while preserving significant cap room this summer and still holding 10 future first-rounders and 17 second-rounders. The years and protections on the picks have not yet been reported."
+    },
+    {
       "id": "gh-20261211-izaiyah-nelson-second-left-ankle-surgery",
       "level": "reported",
       "teams": [
@@ -2394,6 +2414,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-pacific-notes",
     "gh-20261207-rss-atlantic-notes"
   ],
-  "updatedAt": "2026-12-11T13:58:13+09:00",
+  "updatedAt": "2026-12-11T14:08:05+09:00",
   "version": 1
 };
