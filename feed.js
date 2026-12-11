@@ -2290,6 +2290,24 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ホークスのムハメド・ゲイェは、7月8日に負った左足骨折からの回復でコート上の活動が進展しており、約3〜4週間後に再評価を受ける。今季デビューまではなお数週間を要する見通しで、ホークス公式サイトのケビン・シュイナード記者が伝えた。",
       "summaryEn": "Hawks big man Mouhamed Gueye is continuing to progress in his on-court activities as he recovers from the fractured left foot he sustained on July 8 and will be reevaluated in approximately three to four weeks. He remains several weeks from his season debut, according to Kevin Chouinard of the Hawks' official site."
+    },
+    {
+      "id": "gh-20261212-cameron-boozer-reevaluation-1-5-weeks",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、足首のリハビリは順調　再評価まで少なくとも1週間半",
+      "headlineEn": "Cameron Boozer progressing in ankle rehab, at least a week and a half from re-evaluation",
+      "date": "2026-12-12",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "reporter": "Drew Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのキャメロン・ブーザーは、足首の負傷からのリハビリが順調に進んでいるが、再評価までは少なくとも1週間半かかる見通し。地元番記者ドリュー・ヒル氏の情報をNBC Sportsが伝えた。復帰時期は未定。",
+      "summaryEn": "Grizzlies rookie Cameron Boozer is progressing well in rehab from his ankle injury but is still at least one and a half weeks away from re-evaluation, according to beat writer Drew Hill via NBC Sports. There is no firm timeline for his return."
     }
   ],
   "retracted": [
@@ -2345,6 +2363,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T05:38:46.395098+09:00",
+  "updatedAt": "2026-12-12T05:48:32.891097+09:00",
   "version": 1
 };
