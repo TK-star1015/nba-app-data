@@ -2288,6 +2288,25 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261211-rss-wembanyama-mvp-race",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、NBAカップでの圧倒的な活躍でMVP争いの先頭を広げる",
+      "headlineEn": "Victor Wembanyama widens his lead in the NBA MVP race",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "ts": "2026-12-11T21:03:20+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-separating-himself-nba-120320024.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ビクター・ウェンバンヤマはNBAカップでの圧倒的なパフォーマンスにより、USA TODAY Sportsの最新MVPランキングで首位のリードを広げた。スパーズのスターとして、MVP争いで他選手との差を付けていると分析されている。",
+      "summaryEn": "Victor Wembanyama's dominant NBA Cup performances helped the San Antonio Spurs star widen his lead atop USA TODAY Sports' latest NBA MVP rankings. The analysis says he is separating himself from the rest of the MVP field."
     }
   ],
   "retracted": [
@@ -2343,6 +2362,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-11T17:22:38+09:00",
+  "updatedAt": "2026-12-11T21:27:00+09:00",
   "version": 1
 };
