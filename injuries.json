@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T09:15:00+09:00",
- "edition": "2026-12-10_07_15PM",
+ "updatedAt": "2026-12-11T09:45:00+09:00",
+ "edition": "2026-12-10_07_45PM",
  "teams": {
   "CHI": [
    {
@@ -613,6 +613,14 @@
     "lastSeen": "2026-12-03"
    },
    {
+    "name": "ルーク・ケナード",
+    "nameEn": "Luke Kennard",
+    "status": "Out",
+    "reason": "Cervical Thoracic Soreness",
+    "reasonJa": "頸部・胸部の痛み",
+    "lastSeen": "2026-12-11"
+   },
+   {
     "name": "マーク・ウィリアムズ",
     "nameEn": "Mark Williams",
     "status": "Out",
@@ -621,14 +629,6 @@
     "lastSeen": "2026-12-11",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   },
-   {
-    "name": "ルーク・ケナード",
-    "nameEn": "Luke Kennard",
-    "status": "Questionable",
-    "reason": "Cervical Thoracic Soreness",
-    "reasonJa": "頸部・胸部の痛み",
-    "lastSeen": "2026-12-11"
    }
   ],
   "DEN": [
