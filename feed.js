@@ -21,8 +21,8 @@ window.NBA_FEED = {
       "id": "gh-20261212-magic-johnson-seattle-expansion-bid",
       "level": "rumor",
       "teams": [],
-      "headline": "マジック・ジョンソン、シアトル拡張球団の入札グループ結成を目指し投資家と接触と報道",
-      "headlineEn": "Magic Johnson reportedly assembling ownership group to bid for Seattle expansion team",
+      "headline": "マジック・ジョンソン、シアトル拡張球団入札グループ結成の報道を本人が否定",
+      "headlineEn": "Magic Johnson denies report he is assembling group to bid for Seattle expansion team",
       "date": "2026-12-12",
       "time": "05:59",
       "ts": "2026-12-12T05:59:34+09:00",
@@ -31,8 +31,8 @@ window.NBA_FEED = {
       "reporter": "Scott Soshnick and Eben Novy-Williams",
       "category": "話題",
       "top": false,
-      "summary": "Sporticoのスコット・ソシュニック記者とエベン・ノビー＝ウィリアムズ記者によると、マジック・ジョンソン氏はシアトルのNBA拡張球団への入札を目指し、個人投資家や機関投資家と接触して所有グループの結成を図っている。入札額は80億ドル規模を想定しているとされ、理事会は来週水曜日に拡張についてオンラインで協議する予定。正式な入札や承認が決まったわけではない。",
-      "summaryEn": "Magic Johnson has been in contact with individual investors and institutional funds as he tries to assemble an ownership group to bid on an NBA expansion team in Seattle, according to Scott Soshnick and Eben Novy-Williams of Sportico. Johnson has reportedly told potential investors he is looking in the range of $8 billion, and the Board of Governors is scheduled to meet virtually next Wednesday to discuss expansion. No formal bid or approval has been decided."
+      "summary": "Sporticoは、マジック・ジョンソン氏がシアトルのNBA拡張球団への入札を目指し、個人投資家や機関投資家と接触して所有グループの結成を図っていると報じた。入札額は80億ドル規模を想定しているとされたが、ジョンソン氏はその後Xで、投資家と接触しているという報道を否定した。理事会は来週水曜日に拡張についてオンラインで協議する予定。",
+      "summaryEn": "Sportico reported that Magic Johnson had been in contact with individual investors and institutional funds as he tried to assemble an ownership group to bid on an NBA expansion team in Seattle, looking in the range of $8 billion. Johnson later denied on X that he has been in contact with investors for a potential Seattle expansion team. The Board of Governors is scheduled to meet virtually next Wednesday to discuss expansion."
     },
     {
       "id": "gh-20261212-pascal-siakam-pacers-decision-shams",
@@ -2414,7 +2414,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T06:12:46.351202+09:00",
+  "updatedAt": "2026-12-12T06:18:03.908432+09:00",
   "version": 1
-}
-;
+};
