@@ -1,117 +1,225 @@
 {
- "lines": {
-  "apron1": 209015000,
-  "apron2": 221686000,
-  "cap": 164961000,
-  "tax": 200428000
- },
- "trades": [
-  {
-   "date": "2026-12-03",
-   "feedId": "gh-20261203-green-murray-trade",
-   "id": "trade-20261203-green-murray",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac系キャップシート（Capsheets）とHoops Rumors等の報道に基づく。エプロンまでの距離は、未達成見込みボーナスを含むエプロン計算上の総額で算出",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac-derived cap sheets (Capsheets) and reporting by outlets such as Hoops Rumors. Apron distances use apron team salary, which includes unlikely bonuses.",
-   "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと指名権2件を獲得。両チームのサラリー内訳をまとめました。",
-   "summaryEn": "Phoenix sends Jalen Green to New Orleans for Dejounte Murray plus two second-round draft assets. Full salary breakdown inside.",
-   "teams": [
+  "lines": {
+    "apron1": 209015000,
+    "apron2": 221686000,
+    "cap": 164961000,
+    "tax": 200428000
+  },
+  "trades": [
     {
-     "in": [
-      {
-       "name": "デジョンテ・マレー",
-       "nameEn": "Dejounte Murray",
-       "note": "来季 $30.75M PO",
-       "noteEn": "2027-28 $30.75M PO",
-       "salary": 32785071,
-       "pos": "PG",
-       "age": 30,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "out": [
-      {
-       "name": "ジェイレン・グリーン",
-       "nameEn": "Jalen Green",
-       "note": "来季 $36.0M PO",
-       "noteEn": "2027-28 $36.0M PO",
-       "salary": 36251166,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "picksIn": [
-      "2033年 2巡目指名権",
-      "2032年 2巡目指名権の交換権"
-     ],
-     "picksInEn": [
-      "2033 2nd Round",
-      "2032 2nd Round Swap"
-     ],
-     "picksOut": [],
-     "picksOutEn": [],
-     "salaryAfter": 210309989,
-     "salaryBefore": 213776084,
-     "team": "PHX",
-     "cashOut": 3000000,
-     "apronBefore": 213776084,
-     "apronAfter": 212745986,
-     "capNote": "チームサラリーは$213,776,084から$210,309,989へ、$3,466,095減った（グリーン$36,251,166を放出し、マレー$32,785,071を獲得）。ただしマレーの未達成見込みボーナス$2,435,997がエプロン計算に全額算入されるため、エプロン総額は$213,776,084から$212,745,986へ、$1,030,098の減少にとどまる。現金$3,000,000はペリカンズへ送った。マレーのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
-     "capNoteEn": "Team salary fell from $213,776,084 to $210,309,989, down $3,466,095 (Green's $36,251,166 out, Murray's $32,785,071 in). Murray's $2,435,997 in unlikely bonuses counts in full toward the apron, however, so the apron total improves only from $213,776,084 to $212,745,986, down $1,030,098. Phoenix also sent $3,000,000 in cash to New Orleans. Murray's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+      "id": "trade-20261211-porter-murphy",
+      "feedId": "gh-20261211-nets-pelicans-porter-murphy-trade",
+      "date": "2026-12-11",
+      "asOf": "2026-12-11",
+      "title": "マイケル・ポーターJr.とトレイ・マーフィーのトレード成立",
+      "titleEn": "Michael Porter Jr.-for-Trey Murphy III trade completed",
+      "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4件をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリー内訳をまとめました（指名権の年次・保護条件は未判明）。",
+      "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks to New Orleans for Trey Murphy III and Jordan Poole. Salary breakdown inside (pick years and protections not yet reported).",
+      "sourceNote": "選手サラリーはBasketball-Reference等複数ソースで一致を確認。チーム総額・エプロン総額・未達成見込みボーナス・トレードボーナスは検証中のため未掲載で、判明次第更新する。",
+      "sourceNoteEn": "Player salaries were cross-checked across multiple sources including Basketball-Reference. Team totals, apron totals, unlikely bonuses and trade bonuses are still being verified and will be added when confirmed.",
+      "teams": [
+        {
+          "team": "BKN",
+          "in": [
+            {
+              "name": "トレイ・マーフィー",
+              "nameEn": "Trey Murphy III",
+              "salary": 27000000,
+              "pos": "SF",
+              "age": 26
+            },
+            {
+              "name": "ジョーダン・プール",
+              "nameEn": "Jordan Poole",
+              "salary": 34044642,
+              "pos": "SG",
+              "age": 27
+            }
+          ],
+          "out": [
+            {
+              "name": "マイケル・ポーターJr.",
+              "nameEn": "Michael Porter Jr.",
+              "salary": 40806150,
+              "pos": "SF",
+              "age": 28
+            },
+            {
+              "name": "テレンス・マン",
+              "nameEn": "Terance Mann",
+              "salary": 15500000,
+              "pos": "SG",
+              "age": 30
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "1巡目指名権×2（年次未判明）",
+            "2巡目指名権×2（年次未判明）"
+          ],
+          "picksOutEn": [
+            "2 First Round Picks (years TBD)",
+            "2 Second Round Picks (years TBD)"
+          ],
+          "capNote": "放出はポーターJr.$40,806,150とマン$15,500,000の計$56,306,150、獲得はマーフィー$27,000,000とプール$34,044,642の計$61,044,642で、交換差額は$4,738,492の増加。チーム総額・エプロン総額は未達成見込みボーナスとトレードボーナスの確認後に掲載する。現金の授受は報じられていない。",
+          "capNoteEn": "Brooklyn sends out $56,306,150 (Porter Jr. $40,806,150 and Mann $15,500,000) and takes in $61,044,642 (Murphy $27,000,000 and Poole $34,044,642), a net increase of $4,738,492. Team and apron totals will be added once unlikely bonuses and trade bonuses are verified. No cash has been reported."
+        },
+        {
+          "team": "NOP",
+          "in": [
+            {
+              "name": "マイケル・ポーターJr.",
+              "nameEn": "Michael Porter Jr.",
+              "salary": 40806150,
+              "pos": "SF",
+              "age": 28
+            },
+            {
+              "name": "テレンス・マン",
+              "nameEn": "Terance Mann",
+              "salary": 15500000,
+              "pos": "SG",
+              "age": 30
+            }
+          ],
+          "out": [
+            {
+              "name": "トレイ・マーフィー",
+              "nameEn": "Trey Murphy III",
+              "salary": 27000000,
+              "pos": "SF",
+              "age": 26
+            },
+            {
+              "name": "ジョーダン・プール",
+              "nameEn": "Jordan Poole",
+              "salary": 34044642,
+              "pos": "SG",
+              "age": 27
+            }
+          ],
+          "picksIn": [
+            "1巡目指名権×2（年次未判明）",
+            "2巡目指名権×2（年次未判明）"
+          ],
+          "picksInEn": [
+            "2 First Round Picks (years TBD)",
+            "2 Second Round Picks (years TBD)"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "capNote": "放出はマーフィー$27,000,000とプール$34,044,642の計$61,044,642、獲得はポーターJr.$40,806,150とマン$15,500,000の計$56,306,150で、交換差額は$4,738,492の減少。チーム総額・エプロン総額は未達成見込みボーナスとトレードボーナスの確認後に掲載する。現金の授受は報じられていない。",
+          "capNoteEn": "New Orleans sends out $61,044,642 (Murphy $27,000,000 and Poole $34,044,642) and takes in $56,306,150 (Porter Jr. $40,806,150 and Mann $15,500,000), a net decrease of $4,738,492. Team and apron totals will be added once unlikely bonuses and trade bonuses are verified. No cash has been reported."
+        }
+      ]
     },
     {
-     "in": [
-      {
-       "name": "ジェイレン・グリーン",
-       "nameEn": "Jalen Green",
-       "note": "来季 $36.0M PO",
-       "noteEn": "2027-28 $36.0M PO",
-       "salary": 36251166,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "out": [
-      {
-       "name": "デジョンテ・マレー",
-       "nameEn": "Dejounte Murray",
-       "note": "来季 $30.75M PO",
-       "noteEn": "2027-28 $30.75M PO",
-       "salary": 32785071,
-       "pos": "PG",
-       "age": 30,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "picksIn": [],
-     "picksInEn": [],
-     "picksOut": [
-      "2033年 2巡目指名権",
-      "2032年 2巡目指名権の交換権"
-     ],
-     "picksOutEn": [
-      "2033 2nd Round",
-      "2032 2nd Round Swap"
-     ],
-     "salaryAfter": 199835972,
-     "salaryBefore": 196369877,
-     "team": "NOP",
-     "cashIn": 3000000,
-     "apronBefore": 198805874,
-     "apronAfter": 199835972,
-     "capNote": "チームサラリーは$196,369,877から$199,835,972へ、$3,466,095増えた（マレー$32,785,071を放出し、グリーン$36,251,166を獲得）。マレーの未達成見込みボーナス$2,435,997が抜けるため、エプロン総額は$198,805,874から$199,835,972へ、$1,030,098の増加にとどまり、第1エプロンまで$9,179,028の余裕を保っている。現金$3,000,000はサンズから受け取った。グリーンのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
-     "capNoteEn": "Team salary rose from $196,369,877 to $199,835,972, up $3,466,095 (Murray's $32,785,071 out, Green's $36,251,166 in). With Murray's $2,435,997 in unlikely bonuses leaving too, the apron total rises from $198,805,874 to $199,835,972, an increase of only $1,030,098, keeping New Orleans $9,179,028 below the first apron. The Pelicans also received $3,000,000 in cash from Phoenix. Green's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+      "date": "2026-12-03",
+      "feedId": "gh-20261203-green-murray-trade",
+      "id": "trade-20261203-green-murray",
+      "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac系キャップシート（Capsheets）とHoops Rumors等の報道に基づく。エプロンまでの距離は、未達成見込みボーナスを含むエプロン計算上の総額で算出",
+      "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac-derived cap sheets (Capsheets) and reporting by outlets such as Hoops Rumors. Apron distances use apron team salary, which includes unlikely bonuses.",
+      "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと指名権2件を獲得。両チームのサラリー内訳をまとめました。",
+      "summaryEn": "Phoenix sends Jalen Green to New Orleans for Dejounte Murray plus two second-round draft assets. Full salary breakdown inside.",
+      "teams": [
+        {
+          "in": [
+            {
+              "name": "デジョンテ・マレー",
+              "nameEn": "Dejounte Murray",
+              "note": "来季 $30.75M PO",
+              "noteEn": "2027-28 $30.75M PO",
+              "salary": 32785071,
+              "pos": "PG",
+              "age": 30,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "out": [
+            {
+              "name": "ジェイレン・グリーン",
+              "nameEn": "Jalen Green",
+              "note": "来季 $36.0M PO",
+              "noteEn": "2027-28 $36.0M PO",
+              "salary": 36251166,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "picksIn": [
+            "2033年 2巡目指名権",
+            "2032年 2巡目指名権の交換権"
+          ],
+          "picksInEn": [
+            "2033 2nd Round",
+            "2032 2nd Round Swap"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "salaryAfter": 210309989,
+          "salaryBefore": 213776084,
+          "team": "PHX",
+          "cashOut": 3000000,
+          "apronBefore": 213776084,
+          "apronAfter": 212745986,
+          "capNote": "チームサラリーは$213,776,084から$210,309,989へ、$3,466,095減った（グリーン$36,251,166を放出し、マレー$32,785,071を獲得）。ただしマレーの未達成見込みボーナス$2,435,997がエプロン計算に全額算入されるため、エプロン総額は$213,776,084から$212,745,986へ、$1,030,098の減少にとどまる。現金$3,000,000はペリカンズへ送った。マレーのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+          "capNoteEn": "Team salary fell from $213,776,084 to $210,309,989, down $3,466,095 (Green's $36,251,166 out, Murray's $32,785,071 in). Murray's $2,435,997 in unlikely bonuses counts in full toward the apron, however, so the apron total improves only from $213,776,084 to $212,745,986, down $1,030,098. Phoenix also sent $3,000,000 in cash to New Orleans. Murray's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+        },
+        {
+          "in": [
+            {
+              "name": "ジェイレン・グリーン",
+              "nameEn": "Jalen Green",
+              "note": "来季 $36.0M PO",
+              "noteEn": "2027-28 $36.0M PO",
+              "salary": 36251166,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "out": [
+            {
+              "name": "デジョンテ・マレー",
+              "nameEn": "Dejounte Murray",
+              "note": "来季 $30.75M PO",
+              "noteEn": "2027-28 $30.75M PO",
+              "salary": 32785071,
+              "pos": "PG",
+              "age": 30,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "2033年 2巡目指名権",
+            "2032年 2巡目指名権の交換権"
+          ],
+          "picksOutEn": [
+            "2033 2nd Round",
+            "2032 2nd Round Swap"
+          ],
+          "salaryAfter": 199835972,
+          "salaryBefore": 196369877,
+          "team": "NOP",
+          "cashIn": 3000000,
+          "apronBefore": 198805874,
+          "apronAfter": 199835972,
+          "capNote": "チームサラリーは$196,369,877から$199,835,972へ、$3,466,095増えた（マレー$32,785,071を放出し、グリーン$36,251,166を獲得）。マレーの未達成見込みボーナス$2,435,997が抜けるため、エプロン総額は$198,805,874から$199,835,972へ、$1,030,098の増加にとどまり、第1エプロンまで$9,179,028の余裕を保っている。現金$3,000,000はサンズから受け取った。グリーンのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+          "capNoteEn": "Team salary rose from $196,369,877 to $199,835,972, up $3,466,095 (Murray's $32,785,071 out, Green's $36,251,166 in). With Murray's $2,435,997 in unlikely bonuses leaving too, the apron total rises from $198,805,874 to $199,835,972, an increase of only $1,030,098, keeping New Orleans $9,179,028 below the first apron. The Pelicans also received $3,000,000 in cash from Phoenix. Green's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+        }
+      ],
+      "title": "ジェイレン・グリーンとデジョンテ・マレーのトレード成立",
+      "titleEn": "Jalen Green-for-Dejounte Murray trade completed",
+      "asOf": "2026-12-03"
     }
-   ],
-   "title": "ジェイレン・グリーンとデジョンテ・マレーのトレード成立",
-   "titleEn": "Jalen Green-for-Dejounte Murray trade completed",
-   "asOf": "2026-12-03"
-  }
- ],
- "updatedAt": "2026-12-03T16:00:00+09:00"
+  ],
+  "updatedAt": "2026-12-11T14:08:05+09:00"
 }
