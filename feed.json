@@ -55,7 +55,13 @@
       "category": "トレード",
       "top": false,
       "summary": "ESPNのブライアン・ウィンドホーストとティム・マクマホンが、アンソニー・デイビス、ザイオン・ウィリアムソンらスター選手8人のトレード市場を分析した。成立した取引ではなく、各選手を巡る市場の見通しをまとめた記事である。",
-      "summaryEn": "ESPN's Brian Windhorst and Tim MacMahon examined the trade markets surrounding Anthony Davis, Zion Williamson and six more stars. It is an analysis of the market outlook, not a report of agreed deals."
+      "summaryEn": "ESPN's Brian Windhorst and Tim MacMahon examined the trade markets surrounding Anthony Davis, Zion Williamson and six more stars. It is an analysis of the market outlook, not a report of agreed deals.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"
+        }
+      ]
     },
     {
       "id": "gh-20261211-rss-spurs-nba-cup-final-return",
@@ -2328,6 +2334,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T00:28:04+09:00",
+  "updatedAt": "2026-12-12T01:37:44+09:00",
   "version": 1
 }
