@@ -2400,6 +2400,32 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261211-hachimura-double-double-rockets",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁、16得点11リバウンドで今季2度目のダブルダブル　クリッパーズはロケッツに敗れ3連敗",
+      "headlineEn": "Rui Hachimura posts 16 points and 11 rebounds for his second double-double of the season as Clippers lose third straight to Rockets",
+      "date": "2026-12-11",
+      "time": "15:08",
+      "ts": "2026-12-11T15:08:00+09:00",
+      "sourceName": "THE DIGEST",
+      "url": "https://thedigestweb.com/basketball/detail_2/id=123818",
+      "reporter": "ダンクシュート編集部",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁はロケッツ戦で16得点11リバウンドを記録し、今季2度目のダブルダブルを達成した。豪快なアリウープも披露したが、クリッパーズは113対127で敗れて3連敗となった。",
+      "summaryEn": "Rui Hachimura recorded 16 points and 11 rebounds against the Rockets for his second double-double of the season. He also threw down a powerful alley-oop, but the Clippers lost 127-113 for their third straight defeat.",
+      "related": [
+        {
+          "label": "スポニチアネックス",
+          "url": "https://news.infoseek.co.jp/article/sponichin_20261211_0200/"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -2455,6 +2481,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-11T14:37:50+09:00",
+  "updatedAt": "2026-12-11T15:28:05+09:00",
   "version": 1
 };
