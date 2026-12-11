@@ -2307,6 +2307,23 @@
       "top": false,
       "summary": "ビクター・ウェンバンヤマはNBAカップでの圧倒的なパフォーマンスにより、USA TODAY Sportsの最新MVPランキングで首位のリードを広げた。スパーズのスターとして、MVP争いで他選手との差を付けていると分析されている。",
       "summaryEn": "Victor Wembanyama's dominant NBA Cup performances helped the San Antonio Spurs star widen his lead atop USA TODAY Sports' latest NBA MVP rankings. The analysis says he is separating himself from the rest of the MVP field."
+    },
+    {
+      "id": "gh-20261211-rss-77-trade-candidates",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "全チームからトレード候補77人を選出　今季移籍の可能性がある選手を一覧化",
+      "headlineEn": "77 NBA trade candidates from every team listed",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "ts": "2026-12-11T22:00:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/77-nba-trade-candidates-every-130000479.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "Yahoo Sportsは、全チームから今季トレードされる可能性がある選手77人を候補として一覧化した。移籍が決まった選手ではなく、トレード市場で動く可能性のある選手をまとめた分析記事である。",
+      "summaryEn": "Yahoo Sports listed 77 players from every team who could get traded this season. It is an analysis of possible trade candidates, not a report of agreed deals."
     }
   ],
   "retracted": [
@@ -2362,6 +2379,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-11T21:27:00+09:00",
+  "updatedAt": "2026-12-11T22:27:00+09:00",
   "version": 1
 }
