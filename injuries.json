@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T10:00:00+09:00",
- "edition": "2026-12-10_08_00PM",
+ "updatedAt": "2026-12-11T10:45:00+09:00",
+ "edition": "2026-12-10_08_45PM",
  "teams": {
   "CHI": [
    {
@@ -787,16 +787,6 @@
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "ラウリ・マルカネン",
-    "nameEn": "Lauri Markkanen",
-    "status": "Questionable",
-    "reason": "Right Hand Fracture",
-    "reasonJa": "右手の骨折",
-    "lastSeen": "2026-12-11",
-    "outlook": "右手の骨折で少なくとも1か月の離脱、復帰は1月4日頃の見通し",
-    "outlookEn": "Expected back around Jan. 4 after missing at least one month with a right hand fracture"
    }
   ],
   "LAL": [
