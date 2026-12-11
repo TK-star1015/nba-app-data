@@ -1,6 +1,29 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-rss-pacific-notes-murray-suns",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHX",
+        "SAC",
+        "LAL",
+        "GSW"
+      ],
+      "headline": "デジョンテ・マレー、サンズデビュー戦は12得点　オットHCは徐々に起用を増やす方針",
+      "headlineEn": "Dejounte Murray scores 12 in Suns debut as Ott plans to build him up gradually",
+      "date": "2026-12-12",
+      "time": "03:58",
+      "ts": "2026-12-12T03:58:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "デジョンテ・マレーはサンズでの初戦となったサンダー戦でベンチから18分出場し12得点を記録した。11月11日以来の実戦だったため、ジョーダン・オットHCは徐々に起用を増やし、当面は先発のコリン・ギレスピーとポイントガードの48分を分け合う形にする方針を示した。",
+      "summaryEn": "Dejounte Murray came off the bench for 18 minutes and scored 12 points in his Suns debut against Oklahoma City. Because he had not played since November 11, head coach Jordan Ott plans to build him up gradually, initially offsetting him with starter Collin Gillespie to share the 48 minutes at point guard."
+    },
+    {
       "id": "gh-20261211-rss-atkinson-cavs-everything-on-table",
       "level": "rumor",
       "provisional": true,
@@ -2342,6 +2365,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T03:07:01+09:00",
+  "updatedAt": "2026-12-12T04:07:01+09:00",
   "version": 1
 };
