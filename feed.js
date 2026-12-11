@@ -24,6 +24,21 @@ window.NBA_FEED = {
       "summaryEn": "Dejounte Murray came off the bench for 18 minutes and scored 12 points in his Suns debut against Oklahoma City. Because he had not played since November 11, head coach Jordan Ott plans to build him up gradually, initially offsetting him with starter Collin Gillespie to share the 48 minutes at point guard."
     },
     {
+      "id": "gh-20261212-dunk-contest-topps-card-million",
+      "level": "reported",
+      "teams": [],
+      "headline": "オールスターのダンクコンテスト優勝者に推定100万ドルのToppsカード　Fanatics Studiosが授与へと報道",
+      "headlineEn": "Fanatics Studios to award estimated $1 million one-of-one Topps card to Slam Dunk Contest winner",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/fanatics-studios-will-award-topps-trading-card-worth-estimated-million-winner-star-slam-dunk-contest/93194409007/",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAの新しいイベント制作会社Fanatics Studiosが、2月にフェニックスで開かれるオールスターウィークエンドのダンクコンテスト（2月20日）優勝者に、推定100万ドル相当の1枚限定Toppsカードを授与するとESPNのシャムズ・シャラニア記者が報じた。現在の優勝賞金10万5000ドルから大幅な増額で、複数の有力選手が出場に前向きになっており、正式な出場表明は今後1か月で出る見通しという。",
+      "summaryEn": "Fanatics Studios, the NBA's new event producer, will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the Slam Dunk Contest at All-Star Weekend in Phoenix in February, ESPN's Shams Charania reported. The prize is a substantial increase over the current $105,000 winner's prize, and multiple prominent players are already enticed to participate, with formal commitments expected over the next month."
+    },
+    {
       "id": "gh-20261211-rss-atkinson-cavs-everything-on-table",
       "level": "rumor",
       "provisional": true,
@@ -2365,6 +2380,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T04:07:01+09:00",
+  "updatedAt": "2026-12-12T04:34:40+09:00",
   "version": 1
 };
