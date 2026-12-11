@@ -2432,6 +2432,25 @@
       "top": false,
       "summary": "ESPNのシャムズ・シャラニア記者は番組「NBA Today」で、キャバリアーズには大きなロスター変更の現実的な可能性があり、ドノバン・ミッチェル、エバン・モーブリー、場合によってはジェームズ・ハーデン以外はすべて検討対象になると述べた。シーズン後半のロスター変更の方が、HC交代より可能性が高いとしている。具体的な交渉や合意を伝える報道ではない。",
       "summaryEn": "ESPN's Shams Charania said on NBA Today that there are real chances of potential major changes to the Cavaliers' roster, with everything to be looked at besides Donovan Mitchell, Evan Mobley and maybe James Harden. He said a roster change later in the season looks more likely than a coaching change. The remarks do not report specific talks or an agreed move."
+    },
+    {
+      "id": "gh-20261212-miles-mcbride-sports-hernia-out",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイルズ・マクブライド、スポーツヘルニア再発で13日（日）ヒート戦欠場へ　昨季手術した部位",
+      "headlineEn": "Miles McBride out Sunday vs. Heat with sports hernia recurrence",
+      "date": "2026-12-12",
+      "time": "07:42",
+      "ts": "2026-12-12T07:42:46+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/miles-mcbride-dealing-sports-hernia-224246348.html",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのマイルズ・マクブライドは、昨季を棒に振ったスポーツヘルニアと同じ部位の負傷で離脱し、13日（日）のヒート戦を欠場する。前戦ホーネッツ戦では今季最多30分出場していた。昨季は手術で約2か月欠場し、プレーオフ直前に復帰したものの本来の調子には戻らなかった。",
+      "summaryEn": "Knicks guard Miles McBride is sidelined with the same sports hernia injury that derailed his last season and will miss Sunday's game against the Heat. He had just logged a season-high 30 minutes against the Hornets. Last season he missed almost two months after surgery and returned just before the playoffs without regaining his pre-injury form."
     }
   ],
   "retracted": [
@@ -2487,6 +2506,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T07:13:00+09:00",
+  "updatedAt": "2026-12-12T07:48:39.230424+09:00",
   "version": 1
 }
