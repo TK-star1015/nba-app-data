@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T08:00:00+09:00",
- "edition": "2026-12-10_06_00PM",
+ "updatedAt": "2026-12-11T09:15:00+09:00",
+ "edition": "2026-12-10_07_15PM",
  "teams": {
   "CHI": [
    {
@@ -309,19 +309,19 @@
     "lastSeen": "2026-12-11"
    },
    {
+    "name": "マリーク・トーマス",
+    "nameEn": "Meleek Thomas",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-11"
+   },
+   {
     "name": "ネイクワン・トムリン",
     "nameEn": "Nae'Qwan Tomlin",
     "status": "Out",
     "reason": "Low Back Stress Reaction",
     "reasonJa": "腰の疲労反応",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "マリーク・トーマス",
-    "nameEn": "Meleek Thomas",
-    "status": "Doubtful",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-11"
    },
    {
@@ -331,29 +331,17 @@
     "reason": "Illness",
     "reasonJa": "体調不良",
     "lastSeen": "2026-12-04"
-   },
-   {
-    "name": "エバン・モーブリー",
-    "nameEn": "Evan Mobley",
-    "status": "Probable",
-    "reason": "Left Great Toe Sprain",
-    "reasonJa": "左母趾の捻挫",
-    "lastSeen": "2026-12-11",
-    "outlook": "フルコンタクト許可済み、復帰は12月10日頃の見通し",
-    "outlookEn": "Cleared for full contact; expected back around Dec. 10"
-   }
-  ],
-  "MIA": [
-   {
-    "name": "ヤニス・アデトクンボ",
-    "nameEn": "Giannis Antetokounmpo",
-    "status": "Questionable",
-    "reason": "Left Toe Soreness",
-    "reasonJa": "左つま先の痛み",
-    "lastSeen": "2026-12-11"
    }
   ],
   "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-11"
+   },
    {
     "name": "デジョンテ・マレー",
     "nameEn": "Dejounte Murray",
@@ -371,25 +359,9 @@
     "lastSeen": "2026-12-03"
    },
    {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Questionable",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "デアンドレ・ジョーダン",
-    "nameEn": "DeAndre Jordan",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-11"
-   },
-   {
     "name": "カルロ・マトコビッチ",
     "nameEn": "Karlo Matkovic",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Achilles Soreness",
     "reasonJa": "左アキレス腱の痛み",
     "lastSeen": "2026-12-11"
@@ -446,8 +418,8 @@
     "name": "シェイドン・シャープ",
     "nameEn": "Shaedon Sharpe",
     "status": "Out",
-    "reason": "Right Meniscus",
-    "reasonJa": "右半月板の負傷",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
     "lastSeen": "2026-12-11",
     "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
     "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
@@ -507,28 +479,12 @@
     "lastSeen": "2026-12-05"
    },
    {
-    "name": "P.J.・ワシントン",
-    "nameEn": "P.J. Washington",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-11"
-   },
-   {
     "name": "トビ・ラワル",
     "nameEn": "Tobi Lawal",
     "status": "Questionable",
     "reason": "Right Groin Strain",
     "reasonJa": "右鼠径部の肉離れ",
     "lastSeen": "2026-12-05"
-   },
-   {
-    "name": "ウォルター・クレイトンJr.",
-    "nameEn": "Walter Clayton Jr.",
-    "status": "Questionable",
-    "reason": "Left Knee Sprain",
-    "reasonJa": "左膝の捻挫",
-    "lastSeen": "2026-12-11"
    }
   ],
   "TOR": [
@@ -557,16 +513,6 @@
     "lastSeen": "2026-12-08",
     "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
     "outlookEn": "Not expected to return before Dec. 26 at Orlando"
-   },
-   {
-    "name": "RJ・バレット",
-    "nameEn": "RJ Barrett",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-03",
-    "outlook": "11日（金）バックス戦は出場微妙",
-    "outlookEn": "Questionable for Dec. 10 at Milwaukee"
    },
    {
     "name": "スコッティ・バーンズ",
@@ -750,8 +696,8 @@
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
     "lastSeen": "2026-12-11",
     "outlook": "1月の復帰を目標に調整中",
     "outlookEn": "Targeting a return in January"
