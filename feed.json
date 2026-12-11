@@ -1,6 +1,54 @@
 {
   "articles": [
     {
+      "id": "gh-20261211-gossip-lebron-iverson-hug",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、タイムアウト中にアレン・アイバーソンへ挨拶しハグ",
+      "headlineEn": "LeBron James greets Allen Iverson with a hug during timeout",
+      "summary": "76ersがタイムアウト中にアレン・アイバーソンを紹介すると、レブロン・ジェームズがベースラインまで歩いて握手とハグで挨拶した。映像はジョン・クラーク氏がXに投稿した。",
+      "summaryEn": "When the 76ers introduced Allen Iverson during a timeout, LeBron James walked to the baseline to greet him with a dap and a hug. John Clark shared video of the exchange on X.",
+      "date": "2026-12-11",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-lebron-james-allen-iverson-timeout-video/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-lendeborg-santa-curry",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、サンタに「ステフィン・カリーをあと4人」とお願い",
+      "headlineEn": "Yaxel Lendeborg asks Santa for four more Steph Currys",
+      "summary": "チェイス・センター外のスライブ・シティで開かれた児童向けイベントで、ヤクセル・レンデボルグはサンタの膝に座り「ステフィン・カリーをあと4人くらいもらえたら最高。助けが必要なんだ」と冗談交じりに頼んだ。サンタは「それはサンタの能力を超えているかもしれない」と返した。",
+      "summaryEn": "At a student event at Thrive City outside Chase Center, Yaxel Lendeborg sat on Santa's lap and joked, 'If we could get about four more Steph Currys, that would be great. I need some kind of help.' Santa replied that it might be beyond his capabilities.",
+      "date": "2026-12-11",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/1987164/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-gossip-kerr-podziemski-curry",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "スティーブ・カーHC、ブランディン・ポジェムスキーの懸念に「BPの言うことは気にしない」",
+      "headlineEn": "Steve Kerr on Brandin Podziemski's Curry concern: 'I don't care what BP says'",
+      "summary": "ブランディン・ポジェムスキーがステフィン・カリーの爆発時に周囲が消極的になると明かしたことについて、スティーブ・カーHCは傾向自体は認めつつ「BPの言うことは気にしない。絶好調のステフならいつでも歓迎だ」と冗談交じりに語った。",
+      "summaryEn": "Asked about Brandin Podziemski saying teammates grow passive when Stephen Curry catches fire, Steve Kerr acknowledged the tendency but joked, 'I don't care what BP says. I'll take Steph on a heater any day.'",
+      "date": "2026-12-10",
+      "sourceName": "Warriors Wire",
+      "url": "https://warriorswire.usatoday.com/story/sports/nba/warriors/2026/12/10/steve-kerr-weighs-in-on-brandin-podziemskis-curry-concern/93172756007/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261211-nets-pelicans-murphy-poole-trade",
       "date": "2026-12-11",
       "time": "13:57",
@@ -2481,6 +2529,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-11T15:28:05+09:00",
+  "updatedAt": "2026-12-11T17:22:38+09:00",
   "version": 1
 }
