@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "id": "gh-20261211-washington-clayton-available-blazers",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "ts": "2026-12-11T09:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "P.J.・ワシントンとウォルター・クレイトンJr.、11日（金）ブレイザーズ戦は出場可能へ",
+   "headlineEn": "P.J. Washington, Walter Clayton Jr. available Thursday vs. Trail Blazers",
+   "summary": "マーベリックスのP.J.・ワシントン（体調不良）とウォルター・クレイトンJr.（左膝の捻挫）が、米木曜（日本時間11日金曜）のブレイザーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後7時版）で、両名のステータスが変更されたものである。",
+   "summaryEn": "Dallas' P.J. Washington (illness) and Walter Clayton Jr. (left knee sprain) have been upgraded from questionable to available for Thursday's game against Portland (Friday JST). Both statuses were changed on the NBA's official injury report (7:00 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
+   "id": "gh-20261211-giannis-probable-cavaliers",
+   "date": "2026-12-11",
+   "time": "09:00",
+   "ts": "2026-12-11T09:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ヤニス・アデトクンボ、11日（金）キャバリアーズ戦は出場可能へ　左足指の痛み",
+   "headlineEn": "Giannis Antetokounmpo available Thursday vs. Cavaliers with left toe soreness",
+   "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米木曜（日本時間11日金曜）のキャバリアーズ戦で出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後7時版）でステータスが変更されたものである。",
+   "summaryEn": "Miami's Giannis Antetokounmpo (left toe soreness) has been upgraded from probable to available for Thursday's game against Cleveland (Friday JST). His status was changed on the NBA's official injury report (7:00 p.m. ET edition, Dec. 10).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261210-klay-thompson-side-work",
    "level": "official",
    "teams": [
@@ -77,25 +115,6 @@
    "roomHeadsEn": {
     "CLE": "Evan Mobley available Thursday at Heat with left great toe sprain"
    }
-  },
-  {
-   "id": "gh-20261211-giannis-probable-cavaliers",
-   "date": "2026-12-11",
-   "time": "08:30",
-   "ts": "2026-12-11T08:30:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "MIA"
-   ],
-   "headline": "ヤニス・アデトクンボ、11日（金）キャバリアーズ戦は出場見込みに格上げ　左足指の痛み",
-   "headlineEn": "Giannis Antetokounmpo upgraded to probable for Thursday vs. Cavaliers with left toe soreness",
-   "summary": "ヒートのヤニス・アデトクンボ（左足指の痛み）が、米木曜（日本時間11日金曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）から出場見込み（プロバブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後6時30分版）でステータスが変更されたものである。",
-   "summaryEn": "Miami's Giannis Antetokounmpo (left toe soreness) has been upgraded from questionable to probable for Thursday's game against Cleveland (Friday JST). His status was changed on the NBA's official injury report (6:30 p.m. ET edition, Dec. 10).",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261211-matkovic-jordan-questionable-nets",
@@ -2505,6 +2524,6 @@
   "gh-20261207-rss-pacific-notes",
   "gh-20261207-rss-atlantic-notes"
  ],
- "updatedAt": "2026-12-11T08:54:32+09:00",
+ "updatedAt": "2026-12-11T09:04:37+09:00",
  "version": 1
 }
