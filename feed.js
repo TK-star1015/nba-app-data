@@ -1,6 +1,23 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-zion-no-talks-herb-mathurin-offers-shams",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ペリカンズ、ザイオン・ウィリアムソン放出の話はなし　ハーブ・ジョーンズとベネディクト・マサリンへのオファーは受け付けとシャムズ",
+      "headlineEn": "Pelicans have no Zion Williamson trade talks, entertaining offers for Herb Jones and Bennedict Mathurin, per Shams",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-is-bought-in-with-pelicans-eager-to-learn-under-joe-dumars/93196504007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は、ザイオン・ウィリアムソンは今季ペリカンズにしっかりコミットしており、ジョー・デュマースの下で学べていると公私にわたって話していると述べた。ウィリアムソンに関する計画や交渉はない一方、ペリカンズはハーブ・ジョーンズとベネディクト・マサリンへのオファーを受け付けており、どちらか、あるいは両方が2月11日のトレード期限前に移籍する可能性は十分あるとしている。",
+      "summaryEn": "ESPN's Shams Charania said Zion Williamson is bought in with the Pelicans this year and has spoken publicly and privately about learning under Joe Dumars. There are no plans or talks around Williamson, but New Orleans is entertaining offers for Herb Jones and Bennedict Mathurin, and there are strong chances either or both could be moved before the February 11 trade deadline."
+    },
+    {
       "id": "gh-20261212-magic-johnson-seattle-expansion-bid",
       "level": "rumor",
       "teams": [],
@@ -2397,6 +2414,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T06:08:29.922669+09:00",
+  "updatedAt": "2026-12-12T06:12:46.351202+09:00",
   "version": 1
-};
+}
+;
