@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T07:15:00+09:00",
- "edition": "2026-12-11_05_15PM",
+ "updatedAt": "2026-12-12T08:00:00+09:00",
+ "edition": "2026-12-11_06_00PM",
  "teams": {
   "SAS": [
    {
@@ -85,6 +85,82 @@
     "lastSeen": "2026-12-12"
    }
   ],
+  "MEM": [
+   {
+    "name": "キャメロン・ブーザー",
+    "nameEn": "Cameron Boozer",
+    "status": "Out",
+    "reason": "Right Medial Ankle Sprain",
+    "reasonJa": "右足首内側の捻挫",
+    "lastSeen": "2026-12-12",
+    "outlook": "12月21日頃に再評価",
+    "outlookEn": "To be re-evaluated around Dec. 21"
+   },
+   {
+    "name": "GGジャクソン",
+    "nameEn": "GG Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture",
+    "reasonJa": "左第5中足骨の骨折",
+    "lastSeen": "2026-12-12",
+    "outlook": "左足の手術で、再評価は1月18日頃の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 18 after left foot surgery"
+   },
+   {
+    "name": "カリム・ロペス",
+    "nameEn": "Karim Lopez",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-12"
+   },
+   {
+    "name": "リッチー・ソーンダース",
+    "nameEn": "Richie Saunders",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-12",
+    "outlook": "右膝の手術で、再評価は1月18日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around Jan. 18 after right knee surgery (ESPN estimate)"
+   },
+   {
+    "name": "タイ・ジェローム",
+    "nameEn": "Ty Jerome",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-12",
+    "outlook": "中度の右ハムストリング肉離れで、3週間後に再評価の見通し",
+    "outlookEn": "To be re-evaluated in three weeks with a moderate right hamstring strain"
+   },
+   {
+    "name": "セドリック・カワード",
+    "nameEn": "Cedric Coward",
+    "status": "Questionable",
+    "reason": "Right Calf Soreness",
+    "reasonJa": "右ふくらはぎの痛み",
+    "lastSeen": "2026-12-09"
+   },
+   {
+    "name": "ジェラミ・グラント",
+    "nameEn": "Jerami Grant",
+    "status": "Questionable",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-09",
+    "outlook": "12月6日頃に再評価、復帰は12月12日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around Dec. 6; expected back around Dec. 12 (ESPN estimate)"
+   },
+   {
+    "name": "スコッティ・ピッペンJr.",
+    "nameEn": "Scotty Pippen Jr.",
+    "status": "Questionable",
+    "reason": "Lumbar Disc Herniation",
+    "reasonJa": "腰椎椎間板ヘルニア",
+    "lastSeen": "2026-12-09"
+   }
+  ],
   "CHA": [
    {
     "name": "デニス・シュルーダー",
@@ -166,9 +242,11 @@
     "name": "ノア・ペンダ",
     "nameEn": "Noah Penda",
     "status": "Out",
-    "reason": "Right Partially torn hamstring",
+    "reason": "Right Partially torn",
     "reasonJa": "右ハムストリングの部分断裂",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-12",
+    "outlook": "右ハムストリング部分断裂で、復帰は12月14日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 14 with a partially torn right hamstring (ESPN estimate)"
    },
    {
     "name": "パオロ・バンケロ",
@@ -302,9 +380,11 @@
     "name": "ネイクワン・トムリン",
     "nameEn": "Nae'Qwan Tomlin",
     "status": "Out",
-    "reason": "Low Back Stress Reaction",
+    "reason": "Low Back Stress",
     "reasonJa": "腰の疲労反応",
-    "lastSeen": "2026-12-12"
+    "lastSeen": "2026-12-12",
+    "outlook": "腰の疲労反応で、復帰は12月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 15 with a low back stress reaction (ESPN estimate)"
    },
    {
     "name": "クレイグ・ポーターJr.",
@@ -1011,74 +1091,6 @@
     "lastSeen": "2026-12-09",
     "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
-   }
-  ],
-  "MEM": [
-   {
-    "name": "キャメロン・ブーザー",
-    "nameEn": "Cameron Boozer",
-    "status": "Out",
-    "reason": "Right Medial Ankle Sprain",
-    "reasonJa": "右足首内側の捻挫",
-    "lastSeen": "2026-12-09",
-    "outlook": "12月21日頃に再評価",
-    "outlookEn": "To be re-evaluated around Dec. 21"
-   },
-   {
-    "name": "GGジャクソン",
-    "nameEn": "GG Jackson",
-    "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture",
-    "reasonJa": "左第5中足骨の骨折",
-    "lastSeen": "2026-12-09",
-    "outlook": "左足の手術で、再評価は1月18日頃の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 18 after left foot surgery"
-   },
-   {
-    "name": "リッチー・ソーンダース",
-    "nameEn": "Richie Saunders",
-    "status": "Out",
-    "reason": "Right Knee Surgery",
-    "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-09",
-    "outlook": "右膝の手術で、再評価は1月18日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around Jan. 18 after right knee surgery (ESPN estimate)"
-   },
-   {
-    "name": "タイ・ジェローム",
-    "nameEn": "Ty Jerome",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-09",
-    "outlook": "中度の右ハムストリング肉離れで、3週間後に再評価の見通し",
-    "outlookEn": "To be re-evaluated in three weeks with a moderate right hamstring strain"
-   },
-   {
-    "name": "セドリック・カワード",
-    "nameEn": "Cedric Coward",
-    "status": "Questionable",
-    "reason": "Right Calf Soreness",
-    "reasonJa": "右ふくらはぎの痛み",
-    "lastSeen": "2026-12-09"
-   },
-   {
-    "name": "ジェラミ・グラント",
-    "nameEn": "Jerami Grant",
-    "status": "Questionable",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-09",
-    "outlook": "12月6日頃に再評価、復帰は12月12日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around Dec. 6; expected back around Dec. 12 (ESPN estimate)"
-   },
-   {
-    "name": "スコッティ・ピッペンJr.",
-    "nameEn": "Scotty Pippen Jr.",
-    "status": "Questionable",
-    "reason": "Lumbar Disc Herniation",
-    "reasonJa": "腰椎椎間板ヘルニア",
-    "lastSeen": "2026-12-09"
    }
   ]
  }
