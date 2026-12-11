@@ -1,6 +1,41 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-davis-herb-jones-trade-watch-shams",
+      "level": "rumor",
+      "teams": [
+        "WAS",
+        "NOP"
+      ],
+      "headline": "シャムズ、アンソニー・デイビスの再移籍とハーブ・ジョーンズに注目と発言",
+      "headlineEn": "Shams flags Anthony Davis move and Herb Jones as names to watch",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/anthony-davis-herb-jones-candidates-to-be-traded-next/93194401007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、アンソニー・デイビスはリーグ全体が再び移籍すると見ている選手だと述べた。ペリカンズのハーブ・ジョーンズも注目すべき名前として挙げた。具体的な交渉成立や合意を伝える報道ではない。",
+      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that Anthony Davis is a player the whole league is looking at to be moved again. He also named Pelicans forward Herb Jones as a name to watch. The remarks do not report an agreed deal."
+    },
+    {
+      "id": "gh-20261212-pacers-guard-shooting-market-shams",
+      "level": "rumor",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ペイサーズ、ガードとシューティングの補強へトレード市場に参入とシャムズ",
+      "headlineEn": "Pacers in trade market for guard and shooting help, per Shams",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/pacers-in-the-trade-market-for-guard-and-shooting-help/93194403007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、ペイサーズが現在トレード市場に参入していると述べた。補強の狙いはガードの助けとシューティングだとしている。具体的な相手や交渉の進展は伝えられていない。",
+      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that the Pacers are in the trade market right now. He said they are trying to get guard help and shooting. No specific partner or progress in talks was reported."
+    },
+    {
       "id": "gh-20261212-rss-pacific-notes-murray-suns",
       "level": "rumor",
       "provisional": true,
@@ -2380,6 +2415,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T04:34:40+09:00",
+  "updatedAt": "2026-12-12T04:44:08+09:00",
   "version": 1
-};
+}
+;
