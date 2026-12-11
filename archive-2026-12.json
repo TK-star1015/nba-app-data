@@ -2,6 +2,298 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261209-cisse-recalled-legends",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "マーベリックス、ムサ・シセをGリーグのテキサス・レジェンズからリコール",
+      "headlineEn": "Mavericks recall Moussa Cisse from G League's Texas Legends",
+      "date": "2026-12-09",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-recalled-from-g-league-542778",
+      "category": "話題",
+      "minor": true,
+      "top": false,
+      "summary": "マーベリックスは、Gリーグのテキサス・レジェンズに派遣していたセンターのムサ・シセをリコールした。RotoWireが火曜の動きとして伝えた。",
+      "summaryEn": "The Mavericks recalled center Moussa Cisse from the G League's Texas Legends on Tuesday, according to RotoWire."
+    },
+    {
+      "id": "gh-20261209-gossip-stewart-brothers-confrontation",
+      "level": "gossip",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワート、退場後に審判へ詰め寄り話題に",
+      "headlineEn": "Isaiah Stewart confronts referee after ejection",
+      "summary": "グリズリーズのアイザイア・スチュワートはNBAカップ準決勝で退場となった後、審判のトニー・ブラザーズへ詰め寄るような動きを見せ、ブラザーズが身を引く場面があった。スチュワートはその後も言葉を浴びせたように見えたという。",
+      "summaryEn": "After being ejected in the NBA Cup semifinal, Grizzlies forward Isaiah Stewart charged toward referee Tony Brothers, causing Brothers to flinch. Stewart then appeared to shout insults before walking off.",
+      "date": "2026-12-09",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/2026/12/09/isaiah-stewart-ejected-from-spurs-vs-grizzlies-nba-cup-semifinal/93156070007/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261209-gossip-tatum-tunnel-celebration",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタムら、NBAカップ勝利後にトンネルで大はしゃぎ",
+      "headlineEn": "Jayson Tatum and Celtics celebrate wildly in tunnel after Cup win",
+      "summary": "セルティックス公式SNSが公開した動画では、NBAカップ準決勝勝利後、ジェイソン・テイタムとチームメート2人がアリーナのトンネルで喜びを爆発させ、一人がもう一人の背中に飛び乗る場面も映っていた。",
+      "summaryEn": "A video shared by the Celtics showed Jayson Tatum and two teammates celebrating in the arena tunnel after their NBA Cup semifinal win, with one player jumping onto another's back.",
+      "date": "2026-12-09",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/boston-celtics/celtics-jayson-tatum-tunnel-celebration-payday/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261208-rss-tatum-playmaking",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタムのプレーメイクがセルティックス好調の鍵とYahoo分析　平均6.9アシストはキャリアハイ",
+      "headlineEn": "Yahoo: Jayson Tatum's playmaking is key to Celtics' success; career-high 6.9 assists per game",
+      "date": "2026-12-08",
+      "time": "22:59",
+      "ts": "2026-12-08T22:59:59+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/jayson-tatums-playmaking-is-the-secret-weapon-to-mazzulla-ball-that-has-kept-the-celtics-humming-135959249.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、セルティックスの攻撃がジェイソン・テイタムのプレーメイクを軸に回っている点を分析している。テイタムは今季平均6.9アシストとキャリアハイを記録しており、マーカス・スマートも、相手の注意を引きつける立場で味方の好機を作る重要性を指摘した。",
+      "summaryEn": "Yahoo Sports analyzes how the Celtics' offense runs through Jayson Tatum's playmaking. Tatum is averaging a career-high 6.9 assists per game this season, and Marcus Smart noted the importance of creating chances for teammates while drawing defensive attention."
+    },
+    {
+      "id": "gh-20261208-rss-zion-williamson-guardian",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ザイオン・ウィリアムソン、コート内外の問題が続く現状をガーディアンが分析",
+      "headlineEn": "The Guardian analyzes Zion Williamson's on- and off-court problems",
+      "date": "2026-12-08",
+      "time": "19:30",
+      "ts": "2026-12-08T19:30:56+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/zion-williamson-become-big-kid-103056144.html",
+      "category": "分析",
+      "top": false,
+      "summary": "The Guardianのコラムが、ペリカンズのザイオン・ウィリアムソンについて、コート内外で問題を抱えてきた経緯を振り返り、世代級の才能と期待されながら現状が混迷している点を分析している。事実の速報ではなく、見解中心の記事である。",
+      "summaryEn": "A Guardian column looks back on Pelicans forward Zion Williamson's problems on and off the court and analyzes how the generational talent's career has become messy. It is an opinion piece, not a news report."
+    },
+    {
+      "id": "gh-20261208-rss-and-ones-porter-russell",
+      "level": "reported",
+      "teams": [],
+      "headline": "ジョンテイ・ポーター「3年で約5億ドル賭けた」　NBAは把握していたとの主張を否定　ディアンジェロ・ラッセルは上海と決別か　オールスター投票は12月15日開始",
+      "headlineEn": "Jontay Porter says he wagered about $500MM over three years, NBA disputes claim it knew; D'Angelo Russell reportedly parts with Shanghai; All-Star voting begins Dec. 15",
+      "date": "2026-12-08",
+      "time": "13:57",
+      "ts": "2026-12-08T13:57:53+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-j-porter-d-lo-jordan-all-star-voting-more.html",
+      "category": "話題",
+      "top": false,
+      "summary": "賭博関与で永久追放されたジョンテイ・ポーターはCBS「60 Minutes」で、2021〜24年の3年間に約5億ドルをスポーツに賭けたと主張した。ポーターはラプターズと契約する前からNBAが賭博問題を把握していたとも述べたが、NBA広報は不正行為前に依存症や賭けの規模・頻度を把握していた事実はないと否定した。上海シャークスでプレーしていたディアンジェロ・ラッセルは同チームと双方合意で決別したと報じられ、複数のユーロリーグ球団に紹介されているという。NBAはオールスター投票を12月15日から5週間実施し、1月19日に締め切ると発表した。",
+      "summaryEn": "Banned former forward Jontay Porter claimed on CBS' '60 Minutes' that he wagered approximately $500MM on sports over three years from 2021-24. Porter also said the NBA knew about his gambling problems before he signed with Toronto, a claim the league disputed, saying it was not aware of his addiction or the volume and frequency of his bets before his misconduct. D'Angelo Russell has reportedly mutually agreed to part ways with the Shanghai Sharks and has been offered to multiple EuroLeague clubs. The NBA announced All-Star voting will begin December 15 and run for five weeks, wrapping up January 19."
+    },
+    {
+      "id": "gh-20261208-buss-family-lakers-stake-kushner",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "バス家、レイカーズ株17.8％をクシュナー／アイガー組へ売却合意へ　クシュナーがガバナー就任見通し",
+      "headlineEn": "Buss family expected to agree to sell remaining 17.8% Lakers stake to Kushner and Iger; Kushner to become governor",
+      "date": "2026-12-08",
+      "time": "13:09",
+      "ts": "2026-12-08T13:09:20+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50719313/buss-family-expected-agree-sell-lakers-stake-josh-kushner-bob-iger",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "バス家はレイカーズ株の残り17.8％をジョシュ・クシュナーとボブ・アイガーへ売却することで合意する見通しだと、関係者の話としてESPNが報じた。NBAが取引を正式化した後、クシュナーがチームの新たなガバナー兼支配株主になるという。",
+      "summaryEn": "The Buss family is expected to agree to sell its remaining 17.8% stake in the Lakers to Josh Kushner and Bob Iger, sources told ESPN. Kushner would become the team's new governor and controlling owner after the NBA formalizes the transaction."
+    },
+    {
+      "id": "gh-20261208-rss-pacific-notes-reaves",
+      "level": "rumor",
+      "teams": [
+        "LAL",
+        "GSW",
+        "PHX"
+      ],
+      "headline": "オースティン・リーブスの契約交渉は難航していたと報道　モーゼス・ムーディーはジミー・バトラーより復帰に近いとカーHC　サンズは新先発5人が好調",
+      "headlineEn": "Reaves' contract talks with Lakers reportedly rocky; Kerr says Moody ahead of Butler in recovery; Suns' new starting five thriving",
+      "date": "2026-12-08",
+      "time": "11:19",
+      "ts": "2026-12-08T11:19:42+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-reaves-kerr-richard-suns.html",
+      "category": "分析",
+      "provisional": true,
+      "top": false,
+      "summary": "ESPNの特集記事によると、レイカーズとオースティン・リーブスの2026年オフの契約交渉は順調ではなかった。レイカーズは当初5年約1億5000万ドルを提示していたが、ピストンズがアイザイア・スチュワートを放出してサラリーキャップに空きを作ると、最大の4年1億8500万ドルまで引き上げ、最終的に代理人側が柔軟性のため4年1億8000万ドルに減額したという。ウォリアーズのスティーブ・カーHCは、モーゼス・ムーディーはジミー・バトラーより少し復帰に近く、間もなく5対5の練習に入り、その後さらに1か月ほど調整が必要との見通しを示した。サンズはジェイレン・グリーン放出後の2試合でコリン・ギレスピーとカマン・マルアチを先発に起用し、その5人のネットレーティングはプラス19.7となっている。",
+      "summaryEn": "ESPN's feature on Austin Reaves reports his 2026 offseason negotiations with the Lakers did not go smoothly: Los Angeles initially offered around $150MM over five years, raised it to the $185MM four-year max after Detroit traded Isaiah Stewart to open cap space, and Reaves' agents later reduced the deal to four years and $180MM for flexibility. Warriors coach Steve Kerr said Moses Moody is a little ahead of Jimmy Butler in recovery, should be playing five-on-five before long, and would then need about another month of build-up. Phoenix's new starting five with Collin Gillespie and Khaman Maluach has posted a plus-19.7 net rating over the past two games since the Jalen Green trade.",
+      "roomHeads": {
+        "LAL": "オースティン・リーブスの契約交渉は難航していたと報道　当初提示は5年約1億5000万ドル",
+        "GSW": "モーゼス・ムーディーはジミー・バトラーより復帰に近いとカーHC　5対5練習後に約1か月の調整",
+        "PHX": "サンズ、ギレスピーとマルアチを先発に起用した新5人が好調　直近2試合でネットレーティング+19.7"
+      },
+      "roomHeadsEn": {
+        "LAL": "Reaves' contract talks with Lakers reportedly rocky; initial offer around $150MM over five years",
+        "GSW": "Kerr: Moody ahead of Butler in recovery; about a month of build-up after five-on-five work",
+        "PHX": "Suns' new starting five with Gillespie and Maluach thriving, plus-19.7 net rating over two games"
+      }
+    },
+    {
+      "id": "gh-20261208-klay-thompson-left-ankle-out",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "クレイ・トンプソン、左足首をひねりペイサーズ戦は復帰せず",
+      "headlineEn": "Klay Thompson ruled out for remainder vs. Pacers after rolling left ankle",
+      "date": "2026-12-08",
+      "time": "10:57",
+      "ts": "2026-12-08T10:57:41+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/klay-thompson-ankle-will-not-return-monday",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのクレイ・トンプソンが8日（火）のペイサーズ戦第3クオーター序盤に左足首を捻挫し、この試合には復帰しないと報じられた。19分出場で6得点、1リバウンド、4アシストを記録していた。診断や離脱期間は示されていない。",
+      "summaryEn": "Miami's Klay Thompson sprained his left ankle early in the third quarter of Monday's game against Indiana and will not return. He had six points, one rebound and four assists in 19 minutes. No diagnosis or absence timeline was given.",
+      "related": [
+        {
+          "label": "Office Chair Sports",
+          "url": "https://ocsportshq.com/2026/12/07/klay-thompson-ruled-out-for-remainder-of-heat-vs-pacers-after-ankle-injury/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261208-haliburton-right-hand-locker-room",
+      "level": "reported",
+      "teams": [
+        "IND",
+        "MIN"
+      ],
+      "headline": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰　ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣",
+      "headlineEn": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat; Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves",
+      "date": "2026-12-08",
+      "time": "10:05",
+      "ts": "2026-12-08T10:05:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Alex Golden",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズのタイリース・ハリバートンが8日（火）のヒート戦第2クオーターに右手を押さえてロッカールームへ下がったが、チームは右手中指の痛みで復帰可能と発表した。ハリバートンは指にテーピングをして後半開始から出場し、21分で33得点を記録してこの日の出場を終えた。 ティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とドンテ・ディビンチェンゾ（右アキレス腱断裂からの復帰過程）が、Gリーグのアイオワ・ウルブズへ派遣され、月曜（日本時間8日火曜）に練習した。練習後、両者ともリコールされたとチームが確認した。ディビンチェンゾは1月の復帰を目標にしていると報じられている。",
+      "summaryEn": "Pacers guard Tyrese Haliburton ran to the locker room grabbing his right hand in the second quarter of Monday's game against the Heat, but the team announced he was available to return with middle finger soreness. Haliburton started the second half with a wrap on his fingers and finished with 33 points in 21 minutes before being shut down for the rest of the night. Timberwolves guards Jaylen Clark (right hamstring strain) and Donte DiVincenzo (recovering from a torn right Achilles tendon) were assigned to the G League's Iowa Wolves to practice on Monday, the team announced. Both were recalled following the practice, the team confirmed. DiVincenzo is reportedly targeting a return sometime in January.",
+      "related": [
+        {
+          "label": "IndyStar",
+          "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/07/tyrese-haliburton-injury-update-pacers-star-leaves-floor-vs-heat-holding-arm/93137307007/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/donte-divincenzo-jaylen-clark-to-practice-with-iowa-wolves.html"
+        }
+      ],
+      "roomHeads": {
+        "IND": "タイリース・ハリバートン、右手中指の痛みで一時退場も後半から復帰",
+        "MIN": "ジェイレン・クラークとドンテ・ディビンチェンゾ、Gリーグのアイオワ・ウルブズへ派遣"
+      },
+      "roomHeadsEn": {
+        "IND": "Tyrese Haliburton returns for second half after right middle finger soreness vs. Heat",
+        "MIN": "Jaylen Clark, Donte DiVincenzo assigned to G League's Iowa Wolves"
+      }
+    },
+    {
+      "category": "怪我",
+      "date": "2026-12-08",
+      "headline": "ステフィン・カリー、8日（火）ペリカンズ戦は出場可能へ　右腹斜筋断裂から9試合ぶり復帰",
+      "headlineEn": "Stephen Curry available Tuesday vs. Pelicans, set to return after nine games out with right oblique tear",
+      "id": "gh-20261205-curry-back-practice",
+      "level": "official",
+      "related": [
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50687095/stephen-curry-back-warriors-practice-nears-return"
+        },
+        {
+          "label": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-return-practice-injury/1985672/"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50695591/sources-warriors-expect-stephen-curry-back-vs-pelicans"
+        },
+        {
+          "label": "X",
+          "url": "https://x.com/ShamsCharania/status/2129323512334565835"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/warriors-stephen-curry-expected-to-return-on-monday.html"
+        }
+      ],
+      "sourceName": "NBA公式レポート",
+      "summary": "ステフィン・カリーはNBA公式インジャリーレポートで、8日（火）のペリカンズ戦についてクエスチョナブルから出場可能（Available）に格上げされた。11月11日のロケッツ戦で右腹斜筋を断裂して以来9試合を欠場しており、復帰戦となる。カー監督は復帰戦の出場時間を30分程度に制限する見込みだと述べていた。",
+      "summaryEn": "Stephen Curry was upgraded from questionable to available on the NBA's official injury report for Tuesday's game against the Pelicans. He is set to return after missing nine games since tearing his right oblique muscle against Houston on Nov. 11. Coach Steve Kerr had said Curry would likely be capped at about 30 minutes in his return.",
+      "teams": [
+        "GSW"
+      ],
+      "time": "09:00",
+      "top": false,
+      "ts": "2026-12-08T09:00:00+09:00",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_07_00PM.pdf"
+    },
+    {
+      "id": "gh-20261208-quenton-jackson-surgery",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "クエントン・ジャクソン、ジョーンズ骨折で手術　回復は10〜12週間より長引く可能性",
+      "headlineEn": "Quenton Jackson undergoes surgery for Jones fracture, recovery could exceed 10-12 weeks",
+      "date": "2026-12-08",
+      "time": "08:35",
+      "ts": "2026-12-08T08:35:32+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-suffers-jones-fracture-out-10-12-weeks.html",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズのクエントン・ジャクソンは左足のジョーンズ骨折のため、米月曜（日本時間8日）に手術を受けたとリック・カーライルHCが明かした。カーライルHCは、手術により再負傷のリスクは下がる一方で回復には時間がかかると説明しており、当初の10〜12週間という離脱見込みより長引く可能性がある。今季は21試合で平均9.1得点、21.0分出場していた。",
+      "summaryEn": "Pacers guard Quenton Jackson underwent surgery on Monday for a Jones fracture in his left foot, head coach Rick Carlisle said. Carlisle explained that surgery improves the chance of avoiding re-injury but takes longer to recover from, suggesting the initial 10-to-12-week timeline might no longer apply. Jackson had averaged 9.1 points in 21.0 minutes over 21 games this season."
+    },
+    {
+      "id": "gh-20261208-grizzlies-questionable-spurs",
+      "date": "2026-12-08",
+      "time": "08:15",
+      "ts": "2026-12-08T08:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "ジェラミ・グラントとタイ・ジェローム、9日（水）スパーズ戦は欠場へ　スコッティ・ピッペンJr.とセドリック・カワードは出場可能",
+      "headlineEn": "Jerami Grant and Ty Jerome out for Tuesday vs. Spurs; Scotty Pippen Jr. and Cedric Coward available",
+      "summary": "グリズリーズのジェラミ・グラント（左ふくらはぎの肉離れ）が、米火曜（日本時間9日水曜）のスパーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月8日午後8時45分版）でクエスチョナブルから欠場（アウト）へ格下げされ、タイ・ジェローム（右ハムストリングの肉離れ）も引き続き欠場となる。一方、スコッティ・ピッペンJr.（腰椎椎間板ヘルニア）とセドリック・カワード（右ふくらはぎの痛み）はクエスチョナブルから出場可能へ格上げされ、離脱期間や復帰見通しはレポートに示されていない。",
+      "summaryEn": "Memphis' Jerami Grant (left calf strain) will miss Tuesday's game against San Antonio (Wednesday JST). The NBA's official injury report (8:45 p.m. ET edition, Dec. 8) downgraded him from questionable to out, and Ty Jerome (right hamstring strain) also remains out. Scotty Pippen Jr. (lumbar disc herniation) and Cedric Coward (right calf soreness) were upgraded from questionable to available, and the report gives no absence timeline or return outlook.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-08_08_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261208-giddey-questionable-nets",
       "level": "official",
       "teams": [
