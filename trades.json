@@ -13,8 +13,8 @@
       "asOf": "2026-12-11",
       "title": "マイケル・ポーターJr.とトレイ・マーフィーのトレード成立",
       "titleEn": "Michael Porter Jr.-for-Trey Murphy III trade completed",
-      "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4件をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリー内訳をまとめました（指名権の年次・保護条件は未判明）。",
-      "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks to New Orleans for Trey Murphy III and Jordan Poole. Salary breakdown inside (pick years and protections not yet reported).",
+      "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4件（1巡目2件・2巡目2件）をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリーと指名権の内訳をまとめました。",
+      "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks (two firsts, two seconds) to New Orleans for Trey Murphy III and Jordan Poole. Salary and pick breakdown inside.",
       "sourceNote": "選手サラリーはBasketball-Reference等複数ソースで一致を確認。チーム総額・エプロン総額・未達成見込みボーナス・トレードボーナスは検証中のため未掲載で、判明次第更新する。",
       "sourceNoteEn": "Player salaries were cross-checked across multiple sources including Basketball-Reference. Team totals, apron totals, unlikely bonuses and trade bonuses are still being verified and will be added when confirmed.",
       "teams": [
@@ -55,12 +55,16 @@
           "picksIn": [],
           "picksInEn": [],
           "picksOut": [
-            "1巡目指名権×2（年次未判明）",
-            "2巡目指名権×2（年次未判明）"
+            "2027年1巡目（ニックス由来、トップ16保護）",
+            "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も不利なもの）",
+            "2027年2巡目（レイカーズ由来）",
+            "2028年2巡目（ネッツ自身）"
           ],
           "picksOutEn": [
-            "2 First Round Picks (years TBD)",
-            "2 Second Round Picks (years TBD)"
+            "2027 First Round Pick (via Knicks, top-16 protected)",
+            "2029 First Round Pick (least favorable of Rockets/Suns/Mavericks)",
+            "2027 Second Round Pick (via Lakers)",
+            "2028 Second Round Pick (Nets' own)"
           ],
           "capNote": "放出はポーターJr.$40,806,150とマン$15,500,000の計$56,306,150、獲得はマーフィー$27,000,000とプール$34,044,642の計$61,044,642で、交換差額は$4,738,492の増加。チーム総額・エプロン総額は未達成見込みボーナスとトレードボーナスの確認後に掲載する。現金の授受は報じられていない。",
           "capNoteEn": "Brooklyn sends out $56,306,150 (Porter Jr. $40,806,150 and Mann $15,500,000) and takes in $61,044,642 (Murphy $27,000,000 and Poole $34,044,642), a net increase of $4,738,492. Team and apron totals will be added once unlikely bonuses and trade bonuses are verified. No cash has been reported."
@@ -100,12 +104,16 @@
             }
           ],
           "picksIn": [
-            "1巡目指名権×2（年次未判明）",
-            "2巡目指名権×2（年次未判明）"
+            "2027年1巡目（ニックス由来、トップ16保護）",
+            "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も不利なもの）",
+            "2027年2巡目（レイカーズ由来）",
+            "2028年2巡目（ネッツ自身）"
           ],
           "picksInEn": [
-            "2 First Round Picks (years TBD)",
-            "2 Second Round Picks (years TBD)"
+            "2027 First Round Pick (via Knicks, top-16 protected)",
+            "2029 First Round Pick (least favorable of Rockets/Suns/Mavericks)",
+            "2027 Second Round Pick (via Lakers)",
+            "2028 Second Round Pick (Nets' own)"
           ],
           "picksOut": [],
           "picksOutEn": [],
