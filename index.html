@@ -18,7 +18,7 @@
 <title>NBA BEAT</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
    NBA BEAT — デザインシステム
@@ -2596,6 +2596,28 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
   .kicker-ja{font-size:11px;letter-spacing:.14em}
   .digest h1{font-size:19px;line-height:1.3;margin:5px 0 2px;letter-spacing:.02em}
   .digest p{font-size:12px;line-height:1.5;letter-spacing:.02em}
+}
+
+/* ============================================================
+   v87 TOP NEWS見出しを主役に戻す（2026-12-12 TK指示
+   「トップニュース見づらくなった」「うん直す」）
+   ・記事見出し：14px/700 → 15px/800・行間1.45（16pxは390pxで1文字落ちが出たため15px）。太さ800は
+     Noto Sans JP の読込ウェイトにも追加済み（合成太字にしない）
+   ・日時・出典は見出しの下へ回し（DOM順は不変、flexのorderのみ）、
+     12px→11px・出典リンクは青太字をやめて muted/600 に落とす。
+     目はまず見出しへ、メタは後から拾う階層にする
+   ・3件表示・左右余白14px・v85のバナー圧縮は維持
+   ・既読の弱め表示（muted/500）は従来どおり効く
+   【戻し方】このブロックを丸ごと削除すればv86の表示に戻る
+   ============================================================ */
+.digest-item{display:flex;flex-direction:column}
+.digest-main{order:1;font-size:15px;font-weight:800;line-height:1.45;letter-spacing:0}
+.digest-meta{order:2;margin:6px 0 0}
+.digest-meta time{font-size:11px;font-weight:500;line-height:1.35}
+.digest-src{font-size:11px;line-height:1.35;color:var(--muted)}
+.digest-item a{font-weight:600;color:var(--muted)}
+@media(max-width:760px){
+  .digest-item{padding-top:15px;padding-bottom:15px}
 }
 
 </style>
