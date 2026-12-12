@@ -10,13 +10,13 @@
    "id": "trade-20261211-porter-murphy",
    "feedId": "gh-20261211-nets-pelicans-porter-murphy-trade",
    "date": "2026-12-11",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-12",
    "title": "マイケル・ポーターJr.とトレイ・マーフィーのトレード成立",
    "titleEn": "Michael Porter Jr.-for-Trey Murphy III trade completed",
    "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4本（1巡目2本・2巡目2本）をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリーと指名権の内訳をまとめました。",
    "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks (two firsts, two seconds) to New Orleans for Trey Murphy III and Jordan Poole. Salary and pick breakdown inside.",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づく。エプロン総額は未達成見込みボーナス（プール$4,250,000）を含む。2巡目は2027年レイカーズ分と2028年ネッツ自身分（ESPN報道）。トレードボーナスの記載・報道は確認できていない。",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) cap sheets. Apron totals include unlikely bonuses (Poole: $4,250,000). The second-rounders are the 2027 Lakers pick and Brooklyn's own 2028 pick, per ESPN. No trade bonus has been reported or found in contract listings.",
+   "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づく。エプロン総額は未達成見込みボーナス（プール$4,250,000）を含む。2巡目は2027年レイカーズ分と2028年ネッツ自身分（ESPN報道）。トレードボーナスの記載・報道は確認できていない。 2027年ニックス分1巡目の代替条件（保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目）はShamit Dua報道（Hoops Rumors経由、2026-12-12）。",
+   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) cap sheets. Apron totals include unlikely bonuses (Poole: $4,250,000). The second-rounders are the 2027 Lakers pick and Brooklyn's own 2028 pick, per ESPN. No trade bonus has been reported or found in contract listings. The fallback for the 2027 Knicks first-rounder (Memphis 2029 second and Brooklyn 2031 second if protected) is per Shamit Dua via Hoops Rumors, Dec. 12, 2026.",
    "teams": [
     {
      "team": "BKN",
@@ -67,13 +67,13 @@
      "picksIn": [],
      "picksInEn": [],
      "picksOut": [
-      "2027年1巡目（ニックス由来、16位以内保護）",
+      "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
       "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
       "2027年2巡目（レイカーズ由来）",
       "2028年2巡目（ネッツ自身）"
      ],
      "picksOutEn": [
-      "2027 First Round (via Knicks, top-16 protected)",
+      "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
       "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
       "2027 Second Round (via Lakers)",
       "2028 Second Round (Nets' own)"
@@ -132,13 +132,13 @@
       }
      ],
      "picksIn": [
-      "2027年1巡目（ニックス由来、16位以内保護）",
+      "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
       "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
       "2027年2巡目（レイカーズ由来）",
       "2028年2巡目（ネッツ自身）"
      ],
      "picksInEn": [
-      "2027 First Round (via Knicks, top-16 protected)",
+      "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
       "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
       "2027 Second Round (via Lakers)",
       "2028 Second Round (Nets' own)"
