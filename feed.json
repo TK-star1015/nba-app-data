@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
+   "date": "2026-12-12",
+   "time": "10:15",
+   "ts": "2026-12-12T10:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、13日（日）ホークス戦は出場困難に格上げ　ヤン・ハンセンは出場微妙",
+   "headlineEn": "Damian Lillard upgraded to doubtful, Hansen Yang questionable for Saturday vs. Hawks",
+   "summary": "ブレイザーズのデイミアン・リラード（右ふくらはぎの負傷管理）が、米土曜（日本時間13日日曜）のホークス戦で欠場から出場困難（ダウトフル）に格上げされた。ヤン・ハンセン（左足首の捻挫）も欠場から出場微妙（クエスチョナブル）となった一方、ジュルー・ホリデー（左肩の肉離れ）、ビト・クレイチ（左足首の骨折）、シェイドン・シャープ（右半月板の手術）は同戦も欠場する。NBA公式インジャリーレポート（米東部時間12月11日午後8時15分版）に掲載された。",
+   "summaryEn": "The Trail Blazers' Damian Lillard (right calf injury management) has been upgraded from out to doubtful for Saturday's game against Atlanta (Sunday JST), while Hansen Yang (left ankle sprain) is now questionable after previously being out. Jrue Holiday (left shoulder strain), Vit Krejci (left ankle fracture) and Shaedon Sharpe (right meniscus surgery) remain out, per the NBA's official injury report (8:15 p.m. ET edition, Dec. 11).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_15PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261212-rss-pelicans-arena-renovation-talks",
    "level": "rumor",
    "provisional": true,
@@ -2642,6 +2661,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T09:38:19.225956+09:00",
+ "updatedAt": "2026-12-12T10:19:36+09:00",
  "version": 1
 }
