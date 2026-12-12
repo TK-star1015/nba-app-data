@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-tyrese-haliburton-questionable-pistons",
+      "date": "2026-12-13",
+      "time": "07:00",
+      "ts": "2026-12-13T07:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、14日（月）ピストンズ戦は出場微妙　右ふくらはぎの張りと痛み",
+      "headlineEn": "Tyrese Haliburton questionable Sunday vs. Pistons with right calf tightness and soreness",
+      "summary": "ペイサーズのタイリース・ハリバートンが、右ふくらはぎの張りと痛みのため米日曜（日本時間14日月曜）のピストンズ戦で出場微妙（クエスチョナブル）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月12日午後5時版）に掲載されたもので、離脱期間や復帰見通しは示されていない。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。",
+      "summaryEn": "Pacers guard Tyrese Haliburton has been newly listed as questionable for Sunday's game against Detroit (Monday JST) with right calf tightness and soreness. He was added in the NBA's official injury report (5:00 p.m. ET edition, Dec. 12), which gives no absence timeline or return outlook. Haliburton had only just returned on Dec. 1 from a left hamstring injury.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_05_00PM.pdf",
+      "top": false
+    },
+    {
       "id": "gh-20261213-rss-thunder-trade-market-preview",
       "level": "rumor",
       "provisional": true,
@@ -2379,6 +2397,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T07:03:42+09:00",
+  "updatedAt": "2026-12-13T07:00:00+09:00",
   "version": 1
 };
