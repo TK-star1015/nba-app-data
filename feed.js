@@ -2390,6 +2390,55 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ヒートのドルー・スミスは守備での圧力でローテーション入りをアピールしており、キャバリアーズ戦では23分で6得点4リバウンド6アシスト5スティール1ブロックを記録した。エリック・スポールストラHCは練習でも同様の働きを見せていると評価した。左ハムストリングの負傷でリハビリ中のコン・カニップルはベンチでメモを取りながら試合に関与し、ジョン・ウコマドゥのウィザーズとのツーウェイ契約は2年契約だという。",
       "summaryEn": "Heat guard Dru Smith is making his case for rotation minutes with his disruptive defense, posting six points, four rebounds, six assists, five steals and a block in 23 minutes against Cleveland. Coach Erik Spoelstra said Smith has been doing the same in practice. Kon Knueppel is taking notes on the bench while rehabbing a left hamstring strain, and John Ukomadu's two-way deal with the Wizards is a two-year contract."
+    },
+    {
+      "id": "gh-20261212-gossip-nash-paris-fan",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スティーブ・ナッシュ、ロゴショット成功でスパーズファンにパリ旅行をプレゼント",
+      "headlineEn": "Steve Nash hits logo shot to win Spurs fan a trip to Paris",
+      "summary": "NBAカップ決勝前の企画で、スティーブ・ナッシュがセンターサークル付近からのシュートを決め、スパーズファンに1月14日のパリ開催ゲームへの旅行を贈った。",
+      "summaryEn": "Before the NBA Cup final, Steve Nash hit a logo shot to win a Spurs fan a trip to Paris for the January 14 Global Games matchup.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T11:23:34+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/fan_goes_nuts_after_steve_nash_hits_logo_shot_to_win_him_a_trip_to_paris/s1_127_44700091",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-agent00-ishowspeed",
+      "level": "gossip",
+      "teams": [],
+      "headline": "配信者Agent00、NBAカップ決勝でIShowSpeedと間違えられ神対応",
+      "headlineEn": "Agent00 mistaken for IShowSpeed at NBA Cup final, plays along kindly",
+      "summary": "NBAカップ決勝会場でファンにIShowSpeedと間違えられた配信者Agent00が、訂正せず笑顔で応じてカードを受け取り、その神対応が話題になった。",
+      "summaryEn": "Mistaken for IShowSpeed by a fan at the NBA Cup final, streamer Agent00 played along warmly and accepted her card, winning praise online.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T22:00:27+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/us-streamers/agent00-gets-mistaken-for-ishowspeed-at-nba-cup-finals-by-a-fan-wins-hearts-for-sweet-gesture-12454556",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-niang-bettor-dms",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジョージズ・ニアング、賭けで外したファンからの過激なDMを明かす",
+      "headlineEn": "Georges Niang reveals wild DMs from bettors after missed bets",
+      "summary": "ジョージズ・ニアングが、賭けを外した人たちから送金依頼や怪我を願うような過激なDMが届くと明かし、責任ある行動を呼びかけた。",
+      "summaryEn": "Georges Niang revealed he receives disturbing DMs from bettors, from money requests to injury wishes, and urged responsible behavior.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T23:18:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/georges-niang-shared-wild-dms-he-gets-from-bettors-after-missed-prop-lines",
+      "genre": "舞台裏",
+      "top": false
     }
   ],
   "retracted": [
@@ -2445,6 +2494,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T05:08:40+09:00",
+  "updatedAt": "2026-12-13T05:21:17+09:00",
   "version": 1
 };
