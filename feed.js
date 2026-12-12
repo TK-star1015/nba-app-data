@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261212-pelle-larsson-ankle-sprain-doubtful",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ペレ・ラーソン、13日（日）ニックス戦は欠場へ　左足首捻挫",
+   "headlineEn": "Pelle Larsson out Saturday vs. Knicks with left ankle sprain",
+   "date": "2026-12-13",
+   "time": "02:45",
+   "ts": "2026-12-13T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ヒートのペレ・ラーソンは左足首捻挫のため、13日（日）のニックス戦を欠場する。NBA公式インジャリーレポートで、出場困難（ダウトフル）から欠場（アウト）に変更された。ラーソンは練習で左足首を捻挫し、先週は右足首も捻挫していたが、その後の試合には出場していた。",
+   "summaryEn": "Heat wing Pelle Larsson will miss Saturday's game against the Knicks with a left ankle sprain. He was downgraded from doubtful to out on the NBA's official injury report. Larsson sprained his left ankle during a workout, a week after spraining his right ankle, though he had played in the games since.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
+    }
+   ]
+  },
+  {
    "id": "gh-20261213-draymond-green-out-cavaliers",
    "date": "2026-12-13",
    "time": "02:30",
@@ -172,26 +197,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "グリズリーズのジェラミ・グラントは、13日（日）のバックス戦に向けたインジャリーレポートに掲載されておらず、左ふくらはぎの肉離れによる9試合の欠場から復帰する見通しとなった。地元メディアのマイケル・ウォレス氏が伝えた。",
    "summaryEn": "Grizzlies forward Jerami Grant is not on the injury report ahead of Saturday's game against Milwaukee and is set to return after missing nine games with a left calf strain, according to Michael Wallace of Grind City Media via Hoops Rumors."
-  },
-  {
-   "id": "gh-20261212-pelle-larsson-ankle-sprain-doubtful",
-   "level": "reported",
-   "teams": [
-    "MIA"
-   ],
-   "headline": "ペレ・ラーソン、練習で左足首を捻挫　13日（日）ニックス戦は出場困難",
-   "headlineEn": "Pelle Larsson sprains left ankle in workout, doubtful Saturday vs. Knicks",
-   "date": "2026-12-12",
-   "time": "12:30",
-   "ts": "2026-12-12T12:30:22+09:00",
-   "sourceName": "Hoops Rumors",
-   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
-   "reporter": "Ira Winderman",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "ヒートのペレ・ラーソンは12日（土）の練習で左足首を捻挫し、13日（日）のニックス戦は出場困難（ダウトフル）とみられている。地元紙のアイラ・ウィンダーマン氏が伝えた。ラーソンは先週右足首も捻挫していたが、その後の試合には出場していた。",
-   "summaryEn": "Heat wing Pelle Larsson sprained his left ankle during a workout on Friday and is considered doubtful for Saturday's game against New York, according to Ira Winderman of The South Florida Sun Sentinel via Hoops Rumors. Larsson had sprained his right ankle a week earlier but played in the games since."
   },
   {
    "id": "gh-20261212-deaaron-fox-hamstring-cup-final-exit",
@@ -2345,6 +2350,7 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T02:48:31+09:00",
+ "updatedAt": "2026-12-13T02:49:31+09:00",
  "version": 1
-};
+}
+;
