@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T06:00:00+09:00",
- "edition": "2026-12-12_04_00PM",
+ "updatedAt": "2026-12-13T06:30:00+09:00",
+ "edition": "2026-12-12_04_30PM",
  "teams": {
   "MIL": [
    {
@@ -663,13 +663,61 @@
     "lastSeen": "2026-12-13"
    }
   ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-13",
+    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Strain, Left Ankle Sprain",
+    "reasonJa": "右ハムストリングの肉離れ、左足首の捻挫",
+    "lastSeen": "2026-12-13",
+    "outlook": "復帰は12月13日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 13 (ESPN estimate)"
+   },
+   {
+    "name": "ジャボンテ・グリーン",
+    "nameEn": "Javonte Green",
+    "status": "Out",
+    "reason": "Left Adductor Strain",
+    "reasonJa": "左内転筋の肉離れ",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": "ポール・リード",
+    "nameEn": "Paul Reed",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-13",
+    "outlook": "右膝関節鏡手術（11月18日）後、12月16日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
+   }
+  ],
   "CHI": [
    {
     "name": "ケイレブ・ウィルソン",
     "nameEn": "Caleb Wilson",
     "status": "Out",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
+    "reason": "Right Metacarpal",
+    "reasonJa": "右中手骨の負傷",
     "lastSeen": "2026-12-13",
     "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
@@ -727,54 +775,6 @@
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-12"
-   }
-  ],
-  "DET": [
-   {
-    "name": "ケイド・カニングハム",
-    "nameEn": "Cade Cunningham",
-    "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-11",
-    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Out",
-    "reason": "Right Hamstring Strain; Left Ankle Sprain",
-    "reasonJa": "右ハムストリングの肉離れ、左足首の捻挫",
-    "lastSeen": "2026-12-11",
-    "outlook": "復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 13 (ESPN estimate)"
-   },
-   {
-    "name": "ジャボンテ・グリーン",
-    "nameEn": "Javonte Green",
-    "status": "Out",
-    "reason": "Left Adductor Strain",
-    "reasonJa": "左内転筋の肉離れ",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "ポール・リード",
-    "nameEn": "Paul Reed",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-11"
-   },
-   {
-    "name": "トーリアン・プリンス",
-    "nameEn": "Taurean Prince",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-11",
-    "outlook": "右膝関節鏡手術（11月18日）後、12月16日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
    }
   ],
   "IND": [
