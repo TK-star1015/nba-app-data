@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T07:15:00+09:00",
- "edition": "2026-12-12_05_15PM",
+ "updatedAt": "2026-12-13T07:45:00+09:00",
+ "edition": "2026-12-12_05_45PM",
  "teams": {
   "MIL": [
    {
@@ -228,8 +228,8 @@
     "name": "ディーン・ウェイド",
     "nameEn": "Dean Wade",
     "status": "Out",
-    "reason": "Left Hamstring Injury Management; Illness",
-    "reasonJa": "左ハムストリングの負傷（経過観察）、体調不良",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-13"
    },
    {
