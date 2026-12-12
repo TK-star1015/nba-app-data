@@ -1,9 +1,17 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T05:15:00+09:00",
- "edition": "2026-12-12_03_15PM",
+ "updatedAt": "2026-12-13T06:00:00+09:00",
+ "edition": "2026-12-12_04_00PM",
  "teams": {
   "MIL": [
+   {
+    "name": "ゲイリー・トレントJr.",
+    "nameEn": "Gary Trent Jr.",
+    "status": "Out",
+    "reason": "Left Adductor soreness",
+    "reasonJa": "左内転筋の痛み",
+    "lastSeen": "2026-12-13"
+   },
    {
     "name": "カイル・クーズマ",
     "nameEn": "Kyle Kuzma",
@@ -21,14 +29,6 @@
     "lastSeen": "2026-12-13",
     "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
     "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
-   },
-   {
-    "name": "ゲイリー・トレントJr.",
-    "nameEn": "Gary Trent Jr.",
-    "status": "Questionable",
-    "reason": "Left Adductor soreness",
-    "reasonJa": "左内転筋の痛み",
-    "lastSeen": "2026-12-13"
    }
   ],
   "MEM": [
@@ -663,6 +663,34 @@
     "lastSeen": "2026-12-13"
    }
   ],
+  "CHI": [
+   {
+    "name": "ケイレブ・ウィルソン",
+    "nameEn": "Caleb Wilson",
+    "status": "Out",
+    "reason": "Right Metacarpal Fracture",
+    "reasonJa": "右中手骨の骨折",
+    "lastSeen": "2026-12-13",
+    "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
+    "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
+   },
+   {
+    "name": "ノーマン・パウエル",
+    "nameEn": "Norman Powell",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": "レナード・ミラー",
+    "nameEn": "Leonard Miller",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-13"
+   }
+  ],
   "SAS": [
    {
     "name": "ジェイデン・クエインタンス",
@@ -699,26 +727,6 @@
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-12"
-   }
-  ],
-  "CHI": [
-   {
-    "name": "ケイレブ・ウィルソン",
-    "nameEn": "Caleb Wilson",
-    "status": "Out",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
-    "lastSeen": "2026-12-11",
-    "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
-    "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
-   },
-   {
-    "name": "ノーマン・パウエル",
-    "nameEn": "Norman Powell",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-08"
    }
   ],
   "DET": [
