@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261213-terrence-shannon-jr-questionable-suns",
+   "date": "2026-12-13",
+   "time": "03:00",
+   "ts": "2026-12-13T03:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "テレンス・シャノンJr.、13日（日）サンズ戦は出場微妙　左手首の打撲",
+   "headlineEn": "Terrence Shannon Jr. questionable for Saturday at Suns with left wrist contusion",
+   "summary": "ティンバーウルブズのテレンス・シャノンJr.が、左手首の打撲のため米土曜（日本時間13日日曜）のサンズ戦で出場微妙（クエスチョナブル）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月12日午後1時版）に掲載されたもので、復帰見通しは示されていない。",
+   "summaryEn": "The Timberwolves' Terrence Shannon Jr. has been newly listed as questionable for Saturday's game at Phoenix (Sunday JST) with a left wrist contusion. He was added in the NBA's official injury report (1:00 p.m. ET edition, Dec. 12), which gives no return outlook.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_01_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261212-pelle-larsson-ankle-sprain-doubtful",
    "level": "official",
    "teams": [
