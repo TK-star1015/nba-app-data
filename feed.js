@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-rss-nets-notes-murphy-cap-space",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BKN"
+      ],
+      "headline": "ネッツ、マーフィー獲得で来夏4000万ドル超のキャップ空き見込み　1巡目指名権11本保有",
+      "headlineEn": "Nets project over $40MM in cap space next summer after Murphy trade, hold 11 first-round picks",
+      "date": "2026-12-13",
+      "time": "05:00",
+      "ts": "2026-12-13T05:00:34+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-murphy-demin-wagner-brown.html",
+      "reporter": "Eli Cohen",
+      "category": "分析",
+      "top": false,
+      "summary": "ネッツはマイケル・ポーターJr.とテレンス・マンの放出により、来夏に4000万ドル超、2028年にはほぼその倍のキャップ空きが見込まれ、1巡目指名権11本と2巡目指名権18本を保有する。先発を外れたエゴール・デミンにはジャズが関心を示す一方、膝の痛みで6試合欠場中のモリッツ・ヴァーグナーはまだ復帰できる状態ではないという。ルーキー・ミケル・ブラウンJr.はペリカンズ戦で29得点を挙げ、ジュリアス・ランドルから将来性を高く評価された。",
+      "summaryEn": "By moving Michael Porter Jr. and Terance Mann, the Nets project to have over $40MM in cap space next summer and nearly double that in 2028, while holding 11 first-round picks and 18 second-round picks. Egor Demin has been demoted from the starting lineup amid reported Jazz interest, and Moritz Wagner, who has missed six games with knee soreness, is not yet ready to return. Rookie Mikel Brown Jr. scored 29 points against the Pelicans and drew strong praise from Julius Randle."
+    },
+    {
       "id": "gh-20261213-jaylin-williams-practice-return",
       "level": "reported",
       "teams": [
@@ -2425,7 +2445,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T03:39:33+09:00",
+  "updatedAt": "2026-12-13T05:08:40+09:00",
   "version": 1
-}
-;
+};
