@@ -547,8 +547,8 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "トレード",
    "top": true,
-   "summary": "ネッツはマイケル・ポーターJr.、テレンス・マン、1巡目指名権2本、2巡目指名権2本をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得することで合意した。1巡目は2027年ニックス分（16位以内保護）と2029年のロケッツ／サンズ／マーベリックス分で最も順位が低いもの、2巡目は2027年レイカーズ分と2028年ネッツ自身分。マーフィーには複数球団が関心を示し、交渉は直近24時間で加速、両チームの対戦直後にまとまったという。ネッツは今夏のキャップルームを保ち、将来の1巡目指名権10本と2巡目指名権17本をなお保有する。マイケル・スコットによると、マーフィーには昨季からウォリアーズ、ホークス、ペイサーズ、ピストンズ、ナゲッツ、ブレイザーズ、ジャズ、セルティックス、クリッパーズが関心を示していた。 シャミット・ドゥアによると、ペリカンズは過去6か月でマーフィーに対してより好条件の指名権オファーも受けていたが、ポーターJr.の獲得にこだわったという。 マイケル・スコットは12月12日、トレードが公式に成立したと伝えた。 ネッツが公式発表した。 シャミット・ドゥアによると、2027年ニックス分の1巡目指名権が16位以内保護の範囲に入って移行しなかった場合、ペリカンズは代わりに2029年グリズリーズ分の2巡目指名権と2031年ネッツ自身の2巡目指名権を受け取る。",
-   "summaryEn": "The Nets have agreed to send Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. The firsts are the 2027 Knicks pick (top-16 protected) and the least favorable of the Rockets', Suns' and Mavericks' 2029 firsts; the seconds are the 2027 Lakers pick and Brooklyn's own 2028 pick. Murphy had multiple suitors, talks accelerated over the previous 24 hours and were finalized shortly after the teams played in Brooklyn. Brooklyn preserves significant cap room this summer and still holds 10 future first-rounders and 17 second-rounders. Michael Scotto reported Murphy had drawn trade interest dating back to last season from the Warriors, Hawks, Pacers, Pistons, Nuggets, Blazers, Jazz, Celtics and Clippers. Shamit Dua reported New Orleans had received stronger draft-pick offers for Murphy over the past six months but was fixated on acquiring Porter. Michael Scotto reported on December 12 (JST) that the trade is official. The trade was officially announced by the Nets. According to Shamit Dua, if the 2027 Knicks first-round pick falls in its top-16 protected range and does not convey, New Orleans will instead receive Memphis' 2029 second-round pick and Brooklyn's own 2031 second-round pick.",
+   "summary": "ネッツはマイケル・ポーターJr.、テレンス・マン、1巡目指名権2本、2巡目指名権2本をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得することで合意した。1巡目は2027年ニックス分（16位以内保護）と2029年のロケッツ／サンズ／マーベリックス分で最も順位が低いもの、2巡目は2027年レイカーズ分と2028年ネッツ自身分。マーフィーには複数球団が関心を示し、交渉は直近24時間で加速、両チームの対戦直後にまとまったという。ネッツは今夏のキャップルームを保ち、将来の1巡目指名権10本と2巡目指名権17本をなお保有する。マイケル・スコットによると、マーフィーには昨季からウォリアーズ、ホークス、ペイサーズ、ピストンズ、ナゲッツ、ブレイザーズ、ジャズ、セルティックス、クリッパーズが関心を示していた。 シャミット・ドゥアによると、ペリカンズは過去6か月でマーフィーに対してより好条件の指名権オファーも受けていたが、ポーターJr.の獲得にこだわったという。 マイケル・スコットは12月12日、トレードが公式に成立したと伝えた。 ネッツが公式発表した。",
+   "summaryEn": "The Nets have agreed to send Michael Porter Jr., Terance Mann, two first-round picks and two second-round picks to the Pelicans for Trey Murphy III and Jordan Poole. The firsts are the 2027 Knicks pick (top-16 protected) and the least favorable of the Rockets', Suns' and Mavericks' 2029 firsts; the seconds are the 2027 Lakers pick and Brooklyn's own 2028 pick. Murphy had multiple suitors, talks accelerated over the previous 24 hours and were finalized shortly after the teams played in Brooklyn. Brooklyn preserves significant cap room this summer and still holds 10 future first-rounders and 17 second-rounders. Michael Scotto reported Murphy had drawn trade interest dating back to last season from the Warriors, Hawks, Pacers, Pistons, Nuggets, Blazers, Jazz, Celtics and Clippers. Shamit Dua reported New Orleans had received stronger draft-pick offers for Murphy over the past six months but was fixated on acquiring Porter. Michael Scotto reported on December 12 (JST) that the trade is official. The trade was officially announced by the Nets.",
    "related": [
     {
      "label": "Threads",
@@ -573,10 +573,6 @@ window.NBA_FEED = {
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/nets-trading-mpj-mann-draft-capital-to-pelicans-for-murphy-poole.html"
-    },
-    {
-     "label": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-pelicans-nets-trade-2.html"
     }
    ]
   },
@@ -2272,7 +2268,7 @@ window.NBA_FEED = {
    "url": "https://www.rotowire.com/basketball/headlines/keldon-johnson-injury-wont-return-vs-memphis-542824",
    "reporter": "Michael C. Wright",
    "category": "怪我",
-   "top": true,
+   "top": false,
    "summary": "スパーズのケルドン・ジョンソンはグリズリーズ戦の第4クォーターに右ハムストリングを負傷してロッカールームへ下がり、そのまま復帰しないことが決まった。ESPNのマイケル・C・ライト記者の報道をRotoWireが伝えた。離脱期間は示されていない。",
    "summaryEn": "Spurs forward Keldon Johnson injured his right hamstring in the fourth quarter against the Grizzlies, exited to the locker room and will not return. RotoWire cited ESPN's Michael C. Wright. No absence timeline was given.",
    "related": [
@@ -2733,6 +2729,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T11:27:55+09:00",
+ "updatedAt": "2026-12-12T11:22:43+09:00",
  "version": 1
 };
