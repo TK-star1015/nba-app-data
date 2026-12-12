@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261212-rss-celtics-title-contenders-cup",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "BOS"
+   ],
+   "headline": "NBAカップ優勝のセルティックス、優勝候補に数えるべき存在に　Yahoo Sportsが分析",
+   "headlineEn": "After NBA Cup title, it's time to count Boston Celtics among title contenders",
+   "date": "2026-12-12",
+   "time": "22:07",
+   "ts": "2026-12-12T22:07:51+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/nba-cup-title-time-count-130751679.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは、NBAカップで優勝したセルティックスを優勝候補に数えるべきだと分析した。オフェンスが機能しない夜でもリーグの追われる存在であるスパーズを破った点が、その根拠として挙げられている。",
+   "summaryEn": "Yahoo Sports argued the NBA Cup champion Celtics should now be counted among the title contenders. Boston beat the Spurs, the team everyone is chasing, on a night its offense was not clicking."
+  },
+  {
    "id": "gh-20261212-rss-celtics-stress-test-wembanyama",
    "level": "rumor",
    "provisional": true,
@@ -2272,6 +2291,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T21:27:00+09:00",
+ "updatedAt": "2026-12-12T22:18:15+09:00",
  "version": 1
 }
