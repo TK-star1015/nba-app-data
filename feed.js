@@ -1,6 +1,57 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-gossip-tatum-full-price",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、NBAカップ優勝後にバズったコントの決め台詞で祝勝",
+      "headlineEn": "Jayson Tatum celebrates NBA Cup title with viral 'full price' catchphrase",
+      "summary": "ジェイソン・テイタムはNBAカップ決勝でスパーズに94-84で勝った後、SNLのコントでバズった決め台詞「He wanna pay full price」をタオルを手に唱えて祝った。優勝チームの通常契約選手には60万4985ドルのボーナスが支払われる。",
+      "summaryEn": "After Boston beat San Antonio 94-84 in the NBA Cup final, Jayson Tatum celebrated by chanting the viral SNL catchphrase 'He wanna pay full price' with a towel in hand. Players on standard contracts on the winning team earn a $604,985 bonus.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T13:39:19+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/jayson-tatum-gets-pulled-into-druski-s-viral-full-price-joke-as-nbacentral-shares-unexpected-celtics-star-post-12453018",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-wembanyama-finals-troll",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、決勝3連敗でファンから「チョーカー」とからかわれる",
+      "headlineEn": "Victor Wembanyama trolled as 'choker' after third straight finals loss",
+      "summary": "スパーズがNBAカップ決勝でセルティックスに84-94で敗れ、ビクター・ウェンバンヤマは30点14リバウンドを記録しながらも決勝3連敗となった。SNSでは「ウェンビーはチョーカー」などとからかう声が広がった。",
+      "summaryEn": "The Spurs lost the NBA Cup final 94-84 to Boston despite Victor Wembanyama's 30 points and 14 rebounds, his third straight defeat in a final. Fans on social media trolled him, with one calling him a 'choker.'",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T13:17:46+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-wemby-choker-fans-troll-victor-wembanyama-for-losing-3rd-final-row-with-defeat-celtics-nba-cup",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-giannis-ig-hacked",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、インスタ乗っ取りを公表し「ミスタービーストは金を送らない」と警告",
+      "headlineEn": "Giannis Antetokounmpo warns fans after Instagram hack: 'Mr. Beast isn't going to send you money'",
+      "summary": "ヤニス・アデトクンボはインスタグラムのストーリーズでアカウントが乗っ取られたと公表し、「ごめん、ミスタービーストがお金を送ることはない。DMは無視して」とファンに警告した。乗っ取り犯が金銭を求めるDMを送っていたとみられる。",
+      "summaryEn": "Giannis Antetokounmpo said on his Instagram stories that his account was hacked and warned fans: 'Sorry, Mr. Beast isn't going to send you money and disregard my DMs.' The hacker appears to have sent DMs asking for money.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T09:36:55+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-mr-beast-going-send-money-giannis-antetokounmpo-issues-urgent-warning-to-fans-following-instagram-hack",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261212-jayson-tatum-nba-cup-mvp",
       "level": "reported",
       "teams": [
@@ -2394,6 +2445,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T16:58:01+09:00",
+  "updatedAt": "2026-12-12T17:22:38+09:00",
   "version": 1
 };
