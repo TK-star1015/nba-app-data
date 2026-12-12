@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T06:30:00+09:00",
- "edition": "2026-12-12_04_30PM",
+ "updatedAt": "2026-12-13T07:00:00+09:00",
+ "edition": "2026-12-12_05_00PM",
  "teams": {
   "MIL": [
    {
@@ -663,6 +663,36 @@
     "lastSeen": "2026-12-13"
    }
   ],
+  "BKN": [
+   {
+    "name": "グラント・ネルソン",
+    "nameEn": "Grant Nelson",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": "モリッツ・ワグナー",
+    "nameEn": "Moritz Wagner",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-13",
+    "outlook": "復帰は12月18日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to return around Dec. 18 (ESPN estimate)"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-13",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   }
+  ],
   "DET": [
    {
     "name": "ケイド・カニングハム",
@@ -711,13 +741,61 @@
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
    }
   ],
+  "IND": [
+   {
+    "name": "ベン・シェパード",
+    "nameEn": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Surgery",
+    "reasonJa": "左半月板の手術",
+    "lastSeen": "2026-12-13",
+    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "ジョニー・ファーフィー",
+    "nameEn": "Johnny Furphy",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-03",
+    "outlook": "12月6日にGリーグのノーブルズビル・ブームで復帰戦に出場（14得点）、ペイサーズ復帰はまもなくの見通し",
+    "outlookEn": "Played a rehab game for the G League's Noblesville Boom on Dec. 6 (14 points); expected to rejoin the Pacers shortly"
+   },
+   {
+    "name": "クエントン・ジャクソン",
+    "nameEn": "Quenton Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
+    "lastSeen": "2026-12-13",
+    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年2月26日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Feb. 26, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
+   },
+   {
+    "name": "T.J.・マコネル",
+    "nameEn": "T.J. McConnell",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "タイリース・ハリバートン",
+    "nameEn": "Tyrese Haliburton",
+    "status": "Questionable",
+    "reason": "Right Calf Tightness / Soreness",
+    "reasonJa": "右ふくらはぎの張り・痛み",
+    "lastSeen": "2026-12-13"
+   }
+  ],
   "CHI": [
    {
     "name": "ケイレブ・ウィルソン",
     "nameEn": "Caleb Wilson",
     "status": "Out",
-    "reason": "Right Metacarpal",
-    "reasonJa": "右中手骨の負傷",
+    "reason": "Right Metacarpal Fracture",
+    "reasonJa": "右中手骨の骨折",
     "lastSeen": "2026-12-13",
     "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
@@ -777,54 +855,6 @@
     "lastSeen": "2026-12-12"
    }
   ],
-  "IND": [
-   {
-    "name": "ベン・シェパード",
-    "nameEn": "Ben Sheppard",
-    "status": "Out",
-    "reason": "Left Meniscus Surgery",
-    "reasonJa": "左半月板の手術",
-    "lastSeen": "2026-12-11",
-    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "ジョニー・ファーフィー",
-    "nameEn": "Johnny Furphy",
-    "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
-    "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-03",
-    "outlook": "12月6日にGリーグのノーブルズビル・ブームで復帰戦に出場（14得点）、ペイサーズ復帰はまもなくの見通し",
-    "outlookEn": "Played a rehab game for the G League's Noblesville Boom on Dec. 6 (14 points); expected to rejoin the Pacers shortly"
-   },
-   {
-    "name": "クエントン・ジャクソン",
-    "nameEn": "Quenton Jackson",
-    "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
-    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
-    "lastSeen": "2026-12-11",
-    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年2月26日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Feb. 26, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
-   },
-   {
-    "name": "T.J.・マコネル",
-    "nameEn": "T.J. McConnell",
-    "status": "Out",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "タイリース・ハリバートン",
-    "nameEn": "Tyrese Haliburton",
-    "status": "Out",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-03"
-   }
-  ],
   "NOP": [
    {
     "name": "ベネディクト・マサリン",
@@ -857,28 +887,6 @@
     "reason": "Left Achilles Soreness",
     "reasonJa": "左アキレス腱の痛み",
     "lastSeen": "2026-12-11"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "モリッツ・ワグナー",
-    "nameEn": "Moritz Wagner",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-11",
-    "outlook": "復帰は12月18日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 18 (ESPN estimate)"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-11",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
   "DAL": [
