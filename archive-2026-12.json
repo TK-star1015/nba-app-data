@@ -2,6 +2,121 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261210-rss-jazz-notes-hardy-george",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャズのウィル・ハーディーHC、6勝18敗で勝利への重圧　キヨンテ・ジョージは信頼を表明",
+      "headlineEn": "Jazz coach Will Hardy feeling pressure amid 6-18 start; Keyonte George backs him",
+      "date": "2026-12-10",
+      "time": "11:36",
+      "ts": "2026-12-10T11:36:05+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jazz-notes-hardy-george-markkanen-sales-tax.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ジャズは6勝18敗と苦しみ、ウィル・ハーディーHCは5年目で初めて勝利を期待される立場となり、重圧は日常にあると話した。一方でキヨンテ・ジョージは選手たちがハーディーHCへの信頼を失っていないと述べ、別のHCは望まないと語った。直近4試合で3勝し、守備レーティングは昨季29位から18位へ改善している。",
+      "summaryEn": "The Jazz are 6-18, and coach Will Hardy said pressure is part of the job in his fifth season, the first in which he has really been expected to win. Keyonte George said the players have not lost faith in Hardy and would not ask for another head coach. Utah has won three of its last four games and climbed to 18th in defensive rating after ranking 29th last season."
+    },
+    {
+      "id": "gh-20261210-naz-reid-trade-request-peters",
+      "level": "rumor",
+      "teams": [
+        "CHA",
+        "MIA",
+        "LAL"
+      ],
+      "headline": "ナズ・リード、ホーネッツにトレード要求か　希望先はマイアミとロサンゼルス、本人は「？？」と反応",
+      "headlineEn": "Naz Reid reportedly requests trade from Hornets, prefers Miami and Los Angeles; Reid reacts with '??'",
+      "date": "2026-12-10",
+      "time": "09:45",
+      "ts": "2026-12-10T09:45:45+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/naz-reid-reportedly-wants-out-of-charlotte-after-privately-requesting-trade",
+      "reporter": "Damien Peters",
+      "category": "トレード",
+      "top": false,
+      "summary": "Basketball NetworkのDamien Peters記者は、ナズ・リードがホーネッツに非公開でトレードを要求し、コーチ陣やフロントとの摩擦があると報じた。希望先はマイアミとロサンゼルスで、条件が合えばトレード期限までに移籍する見通しとされる。リード本人は報道を伝える投稿に「？？」とコメントしたほか、「Damien Petersって誰だ」と投稿し、報道を明確に否定した。",
+      "summaryEn": "Basketball Network's Damien Peters reported that Naz Reid has privately requested a trade from the Hornets amid friction with the coaching staff and front office. Miami and Los Angeles are his preferred destinations, and he is expected to be moved by the trade deadline if the right price is met. Reid himself commented '??' on a post sharing the report and also posted 'Who the ---- is Damien Peters?', clearly denying the report.",
+      "related": [
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/los-angeles-lakers/lakers-naz-reid-trade-demand-message/"
+        },
+        {
+          "label": "HITC",
+          "url": "https://www.hitc.com/naz-reid-reacts-to-trade-report-claiming-he-wants-to-leave-hornets-for-lakers-or-heat/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-rss-celtics-notes-cup-tatum",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、NBAカップ決勝へ意欲　優勝賞金は1人60万ドル",
+      "headlineEn": "Jayson Tatum eager for NBA Cup final; winners to receive $600K each",
+      "date": "2026-12-10",
+      "time": "09:12",
+      "ts": "2026-12-10T09:12:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-nba-cup-tatum-stevens-robinson.html",
+      "category": "分析",
+      "top": false,
+      "summary": "セルティックスは競争心と賞金の両面でNBAカップ決勝への意欲を高めており、ジェイソン・テイタムは一発勝負の大会を楽しんでいると話した。決勝進出チームの選手には1人24万ドルが保証され、優勝チームは1人60万ドルを受け取る。決勝会場のヒンクル・フィールドハウスは、ブラッド・スティーブンスがバトラー大学を率いていた本拠地でもある。",
+      "summaryEn": "The Celtics were motivated by both competition and prize money on their run to the NBA Cup final, with Jayson Tatum saying he enjoys the single-elimination setting. Players on both finalist rosters are guaranteed $240K each, while the winning roster will receive $600K per player. The final will be played at Hinkle Fieldhouse, where Brad Stevens coached Butler for six seasons."
+    },
+    {
+      "id": "gh-20261210-pistons-davis-interest-begley",
+      "level": "rumor",
+      "teams": [
+        "DET",
+        "WAS"
+      ],
+      "headline": "ピストンズ、ウィザーズのアンソニー・デイビスに強い関心と報道",
+      "headlineEn": "Pistons have strong interest in Wizards star Anthony Davis, per report",
+      "date": "2026-12-10",
+      "time": "07:37",
+      "ts": "2026-12-10T07:37:36+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/detroit-pistons/pistons-anthony-davis-trade-interest-duren/",
+      "reporter": "Ian Begley",
+      "category": "トレード",
+      "top": false,
+      "summary": "SNYのイアン・ベグリー記者は番組「The Putback」で、ピストンズがウィザーズのアンソニー・デイビスに強い関心を持つと聞いていると伝えた。デイビスは今季約5850万ドルで、来季6280万ドルの選手オプションを持つ。現時点で具体的な交渉が進んでいるという報道ではない。",
+      "summaryEn": "The Detroit Pistons would have a strong degree of interest in Washington Wizards star Anthony Davis, SNY's Ian Begley said on \"The Putback.\" Davis is earning about $58.5 million this season and holds a $62.8 million player option for next season. The report does not indicate that active negotiations are underway.",
+      "related": [
+        {
+          "label": "Hoops Wire",
+          "url": "https://hoopswire.com/pistons-have-strong-degree-of-interest-in-anthony-davis/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-kings-randle-interest-scotto",
+      "level": "rumor",
+      "teams": [
+        "SAC",
+        "BKN"
+      ],
+      "headline": "キングス、ネッツのジュリアス・ランドルに関心と報道",
+      "headlineEn": "Kings have interest in Nets forward Julius Randle, per report",
+      "date": "2026-12-10",
+      "time": "07:29",
+      "ts": "2026-12-10T07:29:18+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4bfypzj6s27",
+      "reporter": "Michael Scotto",
+      "category": "トレード",
+      "top": false,
+      "summary": "マイケル・スコットによると、キングスはネッツのフォワード、ジュリアス・ランドルに関心を持っている。スコットはSiriusXM NBA Radioの番組「Deals and Dunks」で同日に伝えた内容として紹介した。具体的な交渉の進展については触れていない。",
+      "summaryEn": "The Sacramento Kings have interest in Brooklyn Nets forward Julius Randle, according to Michael Scotto. Scotto noted the interest was mentioned earlier on the SiriusXM NBA Radio show \"Deals and Dunks.\" No details on any negotiations were provided."
+    },
+    {
       "id": "gh-20261210-rss-southeast-notes-banchero-ayton",
       "level": "rumor",
       "provisional": true,
