@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-jaylin-williams-practice-return",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイリン・ウィリアムズ、腰の負傷から練習参加　復帰近し",
+      "headlineEn": "Jaylin Williams participates in practice as return from back injury nears",
+      "date": "2026-12-13",
+      "time": "03:28",
+      "ts": "2026-12-13T03:28:29+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/report-jaylin-williams-participates-in-practice",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "腰を痛めているジェイリン・ウィリアムズが練習に参加したと報じられた。11月3日以降は2試合の出場にとどまっており、復帰が近い兆しとみられる。次戦は14日（月）のラプターズ戦で、出場可否は公式インジャリーレポートで判明する見通し。",
+      "summaryEn": "Jaylin Williams, dealing with a back injury, reportedly participated in practice. He has played only two games since Nov. 3, so this is a sign his return is nearing. Oklahoma City next plays Toronto on Sunday, and the injury report should clarify his availability."
+    },
+    {
+      "id": "gh-20261213-murphy-poole-nets-debut-expected",
+      "level": "reported",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "トレイ・マーフィーとジョーダン・プール、14日（月）セルティックス戦でネッツデビューの見込み",
+      "headlineEn": "Trey Murphy and Jordan Poole expected to make Nets debuts vs. Celtics on Sunday",
+      "date": "2026-12-13",
+      "time": "03:31",
+      "ts": "2026-12-13T03:31:26+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/murphy-poole-expected-to-debut-vs-boston",
+      "category": "トレード",
+      "top": false,
+      "summary": "トレードでネッツに加入したトレイ・マーフィーとジョーダン・プールは、14日（月）のセルティックス戦でそろってネッツデビューする見込み。2人は13日（日）の練習には参加しなかったが、出場する見通しと報じられた。マーフィーは将来的に先発へ回る見込みだが、初戦の役割は異なる可能性がある。",
+      "summaryEn": "Trey Murphy and Jordan Poole, acquired by Brooklyn in a trade, are both expected to make their Nets debuts against Boston on Sunday. Neither participated in Saturday's practice, but both are expected to suit up. Murphy will eventually start, though his role in his first game may differ."
+    },
+    {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
       "level": "reported",
       "teams": [
@@ -2388,6 +2425,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T03:29:11+09:00",
+  "updatedAt": "2026-12-13T03:39:33+09:00",
   "version": 1
-};
+}
+;
