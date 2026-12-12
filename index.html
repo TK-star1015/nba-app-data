@@ -2630,6 +2630,33 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
 .digest-meta{justify-content:flex-start;gap:10px;margin-top:7px}
 .digest-foot{border-top:0}
 
+/* ============================================================
+   v89試作 TOP NEWSカード高さ統一＋オフコート式3行配置
+   （2026-12-13 TK指示「トップニュースもこんな感じに幅決めたら
+   どうかね？」「レイアウトもオフコートと似たような感じに。
+   日付・チーム略称が上、見出し、出典が下」「枠の囲いも
+   もどす？元に」「そう。は場を同じにして」「ラベルもこれ」）
+   ・枠はv88の白カードに戻す：白地（--surface）＋薄枠＋角丸10px、
+     カード間隔10px。幅・高さは全件同じに揃える
+   ・区画・余白・配置はオフコート記事リストに寄せる：
+     日付・時刻＋チーム略称（上）／見出し2行分／出典（下左）＋
+     丸ラベル（下右）。見出しは2行分の高さを常時確保し最大2行で
+     クランプ。1行見出しでも余白で吸収して揃える
+   ・ラベルはオフコート右下の丸ラベル（話題／オフコート等）の形。
+     文言は分類（公式発表／報道）。噂はTOP NEWSに入らない
+   【戻し方】このブロックとrenderDigestの行生成を戻せばv88表示
+   ============================================================ */
+.digest-list{grid-auto-rows:1fr;gap:10px;margin-top:12px}
+.digest-item{width:100%;box-sizing:border-box;min-height:128px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin:0;padding:16px 14px !important}
+.digest-item:first-child{border-top:1px solid var(--line)}
+.digest-meta-top{display:flex;align-items:baseline;gap:8px;margin-bottom:4px}
+.digest-meta-top time{font-size:12px;font-weight:600;line-height:1.35;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.digest-teams{font-size:11px;font-weight:500;line-height:1.35;color:var(--faint);letter-spacing:0;white-space:nowrap}
+.digest-main{order:0;min-height:43.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.digest-src-row{margin-top:auto;padding-top:8px;font-size:12px;line-height:1.35;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.digest-src-row a{color:var(--link);font-weight:700;font-size:12px}
+.digest-label{flex:none;display:inline-flex;align-items:center;padding:3px 10px;border:1px solid var(--ink);border-radius:999px;background:var(--surface);color:var(--ink);font-size:11px;font-weight:700;line-height:1.35;white-space:nowrap}
+
 </style>
 <!-- 背景色の自由色専用の上書きスタイル：プリセット色は data-bg 属性＋静的ルールで
      切り替え、ここはカラーピッカーの自由色のときだけ applyBg() が書き込む
@@ -5126,7 +5153,8 @@ function renderDigest(){
   var digestChanged=reconcileList(digestEl,list.map(function(n){
     var sheetIdx=topSheetItems.length;
     topSheetItems.push(feedSheetItemFor(n));
-    return {key:"a:"+n.id,html:'<div class="digest-item'+(articleIsRead(n)?' is-read':'')+'" data-top-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"><div class="digest-meta"><time>'+articleNewDotHTML(n)+digestDateTime(n)+'</time><span class="digest-src">'+articleSourceLinksHTML(n,true)+'</span></div><div class="digest-main">'+topDigestTitleHTML(n.title)+'</div></div>'};
+    var topLabel=n.s==="confirmed"?(state.lang==="en"?"Official":"公式発表"):(state.lang==="en"?"Reported":"報道");
+    return {key:"a:"+n.id,html:'<div class="digest-item'+(articleIsRead(n)?' is-read':'')+'" data-top-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog"><div class="digest-meta-top"><time>'+articleNewDotHTML(n)+digestDateTime(n)+'</time><span class="digest-teams">'+(n.teams||[]).join(" \u00b7 ")+'</span></div><div class="digest-main">'+topDigestTitleHTML(n.title)+'</div><div class="digest-src-row"><span class="digest-src">'+articleSourceLinksHTML(n,true)+'</span><span class="digest-label">'+topLabel+'</span></div></div>'};
   }));
   if(digestChanged)swapIn(digestEl);
 }
