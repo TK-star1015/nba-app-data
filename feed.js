@@ -2476,6 +2476,59 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261212-nba-admits-missed-call-lakers-jazz",
+      "level": "reported",
+      "teams": [
+        "LAL",
+        "UTA"
+      ],
+      "headline": "NBA、レイカーズ対ジャズ終盤の誤審を認定　ジャズが終了間際の3Pで勝利",
+      "headlineEn": "NBA admits costly missed call late in Lakers' loss to Jazz",
+      "date": "2026-12-12",
+      "time": "08:09",
+      "ts": "2026-12-12T08:09:51+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは、日本時間11日のレイカーズ対ジャズ戦の終盤に重要な判定ミスがあったことを認めた。この試合はジャズが終了ブザー前の3ポイントシュートで勝利していた。ESPNが伝えた。",
+      "summaryEn": "The NBA admitted it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer, ESPN reported."
+    },
+    {
+      "id": "gh-20261212-bill-foley-abandons-las-vegas-expansion-bid",
+      "level": "reported",
+      "teams": [],
+      "headline": "ビル・フォーリー氏、ラスベガス拡張球団の誘致から撤退を表明",
+      "headlineEn": "Golden Knights owner Bill Foley abandons pursuit of NBA expansion team in Las Vegas",
+      "date": "2026-12-12",
+      "time": "08:09",
+      "ts": "2026-12-12T08:09:51+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+      "category": "話題",
+      "top": false,
+      "summary": "NHLゴールデンナイツのオーナーであるビル・フォーリー氏は、ラスベガスへNBA拡張球団を誘致する取り組みから撤退すると表明した。ESPNが伝えた。",
+      "summaryEn": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas, ESPN reported."
+    },
+    {
+      "id": "gh-20261212-cavs-team-meeting-harden-50-point-loss",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ヒートに50点差大敗後に選手ミーティング　ハーデンは「話すより行動を」",
+      "headlineEn": "Cavs hold team meeting after 50-point loss to Heat; Harden calls for less talk, more action",
+      "date": "2026-12-12",
+      "time": "08:09",
+      "ts": "2026-12-12T08:09:51+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+      "category": "話題",
+      "top": false,
+      "summary": "キャバリアーズはヒートに89対139と50点差で敗れた後、長時間のチームミーティングを行った。この敗戦は球団史上3番目に並ぶ大差での敗北だった。ジェームズ・ハーデンは、話すことより行動が必要だと訴えたとESPNが伝えた。",
+      "summaryEn": "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history. James Harden called for less talk and more action, ESPN reported."
     }
   ],
   "retracted": [
@@ -2531,6 +2584,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T08:54:10.871856+09:00",
+  "updatedAt": "2026-12-12T09:19:08.150713+09:00",
   "version": 1
 };
