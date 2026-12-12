@@ -1,46 +1,8 @@
 {
  "version": 1,
- "updatedAt": "2026-12-12T13:00:00+09:00",
- "edition": "2026-12-11_11_00PM",
+ "updatedAt": "2026-12-12T14:00:00+09:00",
+ "edition": "2026-12-12_12_00AM",
  "teams": {
-  "SAS": [
-   {
-    "name": "ジェイデン・クエインタンス",
-    "nameEn": "Jayden Quaintance",
-    "status": "Out",
-    "reason": "Right Knee Surgery",
-    "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-12",
-    "outlook": "右膝の手術後、復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 13 after right knee surgery (ESPN estimate)"
-   },
-   {
-    "name": "ケルドン・ジョンソン",
-    "nameEn": "Keldon Johnson",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-12",
-    "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
-   },
-   {
-    "name": "ステフォン・キャッスル",
-    "nameEn": "Stephon Castle",
-    "status": "Out",
-    "reason": "Right Hip Injury Management",
-    "reasonJa": "右股関節の負傷（経過観察）",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "トバイアス・ハリス",
-    "nameEn": "Tobias Harris",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-12"
-   }
-  ],
   "MIL": [
    {
     "name": "カイル・クーズマ",
@@ -226,7 +188,7 @@
     "name": "ノア・ペンダ",
     "nameEn": "Noah Penda",
     "status": "Out",
-    "reason": "Right Partially torn",
+    "reason": "Right Partially torn hamstring",
     "reasonJa": "右ハムストリングの部分断裂",
     "lastSeen": "2026-12-12",
     "outlook": "右ハムストリング部分断裂で、復帰は12月14日頃の見通し（ESPN推定）",
@@ -266,8 +228,8 @@
     "name": "ディーン・ウェイド",
     "nameEn": "Dean Wade",
     "status": "Out",
-    "reason": "Left Hamstring Injury Management; Illness",
-    "reasonJa": "左ハムストリングの負傷（経過観察）、体調不良",
+    "reason": "Left Hamstring Injury",
+    "reasonJa": "左ハムストリングの負傷",
     "lastSeen": "2026-12-12"
    },
    {
@@ -364,7 +326,7 @@
     "name": "ネイクワン・トムリン",
     "nameEn": "Nae'Qwan Tomlin",
     "status": "Out",
-    "reason": "Low Back Stress",
+    "reason": "Low Back Stress Reaction",
     "reasonJa": "腰の疲労反応",
     "lastSeen": "2026-12-12",
     "outlook": "腰の疲労反応で、復帰は12月15日頃の見通し（ESPN推定）",
@@ -690,6 +652,44 @@
     "status": "Questionable",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-12"
+   }
+  ],
+  "SAS": [
+   {
+    "name": "ジェイデン・クエインタンス",
+    "nameEn": "Jayden Quaintance",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-12",
+    "outlook": "右膝の手術後、復帰は12月13日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 13 after right knee surgery (ESPN estimate)"
+   },
+   {
+    "name": "ケルドン・ジョンソン",
+    "nameEn": "Keldon Johnson",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-12",
+    "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
+   },
+   {
+    "name": "ステフォン・キャッスル",
+    "nameEn": "Stephon Castle",
+    "status": "Out",
+    "reason": "Right Hip Injury Management",
+    "reasonJa": "右股関節の負傷（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トバイアス・ハリス",
+    "nameEn": "Tobias Harris",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-12"
    }
   ],
