@@ -2,6 +2,282 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261211-gossip-oscar-robertson-statue",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "オスカー・ロバートソン、母校に高さ約4メートルの銅像がお披露目",
+      "headlineEn": "Oscar Robertson honored with 13-foot statue at his Indianapolis high school",
+      "summary": "オスカー・ロバートソンの母校であるインディアナポリスのクリスパス・アタックス高校で、高さ13フィートの銅像がお披露目された。88歳のロバートソンは家族やかつての仲間たちに思いを馳せながら式典に臨んだ。",
+      "summaryEn": "A 13-foot statue of Oscar Robertson was unveiled at Crispus Attucks High School in Indianapolis, his alma mater. The 88-year-old Robertson reflected on his family and former teammates during the ceremony.",
+      "date": "2026-12-11",
+      "sourceName": "AP（Bastille Post）",
+      "url": "https://www.bastillepost.com/global/article/6446139-a-big-statue-for-the-big-o-as-oscar-robertson-gets-honored-at-his-high-school-in-indianapolis",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-celtics-cup-jackets",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタムらセルティックス、NBAカップ決勝前に特製レターマンジャケットを受け取る",
+      "headlineEn": "Jayson Tatum and Celtics receive custom NBA Cup letterman jackets before final",
+      "summary": "ジェイソン・テイタムらセルティックスは、NBAカップ決勝の舞台インディアナポリスに到着した際、特製のNBAカップ・レターマンジャケットを受け取った。決勝ではスパーズと対戦し、球団初のNBAカップ制覇を目指す。",
+      "summaryEn": "Jayson Tatum and the Celtics received customized NBA Cup letterman jackets upon arriving in Indianapolis for the NBA Cup championship game. Boston will face the Spurs with a chance at the franchise's first NBA Cup title.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T03:52:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/boston-celtics/jayson-tatum-celtics-get-special-surprise-ahead-of-nba-cup-finals",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-jazz-interest-jones-smith-dieng-jaquez-demin",
+      "level": "rumor",
+      "teams": [
+        "UTA",
+        "CHI",
+        "MIL",
+        "BKN",
+        "LAC"
+      ],
+      "headline": "ジャズ、トレ・ジョーンズら複数選手に関心　クリッパーズとは八村塁らについて協議済みと報道",
+      "headlineEn": "Jazz interested in Tre Jones and others, previously discussed Rui Hachimura with Clippers",
+      "date": "2026-12-11",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/jazz-have-shown-interest-in-tre-jones-jalen-smith-ousmane-dieng-jaime-jaquez-and-egor-demin/93174201007/",
+      "reporter": "Shreyas Laddha",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Salt Lake TribuneのShreyas Laddhaによると、ジャズはボールハンドラーとつなぎ役のウイングを最優先に、ブルズのトレ・ジョーンズとジェイレン・スミス、バックスのウスマン・ジェンとハイメ・ハケスJr.、ネッツのエゴール・デミンらに程度の差はあるものの関心を示している。ジャズは以前、クリッパーズともブルック・ロペス、クリス・ダン、八村塁ら複数選手について協議したとされる。",
+      "summaryEn": "According to Shreyas Laddha of The Salt Lake Tribune, the Jazz are prioritizing ball handlers and connective wings and have shown varying levels of interest in Tre Jones and Jalen Smith of Chicago, Ousmane Dieng and Jaime Jaquez Jr. of Milwaukee, and Egor Demin of Brooklyn. Utah also previously discussed several Clippers players, including Brook Lopez, Kris Dunn and Rui Hachimura."
+    },
+    {
+      "id": "gh-20261211-gossip-giannis-harden-flopping",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "CLE"
+      ],
+      "headline": "ヤニス・アデトクンボ、ジェームズ・ハーデンに「フロッピングはやめろ」",
+      "headlineEn": "Giannis Antetokounmpo tells James Harden: 'Stop flopping'",
+      "summary": "ヒート対キャバリアーズ戦の前半終盤、倒れたジェームズ・ハーデンを起こしたヤニス・アデトクンボが「フロッピングはやめろ」と声をかけた。ハーデンは「フロッピングじゃない」と言い返した。",
+      "summaryEn": "Late in the first half of Heat-Cavaliers, Giannis Antetokounmpo helped James Harden up and told him to stop flopping. Harden replied that he was not flopping.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T18:45:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpo-calls-out-james-harden-right-to-his-face",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-curry-bench-dance",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、グイ・サントスの3Pが入る前からベンチでダンス",
+      "headlineEn": "Stephen Curry dances on bench before Gui Santos' three drops",
+      "summary": "ナゲッツ戦第4クオーター終盤、ステフィン・カリーはグイ・サントスの3ポイントが決まる前からベンチで踊って喜んだ。NBA公式SNSもその映像を投稿した。",
+      "summaryEn": "Late in the fourth quarter against Denver, Stephen Curry broke into a bench dance before Gui Santos' three-pointer went in. The NBA's official social account shared the clip.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T17:40:50+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/did-stephen-curry-mock-denver-nba-shares-viral-bench-dance-clip-from-golden-state-s-142-117-blowout-12449448",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-gordon-jokic-frustration",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "アーロン・ゴードンがニコラ・ヨキッチへ不満あらわ、映像が拡散",
+      "headlineEn": "Aaron Gordon vents frustration at Nikola Jokic in viral clip",
+      "summary": "ウォリアーズに117-142で敗れたナゲッツで、アーロン・ゴードンがニコラ・ヨキッチに不満をぶつける様子の映像がオンラインで拡散した。記事は、ヨキッチが移籍を望んでいる兆候はないと伝えている。",
+      "summaryEn": "After Denver's 142-117 loss to Golden State, a clip of Aaron Gordon venting frustration toward Nikola Jokic circulated online. The report notes no indication Jokic wants out.",
+      "date": "2026-12-11",
+      "ts": "2026-12-11T21:00:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-draft-aaron-gordon-blows-up-at-nikola-jokic-as-fans-predict-three-time-mvps-time-with-nuggets-coming-to-an-end/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-acuff-shoot-again",
+      "level": "gossip",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ダリウス・エイカフJr.、不調でも「もう一度打て」　試合後の発言が拡散",
+      "headlineEn": "Darius Acuff Jr.'s 'shoot it again' mindset goes viral after Kings win",
+      "summary": "キングスがウルブズに109-106で勝った試合後、ダリウス・エイカフJr.は序盤の不調を乗り越えた心境を「もう一度打て。いつか入る」と語った。発言はSNSで拡散し、エイカフJr.はこの試合29得点、8リバウンド、7アシストを記録した。",
+      "summaryEn": "After the Kings beat the Timberwolves 109-106, Darius Acuff Jr. summed up his mindset after a cold start as 'shoot it again, it's gonna go in at some point.' The quote went viral as he finished with 29 points, eight rebounds and seven assists.",
+      "date": "2026-12-11",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/kings/onsi/darius-acuff-jr-has-blunt-message-after-kings-upset-win-vs-timberwolves",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-strus-taylor-swift-suite",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "マックス・ストラス、テイラー・スウィフトの真後ろに映った経緯を説明",
+      "headlineEn": "Max Strus explains how he ended up right behind Taylor Swift",
+      "summary": "マックス・ストラスが、NFLチーフス戦のスイートでテイラー・スウィフトの真後ろに映って話題になった経緯をポッドキャストで説明した。幼なじみと後方に立っていたところへスウィフトが目の前に座ったといい、スウィフトについては「心からいい人」と語った。",
+      "summaryEn": "Max Strus explained on a podcast how he ended up on camera right behind Taylor Swift in a suite at a Chiefs game. He said he was standing at the back with a childhood friend when Swift sat down in front of them, and called her a genuinely nice person.",
+      "date": "2026-12-11",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/11/sports/inside-taylor-swifts-night-at-chiefs-game-according-to-max-strus/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261210-las-vegas-expansion-laurie-recommendation",
+      "level": "reported",
+      "teams": [],
+      "headline": "NBA拡張委員会、ラスベガス新球団はローリー夫妻の130億ドル案をオーナー側へ推薦　近く承認見通しと報道",
+      "headlineEn": "NBA expansion committee recommending Laurie group's $13 billion Las Vegas bid to owners, approval expected soon",
+      "date": "2026-12-10",
+      "time": "22:40",
+      "ts": "2026-12-10T22:40:31+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/latest-on-potential-nba-expansion-2.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "シャムズ・シャラニアとラモーナ・シェルバーンによると、NBAの拡張委員会は、ラスベガス新球団についてウォルマート創業家出身のナンシー・ウォルトン・ローリーと夫ビル・ローリーの入札案をオーナー側へ推薦している。球団と新アリーナを合わせた総額は130億ドルで、近く承認される見通しだという。ローリー夫妻のグループは今週初めの時点でも最有力とされ、125億ドル規模と報じられていた。",
+      "summaryEn": "According to Shams Charania and Ramona Shelburne, the NBA's expansion committee is recommending Nancy Walton Laurie and Bill Laurie's bid for the Las Vegas expansion franchise to the owners. The bid totals $13 billion for the team and a new arena, and approval is expected soon. The Laurie group had already emerged as the frontrunner earlier this week at around $12.5 billion."
+    },
+    {
+      "id": "gh-20261210-pelicans-murphy-high-threshold-stein",
+      "level": "rumor",
+      "teams": [
+        "NOP",
+        "DAL"
+      ],
+      "headline": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か　デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道",
+      "headlineEn": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole; Mavericks quietly hoping Dereck Lively II can return sometime in January",
+      "date": "2026-12-10",
+      "time": "14:01",
+      "ts": "2026-12-10T14:01:54+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "マーク・スタインによると、7勝17敗のペリカンズはトレイ・マーフィーへの問い合わせを受け付けているものの、対価の要求水準は依然として非常に高く、満たすチームは現れていない。マーフィーとハーブ・ジョーンズへの関心が最も強い一方、球団が優先して放出したいのはベネディクト・マサリンとジョーダン・プールとされる。 マーク・スタインによると、マーベリックス内ではデレック・ライブリー2世が1月中のどこかで復帰できるのではないかという密かな期待がある。ライブリーは昨年12月にシーズン終了となる足の手術を受け、最近は非接触ドリルへの参加を許可された。",
+      "summaryEn": "According to Marc Stein, the 7-17 Pelicans are accepting calls on Trey Murphy but still have a very high trade threshold that no team has met. Murphy and Herbert Jones are drawing the most interest, while New Orleans would prefer to move Bennedict Mathurin and Jordan Poole. According to Marc Stein, there is a whispered hope within the Mavericks that Dereck Lively II can return sometime in January. Lively underwent season-ending foot surgery last December and was recently cleared for non-contact drills.",
+      "roomHeads": {
+        "NOP": "ペリカンズ、トレイ・マーフィーの対価要求は依然高水準　マサリンとプール放出を優先か",
+        "DAL": "デレック・ライブリー2世、1月中の復帰をマブスが密かに期待と報道"
+      },
+      "roomHeadsEn": {
+        "NOP": "Pelicans keeping very high trade threshold for Trey Murphy, prefer moving Mathurin and Poole",
+        "DAL": "Mavericks quietly hoping Dereck Lively II can return sometime in January"
+      }
+    },
+    {
+      "id": "gh-20261210-brook-lopez-asking-price-stein",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を要求と報道",
+      "headlineEn": "Clippers seeking first-round pick for Brook Lopez, per report",
+      "date": "2026-12-10",
+      "time": "13:28",
+      "ts": "2026-12-10T13:28:29+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/clippers-asking-price-brook-lopez/781787",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリッパーズはブルック・ロペスのトレード対価として1巡目指名権を求めていると、マーク・スタイン記者が報じた。同チームは2月11日のトレード期限に向けて売り手に回ることが確実視されている。ロペスは契約最終年で年俸920万ドル、今季平均14.0得点・5.5リバウンドを記録している。",
+      "summaryEn": "The Clippers are seeking a first-round draft pick in exchange for Brook Lopez, Marc Stein reported. The team is expected to be a certain seller ahead of the Feb. 11 trade deadline. Lopez is in the final year of his contract at $9.2 million and is averaging 14.0 points and 5.5 rebounds this season.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-jalen-smith-bulls-asking-price",
+      "level": "rumor",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、ジェイレン・スミスの対価に1巡目指名権を要求と報道",
+      "headlineEn": "Bulls would seek first-round pick in any Jalen Smith trade, per report",
+      "date": "2026-12-10",
+      "time": "12:51",
+      "ts": "2026-12-10T12:51:27+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288675/Bulls-Would-Seek-First-Round-Pick-In-Any-Jalen-Smith-Trade",
+      "category": "トレード",
+      "top": false,
+      "summary": "ブルズはジェイレン・スミスをトレードする場合、将来の1巡目指名権、場合によってはそれ以上を求めると報じられた。スミスとノーマン・パウエルは期限に向けてブルズで最も関心を集める選手になるとみられている。スミスは今季平均13.7得点、7.4リバウンドで、940万ドルの契約最終年。",
+      "summaryEn": "The Bulls would want a future first-round pick, and possibly more, in any trade involving Jalen Smith, according to the report. Smith and Norman Powell are expected to be among Chicago's most sought-after players leading to the deadline. Smith is averaging 13.7 points and 7.4 rebounds on an expiring $9.4 million contract.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-naz-reid-hornets-open-trading-stein",
+      "level": "rumor",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ホーネッツ、期限までにナズ・リード放出に前向きとの見方強まる",
+      "headlineEn": "Hornets increasingly expected to be open to trading Naz Reid before deadline",
+      "date": "2026-12-10",
+      "time": "12:45",
+      "ts": "2026-12-10T12:45:01+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288674/Hornets-Expected-To-Be-Open-To-Trading-Naz-Reid-Before-Deadline",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "ホーネッツは2月11日のトレード期限までにナズ・リードの放出に応じる姿勢を見せるとの見方が強まっていると、リーグ関係者の話としてMarc Steinが報じた。リードは今季2330万ドルで、2029-30シーズンの2840万ドルの選手オプションを含む残り3年が長期契約の負担となり、関心の広がりを限る可能性もある。今季は平均18.0得点、8.2リバウンド。",
+      "summaryEn": "The Hornets are increasingly expected to be open to trading Naz Reid before the Feb. 11 deadline, Marc Stein reported, citing league sources. Reid earns $23.3 million this season with three years left after it, including a $28.4 million player option for 2029-30, which could limit interest. He is averaging 18.0 points and 8.2 rebounds this season.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-chris-paul-lakers-front-office",
+      "level": "rumor",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "クリス・ポール、レイカーズのフロント入りが見込まれると報道",
+      "headlineEn": "Chris Paul expected to join Lakers front office, per report",
+      "date": "2026-12-10",
+      "time": "11:51",
+      "ts": "2026-12-10T11:51:04+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/chris-paul-join-nba-team-lakers/781768",
+      "reporter": "John Ireland",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPN LAのジョン・アイルランド氏によると、引退したクリス・ポールはレイカーズのフロント入りが見込まれている。ポールは新共同オーナー就任見通しのボブ・アイガー氏と親しく、業界ではレイカーズがポールに役職を用意すると見られている。正式発表は出ていない。",
+      "summaryEn": "Chris Paul is expected to join the Los Angeles Lakers' front office, according to John Ireland of ESPN LA. Paul is close with incoming co-owner Bob Iger, and the industry expectation is that the Lakers will find a role for him. No official announcement has been made."
+    },
+    {
       "id": "gh-20261210-rss-jazz-notes-hardy-george",
       "level": "rumor",
       "provisional": true,
