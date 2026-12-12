@@ -2,6 +2,199 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261210-rss-southeast-notes-banchero-ayton",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "ORL",
+        "WAS"
+      ],
+      "headline": "パオロ・バンケロ、右足首の重い捻挫から復帰時期は未定　ディアンドレ・エイトンはローテーション入りが厳しくなる可能性",
+      "headlineEn": "Paolo Banchero still has no firm return timeline; Deandre Ayton may struggle to stay in rotation",
+      "date": "2026-12-10",
+      "time": "07:00",
+      "ts": "2026-12-10T07:00:45+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-caporn-ayton-sarr-banchero-giannis-thompson.html",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのパオロ・バンケロは右足首の重い捻挫から6週間以上が経っても復帰作業を続けており、復帰時期はまだ定まっていない。ショーン・スウィーニーHCは健康とコンディションを高めている段階だと説明した。ウィザーズではアダム・カポーン暫定HCが9人ローテーションを理想とし、ディアンドレ・エイトンはローテーション入りが難しくなる可能性があるという。",
+      "summaryEn": "Magic forward Paolo Banchero is still working his way back from a high right ankle sprain more than six weeks after the injury, with no firm return timeline. Coach Sean Sweeney said Banchero is focusing on health and conditioning. In Washington, interim coach Adam Caporn views a nine-man rotation as ideal, which could make it difficult for Deandre Ayton to stay in the rotation.",
+      "roomHeads": {
+        "ORL": "パオロ・バンケロ、右足首の重い捻挫から復帰時期は未定",
+        "WAS": "ディアンドレ・エイトン、ローテーション入りが厳しくなる可能性"
+      },
+      "roomHeadsEn": {
+        "ORL": "Paolo Banchero still has no firm return timeline from ankle sprain",
+        "WAS": "Deandre Ayton may struggle to stay in Wizards rotation"
+      }
+    },
+    {
+      "id": "gh-20261210-jalen-brunson-time-athlete-year",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、Time誌の2026年アスリート・オブ・ザ・イヤーに選出",
+      "headlineEn": "Jalen Brunson named Time's 2026 Athlete of the Year",
+      "date": "2026-12-10",
+      "time": "06:48",
+      "ts": "2026-12-10T06:48:59+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50734546/knicks-star-jalen-brunson-named-2026-athlete-year",
+      "category": "話題",
+      "top": false,
+      "summary": "ニックスのジェイレン・ブランソンが、Time誌の2026年アスリート・オブ・ザ・イヤーに選ばれた。NBA優勝とNBAカップ制覇を果たしたシーズンが評価されたとESPNは伝えている。",
+      "summaryEn": "Knicks guard Jalen Brunson was named Time magazine's 2026 Athlete of the Year after a season that included an NBA title and the NBA Cup, ESPN reported."
+    },
+    {
+      "id": "gh-20261210-malik-beasley-guilty-plea",
+      "level": "reported",
+      "teams": [],
+      "headline": "マリク・ビーズリー、賭博スキームで電信詐欺共謀に有罪答弁",
+      "headlineEn": "Malik Beasley pleads guilty to wire fraud conspiracy in gambling scheme",
+      "date": "2026-12-10",
+      "time": "06:48",
+      "ts": "2026-12-10T06:48:59+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50734635/malik-beasley-pleads-guilty-altering-play-help-gamblers",
+      "category": "話題",
+      "top": false,
+      "summary": "元NBA選手のマリク・ビーズリーは、賭博スキームの一環で自身のパフォーマンスを操作したことを認め、電信詐欺共謀の罪に有罪答弁を行った。ESPNが報じた。",
+      "summaryEn": "Former NBA player Malik Beasley admitted manipulating his performance as part of a gambling scheme and pleaded guilty to conspiracy to commit wire fraud, ESPN reported.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/ex-nba-guard-malik-beasley-pleads-guilty-after-involvement-in-gambling-scheme-facing-up-to-30-months-in-prison-205711789.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-rss-new-york-notes-wolf-hart",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BKN",
+        "NYK"
+      ],
+      "headline": "ダニー・ウルフ、3P成功率50.7%でリーグ首位　ジョシュ・ハートはエナジー不足を認める",
+      "headlineEn": "Danny Wolf leads NBA at 50.7% from three; Josh Hart admits Knicks need more energy",
+      "date": "2026-12-10",
+      "time": "05:32",
+      "ts": "2026-12-10T05:32:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-wolf-demin-hart-anunoby-brunson.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ネッツのダニー・ウルフは先発12試合で平均10.4得点、3ポイント成功率はリーグ首位の50.7%を記録している。エゴール・デミンは先発を外れてから平均9得点にとどまるが、ジョルディ・フェルナンデスHCは数字以上に良くなっていると評価した。ニックスのジョシュ・ハートは5連敗の中で自身を含めエナジーが足りないと認めた。",
+      "summaryEn": "Nets forward Danny Wolf is averaging 10.4 points in 12 starts and leads the NBA at 50.7% from three-point range. Egor Demin is averaging nine points since leaving the starting lineup, but coach Jordi Fernandez said he has played better than the raw stats show. Knicks guard Josh Hart said he and the team need to pick up their energy level amid a five-game losing streak."
+    },
+    {
+      "id": "gh-20261210-dejounte-murray-suns-debut",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デジョンテ・マレー、金曜サンダー戦でサンズデビューへ",
+      "headlineEn": "Dejounte Murray to make Suns debut Thursday vs. Thunder",
+      "date": "2026-12-10",
+      "time": "05:29",
+      "ts": "2026-12-10T05:29:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dejounte-murray-news-will-make-team-debut-thursday-542901",
+      "reporter": "John Gambadoro",
+      "top": false,
+      "summary": "コンディション調整中だったデジョンテ・マレーは、米木曜（日本時間金曜）のサンダー戦でサンズデビューを果たすと、アリゾナ・スポーツ98.7FMのジョン・ガンボドーロが伝えた。トレード加入後、調整を経て初の出場となる。",
+      "summaryEn": "Dejounte Murray, who had been reconditioning, will make his Suns debut in Thursday's game against Oklahoma City, John Gambadoro of Arizona Sports 98.7 FM reports. It will be his first appearance since joining Phoenix in a trade."
+    },
+    {
+      "id": "gh-20261210-doncic-miss-practice-wed",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、右ふくらはぎ打撲で2日連続練習欠席　少なくとも1試合欠場の可能性",
+      "headlineEn": "Luka Doncic misses second straight practice with right calf contusion, could miss at least one game",
+      "date": "2026-12-10",
+      "time": "05:21",
+      "ts": "2026-12-10T05:21:23+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-09/luka-doncic-calf-misses-practice-wednesday",
+      "reporter": "Jovan Buha",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ルカ・ドンチッチは右ふくらはぎの打撲で水曜の練習も欠席し、日本時間12月11日（金）のジャズ戦に向けインジャリーレポートに掲載される見通しとなった。ジョバン・ブハ記者によると、少なくとも1試合を欠場する可能性がある。一方、かかとの痛みで火曜の練習を欠席していたオースティン・リーブスは練習に復帰した。",
+      "summaryEn": "Luka Doncic missed Wednesday's practice with a right calf contusion and will be on the injury report ahead of Thursday's matchup with Utah. According to Jovan Buha, the injury could cost him at least one game. Austin Reaves returned to practice after missing Tuesday's session with heel soreness."
+    },
+    {
+      "id": "gh-20261210-kawhi-leonard-gleague-assignment",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、左膝のリハビリでGリーグのラプターズ905へ派遣　復帰は日本時間12月27日以降の見通し",
+      "headlineEn": "Kawhi Leonard assigned to Raptors 905 for knee rehab practice; return not expected before Dec. 26",
+      "date": "2026-12-10",
+      "time": "04:22",
+      "ts": "2026-12-10T04:22:42+09:00",
+      "sourceName": "TSN",
+      "url": "https://www.tsn.ca/nba/article/raptors-assign-f-leonard-to-raptors-905-for-practice-time/",
+      "reporter": "Josh Lewenberg",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ラプターズは、左膝の腫れから回復中のカワイ・レナードをGリーグのラプターズ905へ派遣したと発表した。チームの遠征中もスタッフとオン・コートのワークアウトを続けるための措置で、復帰は日本時間12月27日のマジック戦以降の見通しとされている。",
+      "summaryEn": "The Raptors assigned Kawhi Leonard, recovering from left knee swelling, to the G League's Raptors 905. The move lets him continue on-court workouts with staff while the team travels, and he is not expected to return before the Dec. 26 game at Orlando.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/kawhi-leonard-3195"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261210-giannis-side-work",
+      "level": "reported",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヤニス・アデトクンボ、左足指痛で練習は別メニュー",
+      "headlineEn": "Giannis Antetokounmpo works off to side with toe soreness",
+      "date": "2026-12-10",
+      "time": "03:07",
+      "ts": "2026-12-10T03:07:58+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/giannis-antetokounmpo-injury-works-off-to-side-542881",
+      "reporter": "Anthony Chiang",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "左足指の痛みが続くヤニス・アデトクンボが、水曜のヒートの練習では別メニューで調整した。スポールストラHCは次戦の出場可否について試合直前に判断するとし、マイアミ・ヘラルドのアンソニー・チャン記者が伝えた。",
+      "summaryEn": "Giannis Antetokounmpo, still battling left toe soreness, worked off to the side during Wednesday's Heat practice. Coach Erik Spoelstra said his status would be clearer closer to game time, Anthony Chiang of the Miami Herald reported."
+    },
+    {
+      "id": "gh-20261210-yang-hansen-gleague",
+      "level": "reported",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ヤン・ハンセン、Gリーグへアサイン　足首のリハビリ",
+      "headlineEn": "Yang Hansen assigned to G League amid ankle recovery",
+      "date": "2026-12-10",
+      "time": "03:02",
+      "ts": "2026-12-10T03:02:43+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/yang-hansen-injury-assigned-to-g-league-542880",
+      "reporter": "",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "トレイルブレイザーズが、足首の捻挫から回復中のヤン・ハンセンをGリーグのリップシティ・リミックスへアサインした。11月下旬から離脱しており、復帰に向けGリーグで練習する見通し。",
+      "summaryEn": "Portland assigned Yang Hansen, recovering from a sprained ankle, to the G League's Rip City Remix. Sidelined since late November, he may practice with the affiliate as he nears a return."
+    },
+    {
       "id": "gh-20261210-norman-powell-full-practice",
       "level": "reported",
       "teams": [
