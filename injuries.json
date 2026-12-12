@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T02:15:00+09:00",
- "edition": "2026-12-12_12_15PM",
+ "updatedAt": "2026-12-13T02:30:00+09:00",
+ "edition": "2026-12-12_12_30PM",
  "teams": {
   "MIL": [
    {
@@ -267,6 +267,14 @@
   ],
   "GSW": [
    {
+    "name": "ドレイモンド・グリーン",
+    "nameEn": "Draymond Green",
+    "status": "Out",
+    "reason": "Right Shoulder Impingement",
+    "reasonJa": "右肩のインピンジメント",
+    "lastSeen": "2026-12-13"
+   },
+   {
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
     "status": "Out",
@@ -295,22 +303,6 @@
     "lastSeen": "2026-12-13"
    },
    {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "Right Low Back Tightness",
-    "reasonJa": "右腰の張り",
-    "lastSeen": "2026-12-13"
-   },
-   {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Questionable",
-    "reason": "Right Neck Stiffness / Soreness",
-    "reasonJa": "右首の張り・痛み",
-    "lastSeen": "2026-12-13"
-   },
-   {
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Questionable",
@@ -319,6 +311,14 @@
     "lastSeen": "2026-12-08",
     "outlook": "12月7日のペリカンズ戦か、10日のナゲッツ戦での復帰が目標",
     "outlookEn": "Targeting a return on Dec. 7 at New Orleans or Dec. 10 vs. Denver"
+   },
+   {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Probable",
+    "reason": "Right Low Back Tightness",
+    "reasonJa": "右腰の張り",
+    "lastSeen": "2026-12-13"
    }
   ],
   "CLE": [
