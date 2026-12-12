@@ -205,7 +205,7 @@ window.NBA_FEED = {
       "summaryEn": "The Spurs' Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) have been upgraded from questionable to available for Friday's NBA Cup final against Boston (Saturday JST). Both statuses were changed on the NBA's official injury report (7:30 p.m. ET edition, Dec. 11).",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
-      "top": true,
+      "top": false,
       "minor": false
     },
     {
