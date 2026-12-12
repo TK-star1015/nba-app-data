@@ -2319,6 +2319,26 @@ window.NBA_FEED = {
       "top": true,
       "summary": "セルティックスがNBAカップ決勝でスパーズを94-84で破り、優勝を果たした。スパーズのビクター・ウェンバンヤマは両チーム最多の30得点を挙げたが、チームの攻撃は最後までリズムをつかめなかった。",
       "summaryEn": "The Celtics beat the Spurs 94-84 in the NBA Cup final to win the in-season tournament. Victor Wembanyama led all players with 30 points, but San Antonio's offense never found a consistent rhythm."
+    },
+    {
+      "id": "gh-20261212-rss-celtics-stress-test-wembanyama",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS",
+        "BOS"
+      ],
+      "headline": "セルティックスのウェンバンヤマ対策がスパーズの課題を浮き彫りに　NBAカップ決勝で敗戦",
+      "headlineEn": "Celtics' stress test of Victor Wembanyama raises questions about Spurs after NBA Cup final loss",
+      "date": "2026-12-12",
+      "time": "16:27",
+      "ts": "2026-12-12T16:27:25+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
+      "category": "分析",
+      "top": false,
+      "summary": "NBAカップ決勝でセルティックスがスパーズを攻略し、ビクター・ウェンバンヤマにはさらなる援護が必要なことが明らかになったとYahoo Sportsが分析した。決勝の敗戦を受け、スパーズの課題を問う内容となっている。",
+      "summaryEn": "Yahoo Sports analyzed how Boston solved San Antonio in the NBA Cup final, arguing it became obvious Victor Wembanyama needs more help. The loss raised questions about the Spurs."
     }
   ],
   "retracted": [
@@ -2374,6 +2394,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T13:57:46+09:00",
+  "updatedAt": "2026-12-12T16:58:01+09:00",
   "version": 1
 };
