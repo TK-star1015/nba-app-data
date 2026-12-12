@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T07:00:00+09:00",
- "edition": "2026-12-12_05_00PM",
+ "updatedAt": "2026-12-13T07:15:00+09:00",
+ "edition": "2026-12-12_05_15PM",
  "teams": {
   "MIL": [
    {
@@ -693,13 +693,59 @@
     "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
+  "TOR": [
+   {
+    "name": "イマニュエル・クイックリー",
+    "nameEn": "Immanuel Quickley",
+    "status": "Out",
+    "reason": "Right Plantar fasciitis - injury management",
+    "reasonJa": "右足底筋膜炎（経過観察）",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "カワイ・レナード",
+    "nameEn": "Kawhi Leonard",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-13",
+    "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
+    "outlookEn": "Not expected to return before Dec. 26 at Orlando"
+   },
+   {
+    "name": "スコッティ・バーンズ",
+    "nameEn": "Scottie Barnes",
+    "status": "Out",
+    "reason": "Right Elbow Contusion",
+    "reasonJa": "右肘の打撲",
+    "lastSeen": "2026-12-03"
+   },
+   {
+    "name": "トレイス・ジャクソン＝デイビス",
+    "nameEn": "Trayce Jackson-Davis",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-13",
+    "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
+    "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
+   },
+   {
+    "name": "コリン・マリー＝ボイルズ",
+    "nameEn": "Collin Murray-Boyles",
+    "status": "Questionable",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
+    "lastSeen": "2026-12-13"
+   }
+  ],
   "DET": [
    {
     "name": "ケイド・カニングハム",
     "nameEn": "Cade Cunningham",
     "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
+    "reason": "Right Knee",
+    "reasonJa": "右膝の負傷",
     "lastSeen": "2026-12-13",
     "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
@@ -931,52 +977,6 @@
     "reason": "Right Groin Strain",
     "reasonJa": "右鼠径部の肉離れ",
     "lastSeen": "2026-12-05"
-   }
-  ],
-  "TOR": [
-   {
-    "name": "コリン・マリー＝ボイルズ",
-    "nameEn": "Collin Murray-Boyles",
-    "status": "Out",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "イマニュエル・クイックリー",
-    "nameEn": "Immanuel Quickley",
-    "status": "Out",
-    "reason": "Right Plantar fasciitis - injury management",
-    "reasonJa": "右足底筋膜炎（経過観察）",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "カワイ・レナード",
-    "nameEn": "Kawhi Leonard",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-08",
-    "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
-    "outlookEn": "Not expected to return before Dec. 26 at Orlando"
-   },
-   {
-    "name": "スコッティ・バーンズ",
-    "nameEn": "Scottie Barnes",
-    "status": "Out",
-    "reason": "Right Elbow Contusion",
-    "reasonJa": "右肘の打撲",
-    "lastSeen": "2026-12-03"
-   },
-   {
-    "name": "トレイス・ジャクソン＝デイビス",
-    "nameEn": "Trayce Jackson-Davis",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-11",
-    "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
-    "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
    }
   ],
   "OKC": [
