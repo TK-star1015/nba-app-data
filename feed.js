@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
+      "date": "2026-12-12",
+      "time": "09:15",
+      "ts": "2026-12-12T09:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ルーク・ケナード、13日（日）ウルブズ戦は出場困難　頸部・胸部の痛み",
+      "headlineEn": "Luke Kennard doubtful Saturday vs. Timberwolves with cervical thoracic soreness",
+      "summary": "サンズのルーク・ケナードが、頸部・胸部の痛みのため米土曜（日本時間13日日曜）のティンバーウルブズ戦で出場困難となった。NBA公式インジャリーレポート（米東部時間12月11日午後7時15分版）に、出場困難（ダウトフル）として掲載された。ケナードは前戦のサンダー戦も同じ痛みで欠場しており、マーク・ウィリアムズは左肩の手術のため同戦も欠場する。",
+      "summaryEn": "Phoenix's Luke Kennard is doubtful for Saturday's game against Minnesota (Sunday JST) due to cervical thoracic soreness. He was listed as doubtful on the NBA's official injury report (7:15 p.m. ET edition, Dec. 11). Kennard also missed the previous game against Oklahoma City with the same soreness, and Mark Williams remains out for the game after left shoulder surgery.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_15PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261212-nets-bigger-trade-setup-shams",
       "level": "rumor",
       "teams": [
@@ -2584,6 +2603,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T09:19:08.150713+09:00",
+  "updatedAt": "2026-12-12T09:25:33.241063+09:00",
   "version": 1
-};
+}
+;
