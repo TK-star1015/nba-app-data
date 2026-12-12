@@ -2271,6 +2271,25 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ビクター・ウェンバンヤマはNBAカップ決勝でセルティックスに94-84で敗れた要因として、オフェンシブリバウンドで17対5と大きく劣ったことを挙げた。スパーズはディアロン・フォックスの右ハムストリング負傷など怪我人が続き、ルーク・コーネットも個人的な理由で欠場した。一方、ふくらはぎの負傷から練習に復帰したトバイアス・ハリスはスパーズデビューが近いという。",
    "summaryEn": "Victor Wembanyama pointed to a 17-5 deficit in offensive rebounds as the difference in the Spurs' 94-84 NBA Cup final loss to the Celtics. San Antonio's injuries continue to mount, including De'Aaron Fox's right hamstring strain, and Luke Kornet was out again for personal reasons. Tobias Harris has returned to practice after rehabbing a calf injury and is close to making his Spurs debut."
+  },
+  {
+   "id": "gh-20261213-rss-southeast-notes-dru-smith",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ドルー・スミス、守備でローテーション入りをアピール　スポールストラHCも評価　ヒート",
+   "headlineEn": "Dru Smith making case for Heat rotation minutes with disruptive defense",
+   "date": "2026-12-13",
+   "time": "02:45",
+   "ts": "2026-12-13T02:45:10+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-smith-knueppel-kispert-carrington-ukomadu.html",
+   "category": "話題",
+   "top": false,
+   "summary": "ヒートのドルー・スミスは守備での圧力でローテーション入りをアピールしており、キャバリアーズ戦では23分で6得点4リバウンド6アシスト5スティール1ブロックを記録した。エリック・スポールストラHCは練習でも同様の働きを見せていると評価した。左ハムストリングの負傷でリハビリ中のコン・カニップルはベンチでメモを取りながら試合に関与し、ジョン・ウコマドゥのウィザーズとのツーウェイ契約は2年契約だという。",
+   "summaryEn": "Heat guard Dru Smith is making his case for rotation minutes with his disruptive defense, posting six points, four rebounds, six assists, five steals and a block in 23 minutes against Cleveland. Coach Erik Spoelstra said Smith has been doing the same in practice. Kon Knueppel is taking notes on the bench while rehabbing a left hamstring strain, and John Ukomadu's two-way deal with the Wizards is a two-year contract."
   }
  ],
  "retracted": [
@@ -2326,6 +2345,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T02:34:25+09:00",
+ "updatedAt": "2026-12-13T02:48:31+09:00",
  "version": 1
 };
