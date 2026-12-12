@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-tobias-harris-season-debut-sunday",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "トバイアス・ハリス、14日（月）クリッパーズ戦で今季初出場の見通し　ふくらはぎ負傷から",
+      "headlineEn": "Tobias Harris expected to make season debut Sunday vs. Clippers after calf injury",
+      "date": "2026-12-13",
+      "time": "07:59",
+      "ts": "2026-12-13T07:59:01+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/12/tobias-harris-to-make-season-debut-on-sunday/93211320007/",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのトバイアス・ハリスは、ふくらはぎの負傷から復帰し、米日曜（日本時間14日月曜）のクリッパーズ戦で今季初出場を果たす見通しだと報じられた。今季ここまでスパーズでの出場はなかった。出場時間の制限など具体的な条件は示されていない。",
+      "summaryEn": "Spurs forward Tobias Harris is expected to return from a calf injury and make his season debut Sunday against the LA Clippers (Monday JST), according to reports. He has not yet played for San Antonio this season. No specific conditions such as a minutes restriction were reported."
+    },
+    {
       "id": "gh-20261213-tyrese-haliburton-questionable-pistons",
       "date": "2026-12-13",
       "time": "07:00",
@@ -2440,7 +2459,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T08:05:40+09:00",
+  "updatedAt": "2026-12-13T08:13:08+09:00",
   "version": 1
-}
-;
+};
