@@ -755,13 +755,6 @@ body.lang-en .team-name{font-size:var(--fs-meta)}
 .room-del .ic{width:18px;height:18px}
 .room-del:not(:disabled):active{scale:.96}
 .room-del.confirm{color:#fff;background:var(--c-official,#d9232e);padding:0 12px}
-/* チーム検索：LINE のトーク一覧にあるグレーの検索欄。TEAMS見出しの下・
-   選択タブの上に置き、チーム名（日英・略称）で30行をその場で絞り込む */
-.team-search{display:flex;align-items:center;gap:7px;background:var(--surface2);border-radius:10px;padding:0 12px;min-height:36px;color:var(--muted);margin:0 0 10px}
-.team-search:focus-within{color:var(--ink)}
-.team-search .ic{flex:none;width:16px;height:16px}
-.team-search input{flex:1;min-width:0;border:0;background:transparent;outline:none;font:inherit;font-size:var(--fs-sub);color:var(--ink);min-height:34px;padding:0}
-.team-search input::placeholder{color:var(--muted)}
 
 /* ---------- フィルター／凡例 ---------- */
 /* フィルター帯：チップ群は常に1行に収め、はみ出す分は横スクロールする細い帯にする
@@ -2148,6 +2141,7 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-tpe li:first-child{border-top:0}
 .trade-picks-sec{grid-column:1/-1}.trade-pick-round{margin-top:10px}.trade-pick-round:first-of-type{margin-top:0}.trade-pick-round-title{margin:0 0 2px;font-size:12px;font-weight:800;letter-spacing:.04em}.trade-picks{margin:0;padding:0;list-style:none}.trade-picks li{display:flex;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:12px;line-height:1.55}.trade-picks li:first-child{border-top:0}.trade-pick-year{flex:none;width:34px;font-weight:800;font-variant-numeric:tabular-nums}.trade-pick-text{min-width:0;overflow-wrap:break-word}.trade-picks-legend{margin:6px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
 @media(max-width:640px){.trade-grid{grid-template-columns:1fr}.trade-window-date{display:none}}
+
 </style>
 <style>
 /* ============================================================
@@ -2372,6 +2366,238 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
   .wrap{display:flex;flex-direction:column}
   .cols{display:block}
 }
+
+/* ============================================================
+   v81 見た目ブラッシュアップ（2026-12-12 3チーム監査の反映）
+   ・新機能なし。見出し／凡例／ボタン寸法／色の意味の整理のみ
+   ・TOP NEWS見出しサイズと左右余白14pxには触らない
+   ・このブロックを丸ごと削除すればv80の見た目に戻る
+   ============================================================ */
+:root{
+  --fs-sec:16px;      /* 機能セクション見出し（JA/EN共通） */
+  --fs-meta:12px;     /* 12.5→12へ吸収 */
+  --fs-date:13px;     /* 13.5→13へ吸収 */
+  --fs-teams:11px;    /* 11.5→11へ吸収 */
+  --line-green:#0a7a55; /* 未読バッジ：白文字コントラスト確保（緑1色化） */
+  --room-bg:#f5f6f7;    /* ルーム地を水色からサブ背景へ */
+  --paper:#faf6ec; --paper-card:#fffef9; --paper-line:#e3d9c2; /* オフコート紙面を軽く */
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--room-bg:#1f2228;--paper:#2c231b;--paper-card:#352a20;--paper-line:#4c3e30}
+}
+:root[data-theme="dark"]{--room-bg:#1f2228;--paper:#2c231b;--paper-card:#352a20;--paper-line:#4c3e30}
+:root[data-theme="light"]{--room-bg:#f5f6f7;--paper:#faf6ec;--paper-card:#fffef9;--paper-line:#e3d9c2}
+
+/* 1) 機能セクション見出し：16px太字で統一（コーナー型の英字大は維持） */
+.section-head h2,body.lang-en .section-head h2{font-size:16px;line-height:1.4;letter-spacing:.01em}
+
+/* 2) 凡例：1行の小凡例に縮小（はみ出す分は横スクロール） */
+.legend{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:8px 0 0;padding-bottom:2px}
+.legend::-webkit-scrollbar{display:none}
+.legend .pill{flex:none;padding:3px 8px 3px 4px;gap:5px;font-size:11px}
+
+/* 3) 記事一覧トグル：ピル型ボタン化＋背景色変更でも読める面色 */
+.feed-list-toggle{width:calc(100% - 28px);margin:10px 14px 4px;min-height:38px;padding:0 14px;
+  border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font-size:12px}
+.feed-list-toggle:active{background:var(--surface2)}
+.prov-fold{min-height:38px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink)}
+
+/* 4) FEATURES：本文3行クランプ＋14px */
+.feature-item{padding:16px 2px}
+.feature-summary{font-size:14px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.feature-note{font-size:12px}
+
+/* 5) ヘッダー圧縮：「出入り禁止」を小ピルに、更新系を30pxに */
+.masthead{padding-top:calc(6px + env(safe-area-inset-top,0px));padding-bottom:6px}
+.masthead-mark{width:34px;height:34px}
+.masthead-title{font-size:21px}
+.editor-door{flex-direction:row;gap:5px;min-height:30px;padding:4px 10px;border-radius:999px}
+.editor-door .ic{width:14px;height:14px}
+.editor-door-sign{border:0;background:transparent;padding:0;font-size:11px;letter-spacing:.06em}
+.utility{padding-top:7px;padding-bottom:7px}
+.top-controls{gap:6px}
+.refresh-btn{min-height:30px;padding:5px 11px;border-radius:999px;font-size:12px}
+.notices-btn,.settings-toggle{min-height:30px;font-size:12px}
+
+/* 6) ボタン／チップ寸法統一：高さ30px・12px・ピル */
+.btn{min-height:30px;padding:5px 12px;border-radius:999px;font-size:12px}
+.feed-more-btn,.gossip-more-btn,.feature-more-btn{min-height:30px;padding:5px 16px;border-radius:999px;letter-spacing:.02em;font-size:12px}
+.picker-toggle{min-height:30px;padding:5px 12px;border-radius:999px;font-size:12px}
+.past-top-link{min-height:30px;padding:5px 10px;border-radius:999px;font-size:12px}
+.seg button,.filter-toggle,.mark-read-btn,.transfer-btn,.editor-date-chip{font-size:12px}
+.tr-tab{font-size:13px;border-radius:999px;padding:7px 10px;min-height:34px}
+
+/* 8) メタ情報の文字サイズ統一 */
+.digest-src,.feature-meta,.news-meta{font-size:12px}
+
+/* 10) 記事シート：ボタン形状統一＋次の記事を左寄せ、設定ラベル列固定 */
+.sheet-read{min-height:42px;border-radius:999px;font-size:14px;padding:8px 16px}
+.sheet-save{min-height:42px;padding:8px 14px;font-size:12px}
+.sheet-nav-btn{border-radius:12px;padding:8px 12px}
+.sheet-nav-next{text-align:left;align-items:flex-start}
+.sheet-close{width:36px;height:36px}
+.utility .lang-label{flex:0 0 92px}
+.utility.settings-open .top-controls .lang-label{display:block}
+.bg-bar,.theme-bar{justify-content:flex-start}
+.bg-swatch{border-color:rgba(127,127,127,.65)}
+
+/* 11-13) 色の意味整理 */
+.new-tag{color:var(--c-official-tx)}
+.cat-new{background:var(--c-official-bg);color:var(--c-official-tx);border-color:var(--c-official)}
+.cat-important{background:var(--c-official-bg);color:var(--c-official-tx);border-color:var(--c-official)}
+.notices-btn{position:relative}
+.notices-btn.has-unread{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.notices-btn.has-unread::after{content:"";position:absolute;top:3px;right:5px;width:7px;height:7px;border-radius:50%;background:var(--c-official)}
+.trow-bg{color:#171717}
+
+/* 14) 分類フィルター：非選択でも分類色のドット＋文字色 */
+#levelSeg button[data-level="confirmed"]:not(.active){color:var(--c-official-tx)}
+#levelSeg button[data-level="almost"]:not(.active){color:var(--c-reported-tx)}
+#levelSeg button[data-level="rumor"]:not(.active){color:var(--c-rumor-tx)}
+#levelSeg button[data-level]:not([data-level="all"])::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px;background:currentColor}
+#levelSeg button.active::before{background:var(--on-accent)}
+
+/* 15) オフコート：二重罫・スタンプ影を軽く */
+.gossip-zone{border-top:1px solid var(--paper-line);border-bottom:1px solid var(--paper-line)}
+.gossip-zone::before,.gossip-zone::after{display:none}
+.genre-chip{border:1px solid var(--paper-ink);border-radius:999px;box-shadow:none;transform:none}
+
+/* 細部：フッター1文字落ち／選手＋正円 */
+.foot-notes{max-width:34em;margin-left:auto;margin-right:auto;text-wrap:balance}
+.player-add-btn{flex:none;width:30px;height:30px;min-height:30px;aspect-ratio:1;padding:0;border-radius:50%}
+.top-controls .refresh-status{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.sheet-close{min-height:36px}
+.room-back,.room-fav{min-height:36px}
+
+/* ============================================================
+   v82 見た目ブラッシュアップ第2弾（2026-12-12）
+   ・モバイルヘッダーを1段化（DOM移動は末尾の小スクリプト）
+   ・凡例の横スクロール解消／文字サイズの小数吸収／メタ統一
+   ・TOP NEWS見出しサイズと左右余白14pxには触らない
+   ============================================================ */
+:root{
+  --fs-date:12px;
+  --fs-item:13px;
+  --fs-newsmeta:12px;
+  --fs-teams:11px;
+}
+button,input,select,textarea{font:inherit}
+.trow-main,.picker-row{font-size:14px}
+.digest h1{font-size:20px}
+.fb-meta,.fb-links,.insider-sub{font-size:12px}
+.feature-note,.sheet-note,.room-msg-minor .room-text{font-size:12px}
+.feature-summary,.trade-flow,.trade-summary,.trb-det,.trc-name,.trc-pick,.tr-pick,.tr-capnote,.tr-note,.trade-strip-txt,.local-abbr{font-size:13px}
+.trc-label,.tr-label,.tr-prev,.tr-asof{font-size:11px}
+.trb-head,.trc-head{font-size:15px}
+.room-stamp-en{font-size:10px}
+html[data-fontsize="large"] .sheet-summary,html[data-fontsize="large"] .notice-body,html[data-fontsize="large"] .editor-intro{font-size:15px}
+html[data-fontsize="large"] .editor-take-body{font-size:16px}
+
+/* メタ情報：日付12px・出典12px・チーム略称11pxに統一 */
+.art-date,.digest-meta time,.feature-date{font-size:12px;line-height:1.35}
+.digest-src,.news-meta,.post-meta,.feature-meta{font-size:12px;line-height:1.35}
+.art-teams{font-size:11px}
+.feature-meta{justify-content:space-between}
+.feature-src{margin-left:auto;text-align:right}
+
+/* 凡例：横スクロールをやめ、2列で全部見せる */
+.legend{flex-wrap:wrap;overflow:visible;margin:10px 14px 2px;gap:6px}
+.legend .pill{flex:1 1 calc(50% - 3px);min-width:0;min-height:30px;padding:4px 8px 4px 4px;gap:5px;font-size:11px;border-radius:16px}
+.legend .pill:nth-child(3){flex-basis:100%}
+.legend .status-chip{flex:none}
+
+/* セクション間の余白リズムを詰める */
+@media(max-width:760px){
+  .section-head{margin-top:32px}
+  .gossip-zone,.feature-zone,.trade-zone{margin-top:32px}
+  .feed-list-toggle{margin-bottom:0}
+  .cols>div:first-child .toolbar{padding-top:10px;padding-bottom:10px}
+}
+
+/* 設定パネル：行の高さとスウォッチを他チップに揃える */
+.utility.settings-open .theme-bar,.utility.settings-open .bg-bar{
+  min-height:40px;margin:0;padding:5px 0;align-items:center;
+}
+.utility.settings-open .bg-bar{border-top:1px solid var(--line)}
+.bg-swatch{width:30px;height:30px;min-height:30px}
+.bg-swatch::before{inset:-7px}
+
+/* タップ領域：見た目は小さいまま当たり判定だけ広げる */
+.share-btn,.player-add-btn,.fav{position:relative}
+.share-btn::after,.player-add-btn::after,.fav::after{content:"";position:absolute;inset:-6px;border-radius:50%}
+.sheet-close{width:34px;height:34px;min-height:34px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.sheet,.sheet-body,.utility.settings-open{overscroll-behavior:contain}
+
+/* 空状態：余白と枠を他カードに揃える */
+.empty,.detail-sec-empty,.posts-empty,.detail-empty{
+  padding:20px 14px;border:1px solid var(--line);background:var(--surface2);
+}
+
+/* モバイル1段ヘッダー（DOM移動後の姿） */
+@media(max-width:760px){
+  body.v82-one-row .masthead{padding-top:calc(6px + env(safe-area-inset-top,0px));padding-bottom:6px}
+  body.v82-one-row .masthead-row{gap:10px}
+  .masthead-brand{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1 1 auto}
+  body.v82-one-row .masthead-title{font-size:19px;gap:8px;line-height:1.15}
+  body.v82-one-row .masthead-mark{width:30px;height:30px}
+  body.v82-one-row .masthead-brand .refresh-status{
+    margin:1px 0 0;min-height:15px;font-size:11px;line-height:1.35;text-align:left;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;
+  }
+  .masthead-controls{display:flex;align-items:center;gap:5px;flex:none;margin-left:auto}
+  body.v82-one-row .masthead-controls .refresh-btn,
+  body.v82-one-row .masthead-controls .settings-toggle,
+  body.v82-one-row .masthead-controls .editor-door{
+    width:34px;height:34px;min-height:34px;padding:0;justify-content:center;flex:none;
+  }
+  body.v82-one-row .masthead-controls .notices-btn{
+    height:34px;min-height:34px;padding:0 10px;font-size:12px;flex:none;
+  }
+  body.v82-one-row .masthead-controls #refreshBtnLabel,
+  body.v82-one-row .masthead-controls .settings-toggle>span:not(.settings-chev),
+  body.v82-one-row .masthead-controls .settings-chev,
+  body.v82-one-row .masthead-controls .editor-door-sign{display:none}
+  body.v82-one-row .masthead.is-shrunk .masthead-brand .refresh-status{display:none}
+  body.v82-one-row .masthead.is-shrunk .masthead-mark{width:28px;height:28px}
+  body.v82-one-row .utility:not(.settings-open){display:none}
+  body.v82-one-row .utility.settings-open{
+    position:sticky;top:calc(57px + env(safe-area-inset-top,0px));z-index:59;
+    max-height:calc(100dvh - 57px);overflow-y:auto;
+    padding-top:4px;padding-bottom:10px;
+  }
+  body.v82-one-row:has(.masthead.is-shrunk) .utility.settings-open{
+    top:calc(46px + env(safe-area-inset-top,0px));
+    max-height:calc(100dvh - 46px);
+  }
+  body.v82-one-row .utility.settings-open .top-controls{display:block}
+}
+@media(hover:hover){
+  .room-density-btn:not(:disabled):hover{background:var(--surface2);color:var(--ink)}
+}
+
+/* ============================================================
+   v85 TOP NEWSバナー圧縮（2026-12-12 TK指示「バナーは狭くして
+   いい。デザイン性が良ければ気にならない」）
+   ・モバイル（760px以下）のみ。PC版は変えない
+   ・文言は不変。縦幅は余白と文字の段差で詰める：
+     上余白24→14px、英字30→23px、大見出し20→19px（行間1.4→1.3）、
+     補足13→12px（行間1.7→1.5）、下余白14→10px
+   ・階層は 23（英字）＞19（大見出し）＞12（補足）＞11（和名ラベル）
+     の段差と字間で保ち、上下の太罫（3px）はそのまま格を残す
+   ・記事見出し（.digest-main）と左右余白14pxには触らない
+   【戻し方】このブロックを丸ごと削除すればv84の表示に戻る
+   ============================================================ */
+@media(max-width:760px){
+  .digest{padding-top:14px}
+  .digest-top{padding-bottom:10px}
+  .kicker{gap:8px}
+  .kicker-en{font-size:23px;letter-spacing:.07em}
+  .kicker-ja{font-size:11px;letter-spacing:.14em}
+  .digest h1{font-size:19px;line-height:1.3;margin:5px 0 2px;letter-spacing:.02em}
+  .digest p{font-size:12px;line-height:1.5;letter-spacing:.02em}
+}
+
 </style>
 <!-- 背景色の自由色専用の上書きスタイル：プリセット色は data-bg 属性＋静的ルールで
      切り替え、ここはカラーピッカーの自由色のときだけ applyBg() が書き込む
@@ -2507,9 +2733,6 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
     <button class="mark-read-btn" id="markAllRead"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="markAllRead">すべて既読にする</span></button>
   </div>
 
-  <!-- チーム検索：LINEのトーク一覧風のグレー検索欄。チーム名（日英・略称）で
-       一覧を絞り込む（照合は renderGrid 側の state.q） -->
-  <label class="team-search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" id="teamSearchInput" data-i18n-ph="teamSearchPh" placeholder="チーム名で検索" data-i18n-aria="ariaTeamSearch" aria-label="チーム検索" autocomplete="off"></label>
 
   <!-- 選択タブ：TEAMSの絞り込みはこの4つだけに整理する（2026-11-26 TK指示）。
        分類（公式／報道／噂）での絞り込みはジャンル別ニュース側に一本化し、
@@ -2899,11 +3122,11 @@ var UI={
   readArticle:"記事を読む", sheetRelated:"関連リンク", tradeBreakdownBtn:"トレード内訳を見る", ariaSheetClose:"閉じる",
   sheetPrev:"前の記事", sheetNext:"次の記事",
   saveArticle:"保存", savedArticle:"保存済み", savedChip:"保存", savedEmpty:"保存した記事はまだありません",
-  teamSearchPh:"チーム名で検索", soundLabel:"入室音", fontSizeLabel:"文字サイズ", fontSizeSmall:"小", fontSizeNormal:"標準", fontSizeLarge:"大", swipeFav:"お気に入り",
+  soundLabel:"入室音", fontSizeLabel:"文字サイズ", fontSizeSmall:"小", fontSizeNormal:"標準", fontSizeLarge:"大", swipeFav:"お気に入り",
   transferLabel:"設定の移行", prefsExport:"書き出し", prefsImport:"読み込み", prefsCopy:"コピー", prefsApply:"このコードで復元", prefsCodePh:"設定コード",
   transferNote:"ホーム画面アプリとSafariでは設定が別々に保存されます。片方でコードを書き出し、もう片方で読み込むと、お気に入り・既読・テーマなどを引き継げます。",
   prefsExported:"コードを表示しました", prefsCopied:"コピーしました", prefsRestored:"設定を復元しました", prefsInvalid:"コードが正しくありません", prefsEmpty:"コードを貼り付けてください",
-  ariaLang:"言語", ariaBg:"背景色", ariaTeamSearch:"チーム検索", ariaFeedSearch:"ニュース検索", ariaTeamFilter:"チーム絞り込み", ariaLegend:"凡例",
+  ariaLang:"言語", ariaBg:"背景色", ariaFeedSearch:"ニュース検索", ariaTeamFilter:"チーム絞り込み", ariaLegend:"凡例",
   rssLinked:"詳細にも追加"
  },
  en:{
@@ -2979,11 +3202,11 @@ var UI={
   readArticle:"Read article", sheetRelated:"Related links", tradeBreakdownBtn:"View trade breakdown", ariaSheetClose:"Close",
   sheetPrev:"Previous article", sheetNext:"Next article",
   saveArticle:"Save", savedArticle:"Saved", savedChip:"Saved", savedEmpty:"No saved articles yet",
-  teamSearchPh:"Search teams", soundLabel:"Room sound", fontSizeLabel:"Text size", fontSizeSmall:"Small", fontSizeNormal:"Standard", fontSizeLarge:"Large", swipeFav:"Favorite",
+  soundLabel:"Room sound", fontSizeLabel:"Text size", fontSizeSmall:"Small", fontSizeNormal:"Standard", fontSizeLarge:"Large", swipeFav:"Favorite",
   transferLabel:"Transfer settings", prefsExport:"Export", prefsImport:"Import", prefsCopy:"Copy", prefsApply:"Restore from this code", prefsCodePh:"Settings code",
   transferNote:"The home-screen app and Safari store settings separately. Export a code in one and import it in the other to carry over favorites, read state, theme and more.",
   prefsExported:"Code ready — copy it", prefsCopied:"Copied", prefsRestored:"Settings restored", prefsInvalid:"That code isn't valid", prefsEmpty:"Paste a code first",
-  ariaLang:"Language", ariaBg:"Background color", ariaTeamSearch:"Search teams", ariaFeedSearch:"Search news", ariaTeamFilter:"Team filter", ariaLegend:"Legend",
+  ariaLang:"Language", ariaBg:"Background color", ariaFeedSearch:"Search news", ariaTeamFilter:"Team filter", ariaLegend:"Legend",
   rssLinked:"Also in team page"
  }
 };
@@ -3391,7 +3614,7 @@ function reporterTagsHTML(r){
   return '<div class="field-tags">'+tags.map(function(t){return '<span class="field-tag">'+t+'</span>';}).join("")+'</div>';
 }
 var favorites={LAL:true,GSW:true,BOS:true};
-var state={teamTab:"all",q:"",type:"all",level:"all",period:"all",cat:"all",selected:"GSW",lang:"ja",insider:"shams"};
+var state={teamTab:"all",type:"all",level:"all",period:"all",cat:"all",selected:"GSW",lang:"ja",insider:"shams"};
 var themeMode="light"; /* 標準テーマはライト（TK決定 2026-11-26）。保存済みの選択があればそちらが優先される */
 var bgChoice=""; /* 背景色：""＝デフォルト（テーマ連動）、それ以外は #rrggbb */
 var roomSoundOn=true; /* 入室音（トークルーム入室時のポップ音）：デフォルトON */
@@ -3793,6 +4016,10 @@ function ampmFromHM(s){
 function ampmFromDate(d){
   return (d&&!isNaN(d.getTime()))?ampmLabel(d.getHours(),d.getMinutes()):"";
 }
+/* 記事メタの時刻：TOP NEWSと揃え、日本語=24時間・英語=AM/PM（v81統一） */
+function articleTimeLabel(hh,mm){
+  return state.lang==="en"?ampmLabel(hh,mm):hhmm24(hh,mm);
+}
 /* ===== 日時のタイムゾーン表示（TK決定 2026-11-28）=====
    記事が公開日時のタイムスタンプ ts（ISO 8601・オフセット付き）を持つ場合、
    日付・時刻の表示は言語モードで切り替える：日本語＝Asia/Tokyo で表示
@@ -3996,17 +4223,14 @@ function fitTeamNames(){
   });
 }
 function renderGrid(){
-  var q=state.q.trim().toLowerCase();
   var rows=[];
   TEAMS.forEach(function(t){
     var abbr=t[0],jp=t[1],en=t[2],conf=t[3];
-    var fullEn=(TEAM_FULL_EN[abbr]||"").toLowerCase();
     var hide=false;
     /* 選択タブは4つだけ：all＝全チーム／EAST・WEST＝そのカンファレンスのみ／
        fav＝お気に入りのみ。分類での絞り込みはここでは行わない */
     if(state.teamTab==="fav"&&!favorites[abbr])hide=true;
     if((state.teamTab==="EAST"||state.teamTab==="WEST")&&conf!==state.teamTab)hide=true;
-    if(q&&!(jp.toLowerCase().includes(q)||en.toLowerCase().includes(q)||abbr.toLowerCase().includes(q)||fullEn.includes(q)))hide=true;
     if(hide)return;
     rows.push({t:t,info:teamLatestInfo(t)});
   });
@@ -4464,10 +4688,10 @@ function feedTimeLabel(n){
      （時刻の表記自体は従来どおり：午前/午後・AM/PM は ampmLabel 側） */
   if(articleTsDate(n)){
     var p=articleDispParts(n);
-    return fullDate(n)+" "+ampmLabel(p.hh,p.mm);
+    return fullDate(n)+" "+articleTimeLabel(p.hh,p.mm);
   }
   var d=fullDate(n);
-  if(typeof n.time==="string"&&/^([01]\d|2[0-3]):[0-5]\d$/.test(n.time))return d+" "+ampmFromHM(n.time);
+  if(typeof n.time==="string"&&/^([01]\d|2[0-3]):[0-5]\d$/.test(n.time))return d+" "+(state.lang==="en"?ampmFromHM(n.time):n.time);
   return d;
 }
 /* ===== 新着表示（TK決定 2026-11-27・T1＋当日判定）=====
@@ -4582,7 +4806,7 @@ var feedSheetItems=[];
 function feedSheetItemFor(n){
   /* シートの日付行も表示用の部品（ts があれば変換後の表示日付・時刻）で作る */
   var p=articleDispParts(n);
-  var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+  var timeStr=p.hasTime?articleTimeLabel(p.hh,p.mm):"";
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
     chip:cardChipHTML(n),title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
     detail:roomSummary(n.body,n.title,600),srcName:String(n.media||n.src||""),
@@ -4594,7 +4818,7 @@ function rssSheetItemFor(item){
   var p=dt?dispParts(dt):null;
   return {y:p?p.y:2026,mo:p?p.mo:1,d:p?p.d:1,
     chip:provChipHTML(item)+(item.provType?'<span class="tag">'+escapeHtml(TYPE_LABEL[state.lang][item.provType]||item.provType)+'</span>':''),
-    title:rssTitleHTML(item),url:String(item.link||""),time:p?ampmLabel(p.hh,p.mm):"",
+    title:rssTitleHTML(item),url:String(item.link||""),time:p?articleTimeLabel(p.hh,p.mm):"",
     detail:roomSummary(item.desc,item.title,600),srcName:rssSourceName(item),related:null};
 }
 /* ===== オフコートの記事詳細シート（2026-11-28）=====
@@ -4616,7 +4840,7 @@ var topSheetItems=[];
 var pastTopSheetItems=[];
 function gossipSheetItemFor(n){
   var p=articleDispParts(n);
-  var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+  var timeStr=p.hasTime?articleTimeLabel(p.hh,p.mm):"";
   var gg=gossipGenreOf(n);
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
     chip:'<span class="genre-chip">'+(gg?GOSSIP_GENRE_LABEL[state.lang][gg]:CAT_LABEL[state.lang].gossip)+'</span>',
@@ -4672,7 +4896,7 @@ function noteBylineHTML(){
 var featureSheetItems=[];
 function featureSheetItemFor(n){
   var p=articleDispParts(n);
-  var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+  var timeStr=p.hasTime?articleTimeLabel(p.hh,p.mm):"";
   return {id:String(n.id||""),y:p.y,mo:p.mo,d:p.d,
     chip:'<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>',
     title:phraseHTML(n.title),url:articlePrimaryUrl(n),time:timeStr,
@@ -4689,7 +4913,7 @@ function featureSheetItemFor(n){
 function featureArticleHTML(n,sheetIdx){
   var sumText=roomSummary(n.body,n.title,300);
   return '<article class="feature-item'+(articleIsRead(n)?' is-read':'')+'" id="feature-art-'+n.id+'" data-feature-sheet-idx="'+sheetIdx+'" role="button" tabindex="0" aria-haspopup="dialog">'
-    +'<div class="feature-meta">'+articleNewDotHTML(n)+'<span class="feature-src">'+String(n.media||n.src||"")+'</span><span class="feature-date">'+fullDate(n)+'</span></div>'
+    +'<div class="feature-meta"><span class="feature-date">'+articleNewDotHTML(n)+fullDate(n)+'</span><span class="feature-src">'+String(n.media||n.src||"")+'</span></div>'
     +'<h4>'+phraseHTML(n.title)+'</h4>'
     +(sumText?'<p class="feature-summary">'+sumText+'</p>':'')
     +(n.note?'<p class="feature-note">'+noteBylineHTML()+escapeHtml(n.note)+'</p>':'')
@@ -4899,8 +5123,9 @@ function renderDigest(){
      追加し、10件上限を守るため最古の 11/19 バレット（past記事）の top を外して
      過去のTOP NEWSへ回した（記事自体はフィード・チーム詳細に残る）
      2026-11-26（TK指摘）：feed.json のマージで対象が17〜18件に膨らみ上限が効いて
-     いなかったため、表示側で先頭10件に切り、溢れた分は過去のTOP NEWSへ回すよう変更 */
-  var list=digestCandidates().slice(0,5);
+     いなかったため、表示側で先頭10件に切り、溢れた分は過去のTOP NEWSへ回すよう変更
+     2026-12-12（TK決定）：表示上限を5件から3件に変更。溢れた分は過去のTOP NEWSへ */
+  var list=digestCandidates().slice(0,3);
   /* 並びは日付＋時刻の新しい順（時間順）。行形式は全件共通（TK指示 2026-11-26）：
      通し番号（01〜）と先頭1件の強調カードは廃止し、1行目を小さいメタ行
      （左に日付、右端に出典リンク）、2行目を見出し（全幅）にする。改行は
@@ -4928,15 +5153,15 @@ bindShareDelegation(document.getElementById("feedCard"));
    ARTICLES に入らないため対象外。カードの型はフィード／チーム詳細／ゴシップと
    完全に同一（articleHTML の3行構成：日付＋チーム略称／見出し／出典＋分類チップ）に統一する */
 function pastTopArticles(){
-  /* 現在TOP NEWSに表示中の先頭7件は「過去」ではないので除く */
-  var shown=digestCandidates().slice(0,5);
+  /* 現在TOP NEWSに表示中の先頭3件は「過去」ではないので除く */
+  var shown=digestCandidates().slice(0,3);
   return activeArticles().filter(function(n){
     if(n.provisional)return false;
     if(n.cat!=="important")return false;
     if(n.s!=="confirmed"&&n.s!=="almost")return false;
-    if(n.past)return n.top!==true;
+    if(n.past)return shown.indexOf(n)===-1;
     if(n.noTop===true)return true;
-    /* 上限7件から溢れた掲載対象（8件目以降）も過去のTOP NEWSへ回す */
+    /* 上限3件から溢れた掲載対象（4件目以降）も過去のTOP NEWSへ回す */
     return shown.indexOf(n)===-1;
   }).sort(cmpArticleNewFirst);
 }
@@ -5976,7 +6201,7 @@ function roomFlowItems(abbr){
        （ts があれば表示タイムゾーンへ変換後の日付・時刻になる） */
     var p=articleDispParts(n);
     var mins=p.hasTime?(p.hh*60+p.mm):-1;
-    var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+    var timeStr=p.hasTime?articleTimeLabel(p.hh,p.mm):"";
     /* 公式スタンプは「分類チップが公式発表になる記事」だけに付ける
        （確定の公式発表のみ。仮分類・チーム情報・ゴシップは対象外） */
     var official=!n.provisional&&n.cat!=="teaminfo"&&n.cat!=="gossip"&&n.s==="confirmed";
@@ -6004,7 +6229,7 @@ function roomFlowItems(abbr){
   (roomDensity==="less"?[]:roomFeatureArticles(abbr)).forEach(function(n){
     var p=articleDispParts(n);
     var mins=p.hasTime?(p.hh*60+p.mm):-1;
-    var timeStr=p.hasTime?ampmLabel(p.hh,p.mm):"";
+    var timeStr=p.hasTime?articleTimeLabel(p.hh,p.mm):"";
     items.push({id:String(n.id||""),day:p.y*10000+p.mo*100+p.d,y:p.y,mo:p.mo,d:p.d,mins:mins,ord:n.ord,
       chip:'<span class="cat-chip cat-feature">'+CAT_LABEL[state.lang].feature+'</span>',
       title:phraseHTML(n.title),roomTitle:null,
@@ -7832,19 +8057,9 @@ if(feedSuggestEl){
     applyFeedSuggest(b.getAttribute("data-suggest"));
   });
 }
-/* チーム検索（TEAMS見出し下のグレー欄）：入力のたびに state.q へ反映し、
-   renderGrid がチーム名（日英・略称・正式名）で30行を絞り込む。
-   検索文字列は保存しない（開くたびに空欄から始める） */
-var teamSearchInput=document.getElementById("teamSearchInput");
-if(teamSearchInput){
-  teamSearchInput.addEventListener("input",function(){
-    state.q=teamSearchInput.value;
-    renderGrid();
-  });
-}
 /* お気に入りフィルターのトグル：押すたびに ON／OFF を切り替え、選択中は
    他のフィルターと同じ塗り（.seg button.active）＋星の塗りで状態を示す。
-   状態は保存しない（開くたびにOFFから始める。検索・期間と同じ扱い） */
+   状態は保存しない（開くたびにOFFから始める。期間フィルターと同じ扱い） */
 var favOnlyBtn=document.getElementById("favOnlyBtn");
 if(favOnlyBtn){
   favOnlyBtn.addEventListener("click",function(){
@@ -8381,7 +8596,7 @@ function formatFeedDate(d){
   if(!p)return "";
   if(state.lang==="en"){
     var months=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-    return months[p.mo-1]+" "+p.d+" "+ampmLabel(p.hh,p.mm);
+    return months[p.mo-1]+" "+p.d+" "+articleTimeLabel(p.hh,p.mm);
   }
   return p.mo+"/"+p.d+" "+hhmm24(p.hh,p.mm);
 }
@@ -9642,6 +9857,47 @@ function hit(k){try{fetch("https://abacus.jasoncameron.dev/hit/"+NS+"/"+k,{keepa
 hit("opens");
 try{if(!localStorage.getItem("nbaBeatCounted1")){localStorage.setItem("nbaBeatCounted1","1");hit("devices");}}catch(e){}
 }catch(e){}})();
+</script>
+
+<script>
+/* v82: モバイルだけヘッダー操作系をマストヘッドへDOM移動して1段化する。
+   CSS orderは使わない（iOSのDOM順問題回避）。PC幅に戻ったら元の場所へ戻す。 */
+(function(){
+  var row=document.querySelector(".masthead-row");
+  var title=document.querySelector(".masthead-title");
+  var door=document.getElementById("editorDoorBtn");
+  var controls=document.getElementById("refreshBar");
+  var status=document.getElementById("refreshStatus");
+  var refresh=document.getElementById("refreshBtn");
+  var notices=document.getElementById("noticesBtn");
+  var settings=document.getElementById("settingsToggle");
+  if(!row||!title||!door||!controls||!status||!refresh||!notices||!settings)return;
+  var brand=document.createElement("div");brand.className="masthead-brand";
+  var bar=document.createElement("div");bar.className="masthead-controls";
+  var mq=window.matchMedia("(max-width:760px)");
+  var mobile=false;
+  function place(){
+    if(mq.matches&&!mobile){
+      mobile=true;
+      row.appendChild(brand);row.appendChild(bar);
+      brand.appendChild(title);brand.appendChild(status);
+      bar.appendChild(refresh);bar.appendChild(notices);bar.appendChild(settings);bar.appendChild(door);
+      document.body.classList.add("v82-one-row");
+    }else if(!mq.matches&&mobile){
+      mobile=false;
+      row.appendChild(title);row.appendChild(door);
+      var firstBar=controls.querySelector(".theme-bar");
+      [status,refresh,notices,settings].forEach(function(el){
+        if(firstBar)controls.insertBefore(el,firstBar);else controls.appendChild(el);
+      });
+      brand.remove();bar.remove();
+      document.body.classList.remove("v82-one-row");
+    }
+  }
+  if(mq.addEventListener)mq.addEventListener("change",place);
+  else if(mq.addListener)mq.addListener(place);
+  place();
+})();
 </script>
 </body>
 </html>
