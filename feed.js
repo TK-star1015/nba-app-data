@@ -1,6 +1,22 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261212-adam-silver-expansion-progress",
+   "level": "reported",
+   "teams": [],
+   "headline": "アダム・シルバー、ラスベガスとシアトルの拡張は「大きな進展」　2029-30季開始を目標に",
+   "headlineEn": "Adam Silver says 'tremendous progress' on Las Vegas, Seattle expansion; 2029-30 targeted",
+   "date": "2026-12-12",
+   "time": "10:56",
+   "ts": "2026-12-12T10:56:59+09:00",
+   "sourceName": "USA TODAY",
+   "url": "https://www.usatoday.com/story/sports/nba/2026/12/11/commissioner-adam-silver-nba-commissioner-seattle-las-vegas/93200907007/",
+   "category": "話題",
+   "top": false,
+   "summary": "アダム・シルバーコミッショナーはNBAカップ決勝前の会見で、ラスベガスとシアトルへの拡張について「両都市とも大きな進展があった」と述べた。両球団とも2029-30シーズンの開始を目標とし、17日（木）の理事会では拡張が議題になるものの、最終投票は行われない見通し。シアトルではスーパーソニックスの歴史・記録の返還についてサンダー側とも話し合っているという。",
+   "summaryEn": "Commissioner Adam Silver said before the NBA Cup final that the league has made 'tremendous progress' toward expansion in both Las Vegas and Seattle. The NBA is targeting the 2029-30 season for both teams to begin play, and while expansion is on the agenda at Wednesday's Board of Governors meeting, Silver does not expect a final vote. He has also spoken with Thunder owner Clay Bennett about returning SuperSonics history to Seattle."
+  },
+  {
    "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
    "date": "2026-12-12",
    "time": "10:15",
@@ -2661,6 +2677,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T10:19:36+09:00",
+ "updatedAt": "2026-12-12T11:08:06+09:00",
  "version": 1
 };
