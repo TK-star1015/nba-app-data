@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-13T02:45:00+09:00",
- "edition": "2026-12-12_12_45PM",
+ "updatedAt": "2026-12-13T03:00:00+09:00",
+ "edition": "2026-12-12_01_00PM",
  "teams": {
   "MIL": [
    {
@@ -472,6 +472,14 @@
     "status": "Questionable",
     "reason": "Left Knee Soreness",
     "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": "テレンス・シャノンJr.",
+    "nameEn": "Terrence Shannon Jr",
+    "status": "Questionable",
+    "reason": "Left Wrist Contusion",
+    "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-13"
    }
   ],
