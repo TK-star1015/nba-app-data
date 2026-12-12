@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261212-deaaron-fox-hamstring-cup-final-exit",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディアロン・フォックス、右ハムストリングの負傷でNBAカップ決勝を途中退場し戻らず",
+      "headlineEn": "De'Aaron Fox exits NBA Cup final with right hamstring injury, will not return",
+      "date": "2026-12-12",
+      "time": "11:48",
+      "ts": "2026-12-12T11:48:59+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/deaaron-fox-injury-headed-to-locker-room-543190",
+      "reporter": "Matthew Tynan",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのディアロン・フォックスは12日（土）のNBAカップ決勝セルティックス戦で、レイアップの際に右ハムストリングを痛めてロッカールームへ下がり、そのまま戻らないことが決まった。離脱期間や診断の詳細はまだ報じられていない。",
+      "summaryEn": "Spurs guard De'Aaron Fox hurt his right hamstring on a layup attempt in Saturday's NBA Cup final against the Celtics, retreated to the locker room and was ruled out for the rest of the game. No diagnosis or absence timeline has been reported yet."
+    },
+    {
       "id": "gh-20261212-adam-silver-expansion-progress",
       "level": "reported",
       "teams": [],
@@ -2272,6 +2291,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T11:22:43+09:00",
+  "updatedAt": "2026-12-12T11:53:08+09:00",
   "version": 1
 };
