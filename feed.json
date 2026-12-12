@@ -242,19 +242,19 @@
     {
       "id": "gh-20261213-deandre-ayton-questionable-hornets",
       "date": "2026-12-13",
-      "time": "02:15",
-      "ts": "2026-12-13T02:15:00+09:00",
+      "time": "08:00",
+      "ts": "2026-12-13T08:00:00+09:00",
       "level": "official",
       "category": "怪我",
       "teams": [
         "WAS"
       ],
-      "headline": "ディアンドレ・エイトン、13日（日）ホーネッツ戦は出場微妙　体調不良",
-      "headlineEn": "Deandre Ayton questionable for Saturday vs. Hornets due to illness",
-      "summary": "ウィザーズのディアンドレ・エイトンが、体調不良のため米土曜（日本時間13日日曜）のホーネッツ戦で出場微妙（クエスチョナブル）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月12日午後0時15分版）に掲載された。",
-      "summaryEn": "The Wizards' Deandre Ayton has been newly listed as questionable for Saturday's game against Charlotte (Sunday JST) due to an illness. He was added in the NBA's official injury report (12:15 p.m. ET edition, Dec. 12).",
+      "headline": "ディアンドレ・エイトン、13日（日）ホーネッツ戦は出場可能へ　体調不良から回復",
+      "headlineEn": "Deandre Ayton available Saturday vs. Hornets after illness",
+      "summary": "ウィザーズのディアンドレ・エイトンは、体調不良で出場微妙（クエスチョナブル）とされていた米土曜（日本時間13日日曜）のホーネッツ戦について、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月12日午後6時版）で更新された。",
+      "summaryEn": "The Wizards' Deandre Ayton has been upgraded to available for Saturday's game against Charlotte (Sunday JST) after being listed as questionable due to an illness. The update came in the NBA's official injury report (6:00 p.m. ET edition, Dec. 12).",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_15PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
       "top": false,
       "minor": true
     },
@@ -2440,6 +2440,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T08:05:10+09:00",
+  "updatedAt": "2026-12-13T08:05:40+09:00",
   "version": 1
 }
