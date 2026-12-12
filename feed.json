@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261212-jayson-tatum-nba-cup-mvp",
+      "level": "reported",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、NBAカップMVPに選出　メディア票20票中17票を獲得",
+      "headlineEn": "Jayson Tatum named NBA Cup MVP, receiving 17 of 20 media votes",
+      "date": "2026-12-12",
+      "time": "13:53",
+      "ts": "2026-12-12T13:53:55+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-win-2026-nba-cup-jayson-tatum-named-mvp.html",
+      "reporter": "Rory Maher",
+      "category": "話題",
+      "top": false,
+      "summary": "セルティックスのジェイソン・テイタムがNBAカップMVPに選ばれた。メディア20人の投票で17票、ファン投票でも5票中3票を獲得し、残りの票はスパーズのビクター・ウェンバンヤマに入った。選考は決勝だけでなく、グループリーグとノックアウトステージを通じた成績が対象となった。",
+      "summaryEn": "Celtics forward Jayson Tatum was named NBA Cup MVP. He received 17 of 20 media votes and three of five fan votes, with Spurs center Victor Wembanyama receiving the other votes. The award was based on performance across group play and the knockout rounds, not just the final."
+    },
+    {
       "id": "gh-20261212-jerami-grant-return-bucks",
       "level": "reported",
       "teams": [
@@ -2355,6 +2374,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-12T12:47:00+09:00",
+  "updatedAt": "2026-12-12T13:57:46+09:00",
   "version": 1
 }
