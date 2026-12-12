@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261212-rss-pelicans-arena-renovation-talks",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ペリカンズ、本拠地スムージー・キング・センターの改修協議でルイジアナ州と対立",
+   "headlineEn": "Pelicans, Louisiana officials at impasse over Smoothie King Center renovation talks",
+   "date": "2026-12-12",
+   "time": "09:37",
+   "ts": "2026-12-12T09:37:09+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pelicans-state-officials-in-contentious-talks-over-arena-renovation-plan.html",
+   "reporter": "Rory Maher",
+   "category": "話題",
+   "top": false,
+   "summary": "ペリカンズとルイジアナ州は、州所有の本拠地スムージー・キング・センターの改修を巡る協議で行き詰まっていると報じられた。球団側は州のアリーナ管理機関（LSED）と数か月にわたり交渉を続けてきたという。",
+   "summaryEn": "The Pelicans and the state of Louisiana are reportedly at an impasse in negotiations to renovate the state-owned Smoothie King Center. Team officials have been negotiating for months with the Louisiana Stadium and Exposition District, which oversees the arena for the state."
+  },
+  {
    "id": "gh-20261212-wembanyama-harper-available-cup-final",
    "date": "2026-12-12",
    "time": "09:30",
@@ -2622,6 +2642,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-12T09:34:59+09:00",
+ "updatedAt": "2026-12-12T09:38:19.225956+09:00",
  "version": 1
 };
