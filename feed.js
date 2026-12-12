@@ -1,6 +1,44 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261213-draymond-green-out-cavaliers",
+   "date": "2026-12-13",
+   "time": "02:30",
+   "ts": "2026-12-13T02:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ドレイモンド・グリーン、13日（日）キャバリアーズ戦は欠場へ　右肩のインピンジメント",
+   "headlineEn": "Draymond Green downgraded to out Saturday vs. Cavaliers with right shoulder impingement",
+   "summary": "ウォリアーズのドレイモンド・グリーンが、右肩のインピンジメントのため米土曜（日本時間13日日曜）のキャバリアーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。",
+   "summaryEn": "The Warriors' Draymond Green will miss Saturday's game against Cleveland (Sunday JST) due to right shoulder impingement. He was downgraded from questionable to out in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
+   "id": "gh-20261213-deanthony-melton-probable-cavaliers",
+   "date": "2026-12-13",
+   "time": "02:30",
+   "ts": "2026-12-13T02:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場濃厚に　右腰の張り",
+   "headlineEn": "De'Anthony Melton upgraded to probable Saturday vs. Cavaliers with right low back tightness",
+   "summary": "ウォリアーズのディアンソニー・メルトンが、右腰の張りのため米土曜（日本時間13日日曜）のキャバリアーズ戦で出場濃厚（プロバブル）となった。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から格上げされた。",
+   "summaryEn": "The Warriors' De'Anthony Melton is now probable for Saturday's game against Cleveland (Sunday JST) despite right low back tightness. He was upgraded from questionable in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261213-deandre-ayton-questionable-hornets",
    "date": "2026-12-13",
    "time": "02:15",
@@ -2288,6 +2326,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T02:19:39+09:00",
+ "updatedAt": "2026-12-13T02:34:25+09:00",
  "version": 1
 };
