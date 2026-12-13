@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "gh-20261213-rss-plaschke-lakers-real-deal",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "「レイカーズは本物」プラシュケ氏が18勝6敗の好スタートを高評価",
+      "headlineEn": "Plaschke: 'The Lakers are the real deal' after 18-6 start",
+      "date": "2026-12-13",
+      "time": "21:00",
+      "ts": "2026-12-13T21:00:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/plaschke-surprise-columnist-knows-lakers-120000571.html",
+      "reporter": "Bill Plaschke",
+      "category": "分析",
+      "top": false,
+      "summary": "ロサンゼルス・タイムズのビル・プラシュケ氏はコラムで、開幕前の悲観的な予想を撤回し「このレイカーズは本物で、優勝も狙える」と評価した。チームは18勝6敗で62勝ペース、オフェンスはリーグ3位、ディフェンスは9位につけているという。",
+      "summaryEn": "Los Angeles Times columnist Bill Plaschke withdrew his preseason pessimism, writing that these Lakers are the real deal and can win it all. The team is 18-6, on a 62-win pace, with the league's third-ranked offense and ninth-ranked defense."
+    },
+    {
+      "id": "gh-20261213-kasparas-jakucionis-g-league-herd",
+      "level": "reported",
+      "minor": true,
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カスパラス・ヤクチョニス、少なくとも3試合をGリーグのウィスコンシン・ハードでプレーへ",
+      "headlineEn": "Kasparas Jakucionis to spend at least next three games with G League's Wisconsin Herd",
+      "date": "2026-12-13",
+      "sourceName": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-guard-kasparas-jakuionis-to-spend-time-in-the-g-league/93210441007/",
+      "category": "話題",
+      "top": false,
+      "summary": "バックスのカスパラス・ヤクチョニスは、出場機会を確保するため少なくとも次の3試合をGリーグ傘下のウィスコンシン・ハードでプレーする。テイラー・ジェンキンスHCが日本時間13日にメンフィスで説明した。ヤクチョニスは同日のハードの試合で29得点を記録している。",
+      "summaryEn": "Bucks guard Kasparas Jakucionis will spend at least his next three games with the G League's Wisconsin Herd to get playing time, head coach Taylor Jenkins explained in Memphis. Jakucionis scored 29 points for the Herd that day."
+    },
+    {
       "id": "gh-20261213-jalen-johnson-left-ankle-will-not-return",
       "level": "reported",
       "teams": [
@@ -682,14 +719,20 @@
       "teams": [
         "GSW"
       ],
-      "headline": "ドレイモンド・グリーン、13日（日）キャバリアーズ戦は欠場へ　右肩のインピンジメント",
-      "headlineEn": "Draymond Green downgraded to out Saturday vs. Cavaliers with right shoulder impingement",
-      "summary": "ウォリアーズのドレイモンド・グリーンが、右肩のインピンジメントのため米土曜（日本時間13日日曜）のキャバリアーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。",
-      "summaryEn": "The Warriors' Draymond Green will miss Saturday's game against Cleveland (Sunday JST) due to right shoulder impingement. He was downgraded from questionable to out in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12).",
+      "headline": "ドレイモンド・グリーン、13日（日）キャバリアーズ戦欠場　右肩は軽症でデイ・トゥ・デイ",
+      "headlineEn": "Draymond Green out Saturday vs. Cavaliers; right shoulder considered minor, day-to-day",
+      "summary": "ウォリアーズのドレイモンド・グリーンが、右肩のインピンジメントのため米土曜（日本時間13日日曜）のキャバリアーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。スティーブ・カーHCは右肩のケガを軽いものとし、見通しはデイ・トゥ・デイだと説明している。",
+      "summaryEn": "The Warriors' Draymond Green will miss Saturday's game against Cleveland (Sunday JST) due to right shoulder impingement. He was downgraded from questionable to out in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12). Head coach Steve Kerr called the shoulder issue minor and Green's status day-to-day.",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
       "top": false,
-      "minor": true
+      "minor": true,
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/626200/draymond-green-shoulder-considered-day-to-day.php?amp"
+        }
+      ]
     },
     {
       "id": "gh-20261213-rss-spurs-notes-wembanyama-rebounding",
@@ -956,6 +999,10 @@
         {
           "label": "Hoops Rumors",
           "url": "https://www.hoopsrumors.com/2026/12/silver-discusses-expansion-sonics-cup-venues-nba-europe-trent.html"
+        },
+        {
+          "label": "Front Office Sports",
+          "url": "https://frontofficesports.com/article/nba-eyeing-expansion-las-vegas-seattle-2029/"
         }
       ]
     },
@@ -2228,6 +2275,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T17:23:01+09:00",
+  "updatedAt": "2026-12-13T21:29:42+09:00",
   "version": 1
 }
