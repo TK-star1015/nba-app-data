@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "id": "gh-20261213-keegan-murray-questionable-pelicans",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "ts": "2026-12-13T10:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "SAC"
+   ],
+   "top": false,
+   "minor": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
+   "headline": "キーガン・マレー、14日（月）ペリカンズ戦は出場微妙　左足首の負傷管理",
+   "headlineEn": "Keegan Murray questionable Sunday vs. Pelicans with left ankle injury management",
+   "summary": "キングスのキーガン・マレーは、米日曜（日本時間14日月曜）のペリカンズ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時版）に左足首の負傷管理として新規掲載された。マレーは今季序盤に左足首の負傷で7試合を欠場しており、レポートに復帰見通しは示されていない。",
+   "summaryEn": "The Kings' Keegan Murray is questionable for Sunday's game against New Orleans (Monday JST). He was newly listed with left ankle injury management in the NBA's official injury report (8:00 p.m. ET edition, Dec. 12). Murray missed seven games earlier this season with a left ankle injury, and the report gives no return outlook."
+  },
+  {
+   "id": "gh-20261213-joan-beringer-out-suns",
+   "date": "2026-12-13",
+   "time": "10:00",
+   "ts": "2026-12-13T10:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "MIN"
+   ],
+   "top": false,
+   "minor": true,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
+   "headline": "ジョアン・ベリンガー、13日（日）サンズ戦は欠場へ　左膝の痛みで2試合連続",
+   "headlineEn": "Joan Beringer out Saturday at Suns with left knee soreness, second straight absence",
+   "summary": "左膝の痛みで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジョアン・ベリンガーは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後8時版）で欠場（アウト）に変更された。ベリンガーは前戦のキングス戦も同じ痛みで欠場しており、2試合連続の欠場となる。",
+   "summaryEn": "The Timberwolves' Joan Beringer, who had been questionable with left knee soreness, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 12). Beringer also missed the previous game against Sacramento with the same soreness, making this his second straight absence."
+  },
+  {
    "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
    "date": "2026-12-13",
    "time": "09:45",
@@ -2516,6 +2554,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T09:49:42+09:00",
+ "updatedAt": "2026-12-13T10:10:29+09:00",
  "version": 1
 }
