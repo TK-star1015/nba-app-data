@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "date": "2026-12-14",
+   "time": "03:45",
+   "ts": "2026-12-14T03:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
+   "id": "gh-20261214-george-queta-out-nets",
+   "teams": [
+    "BOS"
+   ],
+   "minor": false,
+   "headline": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため",
+   "headlineEn": "Paul George and Neemias Queta out Sunday vs. Nets for rest",
+   "summary": "出場微妙（クエスチョナブル）となっていたセルティックスのポール・ジョージとネミアス・クエタは、米日曜（日本時間14日月曜）のネッツ戦をいずれも休養のため欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）で、2人とも欠場（アウト）に変更された。",
+   "summaryEn": "The Celtics' Paul George and Neemias Queta, who had been listed as questionable, have both been ruled out for Sunday's game against Brooklyn (Monday JST) for rest. Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13)."
+  },
+  {
+   "date": "2026-12-14",
+   "time": "03:45",
+   "ts": "2026-12-14T03:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
+   "id": "gh-20261214-hartenstein-out-raptors",
+   "teams": [
+    "OKC"
+   ],
+   "minor": false,
+   "headline": "アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため",
+   "headlineEn": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
+   "summary": "サンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
+   "summaryEn": "The Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13)."
+  },
+  {
    "id": "gh-20261214-leonard-miller-out-rockets",
    "date": "2026-12-14",
    "time": "03:00",
@@ -2423,6 +2461,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T03:10:09+09:00",
+ "updatedAt": "2026-12-14T03:55:05+09:00",
  "version": 1
 }
