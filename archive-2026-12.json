@@ -2,6 +2,173 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261211-yanic-niederhauser-out-rockets",
+      "date": "2026-12-11",
+      "time": "11:15",
+      "ts": "2026-12-11T11:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ヤニック・コナン・ニーダーハウザー、11日（金）ロケッツ戦は欠場へ　右足指の負傷管理",
+      "headlineEn": "Yanic Konan Niederhauser out Thursday vs. Rockets with right toe injury management",
+      "summary": "クリッパーズのヤニック・コナン・ニーダーハウザーが、右足指の負傷管理のため米木曜（日本時間11日金曜）のロケッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後9時15分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。",
+      "summaryEn": "The Clippers' Yanic Konan Niederhauser will miss Thursday's game against Houston (Friday JST) due to right toe injury management. He was downgraded from questionable to out on the NBA's official injury report (9:15 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_15PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261210-lauri-markkanen-questionable-lakers",
+      "date": "2026-12-11",
+      "time": "10:45",
+      "ts": "2026-12-11T10:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ラウリ・マルカネン、11日（金）レイカーズ戦は出場可能へ　右手骨折から復帰へ",
+      "headlineEn": "Lauri Markkanen available Thursday at Lakers, set to return from right hand fracture",
+      "summary": "ジャズのラウリ・マルカネン（右手骨折）が、米木曜（日本時間11日金曜）のレイカーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後8時45分版）でステータスが変更されたものである。",
+      "summaryEn": "Utah's Lauri Markkanen (right hand fracture) has been upgraded from questionable to available for Thursday's game at the Lakers (Friday JST). His status was changed on the NBA's official injury report (8:45 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-gary-payton-ii-available-nuggets",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "ts": "2026-12-11T10:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ゲイリー・ペイトン2世、11日（金）ナゲッツ戦は出場可能へ　左膝の関節液貯留・腫れ",
+      "headlineEn": "Gary Payton II available Thursday vs. Nuggets with left knee effusion",
+      "summary": "ウォリアーズのゲイリー・ペイトン2世（左膝の関節液貯留・腫れ）が、米木曜（日本時間11日金曜）のナゲッツ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後8時版）でステータスが変更されたものである。",
+      "summaryEn": "Golden State's Gary Payton II (left knee effusion/swelling) has been upgraded from questionable to available for Thursday's game against Denver (Friday JST). His status was changed on the NBA's official injury report (8:00 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_08_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-kennard-questionable-thunder",
+      "date": "2026-12-11",
+      "time": "09:45",
+      "ts": "2026-12-11T09:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ルーク・ケナード、11日（金）サンダー戦を欠場　頸部・胸部の痛み",
+      "headlineEn": "Luke Kennard out Thursday vs. Thunder with cervical thoracic soreness",
+      "summary": "サンズのルーク・ケナードが、頸部・胸部の痛みのため米木曜（日本時間11日金曜）のサンダー戦を欠場することになった。当初は出場微妙（クエスチョナブル）だったが、NBA公式インジャリーレポート（米東部時間12月10日午後7時45分版）で欠場（アウト）に変更された。",
+      "summaryEn": "Phoenix's Luke Kennard will miss Thursday's game against Oklahoma City (Friday JST) due to cervical thoracic soreness. He was initially questionable, but the NBA's official injury report (7:45 p.m. ET edition, Dec. 10) downgraded him to out.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-butler-moody-reevaluated-january",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラーとモーゼス・ムーディー、1月に再評価へ　バトラーは数週間以内に練習の一部参加見通し",
+      "headlineEn": "Jimmy Butler and Moses Moody to be reevaluated in January; Butler expected to join parts of practice in coming weeks",
+      "date": "2026-12-11",
+      "time": "09:27",
+      "ts": "2026-12-11T09:27:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jimmy-butler-moses-moody-to-be-reevaluated-in-january.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ウォリアーズは、右ACL断裂から回復中のジミー・バトラーが個人のオンコート・ワークアウトの範囲と強度を拡大し、数週間以内にチーム練習の一部へ参加する見通しだと発表した。リハビリは順調で、次の更新は1月に行われる。左膝蓋腱断裂から回復中のモーゼス・ムーディーは水曜の練習の一部に参加し、今後数週間で練習量を増やす予定で、復帰時期は未定のまま1月に再評価される。",
+      "summaryEn": "The Warriors announced that Jimmy Butler, recovering from a torn right ACL, has expanded the scope and intensity of his individual on-court workouts and is expected to begin participating in parts of team practices in the coming weeks. His rehabilitation is progressing well, with another update planned in January. Moses Moody, recovering from a torn left patellar tendon, went through portions of Wednesday's practice and will ramp up his workload in the coming weeks, with no return timeline and another update in January.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261211-washington-clayton-available-blazers",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "ts": "2026-12-11T09:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "DAL",
+        "MIA"
+      ],
+      "headline": "P.J.・ワシントンとウォルター・クレイトンJr.、11日（金）ブレイザーズ戦は出場可能へ　ヤニス・アデトクンボ、11日（金）キャバリアーズ戦は出場可能へ　左足指の痛み",
+      "headlineEn": "P.J. Washington, Walter Clayton Jr. available Thursday vs. Trail Blazers; Giannis Antetokounmpo available Thursday vs. Cavaliers with left toe soreness",
+      "summary": "マーベリックスのP.J.・ワシントン（体調不良）とウォルター・クレイトンJr.（左膝の捻挫）が、米木曜（日本時間11日金曜）のブレイザーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後7時版）で、両名のステータスが変更されたものである。 ヒートのヤニス・アデトクンボ（左足指の痛み）が、米木曜（日本時間11日金曜）のキャバリアーズ戦で出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後7時版）でステータスが変更されたものである。",
+      "summaryEn": "Dallas' P.J. Washington (illness) and Walter Clayton Jr. (left knee sprain) have been upgraded from questionable to available for Thursday's game against Portland (Friday JST). Both statuses were changed on the NBA's official injury report (7:00 p.m. ET edition, Dec. 10). Miami's Giannis Antetokounmpo (left toe soreness) has been upgraded from probable to available for Thursday's game against Cleveland (Friday JST). His status was changed on the NBA's official injury report (7:00 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_07_00PM.pdf",
+      "top": false,
+      "minor": true,
+      "roomHeads": {
+        "DAL": "P.J.・ワシントンとウォルター・クレイトンJr.、11日（金）ブレイザーズ戦は出場可能へ",
+        "MIA": "ヤニス・アデトクンボ、11日（金）キャバリアーズ戦は出場可能へ　左足指の痛み"
+      },
+      "roomHeadsEn": {
+        "DAL": "P.J. Washington, Walter Clayton Jr. available Thursday vs. Trail Blazers",
+        "MIA": "Giannis Antetokounmpo available Thursday vs. Cavaliers with left toe soreness"
+      }
+    },
+    {
+      "id": "gh-20261210-klay-thompson-side-work",
+      "level": "official",
+      "teams": [
+        "MIA",
+        "CLE",
+        "TOR"
+      ],
+      "headline": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫　マリーク・トーマスは欠場　RJ・バレット、11日（金）バックス戦は出場可能へ　復帰に向けたコンディション調整　エバン・モーブリー、11日（金）ヒート戦は出場可能へ　左足親指の捻挫",
+      "headlineEn": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain; Meleek Thomas out; RJ Barrett available Thursday at Bucks in return-to-competition reconditioning; Evan Mobley available Thursday at Heat with left great toe sprain",
+      "date": "2026-12-11",
+      "time": "08:45",
+      "ts": "2026-12-11T08:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_45PM.pdf",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "ヒートのクレイ・トンプソン（左足首の捻挫）が、NBA公式インジャリーレポートで出場微妙から出場可能（アベイラブル）に格上げされた。ペイサーズ戦で左足首をひねって途中退場し、前日の練習は別メニューで調整していた。キャバリアーズではマリーク・トーマス（体調不良）が出場困難から欠場（アウト）に格下げされた（米東部時間12月10日午後6時45分版）。 ラプターズのRJ・バレット（復帰に向けたコンディション調整）が、NBA公式インジャリーレポート（米東部時間12月10日午後6時45分版）で出場微妙から出場可能（アベイラブル）に格上げされた。右ハムストリングの肉離れで離脱し、水曜の練習にはフル参加していた。米木曜（日本時間11日金曜）のバックス戦で復帰できる見通しとなった。 キャバリアーズのエバン・モーブリー（左足親指の捻挫）が、NBA公式インジャリーレポート（米東部時間12月10日午後6時45分版）で出場見込みから出場可能（アベイラブル）に格上げされた。米木曜（日本時間11日金曜）のヒート戦に出場できる見通しとなった。",
+      "summaryEn": "Miami's Klay Thompson (left ankle sprain) was upgraded from questionable to available on the NBA's official injury report for Thursday's game against Cleveland. He had exited against Indiana after rolling his left ankle and worked off to the side at the previous day's practice. For Cleveland, Meleek Thomas (illness) was downgraded from doubtful to out (6:45 p.m. ET edition, Dec. 10). Toronto's RJ Barrett (return to competition reconditioning) was upgraded from questionable to available on the NBA's official injury report (6:45 p.m. ET edition, Dec. 10). He had missed time with a right hamstring strain and practiced in full on Wednesday, and is now set to return Thursday at Milwaukee (Friday JST). Cleveland's Evan Mobley (left great toe sprain) was upgraded from probable to available on the NBA's official injury report (6:45 p.m. ET edition, Dec. 10) for Thursday's game at Miami (Friday JST).",
+      "roomHeads": {
+        "MIA": "クレイ・トンプソン、11日（金）キャバリアーズ戦は出場可能へ　左足首の捻挫",
+        "CLE": "マリーク・トーマス、11日（金）ヒート戦は欠場　体調不良　エバン・モーブリー、11日（金）ヒート戦は出場可能へ　左足親指の捻挫",
+        "TOR": "RJ・バレット、11日（金）バックス戦は出場可能へ　復帰に向けたコンディション調整"
+      },
+      "roomHeadsEn": {
+        "MIA": "Klay Thompson available Thursday vs. Cavaliers with left ankle sprain",
+        "CLE": "Meleek Thomas out Thursday at Heat with illness; Evan Mobley available Thursday at Heat with left great toe sprain",
+        "TOR": "RJ Barrett available Thursday at Bucks in return-to-competition reconditioning"
+      },
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/klay-thompson-injury-working-on-side-542882"
+        }
+      ]
+    },
+    {
       "id": "gh-20261211-matkovic-jordan-questionable-nets",
       "date": "2026-12-11",
       "time": "08:30",
