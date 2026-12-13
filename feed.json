@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261214-franz-wagner-reevaluated-7-10-days",
+      "level": "rumor",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "フランツ・ワグナー、左足首捻挫で7〜10日後に再評価へ　MRIで大きな損傷なし",
+      "headlineEn": "Franz Wagner to be reevaluated in 7-to-10 days with left ankle sprain, MRI shows no major injury",
+      "date": "2026-12-14",
+      "time": "06:25",
+      "ts": "2026-12-14T06:25:02+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/franz-wagner-suffers-left-ankle-sprain-saturday.html",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのフランツ・ワグナーは左足首捻挫のため、7〜10日後に再評価を受ける見通しだと、ESPNのシャムズ・シャラニア記者が報じた。MRI検査では大きな損傷は確認されなかったという。今季は平均24.7得点、7.7アシスト、6.7リバウンドを記録している。",
+      "summaryEn": "Orlando Magic star Franz Wagner will be reevaluated in 7-to-10 days with a left ankle sprain, ESPN's Shams Charania reported. An MRI showed no major injury. Wagner is averaging 24.7 points, 7.7 assists and 6.7 rebounds this season."
+    },
+    {
       "id": "gh-20261213-keegan-murray-questionable-pelicans",
       "date": "2026-12-14",
       "time": "06:15",
@@ -2263,6 +2282,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T06:25:06+09:00",
+  "updatedAt": "2026-12-14T06:28:33+09:00",
   "version": 1
 }
