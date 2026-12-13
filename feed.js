@@ -1,55 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261212-gossip-tatum-george-hairline-handshake",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ポール・ジョージとジェイソン・テイタム、名物「生え際チェック」ハンドシェイクを披露",
-      "headlineEn": "Paul George and Jayson Tatum show off their 'hairline check' handshake",
-      "summary": "NBAカップ優勝後のNBA on Prime出演で、2人は試合前の名物ハンドシェイクを披露した。テイタムが髪型を指し、ジョージがのぞき込んで生え際を見比べるような仕草が恒例になっている。",
-      "summaryEn": "After winning the NBA Cup, the pair showed their signature pregame handshake on NBA on Prime. Tatum points to his haircut while George leans in as if comparing their hairlines.",
-      "date": "2026-12-12",
-      "sourceName": "NBA on Prime (YouTube)",
-      "url": "https://www.youtube.com/watch?v=dTWZvrI-96s",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-angel-reese-orlando",
-      "level": "gossip",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.の背番号34ジャージでオーランドに登場",
-      "headlineEn": "Angel Reese turns heads in Orlando wearing Wendell Carter Jr.'s No. 34 jersey",
-      "summary": "リースは12月10日のマジック対ブルズ戦をコートサイドで観戦し、恋人カーターJr.の黒い背番号34ジャージを着用した。長袖シャツやニーハイブーツと合わせたオールブラックのコーデが注目された。",
-      "summaryEn": "Reese sat courtside for the Magic-Bulls game on Dec. 10 wearing boyfriend Carter Jr.'s black No. 34 jersey. Her all-black look, paired with a long-sleeved shirt and knee-high boots, drew attention.",
-      "date": "2026-12-12",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/onsi/athlete-lifestyle/angel-reese-turns-heads-in-orlando-with-nod-to-boyfriend-wendell-carter-jr",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-sga-tunnel-vision",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "シェイ・ギルジャス＝アレクサンダー、学生デザイナーに奨学金　優勝作は2027年に着用へ",
-      "headlineEn": "Shai Gilgeous-Alexander funds student design grants, winning looks debut in 2027",
-      "summary": "SGA財団とリーバイスの「Tunnel Vision」は2大学の学生デザイナーに計3万5000ドルの奨学金を授与する。各大学の優勝作は2027年シーズンに彼の試合前コーデとして登場する予定だ。",
-      "summaryEn": "The SGA Foundation and Levi's Tunnel Vision program will award $35,000 in grants to student designers at two universities. Each school's winning outfit will join his pregame wardrobe rotation in 2027.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T22:00:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/oklahoma-city-thunder/shai-gilgeous-alexander-tunnel-vision-student-design-grants",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
       "date": "2026-12-13",
       "time": "10:30",
@@ -86,6 +37,26 @@ window.NBA_FEED = {
       "headlineEn": "Jusuf Nurkic and Svi Mykhailiuk available Saturday vs. Nuggets",
       "summary": "体調不良で出場微妙（クエスチョナブル）となっていたジャズのユスフ・ヌルキッチと、左ふくらはぎの肉離れで出場微妙だったスビ・ミハイリュクは、米土曜（日本時間13日日曜）のナゲッツ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で、いずれも出場可能（アベイラブル）に変更された。",
       "summaryEn": "The Jazz's Jusuf Nurkic, who had been questionable with an illness, and Svi Mykhailiuk, who had been questionable with a left calf strain, are both available for Saturday's game against Denver (Sunday JST). Both were upgraded to available in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12)."
+    },
+    {
+      "id": "gh-20261213-cavs-meleek-thomas-starts-watson-bench",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ルーキー・マリーク・トーマスを先発起用　ペイトン・ワトソンはベンチへ",
+      "headlineEn": "Cavaliers start rookie Meleek Thomas, move Peyton Watson to bench",
+      "date": "2026-12-13",
+      "time": "10:18",
+      "ts": "2026-12-13T10:18:27+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-start-meleek-thomas-over-peyton-watson-saturday.html",
+      "reporter": "Chris Fedor",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "10勝14敗と苦しむキャバリアーズは13日（日）のウォリアーズ戦で先発を変更し、ルーキーガードのマリーク・トーマスを起用、加入後20試合すべて先発だったペイトン・ワトソンをベンチに回した。ケニー・アトキンソンHCはトーマスの明るさが現状の助けになるとし、ワトソンには控えでより自由にプレーさせたい考えだという。ジェイロン・タイソンも出場時間が大幅に減るか、ローテーション外になる可能性があると地元記者が伝えた。",
+      "summaryEn": "The 10-14 Cavaliers changed their starting lineup for Saturday's game against Golden State, inserting rookie guard Meleek Thomas and moving Peyton Watson, who had started his first 20 games with Cleveland, to the bench. Head coach Kenny Atkinson said Thomas's upbeat personality helps where the team is right now and hopes Watson will have more freedom to make plays with the reserves. Jaylon Tyson might also see his minutes drastically reduced or be pulled from the rotation entirely, per a local report."
     },
     {
       "id": "gh-20261213-keegan-murray-questionable-pelicans",
@@ -259,6 +230,25 @@ window.NBA_FEED = {
       "minor": true
     },
     {
+      "id": "gh-20261213-deandre-ayton-questionable-hornets",
+      "date": "2026-12-13",
+      "time": "08:00",
+      "ts": "2026-12-13T08:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ディアンドレ・エイトン、13日（日）ホーネッツ戦は出場可能へ　体調不良から回復",
+      "headlineEn": "Deandre Ayton available Saturday vs. Hornets after illness",
+      "summary": "ウィザーズのディアンドレ・エイトンは、体調不良で出場微妙（クエスチョナブル）とされていた米土曜（日本時間13日日曜）のホーネッツ戦について、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月12日午後6時版）で更新された。",
+      "summaryEn": "The Wizards' Deandre Ayton has been upgraded to available for Saturday's game against Charlotte (Sunday JST) after being listed as questionable due to an illness. The update came in the NBA's official injury report (6:00 p.m. ET edition, Dec. 12).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261213-tobias-harris-season-debut-sunday",
       "level": "reported",
       "teams": [
@@ -356,6 +346,148 @@ window.NBA_FEED = {
           "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/murphy-poole-expected-to-debut-vs-boston"
         }
       ]
+    },
+    {
+      "id": "gh-20261213-gary-trent-jr-out-grizzlies",
+      "date": "2026-12-13",
+      "time": "06:00",
+      "ts": "2026-12-13T06:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "ゲイリー・トレントJr.、13日（日）グリズリーズ戦も欠場へ　左内転筋の痛み",
+      "headlineEn": "Gary Trent Jr. out Saturday vs. Grizzlies with left adductor soreness",
+      "summary": "バックスのゲイリー・トレントJr.が、左内転筋の痛みのため米土曜（日本時間13日日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後4時版）で、出場微妙から欠場に変更された。11日（金）のラプターズ戦も同じ理由で欠場と発表されていた。",
+      "summaryEn": "The Bucks' Gary Trent Jr. will miss Saturday's game against Memphis (Sunday JST) with left adductor soreness. He was downgraded from questionable to out on the NBA's official injury report (4 p.m. ET edition, Dec. 12). He had also been ruled out of Friday's game against Toronto (JST) for the same reason.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "level": "rumor",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "top": false,
+      "id": "gh-20261213-pelicans-porter-green-longterm-fischer",
+      "teams": [
+        "NOP"
+      ],
+      "category": "トレード",
+      "headline": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま",
+      "headlineEn": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates",
+      "summary": "ジェイク・フィッシャー記者によると、ペリカンズはマイケル・ポーターJr.とジェイレン・グリーンを長期契約で残す立場にある。ポーターJr.獲得後もハーブ・ジョーンズとベネディクト・マサリンが有力な放出候補である方針は変わらず、球団はザイオン・ウィリアムソンを中心に据える姿勢を維持しているという。",
+      "summaryEn": "Jake Fischer reports the Pelicans are positioned to give Michael Porter Jr. and Jalen Green long-term deals to stay in New Orleans. Herb Jones and Bennedict Mathurin remain strong trade candidates, and the team remains committed to building around Zion Williamson."
+    },
+    {
+      "level": "rumor",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "top": false,
+      "id": "gh-20261213-kings-nets-randle-sabonis-not-advanced-fischer",
+      "teams": [
+        "SAC",
+        "BKN"
+      ],
+      "category": "トレード",
+      "headline": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道",
+      "headlineEn": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer",
+      "summary": "ジェイク・フィッシャー記者によると、ジュリアス・ランドルとドマンタス・サボニスを軸とするキングスとネッツの協議は、トレードの具体的枠組みを含む段階には達していない。キングスはサボニスの対価にドラフト補償を求めているが、ネッツにとっては受け入れられない条件だという。",
+      "summaryEn": "Jake Fischer reports Kings-Nets discussions around a Julius Randle-for-Domantas Sabonis swap have not reached an advanced point including full trade frameworks. Sacramento is targeting draft compensation for Sabonis, which Fischer says is a non-starter for Brooklyn."
+    },
+    {
+      "level": "rumor",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "top": false,
+      "id": "gh-20261213-naz-reid-no-trade-request-fischer",
+      "teams": [
+        "CHA",
+        "SAC"
+      ],
+      "category": "トレード",
+      "headline": "ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず",
+      "headlineEn": "Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer",
+      "summary": "ジェイク・フィッシャー記者によると、ナズ・リードはホーネッツにトレードを要求しておらず、リードをキングスへ送ってドマンタス・サボニスを得る本格的な協議もない。一方で期限前にリードが市場に出る可能性は残り、他球団からの問い合わせも実際に来ているという。マイケル・スコット記者は、キングスに加えてナゲッツなどもリードに関心を示していると伝えている。",
+      "summaryEn": "Jake Fischer reports Naz Reid has not requested a trade from the Hornets and there have been no meaningful discussions about sending him to Sacramento for Domantas Sabonis. Reid could still be made available before the deadline, and teams are calling about him. Michael Scotto reports that the Nuggets, among others, are also interested in Reid in addition to the Kings.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nuggets-among-teams-interested-in-naz-reid/93196501007/"
+        }
+      ]
+    },
+    {
+      "level": "rumor",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "top": false,
+      "id": "gh-20261213-kon-knueppel-return-next-week-fischer",
+      "teams": [
+        "CHA"
+      ],
+      "category": "怪我",
+      "minor": true,
+      "headline": "コン・カニップル、ハムストリング負傷から来週にも復帰の可能性",
+      "headlineEn": "Kon Knueppel could return next week from hamstring injury",
+      "summary": "ジェイク・フィッシャー記者によると、ハムストリングの負傷で今季6分しか出場していないコン・カニップルは、早ければ来週にも復帰できる可能性がある。ホーネッツでは復帰が攻撃の安定につながることへの期待もあるという。",
+      "summaryEn": "Jake Fischer reports Kon Knueppel, who has played just six minutes this season due to a hamstring injury, could return as soon as next week. Charlotte hopes his return could help stabilize the offense."
+    },
+    {
+      "level": "rumor",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "top": false,
+      "id": "gh-20261213-dayron-sharpe-significant-interest-fischer",
+      "teams": [
+        "BKN"
+      ],
+      "category": "トレード",
+      "headline": "ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道",
+      "headlineEn": "Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price",
+      "summary": "ジェイク・フィッシャー記者によると、ネッツのセンター、デイロン・シャープにはリーグ内で強い関心が集まっている。ブルックリンは25歳のシャープに高い対価を設定しており、今季は平均4.0アシスト、1.8ターンオーバーなどキャリアハイの数字を残しているという。",
+      "summaryEn": "Jake Fischer reports Nets center Day’Ron Sharpe is generating significant interest around the league. Brooklyn has set a high asking price for the 25-year-old, who is averaging career highs including 4.0 assists against 1.8 turnovers per game."
+    },
+    {
+      "id": "gh-20261213-brook-lopez-first-round-pick-belief-fischer",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道",
+      "headlineEn": "Clippers believe they can land a first-round pick for Brook Lopez, per Fischer",
+      "date": "2026-12-13",
+      "time": "05:58",
+      "ts": "2026-12-13T05:58:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+      "reporter": "Jake Fischer",
+      "category": "トレード",
+      "top": false,
+      "summary": "ジェイク・フィッシャー記者によると、各球団がフロントコートの層を厚くしようとする中、クリッパーズはブルック・ロペスを放出すれば1巡目指名権を回収できると見ている。具体的な交渉相手や合意は報じられていない。",
+      "summaryEn": "According to Jake Fischer, with teams around the league looking to shore up their frontcourt depth, the Clippers believe they can bring back a first-round pick if they trade Brook Lopez. No specific suitor or agreement has been reported."
     },
     {
       "id": "gh-20261213-rss-nets-notes-murphy-cap-space",
@@ -479,25 +611,6 @@ window.NBA_FEED = {
       "minor": true
     },
     {
-      "id": "gh-20261213-deandre-ayton-questionable-hornets",
-      "date": "2026-12-13",
-      "time": "08:00",
-      "ts": "2026-12-13T08:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ディアンドレ・エイトン、13日（日）ホーネッツ戦は出場可能へ　体調不良から回復",
-      "headlineEn": "Deandre Ayton available Saturday vs. Hornets after illness",
-      "summary": "ウィザーズのディアンドレ・エイトンは、体調不良で出場微妙（クエスチョナブル）とされていた米土曜（日本時間13日日曜）のホーネッツ戦について、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月12日午後6時版）で更新された。",
-      "summaryEn": "The Wizards' Deandre Ayton has been upgraded to available for Saturday's game against Charlotte (Sunday JST) after being listed as questionable due to an illness. The update came in the NBA's official injury report (6:00 p.m. ET edition, Dec. 12).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
       "id": "gh-20261213-rss-spurs-notes-wembanyama-rebounding",
       "level": "rumor",
       "provisional": true,
@@ -593,6 +706,24 @@ window.NBA_FEED = {
       "top": false,
       "summary": "NBAカップ決勝でセルティックスがスパーズを攻略し、ビクター・ウェンバンヤマにはさらなる援護が必要なことが明らかになったとYahoo Sportsが分析した。決勝の敗戦を受け、スパーズの課題を問う内容となっている。",
       "summaryEn": "Yahoo Sports analyzed how Boston solved San Antonio in the NBA Cup final, arguing it became obvious Victor Wembanyama needs more help. The loss raised questions about the Spurs."
+    },
+    {
+      "id": "gh-20261212-yuki-kawamura-lisfranc-2-3-months",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、右足リスフラン靭帯部分断裂で全治2カ月半〜3カ月　手術は回避",
+      "headlineEn": "Yuki Kawamura out 2.5 to 3 months with partial Lisfranc tear, avoids surgery",
+      "date": "2026-12-12",
+      "time": "14:11",
+      "ts": "2026-12-12T14:11:27+09:00",
+      "sourceName": "バスケットボールキング",
+      "url": "https://news.yahoo.co.jp/articles/a6adc06ce109da7d07d90b63b7a85621cb83c416",
+      "category": "怪我",
+      "top": false,
+      "summary": "サンディエゴ・クリッパーズの河村勇輝は12日、開幕戦で負傷した右足についてリスフラン靭帯の部分断裂と足の親指の関節包断裂だと説明した。医師からは全治2カ月半から3カ月と言われているが、手術を免れたことで約1年の離脱は避けられた。ブーツなしのワークアウトは始めており、本人はあと1カ月後には試合に出たいと語った。",
+      "summaryEn": "San Diego Clippers guard Yuki Kawamura said on Dec. 12 that his right-foot injury from the season opener is a partial Lisfranc ligament tear and a torn joint capsule in his big toe. Doctors told him recovery will take two and a half to three months, but avoiding surgery spared him an absence of about a year. He has begun workouts without a boot and hopes to play again in about a month."
     },
     {
       "id": "gh-20261212-jayson-tatum-nba-cup-mvp",
@@ -970,6 +1101,55 @@ window.NBA_FEED = {
       "top": false,
       "summary": "デジョンテ・マレーはサンズでの初戦となったサンダー戦でベンチから18分出場し12得点を記録した。11月11日以来の実戦だったため、ジョーダン・オットHCは徐々に起用を増やし、当面は先発のコリン・ギレスピーとポイントガードの48分を分け合う形にする方針を示した。",
       "summaryEn": "Dejounte Murray came off the bench for 18 minutes and scored 12 points in his Suns debut against Oklahoma City. Because he had not played since November 11, head coach Jordan Ott plans to build him up gradually, initially offsetting him with starter Collin Gillespie to share the 48 minutes at point guard."
+    },
+    {
+      "id": "gh-20261212-gossip-tatum-george-hairline-handshake",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ポール・ジョージとジェイソン・テイタム、名物「生え際チェック」ハンドシェイクを披露",
+      "headlineEn": "Paul George and Jayson Tatum show off their 'hairline check' handshake",
+      "summary": "NBAカップ優勝後のNBA on Prime出演で、2人は試合前の名物ハンドシェイクを披露した。テイタムが髪型を指し、ジョージがのぞき込んで生え際を見比べるような仕草が恒例になっている。",
+      "summaryEn": "After winning the NBA Cup, the pair showed their signature pregame handshake on NBA on Prime. Tatum points to his haircut while George leans in as if comparing their hairlines.",
+      "date": "2026-12-12",
+      "sourceName": "NBA on Prime (YouTube)",
+      "url": "https://www.youtube.com/watch?v=dTWZvrI-96s",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-angel-reese-orlando",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.の背番号34ジャージでオーランドに登場",
+      "headlineEn": "Angel Reese turns heads in Orlando wearing Wendell Carter Jr.'s No. 34 jersey",
+      "summary": "リースは12月10日のマジック対ブルズ戦をコートサイドで観戦し、恋人カーターJr.の黒い背番号34ジャージを着用した。長袖シャツやニーハイブーツと合わせたオールブラックのコーデが注目された。",
+      "summaryEn": "Reese sat courtside for the Magic-Bulls game on Dec. 10 wearing boyfriend Carter Jr.'s black No. 34 jersey. Her all-black look, paired with a long-sleeved shirt and knee-high boots, drew attention.",
+      "date": "2026-12-12",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/onsi/athlete-lifestyle/angel-reese-turns-heads-in-orlando-with-nod-to-boyfriend-wendell-carter-jr",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-sga-tunnel-vision",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "シェイ・ギルジャス＝アレクサンダー、学生デザイナーに奨学金　優勝作は2027年に着用へ",
+      "headlineEn": "Shai Gilgeous-Alexander funds student design grants, winning looks debut in 2027",
+      "summary": "SGA財団とリーバイスの「Tunnel Vision」は2大学の学生デザイナーに計3万5000ドルの奨学金を授与する。各大学の優勝作は2027年シーズンに彼の試合前コーデとして登場する予定だ。",
+      "summaryEn": "The SGA Foundation and Levi's Tunnel Vision program will award $35,000 in grants to student designers at two universities. Each school's winning outfit will join his pregame wardrobe rotation in 2027.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T22:00:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/oklahoma-city-thunder/shai-gilgeous-alexander-tunnel-vision-student-design-grants",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261212-gossip-clark-robertson-courtside",
@@ -1786,157 +1966,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261211-matkovic-jordan-questionable-nets",
-      "date": "2026-12-11",
-      "time": "08:30",
-      "ts": "2026-12-11T08:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、11日（金）ネッツ戦は欠場へ　デアンドレ・ジョーダンは出場可能に",
-      "headlineEn": "Bennedict Mathurin, Karlo Matkovic out Thursday at Nets; DeAndre Jordan available",
-      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱の痛み）が、米木曜（日本時間11日金曜）のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後6時30分版）で、両名とも出場微妙（クエスチョナブル）から欠場（Out）に格下げされた。一方、体調不良で出場微妙だったデアンドレ・ジョーダンは出場可能（アベイラブル）に格上げされた。",
-      "summaryEn": "New Orleans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles soreness) will miss Thursday's game at Brooklyn (Friday JST). Both were downgraded from questionable to out on the NBA's official injury report (6:30 p.m. ET edition, Dec. 10). DeAndre Jordan, who had been questionable with an illness, was upgraded to available.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-dybantsa-questionable-pacers",
-      "date": "2026-12-11",
-      "time": "08:00",
-      "ts": "2026-12-11T08:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "AJ・ディバンサ、11日（金）ペイサーズ戦は出場可能に　体調不良から格上げ",
-      "headlineEn": "AJ Dybantsa available Thursday vs. Pacers after illness listing",
-      "summary": "ウィザーズのAJ・ディバンサが、体調不良で出場微妙（クエスチョナブル）とされていた米木曜（日本時間11日金曜）のペイサーズ戦で、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後6時版）でステータスが変更されたものである。ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靭帯修復手術）は同戦を欠場する。",
-      "summaryEn": "Washington's AJ Dybantsa has been upgraded from questionable to available for Thursday's game against Indiana (Friday JST) after being listed with an illness. His status was changed on the NBA's official injury report (6 p.m. ET edition, Dec. 10). Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are out for the game.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-knueppel-no-return-timeline",
-      "level": "reported",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "コン・カニップル、左ハムストリング負傷の復帰時期は未定とリーHC",
-      "headlineEn": "Kon Knueppel has no return timeline from left hamstring injury, coach Lee says",
-      "date": "2026-12-11",
-      "time": "07:37",
-      "ts": "2026-12-11T07:37:50+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/lee-knueppel-hamstring-lacks-return-timeline",
-      "reporter": "Charles Lee",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ホーネッツのチャールズ・リーHCは、左ハムストリングを痛めているコン・カニップルについて、復帰時期は未定だと明かした。カニップルはトレーニングキャンプを欠場し、11月4日のシーズンデビュー戦で同じ箇所を再負傷して以降、試合に出ていない。",
-      "summaryEn": "Hornets head coach Charles Lee said Kon Knueppel has no return timeline as he recovers from a left hamstring injury. Knueppel missed training camp, re-injured the hamstring in his season debut on November 4, and has not played since."
-    },
-    {
-      "id": "gh-20261211-adem-bona-available-pistons",
-      "date": "2026-12-11",
-      "time": "07:30",
-      "ts": "2026-12-11T07:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "アデム・ボナ、11日（金）ピストンズ戦は出場可能へ　頸椎の痛み",
-      "headlineEn": "Adem Bona available Thursday vs. Pistons with cervical spine soreness",
-      "summary": "76ersのアデム・ボナが、頸椎の痛みを抱えながらも米木曜（日本時間11日金曜）のピストンズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月10日午後5時30分版）で、出場見込み（Probable）から出場可能（Available）に格上げされた。",
-      "summaryEn": "The 76ers' Adem Bona is available for Thursday's game against Detroit (Friday JST) despite cervical spine soreness. He was upgraded from probable to available on the NBA's official injury report (5:30 p.m. ET edition, Dec. 10).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-jaylen-brown-not-quite-ready-nurse",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブラウン、左ハムストリングから復帰は「まだ少し早い」とナーセHC　ディーン・ウェイドもワークアウト",
-      "headlineEn": "Jaylen Brown is 'just not quite ready yet' to return from left hamstring injury, coach Nurse says; Dean Wade also works out",
-      "date": "2026-12-11",
-      "time": "07:25",
-      "ts": "2026-12-11T07:25:12+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/noahlevick.bsky.social/post/3n4dwacbvgs2i",
-      "reporter": "Noah Levick",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "シクサーズのニック・ナーセHCは試合前、ジェイレン・ブラウンとディーン・ウェイドがこの日ワークアウトを行ったと明かした。ブラウンは前日の練習を「かなり良い」状態で終えたものの、左ハムストリング負傷からの復帰は「まだ少し早い」という。ウェイドは体調不良で直近3日間欠場しており、ナーセHCは早期の復帰を期待している。",
-      "summaryEn": "76ers head coach Nick Nurse said before the game that Jaylen Brown and Dean Wade worked out on Thursday. Brown came out of Wednesday's practice \"pretty good\" but is \"just not quite ready yet\" to return from his left hamstring injury. Wade had been out the previous three days with an illness, and Nurse hopes he is back soon."
-    },
-    {
-      "id": "gh-20261211-og-anunoby-out-hornets",
-      "date": "2026-12-11",
-      "time": "06:45",
-      "ts": "2026-12-11T06:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "OG・アヌノビー、11日（金）ホーネッツ戦は欠場へ　右ハムストリングの張り",
-      "headlineEn": "OG Anunoby out Thursday vs. Hornets with right hamstring tightness",
-      "summary": "ニックスのOG・アヌノビーが、右ハムストリングの張りのため米木曜（日本時間11日金曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後4時45分版）で、出場微妙（Doubtful）から欠場（Out）に格下げされた。",
-      "summaryEn": "The Knicks' OG Anunoby will miss Thursday's game against Charlotte (Friday JST) with right hamstring tightness. He was downgraded from doubtful to out on the NBA's official injury report (4:45 p.m. ET edition, Dec. 10).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-ed-davis-guilty-plea",
-      "level": "reported",
-      "teams": [],
-      "headline": "エド・デイビス、賭博スキームで電信詐欺共謀に有罪答弁",
-      "headlineEn": "Ed Davis pleads guilty to wire fraud conspiracy in gambling scheme",
-      "date": "2026-12-11",
-      "time": "06:02",
-      "ts": "2026-12-11T06:02:07+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/and-ones-beasley-e-davis-inside-the-nba-more.html",
-      "category": "話題",
-      "top": false,
-      "summary": "元NBA選手のエド・デイビスは、ビーズリーの試合パフォーマンスに関する内部情報を得て賭けに使ったことを認め、電信詐欺共謀の罪に有罪答弁を行った。NBAはビーズリーへの追放処分について、来年10月の量刑言い渡しと有罪確定後まで発表を待つ方針を示した。",
-      "summaryEn": "Former NBA player Ed Davis admitted obtaining inside information about Malik Beasley's performance to wager on his prop bets and pleaded guilty to conspiracy to commit wire fraud. The NBA said it will wait until after Beasley's sentencing and conviction next October before announcing any potential ban."
-    },
-    {
-      "id": "gh-20261211-gary-trent-jr-out-raptors",
-      "date": "2026-12-11",
-      "time": "05:45",
-      "ts": "2026-12-11T05:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "ゲイリー・トレントJr.、11日（金）ラプターズ戦は欠場へ　左内転筋の痛み",
-      "headlineEn": "Gary Trent Jr. out Thursday vs. Raptors with left adductor soreness",
-      "summary": "バックスのゲイリー・トレントJr.が、左内転筋の痛みのため米木曜（日本時間11日金曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後3時45分版）に新たに欠場として掲載された。",
-      "summaryEn": "The Bucks' Gary Trent Jr. will miss Thursday's game against Toronto (Friday JST) with left adductor soreness. He was newly listed as out on the NBA's official injury report (3:45 p.m. ET edition, Dec. 10).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_45PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
       "id": "gh-20261211-cade-cunningham-knee-two-more-weeks",
       "level": "reported",
       "teams": [
@@ -1954,44 +1983,6 @@ window.NBA_FEED = {
       "top": true,
       "summary": "ピストンズのケイド・カニングハムは右膝の腱障害のため、少なくともあと2週間離脱する見通しだとESPNのシャムズ・シャラニア記者が報じた。カニングハムは11月22日の試合を最後に欠場が続いている。",
       "summaryEn": "Detroit Pistons guard Cade Cunningham will miss at least two more weeks with right knee tendinopathy, according to ESPN's Shams Charania. Cunningham has been sidelined since his last appearance on November 22."
-    },
-    {
-      "id": "gh-20261211-thiero-available-jazz",
-      "date": "2026-12-11",
-      "time": "05:00",
-      "ts": "2026-12-11T05:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "アドゥ・ティエロ、11日（金）ジャズ戦は出場可能へ　体調不良から格上げ",
-      "headlineEn": "Adou Thiero available Thursday vs. Jazz after illness",
-      "summary": "レイカーズのアドゥ・ティエロが、体調不良のため出場微妙（クエスチョナブル）とされていた米木曜（日本時間11日金曜）のジャズ戦で、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後3時版）でステータスが更新されたものである。",
-      "summaryEn": "The Lakers' Adou Thiero was upgraded from questionable to available for Thursday's game against Utah (Friday JST) after being listed with an illness. His status was updated on the NBA's official injury report (3:00 p.m. ET edition, Dec. 10).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-beringer-out-shannon-available-kings",
-      "date": "2026-12-11",
-      "time": "04:45",
-      "ts": "2026-12-11T04:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョアン・ベリンガー、11日（金）キングス戦は欠場へ　左膝の痛み　テレンス・シャノンJr.は出場可能へ",
-      "headlineEn": "Joan Beringer out Thursday at Kings with left knee soreness; Terrence Shannon Jr. available",
-      "summary": "ティンバーウルブズのジョアン・ベリンガー（左膝の痛み）が、米木曜（日本時間11日金曜）のキングス戦で出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月10日午後2時45分版）では、テレンス・シャノンJr.（左膝の打撲・骨挫傷）が出場微妙から出場可能（アベイラブル）に格上げされている。レポートに復帰見通しは示されていない。",
-      "summaryEn": "Minnesota's Joan Beringer (left knee soreness) was downgraded from questionable to out for Thursday's game at Sacramento (Friday JST). On the NBA's official injury report (2:45 p.m. ET edition, Dec. 10), Terrence Shannon Jr. (left knee contusion / bone bruise) was upgraded from questionable to available. The report gives no return outlook for Beringer.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf",
-      "top": false,
-      "minor": true
     },
     {
       "id": "gh-20261211-ty-jerome-hamstring-strain-reevaluate",
@@ -2017,194 +2008,6 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/ty-jerome-has-hamstring-strain-out-for-nba-cup-semifinal.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261211-rss-rookie-rankings-lendeborg-dybantsa-acuff",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "NBAルーキーランキング更新　ヤクセル・レンデボルグ、AJ・ディバンサ、ダリウス・エイカフJr.がトップ10で上昇",
-      "headlineEn": "NBA rookie rankings: Yaxel Lendeborg, AJ Dybantsa and Darius Acuff Jr. rise in new top 10",
-      "date": "2026-12-11",
-      "time": "03:14",
-      "ts": "2026-12-11T03:14:30+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/nba-rookie-rankings-yaxel-lendeborg-aj-dybantsa-darius-acuff-jr-on-the-rise-in-new-top-10-181430858.html",
-      "category": "分析",
-      "top": false,
-      "summary": "シーズンの4分の1が終わった時点で、Yahoo SportsがNBAルーキーランキングのトップ10を更新した。ヤクセル・レンデボルグ、AJ・ディバンサ、ダリウス・エイカフJr.が順位を上げているとしている。",
-      "summaryEn": "With one quarter of the season complete, Yahoo Sports updated its NBA rookie top 10. Yaxel Lendeborg, AJ Dybantsa and Darius Acuff Jr. are on the rise in the rankings."
-    },
-    {
-      "id": "gh-20261211-isaiah-stewart-fined-60000-no-suspension",
-      "level": "reported",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "アイザイア・スチュワート、審判への詰め寄りで6万ドルの罰金　出場停止なしと報道",
-      "headlineEn": "Isaiah Stewart fined $60,000 for sprint toward referee Tony Brothers, no suspension",
-      "date": "2026-12-11",
-      "time": "02:27",
-      "ts": "2026-12-11T02:27:55+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/isaiah-stewart-avoids-suspension-for-incident-with-tony-brothers/93176183007/",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "NBAは、火曜夜に審判トニー・ブラザーズへ駆け寄り、ブラザーズが身を引く場面となった件で、グリズリーズのアイザイア・スチュワートに6万ドルの罰金を科す。ESPNのシャムズ・シャラニア記者が関係者の話として伝えたもので、出場停止はないという。",
-      "summaryEn": "The NBA is fining Grizzlies center/forward Isaiah Stewart $60,000 after his sprint toward referee Tony Brothers on Tuesday night, which caused Brothers to flinch. ESPN's Shams Charania reported the fine, citing sources, and said there will be no suspension."
-    },
-    {
-      "id": "gh-20261210-giddey-probable-magic",
-      "date": "2026-12-11",
-      "time": "02:00",
-      "ts": "2026-12-11T02:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ジョシュ・ギディ、11日（金）マジック戦は出場可能へ　右ハムストリングの張り・痛みから格上げ",
-      "headlineEn": "Josh Giddey upgraded to available for Thursday at Magic after right hamstring tightness and soreness",
-      "summary": "ブルズのジョシュ・ギディが、米木曜（日本時間11日金曜）のマジック戦で出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日正午版）で理由欄は空欄となり、ギディは右ハムストリングの張り・痛みでネッツ戦を欠場していた。レポートにそれ以上の見通しは示されていない。",
-      "summaryEn": "Chicago's Josh Giddey was upgraded from probable to available for Thursday's game at Orlando (Friday JST). The NBA's official injury report (noon ET edition, Dec. 10) lists no reason for Giddey, who had missed the Nets game with right hamstring tightness and soreness. The report gives no further outlook.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-caleb-wilson-not-cleared-contact",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ケイレブ・ウィルソン、右手骨折から1週間以上ドリブル・シュート等の調整も接触練習は未許可",
-      "headlineEn": "Caleb Wilson doing dribbling, shooting and conditioning for over a week but not yet cleared for contact",
-      "date": "2026-12-11",
-      "time": "01:41",
-      "ts": "2026-12-11T01:41:46+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956",
-      "reporter": "K.C. Johnson",
-      "category": "怪我",
-      "minor": true,
-      "top": false,
-      "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、手術から4週間が経過し、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Tribuneのジュリア・ポー記者は、12月18〜23日の遠征が復帰の最有力時期になると見ている。",
-      "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, is four weeks removed from surgery and has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact work. Julia Poe of the Chicago Tribune suggests the December 18-23 road trip could be the likeliest reentry point.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-powell-giddey-wilson-grades-splitter.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261211-keldon-johnson-hamstring-strain-weeks",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケルドン・ジョンソン、右ハムストリングの肉離れで少なくとも数週間離脱へ",
-      "headlineEn": "Keldon Johnson to miss at least a few weeks with right hamstring strain",
-      "date": "2026-12-11",
-      "time": "01:16",
-      "ts": "2026-12-11T01:16:00+09:00",
-      "sourceName": "X",
-      "url": "https://x.com/ShamsCharania/status/2131060404344299915",
-      "reporter": "Shams Charania",
-      "category": "怪我",
-      "top": false,
-      "summary": "グリズリーズ戦で右ハムストリングを負傷して途中退場していたスパーズのケルドン・ジョンソンは、右ハムストリングの肉離れと判明し、少なくとも数週間離脱する見通しとなった。ESPNのシャムズ・シャラニア記者が関係者の話として伝えた。",
-      "summaryEn": "Spurs forward Keldon Johnson, who exited the Grizzlies game with a right hamstring injury, has sustained a right hamstring strain and will miss at least a few weeks. ESPN's Shams Charania reported the update, citing sources.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-star-keldon-johnson-to-reportedly-miss-a-few-weeks-due-to-hamstring-injury-162104186.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261211-gossip-lebron-iverson-hug",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、タイムアウト中にアレン・アイバーソンへ挨拶しハグ",
-      "headlineEn": "LeBron James greets Allen Iverson with a hug during timeout",
-      "summary": "76ersがタイムアウト中にアレン・アイバーソンを紹介すると、レブロン・ジェームズがベースラインまで歩いて握手とハグで挨拶した。映像はジョン・クラーク氏がXに投稿した。",
-      "summaryEn": "When the 76ers introduced Allen Iverson during a timeout, LeBron James walked to the baseline to greet him with a dap and a hug. John Clark shared video of the exchange on X.",
-      "date": "2026-12-11",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-lebron-james-allen-iverson-timeout-video/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-gossip-lendeborg-santa-curry",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ヤクセル・レンデボルグ、サンタに「ステフィン・カリーをあと4人」とお願い",
-      "headlineEn": "Yaxel Lendeborg asks Santa for four more Steph Currys",
-      "summary": "チェイス・センター外のスライブ・シティで開かれた児童向けイベントで、ヤクセル・レンデボルグはサンタの膝に座り「ステフィン・カリーをあと4人くらいもらえたら最高。助けが必要なんだ」と冗談交じりに頼んだ。サンタは「それはサンタの能力を超えているかもしれない」と返した。",
-      "summaryEn": "At a student event at Thrive City outside Chase Center, Yaxel Lendeborg sat on Santa's lap and joked, 'If we could get about four more Steph Currys, that would be great. I need some kind of help.' Santa replied that it might be beyond his capabilities.",
-      "date": "2026-12-11",
-      "sourceName": "NBC Sports Bay Area",
-      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/1987164/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-grant-nelson-ankle-will-not-return-pelicans",
-      "date": "2026-12-11",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "グラント・ネルソン、ペリカンズ戦で右足首を捻挫し途中退場　復帰せず",
-      "headlineEn": "Grant Nelson sprains right ankle vs. Pelicans, will not return",
-      "summary": "ネッツのグラント・ネルソンが、米木曜（日本時間11日金曜）のペリカンズ戦第4クォーター序盤、シュートブロックを試みた際に右足首を捻挫し、そのまま復帰しなかった。NBC Sportsが伝えた。離脱期間は未発表。",
-      "summaryEn": "The Nets' Grant Nelson sprained his right ankle early in the fourth quarter of Thursday's game against New Orleans (Friday JST) while attempting to block a shot and did not return, NBC Sports reported. No absence timeline has been announced.",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-gossip-kerr-poole-draymond-hug",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "NOP"
-      ],
-      "headline": "スティーブ・カーHC、ドレイモンド・グリーンとジョーダン・プールの抱擁に「本当に誇らしい」",
-      "headlineEn": "Steve Kerr 'really proud' of Jordan Poole after hug with Draymond Green",
-      "summary": "ペリカンズ戦後にドレイモンド・グリーンとジョーダン・プールが言葉を交わし抱擁した場面について、スティーブ・カーHCは「みんなが見られてよかった。ドレイモンドの後悔は本物だった」と語った。2人の公の前向きな交流は、プールがウォリアーズを去って以来初めてとされる。",
-      "summaryEn": "Steve Kerr said it was good for everyone to see Draymond Green and Jordan Poole shake hands and hug after the Pelicans game, calling Green's remorse genuine. It was reportedly their first public positive one-on-one interaction since Poole left the Warriors.",
-      "date": "2026-12-11",
-      "sourceName": "NBC Sports Bay Area",
-      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steve-kerr-proud-jordan-poole-draymond/1987125/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261211-gossip-cade-goat-lebron",
-      "level": "gossip",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ケイド・カニングハム、GOAT論争でレブロン・ジェームズを選出「自分の目で見た最高の選手」",
-      "headlineEn": "Cade Cunningham picks LeBron James as GOAT: 'Best I ever saw with my two eyes'",
-      "summary": "ケイド・カニングハムはポッドキャストで歴代最高の選手を問われ、レブロン・ジェームズの名を挙げた。子供の頃から見てきた一方、マイケル・ジョーダンの全盛期はリアルタイムで見ていないため「その場にいなかったから雰囲気は分からない」と理由を明かした。",
-      "summaryEn": "Asked on a podcast for the greatest player of all time, Cade Cunningham named LeBron James. He said he watched James his entire childhood but was not there for Michael Jordan's prime, so he cannot get the vibe.",
-      "date": "2026-12-11",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/cade_cunningham_gives_wasnt_there_reason_for_picking_lebron_james_over_michael_jordan_as_the_goat/s1_17664_44691140",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261209-feature-lakers-sale-vote",
@@ -2407,186 +2210,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261213-gary-trent-jr-out-grizzlies",
-      "date": "2026-12-13",
-      "time": "06:00",
-      "ts": "2026-12-13T06:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "ゲイリー・トレントJr.、13日（日）グリズリーズ戦も欠場へ　左内転筋の痛み",
-      "headlineEn": "Gary Trent Jr. out Saturday vs. Grizzlies with left adductor soreness",
-      "summary": "バックスのゲイリー・トレントJr.が、左内転筋の痛みのため米土曜（日本時間13日日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後4時版）で、出場微妙から欠場に変更された。11日（金）のラプターズ戦も同じ理由で欠場と発表されていた。",
-      "summaryEn": "The Bucks' Gary Trent Jr. will miss Saturday's game against Memphis (Sunday JST) with left adductor soreness. He was downgraded from questionable to out on the NBA's official injury report (4 p.m. ET edition, Dec. 12). He had also been ruled out of Friday's game against Toronto (JST) for the same reason.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-pelicans-porter-green-longterm-fischer",
-      "teams": [
-        "NOP"
-      ],
-      "category": "トレード",
-      "headline": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま",
-      "headlineEn": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates",
-      "summary": "ジェイク・フィッシャー記者によると、ペリカンズはマイケル・ポーターJr.とジェイレン・グリーンを長期契約で残す立場にある。ポーターJr.獲得後もハーブ・ジョーンズとベネディクト・マサリンが有力な放出候補である方針は変わらず、球団はザイオン・ウィリアムソンを中心に据える姿勢を維持しているという。",
-      "summaryEn": "Jake Fischer reports the Pelicans are positioned to give Michael Porter Jr. and Jalen Green long-term deals to stay in New Orleans. Herb Jones and Bennedict Mathurin remain strong trade candidates, and the team remains committed to building around Zion Williamson."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-kings-nets-randle-sabonis-not-advanced-fischer",
-      "teams": [
-        "SAC",
-        "BKN"
-      ],
-      "category": "トレード",
-      "headline": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道",
-      "headlineEn": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer",
-      "summary": "ジェイク・フィッシャー記者によると、ジュリアス・ランドルとドマンタス・サボニスを軸とするキングスとネッツの協議は、トレードの具体的枠組みを含む段階には達していない。キングスはサボニスの対価にドラフト補償を求めているが、ネッツにとっては受け入れられない条件だという。",
-      "summaryEn": "Jake Fischer reports Kings-Nets discussions around a Julius Randle-for-Domantas Sabonis swap have not reached an advanced point including full trade frameworks. Sacramento is targeting draft compensation for Sabonis, which Fischer says is a non-starter for Brooklyn."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-naz-reid-no-trade-request-fischer",
-      "teams": [
-        "CHA",
-        "SAC"
-      ],
-      "category": "トレード",
-      "headline": "ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず",
-      "headlineEn": "Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer",
-      "summary": "ジェイク・フィッシャー記者によると、ナズ・リードはホーネッツにトレードを要求しておらず、リードをキングスへ送ってドマンタス・サボニスを得る本格的な協議もない。一方で期限前にリードが市場に出る可能性は残り、他球団からの問い合わせも実際に来ているという。マイケル・スコット記者は、キングスに加えてナゲッツなどもリードに関心を示していると伝えている。",
-      "summaryEn": "Jake Fischer reports Naz Reid has not requested a trade from the Hornets and there have been no meaningful discussions about sending him to Sacramento for Domantas Sabonis. Reid could still be made available before the deadline, and teams are calling about him. Michael Scotto reports that the Nuggets, among others, are also interested in Reid in addition to the Kings.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nuggets-among-teams-interested-in-naz-reid/93196501007/"
-        }
-      ]
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-kon-knueppel-return-next-week-fischer",
-      "teams": [
-        "CHA"
-      ],
-      "category": "怪我",
-      "minor": true,
-      "headline": "コン・カニップル、ハムストリング負傷から来週にも復帰の可能性",
-      "headlineEn": "Kon Knueppel could return next week from hamstring injury",
-      "summary": "ジェイク・フィッシャー記者によると、ハムストリングの負傷で今季6分しか出場していないコン・カニップルは、早ければ来週にも復帰できる可能性がある。ホーネッツでは復帰が攻撃の安定につながることへの期待もあるという。",
-      "summaryEn": "Jake Fischer reports Kon Knueppel, who has played just six minutes this season due to a hamstring injury, could return as soon as next week. Charlotte hopes his return could help stabilize the offense."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-dayron-sharpe-significant-interest-fischer",
-      "teams": [
-        "BKN"
-      ],
-      "category": "トレード",
-      "headline": "ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道",
-      "headlineEn": "Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price",
-      "summary": "ジェイク・フィッシャー記者によると、ネッツのセンター、デイロン・シャープにはリーグ内で強い関心が集まっている。ブルックリンは25歳のシャープに高い対価を設定しており、今季は平均4.0アシスト、1.8ターンオーバーなどキャリアハイの数字を残しているという。",
-      "summaryEn": "Jake Fischer reports Nets center Day’Ron Sharpe is generating significant interest around the league. Brooklyn has set a high asking price for the 25-year-old, who is averaging career highs including 4.0 assists against 1.8 turnovers per game."
-    },
-    {
-      "id": "gh-20261213-brook-lopez-first-round-pick-belief-fischer",
-      "level": "rumor",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道",
-      "headlineEn": "Clippers believe they can land a first-round pick for Brook Lopez, per Fischer",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "category": "トレード",
-      "top": false,
-      "summary": "ジェイク・フィッシャー記者によると、各球団がフロントコートの層を厚くしようとする中、クリッパーズはブルック・ロペスを放出すれば1巡目指名権を回収できると見ている。具体的な交渉相手や合意は報じられていない。",
-      "summaryEn": "According to Jake Fischer, with teams around the league looking to shore up their frontcourt depth, the Clippers believe they can bring back a first-round pick if they trade Brook Lopez. No specific suitor or agreement has been reported."
-    },
-    {
-      "id": "gh-20261212-yuki-kawamura-lisfranc-2-3-months",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、右足リスフラン靭帯部分断裂で全治2カ月半〜3カ月　手術は回避",
-      "headlineEn": "Yuki Kawamura out 2.5 to 3 months with partial Lisfranc tear, avoids surgery",
-      "date": "2026-12-12",
-      "time": "14:11",
-      "ts": "2026-12-12T14:11:27+09:00",
-      "sourceName": "バスケットボールキング",
-      "url": "https://news.yahoo.co.jp/articles/a6adc06ce109da7d07d90b63b7a85621cb83c416",
-      "category": "怪我",
-      "top": false,
-      "summary": "サンディエゴ・クリッパーズの河村勇輝は12日、開幕戦で負傷した右足についてリスフラン靭帯の部分断裂と足の親指の関節包断裂だと説明した。医師からは全治2カ月半から3カ月と言われているが、手術を免れたことで約1年の離脱は避けられた。ブーツなしのワークアウトは始めており、本人はあと1カ月後には試合に出たいと語った。",
-      "summaryEn": "San Diego Clippers guard Yuki Kawamura said on Dec. 12 that his right-foot injury from the season opener is a partial Lisfranc ligament tear and a torn joint capsule in his big toe. Doctors told him recovery will take two and a half to three months, but avoiding surgery spared him an absence of about a year. He has begun workouts without a boot and hopes to play again in about a month."
-    },
-    {
-      "id": "gh-20261213-cavs-meleek-thomas-starts-watson-bench",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "キャバリアーズ、ルーキー・マリーク・トーマスを先発起用　ペイトン・ワトソンはベンチへ",
-      "headlineEn": "Cavaliers start rookie Meleek Thomas, move Peyton Watson to bench",
-      "date": "2026-12-13",
-      "time": "10:18",
-      "ts": "2026-12-13T10:18:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-start-meleek-thomas-over-peyton-watson-saturday.html",
-      "reporter": "Chris Fedor",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "10勝14敗と苦しむキャバリアーズは13日（日）のウォリアーズ戦で先発を変更し、ルーキーガードのマリーク・トーマスを起用、加入後20試合すべて先発だったペイトン・ワトソンをベンチに回した。ケニー・アトキンソンHCはトーマスの明るさが現状の助けになるとし、ワトソンには控えでより自由にプレーさせたい考えだという。ジェイロン・タイソンも出場時間が大幅に減るか、ローテーション外になる可能性があると地元記者が伝えた。",
-      "summaryEn": "The 10-14 Cavaliers changed their starting lineup for Saturday's game against Golden State, inserting rookie guard Meleek Thomas and moving Peyton Watson, who had started his first 20 games with Cleveland, to the bench. Head coach Kenny Atkinson said Thomas's upbeat personality helps where the team is right now and hopes Watson will have more freedom to make plays with the reserves. Jaylon Tyson might also see his minutes drastically reduced or be pulled from the rotation entirely, per a local report."
     }
   ],
   "retracted": [
