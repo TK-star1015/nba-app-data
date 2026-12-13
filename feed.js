@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-keegan-murray-questionable-pelicans",
+      "date": "2026-12-14",
+      "time": "06:15",
+      "ts": "2026-12-14T06:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "SAC"
+      ],
+      "top": false,
+      "minor": false,
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_15PM.pdf",
+      "headline": "キーガン・マレー、14日（月）ペリカンズ戦は欠場へ　左足首の負傷管理",
+      "headlineEn": "Keegan Murray out Sunday vs. Pelicans with left ankle injury management",
+      "summary": "左足首の負傷管理で出場微妙（クエスチョナブル）となっていたキングスのキーガン・マレーは、米日曜（日本時間14日月曜）のペリカンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後4時15分版）でステータスが変更された。マレーは今季序盤に左足首の負傷で7試合を欠場しており、レポートに復帰見通しは示されていない。",
+      "summaryEn": "The Kings' Keegan Murray, who had been questionable with left ankle injury management, has been ruled out for Sunday's game against New Orleans (Monday JST). His status was changed in the NBA's official injury report (4:15 p.m. ET edition, Dec. 13). Murray missed seven games earlier this season with a left ankle injury, and the report gives no return outlook."
+    },
+    {
       "id": "gh-20261214-luka-doncic-practices-sunday",
       "level": "reported",
       "category": "怪我",
@@ -501,25 +520,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "10勝14敗と苦しむキャバリアーズは13日（日）のウォリアーズ戦で先発を変更し、ルーキーガードのマリーク・トーマスを起用、加入後20試合すべて先発だったペイトン・ワトソンをベンチに回した。ケニー・アトキンソンHCはトーマスの明るさが現状の助けになるとし、ワトソンには控えでより自由にプレーさせたい考えだという。ジェイロン・タイソンも出場時間が大幅に減るか、ローテーション外になる可能性があると地元記者が伝えた。",
       "summaryEn": "The 10-14 Cavaliers changed their starting lineup for Saturday's game against Golden State, inserting rookie guard Meleek Thomas and moving Peyton Watson, who had started his first 20 games with Cleveland, to the bench. Head coach Kenny Atkinson said Thomas's upbeat personality helps where the team is right now and hopes Watson will have more freedom to make plays with the reserves. Jaylon Tyson might also see his minutes drastically reduced or be pulled from the rotation entirely, per a local report."
-    },
-    {
-      "id": "gh-20261213-keegan-murray-questionable-pelicans",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "ts": "2026-12-13T10:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "SAC"
-      ],
-      "top": false,
-      "minor": false,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
-      "headline": "キーガン・マレー、14日（月）ペリカンズ戦は出場微妙　左足首の負傷管理",
-      "headlineEn": "Keegan Murray questionable Sunday vs. Pelicans with left ankle injury management",
-      "summary": "キングスのキーガン・マレーは、米日曜（日本時間14日月曜）のペリカンズ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時版）に左足首の負傷管理として新規掲載された。マレーは今季序盤に左足首の負傷で7試合を欠場しており、レポートに復帰見通しは示されていない。",
-      "summaryEn": "The Kings' Keegan Murray is questionable for Sunday's game against New Orleans (Monday JST). He was newly listed with left ankle injury management in the NBA's official injury report (8:00 p.m. ET edition, Dec. 12). Murray missed seven games earlier this season with a left ankle injury, and the report gives no return outlook."
     },
     {
       "id": "gh-20261213-joan-beringer-out-suns",
@@ -2263,6 +2263,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T06:18:52+09:00",
+  "updatedAt": "2026-12-14T06:25:06+09:00",
   "version": 1
-};
+}
+;
