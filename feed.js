@@ -1,6 +1,44 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
+   "date": "2026-12-13",
+   "time": "10:30",
+   "ts": "2026-12-13T10:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、13日（日）ホークス戦は欠場へ　ヤン・ハンセンは出場可能に",
+   "headlineEn": "Damian Lillard out Saturday vs. Hawks, Hansen Yang available",
+   "summary": "右ふくらはぎの負傷管理で出場困難（ダウトフル）となっていたブレイザーズのデイミアン・リラードは、米土曜（日本時間13日日曜）のホークス戦を欠場することが確定した。一方、左足首の捻挫で出場微妙（クエスチョナブル）だったヤン・ハンセンは出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で変更されたもので、リラードは前日版で欠場から出場困難に格上げされていたが、この試合での復帰はならなかった。",
+   "summaryEn": "The Trail Blazers' Damian Lillard, who had been doubtful with right calf injury management, has been ruled out for Saturday's game against Atlanta (Sunday JST). Hansen Yang, who had been questionable with a left ankle sprain, is now available. The changes came in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12); Lillard had been upgraded from out to doubtful in the previous day's edition, but will not return for this game.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
+   "id": "gh-20261213-nurkic-mykhailiuk-available-nuggets",
+   "date": "2026-12-13",
+   "time": "10:30",
+   "ts": "2026-12-13T10:30:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "UTA"
+   ],
+   "top": false,
+   "minor": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30PM.pdf",
+   "headline": "ユスフ・ヌルキッチとスビ・ミハイリュク、13日（日）ナゲッツ戦は出場可能へ",
+   "headlineEn": "Jusuf Nurkic and Svi Mykhailiuk available Saturday vs. Nuggets",
+   "summary": "体調不良で出場微妙（クエスチョナブル）となっていたジャズのユスフ・ヌルキッチと、左ふくらはぎの肉離れで出場微妙だったスビ・ミハイリュクは、米土曜（日本時間13日日曜）のナゲッツ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で、いずれも出場可能（アベイラブル）に変更された。",
+   "summaryEn": "The Jazz's Jusuf Nurkic, who had been questionable with an illness, and Svi Mykhailiuk, who had been questionable with a left calf strain, are both available for Saturday's game against Denver (Sunday JST). Both were upgraded to available in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12)."
+  },
+  {
    "id": "gh-20261213-keegan-murray-questionable-pelicans",
    "date": "2026-12-13",
    "time": "10:00",
@@ -610,25 +648,6 @@ window.NBA_FEED = {
      "url": "https://www.hoopsrumors.com/2026/12/silver-discusses-expansion-sonics-cup-venues-nba-europe-trent.html"
     }
    ]
-  },
-  {
-   "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
-   "date": "2026-12-12",
-   "time": "10:15",
-   "ts": "2026-12-12T10:15:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "POR"
-   ],
-   "headline": "デイミアン・リラード、13日（日）ホークス戦は出場困難に格上げ　ヤン・ハンセンは出場微妙",
-   "headlineEn": "Damian Lillard upgraded to doubtful, Hansen Yang questionable for Saturday vs. Hawks",
-   "summary": "ブレイザーズのデイミアン・リラード（右ふくらはぎの負傷管理）が、米土曜（日本時間13日日曜）のホークス戦で欠場から出場困難（ダウトフル）に格上げされた。ヤン・ハンセン（左足首の捻挫）も欠場から出場微妙（クエスチョナブル）となった一方、ジュルー・ホリデー（左肩の肉離れ）、ビト・クレイチ（左足首の骨折）、シェイドン・シャープ（右半月板の手術）は同戦も欠場する。NBA公式インジャリーレポート（米東部時間12月11日午後8時15分版）に掲載された。",
-   "summaryEn": "The Trail Blazers' Damian Lillard (right calf injury management) has been upgraded from out to doubtful for Saturday's game against Atlanta (Sunday JST), while Hansen Yang (left ankle sprain) is now questionable after previously being out. Jrue Holiday (left shoulder strain), Vit Krejci (left ankle fracture) and Shaedon Sharpe (right meniscus surgery) remain out, per the NBA's official injury report (8:15 p.m. ET edition, Dec. 11).",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_08_15PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261212-rss-pelicans-arena-renovation-talks",
@@ -2574,6 +2593,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T10:24:47+09:00",
+ "updatedAt": "2026-12-13T10:35:46+09:00",
  "version": 1
 };
