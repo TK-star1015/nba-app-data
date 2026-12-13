@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T04:15:00+09:00",
- "edition": "2026-12-13_02_15PM",
+ "updatedAt": "2026-12-14T05:15:00+09:00",
+ "edition": "2026-12-13_03_15PM",
  "teams": {
   "BKN": [
    {
@@ -35,6 +35,14 @@
   ],
   "TOR": [
    {
+    "name": "コリン・マリー＝ボイルズ",
+    "nameEn": "Collin Murray-Boyles",
+    "status": "Out",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
+    "lastSeen": "2026-12-14"
+   },
+   {
     "name": "カワイ・レナード",
     "nameEn": "Kawhi Leonard",
     "status": "Out",
@@ -53,14 +61,6 @@
     "lastSeen": "2026-12-14",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   },
-   {
-    "name": "コリン・マリー＝ボイルズ",
-    "nameEn": "Collin Murray-Boyles",
-    "status": "Doubtful",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
-    "lastSeen": "2026-12-14"
    }
   ],
   "OKC": [
@@ -323,7 +323,7 @@
    {
     "name": "カルロ・マトコビッチ",
     "nameEn": "Karlo Matkovic",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Left Achilles Tendinitis",
     "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2026-12-14"
