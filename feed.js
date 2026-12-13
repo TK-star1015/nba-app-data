@@ -21,23 +21,6 @@ window.NBA_FEED = {
       "summaryEn": "Los Angeles Times columnist Bill Plaschke withdrew his preseason pessimism, writing that these Lakers are the real deal and can win it all. The team is 18-6, on a 62-win pace, with the league's third-ranked offense and ninth-ranked defense."
     },
     {
-      "id": "gh-20261213-kasparas-jakucionis-g-league-herd",
-      "level": "reported",
-      "minor": true,
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カスパラス・ヤクチョニス、少なくとも3試合をGリーグのウィスコンシン・ハードでプレーへ",
-      "headlineEn": "Kasparas Jakucionis to spend at least next three games with G League's Wisconsin Herd",
-      "date": "2026-12-13",
-      "sourceName": "Milwaukee Journal Sentinel",
-      "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-guard-kasparas-jakuionis-to-spend-time-in-the-g-league/93210441007/",
-      "category": "話題",
-      "top": false,
-      "summary": "バックスのカスパラス・ヤクチョニスは、出場機会を確保するため少なくとも次の3試合をGリーグ傘下のウィスコンシン・ハードでプレーする。テイラー・ジェンキンスHCが日本時間13日にメンフィスで説明した。ヤクチョニスは同日のハードの試合で29得点を記録している。",
-      "summaryEn": "Bucks guard Kasparas Jakucionis will spend at least his next three games with the G League's Wisconsin Herd to get playing time, head coach Taylor Jenkins explained in Memphis. Jakucionis scored 29 points for the Herd that day."
-    },
-    {
       "id": "gh-20261213-jalen-johnson-left-ankle-will-not-return",
       "level": "reported",
       "teams": [
@@ -752,6 +735,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ビクター・ウェンバンヤマはNBAカップ決勝でセルティックスに94-84で敗れた要因として、オフェンシブリバウンドで17対5と大きく劣ったことを挙げた。スパーズはディアロン・フォックスの右ハムストリング負傷など怪我人が続き、ルーク・コーネットも個人的な理由で欠場した。一方、ふくらはぎの負傷から練習に復帰したトバイアス・ハリスはスパーズデビューが近いという。",
       "summaryEn": "Victor Wembanyama pointed to a 17-5 deficit in offensive rebounds as the difference in the Spurs' 94-84 NBA Cup final loss to the Celtics. San Antonio's injuries continue to mount, including De'Aaron Fox's right hamstring strain, and Luke Kornet was out again for personal reasons. Tobias Harris has returned to practice after rehabbing a calf injury and is close to making his Spurs debut."
+    },
+    {
+      "id": "gh-20261213-kasparas-jakucionis-g-league-herd",
+      "level": "reported",
+      "minor": true,
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カスパラス・ヤクチョニス、少なくとも3試合をGリーグのウィスコンシン・ハードでプレーへ",
+      "headlineEn": "Kasparas Jakucionis to spend at least next three games with G League's Wisconsin Herd",
+      "date": "2026-12-13",
+      "sourceName": "Milwaukee Journal Sentinel",
+      "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-guard-kasparas-jakuionis-to-spend-time-in-the-g-league/93210441007/",
+      "category": "話題",
+      "top": false,
+      "summary": "バックスのカスパラス・ヤクチョニスは、出場機会を確保するため少なくとも次の3試合をGリーグ傘下のウィスコンシン・ハードでプレーする。テイラー・ジェンキンスHCが日本時間13日にメンフィスで説明した。ヤクチョニスは同日のハードの試合で29得点を記録している。",
+      "summaryEn": "Bucks guard Kasparas Jakucionis will spend at least his next three games with the G League's Wisconsin Herd to get playing time, head coach Taylor Jenkins explained in Memphis. Jakucionis scored 29 points for the Herd that day."
     },
     {
       "id": "gh-20261213-gossip-mitchell-harden-bench",
@@ -1933,45 +1933,6 @@ window.NBA_FEED = {
       "summaryEn": "The Warriors' Draymond Green will miss Thursday's game against Denver (Friday JST) due to right neck stiffness/soreness. He was newly listed as out on the NBA's official injury report (10:15 p.m. ET edition, Dec. 10).",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261211-rss-nuggets-notes-gordon-adelman",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "DEN"
-      ],
-      "headline": "デビッド・アデルマンHC、アーロン・ゴードンの先発起用を擁護　ナゲッツは12勝9敗",
-      "headlineEn": "David Adelman defends Aaron Gordon's starting role as Nuggets sit 12-9",
-      "date": "2026-12-11",
-      "time": "12:05",
-      "ts": "2026-12-11T12:05:04+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
-      "reporter": "Rory Maher",
-      "category": "分析",
-      "top": false,
-      "summary": "アーロン・ゴードンは今季20試合で平均10.8得点と苦しんでいるが、デビッド・アデルマンHCは先発から外す考えはないと擁護した。現在の先発5人はリーグ最多の起用で、ネットレーティングはプラス13.1となっている。",
-      "summaryEn": "Aaron Gordon is averaging 10.8 points through 20 games, but head coach David Adelman defended him and said he has no intention of removing him from the starting lineup. Denver's current starting five is the league's most-used lineup and has a plus-13.1 net rating."
-    },
-    {
-      "id": "gh-20261211-deanthony-melton-out-nuggets",
-      "date": "2026-12-11",
-      "time": "11:30",
-      "ts": "2026-12-11T11:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ディアンソニー・メルトン、11日（金）ナゲッツ戦は欠場へ　右腰のけいれん",
-      "headlineEn": "De'Anthony Melton out Thursday vs. Nuggets with right low back spasms",
-      "summary": "ウォリアーズのディアンソニー・メルトンが、右腰のけいれんのため米木曜（日本時間11日金曜）のナゲッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後9時30分版）に、欠場（アウト）として新規掲載された。",
-      "summaryEn": "The Warriors' De'Anthony Melton will miss Thursday's game against Denver (Friday JST) due to right low back spasms. He was newly listed as out on the NBA's official injury report (9:30 p.m. ET edition, Dec. 10).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
       "top": false,
       "minor": true
     },
