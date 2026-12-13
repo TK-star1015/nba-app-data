@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261214-baba-miller-recalled-clippers",
+      "date": "2026-12-14",
+      "time": "00:17",
+      "ts": "2026-12-14T00:17:01+09:00",
+      "level": "reported",
+      "category": "話題",
+      "teams": [
+        "LAC"
+      ],
+      "minor": true,
+      "top": false,
+      "headline": "ババ・ミラー、Gリーグからクリッパーズへリコール",
+      "headlineEn": "Baba Miller recalled to Clippers from G League",
+      "summary": "クリッパーズはババ・ミラーをGリーグのサンディエゴ・クリッパーズからリコールした。ミラーは金曜（日本時間土曜）にGリーグへ派遣されたばかりだった。",
+      "summaryEn": "The Clippers recalled Baba Miller from the G League's San Diego Clippers. Miller had only been assigned to the G League on Friday.",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/baba-miller-news-recalled-to-nba-543370"
+    },
+    {
       "id": "gh-20261214-karim-lopez-high-grade-hamstring-strain",
       "date": "2026-12-14",
       "time": "00:05",
@@ -2323,6 +2342,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T00:08:26+09:00",
+  "updatedAt": "2026-12-14T00:23:24+09:00",
   "version": 1
 }
