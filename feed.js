@@ -2019,7 +2019,7 @@ window.NBA_FEED = {
       "sourceName": "Bluesky",
       "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4dloosay22t",
       "reporter": "Michael Scotto",
-      "top": true,
+      "top": false,
       "summary": "グリズリーズはタイ・ジェロームが中度のハムストリング肉離れを負い、3週間後に再評価を受けると発表したとマイケル・スコット記者が伝えた。ジェロームは今季平均21.9得点、4.8アシスト、3.4リバウンド、1.1スティールを記録し、最優秀進歩賞の有力候補の一人とされている。",
       "summaryEn": "The Grizzlies say Ty Jerome has suffered a moderate hamstring strain and will be re-evaluated in three weeks, according to Michael Scotto. Jerome has been one of the leading Most Improved Player candidates, averaging 21.9 points, 4.8 assists, 3.4 rebounds and 1.1 steals per game.",
       "related": [
