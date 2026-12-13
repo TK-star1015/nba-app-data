@@ -1,6 +1,31 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-franz-wagner-left-ankle-sprain-out",
+      "date": "2026-12-13",
+      "time": "11:32",
+      "ts": "2026-12-13T11:32:00+09:00",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "フランツ・ワグナー、左足首捻挫で途中退場　オーランド帰還後に再評価へ",
+      "headlineEn": "Franz Wagner exits with left ankle sprain, to be re-evaluated in Orlando",
+      "summary": "フランツ・ワグナーは13日（日）の76ers戦第3クォーター序盤に左足首を捻挫し、そのまま欠場が決まった。18分で18得点、2リバウンド、6アシスト、1スティールを記録していた。マジックによると、チームがオーランドに戻った後に再評価を受ける。",
+      "summaryEn": "Franz Wagner sprained his left ankle early in the third quarter against the 76ers and was ruled out for the rest of the game. He had 18 points, two rebounds, six assists and one steal in 18 minutes. According to the Magic, he will be re-evaluated when the team returns to Orlando.",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/franz-wagner-ankle-will-not-return-saturday",
+      "reporter": "Raphielle Johnson",
+      "top": false,
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/franz-wagner-5370"
+        }
+      ]
+    },
+    {
       "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
       "date": "2026-12-13",
       "time": "10:30",
@@ -2265,6 +2290,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T11:23:52+09:00",
+  "updatedAt": "2026-12-13T11:38:46+09:00",
   "version": 1
 };
