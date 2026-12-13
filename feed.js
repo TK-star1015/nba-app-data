@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261214-leonard-miller-out-rockets",
+   "date": "2026-12-14",
+   "time": "03:00",
+   "ts": "2026-12-14T03:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "レナード・ミラー、14日（月）ロケッツ戦は欠場へ　体調不良のため",
+   "headlineEn": "Leonard Miller out Sunday vs. Rockets due to illness",
+   "summary": "ブルズのレナード・ミラーは、米日曜（日本時間14日月曜）のロケッツ戦を体調不良のため欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時版）で、出場微妙（クエスチョナブル）から欠場（アウト）に変更された。復帰時期は示されていない。",
+   "summaryEn": "The Bulls' Leonard Miller will miss Sunday's game against Houston (Monday JST) due to illness. He was downgraded from questionable to out in the NBA's official injury report (1:00 p.m. ET edition, Dec. 13). No return timeline was given.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261214-bulls-sign-drew-peterson",
    "date": "2026-12-14",
    "time": "02:17",
@@ -2404,6 +2423,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T02:28:09+09:00",
+ "updatedAt": "2026-12-14T03:10:09+09:00",
  "version": 1
 };
