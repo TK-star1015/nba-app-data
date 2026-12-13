@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
+   "date": "2026-12-13",
+   "time": "09:45",
+   "ts": "2026-12-13T09:45:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ルーク・ケナード、13日（日）ウルブズ戦は欠場へ　頸部・胸部の痛み",
+   "headlineEn": "Luke Kennard out Saturday vs. Timberwolves with cervical thoracic soreness",
+   "summary": "頸部・胸部の痛みで出場困難（ダウトフル）となっていたサンズのルーク・ケナードは、米土曜（日本時間13日日曜）のティンバーウルブズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時45分版）で欠場（アウト）に変更された。ケナードは前戦のサンダー戦も同じ痛みで欠場していた。",
+   "summaryEn": "The Suns' Luke Kennard, who had been doubtful with cervical thoracic soreness, has been ruled out for Saturday's game against Minnesota (Sunday JST). He was downgraded to out in the NBA's official injury report (7:45 p.m. ET edition, Dec. 12). Kennard also missed the previous game against Oklahoma City with the same soreness.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261213-charles-bassey-available-cavaliers",
    "date": "2026-12-13",
    "time": "09:15",
@@ -611,25 +630,6 @@ window.NBA_FEED = {
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
    "top": false,
    "minor": false
-  },
-  {
-   "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
-   "date": "2026-12-12",
-   "time": "09:15",
-   "ts": "2026-12-12T09:15:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "PHX"
-   ],
-   "headline": "ルーク・ケナード、13日（日）ウルブズ戦は出場困難　頸部・胸部の痛み",
-   "headlineEn": "Luke Kennard doubtful Saturday vs. Timberwolves with cervical thoracic soreness",
-   "summary": "サンズのルーク・ケナードが、頸部・胸部の痛みのため米土曜（日本時間13日日曜）のティンバーウルブズ戦で出場困難となった。NBA公式インジャリーレポート（米東部時間12月11日午後7時15分版）に、出場困難（ダウトフル）として掲載された。ケナードは前戦のサンダー戦も同じ痛みで欠場しており、マーク・ウィリアムズは左肩の手術のため同戦も欠場する。",
-   "summaryEn": "Phoenix's Luke Kennard is doubtful for Saturday's game against Minnesota (Sunday JST) due to cervical thoracic soreness. He was listed as doubtful on the NBA's official injury report (7:15 p.m. ET edition, Dec. 11). Kennard also missed the previous game against Oklahoma City with the same soreness, and Mark Williams remains out for the game after left shoulder surgery.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_15PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261212-lamelo-ball-jaylen-clark-cleared-5on5",
@@ -2516,6 +2516,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T09:24:28+09:00",
+ "updatedAt": "2026-12-13T09:49:42+09:00",
  "version": 1
 };
