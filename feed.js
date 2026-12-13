@@ -38,6 +38,25 @@ window.NBA_FEED = {
       "summaryEn": "Moses Moody said his recovery from a torn left patellar tendon has had no setbacks and is on track or ahead of schedule. There is no official return timeline, but January is seen as the aim, and he and Jimmy Butler will be reevaluated in January. Local reporter Monte Poole said optimism about both returns is making the Warriors cautious on the trade market."
     },
     {
+      "id": "gh-20261213-dominick-barlow-right-knee-evaluation",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ドミニク・バーロー、右膝を非接触で負傷し途中退場　14日（月）に精密検査へ",
+      "headlineEn": "Dominick Barlow exits with non-contact right knee injury, to be evaluated Sunday",
+      "date": "2026-12-13",
+      "time": "12:54",
+      "ts": "2026-12-13T12:54:05+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/dominick-barlow-knee-to-be-evaluated-sunday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ドミニク・バーローは13日（日）のマジック戦第3クォーター序盤に非接触で右膝を痛め、ロッカールームへ下がった後にベンチへ戻ったが、そのまま出場しなかった。ニック・ナースHCは試合後、14日（月）に精密検査を受けると説明した。バーローはジェイレン・ブラウンの欠場を受けて直近3試合に先発していた。",
+      "summaryEn": "Dominick Barlow suffered a non-contact right knee injury early in the third quarter against the Magic and did not play again after returning to the bench from the locker room. Coach Nick Nurse said afterward that Barlow will undergo further evaluation on Sunday. Barlow had started the last three games with Jaylen Brown sidelined."
+    },
+    {
       "id": "gh-20261213-murphy-poole-nets-debut-expected",
       "level": "official",
       "teams": [
@@ -2327,6 +2346,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T13:05:15+09:00",
+  "updatedAt": "2026-12-13T13:24:15+09:00",
   "version": 1
-};
+}
+;
