@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261213-charles-bassey-available-cavaliers",
+   "date": "2026-12-13",
+   "time": "09:15",
+   "ts": "2026-12-13T09:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "GSW"
+   ],
+   "top": false,
+   "minor": true,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_15PM.pdf",
+   "headline": "チャールズ・バッシー、13日（日）キャバリアーズ戦は出場可能へ　左大腿四頭筋の痛み",
+   "headlineEn": "Charles Bassey available Saturday at Cavaliers despite left quadriceps soreness",
+   "summary": "左大腿四頭筋の痛みで出場微妙（クエスチョナブル）となっていたウォリアーズのチャールズ・バッシーは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時15分版）で、出場可能（アベイラブル）に変更された。",
+   "summaryEn": "The Warriors' Charles Bassey, who had been questionable with left quadriceps soreness, is now available for Saturday's game at Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:15 p.m. ET edition, Dec. 12)."
+  },
+  {
    "date": "2026-12-13",
    "time": "09:00",
    "ts": "2026-12-13T09:00:00+09:00",
@@ -2497,6 +2516,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T09:05:16+09:00",
+ "updatedAt": "2026-12-13T09:24:28+09:00",
  "version": 1
 };
