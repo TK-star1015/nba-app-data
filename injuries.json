@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T03:00:00+09:00",
- "edition": "2026-12-13_01_00PM",
+ "updatedAt": "2026-12-14T04:15:00+09:00",
+ "edition": "2026-12-13_02_15PM",
  "teams": {
   "BKN": [
    {
@@ -57,7 +57,7 @@
    {
     "name": "コリン・マリー＝ボイルズ",
     "nameEn": "Collin Murray-Boyles",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "Left Shin / Tibia Contusion",
     "reasonJa": "左すね・脛骨の打撲",
     "lastSeen": "2026-12-14"
@@ -83,6 +83,14 @@
     "lastSeen": "2026-12-14",
     "outlook": "少なくとも8〜10週間の離脱で、復帰は1月2日頃以降の見通し",
     "outlookEn": "Out at least 8-10 weeks; expected back around Jan. 2 or later"
+   },
+   {
+    "name": "アイザイア・ハーテンシュタイン",
+    "nameEn": "Isaiah Hartenstein",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-14"
    },
    {
     "name": "ジェイレン・ウィリアムズ",
@@ -176,8 +184,8 @@
     "name": "クエントン・ジャクソン",
     "nameEn": "Quenton Jackson",
     "status": "Out",
-    "reason": "Left 5th Metatarsal",
-    "reasonJa": "左第5中足骨の負傷",
+    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
     "lastSeen": "2026-12-14",
     "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年2月26日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Feb. 26, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
