@@ -2,7 +2,7 @@ window.NBA_FEED = {
   "articles": [
     {
       "id": "gh-20261214-franz-wagner-reevaluated-7-10-days",
-      "level": "rumor",
+      "level": "reported",
       "teams": [
         "ORL"
       ],
@@ -2282,6 +2282,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T06:28:33+09:00",
+  "updatedAt": "2026-12-14T06:38:33+09:00",
   "version": 1
 };
