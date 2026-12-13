@@ -1,6 +1,63 @@
 {
  "articles": [
   {
+   "date": "2026-12-13",
+   "time": "09:00",
+   "ts": "2026-12-13T09:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
+   "id": "gh-20261213-og-anunoby-available-heat",
+   "teams": [
+    "NYK"
+   ],
+   "minor": false,
+   "headline": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ",
+   "headlineEn": "OG Anunoby available Saturday at Heat despite right hamstring strain",
+   "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたニックスのOG・アヌノビーは、米土曜（日本時間13日日曜）のヒート戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。アヌノビーは日本時間11日（金）のホーネッツ戦を右ハムストリングの張りで欠場していた。",
+   "summaryEn": "The Knicks' OG Anunoby, who had been questionable with a right hamstring strain, is now available for Saturday's game at Miami (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Anunoby missed Thursday's game against Charlotte (Friday JST) with right hamstring tightness."
+  },
+  {
+   "date": "2026-12-13",
+   "time": "09:00",
+   "ts": "2026-12-13T09:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
+   "id": "gh-20261213-jaylen-clark-out-suns",
+   "teams": [
+    "MIN"
+   ],
+   "minor": true,
+   "headline": "ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ",
+   "headlineEn": "Jaylen Clark out Saturday at Suns with right hamstring strain",
+   "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラークは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で欠場（アウト）に変更された。クラークは11月14日から離脱中で、5対5のフルコンタクト練習は解禁されていたが、復帰は次戦以降に持ち越しとなった。",
+   "summaryEn": "The Timberwolves' Jaylen Clark, who had been questionable with a right hamstring strain, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Clark has been out since November 14 and had been cleared for full-contact 5-on-5 work, but his return will wait until at least the next game."
+  },
+  {
+   "id": "gh-20261213-deanthony-melton-probable-cavaliers",
+   "date": "2026-12-13",
+   "time": "09:00",
+   "ts": "2026-12-13T09:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り",
+   "headlineEn": "De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness",
+   "summary": "右腰の張りで出場濃厚（プロバブル）となっていたウォリアーズのディアンソニー・メルトンは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。",
+   "summaryEn": "The Warriors' De'Anthony Melton, who had been probable with right low back tightness, is now available for Saturday's game against Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261212-craig-porter-jr-meleek-thomas-questionable-warriors",
    "date": "2026-12-13",
    "time": "08:30",
@@ -253,25 +310,6 @@
    "headlineEn": "Draymond Green downgraded to out Saturday vs. Cavaliers with right shoulder impingement",
    "summary": "ウォリアーズのドレイモンド・グリーンが、右肩のインピンジメントのため米土曜（日本時間13日日曜）のキャバリアーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。",
    "summaryEn": "The Warriors' Draymond Green will miss Saturday's game against Cleveland (Sunday JST) due to right shoulder impingement. He was downgraded from questionable to out in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12).",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
-   "top": false,
-   "minor": true
-  },
-  {
-   "id": "gh-20261213-deanthony-melton-probable-cavaliers",
-   "date": "2026-12-13",
-   "time": "02:30",
-   "ts": "2026-12-13T02:30:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "GSW"
-   ],
-   "headline": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場濃厚に　右腰の張り",
-   "headlineEn": "De'Anthony Melton upgraded to probable Saturday vs. Cavaliers with right low back tightness",
-   "summary": "ウォリアーズのディアンソニー・メルトンが、右腰の張りのため米土曜（日本時間13日日曜）のキャバリアーズ戦で出場濃厚（プロバブル）となった。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から格上げされた。",
-   "summaryEn": "The Warriors' De'Anthony Melton is now probable for Saturday's game against Cleveland (Sunday JST) despite right low back tightness. He was upgraded from questionable in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12).",
    "sourceName": "NBA公式レポート",
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
    "top": false,
@@ -2459,6 +2497,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T08:35:23+09:00",
+ "updatedAt": "2026-12-13T09:05:16+09:00",
  "version": 1
 }
