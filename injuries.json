@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T05:15:00+09:00",
- "edition": "2026-12-13_03_15PM",
+ "updatedAt": "2026-12-14T06:15:00+09:00",
+ "edition": "2026-12-13_04_15PM",
  "teams": {
   "BKN": [
    {
@@ -193,7 +193,7 @@
    {
     "name": "タイリース・ハリバートン",
     "nameEn": "Tyrese Haliburton",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Calf Tightness / Soreness",
     "reasonJa": "右ふくらはぎの張り・痛み",
     "lastSeen": "2026-12-14"
@@ -341,6 +341,14 @@
     "outlookEn": "Out for the season after right Achilles surgery"
    },
    {
+    "name": "キーガン・マレー",
+    "nameEn": "Keegan Murray",
+    "status": "Out",
+    "reason": "Left Ankle Injury Management",
+    "reasonJa": "左足首の負傷（経過観察）",
+    "lastSeen": "2026-12-14"
+   },
+   {
     "name": "ザック・ラビーン",
     "nameEn": "Zach LaVine",
     "status": "Out",
@@ -349,14 +357,6 @@
     "lastSeen": "2026-12-11",
     "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
     "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
-   },
-   {
-    "name": "キーガン・マレー",
-    "nameEn": "Keegan Murray",
-    "status": "Questionable",
-    "reason": "Left Ankle Injury Management",
-    "reasonJa": "左足首の負傷（経過観察）",
-    "lastSeen": "2026-12-14"
    }
   ],
   "MIL": [
