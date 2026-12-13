@@ -12,11 +12,17 @@ window.NBA_FEED = {
    ],
    "headline": "タイリース・ハリバートン、14日（月）ピストンズ戦は欠場へ　右ふくらはぎの張りと痛み",
    "headlineEn": "Tyrese Haliburton out Sunday vs. Pistons with right calf tightness and soreness",
-   "summary": "右ふくらはぎの張りと痛みで出場微妙（クエスチョナブル）となっていたペイサーズのタイリース・ハリバートンは、米日曜（日本時間14日月曜）のピストンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後3時30分版）で欠場（アウト）に格下げされたもので、離脱期間や復帰見通しは示されていない。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。",
-   "summaryEn": "Pacers guard Tyrese Haliburton, who had been questionable with right calf tightness and soreness, has been ruled out for Sunday's game against Detroit (Monday JST). He was downgraded to out in the NBA's official injury report (3:30 p.m. ET edition, Dec. 13), which gives no absence timeline or return outlook. Haliburton had only just returned on Dec. 1 from a left hamstring injury.",
+   "summary": "右ふくらはぎの張りと痛みで出場微妙（クエスチョナブル）となっていたペイサーズのタイリース・ハリバートンは、日本時間14日（月）のピストンズ戦を欠場することが確定した。リック・カーライルHCによると、朝は状態が良かったものの午後に違和感が出たという。MRI検査では異常は見つからず治療を受けており、次回17日（木）のウォリアーズ戦が復帰の機会となる。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。",
+   "summaryEn": "Pacers guard Tyrese Haliburton, who had been questionable with right calf tightness and soreness, has been ruled out for Sunday's game against Detroit. Coach Rick Carlisle said Haliburton felt good in the morning but experienced discomfort later in the afternoon. An MRI came back clean and he is undergoing treatment, with Wednesday's game against Golden State his next chance to return. Haliburton had only just returned on Dec. 1 from a left hamstring injury.",
    "sourceName": "NBA公式レポート",
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_30PM.pdf",
-   "top": false
+   "top": false,
+   "related": [
+    {
+     "label": "FantasyPros",
+     "url": "https://www.fantasypros.com/nba/news/626267/tyrese-haliburton-calf-ruled-out-sunday.php"
+    }
+   ]
   },
   {
    "id": "gh-20261214-karlo-matkovic-probable-kings",
@@ -2518,6 +2524,26 @@ window.NBA_FEED = {
    "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
    "genre": "キラキラ",
    "top": false
+  },
+  {
+   "id": "gh-20261214-luka-doncic-practices-sunday",
+   "level": "reported",
+   "category": "怪我",
+   "teams": [
+    "LAL"
+   ],
+   "minor": true,
+   "headline": "ルカ・ドンチッチ、ふくらはぎの負傷から練習に復帰　15日（火）の復帰を目指す",
+   "headlineEn": "Luka Doncic practices Sunday after calf injury, aiming to return Monday",
+   "date": "2026-12-14",
+   "time": "05:36",
+   "ts": "2026-12-14T05:36:00+09:00",
+   "sourceName": "FantasyPros",
+   "url": "https://www.fantasypros.com/nba/news/626266/luka-doncic-calf-practices-sunday.php",
+   "reporter": "Jovan Buha",
+   "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの負傷で欠場した試合の後、日本時間14日（月）の練習に参加した。地元記者ジョバン・ブーハの報道によるもので、ドンチッチは15日（火）の試合での先発復帰を目指して状態を上げているという。",
+   "summaryEn": "Lakers star Luka Doncic practiced Sunday after sitting out with a calf injury, according to Jovan Buha. Doncic is looking to progress enough to return to the starting lineup for Monday night's game.",
+   "top": false
   }
  ],
  "retracted": [
@@ -2573,6 +2599,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T05:34:58+09:00",
+ "updatedAt": "2026-12-14T05:52:00+09:00",
  "version": 1
 };
