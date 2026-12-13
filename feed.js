@@ -2499,6 +2499,26 @@ window.NBA_FEED = {
    "top": false,
    "summary": "サンディエゴ・クリッパーズの河村勇輝は12日、開幕戦で負傷した右足についてリスフラン靭帯の部分断裂と足の親指の関節包断裂だと説明した。医師からは全治2カ月半から3カ月と言われているが、手術を免れたことで約1年の離脱は避けられた。ブーツなしのワークアウトは始めており、本人はあと1カ月後には試合に出たいと語った。",
    "summaryEn": "San Diego Clippers guard Yuki Kawamura said on Dec. 12 that his right-foot injury from the season opener is a partial Lisfranc ligament tear and a torn joint capsule in his big toe. Doctors told him recovery will take two and a half to three months, but avoiding surgery spared him an absence of about a year. He has begun workouts without a boot and hopes to play again in about a month."
+  },
+  {
+   "id": "gh-20261213-cavs-meleek-thomas-starts-watson-bench",
+   "level": "reported",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "キャバリアーズ、ルーキー・マリーク・トーマスを先発起用　ペイトン・ワトソンはベンチへ",
+   "headlineEn": "Cavaliers start rookie Meleek Thomas, move Peyton Watson to bench",
+   "date": "2026-12-13",
+   "time": "10:18",
+   "ts": "2026-12-13T10:18:27+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/cavaliers-start-meleek-thomas-over-peyton-watson-saturday.html",
+   "reporter": "Chris Fedor",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "10勝14敗と苦しむキャバリアーズは13日（日）のウォリアーズ戦で先発を変更し、ルーキーガードのマリーク・トーマスを起用、加入後20試合すべて先発だったペイトン・ワトソンをベンチに回した。ケニー・アトキンソンHCはトーマスの明るさが現状の助けになるとし、ワトソンには控えでより自由にプレーさせたい考えだという。ジェイロン・タイソンも出場時間が大幅に減るか、ローテーション外になる可能性があると地元記者が伝えた。",
+   "summaryEn": "The 10-14 Cavaliers changed their starting lineup for Saturday's game against Golden State, inserting rookie guard Meleek Thomas and moving Peyton Watson, who had started his first 20 games with Cleveland, to the bench. Head coach Kenny Atkinson said Thomas's upbeat personality helps where the team is right now and hopes Watson will have more freedom to make plays with the reserves. Jaylon Tyson might also see his minutes drastically reduced or be pulled from the rotation entirely, per a local report."
   }
  ],
  "retracted": [
@@ -2554,6 +2574,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-13T10:10:29+09:00",
+ "updatedAt": "2026-12-13T10:24:47+09:00",
  "version": 1
 };
