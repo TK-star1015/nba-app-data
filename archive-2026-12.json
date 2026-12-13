@@ -2,6 +2,301 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261211-matkovic-jordan-questionable-nets",
+      "date": "2026-12-11",
+      "time": "08:30",
+      "ts": "2026-12-11T08:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、11日（金）ネッツ戦は欠場へ　デアンドレ・ジョーダンは出場可能に",
+      "headlineEn": "Bennedict Mathurin, Karlo Matkovic out Thursday at Nets; DeAndre Jordan available",
+      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱の痛み）が、米木曜（日本時間11日金曜）のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後6時30分版）で、両名とも出場微妙（クエスチョナブル）から欠場（Out）に格下げされた。一方、体調不良で出場微妙だったデアンドレ・ジョーダンは出場可能（アベイラブル）に格上げされた。",
+      "summaryEn": "New Orleans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles soreness) will miss Thursday's game at Brooklyn (Friday JST). Both were downgraded from questionable to out on the NBA's official injury report (6:30 p.m. ET edition, Dec. 10). DeAndre Jordan, who had been questionable with an illness, was upgraded to available.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_30PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-dybantsa-questionable-pacers",
+      "date": "2026-12-11",
+      "time": "08:00",
+      "ts": "2026-12-11T08:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "AJ・ディバンサ、11日（金）ペイサーズ戦は出場可能に　体調不良から格上げ",
+      "headlineEn": "AJ Dybantsa available Thursday vs. Pacers after illness listing",
+      "summary": "ウィザーズのAJ・ディバンサが、体調不良で出場微妙（クエスチョナブル）とされていた米木曜（日本時間11日金曜）のペイサーズ戦で、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後6時版）でステータスが変更されたものである。ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靭帯修復手術）は同戦を欠場する。",
+      "summaryEn": "Washington's AJ Dybantsa has been upgraded from questionable to available for Thursday's game against Indiana (Friday JST) after being listed with an illness. His status was changed on the NBA's official injury report (6 p.m. ET edition, Dec. 10). Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are out for the game.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_06_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-knueppel-no-return-timeline",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コン・カニップル、左ハムストリング負傷の復帰時期は未定とリーHC",
+      "headlineEn": "Kon Knueppel has no return timeline from left hamstring injury, coach Lee says",
+      "date": "2026-12-11",
+      "time": "07:37",
+      "ts": "2026-12-11T07:37:50+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-10/lee-knueppel-hamstring-lacks-return-timeline",
+      "reporter": "Charles Lee",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホーネッツのチャールズ・リーHCは、左ハムストリングを痛めているコン・カニップルについて、復帰時期は未定だと明かした。カニップルはトレーニングキャンプを欠場し、11月4日のシーズンデビュー戦で同じ箇所を再負傷して以降、試合に出ていない。",
+      "summaryEn": "Hornets head coach Charles Lee said Kon Knueppel has no return timeline as he recovers from a left hamstring injury. Knueppel missed training camp, re-injured the hamstring in his season debut on November 4, and has not played since."
+    },
+    {
+      "id": "gh-20261211-adem-bona-available-pistons",
+      "date": "2026-12-11",
+      "time": "07:30",
+      "ts": "2026-12-11T07:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "アデム・ボナ、11日（金）ピストンズ戦は出場可能へ　頸椎の痛み",
+      "headlineEn": "Adem Bona available Thursday vs. Pistons with cervical spine soreness",
+      "summary": "76ersのアデム・ボナが、頸椎の痛みを抱えながらも米木曜（日本時間11日金曜）のピストンズ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月10日午後5時30分版）で、出場見込み（Probable）から出場可能（Available）に格上げされた。",
+      "summaryEn": "The 76ers' Adem Bona is available for Thursday's game against Detroit (Friday JST) despite cervical spine soreness. He was upgraded from probable to available on the NBA's official injury report (5:30 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_05_30PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-jaylen-brown-not-quite-ready-nurse",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、左ハムストリングから復帰は「まだ少し早い」とナーセHC　ディーン・ウェイドもワークアウト",
+      "headlineEn": "Jaylen Brown is 'just not quite ready yet' to return from left hamstring injury, coach Nurse says; Dean Wade also works out",
+      "date": "2026-12-11",
+      "time": "07:25",
+      "ts": "2026-12-11T07:25:12+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/noahlevick.bsky.social/post/3n4dwacbvgs2i",
+      "reporter": "Noah Levick",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "シクサーズのニック・ナーセHCは試合前、ジェイレン・ブラウンとディーン・ウェイドがこの日ワークアウトを行ったと明かした。ブラウンは前日の練習を「かなり良い」状態で終えたものの、左ハムストリング負傷からの復帰は「まだ少し早い」という。ウェイドは体調不良で直近3日間欠場しており、ナーセHCは早期の復帰を期待している。",
+      "summaryEn": "76ers head coach Nick Nurse said before the game that Jaylen Brown and Dean Wade worked out on Thursday. Brown came out of Wednesday's practice \"pretty good\" but is \"just not quite ready yet\" to return from his left hamstring injury. Wade had been out the previous three days with an illness, and Nurse hopes he is back soon."
+    },
+    {
+      "id": "gh-20261211-og-anunoby-out-hornets",
+      "date": "2026-12-11",
+      "time": "06:45",
+      "ts": "2026-12-11T06:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "OG・アヌノビー、11日（金）ホーネッツ戦は欠場へ　右ハムストリングの張り",
+      "headlineEn": "OG Anunoby out Thursday vs. Hornets with right hamstring tightness",
+      "summary": "ニックスのOG・アヌノビーが、右ハムストリングの張りのため米木曜（日本時間11日金曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後4時45分版）で、出場微妙（Doubtful）から欠場（Out）に格下げされた。",
+      "summaryEn": "The Knicks' OG Anunoby will miss Thursday's game against Charlotte (Friday JST) with right hamstring tightness. He was downgraded from doubtful to out on the NBA's official injury report (4:45 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_04_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-ed-davis-guilty-plea",
+      "level": "reported",
+      "teams": [],
+      "headline": "エド・デイビス、賭博スキームで電信詐欺共謀に有罪答弁",
+      "headlineEn": "Ed Davis pleads guilty to wire fraud conspiracy in gambling scheme",
+      "date": "2026-12-11",
+      "time": "06:02",
+      "ts": "2026-12-11T06:02:07+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-beasley-e-davis-inside-the-nba-more.html",
+      "category": "話題",
+      "top": false,
+      "summary": "元NBA選手のエド・デイビスは、ビーズリーの試合パフォーマンスに関する内部情報を得て賭けに使ったことを認め、電信詐欺共謀の罪に有罪答弁を行った。NBAはビーズリーへの追放処分について、来年10月の量刑言い渡しと有罪確定後まで発表を待つ方針を示した。",
+      "summaryEn": "Former NBA player Ed Davis admitted obtaining inside information about Malik Beasley's performance to wager on his prop bets and pleaded guilty to conspiracy to commit wire fraud. The NBA said it will wait until after Beasley's sentencing and conviction next October before announcing any potential ban."
+    },
+    {
+      "id": "gh-20261211-gary-trent-jr-out-raptors",
+      "date": "2026-12-11",
+      "time": "05:45",
+      "ts": "2026-12-11T05:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "ゲイリー・トレントJr.、11日（金）ラプターズ戦は欠場へ　左内転筋の痛み",
+      "headlineEn": "Gary Trent Jr. out Thursday vs. Raptors with left adductor soreness",
+      "summary": "バックスのゲイリー・トレントJr.が、左内転筋の痛みのため米木曜（日本時間11日金曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後3時45分版）に新たに欠場として掲載された。",
+      "summaryEn": "The Bucks' Gary Trent Jr. will miss Thursday's game against Toronto (Friday JST) with left adductor soreness. He was newly listed as out on the NBA's official injury report (3:45 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-thiero-available-jazz",
+      "date": "2026-12-11",
+      "time": "05:00",
+      "ts": "2026-12-11T05:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "アドゥ・ティエロ、11日（金）ジャズ戦は出場可能へ　体調不良から格上げ",
+      "headlineEn": "Adou Thiero available Thursday vs. Jazz after illness",
+      "summary": "レイカーズのアドゥ・ティエロが、体調不良のため出場微妙（クエスチョナブル）とされていた米木曜（日本時間11日金曜）のジャズ戦で、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日午後3時版）でステータスが更新されたものである。",
+      "summaryEn": "The Lakers' Adou Thiero was upgraded from questionable to available for Thursday's game against Utah (Friday JST) after being listed with an illness. His status was updated on the NBA's official injury report (3:00 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_03_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-beringer-out-shannon-available-kings",
+      "date": "2026-12-11",
+      "time": "04:45",
+      "ts": "2026-12-11T04:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョアン・ベリンガー、11日（金）キングス戦は欠場へ　左膝の痛み　テレンス・シャノンJr.は出場可能へ",
+      "headlineEn": "Joan Beringer out Thursday at Kings with left knee soreness; Terrence Shannon Jr. available",
+      "summary": "ティンバーウルブズのジョアン・ベリンガー（左膝の痛み）が、米木曜（日本時間11日金曜）のキングス戦で出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月10日午後2時45分版）では、テレンス・シャノンJr.（左膝の打撲・骨挫傷）が出場微妙から出場可能（アベイラブル）に格上げされている。レポートに復帰見通しは示されていない。",
+      "summaryEn": "Minnesota's Joan Beringer (left knee soreness) was downgraded from questionable to out for Thursday's game at Sacramento (Friday JST). On the NBA's official injury report (2:45 p.m. ET edition, Dec. 10), Terrence Shannon Jr. (left knee contusion / bone bruise) was upgraded from questionable to available. The report gives no return outlook for Beringer.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-rss-rookie-rankings-lendeborg-dybantsa-acuff",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "NBAルーキーランキング更新　ヤクセル・レンデボルグ、AJ・ディバンサ、ダリウス・エイカフJr.がトップ10で上昇",
+      "headlineEn": "NBA rookie rankings: Yaxel Lendeborg, AJ Dybantsa and Darius Acuff Jr. rise in new top 10",
+      "date": "2026-12-11",
+      "time": "03:14",
+      "ts": "2026-12-11T03:14:30+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/nba-rookie-rankings-yaxel-lendeborg-aj-dybantsa-darius-acuff-jr-on-the-rise-in-new-top-10-181430858.html",
+      "category": "分析",
+      "top": false,
+      "summary": "シーズンの4分の1が終わった時点で、Yahoo SportsがNBAルーキーランキングのトップ10を更新した。ヤクセル・レンデボルグ、AJ・ディバンサ、ダリウス・エイカフJr.が順位を上げているとしている。",
+      "summaryEn": "With one quarter of the season complete, Yahoo Sports updated its NBA rookie top 10. Yaxel Lendeborg, AJ Dybantsa and Darius Acuff Jr. are on the rise in the rankings."
+    },
+    {
+      "id": "gh-20261211-isaiah-stewart-fined-60000-no-suspension",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワート、審判への詰め寄りで6万ドルの罰金　出場停止なしと報道",
+      "headlineEn": "Isaiah Stewart fined $60,000 for sprint toward referee Tony Brothers, no suspension",
+      "date": "2026-12-11",
+      "time": "02:27",
+      "ts": "2026-12-11T02:27:55+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/10/isaiah-stewart-avoids-suspension-for-incident-with-tony-brothers/93176183007/",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは、火曜夜に審判トニー・ブラザーズへ駆け寄り、ブラザーズが身を引く場面となった件で、グリズリーズのアイザイア・スチュワートに6万ドルの罰金を科す。ESPNのシャムズ・シャラニア記者が関係者の話として伝えたもので、出場停止はないという。",
+      "summaryEn": "The NBA is fining Grizzlies center/forward Isaiah Stewart $60,000 after his sprint toward referee Tony Brothers on Tuesday night, which caused Brothers to flinch. ESPN's Shams Charania reported the fine, citing sources, and said there will be no suspension."
+    },
+    {
+      "id": "gh-20261210-giddey-probable-magic",
+      "date": "2026-12-11",
+      "time": "02:00",
+      "ts": "2026-12-11T02:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジョシュ・ギディ、11日（金）マジック戦は出場可能へ　右ハムストリングの張り・痛みから格上げ",
+      "headlineEn": "Josh Giddey upgraded to available for Thursday at Magic after right hamstring tightness and soreness",
+      "summary": "ブルズのジョシュ・ギディが、米木曜（日本時間11日金曜）のマジック戦で出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月10日正午版）で理由欄は空欄となり、ギディは右ハムストリングの張り・痛みでネッツ戦を欠場していた。レポートにそれ以上の見通しは示されていない。",
+      "summaryEn": "Chicago's Josh Giddey was upgraded from probable to available for Thursday's game at Orlando (Friday JST). The NBA's official injury report (noon ET edition, Dec. 10) lists no reason for Giddey, who had missed the Nets game with right hamstring tightness and soreness. The report gives no further outlook.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_12_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-caleb-wilson-not-cleared-contact",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ケイレブ・ウィルソン、右手骨折から1週間以上ドリブル・シュート等の調整も接触練習は未許可",
+      "headlineEn": "Caleb Wilson doing dribbling, shooting and conditioning for over a week but not yet cleared for contact",
+      "date": "2026-12-11",
+      "time": "01:41",
+      "ts": "2026-12-11T01:41:46+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-still-not-cleared-for-contact-542956",
+      "reporter": "K.C. Johnson",
+      "category": "怪我",
+      "minor": true,
+      "top": false,
+      "summary": "右手骨折で11月11日以降欠場しているケイレブ・ウィルソンは、手術から4週間が経過し、1週間以上ドリブルやシュート、コンディショニングの調整を行っているが、接触を伴う練習への参加はまだ許可されていない。Chicago Tribuneのジュリア・ポー記者は、12月18〜23日の遠征が復帰の最有力時期になると見ている。",
+      "summaryEn": "Caleb Wilson, sidelined since November 11 with a fractured right hand, is four weeks removed from surgery and has been dribbling, shooting and doing conditioning work for over a week but has yet to be cleared for contact work. Julia Poe of the Chicago Tribune suggests the December 18-23 road trip could be the likeliest reentry point.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-powell-giddey-wilson-grades-splitter.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261211-keldon-johnson-hamstring-strain-weeks",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケルドン・ジョンソン、右ハムストリングの肉離れで少なくとも数週間離脱へ",
+      "headlineEn": "Keldon Johnson to miss at least a few weeks with right hamstring strain",
+      "date": "2026-12-11",
+      "time": "01:16",
+      "ts": "2026-12-11T01:16:00+09:00",
+      "sourceName": "X",
+      "url": "https://x.com/ShamsCharania/status/2131060404344299915",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "グリズリーズ戦で右ハムストリングを負傷して途中退場していたスパーズのケルドン・ジョンソンは、右ハムストリングの肉離れと判明し、少なくとも数週間離脱する見通しとなった。ESPNのシャムズ・シャラニア記者が関係者の話として伝えた。",
+      "summaryEn": "Spurs forward Keldon Johnson, who exited the Grizzlies game with a right hamstring injury, has sustained a right hamstring strain and will miss at least a few weeks. ESPN's Shams Charania reported the update, citing sources.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-star-keldon-johnson-to-reportedly-miss-a-few-weeks-due-to-hamstring-injury-162104186.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261211-gossip-oscar-robertson-statue",
       "level": "gossip",
       "teams": [
@@ -137,6 +432,88 @@
       "sourceName": "New York Post",
       "url": "https://nypost.com/2026/12/11/sports/inside-taylor-swifts-night-at-chiefs-game-according-to-max-strus/",
       "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-lebron-iverson-hug",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、タイムアウト中にアレン・アイバーソンへ挨拶しハグ",
+      "headlineEn": "LeBron James greets Allen Iverson with a hug during timeout",
+      "summary": "76ersがタイムアウト中にアレン・アイバーソンを紹介すると、レブロン・ジェームズがベースラインまで歩いて握手とハグで挨拶した。映像はジョン・クラーク氏がXに投稿した。",
+      "summaryEn": "When the 76ers introduced Allen Iverson during a timeout, LeBron James walked to the baseline to greet him with a dap and a hug. John Clark shared video of the exchange on X.",
+      "date": "2026-12-11",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-lebron-james-allen-iverson-timeout-video/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-lendeborg-santa-curry",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、サンタに「ステフィン・カリーをあと4人」とお願い",
+      "headlineEn": "Yaxel Lendeborg asks Santa for four more Steph Currys",
+      "summary": "チェイス・センター外のスライブ・シティで開かれた児童向けイベントで、ヤクセル・レンデボルグはサンタの膝に座り「ステフィン・カリーをあと4人くらいもらえたら最高。助けが必要なんだ」と冗談交じりに頼んだ。サンタは「それはサンタの能力を超えているかもしれない」と返した。",
+      "summaryEn": "At a student event at Thrive City outside Chase Center, Yaxel Lendeborg sat on Santa's lap and joked, 'If we could get about four more Steph Currys, that would be great. I need some kind of help.' Santa replied that it might be beyond his capabilities.",
+      "date": "2026-12-11",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-yaxel-lendeborg-christmas/1987164/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-grant-nelson-ankle-will-not-return-pelicans",
+      "date": "2026-12-11",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "グラント・ネルソン、ペリカンズ戦で右足首を捻挫し途中退場　復帰せず",
+      "headlineEn": "Grant Nelson sprains right ankle vs. Pelicans, will not return",
+      "summary": "ネッツのグラント・ネルソンが、米木曜（日本時間11日金曜）のペリカンズ戦第4クォーター序盤、シュートブロックを試みた際に右足首を捻挫し、そのまま復帰しなかった。NBC Sportsが伝えた。離脱期間は未発表。",
+      "summaryEn": "The Nets' Grant Nelson sprained his right ankle early in the fourth quarter of Thursday's game against New Orleans (Friday JST) while attempting to block a shot and did not return, NBC Sports reported. No absence timeline has been announced.",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261211-gossip-kerr-poole-draymond-hug",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "NOP"
+      ],
+      "headline": "スティーブ・カーHC、ドレイモンド・グリーンとジョーダン・プールの抱擁に「本当に誇らしい」",
+      "headlineEn": "Steve Kerr 'really proud' of Jordan Poole after hug with Draymond Green",
+      "summary": "ペリカンズ戦後にドレイモンド・グリーンとジョーダン・プールが言葉を交わし抱擁した場面について、スティーブ・カーHCは「みんなが見られてよかった。ドレイモンドの後悔は本物だった」と語った。2人の公の前向きな交流は、プールがウォリアーズを去って以来初めてとされる。",
+      "summaryEn": "Steve Kerr said it was good for everyone to see Draymond Green and Jordan Poole shake hands and hug after the Pelicans game, calling Green's remorse genuine. It was reportedly their first public positive one-on-one interaction since Poole left the Warriors.",
+      "date": "2026-12-11",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steve-kerr-proud-jordan-poole-draymond/1987125/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-gossip-cade-goat-lebron",
+      "level": "gossip",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ケイド・カニングハム、GOAT論争でレブロン・ジェームズを選出「自分の目で見た最高の選手」",
+      "headlineEn": "Cade Cunningham picks LeBron James as GOAT: 'Best I ever saw with my two eyes'",
+      "summary": "ケイド・カニングハムはポッドキャストで歴代最高の選手を問われ、レブロン・ジェームズの名を挙げた。子供の頃から見てきた一方、マイケル・ジョーダンの全盛期はリアルタイムで見ていないため「その場にいなかったから雰囲気は分からない」と理由を明かした。",
+      "summaryEn": "Asked on a podcast for the greatest player of all time, Cade Cunningham named LeBron James. He said he watched James his entire childhood but was not there for Michael Jordan's prime, so he cannot get the vibe.",
+      "date": "2026-12-11",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/cade_cunningham_gives_wasnt_there_reason_for_picking_lebron_james_over_michael_jordan_as_the_goat/s1_17664_44691140",
+      "genre": "ドロドロ",
       "top": false
     },
     {
