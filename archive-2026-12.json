@@ -2,6 +2,45 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261211-rss-nuggets-notes-gordon-adelman",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デビッド・アデルマンHC、アーロン・ゴードンの先発起用を擁護　ナゲッツは12勝9敗",
+      "headlineEn": "David Adelman defends Aaron Gordon's starting role as Nuggets sit 12-9",
+      "date": "2026-12-11",
+      "time": "12:05",
+      "ts": "2026-12-11T12:05:04+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-gordon-jokic-derozan-bagley-more.html",
+      "reporter": "Rory Maher",
+      "category": "分析",
+      "top": false,
+      "summary": "アーロン・ゴードンは今季20試合で平均10.8得点と苦しんでいるが、デビッド・アデルマンHCは先発から外す考えはないと擁護した。現在の先発5人はリーグ最多の起用で、ネットレーティングはプラス13.1となっている。",
+      "summaryEn": "Aaron Gordon is averaging 10.8 points through 20 games, but head coach David Adelman defended him and said he has no intention of removing him from the starting lineup. Denver's current starting five is the league's most-used lineup and has a plus-13.1 net rating."
+    },
+    {
+      "id": "gh-20261211-deanthony-melton-out-nuggets",
+      "date": "2026-12-11",
+      "time": "11:30",
+      "ts": "2026-12-11T11:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ディアンソニー・メルトン、11日（金）ナゲッツ戦は欠場へ　右腰のけいれん",
+      "headlineEn": "De'Anthony Melton out Thursday vs. Nuggets with right low back spasms",
+      "summary": "ウォリアーズのディアンソニー・メルトンが、右腰のけいれんのため米木曜（日本時間11日金曜）のナゲッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後9時30分版）に、欠場（アウト）として新規掲載された。",
+      "summaryEn": "The Warriors' De'Anthony Melton will miss Thursday's game against Denver (Friday JST) due to right low back spasms. He was newly listed as out on the NBA's official injury report (9:30 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_09_30PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261211-yanic-niederhauser-out-rockets",
       "date": "2026-12-11",
       "time": "11:15",
