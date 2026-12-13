@@ -1,6 +1,50 @@
 {
  "articles": [
   {
+   "id": "gh-20261213-tobias-harris-season-debut-sunday",
+   "level": "official",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ビクター・ウェンバンヤマとトバイアス・ハリス、14日（月）クリッパーズ戦は出場可能へ　ハリスは今季初出場",
+   "headlineEn": "Victor Wembanyama and Tobias Harris available Monday vs. Clippers; Harris to make season debut",
+   "date": "2026-12-14",
+   "time": "08:15",
+   "ts": "2026-12-14T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "スパーズのビクター・ウェンバンヤマとトバイアス・ハリスは、米日曜（日本時間14日月曜）のクリッパーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で両名のステータス変更が示された。ハリスはふくらはぎの負傷から復帰し、今季初出場を果たす見通しが報じられていた。",
+   "summaryEn": "The Spurs’ Victor Wembanyama and Tobias Harris have been upgraded from questionable to available for Sunday’s game against the LA Clippers (Monday JST). Both status changes were shown on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). Harris had been reported to be returning from a calf injury to make his season debut.",
+   "minor": false,
+   "related": [
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/12/tobias-harris-to-make-season-debut-on-sunday/93211320007/"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261214-dylan-harper-out-clippers-ankle",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "SAS"
+   ],
+   "top": false,
+   "minor": false,
+   "headline": "ディラン・ハーパー、14日（月）クリッパーズ戦は欠場へ　右足首の痛み",
+   "headlineEn": "Dylan Harper out Monday vs. Clippers with right ankle soreness",
+   "date": "2026-12-14",
+   "time": "08:15",
+   "ts": "2026-12-14T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
+   "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米日曜（日本時間14日月曜）のクリッパーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で示された。離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Spurs guard Dylan Harper will miss Sunday’s game against the LA Clippers (Monday JST) with right ankle soreness. He was downgraded from questionable to out on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). No absence period or return outlook was given."
+  },
+  {
    "id": "gh-20261214-khalifa-diop-recalled-cavaliers",
    "level": "reported",
    "teams": [
@@ -877,25 +921,6 @@
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
    "top": false,
    "minor": true
-  },
-  {
-   "id": "gh-20261213-tobias-harris-season-debut-sunday",
-   "level": "reported",
-   "teams": [
-    "SAS"
-   ],
-   "headline": "トバイアス・ハリス、14日（月）クリッパーズ戦で今季初出場の見通し　ふくらはぎ負傷から",
-   "headlineEn": "Tobias Harris expected to make season debut Sunday vs. Clippers after calf injury",
-   "date": "2026-12-13",
-   "time": "07:59",
-   "ts": "2026-12-13T07:59:01+09:00",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/12/tobias-harris-to-make-season-debut-on-sunday/93211320007/",
-   "reporter": "Shams Charania",
-   "category": "怪我",
-   "top": false,
-   "summary": "スパーズのトバイアス・ハリスは、ふくらはぎの負傷から復帰し、米日曜（日本時間14日月曜）のクリッパーズ戦で今季初出場を果たす見通しだと報じられた。今季ここまでスパーズでの出場はなかった。出場時間の制限など具体的な条件は示されていない。",
-   "summaryEn": "Spurs forward Tobias Harris is expected to return from a calf injury and make his season debut Sunday against the LA Clippers (Monday JST), according to reports. He has not yet played for San Antonio this season. No specific conditions such as a minutes restriction were reported."
   },
   {
    "id": "gh-20261213-rss-thunder-trade-market-preview",
@@ -2480,6 +2505,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T08:14:11+09:00",
+ "updatedAt": "2026-12-14T08:20:21+09:00",
  "version": 1
 }
