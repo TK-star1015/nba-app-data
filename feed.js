@@ -1,6 +1,55 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-gossip-brunson-aja-wilson",
+      "level": "gossip",
+      "teams": [
+        "NYK",
+        "MIA"
+      ],
+      "headline": "ジェイレン・ブランソン、試合後にWNBAのエイジャ・ウィルソンと抱擁",
+      "headlineEn": "Jalen Brunson embraces WNBA star A'ja Wilson after Knicks-Heat game",
+      "summary": "ヒート戦に敗れたニックスのジェイレン・ブランソンが、試合後にコートを横切って観戦していたWNBAのMVPエイジャ・ウィルソンと抱擁する映像が拡散した。ウィルソンはバム・アデバヨの恋人として会場に姿を見せていた。",
+      "summaryEn": "After the Knicks' loss to the Heat, Jalen Brunson walked across the court to hug WNBA MVP A'ja Wilson, who was attending the game, in a clip that went viral.",
+      "date": "2026-12-13",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/jalen_brunson_embraces_wnba_star_aja_wilson_after_knicks_heat_clash/s1_17664_44704977",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-scottie-pippen-justin",
+      "level": "gossip",
+      "teams": [],
+      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
+      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
+      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
+      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T10:36:34+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-adelman-ejected",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "UTA"
+      ],
+      "headline": "デビッド・アデルマンHC、タイムアウト中にテクニカル2つで退場",
+      "headlineEn": "David Adelman ejected after two technicals during timeout",
+      "summary": "ナゲッツのデビッド・アデルマンHCがジャズ戦で、デマー・デローザンのテクニカルに続くタイムアウト中にテクニカルを2つ受けて退場した。同じ場面でアーロン・ゴードンにもテクニカルが宣告された。",
+      "summaryEn": "Nuggets coach David Adelman was ejected against the Jazz after receiving two technicals during a timeout that followed a technical on DeMar DeRozan, with Aaron Gordon also assessed one.",
+      "date": "2026-12-13",
+      "sourceName": "Inquirer Sports",
+      "url": "https://sports.inquirer.net/711030/nba-jamal-murray-nuggets-race-past-jazz-after-adelmans-ejection/amp",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261213-rss-plaschke-lakers-real-deal",
       "level": "rumor",
       "provisional": true,
@@ -2236,6 +2285,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T21:29:42+09:00",
+  "updatedAt": "2026-12-13T23:22:42+09:00",
   "version": 1
 };
