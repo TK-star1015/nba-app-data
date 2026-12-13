@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-payton-pritchard-out-nets",
+      "date": "2026-12-13",
+      "time": "23:30",
+      "ts": "2026-12-13T23:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ペイトン・プリチャード、14日（月）ネッツ戦は欠場へ　私事のため",
+      "headlineEn": "Payton Pritchard out Sunday vs. Nets for personal reasons",
+      "summary": "セルティックスのペイトン・プリチャードは、米日曜（日本時間14日月曜）のネッツ戦を私事のため欠場する。NBA公式インジャリーレポート（米東部時間12月13日午前9時30分版）で、新たに欠場（アウト）として掲載された。私事の詳細や復帰時期は示されていない。",
+      "summaryEn": "The Celtics' Payton Pritchard will miss Sunday's game against Brooklyn (Monday JST) for personal reasons. He was newly listed as out in the NBA's official injury report (9:30 a.m. ET edition, Dec. 13). No details on the personal matter or a return timeline were given.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_30AM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261213-gossip-brunson-aja-wilson",
       "level": "gossip",
       "teams": [
@@ -2285,6 +2304,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T23:22:42+09:00",
+  "updatedAt": "2026-12-13T23:44:59+09:00",
   "version": 1
-};
+}
+;
