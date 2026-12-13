@@ -32,8 +32,8 @@ window.NBA_FEED = {
       ],
       "headline": "タイリース・ハリバートン、14日（月）ピストンズ戦は欠場へ　右ふくらはぎの張りと痛み",
       "headlineEn": "Tyrese Haliburton out Sunday vs. Pistons with right calf tightness and soreness",
-      "summary": "右ふくらはぎの張りと痛みで出場微妙（クエスチョナブル）となっていたペイサーズのタイリース・ハリバートンは、日本時間14日（月）のピストンズ戦を欠場することが確定した。リック・カーライルHCによると、朝は状態が良かったものの午後に違和感が出たという。MRI検査では異常は見つからず治療を受けており、次回17日（木）のウォリアーズ戦が復帰の機会となる。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。",
-      "summaryEn": "Pacers guard Tyrese Haliburton, who had been questionable with right calf tightness and soreness, has been ruled out for Sunday's game against Detroit. Coach Rick Carlisle said Haliburton felt good in the morning but experienced discomfort later in the afternoon. An MRI came back clean and he is undergoing treatment, with Wednesday's game against Golden State his next chance to return. Haliburton had only just returned on Dec. 1 from a left hamstring injury.",
+      "summary": "右ふくらはぎの張りと痛みで出場微妙（クエスチョナブル）となっていたペイサーズのタイリース・ハリバートンは、日本時間14日（月）のピストンズ戦を欠場することが確定した。リック・カーライルHCによると、朝は状態が良かったものの午後に違和感が出たという。MRI検査では異常は見つからず治療を受けており、次回17日（木）のウォリアーズ戦が復帰の機会となる。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。この欠場で今季18試合目の欠場となり、オールNBA選出など主要表彰の65試合基準には届かなくなった。",
+      "summaryEn": "Pacers guard Tyrese Haliburton, who had been questionable with right calf tightness and soreness, has been ruled out for Sunday's game against Detroit. Coach Rick Carlisle said Haliburton felt good in the morning but experienced discomfort later in the afternoon. An MRI came back clean and he is undergoing treatment, with Wednesday's game against Golden State his next chance to return. Haliburton had only just returned on Dec. 1 from a left hamstring injury. The absence is his 18th missed game of the season, meaning he will not meet the 65-game criteria for major postseason awards such as All-NBA.",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_30PM.pdf",
       "top": false,
@@ -41,6 +41,10 @@ window.NBA_FEED = {
         {
           "label": "FantasyPros",
           "url": "https://www.fantasypros.com/nba/news/626267/tyrese-haliburton-calf-ruled-out-sunday.php"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-calf-out-sunday-wont-meet-65-game-criteria.html"
         }
       ]
     },
@@ -2259,6 +2263,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T05:52:00+09:00",
+  "updatedAt": "2026-12-14T06:18:52+09:00",
   "version": 1
 };
