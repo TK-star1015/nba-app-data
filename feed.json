@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261214-karim-lopez-high-grade-hamstring-strain",
+      "date": "2026-12-14",
+      "time": "00:05",
+      "ts": "2026-12-14T00:05:44+09:00",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "カリム・ロペス、重度のハムストリング肉離れで当面離脱　Gリーグ派遣中に負傷",
+      "headlineEn": "Karim Lopez out a while with high-grade hamstring strain suffered on G League assignment",
+      "summary": "グリズリーズのカリム・ロペスは、Gリーグのメンフィス・ハッスルへの派遣中に重度のハムストリング肉離れを負い、当面離脱する見通しとなった。トゥオマス・イイサロHCが13日（日）のバックス戦前に明かした。2026年ドラフト21位のロペスは今季、NBAでは7試合で計21分間の出場にとどまっている。",
+      "summaryEn": "The Grizzlies' Karim Lopez will be out a while after suffering a high-grade hamstring strain while on a G League assignment with the Memphis Hustle, head coach Tuomas Iisalo said before Saturday's win over Milwaukee. Lopez, the 21st pick in the 2026 draft, has played just 21 minutes across seven NBA appearances this season.",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261213-payton-pritchard-out-nets",
       "date": "2026-12-13",
       "time": "23:30",
@@ -2304,6 +2323,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T23:44:59+09:00",
+  "updatedAt": "2026-12-14T00:08:26+09:00",
   "version": 1
 }
