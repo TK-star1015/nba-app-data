@@ -2,6 +2,321 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261212-pacers-guard-shooting-market-shams",
+      "level": "rumor",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ペイサーズ、ガードとシューティングの補強へトレード市場に参入とシャムズ",
+      "headlineEn": "Pacers in trade market for guard and shooting help, per Shams",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/pacers-in-the-trade-market-for-guard-and-shooting-help/93194403007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、ペイサーズが現在トレード市場に参入していると述べた。補強の狙いはガードの助けとシューティングだとしている。具体的な相手や交渉の進展は伝えられていない。",
+      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that the Pacers are in the trade market right now. He said they are trying to get guard help and shooting. No specific partner or progress in talks was reported."
+    },
+    {
+      "id": "gh-20261212-dunk-contest-topps-card-million",
+      "level": "reported",
+      "teams": [],
+      "headline": "オールスターのダンクコンテスト優勝者に推定100万ドルのToppsカード　Fanatics Studiosが授与へと報道",
+      "headlineEn": "Fanatics Studios to award estimated $1 million one-of-one Topps card to Slam Dunk Contest winner",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/fanatics-studios-will-award-topps-trading-card-worth-estimated-million-winner-star-slam-dunk-contest/93194409007/",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAの新しいイベント制作会社Fanatics Studiosが、2月にフェニックスで開かれるオールスターウィークエンドのダンクコンテスト（2月20日）優勝者に、推定100万ドル相当の1枚限定Toppsカードを授与するとESPNのシャムズ・シャラニア記者が報じた。現在の優勝賞金10万5000ドルから大幅な増額で、複数の有力選手が出場に前向きになっており、正式な出場表明は今後1か月で出る見通しという。",
+      "summaryEn": "Fanatics Studios, the NBA's new event producer, will award a one-of-one Topps trading card estimated to be worth $1 million to the winner of the Slam Dunk Contest at All-Star Weekend in Phoenix in February, ESPN's Shams Charania reported. The prize is a substantial increase over the current $105,000 winner's prize, and multiple prominent players are already enticed to participate, with formal commitments expected over the next month."
+    },
+    {
+      "id": "gh-20261212-gossip-nurkic-lebron-meme",
+      "level": "gossip",
+      "teams": [
+        "UTA",
+        "LAL"
+      ],
+      "headline": "ユスフ・ヌルキッチ、レイカーズ逆転負け後にレブロン・ジェームズのミームでからかい",
+      "headlineEn": "Jusuf Nurkic trolls Lakers with LeBron James meme after collapse",
+      "summary": "ジャズがレイカーズに120-119で逆転勝ちした後、ユスフ・ヌルキッチがレブロン・ジェームズのミームを使ってレイカーズをからかった。レイカーズは後半に最大18点のリードを失っていた。",
+      "summaryEn": "After the Jazz rallied to beat the Lakers 120-119, Jusuf Nurkic trolled Los Angeles with a LeBron James meme. The Lakers had blown an 18-point second-half lead.",
+      "date": "2026-12-12",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/11/sports/jazz-big-man-uses-lebron-james-to-troll-lakers-after-epic-choke-job/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-cameron-boozer-reevaluation-1-5-weeks",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、足首のリハビリは順調　再評価まで少なくとも1週間半",
+      "headlineEn": "Cameron Boozer progressing in ankle rehab, at least a week and a half from re-evaluation",
+      "date": "2026-12-12",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "reporter": "Drew Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのキャメロン・ブーザーは、足首の負傷からのリハビリが順調に進んでいるが、再評価までは少なくとも1週間半かかる見通し。地元番記者ドリュー・ヒル氏の情報をNBC Sportsが伝えた。復帰時期は未定。",
+      "summaryEn": "Grizzlies rookie Cameron Boozer is progressing well in rehab from his ankle injury but is still at least one and a half weeks away from re-evaluation, according to beat writer Drew Hill via NBC Sports. There is no firm timeline for his return."
+    },
+    {
+      "id": "gh-20261212-cavs-major-roster-changes-shams",
+      "level": "rumor",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ドノバン・ミッチェルら以外は大きなロスター変更の可能性とシャムズ",
+      "headlineEn": "Cavaliers could make major roster changes beyond Donovan Mitchell, Evan Mobley and maybe James Harden, per Shams",
+      "date": "2026-12-12",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/cavs-looking-at-making-trades-that-dont-involve-donovan-mitchell-evan-mobley-or-maybe-james-harden/93196226007/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者は番組「NBA Today」で、キャバリアーズには大きなロスター変更の現実的な可能性があり、ドノバン・ミッチェル、エバン・モーブリー、場合によってはジェームズ・ハーデン以外はすべて検討対象になると述べた。シーズン後半のロスター変更の方が、HC交代より可能性が高いとしている。具体的な交渉や合意を伝える報道ではない。",
+      "summaryEn": "ESPN's Shams Charania said on NBA Today that there are real chances of potential major changes to the Cavaliers' roster, with everything to be looked at besides Donovan Mitchell, Evan Mobley and maybe James Harden. He said a roster change later in the season looks more likely than a coaching change. The remarks do not report specific talks or an agreed move."
+    },
+    {
+      "id": "gh-20261212-gossip-nash-paris-fan",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スティーブ・ナッシュ、ロゴショット成功でスパーズファンにパリ旅行をプレゼント",
+      "headlineEn": "Steve Nash hits logo shot to win Spurs fan a trip to Paris",
+      "summary": "NBAカップ決勝前の企画で、スティーブ・ナッシュがセンターサークル付近からのシュートを決め、スパーズファンに1月14日のパリ開催ゲームへの旅行を贈った。",
+      "summaryEn": "Before the NBA Cup final, Steve Nash hit a logo shot to win a Spurs fan a trip to Paris for the January 14 Global Games matchup.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T11:23:34+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/fan_goes_nuts_after_steve_nash_hits_logo_shot_to_win_him_a_trip_to_paris/s1_127_44700091",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-agent00-ishowspeed",
+      "level": "gossip",
+      "teams": [],
+      "headline": "配信者Agent00、NBAカップ決勝でIShowSpeedと間違えられ神対応",
+      "headlineEn": "Agent00 mistaken for IShowSpeed at NBA Cup final, plays along kindly",
+      "summary": "NBAカップ決勝会場でファンにIShowSpeedと間違えられた配信者Agent00が、訂正せず笑顔で応じてカードを受け取り、その神対応が話題になった。",
+      "summaryEn": "Mistaken for IShowSpeed by a fan at the NBA Cup final, streamer Agent00 played along warmly and accepted her card, winning praise online.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T22:00:27+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/us-streamers/agent00-gets-mistaken-for-ishowspeed-at-nba-cup-finals-by-a-fan-wins-hearts-for-sweet-gesture-12454556",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261212-gossip-niang-bettor-dms",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジョージズ・ニアング、賭けで外したファンからの過激なDMを明かす",
+      "headlineEn": "Georges Niang reveals wild DMs from bettors after missed bets",
+      "summary": "ジョージズ・ニアングが、賭けを外した人たちから送金依頼や怪我を願うような過激なDMが届くと明かし、責任ある行動を呼びかけた。",
+      "summaryEn": "Georges Niang revealed he receives disturbing DMs from bettors, from money requests to injury wishes, and urged responsible behavior.",
+      "date": "2026-12-12",
+      "ts": "2026-12-12T23:18:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/georges-niang-shared-wild-dms-he-gets-from-bettors-after-missed-prop-lines",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261211-rss-atkinson-cavs-everything-on-table",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ケニー・アトキンソンHC、50点差大敗後に「すべてが検討対象」　キャバリアーズは10勝14敗",
+      "headlineEn": "Kenny Atkinson says 'everything is on the table' after Cavs' 50-point loss; Cleveland is 10-14",
+      "date": "2026-12-11",
+      "time": "23:04",
+      "ts": "2026-12-11T23:04:43+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atkinson-everything-is-on-the-table-as-cavs-seek-turnaround.html",
+      "category": "分析",
+      "top": false,
+      "summary": "キャバリアーズはヒートに89-139で大敗し、今季2番目に大きな点差の試合となった。ケニー・アトキンソンHCは試合後の会見で、ラインナップやローテーションを含め「すべてが検討対象」と述べ、立て直しに向けて見直しを行う考えを示した。チームは10勝14敗でイースト9位に沈んでいる。",
+      "summaryEn": "The Cavaliers lost 139-89 to the Heat in the second-most lopsided game of the NBA season. Coach Kenny Atkinson said after the game that 'everything is on the table' as Cleveland looks for a turnaround, without specifying lineup or rotation changes. The Cavs are 10-14 and ninth in the East."
+    },
+    {
+      "id": "gh-20261211-rss-nba-cup-money-plans",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS",
+        "SAS"
+      ],
+      "headline": "NBAカップ賞金の使い道を選手たちが語る　優勝チームは1人約60万ドル",
+      "headlineEn": "NBA players share plans for NBA Cup prize money, with winners earning about $605K each",
+      "date": "2026-12-11",
+      "time": "22:57",
+      "ts": "2026-12-11T22:57:08+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/what-do-nba-players-plan-to-do-with-their-nba-cup-money",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAカップ決勝の優勝チームは1人60万4985ドル、敗れたチームも24万1994ドルを受け取る。ミッチェル・ロビンソンは娘へのクリスマスプレゼントやトラック購入を挙げ、スター選手からはツーウェイ契約や最低年俸の選手、スタッフのために勝ちたいとの声も出ている。",
+      "summaryEn": "Each player on the winning NBA Cup final team will take home $604,985, while players on the losing team will receive $241,994. Mitchell Robinson mentioned Christmas gifts for his daughter and another truck, while star players also cited two-way and minimum-contract teammates and staff as motivation."
+    },
+    {
+      "id": "gh-20261211-rss-espn-trade-intel-davis-zion-herro",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPN、デイビスやザイオン、ヒーローら主要ターゲットのトレード市場を分析",
+      "headlineEn": "ESPN examines trade markets for Davis, Zion, Herro and other top targets",
+      "date": "2026-12-11",
+      "time": "22:14",
+      "ts": "2026-12-11T22:14:31+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50743336/trade-intel-davis-zion-sabonis-porzingis",
+      "reporter": "Brian Windhorst / Tim MacMahon",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのブライアン・ウィンドホーストとティム・マクマホンが、アンソニー・デイビス、ザイオン・ウィリアムソンらスター選手8人のトレード市場を分析した。成立した取引ではなく、各選手を巡る市場の見通しをまとめた記事である。",
+      "summaryEn": "ESPN's Brian Windhorst and Tim MacMahon examined the trade markets surrounding Anthony Davis, Zion Williamson and six more stars. It is an analysis of the market outlook, not a report of agreed deals.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/windhorst-macmahons-latest-davis-herro-randle-sabonis-powell.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261211-rss-spurs-nba-cup-final-return",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS"
+      ],
+      "headline": "スパーズ、NBAカップ決勝に再び進出　雪辱以上の意味を持つ舞台へ",
+      "headlineEn": "Spurs return to NBA Cup final with more than revenge at stake",
+      "date": "2026-12-11",
+      "time": "22:07",
+      "ts": "2026-12-11T22:07:21+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50744079/spurs-nba-cup-final-prize-money-revenge",
+      "category": "分析",
+      "top": false,
+      "summary": "サンアントニオ・スパーズはNBAカップ決勝に再び進出し、未完の仕事を終わらせる準備ができているとESPNが伝えた。決勝復帰は単なる雪辱以上の意味を持つと分析されている。",
+      "summaryEn": "The San Antonio Spurs are back in the NBA Cup final and ready to amend unfinished business, according to ESPN. The analysis says their return means more than revenge."
+    },
+    {
+      "id": "gh-20261211-rss-77-trade-candidates",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "全チームからトレード候補77人を選出　今季移籍の可能性がある選手を一覧化",
+      "headlineEn": "77 NBA trade candidates from every team listed",
+      "date": "2026-12-11",
+      "time": "22:00",
+      "ts": "2026-12-11T22:00:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/77-nba-trade-candidates-every-130000479.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "Yahoo Sportsは、全チームから今季トレードされる可能性がある選手77人を候補として一覧化した。移籍が決まった選手ではなく、トレード市場で動く可能性のある選手をまとめた分析記事である。",
+      "summaryEn": "Yahoo Sports listed 77 players from every team who could get traded this season. It is an analysis of possible trade candidates, not a report of agreed deals."
+    },
+    {
+      "id": "gh-20261211-rss-wembanyama-mvp-race",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、NBAカップでの圧倒的な活躍でMVP争いの先頭を広げる",
+      "headlineEn": "Victor Wembanyama widens his lead in the NBA MVP race",
+      "date": "2026-12-11",
+      "time": "21:03",
+      "ts": "2026-12-11T21:03:20+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-separating-himself-nba-120320024.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ビクター・ウェンバンヤマはNBAカップでの圧倒的なパフォーマンスにより、USA TODAY Sportsの最新MVPランキングで首位のリードを広げた。スパーズのスターとして、MVP争いで他選手との差を付けていると分析されている。",
+      "summaryEn": "Victor Wembanyama's dominant NBA Cup performances helped the San Antonio Spurs star widen his lead atop USA TODAY Sports' latest NBA MVP rankings. The analysis says he is separating himself from the rest of the MVP field."
+    },
+    {
+      "id": "gh-20261211-hachimura-double-double-rockets",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁、16得点11リバウンドで今季2度目のダブルダブル　クリッパーズはロケッツに敗れ3連敗",
+      "headlineEn": "Rui Hachimura posts 16 points and 11 rebounds for his second double-double of the season as Clippers lose third straight to Rockets",
+      "date": "2026-12-11",
+      "time": "15:08",
+      "ts": "2026-12-11T15:08:00+09:00",
+      "sourceName": "THE DIGEST",
+      "url": "https://thedigestweb.com/basketball/detail_2/id=123818",
+      "reporter": "ダンクシュート編集部",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁はロケッツ戦で16得点11リバウンドを記録し、今季2度目のダブルダブルを達成した。豪快なアリウープも披露したが、クリッパーズは113対127で敗れて3連敗となった。",
+      "summaryEn": "Rui Hachimura recorded 16 points and 11 rebounds against the Rockets for his second double-double of the season. He also threw down a powerful alley-oop, but the Clippers lost 127-113 for their third straight defeat.",
+      "related": [
+        {
+          "label": "スポニチアネックス",
+          "url": "https://news.infoseek.co.jp/article/sponichin_20261211_0200/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261211-izaiyah-nelson-second-left-ankle-surgery",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "イザイヤ・ネルソン、左足首の2度目の手術を受けた　復帰時期は未発表",
+      "headlineEn": "Izaiyah Nelson undergoes second left ankle surgery, no return timeline",
+      "date": "2026-12-11",
+      "time": "13:50",
+      "ts": "2026-12-11T13:50:14+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/magics-izaiyah-nelson-had-second-left-ankle-surgery.html",
+      "reporter": "Jason Beede",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのイザイヤ・ネルソンが左足首の2度目の手術を受けたと、オーランド・センチネルのジェイソン・ビード記者が伝えた。ネルソンは7月のサマーリーグで左足首を骨折して手術を受け、3〜4か月でのバスケットボール活動再開が見込まれていたが、米木曜（日本時間11日金曜）のブルズ戦前には左足用のスクーターを使用していた。復帰時期は示されていない。",
+      "summaryEn": "Magic big man Izaiyah Nelson recently underwent a second left ankle surgery, Jason Beede of the Orlando Sentinel reported. Nelson fractured his left ankle in Summer League in July and had surgery then, with a return to basketball activities expected in three to four months, but he was using a scooter for his left foot ahead of Thursday's game against Chicago (Friday JST). No return timeline was provided."
+    },
+    {
+      "id": "gh-20261211-draymond-green-out-nuggets",
+      "date": "2026-12-11",
+      "time": "12:15",
+      "ts": "2026-12-11T12:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、11日（金）ナゲッツ戦は欠場へ　右首の張り・痛み",
+      "headlineEn": "Draymond Green out Thursday vs. Nuggets with right neck stiffness/soreness",
+      "summary": "ウォリアーズのドレイモンド・グリーンが、右首の張り・痛みのため米木曜（日本時間11日金曜）のナゲッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月10日午後10時15分版）に、欠場（アウト）として新規掲載された。",
+      "summaryEn": "The Warriors' Draymond Green will miss Thursday's game against Denver (Friday JST) due to right neck stiffness/soreness. He was newly listed as out on the NBA's official injury report (10:15 p.m. ET edition, Dec. 10).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_10_15PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261211-rss-nuggets-notes-gordon-adelman",
       "level": "rumor",
       "provisional": true,
@@ -395,6 +710,31 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-10_02_45PM.pdf",
       "top": false,
       "minor": true
+    },
+    {
+      "id": "gh-20261211-ty-jerome-hamstring-strain-reevaluate",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "タイ・ジェローム、中度のハムストリング肉離れで3週間後に再評価へ",
+      "headlineEn": "Ty Jerome out with moderate hamstring strain, to be re-evaluated in three weeks",
+      "date": "2026-12-11",
+      "time": "04:16",
+      "ts": "2026-12-11T04:16:23+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4dloosay22t",
+      "reporter": "Michael Scotto",
+      "top": false,
+      "summary": "グリズリーズはタイ・ジェロームが中度のハムストリング肉離れを負い、3週間後に再評価を受けると発表したとマイケル・スコット記者が伝えた。ジェロームは今季平均21.9得点、4.8アシスト、3.4リバウンド、1.1スティールを記録し、最優秀進歩賞の有力候補の一人とされている。",
+      "summaryEn": "The Grizzlies say Ty Jerome has suffered a moderate hamstring strain and will be re-evaluated in three weeks, according to Michael Scotto. Jerome has been one of the leading Most Improved Player candidates, averaging 21.9 points, 4.8 assists, 3.4 rebounds and 1.1 steals per game.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/ty-jerome-has-hamstring-strain-out-for-nba-cup-semifinal.html"
+        }
+      ]
     },
     {
       "id": "gh-20261211-rss-rookie-rankings-lendeborg-dybantsa-acuff",
