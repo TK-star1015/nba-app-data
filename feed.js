@@ -1,6 +1,44 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261214-jaylen-brown-dean-wade-out-magic-again",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウンとディーン・ウェイド、15日（火）マジック戦も欠場へ　左ハムストリング負傷管理",
+   "headlineEn": "Jaylen Brown and Dean Wade out again Monday vs. Magic with left hamstring injury management",
+   "date": "2026-12-14",
+   "time": "07:00",
+   "ts": "2026-12-14T07:00:00+09:00",
+   "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドは、左ハムストリングの負傷管理のため日本時間15日（火）のマジック戦も欠場する。両名は前戦のマジック戦も同じ理由で欠場しており、NBA公式インジャリーレポート（米東部時間12月13日午後5時版）で欠場（アウト）と掲載された。右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。",
+   "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Monday's game against Orlando (Tuesday JST) for left hamstring injury management, after sitting out the previous game against the Magic for the same reason. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 13), as was Ariel Hukporti with a ruptured right Achilles tendon.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf",
+   "top": false,
+   "minor": false
+  },
+  {
+   "id": "gh-20261214-dominick-barlow-probable-magic",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ドミニク・バーロー、15日（火）マジック戦は出場見込み　右膝捻挫",
+   "headlineEn": "Dominick Barlow probable Monday vs. Magic with right knee sprain",
+   "date": "2026-12-14",
+   "time": "07:00",
+   "ts": "2026-12-14T07:00:00+09:00",
+   "summary": "シクサーズのドミニク・バーローは、右膝捻挫のため日本時間15日（火）のマジック戦は出場見込み（プロバブル）とNBA公式インジャリーレポート（米東部時間12月13日午後5時版）に掲載された。バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場し、精密検査を受ける予定とされていた。",
+   "summaryEn": "The 76ers' Dominick Barlow is listed as probable for Monday's game against Orlando (Tuesday JST) with a right knee sprain on the NBA's official injury report (5 p.m. ET edition, Dec. 13). Barlow exited the previous game against the Magic with a non-contact right knee injury and was set for further evaluation.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261214-dunk-contest-million-card-shams",
    "level": "reported",
    "teams": [],
