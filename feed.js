@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261214-bulls-sign-drew-peterson",
+   "date": "2026-12-14",
+   "time": "02:17",
+   "ts": "2026-12-14T02:17:11+09:00",
+   "level": "reported",
+   "category": "契約",
+   "teams": [
+    "CHI"
+   ],
+   "top": false,
+   "headline": "ブルズ、ドリュー・ピーターソンと非保証契約　標準契約15人枠を埋める",
+   "headlineEn": "Bulls sign Drew Peterson to non-guaranteed deal, fill 15th standard roster spot",
+   "summary": "ブルズはフリーエージェントのガード／フォワード、ドリュー・ピーターソンと契約し、標準契約15人枠を埋めたと発表した。契約は非保証で、ツーウェイ選手の起用枠を最大限使うための一時的な措置とみられている。ピーターソンは今季Gリーグのウィンディシティ・ブルズで平均18.4得点、7.9リバウンド、6.1アシストを記録している。",
+   "summaryEn": "The Bulls announced they have signed free agent guard/forward Drew Peterson, filling their 15th standard roster spot. The deal is non-guaranteed and is viewed as a temporary move to maximize two-way player availability. Peterson has averaged 18.4 points, 7.9 rebounds and 6.1 assists for the G League's Windy City Bulls this season.",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/bulls-sign-drew-peterson-to-non-guaranteed-contract.html",
+   "reporter": "K.C. Johnson"
+  },
+  {
    "id": "gh-20261214-baba-miller-recalled-clippers",
    "date": "2026-12-14",
    "time": "00:17",
@@ -2385,6 +2404,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T01:38:34+09:00",
+ "updatedAt": "2026-12-14T02:28:09+09:00",
  "version": 1
 };
