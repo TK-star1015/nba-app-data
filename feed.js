@@ -1,6 +1,30 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261213-murphy-poole-nets-debut-expected",
+      "level": "official",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "トレイ・マーフィーとジョーダン・プール、14日（月）セルティックス戦は出場可能へ　そろってネッツデビューへ",
+      "headlineEn": "Trey Murphy and Jordan Poole available Sunday vs. Celtics, set for Nets debuts",
+      "date": "2026-12-13",
+      "time": "11:45",
+      "ts": "2026-12-13T11:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_09_45PM.pdf",
+      "category": "トレード",
+      "top": false,
+      "summary": "トレードでネッツに加入したトレイ・マーフィーとジョーダン・プールは、NBA公式インジャリーレポート（米東部時間12月12日午後9時45分版）で、米日曜（日本時間14日月曜）のセルティックス戦について出場可能（アベイラブル）に格上げされた。当初はトレード手続き保留のため出場微妙とされていたが、2人そろってネッツデビューする見込みとなった。",
+      "summaryEn": "Trey Murphy and Jordan Poole, acquired by Brooklyn in a trade, were upgraded to available for Sunday's game against Boston (Monday JST) in the NBA's official injury report (9:45 p.m. ET edition, Dec. 12). Both had initially been listed as questionable due to the pending trade, and both are now set to make their Nets debuts.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/murphy-poole-expected-to-debut-vs-boston"
+        }
+      ]
+    },
+    {
       "id": "gh-20261213-franz-wagner-left-ankle-sprain-out",
       "date": "2026-12-13",
       "time": "11:32",
@@ -347,30 +371,6 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
       "top": false,
       "minor": true
-    },
-    {
-      "id": "gh-20261213-murphy-poole-nets-debut-expected",
-      "level": "official",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "トレイ・マーフィーとジョーダン・プール、14日（月）セルティックス戦は出場微妙　トレード手続き保留もデビュー見込み",
-      "headlineEn": "Trey Murphy and Jordan Poole questionable Sunday vs. Celtics due to pending trade, but expected to debut",
-      "date": "2026-12-13",
-      "time": "06:45",
-      "ts": "2026-12-13T06:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
-      "category": "トレード",
-      "top": false,
-      "summary": "トレードでネッツに加入したトレイ・マーフィーとジョーダン・プールは、NBA公式インジャリーレポート（米東部時間12月12日午後4時45分版）で、米日曜（日本時間14日月曜）のセルティックス戦についてトレード手続き保留のため出場微妙（クエスチョナブル）と掲載された。2人は13日（日）の練習には参加しなかったが、出場する見通しと報じられており、そろってネッツデビューする見込み。",
-      "summaryEn": "Trey Murphy and Jordan Poole, acquired by Brooklyn in a trade, were listed as questionable for Sunday's game against Boston (Monday JST) due to a pending trade in the NBA's official injury report (4:45 p.m. ET edition, Dec. 12). Neither participated in Saturday's practice, but both are expected to suit up and make their Nets debuts.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/murphy-poole-expected-to-debut-vs-boston"
-        }
-      ]
     },
     {
       "id": "gh-20261213-gary-trent-jr-out-grizzlies",
@@ -2290,6 +2290,7 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T11:38:46+09:00",
+  "updatedAt": "2026-12-13T11:55:13+09:00",
   "version": 1
-};
+}
+;
