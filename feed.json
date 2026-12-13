@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "id": "gh-20261213-jalen-johnson-left-ankle-will-not-return",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ジェイレン・ジョンソン、左足首を痛めて途中退場　ブレイザーズ戦は戻らず",
+      "headlineEn": "Jalen Johnson exits with left ankle injury, will not return vs. Trail Blazers",
+      "date": "2026-12-13",
+      "time": "13:01",
+      "ts": "2026-12-13T13:01:33+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/jalen-johnson-ankle-will-not-return-saturday",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジェイレン・ジョンソンはブレイザーズ戦の第1クォーター、ドライブの際に左足首を痛めて退場し、そのまま戻らなかった。NBAカップ準決勝のセルティックス戦でも痛めたのと同じ左足首で、離脱期間はまだ判明していない。",
+      "summaryEn": "Jalen Johnson injured his left ankle on a drive in the first quarter against the Trail Blazers and did not return. It is the same ankle he tweaked in the NBA Cup semifinal loss to the Celtics, and no absence timeline has been given yet."
+    },
+    {
+      "id": "gh-20261213-rss-warriors-notes-moody-trade-market",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "GSW"
+      ],
+      "headline": "モーゼス・ムーディー、回復は順調で「後退なし」　ウォリアーズは復帰見通しを踏まえトレードに慎重か",
+      "headlineEn": "Moses Moody says recovery on track with no setbacks as Warriors stay cautious on trade market",
+      "date": "2026-12-13",
+      "time": "12:57",
+      "ts": "2026-12-13T12:57:28+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-trade-market-moody-lendeborg-podziemski-green.html",
+      "category": "怪我",
+      "top": false,
+      "summary": "モーゼス・ムーディーは左膝蓋腱断裂からの回復について、後退はなく予定どおりか前倒しで進んでいると語った。公式な復帰時期は未定だが1月中の復帰が目標とされ、ジミー・バトラーとともに1月に再評価を受ける。地元記者モンテ・プールは、両者の復帰への楽観がウォリアーズのトレード市場への慎重姿勢につながっていると伝えた。",
+      "summaryEn": "Moses Moody said his recovery from a torn left patellar tendon has had no setbacks and is on track or ahead of schedule. There is no official return timeline, but January is seen as the aim, and he and Jimmy Butler will be reevaluated in January. Local reporter Monte Poole said optimism about both returns is making the Warriors cautious on the trade market."
+    },
+    {
       "id": "gh-20261213-murphy-poole-nets-debut-expected",
       "level": "official",
       "teams": [
@@ -2290,6 +2327,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-13T11:55:13+09:00",
+  "updatedAt": "2026-12-13T13:05:15+09:00",
   "version": 1
 }
