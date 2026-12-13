@@ -1,6 +1,27 @@
 {
   "articles": [
     {
+      "id": "gh-20261214-trey-murphy-nets-trade-reaction-scotto",
+      "level": "reported",
+      "teams": [
+        "BKN",
+        "NOP"
+      ],
+      "headline": "トレイ・マーフィー、ネッツ移籍に「驚いたが本当に興奮している」",
+      "headlineEn": "Trey Murphy III on Nets trade: 'Was shocked but really excited'",
+      "date": "2026-12-14",
+      "time": "04:22",
+      "ts": "2026-12-14T04:22:26+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4l5gbam322z",
+      "reporter": "Michael Scotto",
+      "category": "トレード",
+      "top": false,
+      "minor": true,
+      "summary": "ネッツへ移籍したトレイ・マーフィーは「ドラフトのようなもので、自分ではほとんどコントロールできない。驚いたが、本当に興奮している。ここは世界最高の都市だ」と語った。マイケル・スコット氏によると、ネッツのショーン・マークスGMとペリカンズのジョー・デュマース氏は、両チームの対戦後にマークスGMのオフィスでこのトレードをまとめたという。",
+      "summaryEn": "Trey Murphy III, traded to the Nets, said: \"It's like the draft process. You don't really have a lot of control over anything. Was shocked but really excited. This is the greatest city in the world.\" According to Michael Scotto, Nets GM Sean Marks and the Pelicans' Joe Dumars did the deal in Marks' office after the teams played."
+    },
+    {
       "date": "2026-12-14",
       "time": "03:45",
       "ts": "2026-12-14T03:45:00+09:00",
@@ -2480,6 +2501,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T04:20:06+09:00",
+  "updatedAt": "2026-12-14T04:24:16+09:00",
   "version": 1
 }
