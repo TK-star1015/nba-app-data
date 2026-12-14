@@ -34,12 +34,16 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": false,
-   "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングを負傷しているジェイレン・ブラウンは、日本時間18日（金）のマーベリックス戦での復帰を目指している。最近は練習で個人メニューをこなしているが、まだ試合に出られる状態ではなく、復帰は正式に決まったわけではない。出場できればドミニク・バーローがベンチに戻る見込み。",
-   "summaryEn": "ESPN's Shams Charania reports Jaylen Brown, sidelined by a left hamstring injury, is targeting Thursday's game against the Mavericks for his return. Brown has done individual work in recent practices but is not yet ready to play, and nothing is official. Dominick Barlow would return to the bench if Brown is available.",
+   "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングを負傷しているジェイレン・ブラウンは、日本時間18日（金）のマーベリックス戦での復帰を目指している。最近は練習で個人メニューをこなしているが、まだ試合に出られる状態ではなく、復帰は正式に決まったわけではない。出場できればドミニク・バーローがベンチに戻る見込み。同じく左ハムストリングの負傷管理で8試合連続欠場となるディーン・ウェイドも、日本時間18日（金）の復帰を希望しているという。",
+   "summaryEn": "ESPN's Shams Charania reports Jaylen Brown, sidelined by a left hamstring injury, is targeting Thursday's game against the Mavericks for his return. Brown has done individual work in recent practices but is not yet ready to play, and nothing is official. Dominick Barlow would return to the bench if Brown is available. Dean Wade, also set to miss his eighth straight game with left hamstring injury management, is hoping to return Thursday as well.",
    "related": [
     {
      "label": "Heavy",
      "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-jaylen-brown-return-update-mavericks/"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html"
     }
    ]
   },
@@ -2406,6 +2410,25 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261215-sixers-seeking-backup-center-shams",
+   "level": "rumor",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "シクサーズ、控えセンターを探してトレード市場で活発に　700万〜800万ドル級のビッグマン狙いか",
+   "headlineEn": "Sixers active on trade market, searching for backup center in $7-8M range",
+   "date": "2026-12-15",
+   "time": "05:56",
+   "ts": "2026-12-15T05:56:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "ESPNのシャムズ・シャラニア記者によると、シクサーズはトレード市場で活発に動き、控えセンターを探している。複数の契約と2巡目指名権をまとめて、年俸700万〜800万ドル級の控えビッグマンの獲得を狙う可能性があるという。オフシーズンにFA契約した多くの選手が日本時間16日（水）からトレード可能になる。",
+   "summaryEn": "ESPN's Shams Charania reports the 76ers are active on the trade market and searching for a backup center. Philadelphia could potentially aggregate a couple of contracts along with second-round picks to find a reserve big man in the $7-8MM range. Many players who signed free agent contracts over the offseason become trade-eligible on Tuesday, Dec. 15."
   }
  ],
  "retracted": [
@@ -2462,6 +2485,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T05:51:47+09:00",
+ "updatedAt": "2026-12-15T06:06:37+09:00",
  "version": 1
 };
