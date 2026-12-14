@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T09:15:00+09:00",
- "edition": "2026-12-13_07_15PM",
+ "updatedAt": "2026-12-14T10:00:00+09:00",
+ "edition": "2026-12-13_08_00PM",
  "teams": {
   "BKN": [
    {
@@ -299,7 +299,7 @@
    {
     "name": "ベネディクト・マサリン",
     "nameEn": "Bennedict Mathurin",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
     "lastSeen": "2026-12-14"
@@ -307,7 +307,7 @@
    {
     "name": "カルロ・マトコビッチ",
     "nameEn": "Karlo Matkovic",
-    "status": "Probable",
+    "status": "Out",
     "reason": "Left Achilles Tendinitis",
     "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2026-12-14"
@@ -897,6 +897,16 @@
     "outlookEn": "Participating in portions of practice; expected back around Dec. 23 (ESPN estimate)"
    }
   ],
+  "LAL": [
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Out",
+    "reason": "Right Calf Contusion",
+    "reasonJa": "右ふくらはぎの打撲",
+    "lastSeen": "2026-12-14"
+   }
+  ],
   "CLE": [
    {
     "name": "ネイクワン・トムリン",
@@ -971,16 +981,6 @@
     "reason": "Right Heel Contusion / Bone Bruise",
     "reasonJa": "右かかとの打撲・骨挫傷",
     "lastSeen": "2026-12-04"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Out",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-11"
    }
   ]
  }
