@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-14T10:00:00+09:00",
- "edition": "2026-12-13_08_00PM",
+ "updatedAt": "2026-12-14T11:45:00+09:00",
+ "edition": "2026-12-13_09_45PM",
  "teams": {
   "BKN": [
    {
@@ -418,8 +418,8 @@
     "name": "ノア・ペンダ",
     "nameEn": "Noah Penda",
     "status": "Out",
-    "reason": "Right Hamstring",
-    "reasonJa": "右ハムストリングの負傷",
+    "reason": "Right Partially torn hamstring",
+    "reasonJa": "右ハムストリングの部分断裂",
     "lastSeen": "2026-12-14",
     "outlook": "右ハムストリング部分断裂で、復帰は12月14日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 14 with a partially torn right hamstring (ESPN estimate)"
@@ -723,6 +723,14 @@
     "reason": "Left Athletic Pubalgia",
     "reasonJa": "左運動性恥骨痛",
     "lastSeen": "2026-12-14"
+   },
+   {
+    "name": "ジェイレン・ブランソン",
+    "nameEn": "Jalen Brunson",
+    "status": "Questionable",
+    "reason": "Left Wrist Soreness",
+    "reasonJa": "左手首の痛み",
+    "lastSeen": "2026-12-14"
    }
   ],
   "ATL": [
@@ -818,8 +826,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
+    "reason": "Right Knee",
+    "reasonJa": "右膝の負傷",
     "lastSeen": "2026-12-14",
     "outlook": "右膝の関節鏡手術で最大2か月の離脱、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Out up to two months after right knee arthroscopy; expected back around Dec. 21 (ESPN estimate)"
