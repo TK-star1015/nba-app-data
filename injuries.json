@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T03:45:00+09:00",
- "edition": "2026-12-14_01_45PM",
+ "updatedAt": "2026-12-15T04:00:00+09:00",
+ "edition": "2026-12-14_02_00PM",
  "teams": {
   "BKN": [
    {
@@ -436,6 +436,22 @@
   ],
   "MIL": [
    {
+    "name": "ハイメ・ハケスJr.",
+    "nameEn": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "reason": "Left Ankle Inflammation",
+    "reasonJa": "左足首の炎症",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "カイル・クーズマ",
+    "nameEn": "Kyle Kuzma",
+    "status": "Out",
+    "reason": "Right Adductor",
+    "reasonJa": "右内転筋の負傷",
+    "lastSeen": "2026-12-15"
+   },
+   {
     "name": "マイルズ・ターナー",
     "nameEn": "Myles Turner",
     "status": "Out",
@@ -444,22 +460,6 @@
     "lastSeen": "2026-12-15",
     "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
     "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
-   },
-   {
-    "name": "カイル・クーズマ",
-    "nameEn": "Kyle Kuzma",
-    "status": "Questionable",
-    "reason": "Right Adductor soreness",
-    "reasonJa": "右内転筋の痛み",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "ゲイリー・トレントJr.",
-    "nameEn": "Gary Trent Jr.",
-    "status": "Probable",
-    "reason": "Left Adductor injury management",
-    "reasonJa": "左内転筋の負傷（経過観察）",
-    "lastSeen": "2026-12-15"
    }
   ],
   "DAL": [
@@ -506,20 +506,20 @@
     "lastSeen": "2026-12-05"
    },
    {
-    "name": "ムーサ・シセ",
-    "nameEn": "Moussa Cisse",
-    "status": "Questionable",
-    "reason": "Right Shoulder Sprain",
-    "reasonJa": "右肩の捻挫",
-    "lastSeen": "2026-12-15"
-   },
-   {
     "name": "トビ・ラワル",
     "nameEn": "Tobi Lawal",
     "status": "Questionable",
     "reason": "Right Groin Strain",
     "reasonJa": "右鼠径部の肉離れ",
     "lastSeen": "2026-12-05"
+   },
+   {
+    "name": "ムーサ・シセ",
+    "nameEn": "Moussa Cisse",
+    "status": "Probable",
+    "reason": "Right Shoulder Sprain",
+    "reasonJa": "右肩の捻挫",
+    "lastSeen": "2026-12-15"
    }
   ],
   "NYK": [
@@ -553,6 +553,24 @@
     "status": "Questionable",
     "reason": "Left Wrist Soreness",
     "reasonJa": "左手首の痛み",
+    "lastSeen": "2026-12-15"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "フレッド・バンブリート",
+    "nameEn": "Fred VanVleet",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "アルペレン・シェングン",
+    "nameEn": "Alperen Sengun",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2026-12-15"
    }
   ],
