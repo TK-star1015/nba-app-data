@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "date": "2026-12-15",
+   "time": "07:45",
+   "ts": "2026-12-15T07:45:00+09:00",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_45PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261215-rj-barrett-out-hornets-hamstring-management",
+   "teams": [
+    "TOR",
+    "BOS"
+   ],
+   "headline": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は欠場へ　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場",
+   "headlineEn": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles out Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons",
+   "summary": "ラプターズのRJ・バレットは、右ハムストリングの負傷管理のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として新たに掲載された。バレットは右ハムストリングの肉離れで離脱し、10日（木）には出場微妙（クエスチョナブル）まで回復していたが、復帰時期は示されていない。\nラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。出場微妙（クエスチョナブル）となっていたが、NBA公式インジャリーレポート（米東部時間12月14日午後5時45分版）で欠場（アウト）に変更された。マリー＝ボイルズは14日（月）のサンダー戦も同じ打撲で欠場しており、復帰時期は示されていない。\nセルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米月曜（日本時間15日火曜）のウィザーズ戦を欠場する。ペイトン・プリチャードも私事のため欠場し、14日（月）のネッツ戦に続く欠場となる。3名はいずれもNBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として掲載された。",
+   "summaryEn": "The Raptors' RJ Barrett will miss Monday's game at Charlotte (Tuesday JST) for right hamstring injury management. He was newly listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14). Barrett had worked his way back to questionable on Dec. 10 after a right hamstring strain, and no return timeline was given.\nThe Raptors' Collin Murray-Boyles will miss Monday's game at Charlotte (Tuesday JST) with a left shin (tibia) contusion. He had been listed as questionable, but was downgraded to out in the NBA's official injury report (5:45 p.m. ET edition, Dec. 14). Murray-Boyles also missed Sunday's game against the Thunder with the same contusion, and no return timeline was given.\nThe Celtics' Jayson Tatum and Mitchell Robinson will miss Monday's game against Washington (Tuesday JST) for rest. Payton Pritchard is also out for personal reasons, missing a second straight game after Sunday's matchup with Brooklyn. All three were listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14).",
+   "roomHeads": {
+    "TOR": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は欠場へ　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は欠場へ　左すねの打撲",
+    "BOS": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は欠場へ　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場"
+   },
+   "roomHeadsEn": {
+    "TOR": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles out Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Collin Murray-Boyles out Monday at Hornets with left shin contusion",
+    "BOS": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles out Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons"
+   }
+  },
+  {
    "id": "gh-20261215-dylan-harper-questionable-luke-kornet-out-cavaliers",
    "date": "2026-12-15",
    "time": "07:30",
@@ -268,33 +295,6 @@ window.NBA_FEED = {
    "teams": [
     "MIN"
    ]
-  },
-  {
-   "date": "2026-12-15",
-   "time": "02:45",
-   "ts": "2026-12-15T02:45:00+09:00",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
-   "sourceName": "NBA公式レポート",
-   "level": "official",
-   "category": "怪我",
-   "top": false,
-   "id": "gh-20261215-rj-barrett-out-hornets-hamstring-management",
-   "teams": [
-    "TOR",
-    "BOS"
-   ],
-   "headline": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場",
-   "headlineEn": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons",
-   "summary": "ラプターズのRJ・バレットは、右ハムストリングの負傷管理のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として新たに掲載された。バレットは右ハムストリングの肉離れで離脱し、10日（木）には出場微妙（クエスチョナブル）まで回復していたが、復帰時期は示されていない。\nラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米月曜（日本時間15日火曜）のホーネッツ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に掲載されたもので、欠場は確定していない。マリー＝ボイルズは14日（月）のサンダー戦を同じ打撲で欠場していた。\nセルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米月曜（日本時間15日火曜）のウィザーズ戦を欠場する。ペイトン・プリチャードも私事のため欠場し、14日（月）のネッツ戦に続く欠場となる。3名はいずれもNBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として掲載された。",
-   "summaryEn": "The Raptors' RJ Barrett will miss Monday's game at Charlotte (Tuesday JST) for right hamstring injury management. He was newly listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14). Barrett had worked his way back to questionable on Dec. 10 after a right hamstring strain, and no return timeline was given.\nThe Raptors' Collin Murray-Boyles is questionable for Monday's game at Charlotte (Tuesday JST) with a left shin (tibia) contusion. He was listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14) and has not been ruled out. Murray-Boyles missed Sunday's game against the Thunder with the same contusion.\nThe Celtics' Jayson Tatum and Mitchell Robinson will miss Monday's game against Washington (Tuesday JST) for rest. Payton Pritchard is also out for personal reasons, missing a second straight game after Sunday's matchup with Brooklyn. All three were listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14).",
-   "roomHeads": {
-    "TOR": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲",
-    "BOS": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場"
-   },
-   "roomHeadsEn": {
-    "TOR": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion",
-    "BOS": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons"
-   }
   },
   {
    "id": "gh-20261215-joel-embiid-probable-magic-hip",
@@ -2600,6 +2600,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T07:37:24+09:00",
+ "updatedAt": "2026-12-15T07:51:40+09:00",
  "version": 1
 };
