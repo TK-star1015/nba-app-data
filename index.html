@@ -5695,7 +5695,7 @@ function tradeStripLabel(t){
     var names=t.teams.map(function(tm){
       var pl=(tm.inn&&tm.inn[0])||null;
       if(!pl)return tm.team;
-      if(en){var w=String(pl.nameEn||"").split(" ");return w[w.length-1]||tm.team;}
+      if(en){var w=String(pl.nameEn||"").trim().split(/\s+/).filter(function(x){return !/^(jr\.?|sr\.?|ii|iii|iv|v)$/i.test(x);});return w[w.length-1]||tm.team;}
       var parts=String(pl.name||"").split("\u30fb");return parts[parts.length-1]||tm.team;
     });
     return names[0]+" \u21c4 "+names[1];
