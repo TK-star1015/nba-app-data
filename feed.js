@@ -1,6 +1,43 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-joel-embiid-probable-magic-hip",
+   "date": "2026-12-15",
+   "time": "02:15",
+   "ts": "2026-12-15T02:15:00+09:00",
+   "headline": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り",
+   "headlineEn": "Joel Embiid probable Monday at Magic with left hip soreness/tightness",
+   "summary": "シクサーズのジョエル・エンビードは、左股関節の痛み／張りのため米月曜（日本時間15日火曜）のマジック戦で出場見込み（プロバブル）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）に載ったもので、欠場は確定していない。離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The 76ers' Joel Embiid was newly listed as probable for Monday's game at Orlando (Tuesday JST) with left hip soreness/tightness. He appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14) and has not been ruled out. No absence timeline or return outlook was given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
+   "id": "gh-20261215-pelle-larsson-available-bulls",
+   "date": "2026-12-15",
+   "time": "02:15",
+   "ts": "2026-12-15T02:15:00+09:00",
+   "headline": "ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫",
+   "headlineEn": "Pelle Larsson available Monday at Bulls after left ankle sprain",
+   "summary": "ヒートのペレ・ラーソンは、左足首捻挫のため出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のブルズ戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）で更新された。ラーソンは13日（日）のニックス戦を左足首捻挫で欠場していた。",
+   "summaryEn": "The Heat's Pelle Larsson was upgraded from questionable to available for Monday's game at Chicago (Tuesday JST) after a left ankle sprain. The change appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14). Larsson missed Sunday's game against the Knicks with the sprain.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "MIA"
+   ]
+  },
+  {
    "id": "gh-20261215-leonard-miller-doubtful-heat",
    "date": "2026-12-15",
    "time": "01:45",
@@ -2385,6 +2422,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T02:05:17+09:00",
+ "updatedAt": "2026-12-15T02:21:11+09:00",
  "version": 1
 };
