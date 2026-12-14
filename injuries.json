@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T03:15:00+09:00",
- "edition": "2026-12-14_01_15PM",
+ "updatedAt": "2026-12-15T03:45:00+09:00",
+ "edition": "2026-12-14_01_45PM",
  "teams": {
   "BKN": [
    {
@@ -676,9 +676,17 @@
    {
     "name": "ジェイレン・クラーク",
     "nameEn": "Jaylen Clark",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "テレンス・シャノンJr.",
+    "nameEn": "Terrence Shannon Jr",
+    "status": "Out",
+    "reason": "Left Wrist Contusion",
+    "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-15"
    },
    {
@@ -698,14 +706,6 @@
     "lastSeen": "2026-12-15",
     "outlook": "復帰は12月10日頃の見通し（ESPN推定）",
     "outlookEn": "Expected to return around Dec. 10 (ESPN estimate)"
-   },
-   {
-    "name": "テレンス・シャノンJr.",
-    "nameEn": "Terrence Shannon Jr",
-    "status": "Questionable",
-    "reason": "Left Wrist Contusion",
-    "reasonJa": "左手首の打撲",
-    "lastSeen": "2026-12-15"
    }
   ],
   "UTA": [
