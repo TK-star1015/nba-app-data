@@ -2541,6 +2541,58 @@
       "top": false,
       "summary": "The Athleticのジョシュ・ロビンズとデビッド・オルドリッジによると、リーグ関係者はセルティックスもアンソニー・デイビスに関心を持つと見ており、既に名前が挙がっていたウォリアーズ、ラプターズ、ホークス、トレイルブレイザーズに加わる5チーム目になる。デイビスはウィザーズと延長契約を結ばず、2月11日の期限前にトレードされる可能性が高いと見られている。記事ではポール・ジョージらとの交換案も仮定として紹介されているが、交渉が進んでいるという報道ではない。",
       "summaryEn": "According to Josh Robbins and David Aldridge of The Athletic, league sources believe the Celtics are also interested in Anthony Davis, joining the Warriors, Raptors, Hawks and Trail Blazers as a fifth team. Davis is not expected to sign an extension with the Wizards, who are considered likely to trade him ahead of the February 11 deadline. A hypothetical deal involving Paul George is discussed, but there is no report of active talks."
+    },
+    {
+      "id": "gh-20261214-gossip-wembanyama-clipboard",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "LAC"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、クリップボードを手に指示　「監督になれ」と話題",
+      "headlineEn": "Victor Wembanyama grabs clipboard, fans joke he should coach",
+      "summary": "クリッパーズ戦で46得点を挙げたビクター・ウェンバンヤマが、クリップボードを手にチームへ指示する映像が拡散した。ファンからは「監督になれ」「ルカ・ドンチッチのまねか」と冗談交じりの反応が相次いだ。",
+      "summaryEn": "Footage of Victor Wembanyama holding a clipboard and directing teammates during his 46-point game against the Clippers went viral. Fans joked that he should become the coach and compared the moment to Luka Doncic's earlier clipboard scene.",
+      "date": "2026-12-14",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-clipboard-fans-react/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
+      "level": "gossip",
+      "teams": [
+        "LAC",
+        "CLE"
+      ],
+      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
+      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
+      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
+      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T19:55:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kuzma-clothes-300k",
+      "level": "gossip",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
+      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
+      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
+      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T21:48:51+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2597,6 +2649,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T04:51:24+09:00",
+  "updatedAt": "2026-12-15T05:23:06+09:00",
   "version": 1
 }
