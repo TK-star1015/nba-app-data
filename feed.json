@@ -1,6 +1,49 @@
 {
  "articles": [
   {
+   "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "カマン・マルアチ、15日（火）ホークス戦は出場微妙　左足首捻挫",
+   "headlineEn": "Khaman Maluach questionable Monday vs. Hawks with left ankle sprain",
+   "date": "2026-12-14",
+   "time": "09:15",
+   "ts": "2026-12-14T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_15PM.pdf",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/suns-notes-crossroads-murray-fleming-bridges-maluach.html"
+    }
+   ],
+   "category": "怪我",
+   "top": false,
+   "summary": "左足首捻挫でウルブズ戦を途中退場したサンズのカマン・マルアチは、米月曜（日本時間15日火曜）のホークス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）に新規掲載されたもので、欠場は確定しておらず、離脱期間や復帰見通しは示されていない。マルアチはウルブズ戦が4試合連続の先発だった。",
+   "summaryEn": "Suns center Khaman Maluach, who exited the Timberwolves game with a left ankle sprain, is questionable for Monday's game against Atlanta (Tuesday JST). He was newly listed in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13); he has not been ruled out, and no absence timeline or return outlook is given. Maluach had made his fourth straight start against Minnesota."
+  },
+  {
+   "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
+   "date": "2026-12-14",
+   "time": "09:15",
+   "ts": "2026-12-14T09:15:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ルーク・ケナード、15日（火）ホークス戦も欠場へ　頸部・胸部の捻挫",
+   "headlineEn": "Luke Kennard out Monday vs. Hawks with cervical thoracic sprain",
+   "summary": "頸部・胸部の痛みでウルブズ戦を欠場したサンズのルーク・ケナードは、米月曜（日本時間15日火曜）のホークス戦も欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）では欠場（アウト）とされ、理由の表記は痛みから頸部・胸部の捻挫に変わった。復帰見通しは示されていない。",
+   "summaryEn": "Suns guard Luke Kennard, who missed the Timberwolves game with cervical thoracic soreness, has also been ruled out for Monday's game against Atlanta (Tuesday JST). He is listed as out in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13), with the reason now given as a cervical thoracic sprain rather than soreness. No return outlook is given.",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_15PM.pdf",
+   "top": false,
+   "minor": true
+  },
+  {
    "id": "gh-20261213-tobias-harris-season-debut-sunday",
    "level": "official",
    "teams": [
@@ -602,30 +645,6 @@
    "summaryEn": "Moses Moody said his recovery from a torn left patellar tendon has had no setbacks and is on track or ahead of schedule. There is no official return timeline, but January is seen as the aim, and he and Jimmy Butler will be reevaluated in January. Local reporter Monte Poole said optimism about both returns is making the Warriors cautious on the trade market."
   },
   {
-   "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
-   "level": "reported",
-   "teams": [
-    "PHX"
-   ],
-   "headline": "カマン・マルアチ、左足首捻挫で途中退場　14日（月）に再評価へ",
-   "headlineEn": "Khaman Maluach exits with left ankle sprain, to be reevaluated Sunday morning",
-   "date": "2026-12-13",
-   "time": "12:55",
-   "ts": "2026-12-13T12:55:10+09:00",
-   "sourceName": "Arizona Sports",
-   "url": "https://arizonasports.com/nba/phoenix-suns/khaman-maluach-exit-limp",
-   "related": [
-    {
-     "label": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/suns-notes-crossroads-murray-fleming-bridges-maluach.html"
-    }
-   ],
-   "category": "怪我",
-   "top": false,
-   "summary": "カマン・マルアチはウルブズ戦の第3クォーターに左足を痛めて退場し、そのまま戻らなかった。ジョーダン・オットHCは試合後に左足首捻挫と説明し、14日（月）朝（日本時間）に再評価するとした。マルアチはこの試合が4試合連続の先発で、約19分出場して5リバウンド、2ブロックを記録していた。離脱期間はまだ判明していない。",
-   "summaryEn": "Khaman Maluach left the Timberwolves game in the third quarter with a left leg injury and did not return. Head coach Jordan Ott called it a left ankle sprain after the game and said it would be further evaluated on Sunday morning. Maluach was making his fourth straight start and had five rebounds and two blocks in nearly 19 minutes. No absence timeline has been given yet."
-  },
-  {
    "id": "gh-20261213-dominick-barlow-right-knee-evaluation",
    "level": "reported",
    "teams": [
@@ -769,25 +788,6 @@
    "headlineEn": "Joan Beringer out Saturday at Suns with left knee soreness, second straight absence",
    "summary": "左膝の痛みで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジョアン・ベリンガーは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後8時版）で欠場（アウト）に変更された。ベリンガーは前戦のキングス戦も同じ痛みで欠場しており、2試合連続の欠場となる。",
    "summaryEn": "The Timberwolves' Joan Beringer, who had been questionable with left knee soreness, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 12). Beringer also missed the previous game against Sacramento with the same soreness, making this his second straight absence."
-  },
-  {
-   "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
-   "date": "2026-12-13",
-   "time": "09:45",
-   "ts": "2026-12-13T09:45:00+09:00",
-   "level": "official",
-   "category": "怪我",
-   "teams": [
-    "PHX"
-   ],
-   "headline": "ルーク・ケナード、13日（日）ウルブズ戦は欠場へ　頸部・胸部の痛み",
-   "headlineEn": "Luke Kennard out Saturday vs. Timberwolves with cervical thoracic soreness",
-   "summary": "頸部・胸部の痛みで出場困難（ダウトフル）となっていたサンズのルーク・ケナードは、米土曜（日本時間13日日曜）のティンバーウルブズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時45分版）で欠場（アウト）に変更された。ケナードは前戦のサンダー戦も同じ痛みで欠場していた。",
-   "summaryEn": "The Suns' Luke Kennard, who had been doubtful with cervical thoracic soreness, has been ruled out for Saturday's game against Minnesota (Sunday JST). He was downgraded to out in the NBA's official injury report (7:45 p.m. ET edition, Dec. 12). Kennard also missed the previous game against Oklahoma City with the same soreness.",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_45PM.pdf",
-   "top": false,
-   "minor": true
   },
   {
    "id": "gh-20261213-charles-bassey-available-cavaliers",
@@ -2505,6 +2505,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T08:20:21+09:00",
+ "updatedAt": "2026-12-14T09:26:17+09:00",
  "version": 1
 }
