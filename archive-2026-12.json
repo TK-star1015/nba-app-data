@@ -2,6 +2,173 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261212-bill-foley-abandons-las-vegas-expansion-bid",
+      "level": "reported",
+      "teams": [],
+      "headline": "ビル・フォーリー氏、ラスベガス拡張球団の誘致から撤退を表明",
+      "headlineEn": "Golden Knights owner Bill Foley abandons pursuit of NBA expansion team in Las Vegas",
+      "date": "2026-12-12",
+      "time": "08:09",
+      "ts": "2026-12-12T08:09:51+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
+      "category": "話題",
+      "top": false,
+      "summary": "NHLゴールデンナイツのオーナーであるビル・フォーリー氏は、ラスベガスへNBA拡張球団を誘致する取り組みから撤退すると表明した。ESPNが伝えた。",
+      "summaryEn": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas, ESPN reported."
+    },
+    {
+      "id": "gh-20261212-cavs-team-meeting-harden-50-point-loss",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ヒートに50点差大敗後に選手ミーティング　ハーデンは「話すより行動を」",
+      "headlineEn": "Cavs hold team meeting after 50-point loss to Heat; Harden calls for less talk, more action",
+      "date": "2026-12-12",
+      "time": "08:09",
+      "ts": "2026-12-12T08:09:51+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
+      "category": "話題",
+      "top": false,
+      "summary": "キャバリアーズはヒートに89対139と50点差で敗れた後、長時間のチームミーティングを行った。この敗戦は球団史上3番目に並ぶ大差での敗北だった。ジェームズ・ハーデンは、話すことより行動が必要だと訴えたとESPNが伝えた。",
+      "summaryEn": "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history. James Harden called for less talk and more action, ESPN reported."
+    },
+    {
+      "id": "gh-20261212-miles-mcbride-sports-hernia-out",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイルズ・マクブライド、スポーツヘルニア再発で13日（日）ヒート戦欠場へ　昨季手術した部位",
+      "headlineEn": "Miles McBride out Sunday vs. Heat with sports hernia recurrence",
+      "date": "2026-12-12",
+      "time": "07:42",
+      "ts": "2026-12-12T07:42:46+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/miles-mcbride-dealing-sports-hernia-224246348.html",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのマイルズ・マクブライドは、昨季を棒に振ったスポーツヘルニアと同じ部位の負傷で離脱し、13日（日）のヒート戦を欠場する。前戦ホーネッツ戦では今季最多30分出場していた。昨季は手術で約2か月欠場し、プレーオフ直前に復帰したものの本来の調子には戻らなかった。",
+      "summaryEn": "Knicks guard Miles McBride is sidelined with the same sports hernia injury that derailed his last season and will miss Sunday's game against the Heat. He had just logged a season-high 30 minutes against the Hornets. Last season he missed almost two months after surgery and returned just before the playoffs without regaining his pre-injury form."
+    },
+    {
+      "id": "gh-20261212-jaylen-brown-dean-wade-out-magic",
+      "date": "2026-12-12",
+      "time": "07:00",
+      "ts": "2026-12-12T07:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、13日（日）マジック戦は欠場へ　左ハムストリング負傷管理",
+      "headlineEn": "Jaylen Brown and Dean Wade out Saturday vs. Magic with left hamstring injury management",
+      "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドが、左ハムストリングの負傷管理のため米土曜（日本時間13日日曜）のマジック戦を欠場する。ウェイドは体調不良も理由に挙げられている。NBA公式インジャリーレポート（米東部時間12月11日午後5時版）に両名が欠場（アウト）として掲載され、右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。",
+      "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Saturday's game against Orlando (Sunday JST) for left hamstring injury management, with Wade also listed with an illness. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 11), as was Ariel Hukporti with a ruptured right Achilles tendon.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261212-magic-johnson-seattle-expansion-bid",
+      "level": "rumor",
+      "teams": [],
+      "headline": "マジック・ジョンソン、シアトル拡張球団入札グループ結成の報道を本人が否定",
+      "headlineEn": "Magic Johnson denies report he is assembling group to bid for Seattle expansion team",
+      "date": "2026-12-12",
+      "time": "05:59",
+      "ts": "2026-12-12T05:59:34+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/magic-johnson-reportedly-looking-to-assemble-group-for-seattle-bid.html",
+      "reporter": "Scott Soshnick and Eben Novy-Williams",
+      "category": "話題",
+      "top": false,
+      "summary": "Sporticoは、マジック・ジョンソン氏がシアトルのNBA拡張球団への入札を目指し、個人投資家や機関投資家と接触して所有グループの結成を図っていると報じた。入札額は80億ドル規模を想定しているとされたが、ジョンソン氏はその後Xで、投資家と接触しているという報道を否定した。理事会は来週水曜日に拡張についてオンラインで協議する予定。",
+      "summaryEn": "Sportico reported that Magic Johnson had been in contact with individual investors and institutional funds as he tried to assemble an ownership group to bid on an NBA expansion team in Seattle, looking in the range of $8 billion. Johnson later denied on X that he has been in contact with investors for a potential Seattle expansion team. The Board of Governors is scheduled to meet virtually next Wednesday to discuss expansion."
+    },
+    {
+      "id": "gh-20261212-jerami-grant-nearing-return",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "ジェラミ・グラント、練習でほぼ全メニューを消化　ふくらはぎ負傷から復帰近し",
+      "headlineEn": "Jerami Grant doing 'almost everything' at practice, nearing return from calf injury",
+      "date": "2026-12-12",
+      "time": "05:49",
+      "ts": "2026-12-12T05:49:26+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/jerami-grant-calf-doing-almost-everything",
+      "reporter": "Drew Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのジェラミ・グラントは、ふくらはぎの負傷からの回復が進み、練習でほぼ全てのメニューをこなしていると地元番記者ドリュー・ヒル氏が伝えた。復帰が近づいているとみられるが、具体的な復帰日は示されていない。",
+      "summaryEn": "Grizzlies forward Jerami Grant is doing 'almost everything' at practice as he recovers from a calf injury and is nearing a return, according to beat reporter Drew Hill via NBC Sports. No specific return date was given."
+    },
+    {
+      "id": "gh-20261212-pistons-cunningham-reevaluate-duren-day-to-day",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ケイド・カニングハムは2週間後に再評価とピストンズが確認　ジェイレン・デューレンはコート上活動再開でデイ・トゥ・デイ",
+      "headlineEn": "Pistons confirm Cade Cunningham will be reevaluated in two weeks; Jalen Duren resumes on-court activity, day-to-day",
+      "date": "2026-12-12",
+      "time": "05:13",
+      "ts": "2026-12-12T05:13:31+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-expected-to-miss-at-least-two-more-weeks.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ピストンズは、右膝の腱障害で離脱中のケイド・カニングハムが2週間後に再評価を受けると発表した。ジェイレン・デューレンはハムストリングの回復過程で足首を捻挫していたが、コート上の活動を再開し、ジャボンテ・グリーン、ポール・リードとともにデイ・トゥ・デイとされた。",
+      "summaryEn": "The Pistons confirmed that Cade Cunningham, sidelined by right knee tendinopathy, will be reevaluated in two weeks. Jalen Duren has resumed on-court activities after spraining his ankle during his hamstring recovery and is day-to-day, along with Javonte Green and Paul Reed."
+    },
+    {
+      "id": "gh-20261212-mouhamed-gueye-reevaluated-3-4-weeks",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ムハメド・ゲイェ、左足骨折からの回復が進展　約3〜4週間後に再評価へ",
+      "headlineEn": "Mouhamed Gueye progressing in on-court activities, to be reevaluated in about three to four weeks",
+      "date": "2026-12-12",
+      "time": "05:12",
+      "ts": "2026-12-12T05:12:53+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-miss-at-least-three-more-weeks-543165",
+      "reporter": "Kevin Chouinard",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスのムハメド・ゲイェは、7月8日に負った左足骨折からの回復でコート上の活動が進展しており、約3〜4週間後に再評価を受ける。今季デビューまではなお数週間を要する見通しで、ホークス公式サイトのケビン・シュイナード記者が伝えた。",
+      "summaryEn": "Hawks big man Mouhamed Gueye is continuing to progress in his on-court activities as he recovers from the fractured left foot he sustained on July 8 and will be reevaluated in approximately three to four weeks. He remains several weeks from his season debut, according to Kevin Chouinard of the Hawks' official site."
+    },
+    {
+      "id": "gh-20261212-kawhi-leonard-return-2-3-weeks-shams",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、2〜3週間以内の復帰にラプターズ内部で楽観論とシャムズ",
+      "headlineEn": "Raptors optimistic Kawhi Leonard will return within two to three weeks, per Shams",
+      "date": "2026-12-12",
+      "time": "05:11",
+      "ts": "2026-12-12T05:11:35+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "膝の問題から回復中のカワイ・レナードは、水曜にGリーグのラプターズ905へ派遣され、木曜朝に実戦形式のコンタクト練習に参加した。ESPNのシャムズ・シャラニア記者は番組「NBA Today」で、ラプターズ内部では今後2週間か3週間のうちにレナードがコートに戻るとの見方と楽観論があると述べた。チームは復帰時期を正式には示していない。",
+      "summaryEn": "Kawhi Leonard, recovering from a knee issue, was assigned to the G League's Raptors 905 on Wednesday and took part in live contact workouts on Thursday morning. ESPN's Shams Charania said on NBA Today that there is belief and optimism internally within the Raptors that Leonard will be back on the floor in the coming weeks, whether that is two weeks or three weeks. The team has not provided an official return timeline."
+    },
+    {
       "id": "gh-20261212-rss-pacific-notes-murray-suns",
       "level": "rumor",
       "provisional": true,
