@@ -1,6 +1,61 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-sengun-questionable-vanvleet-out-knicks",
+   "date": "2026-12-15",
+   "time": "04:00",
+   "ts": "2026-12-15T04:00:00+09:00",
+   "headline": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ",
+   "headlineEn": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management",
+   "summary": "ロケッツのアルペレン・シェングンは、体調不良のため米月曜（日本時間15日火曜）のニックス戦で出場微妙（クエスチョナブル）として新規掲載された。フレッド・バンブリートは右膝の負傷管理のため同戦で欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Rockets' Alperen Şengün was newly listed as questionable for Monday's game against the Knicks (Tuesday JST) due to illness. Fred VanVleet was newly listed as out for the same game with right knee injury management. Both listings appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
+   "id": "gh-20261215-kuzma-jaquez-out-trent-available-mavericks",
+   "date": "2026-12-15",
+   "time": "04:00",
+   "ts": "2026-12-15T04:00:00+09:00",
+   "headline": "カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ",
+   "headlineEn": "Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available",
+   "summary": "バックスのカイル・クーズマは右内転筋の負傷のため米月曜（日本時間15日火曜）のマーベリックス戦で出場微妙から欠場へ変更され、ハイメ・ハケスJr.は左足首の炎症で同戦欠場として新規掲載された。ゲイリー・トレントJr.は左内転筋の負傷管理で出場見込みとされていた同戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Bucks' Kyle Kuzma was downgraded from questionable to out for Monday's game at Dallas (Tuesday JST) with a right adductor injury, and Jaime Jaquez Jr. was newly listed as out with left ankle inflammation. Gary Trent Jr., who had been probable with left adductor injury management, was upgraded to available for the same game. The changes appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "teams": [
+    "MIL"
+   ]
+  },
+  {
+   "id": "gh-20261215-moussa-cisse-probable-bucks",
+   "date": "2026-12-15",
+   "time": "04:00",
+   "ts": "2026-12-15T04:00:00+09:00",
+   "headline": "ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫",
+   "headlineEn": "Moussa Cisse probable Monday vs. Bucks with right shoulder sprain",
+   "summary": "マーベリックスのムーサ・シセは、右肩捻挫のため出場微妙とされていた米月曜（日本時間15日火曜）のバックス戦で出場見込み（プロバブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）で更新されたもので、出場可能（アベイラブル）とはなっていない。復帰見通しは示されていない。",
+   "summaryEn": "The Mavericks' Moussa Cisse was upgraded from questionable to probable for Monday's game against the Bucks (Tuesday JST) with a right shoulder sprain. The change appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), and he has not been listed as available. No return outlook was given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "DAL"
+   ]
+  },
+  {
    "id": "gh-20261215-jaylen-clark-terrence-shannon-jr-out-jazz",
    "date": "2026-12-15",
    "time": "03:45",
@@ -2515,6 +2570,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T03:51:38+09:00",
+ "updatedAt": "2026-12-15T04:08:58+09:00",
  "version": 1
 };
