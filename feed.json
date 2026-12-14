@@ -94,34 +94,15 @@
       "date": "2026-12-14",
       "time": "10:00",
       "ts": "2026-12-14T10:00:00+09:00",
-      "headline": "ベネディクト・マサリン、14日（月）キングス戦は欠場へ　左足底筋膜炎",
-      "headlineEn": "Bennedict Mathurin out Sunday at Kings with left plantar fasciitis",
-      "summary": "左足底筋膜炎で出場微妙（クエスチョナブル）となっていたペリカンズのベネディクト・マサリンは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に変更されたもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The Pelicans' Bennedict Mathurin, who had been questionable with left plantar fasciitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was changed to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
+      "headline": "ベネディクト・マサリン、14日（月）キングス戦は欠場へ　左足底筋膜炎／カルロ・マトコビッチ、14日（月）キングス戦は欠場へ　左アキレス腱炎",
+      "headlineEn": "Bennedict Mathurin out Sunday at Kings with left plantar fasciitis / Karlo Matkovic out Sunday at Kings with left Achilles tendinitis",
+      "summary": "左足底筋膜炎で出場微妙（クエスチョナブル）となっていたペリカンズのベネディクト・マサリンは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に変更されたもので、離脱期間や復帰見通しは示されていない。\n左アキレス腱炎で出場濃厚（プロバブル）とされていたペリカンズのカルロ・マトコビッチは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に格下げされたもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Pelicans' Bennedict Mathurin, who had been questionable with left plantar fasciitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was changed to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.\nThe Pelicans' Karlo Matkovic, who had been probable with left Achilles tendinitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
       "sourceName": "NBA公式レポート",
       "level": "official",
       "category": "怪我",
       "top": false,
-      "teams": [
-        "NOP"
-      ]
-    },
-    {
-      "id": "gh-20261214-karlo-matkovic-probable-kings",
-      "date": "2026-12-14",
-      "time": "10:00",
-      "ts": "2026-12-14T10:00:00+09:00",
-      "headline": "カルロ・マトコビッチ、14日（月）キングス戦は欠場へ　左アキレス腱炎",
-      "headlineEn": "Karlo Matkovic out Sunday at Kings with left Achilles tendinitis",
-      "summary": "左アキレス腱炎で出場濃厚（プロバブル）とされていたペリカンズのカルロ・マトコビッチは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に格下げされたもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The Pelicans' Karlo Matkovic, who had been probable with left Achilles tendinitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
       "teams": [
         "NOP"
       ]
@@ -151,8 +132,8 @@
       "teams": [
         "PHX"
       ],
-      "headline": "カマン・マルアチ、15日（火）ホークス戦は出場微妙　左足首捻挫",
-      "headlineEn": "Khaman Maluach questionable Monday vs. Hawks with left ankle sprain",
+      "headline": "カマン・マルアチ、15日（火）ホークス戦は出場微妙　左足首捻挫／ルーク・ケナード、15日（火）ホークス戦も欠場へ　頸部・胸部の捻挫",
+      "headlineEn": "Khaman Maluach questionable Monday vs. Hawks with left ankle sprain / Luke Kennard out Monday vs. Hawks with cervical thoracic sprain",
       "date": "2026-12-14",
       "time": "09:15",
       "ts": "2026-12-14T09:15:00+09:00",
@@ -166,27 +147,8 @@
       ],
       "category": "怪我",
       "top": false,
-      "summary": "左足首捻挫でウルブズ戦を途中退場したサンズのカマン・マルアチは、米月曜（日本時間15日火曜）のホークス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）に新規掲載されたもので、欠場は確定しておらず、離脱期間や復帰見通しは示されていない。マルアチはウルブズ戦が4試合連続の先発だった。",
-      "summaryEn": "Suns center Khaman Maluach, who exited the Timberwolves game with a left ankle sprain, is questionable for Monday's game against Atlanta (Tuesday JST). He was newly listed in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13); he has not been ruled out, and no absence timeline or return outlook is given. Maluach had made his fourth straight start against Minnesota."
-    },
-    {
-      "id": "gh-20261212-luke-kennard-doubtful-timberwolves",
-      "date": "2026-12-14",
-      "time": "09:15",
-      "ts": "2026-12-14T09:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ルーク・ケナード、15日（火）ホークス戦も欠場へ　頸部・胸部の捻挫",
-      "headlineEn": "Luke Kennard out Monday vs. Hawks with cervical thoracic sprain",
-      "summary": "頸部・胸部の痛みでウルブズ戦を欠場したサンズのルーク・ケナードは、米月曜（日本時間15日火曜）のホークス戦も欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）では欠場（アウト）とされ、理由の表記は痛みから頸部・胸部の捻挫に変わった。復帰見通しは示されていない。",
-      "summaryEn": "Suns guard Luke Kennard, who missed the Timberwolves game with cervical thoracic soreness, has also been ruled out for Monday's game against Atlanta (Tuesday JST). He is listed as out in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13), with the reason now given as a cervical thoracic sprain rather than soreness. No return outlook is given.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_15PM.pdf",
-      "top": false,
-      "minor": true
+      "summary": "左足首捻挫でウルブズ戦を途中退場したサンズのカマン・マルアチは、米月曜（日本時間15日火曜）のホークス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）に新規掲載されたもので、欠場は確定しておらず、離脱期間や復帰見通しは示されていない。マルアチはウルブズ戦が4試合連続の先発だった。\n頸部・胸部の痛みでウルブズ戦を欠場したサンズのルーク・ケナードは、米月曜（日本時間15日火曜）のホークス戦も欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）では欠場（アウト）とされ、理由の表記は痛みから頸部・胸部の捻挫に変わった。復帰見通しは示されていない。",
+      "summaryEn": "Suns center Khaman Maluach, who exited the Timberwolves game with a left ankle sprain, is questionable for Monday's game against Atlanta (Tuesday JST). He was newly listed in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13); he has not been ruled out, and no absence timeline or return outlook is given. Maluach had made his fourth straight start against Minnesota.\nSuns guard Luke Kennard, who missed the Timberwolves game with cervical thoracic soreness, has also been ruled out for Monday's game against Atlanta (Tuesday JST). He is listed as out in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13), with the reason now given as a cervical thoracic sprain rather than soreness. No return outlook is given."
     },
     {
       "id": "gh-20261213-tobias-harris-season-debut-sunday",
@@ -194,8 +156,8 @@
       "teams": [
         "SAS"
       ],
-      "headline": "ビクター・ウェンバンヤマとトバイアス・ハリス、14日（月）クリッパーズ戦は出場可能へ　ハリスは今季初出場",
-      "headlineEn": "Victor Wembanyama and Tobias Harris available Monday vs. Clippers; Harris to make season debut",
+      "headline": "ビクター・ウェンバンヤマとトバイアス・ハリス、14日（月）クリッパーズ戦は出場可能へ　ハリスは今季初出場／ディラン・ハーパー、14日（月）クリッパーズ戦は欠場へ　右足首の痛み",
+      "headlineEn": "Victor Wembanyama and Tobias Harris available Monday vs. Clippers; Harris to make season debut / Dylan Harper out Monday vs. Clippers with right ankle soreness",
       "date": "2026-12-14",
       "time": "08:15",
       "ts": "2026-12-14T08:15:00+09:00",
@@ -203,34 +165,14 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
       "category": "怪我",
       "top": false,
-      "summary": "スパーズのビクター・ウェンバンヤマとトバイアス・ハリスは、米日曜（日本時間14日月曜）のクリッパーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で両名のステータス変更が示された。ハリスはふくらはぎの負傷から復帰し、今季初出場を果たす見通しが報じられていた。",
-      "summaryEn": "The Spurs’ Victor Wembanyama and Tobias Harris have been upgraded from questionable to available for Sunday’s game against the LA Clippers (Monday JST). Both status changes were shown on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). Harris had been reported to be returning from a calf injury to make his season debut.",
-      "minor": false,
+      "summary": "スパーズのビクター・ウェンバンヤマとトバイアス・ハリスは、米日曜（日本時間14日月曜）のクリッパーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で両名のステータス変更が示された。ハリスはふくらはぎの負傷から復帰し、今季初出場を果たす見通しが報じられていた。\nスパーズのディラン・ハーパーは右足首の痛みのため、米日曜（日本時間14日月曜）のクリッパーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で示された。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Spurs’ Victor Wembanyama and Tobias Harris have been upgraded from questionable to available for Sunday’s game against the LA Clippers (Monday JST). Both status changes were shown on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). Harris had been reported to be returning from a calf injury to make his season debut.\nSpurs guard Dylan Harper will miss Sunday’s game against the LA Clippers (Monday JST) with right ankle soreness. He was downgraded from questionable to out on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). No absence period or return outlook was given.",
       "related": [
         {
           "label": "HoopsHype",
           "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/12/tobias-harris-to-make-season-debut-on-sunday/93211320007/"
         }
       ]
-    },
-    {
-      "id": "gh-20261214-dylan-harper-out-clippers-ankle",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "SAS"
-      ],
-      "top": false,
-      "minor": false,
-      "headline": "ディラン・ハーパー、14日（月）クリッパーズ戦は欠場へ　右足首の痛み",
-      "headlineEn": "Dylan Harper out Monday vs. Clippers with right ankle soreness",
-      "date": "2026-12-14",
-      "time": "08:15",
-      "ts": "2026-12-14T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
-      "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米日曜（日本時間14日月曜）のクリッパーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で示された。離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Spurs guard Dylan Harper will miss Sunday’s game against the LA Clippers (Monday JST) with right ankle soreness. He was downgraded from questionable to out on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). No absence period or return outlook was given."
     },
     {
       "id": "gh-20261214-rss-nuggets-notes-jokic-reid",
@@ -278,45 +220,26 @@
       "teams": [
         "PHI"
       ],
-      "headline": "ジェイレン・ブラウンとディーン・ウェイド、15日（火）マジック戦も欠場へ　左ハムストリング負傷管理",
-      "headlineEn": "Jaylen Brown and Dean Wade out again Monday vs. Magic with left hamstring injury management",
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、15日（火）マジック戦も欠場へ　左ハムストリング負傷管理／ドミニク・バーロー、15日（火）マジック戦は出場見込み　右膝捻挫",
+      "headlineEn": "Jaylen Brown and Dean Wade out again Monday vs. Magic with left hamstring injury management / Dominick Barlow probable Monday vs. Magic with right knee sprain",
       "date": "2026-12-14",
       "time": "07:00",
       "ts": "2026-12-14T07:00:00+09:00",
-      "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドは、左ハムストリングの負傷管理のため日本時間15日（火）のマジック戦も欠場する。両名は前戦のマジック戦も同じ理由で欠場しており、NBA公式インジャリーレポート（米東部時間12月13日午後5時版）で欠場（アウト）と掲載された。右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。",
-      "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Monday's game against Orlando (Tuesday JST) for left hamstring injury management, after sitting out the previous game against the Magic for the same reason. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 13), as was Ariel Hukporti with a ruptured right Achilles tendon.",
+      "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドは、左ハムストリングの負傷管理のため日本時間15日（火）のマジック戦も欠場する。両名は前戦のマジック戦も同じ理由で欠場しており、NBA公式インジャリーレポート（米東部時間12月13日午後5時版）で欠場（アウト）と掲載された。右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。\nシクサーズのドミニク・バーローは、右膝捻挫のため日本時間15日（火）のマジック戦は出場見込み（プロバブル）とNBA公式インジャリーレポート（米東部時間12月13日午後5時版）に掲載された。バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場し、精密検査を受ける予定とされていた。",
+      "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Monday's game against Orlando (Tuesday JST) for left hamstring injury management, after sitting out the previous game against the Magic for the same reason. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 13), as was Ariel Hukporti with a ruptured right Achilles tendon.\nThe 76ers' Dominick Barlow is listed as probable for Monday's game against Orlando (Tuesday JST) with a right knee sprain on the NBA's official injury report (5 p.m. ET edition, Dec. 13). Barlow exited the previous game against the Magic with a non-contact right knee injury and was set for further evaluation.",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf",
-      "top": false,
-      "minor": false
-    },
-    {
-      "id": "gh-20261214-dominick-barlow-probable-magic",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ドミニク・バーロー、15日（火）マジック戦は出場見込み　右膝捻挫",
-      "headlineEn": "Dominick Barlow probable Monday vs. Magic with right knee sprain",
-      "date": "2026-12-14",
-      "time": "07:00",
-      "ts": "2026-12-14T07:00:00+09:00",
-      "summary": "シクサーズのドミニク・バーローは、右膝捻挫のため日本時間15日（火）のマジック戦は出場見込み（プロバブル）とNBA公式インジャリーレポート（米東部時間12月13日午後5時版）に掲載された。バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場し、精密検査を受ける予定とされていた。",
-      "summaryEn": "The 76ers' Dominick Barlow is listed as probable for Monday's game against Orlando (Tuesday JST) with a right knee sprain on the NBA's official injury report (5 p.m. ET edition, Dec. 13). Barlow exited the previous game against the Magic with a non-contact right knee injury and was set for further evaluation.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf",
-      "top": false,
-      "minor": true
+      "top": false
     },
     {
       "id": "gh-20261214-deaaron-fox-hamstring-miss-several-weeks",
       "level": "reported",
       "teams": [
-        "SAS"
+        "SAS",
+        "MEM"
       ],
-      "headline": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ",
-      "headlineEn": "De'Aaron Fox to miss several weeks with right hamstring strain",
+      "headline": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ／ジェラミ・グラント、左ふくらはぎ負傷から13日（日）バックス戦で復帰へ　9試合欠場",
+      "headlineEn": "De'Aaron Fox to miss several weeks with right hamstring strain / Jerami Grant set to return Saturday vs. Bucks after nine-game absence with calf strain",
       "date": "2026-12-14",
       "time": "06:58",
       "ts": "2026-12-14T06:58:36+09:00",
@@ -325,8 +248,8 @@
       "reporter": "Shams Charania",
       "category": "怪我",
       "top": false,
-      "summary": "スパーズのディアロン・フォックスは右ハムストリングを損傷し、数週間欠場する見通しだと、ESPNのシャムズ・シャラニア記者が報じた。フォックスはNBAカップ決勝セルティックス戦の第3クォーターに右ハムストリングを痛めて途中退場していた。",
-      "summaryEn": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, ESPN's Shams Charania reported. Fox had exited the NBA Cup final against the Celtics in the third quarter after injuring his right hamstring.",
+      "summary": "スパーズのディアロン・フォックスは右ハムストリングを損傷し、数週間欠場する見通しだと、ESPNのシャムズ・シャラニア記者が報じた。フォックスはNBAカップ決勝セルティックス戦の第3クォーターに右ハムストリングを痛めて途中退場していた。\nグリズリーズのジェラミ・グラントは、13日（日）のバックス戦に向けたインジャリーレポートに掲載されておらず、左ふくらはぎの肉離れによる9試合の欠場から復帰する見通しとなった。地元メディアのマイケル・ウォレス氏が伝えた。",
+      "summaryEn": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, ESPN's Shams Charania reported. Fox had exited the NBA Cup final against the Celtics in the third quarter after injuring his right hamstring.\nGrizzlies forward Jerami Grant is not on the injury report ahead of Saturday's game against Milwaukee and is set to return after missing nine games with a left calf strain, according to Michael Wallace of Grind City Media via Hoops Rumors.",
       "related": [
         {
           "label": "Hoops Rumors",
@@ -336,7 +259,15 @@
           "label": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-g-deaaron-fox-expected-to-miss-multiple-weeks-with-hamstring-strain-sustained-in-nba-cup-loss-to-celtics-222011951.html"
         }
-      ]
+      ],
+      "roomHeads": {
+        "SAS": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ",
+        "MEM": "ジェラミ・グラント、左ふくらはぎ負傷から13日（日）バックス戦で復帰へ　9試合欠場"
+      },
+      "roomHeadsEn": {
+        "SAS": "De'Aaron Fox to miss several weeks with right hamstring strain",
+        "MEM": "Jerami Grant set to return Saturday vs. Bucks after nine-game absence with calf strain"
+      }
     },
     {
       "id": "gh-20261214-franz-wagner-reevaluated-7-10-days",
@@ -519,32 +450,21 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
       "id": "gh-20261214-george-queta-out-nets",
       "teams": [
-        "BOS"
-      ],
-      "minor": false,
-      "headline": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため",
-      "headlineEn": "Paul George and Neemias Queta out Sunday vs. Nets for rest",
-      "summary": "出場微妙（クエスチョナブル）となっていたセルティックスのポール・ジョージとネミアス・クエタは、米日曜（日本時間14日月曜）のネッツ戦をいずれも休養のため欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）で、2人とも欠場（アウト）に変更された。",
-      "summaryEn": "The Celtics' Paul George and Neemias Queta, who had been listed as questionable, have both been ruled out for Sunday's game against Brooklyn (Monday JST) for rest. Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13)."
-    },
-    {
-      "date": "2026-12-14",
-      "time": "03:45",
-      "ts": "2026-12-14T03:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
-      "id": "gh-20261214-hartenstein-out-raptors",
-      "teams": [
+        "BOS",
         "OKC"
       ],
-      "minor": false,
-      "headline": "アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため",
-      "headlineEn": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
-      "summary": "サンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
-      "summaryEn": "The Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13)."
+      "headline": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため／アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため",
+      "headlineEn": "Paul George and Neemias Queta out Sunday vs. Nets for rest / Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
+      "summary": "出場微妙（クエスチョナブル）となっていたセルティックスのポール・ジョージとネミアス・クエタは、米日曜（日本時間14日月曜）のネッツ戦をいずれも休養のため欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）で、2人とも欠場（アウト）に変更された。\nサンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
+      "summaryEn": "The Celtics' Paul George and Neemias Queta, who had been listed as questionable, have both been ruled out for Sunday's game against Brooklyn (Monday JST) for rest. Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).\nThe Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).",
+      "roomHeads": {
+        "BOS": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため",
+        "OKC": "アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため"
+      },
+      "roomHeadsEn": {
+        "BOS": "Paul George and Neemias Queta out Sunday vs. Nets for rest",
+        "OKC": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms"
+      }
     },
     {
       "id": "gh-20261214-dunk-contest-million-card-shams",
@@ -896,35 +816,24 @@
       "level": "official",
       "category": "怪我",
       "teams": [
-        "POR"
-      ],
-      "headline": "デイミアン・リラード、13日（日）ホークス戦は欠場へ　ヤン・ハンセンは出場可能に",
-      "headlineEn": "Damian Lillard out Saturday vs. Hawks, Hansen Yang available",
-      "summary": "右ふくらはぎの負傷管理で出場困難（ダウトフル）となっていたブレイザーズのデイミアン・リラードは、米土曜（日本時間13日日曜）のホークス戦を欠場することが確定した。一方、左足首の捻挫で出場微妙（クエスチョナブル）だったヤン・ハンセンは出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で変更されたもので、リラードは前日版で欠場から出場困難に格上げされていたが、この試合での復帰はならなかった。",
-      "summaryEn": "The Trail Blazers' Damian Lillard, who had been doubtful with right calf injury management, has been ruled out for Saturday's game against Atlanta (Sunday JST). Hansen Yang, who had been questionable with a left ankle sprain, is now available. The changes came in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12); Lillard had been upgraded from out to doubtful in the previous day's edition, but will not return for this game.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261213-nurkic-mykhailiuk-available-nuggets",
-      "date": "2026-12-13",
-      "time": "10:30",
-      "ts": "2026-12-13T10:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
+        "POR",
         "UTA"
       ],
-      "top": false,
-      "minor": false,
+      "headline": "デイミアン・リラード、13日（日）ホークス戦は欠場へ　ヤン・ハンセンは出場可能に／ユスフ・ヌルキッチとスビ・ミハイリュク、13日（日）ナゲッツ戦は出場可能へ",
+      "headlineEn": "Damian Lillard out Saturday vs. Hawks, Hansen Yang available / Jusuf Nurkic and Svi Mykhailiuk available Saturday vs. Nuggets",
+      "summary": "右ふくらはぎの負傷管理で出場困難（ダウトフル）となっていたブレイザーズのデイミアン・リラードは、米土曜（日本時間13日日曜）のホークス戦を欠場することが確定した。一方、左足首の捻挫で出場微妙（クエスチョナブル）だったヤン・ハンセンは出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で変更されたもので、リラードは前日版で欠場から出場困難に格上げされていたが、この試合での復帰はならなかった。\n体調不良で出場微妙（クエスチョナブル）となっていたジャズのユスフ・ヌルキッチと、左ふくらはぎの肉離れで出場微妙だったスビ・ミハイリュクは、米土曜（日本時間13日日曜）のナゲッツ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で、いずれも出場可能（アベイラブル）に変更された。",
+      "summaryEn": "The Trail Blazers' Damian Lillard, who had been doubtful with right calf injury management, has been ruled out for Saturday's game against Atlanta (Sunday JST). Hansen Yang, who had been questionable with a left ankle sprain, is now available. The changes came in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12); Lillard had been upgraded from out to doubtful in the previous day's edition, but will not return for this game.\nThe Jazz's Jusuf Nurkic, who had been questionable with an illness, and Svi Mykhailiuk, who had been questionable with a left calf strain, are both available for Saturday's game against Denver (Sunday JST). Both were upgraded to available in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12).",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_30PM.pdf",
-      "headline": "ユスフ・ヌルキッチとスビ・ミハイリュク、13日（日）ナゲッツ戦は出場可能へ",
-      "headlineEn": "Jusuf Nurkic and Svi Mykhailiuk available Saturday vs. Nuggets",
-      "summary": "体調不良で出場微妙（クエスチョナブル）となっていたジャズのユスフ・ヌルキッチと、左ふくらはぎの肉離れで出場微妙だったスビ・ミハイリュクは、米土曜（日本時間13日日曜）のナゲッツ戦に出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後8時30分版）で、いずれも出場可能（アベイラブル）に変更された。",
-      "summaryEn": "The Jazz's Jusuf Nurkic, who had been questionable with an illness, and Svi Mykhailiuk, who had been questionable with a left calf strain, are both available for Saturday's game against Denver (Sunday JST). Both were upgraded to available in the NBA's official injury report (8:30 p.m. ET edition, Dec. 12)."
+      "top": false,
+      "roomHeads": {
+        "POR": "デイミアン・リラード、13日（日）ホークス戦は欠場へ　ヤン・ハンセンは出場可能に",
+        "UTA": "ユスフ・ヌルキッチとスビ・ミハイリュク、13日（日）ナゲッツ戦は出場可能へ"
+      },
+      "roomHeadsEn": {
+        "POR": "Damian Lillard out Saturday vs. Hawks, Hansen Yang available",
+        "UTA": "Jusuf Nurkic and Svi Mykhailiuk available Saturday vs. Nuggets"
+      }
     },
     {
       "id": "gh-20261213-cavs-meleek-thomas-starts-watson-bench",
@@ -995,51 +904,24 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
       "id": "gh-20261213-og-anunoby-available-heat",
       "teams": [
-        "NYK"
-      ],
-      "minor": false,
-      "headline": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ",
-      "headlineEn": "OG Anunoby available Saturday at Heat despite right hamstring strain",
-      "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたニックスのOG・アヌノビーは、米土曜（日本時間13日日曜）のヒート戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。アヌノビーは日本時間11日（金）のホーネッツ戦を右ハムストリングの張りで欠場していた。",
-      "summaryEn": "The Knicks' OG Anunoby, who had been questionable with a right hamstring strain, is now available for Saturday's game at Miami (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Anunoby missed Thursday's game against Charlotte (Friday JST) with right hamstring tightness."
-    },
-    {
-      "date": "2026-12-13",
-      "time": "09:00",
-      "ts": "2026-12-13T09:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
-      "id": "gh-20261213-jaylen-clark-out-suns",
-      "teams": [
-        "MIN"
-      ],
-      "minor": true,
-      "headline": "ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ",
-      "headlineEn": "Jaylen Clark out Saturday at Suns with right hamstring strain",
-      "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラークは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で欠場（アウト）に変更された。クラークは11月14日から離脱中で、5対5のフルコンタクト練習は解禁されていたが、復帰は次戦以降に持ち越しとなった。",
-      "summaryEn": "The Timberwolves' Jaylen Clark, who had been questionable with a right hamstring strain, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Clark has been out since November 14 and had been cleared for full-contact 5-on-5 work, but his return will wait until at least the next game."
-    },
-    {
-      "id": "gh-20261213-deanthony-melton-probable-cavaliers",
-      "date": "2026-12-13",
-      "time": "09:00",
-      "ts": "2026-12-13T09:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
+        "NYK",
+        "MIN",
         "GSW"
       ],
-      "headline": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り",
-      "headlineEn": "De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness",
-      "summary": "右腰の張りで出場濃厚（プロバブル）となっていたウォリアーズのディアンソニー・メルトンは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。",
-      "summaryEn": "The Warriors' De'Anthony Melton, who had been probable with right low back tightness, is now available for Saturday's game against Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
-      "top": false,
-      "minor": true
+      "headline": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ／ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ／ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り",
+      "headlineEn": "OG Anunoby available Saturday at Heat despite right hamstring strain / Jaylen Clark out Saturday at Suns with right hamstring strain / De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness",
+      "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたニックスのOG・アヌノビーは、米土曜（日本時間13日日曜）のヒート戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。アヌノビーは日本時間11日（金）のホーネッツ戦を右ハムストリングの張りで欠場していた。\n右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラークは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で欠場（アウト）に変更された。クラークは11月14日から離脱中で、5対5のフルコンタクト練習は解禁されていたが、復帰は次戦以降に持ち越しとなった。\n右腰の張りで出場濃厚（プロバブル）となっていたウォリアーズのディアンソニー・メルトンは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。",
+      "summaryEn": "The Knicks' OG Anunoby, who had been questionable with a right hamstring strain, is now available for Saturday's game at Miami (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Anunoby missed Thursday's game against Charlotte (Friday JST) with right hamstring tightness.\nThe Timberwolves' Jaylen Clark, who had been questionable with a right hamstring strain, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Clark has been out since November 14 and had been cleared for full-contact 5-on-5 work, but his return will wait until at least the next game.\nThe Warriors' De'Anthony Melton, who had been probable with right low back tightness, is now available for Saturday's game against Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12).",
+      "roomHeads": {
+        "NYK": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ",
+        "MIN": "ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ",
+        "GSW": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り"
+      },
+      "roomHeadsEn": {
+        "NYK": "OG Anunoby available Saturday at Heat despite right hamstring strain",
+        "MIN": "Jaylen Clark out Saturday at Suns with right hamstring strain",
+        "GSW": "De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness"
+      }
     },
     {
       "id": "gh-20261212-craig-porter-jr-meleek-thomas-questionable-warriors",
@@ -1049,35 +931,25 @@
       "level": "official",
       "category": "怪我",
       "teams": [
-        "CLE"
-      ],
-      "headline": "クレイグ・ポーターJr.とマリーク・トーマス、13日（日）ウォリアーズ戦は出場可能へ　体調不良から回復",
-      "headlineEn": "Craig Porter Jr. and Meleek Thomas available Saturday vs. Warriors after illness",
-      "summary": "体調不良で出場微妙（クエスチョナブル）となっていたキャバリアーズのクレイグ・ポーターJr.とマリーク・トーマスは、米土曜（日本時間13日日曜）のウォリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で、2人とも出場可能（アベイラブル）に変更された。ネイクワン・トムリンは腰部のストレス反応で同戦も欠場する。",
-      "summaryEn": "Cleveland's Craig Porter Jr. and Meleek Thomas, who had been questionable due to illness, are now available for Saturday's game against Golden State (Sunday JST). Both were upgraded to available in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). Nae'Qwan Tomlin remains out for the game with a low back stress reaction.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261213-terrence-shannon-jr-questionable-suns",
-      "date": "2026-12-13",
-      "time": "08:30",
-      "ts": "2026-12-13T08:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
+        "CLE",
         "MIN"
       ],
-      "headline": "テレンス・シャノンJr.、13日（日）サンズ戦は欠場へ　左手首の打撲",
-      "headlineEn": "Terrence Shannon Jr. out Saturday at Suns with left wrist contusion",
-      "summary": "左手首の打撲で出場微妙（クエスチョナブル）となっていたティンバーウルブズのテレンス・シャノンJr.は、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で欠場（アウト）に変更された。離脱期間は未発表。",
-      "summaryEn": "The Timberwolves' Terrence Shannon Jr., who had been questionable with a left wrist contusion, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). No absence timeline has been announced.",
+      "headline": "クレイグ・ポーターJr.とマリーク・トーマス、13日（日）ウォリアーズ戦は出場可能へ　体調不良から回復／テレンス・シャノンJr.、13日（日）サンズ戦は欠場へ　左手首の打撲",
+      "headlineEn": "Craig Porter Jr. and Meleek Thomas available Saturday vs. Warriors after illness / Terrence Shannon Jr. out Saturday at Suns with left wrist contusion",
+      "summary": "体調不良で出場微妙（クエスチョナブル）となっていたキャバリアーズのクレイグ・ポーターJr.とマリーク・トーマスは、米土曜（日本時間13日日曜）のウォリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で、2人とも出場可能（アベイラブル）に変更された。ネイクワン・トムリンは腰部のストレス反応で同戦も欠場する。\n左手首の打撲で出場微妙（クエスチョナブル）となっていたティンバーウルブズのテレンス・シャノンJr.は、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で欠場（アウト）に変更された。離脱期間は未発表。",
+      "summaryEn": "Cleveland's Craig Porter Jr. and Meleek Thomas, who had been questionable due to illness, are now available for Saturday's game against Golden State (Sunday JST). Both were upgraded to available in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). Nae'Qwan Tomlin remains out for the game with a low back stress reaction.\nThe Timberwolves' Terrence Shannon Jr., who had been questionable with a left wrist contusion, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). No absence timeline has been announced.",
       "sourceName": "NBA公式レポート",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
       "top": false,
-      "minor": true
+      "minor": true,
+      "roomHeads": {
+        "CLE": "クレイグ・ポーターJr.とマリーク・トーマス、13日（日）ウォリアーズ戦は出場可能へ　体調不良から回復",
+        "MIN": "テレンス・シャノンJr.、13日（日）サンズ戦は欠場へ　左手首の打撲"
+      },
+      "roomHeadsEn": {
+        "CLE": "Craig Porter Jr. and Meleek Thomas available Saturday vs. Warriors after illness",
+        "MIN": "Terrence Shannon Jr. out Saturday at Suns with left wrist contusion"
+      }
     },
     {
       "id": "gh-20261213-deandre-ayton-questionable-hornets",
@@ -1166,117 +1038,37 @@
       "top": false,
       "id": "gh-20261213-pelicans-porter-green-longterm-fischer",
       "teams": [
-        "NOP"
-      ],
-      "category": "トレード",
-      "headline": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま",
-      "headlineEn": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates",
-      "summary": "ジェイク・フィッシャー記者によると、ペリカンズはマイケル・ポーターJr.とジェイレン・グリーンを長期契約で残す立場にある。ポーターJr.獲得後もハーブ・ジョーンズとベネディクト・マサリンが有力な放出候補である方針は変わらず、球団はザイオン・ウィリアムソンを中心に据える姿勢を維持しているという。",
-      "summaryEn": "Jake Fischer reports the Pelicans are positioned to give Michael Porter Jr. and Jalen Green long-term deals to stay in New Orleans. Herb Jones and Bennedict Mathurin remain strong trade candidates, and the team remains committed to building around Zion Williamson."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-kings-nets-randle-sabonis-not-advanced-fischer",
-      "teams": [
+        "NOP",
         "SAC",
-        "BKN"
-      ],
-      "category": "トレード",
-      "headline": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道",
-      "headlineEn": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer",
-      "summary": "ジェイク・フィッシャー記者によると、ジュリアス・ランドルとドマンタス・サボニスを軸とするキングスとネッツの協議は、トレードの具体的枠組みを含む段階には達していない。キングスはサボニスの対価にドラフト補償を求めているが、ネッツにとっては受け入れられない条件だという。",
-      "summaryEn": "Jake Fischer reports Kings-Nets discussions around a Julius Randle-for-Domantas Sabonis swap have not reached an advanced point including full trade frameworks. Sacramento is targeting draft compensation for Sabonis, which Fischer says is a non-starter for Brooklyn."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-naz-reid-no-trade-request-fischer",
-      "teams": [
+        "BKN",
         "CHA",
-        "SAC"
+        "LAC"
       ],
       "category": "トレード",
-      "headline": "ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず",
-      "headlineEn": "Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer",
-      "summary": "ジェイク・フィッシャー記者によると、ナズ・リードはホーネッツにトレードを要求しておらず、リードをキングスへ送ってドマンタス・サボニスを得る本格的な協議もない。一方で期限前にリードが市場に出る可能性は残り、他球団からの問い合わせも実際に来ているという。マイケル・スコット記者は、キングスに加えてナゲッツなどもリードに関心を示していると伝えている。",
-      "summaryEn": "Jake Fischer reports Naz Reid has not requested a trade from the Hornets and there have been no meaningful discussions about sending him to Sacramento for Domantas Sabonis. Reid could still be made available before the deadline, and teams are calling about him. Michael Scotto reports that the Nuggets, among others, are also interested in Reid in addition to the Kings.",
+      "headline": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま／キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず／コン・カニップル、ハムストリング負傷から来週にも復帰の可能性／ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道／クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道",
+      "headlineEn": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates / Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer / Kon Knueppel could return next week from hamstring injury / Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price / Clippers believe they can land a first-round pick for Brook Lopez, per Fischer",
+      "summary": "ジェイク・フィッシャー記者によると、ペリカンズはマイケル・ポーターJr.とジェイレン・グリーンを長期契約で残す立場にある。ポーターJr.獲得後もハーブ・ジョーンズとベネディクト・マサリンが有力な放出候補である方針は変わらず、球団はザイオン・ウィリアムソンを中心に据える姿勢を維持しているという。\nジェイク・フィッシャー記者によると、ジュリアス・ランドルとドマンタス・サボニスを軸とするキングスとネッツの協議は、トレードの具体的枠組みを含む段階には達していない。キングスはサボニスの対価にドラフト補償を求めているが、ネッツにとっては受け入れられない条件だという。\nジェイク・フィッシャー記者によると、ナズ・リードはホーネッツにトレードを要求しておらず、リードをキングスへ送ってドマンタス・サボニスを得る本格的な協議もない。一方で期限前にリードが市場に出る可能性は残り、他球団からの問い合わせも実際に来ているという。マイケル・スコット記者は、キングスに加えてナゲッツなどもリードに関心を示していると伝えている。\nジェイク・フィッシャー記者によると、ハムストリングの負傷で今季6分しか出場していないコン・カニップルは、早ければ来週にも復帰できる可能性がある。ホーネッツでは復帰が攻撃の安定につながることへの期待もあるという。\nジェイク・フィッシャー記者によると、ネッツのセンター、デイロン・シャープにはリーグ内で強い関心が集まっている。ブルックリンは25歳のシャープに高い対価を設定しており、今季は平均4.0アシスト、1.8ターンオーバーなどキャリアハイの数字を残しているという。\nジェイク・フィッシャー記者によると、各球団がフロントコートの層を厚くしようとする中、クリッパーズはブルック・ロペスを放出すれば1巡目指名権を回収できると見ている。具体的な交渉相手や合意は報じられていない。",
+      "summaryEn": "Jake Fischer reports the Pelicans are positioned to give Michael Porter Jr. and Jalen Green long-term deals to stay in New Orleans. Herb Jones and Bennedict Mathurin remain strong trade candidates, and the team remains committed to building around Zion Williamson.\nJake Fischer reports Kings-Nets discussions around a Julius Randle-for-Domantas Sabonis swap have not reached an advanced point including full trade frameworks. Sacramento is targeting draft compensation for Sabonis, which Fischer says is a non-starter for Brooklyn.\nJake Fischer reports Naz Reid has not requested a trade from the Hornets and there have been no meaningful discussions about sending him to Sacramento for Domantas Sabonis. Reid could still be made available before the deadline, and teams are calling about him. Michael Scotto reports that the Nuggets, among others, are also interested in Reid in addition to the Kings.\nJake Fischer reports Kon Knueppel, who has played just six minutes this season due to a hamstring injury, could return as soon as next week. Charlotte hopes his return could help stabilize the offense.\nJake Fischer reports Nets center Day’Ron Sharpe is generating significant interest around the league. Brooklyn has set a high asking price for the 25-year-old, who is averaging career highs including 4.0 assists against 1.8 turnovers per game.\nAccording to Jake Fischer, with teams around the league looking to shore up their frontcourt depth, the Clippers believe they can bring back a first-round pick if they trade Brook Lopez. No specific suitor or agreement has been reported.",
       "related": [
         {
           "label": "HoopsHype",
           "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nuggets-among-teams-interested-in-naz-reid/93196501007/"
         }
-      ]
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-kon-knueppel-return-next-week-fischer",
-      "teams": [
-        "CHA"
       ],
-      "category": "怪我",
-      "minor": true,
-      "headline": "コン・カニップル、ハムストリング負傷から来週にも復帰の可能性",
-      "headlineEn": "Kon Knueppel could return next week from hamstring injury",
-      "summary": "ジェイク・フィッシャー記者によると、ハムストリングの負傷で今季6分しか出場していないコン・カニップルは、早ければ来週にも復帰できる可能性がある。ホーネッツでは復帰が攻撃の安定につながることへの期待もあるという。",
-      "summaryEn": "Jake Fischer reports Kon Knueppel, who has played just six minutes this season due to a hamstring injury, could return as soon as next week. Charlotte hopes his return could help stabilize the offense."
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-dayron-sharpe-significant-interest-fischer",
-      "teams": [
-        "BKN"
-      ],
-      "category": "トレード",
-      "headline": "ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道",
-      "headlineEn": "Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price",
-      "summary": "ジェイク・フィッシャー記者によると、ネッツのセンター、デイロン・シャープにはリーグ内で強い関心が集まっている。ブルックリンは25歳のシャープに高い対価を設定しており、今季は平均4.0アシスト、1.8ターンオーバーなどキャリアハイの数字を残しているという。",
-      "summaryEn": "Jake Fischer reports Nets center Day’Ron Sharpe is generating significant interest around the league. Brooklyn has set a high asking price for the 25-year-old, who is averaging career highs including 4.0 assists against 1.8 turnovers per game."
-    },
-    {
-      "id": "gh-20261213-brook-lopez-first-round-pick-belief-fischer",
-      "level": "rumor",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道",
-      "headlineEn": "Clippers believe they can land a first-round pick for Brook Lopez, per Fischer",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "category": "トレード",
-      "top": false,
-      "summary": "ジェイク・フィッシャー記者によると、各球団がフロントコートの層を厚くしようとする中、クリッパーズはブルック・ロペスを放出すれば1巡目指名権を回収できると見ている。具体的な交渉相手や合意は報じられていない。",
-      "summaryEn": "According to Jake Fischer, with teams around the league looking to shore up their frontcourt depth, the Clippers believe they can bring back a first-round pick if they trade Brook Lopez. No specific suitor or agreement has been reported."
+      "roomHeads": {
+        "NOP": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま",
+        "SAC": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず",
+        "BKN": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道",
+        "CHA": "ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず／コン・カニップル、ハムストリング負傷から来週にも復帰の可能性",
+        "LAC": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道"
+      },
+      "roomHeadsEn": {
+        "NOP": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates",
+        "SAC": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer",
+        "BKN": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price",
+        "CHA": "Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer / Kon Knueppel could return next week from hamstring injury",
+        "LAC": "Clippers believe they can land a first-round pick for Brook Lopez, per Fischer"
+      }
     },
     {
       "id": "gh-20261213-rss-nets-notes-murphy-cap-space",
@@ -1722,25 +1514,6 @@
       "top": true,
       "summary": "セルティックスがNBAカップ決勝でスパーズを94-84で破り、優勝を果たした。スパーズのビクター・ウェンバンヤマは両チーム最多の30得点を挙げたが、チームの攻撃は最後までリズムをつかめなかった。",
       "summaryEn": "The Celtics beat the Spurs 94-84 in the NBA Cup final to win the in-season tournament. Victor Wembanyama led all players with 30 points, but San Antonio's offense never found a consistent rhythm."
-    },
-    {
-      "id": "gh-20261212-jerami-grant-return-bucks",
-      "level": "reported",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "ジェラミ・グラント、左ふくらはぎ負傷から13日（日）バックス戦で復帰へ　9試合欠場",
-      "headlineEn": "Jerami Grant set to return Saturday vs. Bucks after nine-game absence with calf strain",
-      "date": "2026-12-12",
-      "time": "12:30",
-      "ts": "2026-12-12T12:30:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
-      "reporter": "Michael Wallace",
-      "category": "怪我",
-      "top": false,
-      "summary": "グリズリーズのジェラミ・グラントは、13日（日）のバックス戦に向けたインジャリーレポートに掲載されておらず、左ふくらはぎの肉離れによる9試合の欠場から復帰する見通しとなった。地元メディアのマイケル・ウォレス氏が伝えた。",
-      "summaryEn": "Grizzlies forward Jerami Grant is not on the injury report ahead of Saturday's game against Milwaukee and is set to return after missing nine games with a left calf strain, according to Michael Wallace of Grind City Media via Hoops Rumors."
     },
     {
       "id": "gh-20261212-deaaron-fox-hamstring-cup-final-exit",
@@ -2424,6 +2197,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T17:22:17+09:00",
+  "updatedAt": "2026-12-14T17:26:06+09:00",
   "version": 1
 }
