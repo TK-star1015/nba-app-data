@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
+      "level": "reported",
+      "teams": [
+        "BOS",
+        "NYK"
+      ],
+      "headline": "ミッチェル・ロビンソン、古巣ニックスについて「ニューヨークから追い出された」と発言",
+      "headlineEn": "Mitchell Robinson says Knicks 'kicked me out of New York' after return with Celtics",
+      "date": "2026-12-14",
+      "time": "22:59",
+      "ts": "2026-12-14T22:59:18+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "セルティックスのミッチェル・ロビンソンは14日（月）、FAでニックスを離れてから初めてニューヨークでプレーし、試合後に「ニューヨークから追い出された。戻りたくない」と繰り返し語った。一方で「優勝で終わった。恨みはない。ビジネスだ」とも述べている。ニックスはセカンドエプロン回避のため財政的に再契約できず、ロビンソンは3年4740万ドルでセルティックスに加入した。",
+      "summaryEn": "Celtics center Mitchell Robinson played in New York on Sunday for the first time since leaving the Knicks in free agency and repeatedly said afterward that the Knicks 'kicked me out of New York.' He also said it 'ended with a championship' and that he has no hard feelings. New York could not afford to re-sign him while staying out of the second apron, and Robinson joined Boston on a three-year, $47.4 million deal."
+    },
+    {
       "id": "gh-20261214-rui-hachimura-14pts-spurs",
       "level": "reported",
       "teams": [
@@ -2197,6 +2217,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T17:26:06+09:00",
+  "updatedAt": "2026-12-14T23:05:38+09:00",
   "version": 1
 };
