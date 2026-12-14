@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "id": "gh-20261215-kyshawn-george-available-celtics",
+   "date": "2026-12-15",
+   "time": "08:15",
+   "ts": "2026-12-15T08:15:00+09:00",
+   "headline": "キーショーン・ジョージ、15日（火）セルティックス戦は出場可能へ　左手首の打撲",
+   "headlineEn": "Kyshawn George available Monday vs. Celtics with left wrist contusion",
+   "summary": "ウィザーズのキーショーン・ジョージは、左手首の打撲で出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のセルティックス戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、ジョージは前戦のホーネッツ戦に出場していた。",
+   "summaryEn": "The Wizards' Kyshawn George has been upgraded from questionable to available for Monday's game against Boston (Tuesday JST) with a left wrist contusion. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); George had played in the previous game against Charlotte.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "WAS"
+   ]
+  },
+  {
+   "id": "gh-20261215-dominick-barlow-available-magic",
+   "date": "2026-12-15",
+   "time": "08:15",
+   "ts": "2026-12-15T08:15:00+09:00",
+   "headline": "ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫",
+   "headlineEn": "Dominick Barlow available Monday vs. Magic with right knee sprain",
+   "summary": "シクサーズのドミニク・バーローは、右膝捻挫で出場見込み（プロバブル）とされていた米月曜（日本時間15日火曜）のマジック戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場していた。",
+   "summaryEn": "The 76ers' Dominick Barlow has been upgraded from probable to available for Monday's game against Orlando (Tuesday JST) with a right knee sprain. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); Barlow had exited the previous game against the Magic with a non-contact right knee injury.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
    "date": "2026-12-15",
    "time": "07:45",
    "ts": "2026-12-15T07:45:00+09:00",
@@ -2619,6 +2657,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T08:07:51+09:00",
+ "updatedAt": "2026-12-15T08:21:45+09:00",
  "version": 1
 }
