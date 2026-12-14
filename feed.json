@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261215-dean-wade-targeting-thursday-return",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ディーン・ウェイド、18日（金）マーベリックス戦での復帰を目指す　左ハムストリング負傷管理で8試合連続欠場へ",
+   "headlineEn": "Dean Wade hoping to return Thursday vs. Mavericks after missing eighth straight game with left hamstring injury management",
+   "date": "2026-12-15",
+   "time": "05:56",
+   "ts": "2026-12-15T05:56:54+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": false,
+   "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングの負傷管理で日本時間15日（火）のマジック戦も8試合連続で欠場するディーン・ウェイドは、ジェイレン・ブラウンと同様に日本時間18日（金）のマーベリックス戦での復帰を目指している。",
+   "summaryEn": "ESPN's Shams Charania reports Dean Wade, who will miss his eighth straight game Monday in Orlando with left hamstring injury management, is hoping to return Thursday against Dallas, the same game Jaylen Brown is targeting."
+  },
+  {
    "id": "gh-20261215-bennedict-mathurin-karlo-matkovic-out-lakers",
    "date": "2026-12-15",
    "time": "05:45",
@@ -2485,6 +2504,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T06:06:37+09:00",
+ "updatedAt": "2026-12-15T06:07:51+09:00",
  "version": 1
 }
