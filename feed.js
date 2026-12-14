@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261215-bronny-james-out-pelicans-illness",
+      "date": "2026-12-15",
+      "time": "06:15",
+      "ts": "2026-12-15T06:15:00+09:00",
+      "headline": "ブロニー・ジェームズ、15日（火）ペリカンズ戦は欠場へ　体調不良",
+      "headlineEn": "Bronny James out Monday vs. Pelicans due to illness",
+      "summary": "レイカーズのブロニー・ジェームズは、体調不良のため米月曜（日本時間15日火曜）のペリカンズ戦を欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後4時15分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Lakers' Bronny James was newly listed as out for Monday's game against New Orleans (Tuesday JST) due to illness. The listing appeared in the NBA's official injury report (4:15 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_04_15PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "level": "official",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "LAL"
+      ]
+    },
+    {
       "id": "gh-20261215-spurs-seeking-backup-center-shams",
       "level": "rumor",
       "teams": [
@@ -2523,7 +2542,7 @@ window.NBA_FEED = {
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T06:17:06+09:00",
+  "updatedAt": "2026-12-15T06:21:35+09:00",
   "version": 1
 }
 ;
