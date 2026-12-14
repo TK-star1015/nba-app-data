@@ -1,6 +1,61 @@
 {
  "articles": [
   {
+   "date": "2026-12-15",
+   "time": "02:45",
+   "ts": "2026-12-15T02:45:00+09:00",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261215-rj-barrett-out-hornets-hamstring-management",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため",
+   "headlineEn": "RJ Barrett out Monday at Hornets for right hamstring injury management",
+   "summary": "ラプターズのRJ・バレットは、右ハムストリングの負傷管理のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として新たに掲載された。バレットは右ハムストリングの肉離れで離脱し、10日（木）には出場微妙（クエスチョナブル）まで回復していたが、復帰時期は示されていない。",
+   "summaryEn": "The Raptors' RJ Barrett will miss Monday's game at Charlotte (Tuesday JST) for right hamstring injury management. He was newly listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14). Barrett had worked his way back to questionable on Dec. 10 after a right hamstring strain, and no return timeline was given."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "02:45",
+   "ts": "2026-12-15T02:45:00+09:00",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261215-collin-murray-boyles-questionable-hornets",
+   "teams": [
+    "TOR"
+   ],
+   "minor": true,
+   "headline": "コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲",
+   "headlineEn": "Collin Murray-Boyles questionable Monday at Hornets with left shin contusion",
+   "summary": "ラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米月曜（日本時間15日火曜）のホーネッツ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に掲載されたもので、欠場は確定していない。マリー＝ボイルズは14日（月）のサンダー戦を同じ打撲で欠場していた。",
+   "summaryEn": "The Raptors' Collin Murray-Boyles is questionable for Monday's game at Charlotte (Tuesday JST) with a left shin (tibia) contusion. He was listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14) and has not been ruled out. Murray-Boyles missed Sunday's game against the Thunder with the same contusion."
+  },
+  {
+   "date": "2026-12-15",
+   "time": "02:45",
+   "ts": "2026-12-15T02:45:00+09:00",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261215-jayson-tatum-rest-wizards-pritchard-robinson-out",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場",
+   "headlineEn": "Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons",
+   "summary": "セルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米月曜（日本時間15日火曜）のウィザーズ戦を欠場する。ペイトン・プリチャードも私事のため欠場し、14日（月）のネッツ戦に続く欠場となる。3名はいずれもNBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として掲載された。",
+   "summaryEn": "The Celtics' Jayson Tatum and Mitchell Robinson will miss Monday's game against Washington (Tuesday JST) for rest. Payton Pritchard is also out for personal reasons, missing a second straight game after Sunday's matchup with Brooklyn. All three were listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14)."
+  },
+  {
    "id": "gh-20261215-joel-embiid-probable-magic-hip",
    "date": "2026-12-15",
    "time": "02:15",
@@ -2422,6 +2477,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T02:21:11+09:00",
+ "updatedAt": "2026-12-15T02:45:00+09:00",
  "version": 1
 }
