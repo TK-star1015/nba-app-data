@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-lamelo-ball-trending-return-jazz",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、15日（火）ジャズ戦での復帰に前向き　シュートアラウンドと試合前アップ次第",
+      "headlineEn": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups",
+      "date": "2026-12-15",
+      "time": "06:51",
+      "ts": "2026-12-15T06:51:15+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-ball-doncic-wagner-banchero-murphy-bucks.html",
+      "reporter": "Jon Krawczynski",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズのクリス・フィンチHCは、左足首捻挫で7試合連続欠場中のラメロ・ボールが15日（火）ジャズ戦での復帰に向けて前向きな状態だと語った。出場可否はシュートアラウンドと試合前のウォームアップを経て判断される。フィンチHCは「今夜でなくても、かなり近い」と述べた。",
+      "summaryEn": "Timberwolves head coach Chris Finch said LaMelo Ball, who has missed seven straight games with a left ankle sprain, is trending toward returning Monday against Utah. Ball still needs to go through shootaround and pre-game warm-ups before being cleared. Finch said that if not Monday, his return is really close."
+    },
+    {
+      "id": "gh-20261215-paolo-banchero-no-timetable",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ",
+      "headlineEn": "Paolo Banchero still has no return timetable, doing on-court work without contact",
+      "date": "2026-12-15",
+      "time": "06:51",
+      "ts": "2026-12-15T06:51:15+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-ball-doncic-wagner-banchero-murphy-bucks.html",
+      "reporter": "Jason Beede",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マジックのショーン・スウィーニーHCは、右足首の高位捻挫で7週間欠場中のパオロ・バンケロについて、復帰時期は依然として未定だと語った。バンケロはコート上での練習を続けているが、まだコンタクトは行っていない。",
+      "summaryEn": "Magic head coach Sean Sweeney said Paolo Banchero, who has been out for seven weeks with a high right ankle sprain, still has no return timetable. Banchero continues to do on-court work but is not taking contact yet."
+    },
+    {
       "id": "gh-20261215-bronny-james-out-pelicans-illness",
       "date": "2026-12-15",
       "time": "06:15",
@@ -2542,6 +2582,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T06:21:35+09:00",
+  "updatedAt": "2026-12-15T07:07:27+09:00",
   "version": 1
 }
