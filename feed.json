@@ -2513,8 +2513,14 @@
    "reporter": "Chris Fedor",
    "category": "トレード",
    "top": false,
-   "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。",
-   "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move."
+   "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。また、元キャバリアーズ選手がハーデン獲得を指して「この時代は2月に終わった」と語ったほか、50点差大敗後のミーティングでハーデンは「閉鎖的」と評されたと伝えられている。",
+   "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move. A former Cavaliers player also said of the Harden acquisition that \"this era of Cavs basketball ended in February,\" and Harden was characterized as \"close-minded\" in the team meeting after the 50-point loss.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2570,6 +2576,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T04:08:58+09:00",
+ "updatedAt": "2026-12-15T04:21:52+09:00",
  "version": 1
 }
