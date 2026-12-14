@@ -2521,6 +2521,26 @@
           "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261215-celtics-anthony-davis-interest",
+      "level": "rumor",
+      "teams": [
+        "BOS",
+        "WAS"
+      ],
+      "headline": "セルティックスもアンソニー・デイビスに関心か　関心チームは5チームに",
+      "headlineEn": "Celtics also believed interested in Anthony Davis, joining four other teams",
+      "date": "2026-12-15",
+      "time": "04:46",
+      "ts": "2026-12-15T04:46:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
+      "reporter": "Josh Robbins / David Aldridge",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Athleticのジョシュ・ロビンズとデビッド・オルドリッジによると、リーグ関係者はセルティックスもアンソニー・デイビスに関心を持つと見ており、既に名前が挙がっていたウォリアーズ、ラプターズ、ホークス、トレイルブレイザーズに加わる5チーム目になる。デイビスはウィザーズと延長契約を結ばず、2月11日の期限前にトレードされる可能性が高いと見られている。記事ではポール・ジョージらとの交換案も仮定として紹介されているが、交渉が進んでいるという報道ではない。",
+      "summaryEn": "According to Josh Robbins and David Aldridge of The Athletic, league sources believe the Celtics are also interested in Anthony Davis, joining the Warriors, Raptors, Hawks and Trail Blazers as a fifth team. Davis is not expected to sign an extension with the Wizards, who are considered likely to trade him ahead of the February 11 deadline. A hypothetical deal involving Paul George is discussed, but there is no report of active talks."
     }
   ],
   "retracted": [
@@ -2577,6 +2597,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T04:23:27+09:00",
+  "updatedAt": "2026-12-15T04:51:24+09:00",
   "version": 1
 }
