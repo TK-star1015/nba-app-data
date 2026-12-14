@@ -2549,6 +2549,39 @@
         "TOR": "Kawhi Leonard likely out until after New Year",
         "DET": "Jalen Duren nearing return but not yet in 5-on-5"
       }
+    },
+    {
+      "id": "gh-20261213-gossip-lendeborg-sunglasses-presser",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、27得点の夜はサングラス姿で会見に登場",
+      "headlineEn": "Yaxel Lendeborg rocks sunglasses at presser after 27-point night",
+      "summary": "キャブス戦で27得点を挙げたレンデボルグは、その日に買ったサングラスをかけたまま試合後会見に登場。「雰囲気を壊さないで」と外すよう求める広報担当に冗談を返し、ファンの反応は賛否に分かれた。",
+      "summaryEn": "After scoring 27 against Cleveland, Lendeborg showed up to his postgame presser still wearing sunglasses he had bought that day. He joked with a Warriors PR staffer who suggested removing them, and fans were split on the look.",
+      "date": "2026-12-13",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/yaxel-lendeborg-postgame-look-27-pt-game-win-reactions/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-lebron-bryce-own-time",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
+      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
+      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
+      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T22:25:31+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
   "retracted": [
@@ -2604,6 +2637,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T11:14:57+09:00",
+  "updatedAt": "2026-12-14T11:24:03+09:00",
   "version": 1
 }
