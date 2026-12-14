@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-jaylen-clark-terrence-shannon-jr-out-jazz",
+   "date": "2026-12-15",
+   "time": "03:45",
+   "ts": "2026-12-15T03:45:00+09:00",
+   "headline": "ジェイレン・クラークとテレンス・シャノンJr.、15日（火）ジャズ戦は欠場へ　右ハムストリングの肉離れ／左手首の打撲",
+   "headlineEn": "Jaylen Clark (right hamstring strain) and Terrence Shannon Jr. (left wrist contusion) out Monday at Jazz",
+   "summary": "出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とテレンス・シャノンJr.（左手首の打撲）は、米月曜（日本時間15日火曜）のジャズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月14日午後1時45分版）で、2人とも欠場（アウト）に変更された。クラークは11月14日から離脱中で5対5のフルコンタクト練習解禁後も復帰に至っておらず、シャノンJr.も13日（日）のサンズ戦に続く欠場となる。",
+   "summaryEn": "The Timberwolves' Jaylen Clark (right hamstring strain) and Terrence Shannon Jr. (left wrist contusion), who had been questionable, have been ruled out for Monday's game at Utah (Tuesday JST). Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 14). Clark has been out since November 14 and has yet to return despite being cleared for full-contact 5-on-5 work, while Shannon Jr. will miss a second straight game after sitting out Saturday at Phoenix.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "MIN"
+   ]
+  },
+  {
    "id": "gh-20261215-jalen-duren-doubtful-nets",
    "date": "2026-12-15",
    "time": "03:15",
@@ -2496,6 +2515,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T03:22:04+09:00",
+ "updatedAt": "2026-12-15T03:51:38+09:00",
  "version": 1
 };
