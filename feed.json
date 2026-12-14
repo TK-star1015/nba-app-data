@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-celtics-anthony-davis-interest",
+      "level": "rumor",
+      "teams": [
+        "BOS",
+        "WAS"
+      ],
+      "headline": "セルティックスもアンソニー・デイビスに関心か　関心チームは5チームに",
+      "headlineEn": "Celtics also believed interested in Anthony Davis, joining four other teams",
+      "date": "2026-12-15",
+      "time": "04:46",
+      "ts": "2026-12-15T04:46:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
+      "reporter": "Josh Robbins / David Aldridge",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Athleticのジョシュ・ロビンズとデビッド・オルドリッジによると、リーグ関係者はセルティックスもアンソニー・デイビスに関心を持つと見ており、既に名前が挙がっていたウォリアーズ、ラプターズ、ホークス、トレイルブレイザーズに加わる5チーム目になる。デイビスはウィザーズと延長契約を結ばず、2月11日の期限前にトレードされる可能性が高いと見られている。記事ではポール・ジョージらとの交換案も仮定として紹介されているが、交渉が進んでいるという報道ではない。",
+      "summaryEn": "According to Josh Robbins and David Aldridge of The Athletic, league sources believe the Celtics are also interested in Anthony Davis, joining the Warriors, Raptors, Hawks and Trail Blazers as a fifth team. Davis is not expected to sign an extension with the Wizards, who are considered likely to trade him ahead of the February 11 deadline. A hypothetical deal involving Paul George is discussed, but there is no report of active talks."
+    },
+    {
       "id": "gh-20261215-sengun-questionable-vanvleet-out-knicks",
       "date": "2026-12-15",
       "time": "04:00",
@@ -123,6 +143,32 @@
       }
     },
     {
+      "id": "gh-20261215-rss-cavaliers-notes-mobley",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "他球団がまずエバン・モーブリーを問い合わせ、ジャレット・アレンにも関心　キャバリアーズは現状維持の姿勢か",
+      "headlineEn": "Rival teams asking first about Evan Mobley, with interest in Jarrett Allen as Cavaliers present stay-the-course front",
+      "date": "2026-12-15",
+      "time": "02:00",
+      "ts": "2026-12-15T02:00:25+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
+      "reporter": "Chris Fedor",
+      "category": "トレード",
+      "top": false,
+      "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。また、元キャバリアーズ選手がハーデン獲得を指して「この時代は2月に終わった」と語ったほか、50点差大敗後のミーティングでハーデンは「閉鎖的」と評されたと伝えられている。",
+      "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move. A former Cavaliers player also said of the Harden acquisition that \"this era of Cavs basketball ended in February,\" and Harden was characterized as \"close-minded\" in the team meeting after the 50-point loss.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261215-leonard-miller-doubtful-heat",
       "date": "2026-12-15",
       "time": "01:45",
@@ -238,24 +284,6 @@
       "summaryEn": "Celtics center Mitchell Robinson played in New York on Sunday for the first time since leaving the Knicks in free agency and repeatedly said afterward that the Knicks 'kicked me out of New York.' He also said it 'ended with a championship' and that he has no hard feelings. New York could not afford to re-sign him while staying out of the second apron, and Robinson joined Boston on a three-year, $47.4 million deal."
     },
     {
-      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "BKN"
-      ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
-      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
-      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
-      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T14:17:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261214-rss-atlantic-notes-brunson",
       "level": "rumor",
       "provisional": true,
@@ -275,24 +303,6 @@
       "top": false,
       "summary": "13勝12敗で直近7試合で6敗のニックスでは、ジェイレン・ブランソンのクラッチ場面での不振が目立ち、今季はFG38.1％、3ポイント28.7％にとどまっている。マイク・ブラウンHCは「シュートを打ち続けるべきだ」とし、ブランソンへの信頼を強調した。ラプターズではジャコビー・ウォルターが先発に復帰して21得点を記録し、23日ぶりに復帰したRJ・バレットはスコッティ・バーンズの好調ぶりを踏まえた役割を語った。東1位の76ersは本拠地でブーイングを受け、ニック・ナースHCもチームの出来を認めた。",
       "summaryEn": "The Knicks are 13-12 and have lost six of their last seven, with Jalen Brunson's clutch struggles standing out as he shoots 38.1% from the field and 28.7% from three in clutch situations this season. Coach Mike Brown said Brunson has to keep shooting and emphasized his faith in him. For Toronto, Ja'Kobe Walter returned to the starting lineup and scored 21 points, while RJ Barrett, back after 23 days out, discussed his role alongside the in-form Scottie Barnes. The East-leading Sixers were booed at home, and coach Nick Nurse agreed with fans' assessment of the performance."
-    },
-    {
-      "id": "gh-20261214-gossip-ausar-thompson-ejection",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "IND"
-      ],
-      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
-      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
-      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
-      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T12:25:07+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261214-rui-hachimura-14pts-spurs",
@@ -398,23 +408,6 @@
       "top": false,
       "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
       "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
-    },
-    {
-      "id": "gh-20261214-gossip-lebron-hole-in-one",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
-      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
-      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
-      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T09:21:18+09:00",
-      "sourceName": "TotalProSports",
-      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
-      "genre": "キラキラ",
-      "top": false
     },
     {
       "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
@@ -799,24 +792,6 @@
       "minor": true
     },
     {
-      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "CLE"
-      ],
-      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
-      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
-      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T02:40:48+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261214-bulls-sign-drew-peterson",
       "date": "2026-12-14",
       "time": "02:17",
@@ -937,6 +912,77 @@
       "minor": true
     },
     {
+      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "BKN"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
+      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
+      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
+      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T14:17:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-ausar-thompson-ejection",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "IND"
+      ],
+      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
+      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
+      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
+      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T12:25:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
+      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
+      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
+      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T09:21:18+09:00",
+      "sourceName": "TotalProSports",
+      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "CLE"
+      ],
+      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
+      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
+      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T02:40:48+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261214-gossip-da-silva-lebron-clip-deleted",
       "level": "gossip",
       "teams": [
@@ -972,6 +1018,58 @@
       "top": false
     },
     {
+      "id": "gh-20261214-gossip-wembanyama-clipboard",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "LAC"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、クリップボードを手に指示　「監督になれ」と話題",
+      "headlineEn": "Victor Wembanyama grabs clipboard, fans joke he should coach",
+      "summary": "クリッパーズ戦で46得点を挙げたビクター・ウェンバンヤマが、クリップボードを手にチームへ指示する映像が拡散した。ファンからは「監督になれ」「ルカ・ドンチッチのまねか」と冗談交じりの反応が相次いだ。",
+      "summaryEn": "Footage of Victor Wembanyama holding a clipboard and directing teammates during his 46-point game against the Clippers went viral. Fans joked that he should become the coach and compared the moment to Luka Doncic's earlier clipboard scene.",
+      "date": "2026-12-14",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-clipboard-fans-react/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
+      "level": "gossip",
+      "teams": [
+        "LAC",
+        "CLE"
+      ],
+      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
+      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
+      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
+      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T19:55:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kuzma-clothes-300k",
+      "level": "gossip",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
+      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
+      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
+      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T21:48:51+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261213-payton-pritchard-out-nets",
       "date": "2026-12-13",
       "time": "23:30",
@@ -989,23 +1087,6 @@
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_09_30AM.pdf",
       "top": false,
       "minor": true
-    },
-    {
-      "id": "gh-20261213-gossip-lebron-bryce-own-time",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
-      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
-      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
-      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T22:25:31+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261213-rss-plaschke-lakers-real-deal",
@@ -1026,40 +1107,6 @@
       "top": false,
       "summary": "ロサンゼルス・タイムズのビル・プラシュケ氏はコラムで、開幕前の悲観的な予想を撤回し「このレイカーズは本物で、優勝も狙える」と評価した。チームは18勝6敗で62勝ペース、オフェンスはリーグ3位、ディフェンスは9位につけているという。",
       "summaryEn": "Los Angeles Times columnist Bill Plaschke withdrew his preseason pessimism, writing that these Lakers are the real deal and can win it all. The team is 18-6, on a 62-win pace, with the league's third-ranked offense and ninth-ranked defense."
-    },
-    {
-      "id": "gh-20261213-gossip-george-air-guitar-stephenson",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ポール・ジョージ、NBAカップ決勝のエアギターはランス・スティーブンソンへのオマージュ",
-      "headlineEn": "Paul George says NBA Cup Final air guitar was a nod to Lance Stephenson",
-      "summary": "ポール・ジョージはNBAカップ決勝で最後の3P後に見せたエアギターについて、ペイサーズ時代の相棒ランス・スティーブンソンへの意図的なオマージュだったと明かした。2人は2010年から2014年までインディアナで4シーズン共にプレーした。",
-      "summaryEn": "Paul George revealed that his air-guitar celebration after his last 3-pointer in the NBA Cup Final was an intentional nod to former Pacers teammate Lance Stephenson. The two played four seasons together in Indiana from 2010 to 2014.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T14:09:22+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
-      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
-      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
-      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T13:42:36+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
-      "genre": "キラキラ",
-      "top": false
     },
     {
       "id": "gh-20261213-jalen-johnson-left-ankle-will-not-return",
@@ -1165,21 +1212,6 @@
           "url": "https://www.rotowire.com/basketball/player/franz-wagner-5370"
         }
       ]
-    },
-    {
-      "id": "gh-20261213-gossip-scottie-pippen-justin",
-      "level": "gossip",
-      "teams": [],
-      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
-      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
-      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
-      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T10:36:34+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
@@ -1590,6 +1622,72 @@
       "summaryEn": "Victor Wembanyama pointed to a 17-5 deficit in offensive rebounds as the difference in the Spurs' 94-84 NBA Cup final loss to the Celtics. San Antonio's injuries continue to mount, including De'Aaron Fox's right hamstring strain, and Luke Kornet was out again for personal reasons. Tobias Harris has returned to practice after rehabbing a calf injury and is close to making his Spurs debut."
     },
     {
+      "id": "gh-20261213-gossip-lebron-bryce-own-time",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
+      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
+      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
+      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T22:25:31+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-george-air-guitar-stephenson",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ポール・ジョージ、NBAカップ決勝のエアギターはランス・スティーブンソンへのオマージュ",
+      "headlineEn": "Paul George says NBA Cup Final air guitar was a nod to Lance Stephenson",
+      "summary": "ポール・ジョージはNBAカップ決勝で最後の3P後に見せたエアギターについて、ペイサーズ時代の相棒ランス・スティーブンソンへの意図的なオマージュだったと明かした。2人は2010年から2014年までインディアナで4シーズン共にプレーした。",
+      "summaryEn": "Paul George revealed that his air-guitar celebration after his last 3-pointer in the NBA Cup Final was an intentional nod to former Pacers teammate Lance Stephenson. The two played four seasons together in Indiana from 2010 to 2014.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T14:09:22+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
+      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
+      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
+      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T13:42:36+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-scottie-pippen-justin",
+      "level": "gossip",
+      "teams": [],
+      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
+      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
+      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
+      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T10:36:34+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261213-gossip-brunson-aja-wilson",
       "level": "gossip",
       "teams": [
@@ -1974,173 +2072,6 @@
       "summaryEn": "The NBA admitted it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer, ESPN reported."
     },
     {
-      "id": "gh-20261212-bill-foley-abandons-las-vegas-expansion-bid",
-      "level": "reported",
-      "teams": [],
-      "headline": "ビル・フォーリー氏、ラスベガス拡張球団の誘致から撤退を表明",
-      "headlineEn": "Golden Knights owner Bill Foley abandons pursuit of NBA expansion team in Las Vegas",
-      "date": "2026-12-12",
-      "time": "08:09",
-      "ts": "2026-12-12T08:09:51+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50754158/golden-knights-owner-abandons-pursuit-nba-expansion-team",
-      "category": "話題",
-      "top": false,
-      "summary": "NHLゴールデンナイツのオーナーであるビル・フォーリー氏は、ラスベガスへNBA拡張球団を誘致する取り組みから撤退すると表明した。ESPNが伝えた。",
-      "summaryEn": "Bill Foley, owner of the NHL's Golden Knights, announced Friday that he was abandoning his pursuit of bringing an NBA expansion team to Las Vegas, ESPN reported."
-    },
-    {
-      "id": "gh-20261212-cavs-team-meeting-harden-50-point-loss",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "キャバリアーズ、ヒートに50点差大敗後に選手ミーティング　ハーデンは「話すより行動を」",
-      "headlineEn": "Cavs hold team meeting after 50-point loss to Heat; Harden calls for less talk, more action",
-      "date": "2026-12-12",
-      "time": "08:09",
-      "ts": "2026-12-12T08:09:51+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50748890/james-harden-calls-action-cavs-50-point-loss-heat",
-      "category": "話題",
-      "top": false,
-      "summary": "キャバリアーズはヒートに89対139と50点差で敗れた後、長時間のチームミーティングを行った。この敗戦は球団史上3番目に並ぶ大差での敗北だった。ジェームズ・ハーデンは、話すことより行動が必要だと訴えたとESPNが伝えた。",
-      "summaryEn": "The struggling Cavaliers held a lengthy postgame meeting after a 139-89 loss to the Heat that tied for the third-worst defeat in franchise history. James Harden called for less talk and more action, ESPN reported."
-    },
-    {
-      "id": "gh-20261212-miles-mcbride-sports-hernia-out",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "マイルズ・マクブライド、スポーツヘルニア再発で13日（日）ヒート戦欠場へ　昨季手術した部位",
-      "headlineEn": "Miles McBride out Sunday vs. Heat with sports hernia recurrence",
-      "date": "2026-12-12",
-      "time": "07:42",
-      "ts": "2026-12-12T07:42:46+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/miles-mcbride-dealing-sports-hernia-224246348.html",
-      "reporter": "Stefan Bondy",
-      "category": "怪我",
-      "top": false,
-      "summary": "ニックスのマイルズ・マクブライドは、昨季を棒に振ったスポーツヘルニアと同じ部位の負傷で離脱し、13日（日）のヒート戦を欠場する。前戦ホーネッツ戦では今季最多30分出場していた。昨季は手術で約2か月欠場し、プレーオフ直前に復帰したものの本来の調子には戻らなかった。",
-      "summaryEn": "Knicks guard Miles McBride is sidelined with the same sports hernia injury that derailed his last season and will miss Sunday's game against the Heat. He had just logged a season-high 30 minutes against the Hornets. Last season he missed almost two months after surgery and returned just before the playoffs without regaining his pre-injury form."
-    },
-    {
-      "id": "gh-20261212-jaylen-brown-dean-wade-out-magic",
-      "date": "2026-12-12",
-      "time": "07:00",
-      "ts": "2026-12-12T07:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブラウンとディーン・ウェイド、13日（日）マジック戦は欠場へ　左ハムストリング負傷管理",
-      "headlineEn": "Jaylen Brown and Dean Wade out Saturday vs. Magic with left hamstring injury management",
-      "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドが、左ハムストリングの負傷管理のため米土曜（日本時間13日日曜）のマジック戦を欠場する。ウェイドは体調不良も理由に挙げられている。NBA公式インジャリーレポート（米東部時間12月11日午後5時版）に両名が欠場（アウト）として掲載され、右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。",
-      "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Saturday's game against Orlando (Sunday JST) for left hamstring injury management, with Wade also listed with an illness. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 11), as was Ariel Hukporti with a ruptured right Achilles tendon.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_05_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261212-magic-johnson-seattle-expansion-bid",
-      "level": "rumor",
-      "teams": [],
-      "headline": "マジック・ジョンソン、シアトル拡張球団入札グループ結成の報道を本人が否定",
-      "headlineEn": "Magic Johnson denies report he is assembling group to bid for Seattle expansion team",
-      "date": "2026-12-12",
-      "time": "05:59",
-      "ts": "2026-12-12T05:59:34+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/magic-johnson-reportedly-looking-to-assemble-group-for-seattle-bid.html",
-      "reporter": "Scott Soshnick and Eben Novy-Williams",
-      "category": "話題",
-      "top": false,
-      "summary": "Sporticoは、マジック・ジョンソン氏がシアトルのNBA拡張球団への入札を目指し、個人投資家や機関投資家と接触して所有グループの結成を図っていると報じた。入札額は80億ドル規模を想定しているとされたが、ジョンソン氏はその後Xで、投資家と接触しているという報道を否定した。理事会は来週水曜日に拡張についてオンラインで協議する予定。",
-      "summaryEn": "Sportico reported that Magic Johnson had been in contact with individual investors and institutional funds as he tried to assemble an ownership group to bid on an NBA expansion team in Seattle, looking in the range of $8 billion. Johnson later denied on X that he has been in contact with investors for a potential Seattle expansion team. The Board of Governors is scheduled to meet virtually next Wednesday to discuss expansion."
-    },
-    {
-      "id": "gh-20261212-jerami-grant-nearing-return",
-      "level": "reported",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "ジェラミ・グラント、練習でほぼ全メニューを消化　ふくらはぎ負傷から復帰近し",
-      "headlineEn": "Jerami Grant doing 'almost everything' at practice, nearing return from calf injury",
-      "date": "2026-12-12",
-      "time": "05:49",
-      "ts": "2026-12-12T05:49:26+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-11/jerami-grant-calf-doing-almost-everything",
-      "reporter": "Drew Hill",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "グリズリーズのジェラミ・グラントは、ふくらはぎの負傷からの回復が進み、練習でほぼ全てのメニューをこなしていると地元番記者ドリュー・ヒル氏が伝えた。復帰が近づいているとみられるが、具体的な復帰日は示されていない。",
-      "summaryEn": "Grizzlies forward Jerami Grant is doing 'almost everything' at practice as he recovers from a calf injury and is nearing a return, according to beat reporter Drew Hill via NBC Sports. No specific return date was given."
-    },
-    {
-      "id": "gh-20261212-pistons-cunningham-reevaluate-duren-day-to-day",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ケイド・カニングハムは2週間後に再評価とピストンズが確認　ジェイレン・デューレンはコート上活動再開でデイ・トゥ・デイ",
-      "headlineEn": "Pistons confirm Cade Cunningham will be reevaluated in two weeks; Jalen Duren resumes on-court activity, day-to-day",
-      "date": "2026-12-12",
-      "time": "05:13",
-      "ts": "2026-12-12T05:13:31+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cade-cunningham-expected-to-miss-at-least-two-more-weeks.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ピストンズは、右膝の腱障害で離脱中のケイド・カニングハムが2週間後に再評価を受けると発表した。ジェイレン・デューレンはハムストリングの回復過程で足首を捻挫していたが、コート上の活動を再開し、ジャボンテ・グリーン、ポール・リードとともにデイ・トゥ・デイとされた。",
-      "summaryEn": "The Pistons confirmed that Cade Cunningham, sidelined by right knee tendinopathy, will be reevaluated in two weeks. Jalen Duren has resumed on-court activities after spraining his ankle during his hamstring recovery and is day-to-day, along with Javonte Green and Paul Reed."
-    },
-    {
-      "id": "gh-20261212-mouhamed-gueye-reevaluated-3-4-weeks",
-      "level": "reported",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ムハメド・ゲイェ、左足骨折からの回復が進展　約3〜4週間後に再評価へ",
-      "headlineEn": "Mouhamed Gueye progressing in on-court activities, to be reevaluated in about three to four weeks",
-      "date": "2026-12-12",
-      "time": "05:12",
-      "ts": "2026-12-12T05:12:53+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-miss-at-least-three-more-weeks-543165",
-      "reporter": "Kevin Chouinard",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ホークスのムハメド・ゲイェは、7月8日に負った左足骨折からの回復でコート上の活動が進展しており、約3〜4週間後に再評価を受ける。今季デビューまではなお数週間を要する見通しで、ホークス公式サイトのケビン・シュイナード記者が伝えた。",
-      "summaryEn": "Hawks big man Mouhamed Gueye is continuing to progress in his on-court activities as he recovers from the fractured left foot he sustained on July 8 and will be reevaluated in approximately three to four weeks. He remains several weeks from his season debut, according to Kevin Chouinard of the Hawks' official site."
-    },
-    {
-      "id": "gh-20261212-kawhi-leonard-return-2-3-weeks-shams",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "カワイ・レナード、2〜3週間以内の復帰にラプターズ内部で楽観論とシャムズ",
-      "headlineEn": "Raptors optimistic Kawhi Leonard will return within two to three weeks, per Shams",
-      "date": "2026-12-12",
-      "time": "05:11",
-      "ts": "2026-12-12T05:11:35+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-leonard-barrett-pacers-gueye-more.html",
-      "reporter": "Shams Charania",
-      "category": "怪我",
-      "top": false,
-      "summary": "膝の問題から回復中のカワイ・レナードは、水曜にGリーグのラプターズ905へ派遣され、木曜朝に実戦形式のコンタクト練習に参加した。ESPNのシャムズ・シャラニア記者は番組「NBA Today」で、ラプターズ内部では今後2週間か3週間のうちにレナードがコートに戻るとの見方と楽観論があると述べた。チームは復帰時期を正式には示していない。",
-      "summaryEn": "Kawhi Leonard, recovering from a knee issue, was assigned to the G League's Raptors 905 on Wednesday and took part in live contact workouts on Thursday morning. ESPN's Shams Charania said on NBA Today that there is belief and optimism internally within the Raptors that Leonard will be back on the floor in the coming weeks, whether that is two weeks or three weeks. The team has not provided an official return timeline."
-    },
-    {
       "id": "gh-20261211-nets-pelicans-murphy-poole-trade",
       "date": "2026-12-11",
       "time": "13:57",
@@ -2432,104 +2363,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261215-rss-cavaliers-notes-mobley",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE"
-      ],
-      "headline": "他球団がまずエバン・モーブリーを問い合わせ、ジャレット・アレンにも関心　キャバリアーズは現状維持の姿勢か",
-      "headlineEn": "Rival teams asking first about Evan Mobley, with interest in Jarrett Allen as Cavaliers present stay-the-course front",
-      "date": "2026-12-15",
-      "time": "02:00",
-      "ts": "2026-12-15T02:00:25+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
-      "reporter": "Chris Fedor",
-      "category": "トレード",
-      "top": false,
-      "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。また、元キャバリアーズ選手がハーデン獲得を指して「この時代は2月に終わった」と語ったほか、50点差大敗後のミーティングでハーデンは「閉鎖的」と評されたと伝えられている。",
-      "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move. A former Cavaliers player also said of the Harden acquisition that \"this era of Cavs basketball ended in February,\" and Harden was characterized as \"close-minded\" in the team meeting after the 50-point loss.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261215-celtics-anthony-davis-interest",
-      "level": "rumor",
-      "teams": [
-        "BOS",
-        "WAS"
-      ],
-      "headline": "セルティックスもアンソニー・デイビスに関心か　関心チームは5チームに",
-      "headlineEn": "Celtics also believed interested in Anthony Davis, joining four other teams",
-      "date": "2026-12-15",
-      "time": "04:46",
-      "ts": "2026-12-15T04:46:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-interested-in-anthony-davis.html",
-      "reporter": "Josh Robbins / David Aldridge",
-      "category": "トレード",
-      "top": false,
-      "summary": "The Athleticのジョシュ・ロビンズとデビッド・オルドリッジによると、リーグ関係者はセルティックスもアンソニー・デイビスに関心を持つと見ており、既に名前が挙がっていたウォリアーズ、ラプターズ、ホークス、トレイルブレイザーズに加わる5チーム目になる。デイビスはウィザーズと延長契約を結ばず、2月11日の期限前にトレードされる可能性が高いと見られている。記事ではポール・ジョージらとの交換案も仮定として紹介されているが、交渉が進んでいるという報道ではない。",
-      "summaryEn": "According to Josh Robbins and David Aldridge of The Athletic, league sources believe the Celtics are also interested in Anthony Davis, joining the Warriors, Raptors, Hawks and Trail Blazers as a fifth team. Davis is not expected to sign an extension with the Wizards, who are considered likely to trade him ahead of the February 11 deadline. A hypothetical deal involving Paul George is discussed, but there is no report of active talks."
-    },
-    {
-      "id": "gh-20261214-gossip-wembanyama-clipboard",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "LAC"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、クリップボードを手に指示　「監督になれ」と話題",
-      "headlineEn": "Victor Wembanyama grabs clipboard, fans joke he should coach",
-      "summary": "クリッパーズ戦で46得点を挙げたビクター・ウェンバンヤマが、クリップボードを手にチームへ指示する映像が拡散した。ファンからは「監督になれ」「ルカ・ドンチッチのまねか」と冗談交じりの反応が相次いだ。",
-      "summaryEn": "Footage of Victor Wembanyama holding a clipboard and directing teammates during his 46-point game against the Clippers went viral. Fans joked that he should become the coach and compared the moment to Luka Doncic's earlier clipboard scene.",
-      "date": "2026-12-14",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-clipboard-fans-react/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
-      "level": "gossip",
-      "teams": [
-        "LAC",
-        "CLE"
-      ],
-      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
-      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
-      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
-      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T19:55:09+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kuzma-clothes-300k",
-      "level": "gossip",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
-      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
-      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
-      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T21:48:51+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
