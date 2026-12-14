@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-rss-pelicans-notes-mpj",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マイケル・ポーターJr.、ペリカンズデビュー戦で球団記録の28得点　延長契約の行方も注目",
+      "headlineEn": "Michael Porter Jr. scores franchise-record 28 in Pelicans debut, with extension outlook in focus",
+      "date": "2026-12-15",
+      "time": "00:01",
+      "ts": "2026-12-15T00:01:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-mpj-williamson-mann-kansas-city.html",
+      "category": "分析",
+      "top": false,
+      "summary": "マイケル・ポーターJr.はペリカンズデビュー戦となったキングス戦で28得点を挙げ、デビュー戦の球団記録を更新した。4080万ドルの満了契約を抱えるポーターJr.は現在3年の延長契約が可能で、ペリカンズは長期契約を望んでいるとされる。一方、テレンス・マンの契約を引き取ってもらうにはネッツから得た1巡目指名権の放出が必要になるとリーグ関係者は見ており、夏まで待てば対価は2巡目指名権複数本まで下がる見通しだという。",
+      "summaryEn": "Michael Porter Jr. scored 28 points against Sacramento in his Pelicans debut, setting a franchise record for a debut. Porter, on an expiring $40.8MM contract, is currently eligible for a three-year extension, and New Orleans is said to want a long-term deal. League sources believe the Pelicans would have to give up one of the first-round picks received from Brooklyn to unload Terance Mann's contract, with the price likely falling to multiple second-round picks if they wait until summer."
+    },
+    {
       "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
       "level": "reported",
       "teams": [
@@ -2270,6 +2289,6 @@
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T23:22:47+09:00",
+  "updatedAt": "2026-12-15T00:20:41+09:00",
   "version": 1
 }
