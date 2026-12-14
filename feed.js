@@ -248,6 +248,25 @@ window.NBA_FEED = {
    "summaryEn": "According to Josh Robbins and David Aldridge of The Athletic, league sources believe the Celtics are also interested in Anthony Davis, joining the Warriors, Raptors, Hawks and Trail Blazers as a fifth team. Davis is not expected to sign an extension with the Wizards, who are considered likely to trade him ahead of the February 11 deadline. A hypothetical deal involving Paul George is discussed, but there is no report of active talks."
   },
   {
+   "id": "gh-20261215-feature-pelicans-porter-zion-fresh-outlook",
+   "level": "feature",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "マイケル・ポーターJr.とザイオン・ウィリアムソン、新生ペリカンズに手応え　Andscape特集",
+   "headlineEn": "Michael Porter Jr. and Zion Williamson find fresh outlook with new-look Pelicans",
+   "date": "2026-12-15",
+   "time": "04:44",
+   "ts": "2026-12-15T04:44:13+09:00",
+   "sourceName": "Andscape",
+   "url": "https://andscape.com/features/michael-porter-jr-pelicans-trade-zion-williamson-kings-debut/",
+   "reporter": "Marc J. Spears",
+   "category": "話題",
+   "top": false,
+   "summary": "Andscapeのマーク・J・スピアーズ記者が、トレードで加入したマイケル・ポーターJr.とザイオン・ウィリアムソンの新コンビを特集した。ポーターJr.はペリカンズデビュー戦で球団記録の28得点を挙げ、「ザイオンのような選手とプレーしたことがない。お互いのゲームが補完し合う」と語った。ウィリアムソンも新生ペリカンズの構成を気に入っているとし、ジョー・デュマーズ氏への感謝を語った。今季26試合中23試合に出場し、平均23.1得点5.7リバウンド3.1アシストを記録している。",
+   "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
+  },
+  {
    "id": "gh-20261215-sengun-questionable-vanvleet-out-knicks",
    "date": "2026-12-15",
    "time": "04:00",
@@ -2600,6 +2619,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T07:51:40+09:00",
+ "updatedAt": "2026-12-15T08:07:51+09:00",
  "version": 1
 };
