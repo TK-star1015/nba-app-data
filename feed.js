@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261215-leonard-miller-doubtful-heat",
+      "date": "2026-12-15",
+      "time": "05:30",
+      "ts": "2026-12-15T05:30:00+09:00",
+      "headline": "レナード・ミラー、15日（火）ヒート戦は欠場へ　体調不良",
+      "headlineEn": "Leonard Miller out Monday vs. Heat due to illness",
+      "summary": "ブルズのレナード・ミラーは、体調不良のため米月曜（日本時間15日火曜）のヒート戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後3時30分版）で、出場困難（ダウトフル）から欠場（アウト）に変更された。ミラーは前戦のロケッツ戦も体調不良で欠場しており、復帰時期は示されていない。",
+      "summaryEn": "The Bulls' Leonard Miller will miss Monday's game against Miami (Tuesday JST) due to illness. He was downgraded from doubtful to out in the NBA's official injury report (3:30 p.m. ET edition, Dec. 14). Miller also missed the previous game against Houston with the illness, and no return timeline was given.",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_30PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "level": "official",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "CHI"
+      ]
+    },
+    {
       "id": "gh-20261215-celtics-anthony-davis-interest",
       "level": "rumor",
       "teams": [
@@ -166,25 +185,6 @@ window.NBA_FEED = {
           "label": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
         }
-      ]
-    },
-    {
-      "id": "gh-20261215-leonard-miller-doubtful-heat",
-      "date": "2026-12-15",
-      "time": "01:45",
-      "ts": "2026-12-15T01:45:00+09:00",
-      "headline": "レナード・ミラー、15日（火）ヒート戦は出場困難　体調不良",
-      "headlineEn": "Leonard Miller doubtful Monday vs. Heat due to illness",
-      "summary": "ブルズのレナード・ミラーは、体調不良のため米月曜（日本時間15日火曜）のヒート戦で出場困難（ダウトフル）となった。NBA公式インジャリーレポート（米東部時間12月14日午前11時45分版）に掲載されたもので、欠場は確定していない。ミラーは前戦のロケッツ戦を体調不良で欠場しており、復帰時期は示されていない。",
-      "summaryEn": "The Bulls' Leonard Miller is doubtful for Monday's game against Miami (Tuesday JST) due to illness. He was listed in the NBA's official injury report (11:45 a.m. ET edition, Dec. 14) and has not been ruled out. Miller missed the previous game against Houston with the illness, and no return timeline was given.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_11_45AM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
-        "CHI"
       ]
     },
     {
@@ -2421,4 +2421,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-15T05:23:06+09:00",
   "version": 1
-};
+}
+;
