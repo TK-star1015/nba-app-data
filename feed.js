@@ -2162,6 +2162,59 @@ window.NBA_FEED = {
       "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
       "genre": "キラキラ",
       "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-ausar-thompson-ejection",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "IND"
+      ],
+      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
+      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
+      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
+      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T12:25:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "BKN"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
+      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
+      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
+      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T14:17:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
+      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
+      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
+      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T13:42:36+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2217,6 +2270,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T23:05:38+09:00",
+  "updatedAt": "2026-12-14T23:22:47+09:00",
   "version": 1
 };
