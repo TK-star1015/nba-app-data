@@ -1,6 +1,44 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261215-miles-mcbride-soreness-evaluating-options",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイルズ・マクブライド、スポーツヘルニアの痛みで対応を検討中　2試合連続欠場へ",
+      "headlineEn": "Miles McBride evaluating options amid sports hernia soreness, to miss second straight game",
+      "date": "2026-12-15",
+      "time": "01:00",
+      "ts": "2026-12-15T01:00:32+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-candidates-brunson-towns-mcbride.html",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの痛みを抱え、今後の対応を検討しており、15日（火）のロケッツ戦も欠場して2試合連続の欠場となる見通し。昨季は同じ部位の手術で約2か月欠場していた。延長契約の合意にも至らない見通しで、来夏にフリーエージェントになる可能性が報じられている。",
+      "summaryEn": "Knicks guard Miles McBride is experiencing soreness from his sports hernia and evaluating his options, and he is set to miss a second straight game Tuesday against the Rockets. He missed about two months last season after surgery on the same injury. He is also not expected to reach an extension agreement with New York, which would make him a free agent next summer."
+    },
+    {
+      "id": "gh-20261215-rasheer-fleming-recalled-suns",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ラシーア・フレミング、Gリーグからサンズに復帰　26得点13リバウンドの翌日",
+      "headlineEn": "Rasheer Fleming recalled by Suns after 26 points, 13 rebounds in G League",
+      "date": "2026-12-15",
+      "time": "00:22",
+      "ts": "2026-12-15T00:22:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/rasheer-fleming-news-back-from-g-league-assignment-543503",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "サンズはラシーア・フレミングをGリーグのバレー・サンズから呼び戻した。フレミングは14日（月）のストックトン・キングス戦で26得点13リバウンドのダブルダブルを記録していた。今季のGリーグ出場は2試合目で、サンズでは直近4試合いずれも出場4分未満にとどまっている。",
+      "summaryEn": "The Suns recalled Rasheer Fleming from the G League's Valley Suns. Fleming had recorded a double-double with 26 points and 13 rebounds against the Stockton Kings on Sunday. It was his second G League appearance this season, and he has played fewer than four minutes in each of his last four NBA games."
+    },
+    {
       "id": "gh-20261215-rss-pelicans-notes-mpj",
       "level": "rumor",
       "provisional": true,
@@ -40,23 +78,22 @@ window.NBA_FEED = {
       "summaryEn": "Celtics center Mitchell Robinson played in New York on Sunday for the first time since leaving the Knicks in free agency and repeatedly said afterward that the Knicks 'kicked me out of New York.' He also said it 'ended with a championship' and that he has no hard feelings. New York could not afford to re-sign him while staying out of the second apron, and Robinson joined Boston on a three-year, $47.4 million deal."
     },
     {
-      "id": "gh-20261214-rui-hachimura-14pts-spurs",
-      "level": "reported",
+      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
+      "level": "gossip",
       "teams": [
-        "LAC"
+        "GSW",
+        "BKN"
       ],
-      "headline": "八村塁、14得点8リバウンドもクリッパーズは最大24点リードから逆転負けで4連敗",
-      "headlineEn": "Rui Hachimura scores 14 with 8 rebounds as Clippers blow 24-point lead in OT loss, fourth straight defeat",
+      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
+      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
+      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
+      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
       "date": "2026-12-14",
-      "time": "11:47",
-      "ts": "2026-12-14T11:47:45+09:00",
-      "sourceName": "スポニチアネックス",
-      "url": "https://news.yahoo.co.jp/articles/0e746a93c07e11f1968751c1000b3b7cb5081e4a",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "クリッパーズの八村塁は14日（日本時間）、敵地スパーズ戦に先発し32分59秒出場。3ポイント2本を含む14得点8リバウンド1アシストを記録した。チームは前半に最大24点のリードを奪ったが後半に追いつかれ、延長戦の末106-111で敗れて4連敗となった。",
-      "summaryEn": "Clippers forward Rui Hachimura started at San Antonio on Dec. 13 and played 32:59, finishing with 14 points, including two 3-pointers, eight rebounds and one assist. Los Angeles led by as many as 24 in the first half but was caught after halftime and lost 111-106 in overtime, its fourth straight defeat."
+      "ts": "2026-12-14T14:17:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261214-rss-atlantic-notes-brunson",
@@ -78,6 +115,43 @@ window.NBA_FEED = {
       "top": false,
       "summary": "13勝12敗で直近7試合で6敗のニックスでは、ジェイレン・ブランソンのクラッチ場面での不振が目立ち、今季はFG38.1％、3ポイント28.7％にとどまっている。マイク・ブラウンHCは「シュートを打ち続けるべきだ」とし、ブランソンへの信頼を強調した。ラプターズではジャコビー・ウォルターが先発に復帰して21得点を記録し、23日ぶりに復帰したRJ・バレットはスコッティ・バーンズの好調ぶりを踏まえた役割を語った。東1位の76ersは本拠地でブーイングを受け、ニック・ナースHCもチームの出来を認めた。",
       "summaryEn": "The Knicks are 13-12 and have lost six of their last seven, with Jalen Brunson's clutch struggles standing out as he shoots 38.1% from the field and 28.7% from three in clutch situations this season. Coach Mike Brown said Brunson has to keep shooting and emphasized his faith in him. For Toronto, Ja'Kobe Walter returned to the starting lineup and scored 21 points, while RJ Barrett, back after 23 days out, discussed his role alongside the in-form Scottie Barnes. The East-leading Sixers were booed at home, and coach Nick Nurse agreed with fans' assessment of the performance."
+    },
+    {
+      "id": "gh-20261214-gossip-ausar-thompson-ejection",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "IND"
+      ],
+      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
+      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
+      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
+      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T12:25:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-rui-hachimura-14pts-spurs",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁、14得点8リバウンドもクリッパーズは最大24点リードから逆転負けで4連敗",
+      "headlineEn": "Rui Hachimura scores 14 with 8 rebounds as Clippers blow 24-point lead in OT loss, fourth straight defeat",
+      "date": "2026-12-14",
+      "time": "11:47",
+      "ts": "2026-12-14T11:47:45+09:00",
+      "sourceName": "スポニチアネックス",
+      "url": "https://news.yahoo.co.jp/articles/0e746a93c07e11f1968751c1000b3b7cb5081e4a",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズの八村塁は14日（日本時間）、敵地スパーズ戦に先発し32分59秒出場。3ポイント2本を含む14得点8リバウンド1アシストを記録した。チームは前半に最大24点のリードを奪ったが後半に追いつかれ、延長戦の末106-111で敗れて4連敗となった。",
+      "summaryEn": "Clippers forward Rui Hachimura started at San Antonio on Dec. 13 and played 32:59, finishing with 14 points, including two 3-pointers, eight rebounds and one assist. Los Angeles led by as many as 24 in the first half but was caught after halftime and lost 111-106 in overtime, its fourth straight defeat."
     },
     {
       "id": "gh-20261214-jalen-brunson-questionable-rockets",
@@ -164,6 +238,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
       "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
+    },
+    {
+      "id": "gh-20261214-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
+      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
+      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
+      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T09:21:18+09:00",
+      "sourceName": "TotalProSports",
+      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
@@ -548,6 +639,24 @@ window.NBA_FEED = {
       "minor": true
     },
     {
+      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "CLE"
+      ],
+      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
+      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
+      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T02:40:48+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261214-bulls-sign-drew-peterson",
       "date": "2026-12-14",
       "time": "02:17",
@@ -668,24 +777,6 @@ window.NBA_FEED = {
       "minor": true
     },
     {
-      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "CLE"
-      ],
-      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
-      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
-      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T02:40:48+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261214-gossip-da-silva-lebron-clip-deleted",
       "level": "gossip",
       "teams": [
@@ -700,6 +791,23 @@ window.NBA_FEED = {
       "ts": "2026-12-14T00:05:08+09:00",
       "sourceName": "EssentiallySports",
       "url": "https://www.essentiallysports.com/nba-active-basketball-news-nba-on-espn-removes-humiliating-lebron-james-clip-from-sixers-magic-game/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-claxton-smart-faceoff",
+      "level": "gossip",
+      "teams": [
+        "CHI",
+        "HOU"
+      ],
+      "headline": "ニック・クラクストン、ダンク後にマーカス・スマートと顔を突き合わせて一触即発",
+      "headlineEn": "Nic Claxton gets in Marcus Smart's face after dunk",
+      "summary": "ロケッツ戦でダンクを決めたクラクストンは、スマートの顔の前に迫り、両者は引き離された。スプリッターHCは「どちらも情熱的。大したことではない」と笑い、後半にも舌戦が続いた。",
+      "summaryEn": "After a dunk against Houston, Claxton got right in Smart's face before the two were separated. Coach Tiago Splitter smiled that both play with passion and it was nothing serious, though the trash talk continued in the second half.",
+      "date": "2026-12-14",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/bulls/onsi/beyond-the-box-score-bulls-cool-off-red-hot-rockets-with-clutch-115-107-win-13",
       "genre": "ドロドロ",
       "top": false
     },
@@ -723,6 +831,23 @@ window.NBA_FEED = {
       "minor": true
     },
     {
+      "id": "gh-20261213-gossip-lebron-bryce-own-time",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
+      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
+      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
+      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T22:25:31+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261213-rss-plaschke-lakers-real-deal",
       "level": "rumor",
       "provisional": true,
@@ -741,6 +866,40 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ロサンゼルス・タイムズのビル・プラシュケ氏はコラムで、開幕前の悲観的な予想を撤回し「このレイカーズは本物で、優勝も狙える」と評価した。チームは18勝6敗で62勝ペース、オフェンスはリーグ3位、ディフェンスは9位につけているという。",
       "summaryEn": "Los Angeles Times columnist Bill Plaschke withdrew his preseason pessimism, writing that these Lakers are the real deal and can win it all. The team is 18-6, on a 62-win pace, with the league's third-ranked offense and ninth-ranked defense."
+    },
+    {
+      "id": "gh-20261213-gossip-george-air-guitar-stephenson",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ポール・ジョージ、NBAカップ決勝のエアギターはランス・スティーブンソンへのオマージュ",
+      "headlineEn": "Paul George says NBA Cup Final air guitar was a nod to Lance Stephenson",
+      "summary": "ポール・ジョージはNBAカップ決勝で最後の3P後に見せたエアギターについて、ペイサーズ時代の相棒ランス・スティーブンソンへの意図的なオマージュだったと明かした。2人は2010年から2014年までインディアナで4シーズン共にプレーした。",
+      "summaryEn": "Paul George revealed that his air-guitar celebration after his last 3-pointer in the NBA Cup Final was an intentional nod to former Pacers teammate Lance Stephenson. The two played four seasons together in Indiana from 2010 to 2014.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T14:09:22+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
+      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
+      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
+      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T13:42:36+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261213-jalen-johnson-left-ankle-will-not-return",
@@ -846,6 +1005,21 @@ window.NBA_FEED = {
           "url": "https://www.rotowire.com/basketball/player/franz-wagner-5370"
         }
       ]
+    },
+    {
+      "id": "gh-20261213-gossip-scottie-pippen-justin",
+      "level": "gossip",
+      "teams": [],
+      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
+      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
+      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
+      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T10:36:34+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261212-lillard-doubtful-yang-questionable-hawks",
@@ -1168,6 +1342,25 @@ window.NBA_FEED = {
       "summaryEn": "Mavericks guard Kyrie Irving has fractured his left thumb and is day to day, according to reports. Surgery is not required, and the plan is for him to play through it wearing a splint. Coach Dusty May said Irving was hurt against Portland and did not confirm his availability for Monday against Milwaukee."
     },
     {
+      "id": "gh-20261213-rss-southeast-notes-dru-smith",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ドルー・スミス、守備でローテーション入りをアピール　スポールストラHCも評価　ヒート",
+      "headlineEn": "Dru Smith making case for Heat rotation minutes with disruptive defense",
+      "date": "2026-12-13",
+      "time": "02:45",
+      "ts": "2026-12-13T02:45:10+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-smith-knueppel-kispert-carrington-ukomadu.html",
+      "category": "話題",
+      "top": false,
+      "summary": "ヒートのドルー・スミスは守備での圧力でローテーション入りをアピールしており、キャバリアーズ戦では23分で6得点4リバウンド6アシスト5スティール1ブロックを記録した。エリック・スポールストラHCは練習でも同様の働きを見せていると評価した。左ハムストリングの負傷でリハビリ中のコン・カニップルはベンチでメモを取りながら試合に関与し、ジョン・ウコマドゥのウィザーズとのツーウェイ契約は2年契約だという。",
+      "summaryEn": "Heat guard Dru Smith is making his case for rotation minutes with his disruptive defense, posting six points, four rebounds, six assists, five steals and a block in 23 minutes against Cleveland. Coach Erik Spoelstra said Smith has been doing the same in practice. Kon Knueppel is taking notes on the bench while rehabbing a left hamstring strain, and John Ukomadu's two-way deal with the Wizards is a two-year contract."
+    },
+    {
       "id": "gh-20261212-pelle-larsson-ankle-sprain-doubtful",
       "level": "official",
       "teams": [
@@ -1191,25 +1384,6 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261213-rss-southeast-notes-dru-smith",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ドルー・スミス、守備でローテーション入りをアピール　スポールストラHCも評価　ヒート",
-      "headlineEn": "Dru Smith making case for Heat rotation minutes with disruptive defense",
-      "date": "2026-12-13",
-      "time": "02:45",
-      "ts": "2026-12-13T02:45:10+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-smith-knueppel-kispert-carrington-ukomadu.html",
-      "category": "話題",
-      "top": false,
-      "summary": "ヒートのドルー・スミスは守備での圧力でローテーション入りをアピールしており、キャバリアーズ戦では23分で6得点4リバウンド6アシスト5スティール1ブロックを記録した。エリック・スポールストラHCは練習でも同様の働きを見せていると評価した。左ハムストリングの負傷でリハビリ中のコン・カニップルはベンチでメモを取りながら試合に関与し、ジョン・ウコマドゥのウィザーズとのツーウェイ契約は2年契約だという。",
-      "summaryEn": "Heat guard Dru Smith is making his case for rotation minutes with his disruptive defense, posting six points, four rebounds, six assists, five steals and a block in 23 minutes against Cleveland. Coach Erik Spoelstra said Smith has been doing the same in practice. Kon Knueppel is taking notes on the bench while rehabbing a left hamstring strain, and John Ukomadu's two-way deal with the Wizards is a two-year contract."
     },
     {
       "id": "gh-20261213-draymond-green-out-cavaliers",
@@ -1270,21 +1444,6 @@ window.NBA_FEED = {
       "sourceName": "Yardbarker",
       "url": "https://www.yardbarker.com/nba/articles/jalen_brunson_embraces_wnba_star_aja_wilson_after_knicks_heat_clash/s1_17664_44704977",
       "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-scottie-pippen-justin",
-      "level": "gossip",
-      "teams": [],
-      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
-      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
-      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
-      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T10:36:34+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
-      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -1371,23 +1530,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261213-gossip-george-air-guitar-stephenson",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ポール・ジョージ、NBAカップ決勝のエアギターはランス・スティーブンソンへのオマージュ",
-      "headlineEn": "Paul George says NBA Cup Final air guitar was a nod to Lance Stephenson",
-      "summary": "ポール・ジョージはNBAカップ決勝で最後の3P後に見せたエアギターについて、ペイサーズ時代の相棒ランス・スティーブンソンへの意図的なオマージュだったと明かした。2人は2010年から2014年までインディアナで4シーズン共にプレーした。",
-      "summaryEn": "Paul George revealed that his air-guitar celebration after his last 3-pointer in the NBA Cup Final was an intentional nod to former Pacers teammate Lance Stephenson. The two played four seasons together in Indiana from 2010 to 2014.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T14:09:22+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261213-gossip-lendeborg-sunglasses-presser",
       "level": "gossip",
       "teams": [
@@ -1401,23 +1543,6 @@ window.NBA_FEED = {
       "sourceName": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/nba/yaxel-lendeborg-postgame-look-27-pt-game-win-reactions/",
       "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-lebron-bryce-own-time",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
-      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
-      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
-      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T22:25:31+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
-      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -2147,93 +2272,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261214-gossip-claxton-smart-faceoff",
-      "level": "gossip",
-      "teams": [
-        "CHI",
-        "HOU"
-      ],
-      "headline": "ニック・クラクストン、ダンク後にマーカス・スマートと顔を突き合わせて一触即発",
-      "headlineEn": "Nic Claxton gets in Marcus Smart's face after dunk",
-      "summary": "ロケッツ戦でダンクを決めたクラクストンは、スマートの顔の前に迫り、両者は引き離された。スプリッターHCは「どちらも情熱的。大したことではない」と笑い、後半にも舌戦が続いた。",
-      "summaryEn": "After a dunk against Houston, Claxton got right in Smart's face before the two were separated. Coach Tiago Splitter smiled that both play with passion and it was nothing serious, though the trash talk continued in the second half.",
-      "date": "2026-12-14",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/bulls/onsi/beyond-the-box-score-bulls-cool-off-red-hot-rockets-with-clutch-115-107-win-13",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-lebron-hole-in-one",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
-      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
-      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
-      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T09:21:18+09:00",
-      "sourceName": "TotalProSports",
-      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-ausar-thompson-ejection",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "IND"
-      ],
-      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
-      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
-      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
-      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T12:25:07+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "BKN"
-      ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
-      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
-      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
-      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T14:17:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
-      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
-      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
-      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T13:42:36+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
@@ -2289,6 +2327,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-15T00:20:41+09:00",
+  "updatedAt": "2026-12-15T01:05:39+09:00",
   "version": 1
 };
