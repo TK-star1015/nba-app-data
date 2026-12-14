@@ -2335,6 +2335,40 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261214-gossip-claxton-smart-faceoff",
+      "level": "gossip",
+      "teams": [
+        "CHI",
+        "HOU"
+      ],
+      "headline": "ニック・クラクストン、ダンク後にマーカス・スマートと顔を突き合わせて一触即発",
+      "headlineEn": "Nic Claxton gets in Marcus Smart's face after dunk",
+      "summary": "ロケッツ戦でダンクを決めたクラクストンは、スマートの顔の前に迫り、両者は引き離された。スプリッターHCは「どちらも情熱的。大したことではない」と笑い、後半にも舌戦が続いた。",
+      "summaryEn": "After a dunk against Houston, Claxton got right in Smart's face before the two were separated. Coach Tiago Splitter smiled that both play with passion and it was nothing serious, though the trash talk continued in the second half.",
+      "date": "2026-12-14",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/bulls/onsi/beyond-the-box-score-bulls-cool-off-red-hot-rockets-with-clutch-115-107-win-13",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
+      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
+      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
+      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T09:21:18+09:00",
+      "sourceName": "TotalProSports",
+      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2390,6 +2424,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T15:27:54+09:00",
+  "updatedAt": "2026-12-14T17:22:17+09:00",
   "version": 1
 };
