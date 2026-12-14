@@ -2310,6 +2310,26 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261215-rss-cavaliers-notes-mobley",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "CLE"
+   ],
+   "headline": "他球団がまずエバン・モーブリーを問い合わせ、ジャレット・アレンにも関心　キャバリアーズは現状維持の姿勢か",
+   "headlineEn": "Rival teams asking first about Evan Mobley, with interest in Jarrett Allen as Cavaliers present stay-the-course front",
+   "date": "2026-12-15",
+   "time": "02:00",
+   "ts": "2026-12-15T02:00:25+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
+   "reporter": "Chris Fedor",
+   "category": "トレード",
+   "top": false,
+   "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。",
+   "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move."
   }
  ],
  "retracted": [
@@ -2365,6 +2385,6 @@
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T01:51:07+09:00",
+ "updatedAt": "2026-12-15T02:05:17+09:00",
  "version": 1
 }
