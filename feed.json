@@ -5,55 +5,30 @@
       "date": "2026-12-15",
       "time": "04:00",
       "ts": "2026-12-15T04:00:00+09:00",
-      "headline": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ",
-      "headlineEn": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management",
-      "summary": "ロケッツのアルペレン・シェングンは、体調不良のため米月曜（日本時間15日火曜）のニックス戦で出場微妙（クエスチョナブル）として新規掲載された。フレッド・バンブリートは右膝の負傷管理のため同戦で欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The Rockets' Alperen Şengün was newly listed as questionable for Monday's game against the Knicks (Tuesday JST) due to illness. Fred VanVleet was newly listed as out for the same game with right knee injury management. Both listings appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
+      "headline": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ／カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ／ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫",
+      "headlineEn": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management / Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available / Moussa Cisse probable Monday vs. Bucks with right shoulder sprain",
+      "summary": "ロケッツのアルペレン・シェングンは、体調不良のため米月曜（日本時間15日火曜）のニックス戦で出場微妙（クエスチョナブル）として新規掲載された。フレッド・バンブリートは右膝の負傷管理のため同戦で欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。\nバックスのカイル・クーズマは右内転筋の負傷のため米月曜（日本時間15日火曜）のマーベリックス戦で出場微妙から欠場へ変更され、ハイメ・ハケスJr.は左足首の炎症で同戦欠場として新規掲載された。ゲイリー・トレントJr.は左内転筋の負傷管理で出場見込みとされていた同戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。\nマーベリックスのムーサ・シセは、右肩捻挫のため出場微妙とされていた米月曜（日本時間15日火曜）のバックス戦で出場見込み（プロバブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）で更新されたもので、出場可能（アベイラブル）とはなっていない。復帰見通しは示されていない。",
+      "summaryEn": "The Rockets' Alperen Şengün was newly listed as questionable for Monday's game against the Knicks (Tuesday JST) due to illness. Fred VanVleet was newly listed as out for the same game with right knee injury management. Both listings appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.\nThe Bucks' Kyle Kuzma was downgraded from questionable to out for Monday's game at Dallas (Tuesday JST) with a right adductor injury, and Jaime Jaquez Jr. was newly listed as out with left ankle inflammation. Gary Trent Jr., who had been probable with left adductor injury management, was upgraded to available for the same game. The changes appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.\nThe Mavericks' Moussa Cisse was upgraded from questionable to probable for Monday's game against the Bucks (Tuesday JST) with a right shoulder sprain. The change appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), and he has not been listed as available. No return outlook was given.",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
       "sourceName": "NBA公式レポート",
       "level": "official",
       "category": "怪我",
       "top": false,
       "teams": [
-        "HOU"
-      ]
-    },
-    {
-      "id": "gh-20261215-kuzma-jaquez-out-trent-available-mavericks",
-      "date": "2026-12-15",
-      "time": "04:00",
-      "ts": "2026-12-15T04:00:00+09:00",
-      "headline": "カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ",
-      "headlineEn": "Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available",
-      "summary": "バックスのカイル・クーズマは右内転筋の負傷のため米月曜（日本時間15日火曜）のマーベリックス戦で出場微妙から欠場へ変更され、ハイメ・ハケスJr.は左足首の炎症で同戦欠場として新規掲載された。ゲイリー・トレントJr.は左内転筋の負傷管理で出場見込みとされていた同戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）によるもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The Bucks' Kyle Kuzma was downgraded from questionable to out for Monday's game at Dallas (Tuesday JST) with a right adductor injury, and Jaime Jaquez Jr. was newly listed as out with left ankle inflammation. Gary Trent Jr., who had been probable with left adductor injury management, was upgraded to available for the same game. The changes appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "teams": [
-        "MIL"
-      ]
-    },
-    {
-      "id": "gh-20261215-moussa-cisse-probable-bucks",
-      "date": "2026-12-15",
-      "time": "04:00",
-      "ts": "2026-12-15T04:00:00+09:00",
-      "headline": "ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫",
-      "headlineEn": "Moussa Cisse probable Monday vs. Bucks with right shoulder sprain",
-      "summary": "マーベリックスのムーサ・シセは、右肩捻挫のため出場微妙とされていた米月曜（日本時間15日火曜）のバックス戦で出場見込み（プロバブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後2時版）で更新されたもので、出場可能（アベイラブル）とはなっていない。復帰見通しは示されていない。",
-      "summaryEn": "The Mavericks' Moussa Cisse was upgraded from questionable to probable for Monday's game against the Bucks (Tuesday JST) with a right shoulder sprain. The change appeared in the NBA's official injury report (2:00 p.m. ET edition, Dec. 14), and he has not been listed as available. No return outlook was given.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_02_00PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
+        "HOU",
+        "MIL",
         "DAL"
-      ]
+      ],
+      "roomHeads": {
+        "HOU": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ／カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ／ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫",
+        "MIL": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ／カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ／ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫／カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ",
+        "DAL": "アルペレン・シェングン、15日（火）ニックス戦は出場微妙　体調不良／フレッド・バンブリートは右膝の負傷管理で欠場へ／カイル・クーズマとハイメ・ハケスJr.、15日（火）マーベリックス戦は欠場へ　右内転筋の負傷／左足首の炎症／ゲイリー・トレントJr.は出場可能へ／ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫／ムーサ・シセ、15日（火）バックス戦は出場見込みへ　右肩捻挫"
+      },
+      "roomHeadsEn": {
+        "HOU": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management / Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available / Moussa Cisse probable Monday vs. Bucks with right shoulder sprain",
+        "MIL": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management / Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available / Moussa Cisse probable Monday vs. Bucks with right shoulder sprain / Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available",
+        "DAL": "Alperen Şengün questionable Monday vs. Knicks due to illness; Fred VanVleet out with right knee injury management / Kyle Kuzma and Jaime Jaquez Jr. out Monday at Mavericks; Gary Trent Jr. available / Moussa Cisse probable Monday vs. Bucks with right shoulder sprain / Moussa Cisse probable Monday vs. Bucks with right shoulder sprain"
+      }
     },
     {
       "id": "gh-20261215-jaylen-clark-terrence-shannon-jr-out-jazz",
@@ -104,86 +79,48 @@
       "top": false,
       "id": "gh-20261215-rj-barrett-out-hornets-hamstring-management",
       "teams": [
-        "TOR"
-      ],
-      "headline": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため",
-      "headlineEn": "RJ Barrett out Monday at Hornets for right hamstring injury management",
-      "summary": "ラプターズのRJ・バレットは、右ハムストリングの負傷管理のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として新たに掲載された。バレットは右ハムストリングの肉離れで離脱し、10日（木）には出場微妙（クエスチョナブル）まで回復していたが、復帰時期は示されていない。",
-      "summaryEn": "The Raptors' RJ Barrett will miss Monday's game at Charlotte (Tuesday JST) for right hamstring injury management. He was newly listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14). Barrett had worked his way back to questionable on Dec. 10 after a right hamstring strain, and no return timeline was given."
-    },
-    {
-      "date": "2026-12-15",
-      "time": "02:45",
-      "ts": "2026-12-15T02:45:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "id": "gh-20261215-collin-murray-boyles-questionable-hornets",
-      "teams": [
-        "TOR"
-      ],
-      "minor": true,
-      "headline": "コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲",
-      "headlineEn": "Collin Murray-Boyles questionable Monday at Hornets with left shin contusion",
-      "summary": "ラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米月曜（日本時間15日火曜）のホーネッツ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に掲載されたもので、欠場は確定していない。マリー＝ボイルズは14日（月）のサンダー戦を同じ打撲で欠場していた。",
-      "summaryEn": "The Raptors' Collin Murray-Boyles is questionable for Monday's game at Charlotte (Tuesday JST) with a left shin (tibia) contusion. He was listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14) and has not been ruled out. Murray-Boyles missed Sunday's game against the Thunder with the same contusion."
-    },
-    {
-      "date": "2026-12-15",
-      "time": "02:45",
-      "ts": "2026-12-15T02:45:00+09:00",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_45PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "id": "gh-20261215-jayson-tatum-rest-wizards-pritchard-robinson-out",
-      "teams": [
+        "TOR",
         "BOS"
       ],
-      "headline": "ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場",
-      "headlineEn": "Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons",
-      "summary": "セルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米月曜（日本時間15日火曜）のウィザーズ戦を欠場する。ペイトン・プリチャードも私事のため欠場し、14日（月）のネッツ戦に続く欠場となる。3名はいずれもNBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として掲載された。",
-      "summaryEn": "The Celtics' Jayson Tatum and Mitchell Robinson will miss Monday's game against Washington (Tuesday JST) for rest. Payton Pritchard is also out for personal reasons, missing a second straight game after Sunday's matchup with Brooklyn. All three were listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14)."
+      "headline": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場",
+      "headlineEn": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons",
+      "summary": "ラプターズのRJ・バレットは、右ハムストリングの負傷管理のため米月曜（日本時間15日火曜）のホーネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として新たに掲載された。バレットは右ハムストリングの肉離れで離脱し、10日（木）には出場微妙（クエスチョナブル）まで回復していたが、復帰時期は示されていない。\nラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米月曜（日本時間15日火曜）のホーネッツ戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に掲載されたもので、欠場は確定していない。マリー＝ボイルズは14日（月）のサンダー戦を同じ打撲で欠場していた。\nセルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米月曜（日本時間15日火曜）のウィザーズ戦を欠場する。ペイトン・プリチャードも私事のため欠場し、14日（月）のネッツ戦に続く欠場となる。3名はいずれもNBA公式インジャリーレポート（米東部時間12月14日午後12時45分版）に欠場（アウト）として掲載された。",
+      "summaryEn": "The Raptors' RJ Barrett will miss Monday's game at Charlotte (Tuesday JST) for right hamstring injury management. He was newly listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14). Barrett had worked his way back to questionable on Dec. 10 after a right hamstring strain, and no return timeline was given.\nThe Raptors' Collin Murray-Boyles is questionable for Monday's game at Charlotte (Tuesday JST) with a left shin (tibia) contusion. He was listed in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14) and has not been ruled out. Murray-Boyles missed Sunday's game against the Thunder with the same contusion.\nThe Celtics' Jayson Tatum and Mitchell Robinson will miss Monday's game against Washington (Tuesday JST) for rest. Payton Pritchard is also out for personal reasons, missing a second straight game after Sunday's matchup with Brooklyn. All three were listed as out in the NBA's official injury report (12:45 p.m. ET edition, Dec. 14).",
+      "roomHeads": {
+        "TOR": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲",
+        "BOS": "RJ・バレット、15日（火）ホーネッツ戦は欠場へ　右ハムストリングの管理のため／コリン・マリー＝ボイルズ、15日（火）ホーネッツ戦は出場微妙　左すねの打撲／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場／ジェイソン・テイタムとミッチェル・ロビンソン、15日（火）ウィザーズ戦は休養で欠場へ　ペイトン・プリチャードは私事で欠場"
+      },
+      "roomHeadsEn": {
+        "TOR": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion",
+        "BOS": "RJ Barrett out Monday at Hornets for right hamstring injury management / Collin Murray-Boyles questionable Monday at Hornets with left shin contusion / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons / Jayson Tatum and Mitchell Robinson out Monday vs. Wizards for rest; Payton Pritchard out for personal reasons"
+      }
     },
     {
       "id": "gh-20261215-joel-embiid-probable-magic-hip",
       "date": "2026-12-15",
       "time": "02:15",
       "ts": "2026-12-15T02:15:00+09:00",
-      "headline": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り",
-      "headlineEn": "Joel Embiid probable Monday at Magic with left hip soreness/tightness",
-      "summary": "シクサーズのジョエル・エンビードは、左股関節の痛み／張りのため米月曜（日本時間15日火曜）のマジック戦で出場見込み（プロバブル）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）に載ったもので、欠場は確定していない。離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The 76ers' Joel Embiid was newly listed as probable for Monday's game at Orlando (Tuesday JST) with left hip soreness/tightness. He appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14) and has not been ruled out. No absence timeline or return outlook was given.",
+      "headline": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り／ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫",
+      "headlineEn": "Joel Embiid probable Monday at Magic with left hip soreness/tightness / Pelle Larsson available Monday at Bulls after left ankle sprain",
+      "summary": "シクサーズのジョエル・エンビードは、左股関節の痛み／張りのため米月曜（日本時間15日火曜）のマジック戦で出場見込み（プロバブル）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）に載ったもので、欠場は確定していない。離脱期間や復帰見通しは示されていない。\nヒートのペレ・ラーソンは、左足首捻挫のため出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のブルズ戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）で更新された。ラーソンは13日（日）のニックス戦を左足首捻挫で欠場していた。",
+      "summaryEn": "The 76ers' Joel Embiid was newly listed as probable for Monday's game at Orlando (Tuesday JST) with left hip soreness/tightness. He appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14) and has not been ruled out. No absence timeline or return outlook was given.\nThe Heat's Pelle Larsson was upgraded from questionable to available for Monday's game at Chicago (Tuesday JST) after a left ankle sprain. The change appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14). Larsson missed Sunday's game against the Knicks with the sprain.",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
       "sourceName": "NBA公式レポート",
       "level": "official",
       "category": "怪我",
       "top": false,
       "teams": [
-        "PHI"
-      ]
-    },
-    {
-      "id": "gh-20261215-pelle-larsson-available-bulls",
-      "date": "2026-12-15",
-      "time": "02:15",
-      "ts": "2026-12-15T02:15:00+09:00",
-      "headline": "ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫",
-      "headlineEn": "Pelle Larsson available Monday at Bulls after left ankle sprain",
-      "summary": "ヒートのペレ・ラーソンは、左足首捻挫のため出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のブルズ戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）で更新された。ラーソンは13日（日）のニックス戦を左足首捻挫で欠場していた。",
-      "summaryEn": "The Heat's Pelle Larsson was upgraded from questionable to available for Monday's game at Chicago (Tuesday JST) after a left ankle sprain. The change appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14). Larsson missed Sunday's game against the Knicks with the sprain.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
+        "PHI",
         "MIA"
-      ]
+      ],
+      "roomHeads": {
+        "PHI": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り／ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫",
+        "MIA": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り／ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫／ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫"
+      },
+      "roomHeadsEn": {
+        "PHI": "Joel Embiid probable Monday at Magic with left hip soreness/tightness / Pelle Larsson available Monday at Bulls after left ankle sprain",
+        "MIA": "Joel Embiid probable Monday at Magic with left hip soreness/tightness / Pelle Larsson available Monday at Bulls after left ankle sprain / Pelle Larsson available Monday at Bulls after left ankle sprain"
+      }
     },
     {
       "id": "gh-20261215-leonard-miller-doubtful-heat",
