@@ -1,8 +1,46 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T02:45:00+09:00",
- "edition": "2026-12-14_12_45PM",
+ "updatedAt": "2026-12-15T03:00:00+09:00",
+ "edition": "2026-12-14_01_00PM",
  "teams": {
+  "BKN": [
+   {
+    "name": "グラント・ネルソン",
+    "nameEn": "Grant Nelson",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-14"
+   },
+   {
+    "name": "モリッツ・ワグナー",
+    "nameEn": "Moritz Wagner",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-15",
+    "outlook": "復帰は12月18日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to return around Dec. 18 (ESPN estimate)"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-15",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "トレイ・マーフィー",
+    "nameEn": "Trey Murphy III",
+    "status": "Out",
+    "reason": "Bilateral Patellar Tendinopathy Injury Management",
+    "reasonJa": "両膝蓋腱の腱障害（経過観察）",
+    "lastSeen": "2026-12-15"
+   }
+  ],
   "PHI": [
    {
     "name": "アリエル・ハクポーティ",
@@ -563,8 +601,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-15",
     "outlook": "右膝の関節鏡手術で最大2か月の離脱、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Out up to two months after right knee arthroscopy; expected back around Dec. 21 (ESPN estimate)"
@@ -650,36 +688,6 @@
     "reason": "Right Calf Contusion",
     "reasonJa": "右ふくらはぎの打撲",
     "lastSeen": "2026-12-15"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "グラント・ネルソン",
-    "nameEn": "Grant Nelson",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-14"
-   },
-   {
-    "name": "モリッツ・ワグナー",
-    "nameEn": "Moritz Wagner",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-14",
-    "outlook": "復帰は12月18日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 18 (ESPN estimate)"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-14",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
   "OKC": [
