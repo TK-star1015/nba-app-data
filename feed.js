@@ -1,6 +1,43 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261214-bennedict-mathurin-out-kings",
+   "date": "2026-12-14",
+   "time": "10:00",
+   "ts": "2026-12-14T10:00:00+09:00",
+   "headline": "ベネディクト・マサリン、14日（月）キングス戦は欠場へ　左足底筋膜炎",
+   "headlineEn": "Bennedict Mathurin out Sunday at Kings with left plantar fasciitis",
+   "summary": "左足底筋膜炎で出場微妙（クエスチョナブル）となっていたペリカンズのベネディクト・マサリンは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に変更されたもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Pelicans' Bennedict Mathurin, who had been questionable with left plantar fasciitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was changed to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "teams": [
+    "NOP"
+   ]
+  },
+  {
+   "id": "gh-20261214-karlo-matkovic-probable-kings",
+   "date": "2026-12-14",
+   "time": "10:00",
+   "ts": "2026-12-14T10:00:00+09:00",
+   "headline": "カルロ・マトコビッチ、14日（月）キングス戦は欠場へ　左アキレス腱炎",
+   "headlineEn": "Karlo Matkovic out Sunday at Kings with left Achilles tendinitis",
+   "summary": "左アキレス腱炎で出場濃厚（プロバブル）とされていたペリカンズのカルロ・マトコビッチは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に格下げされたもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Pelicans' Karlo Matkovic, who had been probable with left Achilles tendinitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "NOP"
+   ]
+  },
+  {
    "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
    "level": "official",
    "teams": [
@@ -338,25 +375,6 @@ window.NBA_FEED = {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-calf-out-sunday-wont-meet-65-game-criteria.html"
     }
-   ]
-  },
-  {
-   "id": "gh-20261214-karlo-matkovic-probable-kings",
-   "date": "2026-12-14",
-   "time": "05:15",
-   "ts": "2026-12-14T05:15:00+09:00",
-   "headline": "カルロ・マトコビッチ、14日（月）キングス戦は出場濃厚へ　左アキレス腱炎",
-   "headlineEn": "Karlo Matkovic probable Sunday at Kings with left Achilles tendinitis",
-   "summary": "左アキレス腱炎で出場微妙（クエスチョナブル）となっていたペリカンズのカルロ・マトコビッチは、米日曜（日本時間14日月曜）のキングス戦で出場濃厚（プロバブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月13日午後3時15分版）でステータスが変更された。",
-   "summaryEn": "The Pelicans' Karlo Matkovic, who had been questionable with left Achilles tendinitis, has been upgraded to probable for Sunday's game at Sacramento (Monday JST). His status was changed in the NBA's official injury report (3:15 p.m. ET edition, Dec. 13).",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_15PM.pdf",
-   "sourceName": "NBA公式レポート",
-   "level": "official",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "teams": [
-    "NOP"
    ]
   },
   {
@@ -2555,6 +2573,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-14T10:04:46+09:00",
+ "updatedAt": "2026-12-14T10:10:08+09:00",
  "version": 1
 };
