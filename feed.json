@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "id": "gh-20261214-injury-notes-wilson-leonard-duren",
+      "level": "reported",
+      "teams": [
+        "CHI",
+        "TOR",
+        "DET"
+      ],
+      "headline": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待　カワイ・レナードは年明け以降の復帰見通し、ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施",
+      "headlineEn": "Caleb Wilson hoping for contact clearance this week; Kawhi Leonard likely out until after New Year; Jalen Duren nearing return but not yet in 5-on-5",
+      "date": "2026-12-14",
+      "time": "11:08",
+      "ts": "2026-12-14T11:08:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "右手骨折で1か月以上離脱しているブルズのケイレブ・ウィルソンは、4〜6週間の回復見通しの5週目に入り、球団は今週中に医師からコンタクト練習の許可が出ることを期待している。ティアゴ・スプリッターHCは、許可後はコーチとのコンタクトから段階的に負荷を上げると説明した。ラプターズのカワイ・レナードは回復が進んでいるものの、復帰は年明け以降になる見通しと報じられた。ピストンズのジェイレン・デューレンは間もなく復帰する見込みだが、まだ5対5の練習は行っておらず、個人練習中心の段階だという。",
+      "summaryEn": "Bulls rookie Caleb Wilson, out for over a month with a right-hand fracture, is entering the fifth week of his four-to-six-week recovery timeline, and the team hopes doctors clear him for contact before the week is out. Coach Tiago Splitter said Wilson would then build up gradually, starting with contact work against coaches. Raptors forward Kawhi Leonard is progressing but likely will not return until after the new year, according to TSN's Josh Lewenberg. Pistons center Jalen Duren is expected back very soon but is not yet doing five-on-five workouts and remains limited to individual work.",
+      "roomHeads": {
+        "CHI": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待",
+        "TOR": "カワイ・レナードは年明け以降の復帰見通し",
+        "DET": "ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施"
+      },
+      "roomHeadsEn": {
+        "CHI": "Caleb Wilson hoping for contact clearance this week",
+        "TOR": "Kawhi Leonard likely out until after New Year",
+        "DET": "Jalen Duren nearing return but not yet in 5-on-5"
+      }
+    },
+    {
       "id": "gh-20261214-bennedict-mathurin-out-kings",
       "date": "2026-12-14",
       "time": "10:00",
@@ -36,6 +67,25 @@
       "teams": [
         "NOP"
       ]
+    },
+    {
+      "id": "gh-20261214-rss-pacific-notes-kings-murray",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、HC探しは広範囲に　キーガン・マレーにはわずかな関心とアミック記者",
+      "headlineEn": "Kings casting wide net in coaching search; Keegan Murray drawing a tiny bit of interest, per Amick",
+      "date": "2026-12-14",
+      "time": "09:58",
+      "ts": "2026-12-14T09:58:04+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-kings-coaching-search-murray-doncic-curry.html",
+      "category": "分析",
+      "top": false,
+      "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
+      "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
     },
     {
       "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
@@ -125,61 +175,23 @@
       "summaryEn": "Spurs guard Dylan Harper will miss Sunday’s game against the LA Clippers (Monday JST) with right ankle soreness. He was downgraded from questionable to out on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). No absence period or return outlook was given."
     },
     {
-      "id": "gh-20261214-khalifa-diop-recalled-cavaliers",
-      "level": "reported",
+      "id": "gh-20261214-rss-nuggets-notes-jokic-reid",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "CLE"
+        "DEN"
       ],
-      "headline": "カリファ・ディオプ、Gリーグからキャバリアーズへリコール",
-      "headlineEn": "Khalifa Diop recalled from G League by Cavaliers",
+      "headline": "ナゲッツ、13勝10敗で西9位と苦戦　ヨキッチの負担増に懸念、期限前はキャメロン・ジョンソン放出が有力か",
+      "headlineEn": "Nuggets struggling at 13-10 and ninth in the West amid concern over Jokic's workload; Cameron Johnson seen as likeliest to be dealt",
       "date": "2026-12-14",
-      "time": "00:41",
-      "ts": "2026-12-14T00:41:54+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/khalifa-diop-news-back-with-parent-club-543375",
-      "category": "話題",
+      "time": "08:07",
+      "ts": "2026-12-14T08:07:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-jokic-reid-trade-deadline-adelman.html",
+      "category": "分析",
       "top": false,
-      "minor": true,
-      "summary": "キャバリアーズはカリファ・ディオプをGリーグのクリーブランド・チャージからリコールした。4日間の派遣で2試合に出場し、最初の試合では今季最多の19得点を記録した。11月中旬の膝の負傷からの復帰後、Gリーグで調子を上げている。",
-      "summaryEn": "The Cavaliers recalled Khalifa Diop from the G League's Cleveland Charge. During a four-day stint he played two games and scored a season-high 19 points in the first. He has built momentum in the G League since returning from a knee injury in mid-November."
-    },
-    {
-      "id": "gh-20261214-dailyn-swain-recalled-bulls",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "デイリン・スウェイン、Gリーグからブルズへリコール",
-      "headlineEn": "Dailyn Swain recalled from G League by Bulls",
-      "date": "2026-12-14",
-      "time": "00:41",
-      "ts": "2026-12-14T00:41:43+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-543374",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ブルズはルーキー、デイリン・スウェインをGリーグのウィンディシティ・ブルズからリコールした。直前のGリーグ戦では25得点を記録しており、14日（月）のロケッツ戦で出場可能となる見込み。今季ブルズでは平均9.6分の出場となっている。",
-      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls. He is coming off a 25-point G League outing and should be available Sunday against the Rockets. Swain is averaging 9.6 minutes per game for Chicago this season."
-    },
-    {
-      "id": "gh-20261214-rasheer-fleming-assigned-valley-suns",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ラシーア・フレミング、Gリーグのバレー・サンズへ派遣　今季2試合目へ",
-      "headlineEn": "Rasheer Fleming assigned to G League Valley Suns for second stint this season",
-      "date": "2026-12-14",
-      "time": "05:35",
-      "ts": "2026-12-14T05:35:11+09:00",
-      "sourceName": "Arizona Sports",
-      "url": "https://arizonasports.com/nba/phoenix-suns/rasheer-fleming-assigned-g-league",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "サンズは2年目のフォワード、ラシーア・フレミングをGリーグ傘下のバレー・サンズへ派遣した。14日（月）のストックトン・キングス戦に出場する予定で、今季2試合目のGリーグ出場となる。今季サンズでは9試合で平均5.3分の出場にとどまっている。",
-      "summaryEn": "The Suns assigned second-year forward Rasheer Fleming to their G League affiliate, the Valley Suns. He is set to play against the Stockton Kings on Sunday, his second G League game this season. Fleming has averaged just 5.3 minutes across nine games for Phoenix this season."
+      "summary": "ナゲッツは13勝10敗で西カンファレンス9位と苦戦しており、地元記者はニコラ・ヨキッチがキャプテンやポイントガード役まで担う負担の大きさを懸念材料として挙げた。来季にプレーヤーオプションを持つヨキッチを引き留めるには優勝争いへの本気度を示す必要がある一方、チームは第2エプロンを320万ドル上回っており、期限前に放出が最も有力なのは満了契約のキャメロン・ジョンソンとみられている。マイケル・スコット記者はナズ・リードがデンバーか他球団へ動く可能性にも言及した。",
+      "summaryEn": "The Nuggets are 13-10 and ninth in the West, with a local columnist citing the heavy burden on Nikola Jokic, who has had to serve as captain and point guard, as a concern. Denver must show Jokic, who holds a player option for next season, that it is serious about contending, but the team sits $3.2MM over the second apron and expiring-contract forward Cameron Johnson is viewed as the most likely player to be dealt. Michael Scotto also mentioned Naz Reid could be on the move, whether to Denver or elsewhere."
     },
     {
       "id": "gh-20261214-mavs-de-larrea-biberovic-3on3",
@@ -200,35 +212,6 @@
       "minor": true,
       "summary": "マーベリックスのセルヒオ・デ・ラレア（10月26日から右膝捻挫で離脱中）とタリク・ビベロビッチ（右かかとの滑液包炎で今季未出場）は、土曜の練習で3対3のワークを行い、復帰に近づいている。ダスティ・メイHCは「良い方向に進んでいる」としつつ、まだ試合の体型やスピードには達していないと説明した。",
       "summaryEn": "Mavericks guard Sergio de Larrea, sidelined since Oct. 26 with a sprained right knee, and rookie Tarik Biberovic, yet to debut this season due to right heel bursitis, did 3-on-3 work in Saturday's practice and are inching closer to returning. Head coach Dusty May said they are moving in the right direction but are not yet in game shape or at game speed."
-    },
-    {
-      "id": "gh-20261214-deaaron-fox-hamstring-miss-several-weeks",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ",
-      "headlineEn": "De'Aaron Fox to miss several weeks with right hamstring strain",
-      "date": "2026-12-14",
-      "time": "06:58",
-      "ts": "2026-12-14T06:58:36+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
-      "reporter": "Shams Charania",
-      "category": "怪我",
-      "top": false,
-      "summary": "スパーズのディアロン・フォックスは右ハムストリングを損傷し、数週間欠場する見通しだと、ESPNのシャムズ・シャラニア記者が報じた。フォックスはNBAカップ決勝セルティックス戦の第3クォーターに右ハムストリングを痛めて途中退場していた。",
-      "summaryEn": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, ESPN's Shams Charania reported. Fox had exited the NBA Cup final against the Celtics in the third quarter after injuring his right hamstring.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/deaaron-fox-to-miss-multiple-weeks-with-hamstring-strain.html"
-        },
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-g-deaaron-fox-expected-to-miss-multiple-weeks-with-hamstring-strain-sustained-in-nba-cup-loss-to-celtics-222011951.html"
-        }
-      ]
     },
     {
       "id": "gh-20261214-jaylen-brown-dean-wade-out-magic-again",
@@ -269,25 +252,31 @@
       "minor": true
     },
     {
-      "id": "gh-20261214-dunk-contest-million-card-shams",
+      "id": "gh-20261214-deaaron-fox-hamstring-miss-several-weeks",
       "level": "reported",
-      "teams": [],
-      "headline": "ダンクコンテスト優勝者に推定100万ドルの1点物トレーディングカード　スター招致へNBAが新策",
-      "headlineEn": "NBA to offer Dunk Contest winner one-of-one trading card estimated at $1 million",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ",
+      "headlineEn": "De'Aaron Fox to miss several weeks with right hamstring strain",
       "date": "2026-12-14",
-      "time": "03:27",
-      "ts": "2026-12-14T03:27:06+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/nba/news/nba-to-entice-dunk-contest-participants-with-trading-card-estmated-at-1-million",
+      "time": "06:58",
+      "ts": "2026-12-14T06:58:36+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
       "reporter": "Shams Charania",
-      "category": "話題",
+      "category": "怪我",
       "top": false,
-      "summary": "フェニックスで2月20日に行われるオールスター・サタデーナイトのダンクコンテストで、NBAは優勝者に推定100万ドル相当の1点物のトップス製トレーディングカードを贈ると、ESPNのシャムズ・シャラニア記者が報じた。スター選手の出場を促す狙いで、AJ・ディバンツァ、カメロン・ブーザー、ケイレブ・ウィルソンら若手スターの参加意欲が高まるとリーグは見ているという。",
-      "summaryEn": "The NBA will present the winner of the All-Star Saturday Night Dunk Contest in Phoenix on Feb. 20 with a one-of-one Topps trading card estimated to be worth $1 million, ESPN's Shams Charania reported. The league believes the reward will make younger stars such as AJ Dybantsa, Cameron Boozer and Caleb Wilson more inclined to participate.",
+      "summary": "スパーズのディアロン・フォックスは右ハムストリングを損傷し、数週間欠場する見通しだと、ESPNのシャムズ・シャラニア記者が報じた。フォックスはNBAカップ決勝セルティックス戦の第3クォーターに右ハムストリングを痛めて途中退場していた。",
+      "summaryEn": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, ESPN's Shams Charania reported. Fox had exited the NBA Cup final against the Celtics in the third quarter after injuring his right hamstring.",
       "related": [
         {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/deaaron-fox-to-miss-multiple-weeks-with-hamstring-strain.html"
+        },
+        {
           "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nba-entice-dunk-contest-participants-182706261.html"
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-g-deaaron-fox-expected-to-miss-multiple-weeks-with-hamstring-strain-sustained-in-nba-cup-loss-to-celtics-222011951.html"
         }
       ]
     },
@@ -348,6 +337,25 @@
       "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの負傷で欠場した試合の後、日本時間14日（月）の練習に参加した。地元記者ジョバン・ブーハの報道によるもので、ドンチッチは15日（火）の試合での先発復帰を目指して状態を上げているという。",
       "summaryEn": "Lakers star Luka Doncic practiced Sunday after sitting out with a calf injury, according to Jovan Buha. Doncic is looking to progress enough to return to the starting lineup for Monday night's game.",
       "top": false
+    },
+    {
+      "id": "gh-20261214-rasheer-fleming-assigned-valley-suns",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ラシーア・フレミング、Gリーグのバレー・サンズへ派遣　今季2試合目へ",
+      "headlineEn": "Rasheer Fleming assigned to G League Valley Suns for second stint this season",
+      "date": "2026-12-14",
+      "time": "05:35",
+      "ts": "2026-12-14T05:35:11+09:00",
+      "sourceName": "Arizona Sports",
+      "url": "https://arizonasports.com/nba/phoenix-suns/rasheer-fleming-assigned-g-league",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "サンズは2年目のフォワード、ラシーア・フレミングをGリーグ傘下のバレー・サンズへ派遣した。14日（月）のストックトン・キングス戦に出場する予定で、今季2試合目のGリーグ出場となる。今季サンズでは9試合で平均5.3分の出場にとどまっている。",
+      "summaryEn": "The Suns assigned second-year forward Rasheer Fleming to their G League affiliate, the Valley Suns. He is set to play against the Stockton Kings on Sunday, his second G League game this season. Fleming has averaged just 5.3 minutes across nine games for Phoenix this season."
     },
     {
       "id": "gh-20261213-tyrese-haliburton-questionable-pistons",
@@ -418,6 +426,31 @@
       "summaryEn": "Trey Murphy III, traded to the Nets, said: \"It's like the draft process. You don't really have a lot of control over anything. Was shocked but really excited. This is the greatest city in the world.\" According to Michael Scotto, Nets GM Sean Marks and the Pelicans' Joe Dumars did the deal in Marks' office after the teams played."
     },
     {
+      "id": "gh-20261214-kawhi-leonard-assigned-raptors-905-again",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、再びGリーグのラプターズ905へ派遣　15日（火）に練習参加見込み",
+      "headlineEn": "Kawhi Leonard assigned back to Raptors 905, expected to practise Monday",
+      "date": "2026-12-14",
+      "time": "04:08",
+      "ts": "2026-12-14T04:08:53+09:00",
+      "sourceName": "Sportsnet",
+      "url": "https://www.sportsnet.ca/nba/article/raptors-assign-kawhi-leonard-to-905-as-ramp-up-continues/",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズは、左膝の腫れから回復中のカワイ・レナードを再びGリーグ傘下のラプターズ905へ派遣した。先週905からリコールされたばかりで、15日（火）に905の練習に参加する見込み。レナードは先週、905で実戦形式のコンタクト練習を行い、反応は良好だったと報じられている。",
+      "summaryEn": "The Raptors assigned Kawhi Leonard, who is working back from a swollen left knee, back to their G League affiliate, Raptors 905. He had only been recalled from the 905 on Friday and is expected to practise with the affiliate on Monday. Leonard went through a live contact workout with the 905 last week and responded well, according to Sportsnet's Michael Grange.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "time": "03:45",
       "ts": "2026-12-14T03:45:00+09:00",
@@ -454,6 +487,29 @@
       "headlineEn": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
       "summary": "サンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
       "summaryEn": "The Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13)."
+    },
+    {
+      "id": "gh-20261214-dunk-contest-million-card-shams",
+      "level": "reported",
+      "teams": [],
+      "headline": "ダンクコンテスト優勝者に推定100万ドルの1点物トレーディングカード　スター招致へNBAが新策",
+      "headlineEn": "NBA to offer Dunk Contest winner one-of-one trading card estimated at $1 million",
+      "date": "2026-12-14",
+      "time": "03:27",
+      "ts": "2026-12-14T03:27:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/nba-to-entice-dunk-contest-participants-with-trading-card-estmated-at-1-million",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "フェニックスで2月20日に行われるオールスター・サタデーナイトのダンクコンテストで、NBAは優勝者に推定100万ドル相当の1点物のトップス製トレーディングカードを贈ると、ESPNのシャムズ・シャラニア記者が報じた。スター選手の出場を促す狙いで、AJ・ディバンツァ、カメロン・ブーザー、ケイレブ・ウィルソンら若手スターの参加意欲が高まるとリーグは見ているという。",
+      "summaryEn": "The NBA will present the winner of the All-Star Saturday Night Dunk Contest in Phoenix on Feb. 20 with a one-of-one Topps trading card estimated to be worth $1 million, ESPN's Shams Charania reported. The league believes the reward will make younger stars such as AJ Dybantsa, Cameron Boozer and Caleb Wilson more inclined to participate.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/nba-entice-dunk-contest-participants-182706261.html"
+        }
+      ]
     },
     {
       "id": "gh-20261214-leonard-miller-out-rockets",
@@ -517,6 +573,44 @@
       "top": false,
       "summary": "サンズはウルブズ戦に敗れて10勝14敗となり、直近8試合で7敗、そのうち5敗が2桁点差だった。昨季9位だった守備効率は今季24位まで落ちており、地元記者のケラン・オルソンは、チームが岐路に近づいていると指摘した。厳しい日程が続く中でこの流れが変わらなければ、さらなるロスター変更もありうるとしている。",
       "summaryEn": "The Suns fell to 10-14 with the loss to Minnesota, their seventh defeat in eight games, five of them by double digits. After ranking ninth in defensive rating last season, Phoenix is 24th this season, and local reporter Kellan Olson wrote that the team may be approaching a crossroads. With a difficult schedule ahead, more roster changes could come if the trend continues."
+    },
+    {
+      "id": "gh-20261214-khalifa-diop-recalled-cavaliers",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "カリファ・ディオプ、Gリーグからキャバリアーズへリコール",
+      "headlineEn": "Khalifa Diop recalled from G League by Cavaliers",
+      "date": "2026-12-14",
+      "time": "00:41",
+      "ts": "2026-12-14T00:41:54+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/khalifa-diop-news-back-with-parent-club-543375",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "キャバリアーズはカリファ・ディオプをGリーグのクリーブランド・チャージからリコールした。4日間の派遣で2試合に出場し、最初の試合では今季最多の19得点を記録した。11月中旬の膝の負傷からの復帰後、Gリーグで調子を上げている。",
+      "summaryEn": "The Cavaliers recalled Khalifa Diop from the G League's Cleveland Charge. During a four-day stint he played two games and scored a season-high 19 points in the first. He has built momentum in the G League since returning from a knee injury in mid-November."
+    },
+    {
+      "id": "gh-20261214-dailyn-swain-recalled-bulls",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "デイリン・スウェイン、Gリーグからブルズへリコール",
+      "headlineEn": "Dailyn Swain recalled from G League by Bulls",
+      "date": "2026-12-14",
+      "time": "00:41",
+      "ts": "2026-12-14T00:41:43+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-543374",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズはルーキー、デイリン・スウェインをGリーグのウィンディシティ・ブルズからリコールした。直前のGリーグ戦では25得点を記録しており、14日（月）のロケッツ戦で出場可能となる見込み。今季ブルズでは平均9.6分の出場となっている。",
+      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls. He is coming off a 25-point G League outing and should be available Sunday against the Rockets. Swain is averaging 9.6 minutes per game for Chicago this season."
     },
     {
       "id": "gh-20261214-baba-miller-recalled-clippers",
@@ -1405,6 +1499,39 @@
       "top": false
     },
     {
+      "id": "gh-20261213-gossip-lendeborg-sunglasses-presser",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ヤクセル・レンデボルグ、27得点の夜はサングラス姿で会見に登場",
+      "headlineEn": "Yaxel Lendeborg rocks sunglasses at presser after 27-point night",
+      "summary": "キャブス戦で27得点を挙げたレンデボルグは、その日に買ったサングラスをかけたまま試合後会見に登場。「雰囲気を壊さないで」と外すよう求める広報担当に冗談を返し、ファンの反応は賛否に分かれた。",
+      "summaryEn": "After scoring 27 against Cleveland, Lendeborg showed up to his postgame presser still wearing sunglasses he had bought that day. He joked with a Warriors PR staffer who suggested removing them, and fans were split on the look.",
+      "date": "2026-12-13",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/yaxel-lendeborg-postgame-look-27-pt-game-win-reactions/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261213-gossip-lebron-bryce-own-time",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
+      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
+      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
+      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
+      "date": "2026-12-13",
+      "ts": "2026-12-13T22:25:31+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261212-rss-celtics-notes-cup-banner",
       "level": "rumor",
       "provisional": true,
@@ -1859,311 +1986,6 @@
       "summaryEn": "Kawhi Leonard, recovering from a knee issue, was assigned to the G League's Raptors 905 on Wednesday and took part in live contact workouts on Thursday morning. ESPN's Shams Charania said on NBA Today that there is belief and optimism internally within the Raptors that Leonard will be back on the floor in the coming weeks, whether that is two weeks or three weeks. The team has not provided an official return timeline."
     },
     {
-      "id": "gh-20261212-rss-pacific-notes-murray-suns",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHX",
-        "SAC",
-        "LAL",
-        "GSW"
-      ],
-      "headline": "デジョンテ・マレー、サンズデビュー戦は12得点　オットHCは徐々に起用を増やす方針",
-      "headlineEn": "Dejounte Murray scores 12 in Suns debut as Ott plans to build him up gradually",
-      "date": "2026-12-12",
-      "time": "03:58",
-      "ts": "2026-12-12T03:58:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-murray-suns-kings-buss-warriors.html",
-      "reporter": "Luke Adams",
-      "category": "分析",
-      "top": false,
-      "summary": "デジョンテ・マレーはサンズでの初戦となったサンダー戦でベンチから18分出場し12得点を記録した。11月11日以来の実戦だったため、ジョーダン・オットHCは徐々に起用を増やし、当面は先発のコリン・ギレスピーとポイントガードの48分を分け合う形にする方針を示した。",
-      "summaryEn": "Dejounte Murray came off the bench for 18 minutes and scored 12 points in his Suns debut against Oklahoma City. Because he had not played since November 11, head coach Jordan Ott plans to build him up gradually, initially offsetting him with starter Collin Gillespie to share the 48 minutes at point guard.",
-      "roomHeads": {
-        "PHX": "デジョンテ・マレー、サンズデビュー戦は12得点　オットHCは徐々に起用を増やす方針",
-        "SAC": "マイク・ウッドソンHC、キングスで初勝利　連敗を6で止める",
-        "LAL": "ジーニー・バスの訴訟、審理は1月29日へ延期　レイカーズ",
-        "GSW": "ウォリアーズ、デイビス獲得の仮定シナリオと複雑化要因を分析"
-      },
-      "roomHeadsEn": {
-        "PHX": "Dejounte Murray scores 12 in Suns debut as Ott plans to build him up gradually",
-        "SAC": "Mike Woodson earns first win as Kings head coach, snapping six-game skid",
-        "LAL": "Jeanie Buss lawsuit hearing continued to Jan. 29",
-        "GSW": "Warriors trade preview breaks down hypothetical Anthony Davis deal"
-      }
-    },
-    {
-      "id": "gh-20261212-gossip-tatum-george-hairline-handshake",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ポール・ジョージとジェイソン・テイタム、名物「生え際チェック」ハンドシェイクを披露",
-      "headlineEn": "Paul George and Jayson Tatum show off their 'hairline check' handshake",
-      "summary": "NBAカップ優勝後のNBA on Prime出演で、2人は試合前の名物ハンドシェイクを披露した。テイタムが髪型を指し、ジョージがのぞき込んで生え際を見比べるような仕草が恒例になっている。",
-      "summaryEn": "After winning the NBA Cup, the pair showed their signature pregame handshake on NBA on Prime. Tatum points to his haircut while George leans in as if comparing their hairlines.",
-      "date": "2026-12-12",
-      "sourceName": "NBA on Prime (YouTube)",
-      "url": "https://www.youtube.com/watch?v=dTWZvrI-96s",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-angel-reese-orlando",
-      "level": "gossip",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.の背番号34ジャージでオーランドに登場",
-      "headlineEn": "Angel Reese turns heads in Orlando wearing Wendell Carter Jr.'s No. 34 jersey",
-      "summary": "リースは12月10日のマジック対ブルズ戦をコートサイドで観戦し、恋人カーターJr.の黒い背番号34ジャージを着用した。長袖シャツやニーハイブーツと合わせたオールブラックのコーデが注目された。",
-      "summaryEn": "Reese sat courtside for the Magic-Bulls game on Dec. 10 wearing boyfriend Carter Jr.'s black No. 34 jersey. Her all-black look, paired with a long-sleeved shirt and knee-high boots, drew attention.",
-      "date": "2026-12-12",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/onsi/athlete-lifestyle/angel-reese-turns-heads-in-orlando-with-nod-to-boyfriend-wendell-carter-jr",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-sga-tunnel-vision",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "シェイ・ギルジャス＝アレクサンダー、学生デザイナーに奨学金　優勝作は2027年に着用へ",
-      "headlineEn": "Shai Gilgeous-Alexander funds student design grants, winning looks debut in 2027",
-      "summary": "SGA財団とリーバイスの「Tunnel Vision」は2大学の学生デザイナーに計3万5000ドルの奨学金を授与する。各大学の優勝作は2027年シーズンに彼の試合前コーデとして登場する予定だ。",
-      "summaryEn": "The SGA Foundation and Levi's Tunnel Vision program will award $35,000 in grants to student designers at two universities. Each school's winning outfit will join his pregame wardrobe rotation in 2027.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T22:00:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/oklahoma-city-thunder/shai-gilgeous-alexander-tunnel-vision-student-design-grants",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-clark-robertson-courtside",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ケイトリン・クラークとオスカー・ロバートソンのコートサイド交流、「気づいてない？」と話題に",
-      "headlineEn": "Caitlin Clark's courtside exchange with Oscar Robertson sparks 'did he recognize her?' buzz",
-      "summary": "NBAカップ決勝のコートサイドで隣同士に座ったケイトリン・クラークとオスカー・ロバートソンが試合前に交流する様子が話題になった。SNSでは「ロバートソンはクラークだと気づいていなかったのでは」との声が広がった。",
-      "summaryEn": "Caitlin Clark and Oscar Robertson sat courtside together at the NBA Cup final and interacted before the game, drawing attention on social media. Fans on X questioned whether Robertson even recognized the Indiana Fever star.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T21:57:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/fans-think-oscar-robertson-didnt-recognize-caitlin-clark-at-nba-cup-final",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-jackson-lebron-softer",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "スティーブン・ジャクソン、レブロン・ジェームズを辛辣批判「試合が柔らかくなった」",
-      "headlineEn": "Stephen Jackson rips LeBron James: 'The game has gotten softer'",
-      "summary": "スティーブン・ジャクソンはポッドキャスト「All The Smoke」で、ルール変更で試合が柔らかくなったことがレブロン・ジェームズの長寿を可能にしたと批判した。「ピストンズに10年間床に叩きつけられていたら今はプレーしていない」とも語った。",
-      "summaryEn": "On the 'All The Smoke' podcast, Stephen Jackson argued that rule changes making the game softer enabled LeBron James to play this long. He added that if the Pistons had been slamming James to the ground for 10 years, he would not still be playing.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T21:51:36+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/the-game-has-gotten-softer-lebron-james-faces-stephen-jackson-s-brutal-criticism-as-76ers-suffer-consecutive-losses-amid-retirement-plans-12454414",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-doncic-espresso-santa",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、レイカーズの選手・スタッフにエスプレッソマシン140台超をプレゼント",
-      "headlineEn": "Luka Doncic plays Santa, gifting Lakers players and staff over 140 espresso machines",
-      "summary": "ルカ・ドンチッチはクリスマスを前にサンタ役となり、レイカーズの選手とスタッフに140台を超えるエスプレッソマシンをプレゼントした。「今年のプレゼントはコーヒーマシン。コーヒーを飲む人は気に入るはず」とスピーチした。",
-      "summaryEn": "Ahead of Christmas, Luka Doncic played Santa Claus for the Lakers, surprising players and staff with more than 140 espresso machines. 'This is this year's present – it's a coffee machine; whoever drinks coffee is going to love it,' he said.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T12:33:42+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/los-angeles-lakers/luka-doncic-turns-santa-claus-with-unexpected-surprise-for-lakers",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-tatum-full-price",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタム、NBAカップ優勝後にバズったコントの決め台詞で祝勝",
-      "headlineEn": "Jayson Tatum celebrates NBA Cup title with viral 'full price' catchphrase",
-      "summary": "ジェイソン・テイタムはNBAカップ決勝でスパーズに94-84で勝った後、SNLのコントでバズった決め台詞「He wanna pay full price」をタオルを手に唱えて祝った。優勝チームの通常契約選手には60万4985ドルのボーナスが支払われる。",
-      "summaryEn": "After Boston beat San Antonio 94-84 in the NBA Cup final, Jayson Tatum celebrated by chanting the viral SNL catchphrase 'He wanna pay full price' with a towel in hand. Players on standard contracts on the winning team earn a $604,985 bonus.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T13:39:19+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/jayson-tatum-gets-pulled-into-druski-s-viral-full-price-joke-as-nbacentral-shares-unexpected-celtics-star-post-12453018",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-wembanyama-finals-troll",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、決勝3連敗でファンから「チョーカー」とからかわれる",
-      "headlineEn": "Victor Wembanyama trolled as 'choker' after third straight finals loss",
-      "summary": "スパーズがNBAカップ決勝でセルティックスに84-94で敗れ、ビクター・ウェンバンヤマは30点14リバウンドを記録しながらも決勝3連敗となった。SNSでは「ウェンビーはチョーカー」などとからかう声が広がった。",
-      "summaryEn": "The Spurs lost the NBA Cup final 94-84 to Boston despite Victor Wembanyama's 30 points and 14 rebounds, his third straight defeat in a final. Fans on social media trolled him, with one calling him a 'choker.'",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T13:17:46+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-wemby-choker-fans-troll-victor-wembanyama-for-losing-3rd-final-row-with-defeat-celtics-nba-cup",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-giannis-ig-hacked",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヤニス・アデトクンボ、インスタ乗っ取りを公表し「ミスタービーストは金を送らない」と警告",
-      "headlineEn": "Giannis Antetokounmpo warns fans after Instagram hack: 'Mr. Beast isn't going to send you money'",
-      "summary": "ヤニス・アデトクンボはインスタグラムのストーリーズでアカウントが乗っ取られたと公表し、「ごめん、ミスタービーストがお金を送ることはない。DMは無視して」とファンに警告した。乗っ取り犯が金銭を求めるDMを送っていたとみられる。",
-      "summaryEn": "Giannis Antetokounmpo said on his Instagram stories that his account was hacked and warned fans: 'Sorry, Mr. Beast isn't going to send you money and disregard my DMs.' The hacker appears to have sent DMs asking for money.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T09:36:55+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-mr-beast-going-send-money-giannis-antetokounmpo-issues-urgent-warning-to-fans-following-instagram-hack",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-durant-nate-diaz",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、UFCレジェンドのネイト・ディアズとの意外なツーショットがバズる",
-      "headlineEn": "Kevin Durant goes viral in surprise linkup with UFC legend Nate Diaz",
-      "summary": "ケビン・デュラントがUFCレジェンドのネイト・ディアズと駐車場で鉢合わせした短いインスタグラム映像が話題になった。ディアズがデュラントを紹介し、デュラントは2人を「ダイナミック・デュオ」と呼んだ。",
-      "summaryEn": "A short Instagram video of Kevin Durant crossing paths with UFC legend Nate Diaz in a parking garage went viral. Diaz introduced Durant, who referred to them as a 'dynamic duo.'",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T10:30:17+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-all-need-drake-complete-trio-2-fake-gangsters-nba-fans-go-wild-as-kevin-durant-flashes-gun-signs-during-surprise-nate-diaz-linkup",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-lakers-fan-meltdown",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "UTA"
-      ],
-      "headline": "レイカーズファン、キヨンテ・ジョージのブザービーター直後に絶望のリアクションがバズる",
-      "headlineEn": "Lakers fan's meltdown after Keyonte George buzzer-beater goes viral",
-      "summary": "レイカーズが18点リードを失い、キヨンテ・ジョージの残り0.2秒の3ポイントで120-119と逆転負けした試合で、ジャズのラジオブース映像の背景に映った黒パーカーのレイカーズファンの絶望的なリアクションが拡散した。",
-      "summaryEn": "After the Lakers blew an 18-point lead and lost 120-119 on Keyonte George's three-pointer with 0.2 seconds left, video of the Jazz radio booth went viral because of a black-hoodied Lakers fan in the background going through every emotion.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T10:20:10+09:00",
-      "sourceName": "Fox News",
-      "url": "https://foxnews.com/outkick-sports/lakers-fan-wild-meltdown-utah-keyonte-george-sinks-buzzer-beater-complete-comeback",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-gossip-fleming-bikes",
-      "level": "gossip",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ラシーア・フレミング、子どもたちへ自転車とヘルメット100セットを寄贈",
-      "headlineEn": "Rasheer Fleming donates 100 bikes and helmets to kids",
-      "summary": "ラシーア・フレミングはレイジング・ケインズと提携し、ボーイズ＆ガールズ・クラブ・オブ・ザ・バレー、コランジェロ支部に通う子どもたちへ、子ども用自転車とヘルメットを100セット寄贈した。",
-      "summaryEn": "Rasheer Fleming partnered with Raising Cane's to donate 100 children's bikes and helmets to kids at the Boys & Girls Club of the Valley Colangelo Branch.",
-      "date": "2026-12-12",
-      "ts": "2026-12-12T10:16:13+09:00",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/the-phoenix-suns-forward-and-raising-canes-partnered/93200234007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-nets-bigger-trade-setup-shams",
-      "level": "rumor",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "ネッツ、ペリカンズとのトレードは今後の大型トレードへの布石かとシャムズ",
-      "headlineEn": "Nets' Pelicans trade seen as setup for potentially bigger move, per Shams",
-      "date": "2026-12-12",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nets-to-make-a-bigger-trade-down-the-line/93197347007/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者は、リーグ関係者の間ではネッツがペリカンズとのトレードを経てどこへ向かうのか注目が集まっていると述べた。信頼できる関係者は、今回の動きが今後の大型トレード、あるいはキャップスペース活用への布石だと見ている。ネッツは今オフに5000万ドルのキャップスペースと、リーグ最多の将来の1巡目指名権10本を持つ見通しだ。",
-      "summaryEn": "ESPN's Shams Charania said people around the league are curious about where the Nets go from here after the Pelicans trade. Trusted people around the league believe it is a setup move for potentially a bigger trade down the line or the ability to use cap space. Brooklyn is set to have $50 million in cap space this offseason and a league-high 10 future first-round picks."
-    },
-    {
-      "id": "gh-20261212-zion-no-talks-herb-mathurin-offers-shams",
-      "level": "rumor",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ペリカンズ、ザイオン・ウィリアムソン放出の話はなし　ハーブ・ジョーンズとベネディクト・マサリンへのオファーは受け付けとシャムズ",
-      "headlineEn": "Pelicans have no Zion Williamson trade talks, entertaining offers for Herb Jones and Bennedict Mathurin, per Shams",
-      "date": "2026-12-12",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-is-bought-in-with-pelicans-eager-to-learn-under-joe-dumars/93196504007/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者は、ザイオン・ウィリアムソンは今季ペリカンズにしっかりコミットしており、ジョー・デュマースの下で学べていると公私にわたって話していると述べた。ウィリアムソンに関する計画や交渉はない一方、ペリカンズはハーブ・ジョーンズとベネディクト・マサリンへのオファーを受け付けており、どちらか、あるいは両方が2月11日のトレード期限前に移籍する可能性は十分あるとしている。",
-      "summaryEn": "ESPN's Shams Charania said Zion Williamson is bought in with the Pelicans this year and has spoken publicly and privately about learning under Joe Dumars. There are no plans or talks around Williamson, but New Orleans is entertaining offers for Herb Jones and Bennedict Mathurin, and there are strong chances either or both could be moved before the February 11 trade deadline."
-    },
-    {
-      "id": "gh-20261212-pascal-siakam-pacers-decision-shams",
-      "level": "rumor",
-      "teams": [
-        "IND"
-      ],
-      "headline": "ペイサーズ、契約残り1年のパスカル・シアカムの去就判断が鍵とシャムズ",
-      "headlineEn": "Pacers face key decision on Pascal Siakam with one year left on deal, per Shams",
-      "date": "2026-12-12",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/pascal-siakam-a-trade-candidate-if-pacers-dont-turn-things-around/93196223007/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、ペイサーズはトレード期限に向けてパスカル・シアカムについて判断を迫られる立場だと述べた。シアカムの契約は今季のあと1年残っており、その将来がどうなるかが非常に重要だとしている。具体的な交渉や移籍合意を伝える報道ではない。",
-      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that the Pacers have to make decisions as the trade deadline approaches regarding Pascal Siakam. Siakam has one year left on his deal after this season, and Charania said what his future looks like will be very key. The remarks do not report specific talks or an agreed move."
-    },
-    {
-      "id": "gh-20261212-davis-herb-jones-trade-watch-shams",
-      "level": "rumor",
-      "teams": [
-        "WAS",
-        "NOP"
-      ],
-      "headline": "シャムズ、アンソニー・デイビスの再移籍とハーブ・ジョーンズに注目と発言",
-      "headlineEn": "Shams flags Anthony Davis move and Herb Jones as names to watch",
-      "date": "2026-12-12",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/anthony-davis-herb-jones-candidates-to-be-traded-next/93194401007/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者は番組「The Pat McAfee Show」で、アンソニー・デイビスはリーグ全体が再び移籍すると見ている選手だと述べた。ペリカンズのハーブ・ジョーンズも注目すべき名前として挙げた。具体的な交渉成立や合意を伝える報道ではない。",
-      "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that Anthony Davis is a player the whole league is looking at to be moved again. He also named Pelicans forward Herb Jones as a name to watch. The remarks do not report an agreed deal."
-    },
-    {
       "id": "gh-20261211-nets-pelicans-murphy-poole-trade",
       "date": "2026-12-11",
       "time": "13:57",
@@ -2455,133 +2277,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261214-rss-nuggets-notes-jokic-reid",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ナゲッツ、13勝10敗で西9位と苦戦　ヨキッチの負担増に懸念、期限前はキャメロン・ジョンソン放出が有力か",
-      "headlineEn": "Nuggets struggling at 13-10 and ninth in the West amid concern over Jokic's workload; Cameron Johnson seen as likeliest to be dealt",
-      "date": "2026-12-14",
-      "time": "08:07",
-      "ts": "2026-12-14T08:07:49+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-jokic-reid-trade-deadline-adelman.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ナゲッツは13勝10敗で西カンファレンス9位と苦戦しており、地元記者はニコラ・ヨキッチがキャプテンやポイントガード役まで担う負担の大きさを懸念材料として挙げた。来季にプレーヤーオプションを持つヨキッチを引き留めるには優勝争いへの本気度を示す必要がある一方、チームは第2エプロンを320万ドル上回っており、期限前に放出が最も有力なのは満了契約のキャメロン・ジョンソンとみられている。マイケル・スコット記者はナズ・リードがデンバーか他球団へ動く可能性にも言及した。",
-      "summaryEn": "The Nuggets are 13-10 and ninth in the West, with a local columnist citing the heavy burden on Nikola Jokic, who has had to serve as captain and point guard, as a concern. Denver must show Jokic, who holds a player option for next season, that it is serious about contending, but the team sits $3.2MM over the second apron and expiring-contract forward Cameron Johnson is viewed as the most likely player to be dealt. Michael Scotto also mentioned Naz Reid could be on the move, whether to Denver or elsewhere."
-    },
-    {
-      "id": "gh-20261214-kawhi-leonard-assigned-raptors-905-again",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "カワイ・レナード、再びGリーグのラプターズ905へ派遣　15日（火）に練習参加見込み",
-      "headlineEn": "Kawhi Leonard assigned back to Raptors 905, expected to practise Monday",
-      "date": "2026-12-14",
-      "time": "04:08",
-      "ts": "2026-12-14T04:08:53+09:00",
-      "sourceName": "Sportsnet",
-      "url": "https://www.sportsnet.ca/nba/article/raptors-assign-kawhi-leonard-to-905-as-ramp-up-continues/",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ラプターズは、左膝の腫れから回復中のカワイ・レナードを再びGリーグ傘下のラプターズ905へ派遣した。先週905からリコールされたばかりで、15日（火）に905の練習に参加する見込み。レナードは先週、905で実戦形式のコンタクト練習を行い、反応は良好だったと報じられている。",
-      "summaryEn": "The Raptors assigned Kawhi Leonard, who is working back from a swollen left knee, back to their G League affiliate, Raptors 905. He had only been recalled from the 905 on Friday and is expected to practise with the affiliate on Monday. Leonard went through a live contact workout with the 905 last week and responded well, according to Sportsnet's Michael Grange.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261214-rss-pacific-notes-kings-murray",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAC"
-      ],
-      "headline": "キングス、HC探しは広範囲に　キーガン・マレーにはわずかな関心とアミック記者",
-      "headlineEn": "Kings casting wide net in coaching search; Keegan Murray drawing a tiny bit of interest, per Amick",
-      "date": "2026-12-14",
-      "time": "09:58",
-      "ts": "2026-12-14T09:58:04+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-kings-coaching-search-murray-doncic-curry.html",
-      "category": "分析",
-      "top": false,
-      "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
-      "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
-    },
-    {
-      "id": "gh-20261214-injury-notes-wilson-leonard-duren",
-      "level": "reported",
-      "teams": [
-        "CHI",
-        "TOR",
-        "DET"
-      ],
-      "headline": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待　カワイ・レナードは年明け以降の復帰見通し、ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施",
-      "headlineEn": "Caleb Wilson hoping for contact clearance this week; Kawhi Leonard likely out until after New Year; Jalen Duren nearing return but not yet in 5-on-5",
-      "date": "2026-12-14",
-      "time": "11:08",
-      "ts": "2026-12-14T11:08:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "右手骨折で1か月以上離脱しているブルズのケイレブ・ウィルソンは、4〜6週間の回復見通しの5週目に入り、球団は今週中に医師からコンタクト練習の許可が出ることを期待している。ティアゴ・スプリッターHCは、許可後はコーチとのコンタクトから段階的に負荷を上げると説明した。ラプターズのカワイ・レナードは回復が進んでいるものの、復帰は年明け以降になる見通しと報じられた。ピストンズのジェイレン・デューレンは間もなく復帰する見込みだが、まだ5対5の練習は行っておらず、個人練習中心の段階だという。",
-      "summaryEn": "Bulls rookie Caleb Wilson, out for over a month with a right-hand fracture, is entering the fifth week of his four-to-six-week recovery timeline, and the team hopes doctors clear him for contact before the week is out. Coach Tiago Splitter said Wilson would then build up gradually, starting with contact work against coaches. Raptors forward Kawhi Leonard is progressing but likely will not return until after the new year, according to TSN's Josh Lewenberg. Pistons center Jalen Duren is expected back very soon but is not yet doing five-on-five workouts and remains limited to individual work.",
-      "roomHeads": {
-        "CHI": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待",
-        "TOR": "カワイ・レナードは年明け以降の復帰見通し",
-        "DET": "ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施"
-      },
-      "roomHeadsEn": {
-        "CHI": "Caleb Wilson hoping for contact clearance this week",
-        "TOR": "Kawhi Leonard likely out until after New Year",
-        "DET": "Jalen Duren nearing return but not yet in 5-on-5"
-      }
-    },
-    {
-      "id": "gh-20261213-gossip-lendeborg-sunglasses-presser",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ヤクセル・レンデボルグ、27得点の夜はサングラス姿で会見に登場",
-      "headlineEn": "Yaxel Lendeborg rocks sunglasses at presser after 27-point night",
-      "summary": "キャブス戦で27得点を挙げたレンデボルグは、その日に買ったサングラスをかけたまま試合後会見に登場。「雰囲気を壊さないで」と外すよう求める広報担当に冗談を返し、ファンの反応は賛否に分かれた。",
-      "summaryEn": "After scoring 27 against Cleveland, Lendeborg showed up to his postgame presser still wearing sunglasses he had bought that day. He joked with a Warriors PR staffer who suggested removing them, and fans were split on the look.",
-      "date": "2026-12-13",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/yaxel-lendeborg-postgame-look-27-pt-game-win-reactions/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-lebron-bryce-own-time",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
-      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
-      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
-      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T22:25:31+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
-      "genre": "ほのぼの",
-      "top": false
     }
   ],
   "retracted": [
