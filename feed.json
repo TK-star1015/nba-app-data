@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-jaylen-brown-targeting-thursday-return",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、18日（金）マーベリックス戦での復帰を目指す　左ハムストリング負傷から",
+      "headlineEn": "Jaylen Brown targeting Thursday return vs. Mavericks from hamstring injury",
+      "date": "2026-12-15",
+      "time": "05:45",
+      "ts": "2026-12-15T05:45:59+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/shams-jaylen-brown-hamstring-targeting-thursday",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングを負傷しているジェイレン・ブラウンは、日本時間18日（金）のマーベリックス戦での復帰を目指している。最近は練習で個人メニューをこなしているが、まだ試合に出られる状態ではなく、復帰は正式に決まったわけではない。出場できればドミニク・バーローがベンチに戻る見込み。",
+      "summaryEn": "ESPN's Shams Charania reports Jaylen Brown, sidelined by a left hamstring injury, is targeting Thursday's game against the Mavericks for his return. Brown has done individual work in recent practices but is not yet ready to play, and nothing is official. Dominick Barlow would return to the bench if Brown is available.",
+      "related": [
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-jaylen-brown-return-update-mavericks/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261215-leonard-miller-doubtful-heat",
       "date": "2026-12-15",
       "time": "05:30",
@@ -2419,6 +2444,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T05:23:06+09:00",
+  "updatedAt": "2026-12-15T05:51:35+09:00",
   "version": 1
 }
