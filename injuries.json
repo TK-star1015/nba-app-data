@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T01:30:00+09:00",
- "edition": "2026-12-14_11_30AM",
+ "updatedAt": "2026-12-15T01:45:00+09:00",
+ "edition": "2026-12-14_11_45AM",
  "teams": {
   "PHI": [
    {
@@ -281,6 +281,34 @@
     "status": "Questionable",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-15"
+   }
+  ],
+  "CHI": [
+   {
+    "name": "ケイレブ・ウィルソン",
+    "nameEn": "Caleb Wilson",
+    "status": "Out",
+    "reason": "Right Metacarpal Fracture",
+    "reasonJa": "右中手骨の骨折",
+    "lastSeen": "2026-12-15",
+    "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
+    "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
+   },
+   {
+    "name": "ノーマン・パウエル",
+    "nameEn": "Norman Powell",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-14"
+   },
+   {
+    "name": "レナード・ミラー",
+    "nameEn": "Leonard Miller",
+    "status": "Doubtful",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2026-12-15"
    }
   ],
@@ -781,34 +809,6 @@
     "status": "Out",
     "reason": "Right Calf Tightness / Soreness",
     "reasonJa": "右ふくらはぎの張り・痛み",
-    "lastSeen": "2026-12-14"
-   }
-  ],
-  "CHI": [
-   {
-    "name": "ケイレブ・ウィルソン",
-    "nameEn": "Caleb Wilson",
-    "status": "Out",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
-    "lastSeen": "2026-12-14",
-    "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
-    "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
-   },
-   {
-    "name": "レナード・ミラー",
-    "nameEn": "Leonard Miller",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-14"
-   },
-   {
-    "name": "ノーマン・パウエル",
-    "nameEn": "Norman Powell",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-14"
    }
   ],
