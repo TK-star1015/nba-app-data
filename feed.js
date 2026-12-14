@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261214-rui-hachimura-14pts-spurs",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁、14得点8リバウンドもクリッパーズは最大24点リードから逆転負けで4連敗",
+      "headlineEn": "Rui Hachimura scores 14 with 8 rebounds as Clippers blow 24-point lead in OT loss, fourth straight defeat",
+      "date": "2026-12-14",
+      "time": "11:47",
+      "ts": "2026-12-14T11:47:45+09:00",
+      "sourceName": "スポニチアネックス",
+      "url": "https://news.yahoo.co.jp/articles/0e746a93c07e11f1968751c1000b3b7cb5081e4a",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズの八村塁は14日（日本時間）、敵地スパーズ戦に先発し32分59秒出場。3ポイント2本を含む14得点8リバウンド1アシストを記録した。チームは前半に最大24点のリードを奪ったが後半に追いつかれ、延長戦の末106-111で敗れて4連敗となった。",
+      "summaryEn": "Clippers forward Rui Hachimura started at San Antonio on Dec. 13 and played 32:59, finishing with 14 points, including two 3-pointers, eight rebounds and one assist. Los Angeles led by as many as 24 in the first half but was caught after halftime and lost 111-106 in overtime, its fourth straight defeat."
+    },
+    {
       "id": "gh-20261214-rss-atlantic-notes-brunson",
       "level": "rumor",
       "provisional": true,
@@ -2371,6 +2390,6 @@ window.NBA_FEED = {
     "gh-20261207-rss-atlantic-notes",
     "gh-20261211-nets-pelicans-murphy-poole-trade"
   ],
-  "updatedAt": "2026-12-14T13:08:08+09:00",
+  "updatedAt": "2026-12-14T15:27:54+09:00",
   "version": 1
 };
