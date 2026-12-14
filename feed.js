@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-jalen-duren-doubtful-nets",
+   "date": "2026-12-15",
+   "time": "03:15",
+   "ts": "2026-12-15T03:15:00+09:00",
+   "headline": "ジェイレン・デューレン、15日（火）ネッツ戦は出場困難　右ハムストリングの肉離れと左足首捻挫",
+   "headlineEn": "Jalen Duren doubtful Monday vs. Nets with right hamstring strain and left ankle sprain",
+   "summary": "ピストンズのジェイレン・デューレンは、右ハムストリングの肉離れと左足首捻挫のため米月曜（日本時間15日火曜）のネッツ戦で出場困難（ダウトフル）として掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後1時15分版）によるもので、欠場（アウト）からの格上げとなる。デューレンは12日にコート上活動を再開してデイ・トゥ・デイとされ、14日には間もなく復帰見込みも5対5の練習は未実施と報じられていた。",
+   "summaryEn": "The Pistons' Jalen Duren was listed as doubtful for Monday's game against the Nets (Tuesday JST) with a right hamstring strain and left ankle sprain. The listing, in the NBA's official injury report (1:15 p.m. ET edition, Dec. 14), is an upgrade from out. Duren resumed on-court activity and was listed day-to-day on Dec. 12, and was reported on Dec. 14 to be nearing a return but not yet doing five-on-five work.",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_15PM.pdf",
+   "sourceName": "NBA公式レポート",
+   "level": "official",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "DET"
+   ]
+  },
+  {
    "date": "2026-12-15",
    "time": "02:45",
    "ts": "2026-12-15T02:45:00+09:00",
@@ -2477,6 +2496,6 @@ window.NBA_FEED = {
   "gh-20261207-rss-atlantic-notes",
   "gh-20261211-nets-pelicans-murphy-poole-trade"
  ],
- "updatedAt": "2026-12-15T02:45:00+09:00",
+ "updatedAt": "2026-12-15T03:22:04+09:00",
  "version": 1
 };
