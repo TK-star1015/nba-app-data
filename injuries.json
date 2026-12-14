@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T01:45:00+09:00",
- "edition": "2026-12-14_11_45AM",
+ "updatedAt": "2026-12-15T02:15:00+09:00",
+ "edition": "2026-12-14_12_15PM",
  "teams": {
   "PHI": [
    {
@@ -36,6 +36,14 @@
     "status": "Probable",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "ジョエル・エンビード",
+    "nameEn": "Joel Embiid",
+    "status": "Probable",
+    "reason": "Left Hip Soreness / Tightness",
+    "reasonJa": "左股関節の痛み・張り",
     "lastSeen": "2026-12-15"
    }
   ],
@@ -183,7 +191,7 @@
     "name": "ゲイリー・ペイトン2世",
     "nameEn": "Gary Payton II",
     "status": "Questionable",
-    "reason": "Left Knee Effusion / Swelling",
+    "reason": "Left Knee Effusion /",
     "reasonJa": "左膝の腫れ",
     "lastSeen": "2026-12-15"
    },
@@ -272,16 +280,6 @@
     "reason": "Lumbar Disc Herniation",
     "reasonJa": "腰椎椎間板ヘルニア",
     "lastSeen": "2026-12-09"
-   }
-  ],
-  "MIA": [
-   {
-    "name": "ペレ・ラーソン",
-    "nameEn": "Pelle Larsson",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-15"
    }
   ],
   "CHI": [
