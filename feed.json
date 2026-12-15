@@ -20,22 +20,6 @@
       "summaryEn": "Jalen Brunson went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, Stefan Bondy of The New York Post reported. He had been cleared to play through left wrist soreness before tipoff. It is not yet known whether he can return."
     },
     {
-      "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
-      "level": "feature",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
-      "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
-      "date": "2026-12-15",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
-      "category": "話題",
-      "top": false,
-      "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
-      "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
-    },
-    {
       "id": "gh-20261215-jaren-jackson-jr-available-timberwolves",
       "level": "official",
       "teams": [
@@ -76,6 +60,30 @@
       "roomHeadsEn": {
         "POR": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets / Hansen Yang out / Toumani Camara questionable"
       }
+    },
+    {
+      "id": "gh-20261215-spectrum-sportsnet-stopping-lakers-payments",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ地元放映のSpectrum SportsNet、年2億ドルの放映権料支払い停止を通告　今季限りで放送終了へ",
+      "headlineEn": "Spectrum SportsNet tells Lakers it will stop $200M annual rights payments, end broadcasts after season",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "ts": "2026-12-15T10:00:23+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html",
+      "category": "話題",
+      "top": false,
+      "summary": "レイカーズの地元放映を担うSpectrum SportsNetは、2026-27季の残りの放映権料を支払わず、レギュラーシーズン終了をもって試合放送を終えると球団に通告した。年2億ドル規模の契約は2031-32季までのはずで、最初の未払いは12月31日になる見通し。レイカーズは声明で、ロサンゼルスへの約束から退こうとする動きだと反発した。",
+      "summaryEn": "Spectrum SportsNet, the Lakers' local broadcaster, told the team it will not pay rights fees for the rest of the 2026-27 season and will stop airing games after the regular season. The roughly $200 million annual deal was set to run through 2031-32, with the first missed payment due Dec. 31. The Lakers pushed back in a statement, calling it an attempt to walk away from a commitment to Los Angeles.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/sports-business/articles/lakers-hit-200m-tv-bombshell-003854449.html"
+        }
+      ]
     },
     {
       "id": "gh-20261215-lamelo-ball-available-maluach-peat-beringer",
@@ -207,6 +215,53 @@
       "top": false,
       "teams": [
         "PHI"
+      ]
+    },
+    {
+      "id": "gh-20261215-cameron-indoor-2027-nba-cup-final-favorite",
+      "level": "rumor",
+      "teams": [],
+      "headline": "2027年NBAカップ決勝、デューク大キャメロン・インドアが開催地の最有力候補か",
+      "headlineEn": "Duke's Cameron Indoor early favorite to host 2027 NBA Cup final",
+      "date": "2026-12-15",
+      "time": "08:28",
+      "ts": "2026-12-15T08:28:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPNのシャムズ・シャラニア記者によると、2027年NBAカップ決勝の開催地候補の筆頭に、デューク大学のキャメロン・インドア・スタジアムが挙がっている。NBAは開催地をまだ正式に発表しておらず、決まれば大学施設での決勝開催は2例目になる。収容人数は約9,300人で、今年の決勝会場ヒンクル・フィールドハウス（約9,100人）と同規模だ。",
+      "summaryEn": "Duke's Cameron Indoor Stadium is the early favorite to host the 2027 NBA Cup final, sources told ESPN's Shams Charania. The NBA has not officially named a host site, and Cameron Indoor would become the second collegiate venue to host the championship game. The 9,300-seat arena is similar in size to the 9,100-seat Hinkle Fieldhouse."
+    },
+    {
+      "id": "gh-20261215-jalen-johnson-ankle-reevaluate-10-14-days",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ジェイレン・ジョンソン、左足首捻挫で10〜14日後に再評価　ホークスが発表",
+      "headlineEn": "Jalen Johnson to be re-evaluated in 10-14 days with left ankle sprain, Hawks say",
+      "date": "2026-12-15",
+      "time": "08:20",
+      "ts": "2026-12-15T08:20:34+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4o36yhng22n",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスは、左足首を捻挫したジェイレン・ジョンソンについて、約10〜14日後に再評価すると発表した。ジョンソンはブレイザーズ戦で左足首を痛めて途中退場し、その試合に戻らなかった。",
+      "summaryEn": "The Hawks said Jalen Johnson will be re-evaluated in approximately 10 to 14 days for a left ankle sprain. Johnson left the game against the Trail Blazers with the injury and did not return.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/jalen-johnson-ankle-out-10-14-days"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/jalen-johnson-out-at-least-10-14-days-with-ankle-sprain.html"
+        }
       ]
     },
     {
@@ -646,6 +701,39 @@
       "top": false,
       "summary": "マイケル・ポーターJr.はペリカンズデビュー戦となったキングス戦で28得点を挙げ、デビュー戦の球団記録を更新した。4080万ドルの満了契約を抱えるポーターJr.は現在3年の延長契約が可能で、ペリカンズは長期契約を望んでいるとされる。一方、テレンス・マンの契約を引き取ってもらうにはネッツから得た1巡目指名権の放出が必要になるとリーグ関係者は見ており、夏まで待てば対価は2巡目指名権複数本まで下がる見通しだという。",
       "summaryEn": "Michael Porter Jr. scored 28 points against Sacramento in his Pelicans debut, setting a franchise record for a debut. Porter, on an expiring $40.8MM contract, is currently eligible for a three-year extension, and New Orleans is said to want a long-term deal. League sources believe the Pelicans would have to give up one of the first-round picks received from Brooklyn to unload Terance Mann's contract, with the price likely falling to multiple second-round picks if they wait until summer."
+    },
+    {
+      "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
+      "level": "feature",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
+      "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
+      "date": "2026-12-15",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
+      "category": "話題",
+      "top": false,
+      "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
+      "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
+    },
+    {
+      "id": "gh-20261215-gossip-durant-fan-phone",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
+      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
+      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
+      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T04:26:27+09:00",
+      "sourceName": "Heavy Sports",
+      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
@@ -1436,6 +1524,40 @@
       "top": false
     },
     {
+      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
+      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
+      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
+      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:54:06+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kawamura-adidas-pe",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
+      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
+      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
+      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:00:00+09:00",
+      "sourceName": "MANTANWEB",
+      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261213-payton-pritchard-out-nets",
       "date": "2026-12-13",
       "time": "23:30",
@@ -2039,252 +2161,6 @@
       "top": false
     },
     {
-      "id": "gh-20261213-gossip-scottie-pippen-justin",
-      "level": "gossip",
-      "teams": [],
-      "headline": "スコッティ・ピッペン、息子ジャスティン・ピッペンの大学試合を観戦",
-      "headlineEn": "Scottie Pippen watches son Justin Pippen's college game courtside",
-      "summary": "スコッティ・ピッペンが土曜、オハイオ州立大の息子ジャスティン・ピッペンの試合を観戦した。ジャスティンは父の前で15得点5リバウンド4アシストを記録し、ファンからは「最高の父親の動き」との声が上がった。",
-      "summaryEn": "Scottie Pippen attended son Justin Pippen's Ohio State game on Saturday, where Justin had 15 points, five rebounds and four assists in front of his father.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T10:36:34+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-scouting-next-mj-dad-definitely-critiquing-defense-loud-nba-fans-erupt-as-scottie-pippen-spotted-at-son-justin-pippen-s-game",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-brunson-aja-wilson",
-      "level": "gossip",
-      "teams": [
-        "NYK",
-        "MIA"
-      ],
-      "headline": "ジェイレン・ブランソン、試合後にWNBAのエイジャ・ウィルソンと抱擁",
-      "headlineEn": "Jalen Brunson embraces WNBA star A'ja Wilson after Knicks-Heat game",
-      "summary": "ヒート戦に敗れたニックスのジェイレン・ブランソンが、試合後にコートを横切って観戦していたWNBAのMVPエイジャ・ウィルソンと抱擁する映像が拡散した。ウィルソンはバム・アデバヨの恋人として会場に姿を見せていた。",
-      "summaryEn": "After the Knicks' loss to the Heat, Jalen Brunson walked across the court to hug WNBA MVP A'ja Wilson, who was attending the game, in a clip that went viral.",
-      "date": "2026-12-13",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/jalen_brunson_embraces_wnba_star_aja_wilson_after_knicks_heat_clash/s1_17664_44704977",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-adelman-ejected",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "UTA"
-      ],
-      "headline": "デビッド・アデルマンHC、タイムアウト中にテクニカル2つで退場",
-      "headlineEn": "David Adelman ejected after two technicals during timeout",
-      "summary": "ナゲッツのデビッド・アデルマンHCがジャズ戦で、デマー・デローザンのテクニカルに続くタイムアウト中にテクニカルを2つ受けて退場した。同じ場面でアーロン・ゴードンにもテクニカルが宣告された。",
-      "summaryEn": "Nuggets coach David Adelman was ejected against the Jazz after receiving two technicals during a timeout that followed a technical on DeMar DeRozan, with Aaron Gordon also assessed one.",
-      "date": "2026-12-13",
-      "sourceName": "Inquirer Sports",
-      "url": "https://sports.inquirer.net/711030/nba-jamal-murray-nuggets-race-past-jazz-after-adelmans-ejection/amp",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-kasparas-jakucionis-g-league-herd",
-      "level": "reported",
-      "minor": true,
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カスパラス・ヤクチョニス、少なくとも3試合をGリーグのウィスコンシン・ハードでプレーへ",
-      "headlineEn": "Kasparas Jakucionis to spend at least next three games with G League's Wisconsin Herd",
-      "date": "2026-12-13",
-      "sourceName": "Milwaukee Journal Sentinel",
-      "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/12/12/milwaukee-bucks-guard-kasparas-jakuionis-to-spend-time-in-the-g-league/93210441007/",
-      "category": "話題",
-      "top": false,
-      "summary": "バックスのカスパラス・ヤクチョニスは、出場機会を確保するため少なくとも次の3試合をGリーグ傘下のウィスコンシン・ハードでプレーする。テイラー・ジェンキンスHCが日本時間13日にメンフィスで説明した。ヤクチョニスは同日のハードの試合で29得点を記録している。",
-      "summaryEn": "Bucks guard Kasparas Jakucionis will spend at least his next three games with the G League's Wisconsin Herd to get playing time, head coach Taylor Jenkins explained in Memphis. Jakucionis scored 29 points for the Herd that day."
-    },
-    {
-      "id": "gh-20261213-gossip-mitchell-harden-bench",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ドノバン・ミッチェル、ジェームズ・ハーデンとのベンチでのやり取り拡散に「不和ではない」",
-      "headlineEn": "Donovan Mitchell denies beef with James Harden after bench exchange goes viral",
-      "summary": "ウォリアーズ戦の第2クォーター、ベンチで熱く話すドノバン・ミッチェルとジェームズ・ハーデンの映像がSNSで拡散した。ミッチェルは試合後、状況について話していただけだと説明し、ネットが大げさにすると語った。",
-      "summaryEn": "Video of Donovan Mitchell and James Harden in an animated bench exchange during the Warriors game spread on social media. Mitchell said afterward they were simply discussing a situation and that the internet blows things up.",
-      "date": "2026-12-13",
-      "sourceName": "theScore (AP)",
-      "url": "https://cms.thescore.com/nba/news/3682624",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-bane-taunts-lebron",
-      "level": "gossip",
-      "teams": [
-        "ORL",
-        "PHI"
-      ],
-      "headline": "デズモンド・ベイン、3連続3P後にレブロン・ジェームズを指さして挑発",
-      "headlineEn": "Desmond Bane points at LeBron James after three straight 3s",
-      "summary": "デズモンド・ベインは76ers戦の第1クォーターに67秒で3連続3ポイントを決め、タイムアウト時に76ersベンチへ向かって笑いながらレブロン・ジェームズを指さした。ジェームズらが立ち上がって向き合い、ベインはチームメートに引き離された。",
-      "summaryEn": "Desmond Bane hit three straight 3-pointers in 67 seconds in the first quarter against the 76ers, then laughed and pointed at LeBron James during the timeout. James and several teammates stood up to confront him before Bane was pulled away.",
-      "date": "2026-12-13",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/desmond-bane-points-lebron-james/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-spurs-santa-elf",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ジュリアン・シャンパニーとカーター・ブライアント、サンタと妖精に扮して家族にプレゼント",
-      "headlineEn": "Julian Champagnie and Carter Bryant dress as Santa and an elf to deliver gifts",
-      "summary": "スパーズのジュリアン・シャンパニーとカーター・ブライアントがサンタクロースと妖精の衣装で地元家族を驚かせ、クリスマスプレゼントを届けた。各家族には今後のスパーズ戦チケットとH-E-Bのギフトカードも渡された。",
-      "summaryEn": "Spurs forwards Julian Champagnie and Carter Bryant dressed as Santa Claus and an elf to surprise local families with Christmas gifts. Each family also received tickets to an upcoming Spurs game and an H-E-B gift card.",
-      "date": "2026-12-13",
-      "sourceName": "KSAT 12 (YouTube)",
-      "url": "https://www.youtube.com/watch?v=j5dwGL-1Kb4",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-lendeborg-sunglasses-presser",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ヤクセル・レンデボルグ、27得点の夜はサングラス姿で会見に登場",
-      "headlineEn": "Yaxel Lendeborg rocks sunglasses at presser after 27-point night",
-      "summary": "キャブス戦で27得点を挙げたレンデボルグは、その日に買ったサングラスをかけたまま試合後会見に登場。「雰囲気を壊さないで」と外すよう求める広報担当に冗談を返し、ファンの反応は賛否に分かれた。",
-      "summaryEn": "After scoring 27 against Cleveland, Lendeborg showed up to his postgame presser still wearing sunglasses he had bought that day. He joked with a Warriors PR staffer who suggested removing them, and fans were split on the look.",
-      "date": "2026-12-13",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/yaxel-lendeborg-postgame-look-27-pt-game-win-reactions/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261212-rss-celtics-notes-cup-banner",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタム、NBAカップ優勝バナーはTDガーデンに掲げない意向　セルティックス",
-      "headlineEn": "Jayson Tatum doesn't want NBA Cup banner hung in TD Garden rafters",
-      "date": "2026-12-12",
-      "time": "23:35",
-      "ts": "2026-12-12T23:35:25+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-cup-banner-tatum-george-conley-robinson.html",
-      "category": "話題",
-      "top": false,
-      "summary": "ジェイソン・テイタムとデリック・ホワイトは、NBAカップ優勝バナーをTDガーデンの天井に掲げるべきでないと述べた。天井は永久欠番とNBA優勝バナー専用だという。テイタムは1年前、アキレス腱断裂のリハビリ中だったと振り返り、ポール・ジョージは初のチームタイトル獲得の喜びを語った。ミッチェル・ロビンソンはCOVIDからの回復後に調子を上げているという。",
-      "summaryEn": "Jayson Tatum and Derrick White said the NBA Cup championship banner should not hang in the TD Garden rafters, which they say are reserved for retired numbers and NBA titles. Tatum reflected on rehabbing from a torn Achilles a year ago, Paul George spoke about winning his first team title, and Mitchell Robinson is reportedly hitting his stride after recovering from COVID."
-    },
-    {
-      "id": "gh-20261212-rss-celtics-title-contenders-cup",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "NBAカップ優勝のセルティックス、優勝候補に数えるべき存在に　Yahoo Sportsが分析",
-      "headlineEn": "After NBA Cup title, it's time to count Boston Celtics among title contenders",
-      "date": "2026-12-12",
-      "time": "22:07",
-      "ts": "2026-12-12T22:07:51+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-cup-title-time-count-130751679.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、NBAカップで優勝したセルティックスを優勝候補に数えるべきだと分析した。オフェンスが機能しない夜でもリーグの追われる存在であるスパーズを破った点が、その根拠として挙げられている。",
-      "summaryEn": "Yahoo Sports argued the NBA Cup champion Celtics should now be counted among the title contenders. Boston beat the Spurs, the team everyone is chasing, on a night its offense was not clicking."
-    },
-    {
-      "id": "gh-20261212-rss-espn-cup-winners-losers",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS",
-        "SAS"
-      ],
-      "headline": "NBAカップの勝者と敗者、オールトーナメントチームをESPNが総括　テイタムとウェンバンヤマら",
-      "headlineEn": "ESPN breaks down NBA Cup winners, losers and all-tourney team: Tatum, Wemby and more",
-      "date": "2026-12-12",
-      "time": "21:07",
-      "ts": "2026-12-12T21:07:42+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
-      "category": "分析",
-      "top": false,
-      "summary": "2026年のNBAカップが幕を閉じ、ESPNのベン・ゴリバーが第4回大会のベストとワーストを総括した。ジェイソン・テイタムやビクター・ウェンバンヤマら、大会で際立った選手たちを取り上げている。",
-      "summaryEn": "With the 2026 NBA Cup in the books, ESPN's Ben Golliver broke down the best and worst from Year 4. The piece highlights standouts including Jayson Tatum and Victor Wembanyama."
-    },
-    {
-      "id": "gh-20261212-rss-celtics-stress-test-wembanyama",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAS",
-        "BOS"
-      ],
-      "headline": "セルティックスのウェンバンヤマ対策がスパーズの課題を浮き彫りに　NBAカップ決勝で敗戦",
-      "headlineEn": "Celtics' stress test of Victor Wembanyama raises questions about Spurs after NBA Cup final loss",
-      "date": "2026-12-12",
-      "time": "16:27",
-      "ts": "2026-12-12T16:27:25+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/nba-cup-celtics-stress-test-of-victor-wembanyama-raises-questions-about-spurs-072725627.html",
-      "category": "分析",
-      "top": false,
-      "summary": "NBAカップ決勝でセルティックスがスパーズを攻略し、ビクター・ウェンバンヤマにはさらなる援護が必要なことが明らかになったとYahoo Sportsが分析した。決勝の敗戦を受け、スパーズの課題を問う内容となっている。",
-      "summaryEn": "Yahoo Sports analyzed how Boston solved San Antonio in the NBA Cup final, arguing it became obvious Victor Wembanyama needs more help. The loss raised questions about the Spurs."
-    },
-    {
-      "id": "gh-20261212-yuki-kawamura-lisfranc-2-3-months",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、右足リスフラン靭帯部分断裂で全治2カ月半〜3カ月　手術は回避",
-      "headlineEn": "Yuki Kawamura out 2.5 to 3 months with partial Lisfranc tear, avoids surgery",
-      "date": "2026-12-12",
-      "time": "14:11",
-      "ts": "2026-12-12T14:11:27+09:00",
-      "sourceName": "バスケットボールキング",
-      "url": "https://news.yahoo.co.jp/articles/a6adc06ce109da7d07d90b63b7a85621cb83c416",
-      "category": "怪我",
-      "top": false,
-      "summary": "サンディエゴ・クリッパーズの河村勇輝は12日、開幕戦で負傷した右足についてリスフラン靭帯の部分断裂と足の親指の関節包断裂だと説明した。医師からは全治2カ月半から3カ月と言われているが、手術を免れたことで約1年の離脱は避けられた。ブーツなしのワークアウトは始めており、本人はあと1カ月後には試合に出たいと語った。",
-      "summaryEn": "San Diego Clippers guard Yuki Kawamura said on Dec. 12 that his right-foot injury from the season opener is a partial Lisfranc ligament tear and a torn joint capsule in his big toe. Doctors told him recovery will take two and a half to three months, but avoiding surgery spared him an absence of about a year. He has begun workouts without a boot and hopes to play again in about a month."
-    },
-    {
-      "id": "gh-20261212-jayson-tatum-nba-cup-mvp",
-      "level": "reported",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタム、NBAカップMVPに選出　メディア票20票中17票を獲得",
-      "headlineEn": "Jayson Tatum named NBA Cup MVP, receiving 17 of 20 media votes",
-      "date": "2026-12-12",
-      "time": "13:53",
-      "ts": "2026-12-12T13:53:55+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-win-2026-nba-cup-jayson-tatum-named-mvp.html",
-      "reporter": "Rory Maher",
-      "category": "話題",
-      "top": false,
-      "summary": "セルティックスのジェイソン・テイタムがNBAカップMVPに選ばれた。メディア20人の投票で17票、ファン投票でも5票中3票を獲得し、残りの票はスパーズのビクター・ウェンバンヤマに入った。選考は決勝だけでなく、グループリーグとノックアウトステージを通じた成績が対象となった。",
-      "summaryEn": "Celtics forward Jayson Tatum was named NBA Cup MVP. He received 17 of 20 media votes and three of five fan votes, with Spurs center Victor Wembanyama receiving the other votes. The award was based on performance across group play and the knockout rounds, not just the final."
-    },
-    {
       "id": "gh-20261212-celtics-win-nba-cup-final",
       "level": "reported",
       "teams": [
@@ -2302,140 +2178,6 @@
       "top": true,
       "summary": "セルティックスがNBAカップ決勝でスパーズを94-84で破り、優勝を果たした。スパーズのビクター・ウェンバンヤマは両チーム最多の30得点を挙げたが、チームの攻撃は最後までリズムをつかめなかった。",
       "summaryEn": "The Celtics beat the Spurs 94-84 in the NBA Cup final to win the in-season tournament. Victor Wembanyama led all players with 30 points, but San Antonio's offense never found a consistent rhythm."
-    },
-    {
-      "id": "gh-20261212-deaaron-fox-hamstring-cup-final-exit",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ディアロン・フォックス、右ハムストリングの負傷でNBAカップ決勝を途中退場し戻らず",
-      "headlineEn": "De'Aaron Fox exits NBA Cup final with right hamstring injury, will not return",
-      "date": "2026-12-12",
-      "time": "11:48",
-      "ts": "2026-12-12T11:48:59+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/deaaron-fox-injury-headed-to-locker-room-543190",
-      "reporter": "Matthew Tynan",
-      "category": "怪我",
-      "top": false,
-      "summary": "スパーズのディアロン・フォックスは12日（土）のNBAカップ決勝セルティックス戦で、レイアップの際に右ハムストリングを痛めてロッカールームへ下がり、そのまま戻らないことが決まった。離脱期間や診断の詳細はまだ報じられていない。",
-      "summaryEn": "Spurs guard De'Aaron Fox hurt his right hamstring on a layup attempt in Saturday's NBA Cup final against the Celtics, retreated to the locker room and was ruled out for the rest of the game. No diagnosis or absence timeline has been reported yet.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261212-adam-silver-expansion-progress",
-      "level": "reported",
-      "teams": [],
-      "headline": "アダム・シルバー、ラスベガスとシアトルの拡張は「大きな進展」　2029-30季開始を目標に",
-      "headlineEn": "Adam Silver says 'tremendous progress' on Las Vegas, Seattle expansion; 2029-30 targeted",
-      "date": "2026-12-12",
-      "time": "10:56",
-      "ts": "2026-12-12T10:56:59+09:00",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/11/commissioner-adam-silver-nba-commissioner-seattle-las-vegas/93200907007/",
-      "category": "話題",
-      "top": false,
-      "summary": "アダム・シルバーコミッショナーはNBAカップ決勝前の会見で、ラスベガスとシアトルへの拡張について「両都市とも大きな進展があった」と述べた。両球団とも2029-30シーズンの開始を目標とし、17日（木）の理事会では拡張が議題になるものの、最終投票は行われない見通し。シアトルではスーパーソニックスの歴史・記録の返還についてサンダー側とも話し合っているという。シルバーは拡張投票について「比較的近い将来」に実施する見通しも示し、シアトルの新球団がスーパーソニックスの名称とカラーを引き継ぐ可能性に言及。サンダーオーナーのクレイ・ベネット氏も名称と歴史の返還に前向きだという。",
-      "summaryEn": "Commissioner Adam Silver said before the NBA Cup final that the league has made 'tremendous progress' toward expansion in both Las Vegas and Seattle. The NBA is targeting the 2029-30 season for both teams to begin play, and while expansion is on the agenda at Wednesday's Board of Governors meeting, Silver does not expect a final vote. He has also spoken with Thunder owner Clay Bennett about returning SuperSonics history to Seattle. Silver also said expansion votes will come in the 'relatively near term' and suggested a Seattle franchise would reclaim the SuperSonics name and colors, with Thunder owner Clay Bennett willing to return that history to the community.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/silver-discusses-expansion-sonics-cup-venues-nba-europe-trent.html"
-        },
-        {
-          "label": "Front Office Sports",
-          "url": "https://frontofficesports.com/article/nba-eyeing-expansion-las-vegas-seattle-2029/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261212-rss-pelicans-arena-renovation-talks",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ペリカンズ、本拠地スムージー・キング・センターの改修協議でルイジアナ州と対立",
-      "headlineEn": "Pelicans, Louisiana officials at impasse over Smoothie King Center renovation talks",
-      "date": "2026-12-12",
-      "time": "09:37",
-      "ts": "2026-12-12T09:37:09+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pelicans-state-officials-in-contentious-talks-over-arena-renovation-plan.html",
-      "reporter": "Rory Maher",
-      "category": "話題",
-      "top": false,
-      "summary": "ペリカンズとルイジアナ州は、州所有の本拠地スムージー・キング・センターの改修を巡る協議で行き詰まっていると報じられた。球団側は州のアリーナ管理機関（LSED）と数か月にわたり交渉を続けてきたという。",
-      "summaryEn": "The Pelicans and the state of Louisiana are reportedly at an impasse in negotiations to renovate the state-owned Smoothie King Center. Team officials have been negotiating for months with the Louisiana Stadium and Exposition District, which oversees the arena for the state."
-    },
-    {
-      "id": "gh-20261212-wembanyama-harper-available-cup-final",
-      "date": "2026-12-12",
-      "time": "09:30",
-      "ts": "2026-12-12T09:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマとディラン・ハーパー、12日（土）NBAカップ決勝セルティックス戦は出場可能へ",
-      "headlineEn": "Victor Wembanyama and Dylan Harper available for NBA Cup final vs. Celtics",
-      "summary": "スパーズのビクター・ウェンバンヤマ（左膝の打撲）とディラン・ハーパー（右足首の捻挫）が、米金曜（日本時間12日土曜）のNBAカップ決勝セルティックス戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月11日午後7時30分版）で両名のステータスが変更されたものである。",
-      "summaryEn": "The Spurs' Victor Wembanyama (left knee contusion) and Dylan Harper (right ankle sprain) have been upgraded from questionable to available for Friday's NBA Cup final against Boston (Saturday JST). Both statuses were changed on the NBA's official injury report (7:30 p.m. ET edition, Dec. 11).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-11_07_30PM.pdf",
-      "top": false,
-      "minor": false
-    },
-    {
-      "id": "gh-20261212-lamelo-ball-jaylen-clark-cleared-5on5",
-      "level": "official",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、5対5フルコンタクト練習解禁でデイ・トゥ・デイ　ジェイレン・クラークも解禁",
-      "headlineEn": "LaMelo Ball cleared for full-contact 5-on-5, day-to-day; Jaylen Clark also cleared",
-      "date": "2026-12-12",
-      "time": "08:49",
-      "ts": "2026-12-12T08:49:41+09:00",
-      "sourceName": "NBA.com",
-      "url": "https://www.nba.com/timberwolves/news/minnesota-timberwolves-injury-updates-2",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ティンバーウルブズは、左足首捻挫で6試合を欠場しているラメロ・ボールが5対5のフルコンタクト練習を解禁されたと発表した。13日（日）のサンズ戦は7試合連続の欠場となるが、状態はデイ・トゥ・デイとされた。11月14日から右ハムストリングを痛めて離脱中のジェイレン・クラークも同様に解禁され、サンズ戦は出場微妙とされている。",
-      "summaryEn": "The Timberwolves announced that LaMelo Ball, who has missed six games with a left ankle sprain, has been cleared for full-contact 5-on-5 work. He will miss a seventh straight game Saturday against Phoenix and is considered day-to-day. Jaylen Clark, out since November 14 with a right hamstring strain, has also been cleared and is questionable to play Saturday vs. the Suns.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/wolves-announce-injury-updates-on-lamelo-ball-jaylen-clark.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261212-nba-admits-missed-call-lakers-jazz",
-      "level": "reported",
-      "teams": [
-        "LAL",
-        "UTA"
-      ],
-      "headline": "NBA、レイカーズ対ジャズ終盤の誤審を認定　ジャズが終了間際の3Pで勝利",
-      "headlineEn": "NBA admits costly missed call late in Lakers' loss to Jazz",
-      "date": "2026-12-12",
-      "time": "08:09",
-      "ts": "2026-12-12T08:09:51+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50755458/nba-admits-costly-referee-mistake-late-lakers-loss-jazz",
-      "category": "話題",
-      "top": false,
-      "summary": "NBAは、日本時間11日のレイカーズ対ジャズ戦の終盤に重要な判定ミスがあったことを認めた。この試合はジャズが終了ブザー前の3ポイントシュートで勝利していた。ESPNが伝えた。",
-      "summaryEn": "The NBA admitted it missed a crucial call at the end of Thursday night's game between the Lakers and Jazz, a game Utah won with a 3-pointer before the final buzzer, ESPN reported."
     },
     {
       "id": "gh-20261211-nets-pelicans-murphy-poole-trade",
@@ -2729,128 +2471,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261215-jalen-johnson-ankle-reevaluate-10-14-days",
-      "level": "reported",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ジェイレン・ジョンソン、左足首捻挫で10〜14日後に再評価　ホークスが発表",
-      "headlineEn": "Jalen Johnson to be re-evaluated in 10-14 days with left ankle sprain, Hawks say",
-      "date": "2026-12-15",
-      "time": "08:20",
-      "ts": "2026-12-15T08:20:34+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4o36yhng22n",
-      "reporter": "Michael Scotto",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ホークスは、左足首を捻挫したジェイレン・ジョンソンについて、約10〜14日後に再評価すると発表した。ジョンソンはブレイザーズ戦で左足首を痛めて途中退場し、その試合に戻らなかった。",
-      "summaryEn": "The Hawks said Jalen Johnson will be re-evaluated in approximately 10 to 14 days for a left ankle sprain. Johnson left the game against the Trail Blazers with the injury and did not return.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/jalen-johnson-ankle-out-10-14-days"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/jalen-johnson-out-at-least-10-14-days-with-ankle-sprain.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261215-cameron-indoor-2027-nba-cup-final-favorite",
-      "level": "rumor",
-      "teams": [],
-      "headline": "2027年NBAカップ決勝、デューク大キャメロン・インドアが開催地の最有力候補か",
-      "headlineEn": "Duke's Cameron Indoor early favorite to host 2027 NBA Cup final",
-      "date": "2026-12-15",
-      "time": "08:28",
-      "ts": "2026-12-15T08:28:00+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50783889/cameron-indoor-early-fave-host-27-nba-cup-final",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者によると、2027年NBAカップ決勝の開催地候補の筆頭に、デューク大学のキャメロン・インドア・スタジアムが挙がっている。NBAは開催地をまだ正式に発表しておらず、決まれば大学施設での決勝開催は2例目になる。収容人数は約9,300人で、今年の決勝会場ヒンクル・フィールドハウス（約9,100人）と同規模だ。",
-      "summaryEn": "Duke's Cameron Indoor Stadium is the early favorite to host the 2027 NBA Cup final, sources told ESPN's Shams Charania. The NBA has not officially named a host site, and Cameron Indoor would become the second collegiate venue to host the championship game. The 9,300-seat arena is similar in size to the 9,100-seat Hinkle Fieldhouse."
-    },
-    {
-      "id": "gh-20261215-spectrum-sportsnet-stopping-lakers-payments",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ地元放映のSpectrum SportsNet、年2億ドルの放映権料支払い停止を通告　今季限りで放送終了へ",
-      "headlineEn": "Spectrum SportsNet tells Lakers it will stop $200M annual rights payments, end broadcasts after season",
-      "date": "2026-12-15",
-      "time": "10:00",
-      "ts": "2026-12-15T10:00:23+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html",
-      "category": "話題",
-      "top": false,
-      "summary": "レイカーズの地元放映を担うSpectrum SportsNetは、2026-27季の残りの放映権料を支払わず、レギュラーシーズン終了をもって試合放送を終えると球団に通告した。年2億ドル規模の契約は2031-32季までのはずで、最初の未払いは12月31日になる見通し。レイカーズは声明で、ロサンゼルスへの約束から退こうとする動きだと反発した。",
-      "summaryEn": "Spectrum SportsNet, the Lakers' local broadcaster, told the team it will not pay rights fees for the rest of the 2026-27 season and will stop airing games after the regular season. The roughly $200 million annual deal was set to run through 2031-32, with the first missed payment due Dec. 31. The Lakers pushed back in a statement, calling it an attempt to walk away from a commitment to Los Angeles.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/sports-business/articles/lakers-hit-200m-tv-bombshell-003854449.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261215-gossip-durant-fan-phone",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
-      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
-      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
-      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T04:26:27+09:00",
-      "sourceName": "Heavy Sports",
-      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
-      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
-      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
-      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:54:06+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kawamura-adidas-pe",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
-      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
-      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
-      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:00:00+09:00",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
