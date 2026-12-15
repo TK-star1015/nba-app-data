@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261215-kings-interest-aaron-gordon-stein",
+      "level": "rumor",
+      "teams": [
+        "SAC",
+        "DEN"
+      ],
+      "headline": "キングス、ナゲッツのアーロン・ゴードンに関心か　パワーフォワード補強を狙う",
+      "headlineEn": "Kings have registered interest in Nuggets' Aaron Gordon",
+      "date": "2026-12-15",
+      "time": "23:32",
+      "ts": "2026-12-15T23:32:30+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "キングスがナゲッツのアーロン・ゴードンに関心を示したチームの一つだと、マーク・スタイン記者が報じた。キングスはパワーフォワードの補強を狙い、過去1週間でジュリアス・ランドルやナズ・リードとも名前が挙がっている。ナゲッツは2月11日のトレード期限までに何らかの動きをすると見られているが、ゴードンのような主力スターターを出すかは不明だ。",
+      "summaryEn": "The Kings are among the teams to have expressed interest in Nuggets forward Aaron Gordon, Marc Stein reports. Sacramento is looking to upgrade at power forward and has also been connected to Julius Randle and Naz Reid within the past week. Denver is increasingly viewed as likely to make a move before the February 11 deadline, but whether it would involve a starter like Gordon remains unclear."
+    },
+    {
+      "id": "gh-20261215-allstar-2027-us-vs-world-format",
+      "level": "reported",
+      "teams": [],
+      "headline": "2027年NBAオールスター、米国対世界方式が継続　ライジングスターズはルーキー対2年目に復活",
+      "headlineEn": "2027 NBA All-Star to keep U.S. vs. World format; Rookies vs. Sophomores returns",
+      "date": "2026-12-15",
+      "time": "22:47",
+      "ts": "2026-12-15T22:47:49+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-announces-return-of-us-vs-world-tournament-and-rookies-vs-sophomores-game-at-2027-all-star-weekend-134749328.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは2027年オールスター（フェニックス開催）で、米国対世界のトーナメント方式を2年連続で採用すると発表した。ライジングスターズは、2011年以来となるルーキー対2年目の形式が復活し、10人ずつの2チームが10分×4ピリオドで対戦する。オールスターは2月21日（米国時間）、ライジングスターズは2月19日（米国時間）に開催される。",
+      "summaryEn": "The NBA announced the U.S. vs. World tournament format will return for the 2027 All-Star Game in Phoenix for a second year. The Rising Stars game will revive the Rookies vs. Sophomores format for the first time since 2011, with two 10-player teams playing four 10-minute periods. The All-Star Game is Feb. 21 and Rising Stars Feb. 19 (U.S. time)."
+    },
+    {
       "id": "gh-20261215-2027-all-star-voting-open",
       "level": "reported",
       "teams": [],
@@ -32,6 +69,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "12月15日となり、今オフにFAとして契約した88選手が正式にトレード可能になったとHoops Rumorsが数えた。新しくトレード可能になった選手の一覧をまとめた記事で、今季移籍する見込みがほぼない選手も多く含まれている。",
       "summaryEn": "December 15 has arrived, and by Hoops Rumors' count, 88 players who signed as free agents this offseason have officially become eligible to be traded. The article lists the newly trade-eligible players, many of whom almost certainly are not going anywhere this season."
+    },
+    {
+      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
+      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
+      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
+      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T20:30:00+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261215-rss-davis-irving-trade-predictions",
@@ -262,30 +316,6 @@ window.NBA_FEED = {
       "summaryEn": "The Jazz's Jaren Jackson Jr. has been upgraded from questionable to available for Monday's game against Minnesota (Tuesday JST) with a torn right MCL. The update appeared in the NBA's official injury report (8:15 p.m. ET edition, Dec. 14), marking another step in Jackson Jr.'s return after he had recovered enough to be listed as questionable."
     },
     {
-      "id": "gh-20261215-lillard-doubtful-yang-out-camara-questionable-nuggets",
-      "date": "2026-12-15",
-      "time": "10:00",
-      "ts": "2026-12-15T10:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "POR"
-      ],
-      "headline": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良",
-      "headlineEn": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets with right calf injury management / Hansen Yang out with left ankle sprain / Toumani Camara questionable with illness",
-      "summary": "右ふくらはぎの負傷管理で13日（日）ホークス戦を欠場したブレイザーズのデイミアン・リラードは、16日（水）ナゲッツ戦（米15日）に向けて出場困難（ダウトフル）に格上げされた。左足首捻挫から前戦で出場可能となっていたヤン・ハンセンは同戦の欠場が決まり、トゥマニ・カマラは体調不良で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後8時版）で掲載された。",
-      "summaryEn": "Trail Blazers guard Damian Lillard, who missed Sunday's game against Atlanta (JST) with right calf injury management, has been upgraded to doubtful for Tuesday's game against Denver (Wednesday JST). Hansen Yang, who had been available for the previous game after a left ankle sprain, is out for Tuesday, and Toumani Camara is questionable with an illness. The statuses were listed in the NBA's official injury report (8 p.m. ET edition, Dec. 14).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
-      "top": false,
-      "roomHeads": {
-        "POR": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良"
-      },
-      "roomHeadsEn": {
-        "POR": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets / Hansen Yang out / Toumani Camara questionable"
-      }
-    },
-    {
       "id": "gh-20261215-spectrum-sportsnet-stopping-lakers-payments",
       "level": "reported",
       "teams": [
@@ -312,6 +342,30 @@ window.NBA_FEED = {
           "url": "https://www.espn.com/nba/story/_/id/50784841/spectrum-sportsnet-plans-sever-contract-lakers-rsn-provider-season"
         }
       ]
+    },
+    {
+      "id": "gh-20261215-lillard-doubtful-yang-out-camara-questionable-nuggets",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "ts": "2026-12-15T10:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良",
+      "headlineEn": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets with right calf injury management / Hansen Yang out with left ankle sprain / Toumani Camara questionable with illness",
+      "summary": "右ふくらはぎの負傷管理で13日（日）ホークス戦を欠場したブレイザーズのデイミアン・リラードは、16日（水）ナゲッツ戦（米15日）に向けて出場困難（ダウトフル）に格上げされた。左足首捻挫から前戦で出場可能となっていたヤン・ハンセンは同戦の欠場が決まり、トゥマニ・カマラは体調不良で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後8時版）で掲載された。",
+      "summaryEn": "Trail Blazers guard Damian Lillard, who missed Sunday's game against Atlanta (JST) with right calf injury management, has been upgraded to doubtful for Tuesday's game against Denver (Wednesday JST). Hansen Yang, who had been available for the previous game after a left ankle sprain, is out for Tuesday, and Toumani Camara is questionable with an illness. The statuses were listed in the NBA's official injury report (8 p.m. ET edition, Dec. 14).",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
+      "top": false,
+      "roomHeads": {
+        "POR": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良"
+      },
+      "roomHeadsEn": {
+        "POR": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets / Hansen Yang out / Toumani Camara questionable"
+      }
     },
     {
       "id": "gh-20261215-lamelo-ball-available-maluach-peat-beringer",
@@ -575,6 +629,23 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
+      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
+      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
+      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T07:29:38+09:00",
+      "sourceName": "WVBO-FM",
+      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261215-lamelo-ball-trending-return-jazz",
       "level": "reported",
       "teams": [
@@ -602,6 +673,23 @@ window.NBA_FEED = {
         "MIN": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups",
         "ORL": "Paolo Banchero still has no return timetable, doing on-court work without contact"
       }
+    },
+    {
+      "id": "gh-20261215-gossip-harden-cavs-meeting",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
+      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
+      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
+      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T06:23:42+09:00",
+      "sourceName": "theScore",
+      "url": "https://cms.thescore.com/nba/news/3684217",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261215-bronny-james-out-pelicans-illness",
@@ -667,24 +755,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261215-bennedict-mathurin-karlo-matkovic-out-lakers",
-      "date": "2026-12-15",
-      "time": "05:45",
-      "ts": "2026-12-15T05:45:00+09:00",
-      "headline": "ベネディクト・マサリン、15日（火）レイカーズ戦も欠場へ　左足底筋膜炎／カルロ・マトコビッチも欠場　左アキレス腱炎",
-      "headlineEn": "Bennedict Mathurin and Karlo Matkovic out Monday at Lakers with left plantar fasciitis and left Achilles tendinitis",
-      "summary": "ペリカンズのベネディクト・マサリンは左足底筋膜炎、カルロ・マトコビッチは左アキレス腱炎のため、14日（月）キングス戦に続き米月曜（日本時間15日火曜）のレイカーズ戦も欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後3時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "The Pelicans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles tendinitis) were newly listed as out for Monday's game at the Lakers (Tuesday JST), after also missing Sunday's game at Sacramento. The listings appeared in the NBA's official injury report (3:45 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_45PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "teams": [
-        "NOP"
-      ]
-    },
-    {
       "id": "gh-20261215-jaylen-brown-targeting-thursday-return",
       "level": "reported",
       "teams": [
@@ -711,6 +781,24 @@ window.NBA_FEED = {
           "label": "Hoops Rumors",
           "url": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html"
         }
+      ]
+    },
+    {
+      "id": "gh-20261215-bennedict-mathurin-karlo-matkovic-out-lakers",
+      "date": "2026-12-15",
+      "time": "05:45",
+      "ts": "2026-12-15T05:45:00+09:00",
+      "headline": "ベネディクト・マサリン、15日（火）レイカーズ戦も欠場へ　左足底筋膜炎／カルロ・マトコビッチも欠場　左アキレス腱炎",
+      "headlineEn": "Bennedict Mathurin and Karlo Matkovic out Monday at Lakers with left plantar fasciitis and left Achilles tendinitis",
+      "summary": "ペリカンズのベネディクト・マサリンは左足底筋膜炎、カルロ・マトコビッチは左アキレス腱炎のため、14日（月）キングス戦に続き米月曜（日本時間15日火曜）のレイカーズ戦も欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後3時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Pelicans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles tendinitis) were newly listed as out for Monday's game at the Lakers (Tuesday JST), after also missing Sunday's game at Sacramento. The listings appeared in the NBA's official injury report (3:45 p.m. ET edition, Dec. 14), with no absence timeline or return outlook given.",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_03_45PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "level": "official",
+      "category": "怪我",
+      "top": false,
+      "teams": [
+        "NOP"
       ]
     },
     {
@@ -770,6 +858,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "Andscapeのマーク・J・スピアーズ記者が、トレードで加入したマイケル・ポーターJr.とザイオン・ウィリアムソンの新コンビを特集した。ポーターJr.はペリカンズデビュー戦で球団記録の28得点を挙げ、「ザイオンのような選手とプレーしたことがない。お互いのゲームが補完し合う」と語った。ウィリアムソンも新生ペリカンズの構成を気に入っているとし、ジョー・デュマーズ氏への感謝を語った。今季26試合中23試合に出場し、平均23.1得点5.7リバウンド3.1アシストを記録している。",
       "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
+    },
+    {
+      "id": "gh-20261215-gossip-durant-fan-phone",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
+      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
+      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
+      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T04:26:27+09:00",
+      "sourceName": "Heavy Sports",
+      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261215-sengun-questionable-vanvleet-out-knicks",
@@ -874,25 +979,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
-      "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
-      "date": "2026-12-15",
-      "time": "01:00",
-      "ts": "2026-12-15T01:00:24+09:00",
-      "sourceName": "バスケットカウント",
-      "url": "https://basket-count.com/article/detail/282114",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
-      "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
-    },
-    {
       "id": "gh-20261215-miles-mcbride-soreness-evaluating-options",
       "level": "reported",
       "teams": [
@@ -910,6 +996,25 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの痛みを抱え、今後の対応を検討しており、15日（火）のロケッツ戦も欠場して2試合連続の欠場となる見通し。昨季は同じ部位の手術で約2か月欠場していた。延長契約の合意にも至らない見通しで、来夏にフリーエージェントになる可能性が報じられている。",
       "summaryEn": "Knicks guard Miles McBride is experiencing soreness from his sports hernia and evaluating his options, and he is set to miss a second straight game Tuesday against the Rockets. He missed about two months last season after surgery on the same injury. He is also not expected to reach an extension agreement with New York, which would make him a free agent next summer."
+    },
+    {
+      "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
+      "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
+      "date": "2026-12-15",
+      "time": "01:00",
+      "ts": "2026-12-15T01:00:24+09:00",
+      "sourceName": "バスケットカウント",
+      "url": "https://basket-count.com/article/detail/282114",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
+      "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
     },
     {
       "id": "gh-20261215-daron-holmes-recalled-nuggets",
@@ -1008,23 +1113,6 @@ window.NBA_FEED = {
       "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
     },
     {
-      "id": "gh-20261215-gossip-durant-fan-phone",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
-      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
-      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
-      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T04:26:27+09:00",
-      "sourceName": "Heavy Sports",
-      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261215-gossip-davis-celtics-announcers",
       "level": "gossip",
       "teams": [
@@ -1042,23 +1130,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261215-gossip-harden-cavs-meeting",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
-      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
-      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
-      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T06:23:42+09:00",
-      "sourceName": "theScore",
-      "url": "https://cms.thescore.com/nba/news/3684217",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261215-gossip-barkley-the-view",
       "level": "gossip",
       "teams": [],
@@ -1073,36 +1144,19 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
+      "id": "gh-20261214-gossip-curry-book-fairs",
       "level": "gossip",
       "teams": [
-        "MIN"
+        "GSW"
       ],
-      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
-      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
-      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
-      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T20:30:00+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
-      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
-      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
-      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T07:29:38+09:00",
-      "sourceName": "WVBO-FM",
-      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
+      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
+      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
+      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
+      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T23:00:00+09:00",
+      "sourceName": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
       "genre": "ほのぼの",
       "top": false
     },
@@ -1127,6 +1181,59 @@ window.NBA_FEED = {
       "summaryEn": "Celtics center Mitchell Robinson played in New York on Sunday for the first time since leaving the Knicks in free agency and repeatedly said afterward that the Knicks 'kicked me out of New York.' He also said it 'ended with a championship' and that he has no hard feelings. New York could not afford to re-sign him while staying out of the second apron, and Robinson joined Boston on a three-year, $47.4 million deal."
     },
     {
+      "id": "gh-20261214-gossip-kuzma-clothes-300k",
+      "level": "gossip",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
+      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
+      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
+      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T21:48:51+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
+      "level": "gossip",
+      "teams": [
+        "LAC",
+        "CLE"
+      ],
+      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
+      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
+      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
+      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T19:55:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "BKN"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
+      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
+      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
+      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T14:17:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261214-rss-atlantic-notes-brunson",
       "level": "rumor",
       "provisional": true,
@@ -1146,6 +1253,24 @@ window.NBA_FEED = {
       "top": false,
       "summary": "13勝12敗で直近7試合で6敗のニックスでは、ジェイレン・ブランソンのクラッチ場面での不振が目立ち、今季はFG38.1％、3ポイント28.7％にとどまっている。マイク・ブラウンHCは「シュートを打ち続けるべきだ」とし、ブランソンへの信頼を強調した。ラプターズではジャコビー・ウォルターが先発に復帰して21得点を記録し、23日ぶりに復帰したRJ・バレットはスコッティ・バーンズの好調ぶりを踏まえた役割を語った。東1位の76ersは本拠地でブーイングを受け、ニック・ナースHCもチームの出来を認めた。",
       "summaryEn": "The Knicks are 13-12 and have lost six of their last seven, with Jalen Brunson's clutch struggles standing out as he shoots 38.1% from the field and 28.7% from three in clutch situations this season. Coach Mike Brown said Brunson has to keep shooting and emphasized his faith in him. For Toronto, Ja'Kobe Walter returned to the starting lineup and scored 21 points, while RJ Barrett, back after 23 days out, discussed his role alongside the in-form Scottie Barnes. The East-leading Sixers were booed at home, and coach Nick Nurse agreed with fans' assessment of the performance."
+    },
+    {
+      "id": "gh-20261214-gossip-ausar-thompson-ejection",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "IND"
+      ],
+      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
+      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
+      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
+      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T12:25:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261214-rui-hachimura-14pts-spurs",
@@ -1198,6 +1323,23 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
+      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
+      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
+      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:54:06+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261214-bennedict-mathurin-out-kings",
       "date": "2026-12-14",
       "time": "10:00",
@@ -1214,6 +1356,23 @@ window.NBA_FEED = {
       "teams": [
         "NOP"
       ]
+    },
+    {
+      "id": "gh-20261214-gossip-kawamura-adidas-pe",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
+      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
+      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
+      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:00:00+09:00",
+      "sourceName": "MANTANWEB",
+      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261214-rss-pacific-notes-kings-murray",
@@ -1233,6 +1392,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
       "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
+    },
+    {
+      "id": "gh-20261214-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
+      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
+      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
+      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T09:21:18+09:00",
+      "sourceName": "TotalProSports",
+      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
@@ -1617,6 +1793,24 @@ window.NBA_FEED = {
       "minor": true
     },
     {
+      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "CLE"
+      ],
+      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
+      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
+      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
+      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T02:40:48+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261214-bulls-sign-drew-peterson",
       "date": "2026-12-14",
       "time": "02:17",
@@ -1737,77 +1931,6 @@ window.NBA_FEED = {
       "minor": true
     },
     {
-      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "BKN"
-      ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
-      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
-      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
-      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T14:17:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-ausar-thompson-ejection",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "IND"
-      ],
-      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
-      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
-      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
-      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T12:25:07+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-lebron-hole-in-one",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、ゴルフでホールインワン　歓喜のダッシュが拡散",
-      "headlineEn": "LeBron James hits hole-in-one, sprints in celebration",
-      "summary": "マジック戦翌日にゴルフ場を訪れたレブロン・ジェームズは、グラント・ヒルら友人たちの前でホールインワンを達成。フェアウェイを駆け出す歓喜の動画がSNSで拡散した。",
-      "summaryEn": "A day after facing Orlando, LeBron James hit a hole-in-one on the golf course in front of friends including Grant Hill. Video of him sprinting down the fairway in celebration spread on social media.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T09:21:18+09:00",
-      "sourceName": "TotalProSports",
-      "url": "https://www.totalprosports.com/nba/philadelphia-76ers/lebron-james-hole-in-one-golf-video-celebration/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-lendeborg-terrible-fanbase",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "CLE"
-      ],
-      "headline": "ヤクセル・レンデボルグ、自軍にブーイングしたキャブスファンを「ひどいファンベース」と批判",
-      "headlineEn": "Yaxel Lendeborg calls Cavs fans who booed their own team a 'terrible fan base'",
-      "summary": "ウォリアーズのルーキー、ヤクセル・レンデボルグは、終盤に自軍へブーイングしたキャバリアーズファンについて「ひどいファンベースだ」と批判した。良い時も悪い時も一緒にいるべきだとし、「ひどいことだ」と語った。",
-      "summaryEn": "Warriors rookie Yaxel Lendeborg criticized Cavaliers fans who booed their own team late in the game, calling them a 'terrible fan base.' He said fans should stick together through thick and thin, adding, 'That's messed up.'",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T02:40:48+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-yaxel-lendeborg-has-strong-words-cavaliers-fans-after-learning-cleveland-crowd-boo-its-own-team-during-another-loss",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261214-gossip-da-silva-lebron-clip-deleted",
       "level": "gossip",
       "teams": [
@@ -1857,92 +1980,6 @@ window.NBA_FEED = {
       "sourceName": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-clipboard-fans-react/",
       "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
-      "level": "gossip",
-      "teams": [
-        "LAC",
-        "CLE"
-      ],
-      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
-      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
-      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
-      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T19:55:09+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kuzma-clothes-300k",
-      "level": "gossip",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
-      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
-      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
-      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T21:48:51+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
-      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
-      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
-      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:54:06+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kawamura-adidas-pe",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
-      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
-      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
-      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:00:00+09:00",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-curry-book-fairs",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
-      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
-      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
-      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T23:00:00+09:00",
-      "sourceName": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
-      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -2522,6 +2559,6 @@ window.NBA_FEED = {
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T23:21:00+09:00",
+  "updatedAt": "2026-12-15T23:36:15+09:00",
   "version": 1
 };
