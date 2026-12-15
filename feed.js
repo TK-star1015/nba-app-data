@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-lillard-doubtful-yang-out-camara-questionable-nuggets",
+   "date": "2026-12-15",
+   "time": "10:00",
+   "ts": "2026-12-15T10:00:00+09:00",
+   "level": "official",
+   "category": "怪我",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良",
+   "headlineEn": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets with right calf injury management / Hansen Yang out with left ankle sprain / Toumani Camara questionable with illness",
+   "summary": "右ふくらはぎの負傷管理で13日（日）ホークス戦を欠場したブレイザーズのデイミアン・リラードは、16日（水）ナゲッツ戦（米15日）に向けて出場困難（ダウトフル）に格上げされた。左足首捻挫から前戦で出場可能となっていたヤン・ハンセンは同戦の欠場が決まり、トゥマニ・カマラは体調不良で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月14日午後8時版）で掲載された。",
+   "summaryEn": "Trail Blazers guard Damian Lillard, who missed Sunday's game against Atlanta (JST) with right calf injury management, has been upgraded to doubtful for Tuesday's game against Denver (Wednesday JST). Hansen Yang, who had been available for the previous game after a left ankle sprain, is out for Tuesday, and Toumani Camara is questionable with an illness. The statuses were listed in the NBA's official injury report (8 p.m. ET edition, Dec. 14).",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_00PM.pdf",
+   "top": false,
+   "roomHeads": {
+    "POR": "デイミアン・リラード、16日（水）ナゲッツ戦は出場困難へ格上げ　右ふくらはぎ／ヤン・ハンセンは欠場へ　左足首捻挫／トゥマニ・カマラは出場微妙　体調不良"
+   },
+   "roomHeadsEn": {
+    "POR": "Damian Lillard upgraded to doubtful Tuesday vs. Nuggets / Hansen Yang out / Toumani Camara questionable"
+   }
+  },
+  {
    "id": "gh-20261215-lamelo-ball-available-maluach-peat-beringer",
    "level": "official",
    "teams": [
@@ -2823,6 +2847,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T10:06:28+09:00",
+ "updatedAt": "2026-12-15T10:07:42+09:00",
  "version": 1
 };
