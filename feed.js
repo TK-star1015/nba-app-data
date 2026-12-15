@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261216-lillard-blood-clot-fitness-panel",
+   "level": "reported",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、右ふくらはぎに新たな血栓の可能性　NBAの出場可否審査パネルの審査中、判断は近く",
+   "headlineEn": "Damian Lillard under review by NBA fitness-to-play panel for possible new blood clot in right calf, decision expected soon",
+   "date": "2026-12-16",
+   "time": "04:59",
+   "ts": "2026-12-16T04:59:26+09:00",
+   "sourceName": "X",
+   "url": "https://x.com/ShamsCharania/status/2132928538903032245",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": true,
+   "summary": "ポートランドのデイミアン・リラードは、2025年に問題となったのと同じ右ふくらはぎに新たな血栓ができている可能性について、NBAの出場可否審査パネル（fitness to play panel）の審査を受けていると、関係者の話としてShams CharaniaがESPNに伝えた。リラードはほぼ直近3週間欠場が続いており、関係者全員が慎重を期す中、クリアランスの判断は近く出る見込みだという。",
+   "summaryEn": "Portland's Damian Lillard is under review by the NBA's fitness-to-play panel for the possibility of a new blood clot in the same right calf that was an issue in 2025, sources told ESPN's Shams Charania. Lillard has missed nearly the last three weeks, and a decision on his clearance is expected soon as all parties exercise caution."
+  },
+  {
    "id": "gh-20261216-kings-chris-kelly-stake-sale",
    "level": "rumor",
    "teams": [
@@ -2720,6 +2739,7 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T05:06:33+09:00",
+ "updatedAt": "2026-12-16T05:16:57+09:00",
  "version": 1
-};
+}
+;
