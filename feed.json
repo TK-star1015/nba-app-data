@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "id": "gh-20261215-jaren-jackson-jr-available-timberwolves",
+   "level": "official",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ジャレン・ジャクソンJr.、15日（火）ティンバーウルブズ戦は出場可能へ　右膝MCL断裂",
+   "headlineEn": "Jaren Jackson Jr. available Monday vs. Timberwolves with torn right MCL",
+   "date": "2026-12-15",
+   "time": "10:15",
+   "ts": "2026-12-15T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ジャズのジャレン・ジャクソンJr.は、右膝MCL断裂で出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のティンバーウルブズ戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後8時15分版）によるもので、出場微妙まで回復していたジャクソンJr.の復帰に向けた格上げとなる。",
+   "summaryEn": "The Jazz's Jaren Jackson Jr. has been upgraded from questionable to available for Monday's game against Minnesota (Tuesday JST) with a torn right MCL. The update appeared in the NBA's official injury report (8:15 p.m. ET edition, Dec. 14), marking another step in Jackson Jr.'s return after he had recovered enough to be listed as questionable."
+  },
+  {
    "id": "gh-20261215-lillard-doubtful-yang-out-camara-questionable-nuggets",
    "date": "2026-12-15",
    "time": "10:00",
@@ -2847,6 +2865,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T10:07:42+09:00",
+ "updatedAt": "2026-12-15T10:22:04+09:00",
  "version": 1
 }
