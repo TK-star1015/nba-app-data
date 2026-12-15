@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T08:15:00+09:00",
- "edition": "2026-12-15_06_15PM",
+ "updatedAt": "2026-12-16T08:30:00+09:00",
+ "edition": "2026-12-15_06_30PM",
  "teams": {
   "SAS": [
    {
@@ -10,6 +10,14 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-16"
+   },
+   {
+    "name": "ディラン・ハーパー",
+    "nameEn": "Dylan Harper",
+    "status": "Out",
+    "reason": "Right Ankle Soreness",
+    "reasonJa": "右足首の痛み",
     "lastSeen": "2026-12-16"
    },
    {
@@ -31,14 +39,6 @@
     "lastSeen": "2026-12-16",
     "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
-   },
-   {
-    "name": "ディラン・ハーパー",
-    "nameEn": "Dylan Harper",
-    "status": "Questionable",
-    "reason": "Right Ankle Soreness",
-    "reasonJa": "右足首の痛み",
-    "lastSeen": "2026-12-16"
    }
   ],
   "CLE": [
