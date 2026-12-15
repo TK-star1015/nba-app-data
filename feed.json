@@ -71,7 +71,13 @@
       "category": "トレード",
       "top": false,
       "summary": "マーク・スタイン記者によると、76ersがアンソニー・デイビス獲得に動く可能性のある「注目チーム」として浮上した。サラリーを合わせる材料としてジョエル・エンビードを出す案が考えられるが、エンビードの契約はプレーヤーオプションで1年長く、ウィザーズは引き受ける対価に1巡目指名権2本を求めると見られている。76ersがトレード可能な1巡目指名権は2033年の1本のみとされる。",
-      "summaryEn": "According to Marc Stein, the 76ers have emerged as a team to watch for a potential Anthony Davis trade. Joel Embiid could be offered as a salary match, though his deal runs an extra year due to a player option, and the Wizards are believed to want two first-round picks to take on his contract. Philadelphia has only one tradeable first-round pick, in 2033."
+      "summaryEn": "According to Marc Stein, the 76ers have emerged as a team to watch for a potential Anthony Davis trade. Joel Embiid could be offered as a salary match, though his deal runs an extra year due to a player option, and the Wizards are believed to want two first-round picks to take on his contract. Philadelphia has only one tradeable first-round pick, in 2033.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html"
+        }
+      ]
     },
     {
       "id": "gh-20261215-collin-gillespie-ankle-exit-hawks",
@@ -2599,6 +2605,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T22:21:05+09:00",
+  "updatedAt": "2026-12-15T22:36:00+09:00",
   "version": 1
 }
