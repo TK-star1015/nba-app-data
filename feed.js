@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261216-alex-sarr-questionable-celtics",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アレックス・サール、17日（木）セルティックス戦は出場微妙　左足の炎症／痛み",
+      "headlineEn": "Alex Sarr questionable Wednesday vs. Celtics with left foot inflammation/soreness",
+      "date": "2026-12-16",
+      "time": "06:45",
+      "ts": "2026-12-16T06:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアレックス・サールは、17日（木）セルティックス戦（米16日）について左足の炎症／痛みで出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後4時45分版）で新たに掲載されたもので、試合は日本時間17日午前9時開始予定となっている。",
+      "summaryEn": "Wizards center Alex Sarr has been listed as questionable for Wednesday's game at Boston (Thursday JST) due to left foot inflammation/soreness. He was newly added in the NBA's official injury report (4:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 7 p.m. ET Wednesday."
+    },
+    {
       "id": "gh-20261216-warriors-shopping-porzingis-contract-shams",
       "level": "rumor",
       "teams": [
@@ -2598,6 +2616,7 @@ window.NBA_FEED = {
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T06:36:08+09:00",
+  "updatedAt": "2026-12-16T06:53:09+09:00",
   "version": 1
-};
+}
+;
