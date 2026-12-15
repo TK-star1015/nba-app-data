@@ -2683,6 +2683,24 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261216-rss-espn-trade-eligible-players",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ボビー・マークス記者、2026-27季にトレード可能な全選手と移籍できない選手を一覧化",
+   "headlineEn": "Bobby Marks lists every player eligible to be traded in 2026-27",
+   "date": "2026-12-16",
+   "time": "05:14",
+   "ts": "2026-12-16T05:14:37+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
+   "reporter": "Bobby Marks",
+   "category": "トレード",
+   "top": false,
+   "summary": "ESPNのボビー・マークス記者が、トレードシーズンの本格化を受けて2026-27季にトレード可能な選手と、移籍できない選手を全チーム分一覧化した。12月15日の解禁で多くの今オフFA契約選手が動かせるようになった。",
+   "summaryEn": "With trade season underway, ESPN's Bobby Marks listed every player who can and cannot be moved in 2026-27, after the Dec. 15 date made many offseason free-agent signings trade-eligible."
   }
  ],
  "retracted": [
@@ -2739,7 +2757,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T05:16:57+09:00",
+ "updatedAt": "2026-12-16T05:21:11+09:00",
  "version": 1
-}
-;
+};
