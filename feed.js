@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-lamelo-ball-available-maluach-peat-beringer",
+   "level": "official",
+   "teams": [
+    "MIN",
+    "PHX"
+   ],
+   "headline": "ラメロ・ボール、15日（火）ジャズ戦は出場可能へ　左足首捻挫／ジョアン・ベリンガーも出場可能へ　左膝捻挫／カマン・マルアチ、15日（火）ホークス戦は出場可能へ　左足首捻挫／コア・ピートは欠場へ　左足首の痛み",
+   "headlineEn": "LaMelo Ball available Monday at Jazz with left ankle sprain; Joan Beringer also available with left knee sprain / Khaman Maluach available Monday vs. Hawks with left ankle sprain; Koa Peat out with left ankle soreness",
+   "date": "2026-12-15",
+   "time": "09:45",
+   "ts": "2026-12-15T09:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_07_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ティンバーウルブズのラメロ・ボールは、左足首捻挫で出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のジャズ戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後7時45分版）によるもので、ボールは左足首捻挫で7試合連続欠場していた。ジョアン・ベリンガーも左膝捻挫で出場微妙とされていた同戦で出場可能に格上げされた。\nサンズのカマン・マルアチは、左足首捻挫で出場微妙とされていた米月曜（日本時間15日火曜）のホークス戦について、出場可能に格上げされた。同レポートによるもので、コア・ピートは左足首の痛みで出場微妙から欠場（アウト）に変更された。ピートの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Timberwolves' LaMelo Ball has been upgraded from questionable to available for Monday's game at Utah (Tuesday JST) with a left ankle sprain. The update appeared in the NBA's official injury report (7:45 p.m. ET edition, Dec. 14); Ball had missed seven straight games with the sprain. Joan Beringer, who had been questionable with a left knee sprain, was also upgraded to available for the same game.\nThe Suns' Khaman Maluach has been upgraded from questionable to available for Monday's game against Atlanta (Tuesday JST) with a left ankle sprain. In the same report, Koa Peat was downgraded from questionable to out with left ankle soreness, with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "MIN": "ラメロ・ボール、15日（火）ジャズ戦は出場可能へ　左足首捻挫／ジョアン・ベリンガーも出場可能へ　左膝捻挫",
+    "PHX": "カマン・マルアチ、15日（火）ホークス戦は出場可能へ　左足首捻挫／コア・ピートは欠場へ　左足首の痛み"
+   },
+   "roomHeadsEn": {
+    "MIN": "LaMelo Ball available Monday at Jazz with left ankle sprain; Joan Beringer also available with left knee sprain",
+    "PHX": "Khaman Maluach available Monday vs. Hawks with left ankle sprain; Koa Peat out with left ankle soreness"
+   }
+  },
+  {
    "id": "gh-20261215-sengun-out-draymond-green-dort-available",
    "level": "official",
    "teams": [
@@ -2772,6 +2799,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T09:36:54+09:00",
+ "updatedAt": "2026-12-15T09:51:20+09:00",
  "version": 1
 };
