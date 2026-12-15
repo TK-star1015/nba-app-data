@@ -2844,6 +2844,57 @@
           "url": "https://sports.yahoo.com/sports-business/articles/lakers-hit-200m-tv-bombshell-003854449.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261215-gossip-durant-fan-phone",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
+      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
+      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
+      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T04:26:27+09:00",
+      "sourceName": "Heavy Sports",
+      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
+      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
+      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
+      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:54:06+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kawamura-adidas-pe",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
+      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
+      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
+      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:00:00+09:00",
+      "sourceName": "MANTANWEB",
+      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -2900,6 +2951,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T11:21:14+09:00",
+  "updatedAt": "2026-12-15T11:23:58+09:00",
   "version": 1
 }
