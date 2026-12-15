@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261215-collin-gillespie-ankle-exit-hawks",
+   "level": "reported",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "コリン・ギレスピー、右足首を痛めてホークス戦を途中退場　ブッカーは数試合欠場の見通し",
+   "headlineEn": "Collin Gillespie exits vs. Hawks with right ankle injury; Booker expects him to miss a few games",
+   "date": "2026-12-15",
+   "time": "14:25",
+   "ts": "2026-12-15T14:25:41+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/collin-gillespie-ankle-scores-25-points-vs-atl",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンズのコリン・ギレスピーは15日（火）のホークス戦終盤、右足首を痛めて途中退場した。25得点・3ポイント7本を記録していた。デビン・ブッカーは、ギレスピーが数試合欠場することになるとの見通しを示した。正式な離脱期間は示されていない。",
+   "summaryEn": "Suns guard Collin Gillespie exited late in Monday's game against Atlanta with a right ankle injury after scoring 25 points with seven three-pointers. Devin Booker said he expects Gillespie to miss a few games. No official timeline has been given."
+  },
+  {
    "id": "gh-20261215-pj-washington-hand-xray-negative",
    "level": "reported",
    "teams": [
@@ -2691,6 +2710,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T14:06:44+09:00",
+ "updatedAt": "2026-12-15T14:37:33+09:00",
  "version": 1
 }
