@@ -19,6 +19,25 @@ window.NBA_FEED = {
    "summaryEn": "ESPN projected which teams are likely to land the No. 1 pick in the 2027 NBA draft lottery. The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick."
   },
   {
+   "id": "gh-20261216-nuggets-only-jokic-untouchable-shams",
+   "level": "rumor",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "ナゲッツで不可侵はニコラ・ヨキッチだけ、ジャマール・マレーも例外ではないとShams Charania記者",
+   "headlineEn": "Nuggets have made clear only Nikola Jokic is untouchable, including Jamal Murray, per Shams Charania",
+   "date": "2026-12-16",
+   "time": "05:26",
+   "ts": "2026-12-16T05:26:32+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-jamal-murray-trade-stance-shams/",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "Shams Charania記者はESPNのNBA Todayで、ナゲッツがリーグ全体に、ロスターで不可侵なのはニコラ・ヨキッチだけだと明確に伝えていると述べた。ジャマール・マレーもその例外ではなく、他球団の間で名前が話題に上っているという。一方でCharania記者は、マレーの対価は非常に高額になるうえ、ナゲッツはマレーを放出したがらないだろうとも述べた。アーロン・ゴードンとキャメロン・ジョンソンも動向を注視すべき選手として挙げられた。",
+   "summaryEn": "Shams Charania said on ESPN's NBA Today that the Nuggets have made it clear around the league that Nikola Jokic is the only untouchable player on the roster. Jamal Murray is not an exception, and his name has potentially been talked about among other teams. Charania added, however, that the price for Murray would be sky-high and that Denver would not want to trade him. Aaron Gordon and Cameron Johnson were also identified as players to watch."
+  },
+  {
    "id": "gh-20261216-rss-espn-trade-eligible-players",
    "level": "rumor",
    "provisional": true,
@@ -2558,6 +2577,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T05:36:51+09:00",
+ "updatedAt": "2026-12-16T05:45:59+09:00",
  "version": 1
 };
