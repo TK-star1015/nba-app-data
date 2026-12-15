@@ -21,44 +21,6 @@ window.NBA_FEED = {
       "summaryEn": "According to Marc Stein, the 76ers have emerged as a team to watch for a potential Anthony Davis trade. Joel Embiid could be offered as a salary match, though his deal runs an extra year due to a player option, and the Wizards are believed to want two first-round picks to take on his contract. Philadelphia has only one tradeable first-round pick, in 2033."
     },
     {
-      "id": "gh-20261215-daron-holmes-recalled-nuggets",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ダロン・ホームズ2世、Gリーグからナゲッツへリコール　22得点連発の後",
-      "headlineEn": "DaRon Holmes II recalled by Nuggets after back-to-back 22-point G League games",
-      "date": "2026-12-15",
-      "time": "00:43",
-      "ts": "2026-12-15T00:43:51+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/daron-holmes-news-recalled-to-nba-543508",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ナゲッツはダロン・ホームズ2世をGリーグのグランドラピッズ・ゴールドから呼び戻した。ホームズはGリーグで22得点の試合を続けていた。ナゲッツではニコラ・ヨキッチとマービン・バグリーの後ろのローテーションで、出場機会は限られる見通し。",
-      "summaryEn": "The Nuggets recalled DaRon Holmes II from the G League's Grand Rapids Gold. Holmes is coming off a couple of 22-point performances with the Gold. He sits behind Nikola Jokic and Marvin Bagley in Denver's rotation, so his minutes figure to remain occasional."
-    },
-    {
-      "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
-      "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
-      "date": "2026-12-15",
-      "time": "01:00",
-      "ts": "2026-12-15T01:00:24+09:00",
-      "sourceName": "バスケットカウント",
-      "url": "https://basket-count.com/article/detail/282114",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
-      "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
-    },
-    {
       "id": "gh-20261215-collin-gillespie-ankle-exit-hawks",
       "level": "reported",
       "teams": [
@@ -76,6 +38,35 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "サンズのコリン・ギレスピーは15日（火）のホークス戦終盤、右足首を痛めて途中退場した。25得点・3ポイント7本を記録していた。デビン・ブッカーは、ギレスピーが数試合欠場することになるとの見通しを示した。正式な離脱期間は示されていない。",
       "summaryEn": "Suns guard Collin Gillespie exited late in Monday's game against Atlanta with a right ankle injury after scoring 25 points with seven three-pointers. Devin Booker said he expects Gillespie to miss a few games. No official timeline has been given."
+    },
+    {
+      "id": "gh-20261215-luka-doncic-workout-road-trip",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "LAL",
+        "GSW"
+      ],
+      "minor": true,
+      "headline": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
+      "headlineEn": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
+      "date": "2026-12-15",
+      "time": "13:55",
+      "ts": "2026-12-15T13:55:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
+      "reporter": "Dan Woike",
+      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの打撲で2試合連続で欠場した。ワークアウトを行う予定で、J・J・レディックHCは、17日（木）からの3連戦の遠征中に復帰できることに期待を示している。遠征はウルブズとの2試合とナゲッツ戦で構成される。\nウォリアーズのドレイモンド・グリーンは、2試合の欠場から復帰した後、右肩の負傷について週末に注射を受けたと明かした。肩は先週の試合前に固まり、その後悪化したという。グリーンは完治していないと認めつつ、痛みの管理が中心の段階として出場を続ける意向を示した。",
+      "summaryEn": "Lakers star Luka Doncic missed a second consecutive game due to a calf contusion. He is scheduled to work out on Tuesday, and head coach JJ Redick said the team is hopeful he will play during the upcoming three-game road trip, which includes two games in Minnesota and a visit to Denver.\nWarriors forward Draymond Green said after returning from a two-game absence that he received an injection over the weekend for his right shoulder, which had locked up before a game last week and worsened afterward. Green said the issue has not cleared up, but described it as pain management and said he intends to play through it.",
+      "top": false,
+      "roomHeads": {
+        "LAL": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
+        "GSW": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ"
+      },
+      "roomHeadsEn": {
+        "LAL": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
+        "GSW": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain / Draymond Green received injection for right shoulder, plans to play through pain"
+      }
     },
     {
       "id": "gh-20261215-pj-washington-hand-xray-negative",
@@ -97,6 +88,34 @@ window.NBA_FEED = {
       "summaryEn": "Mavericks forward P.J. Washington had X-rays on his left hand after being ejected late against the Bucks following a scuffle with Ryan Rollins, and the results came back negative. The injury report ahead of the next game against the Nets should clarify his status."
     },
     {
+      "id": "gh-20261215-rss-southwest-notes-cisse-coward",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL",
+        "MEM"
+      ],
+      "headline": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」／セドリック・カワード、自己最多44得点でオールスター候補論も",
+      "headlineEn": "Moussa Cisse not looking for \"handouts\" amid limited role / Cedric Coward scores career-high 44 as All-Star case builds",
+      "date": "2026-12-15",
+      "time": "12:44",
+      "ts": "2026-12-15T12:44:23+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-cisse-rockets-coward-gillespie.html",
+      "category": "分析",
+      "top": false,
+      "summary": "マーベリックスのムーサ・シセは今季13試合で合計45分しか出場しておらず、昨季の平均13.9分から大きく減っている。シセは「施しは求めていない」としつつ、ここまで出場が少ないとは想定していなかったと語った。ダスティ・メイHCは、フロントコートの層の厚さによるもので、シセ自身の問題ではないと説明した。\nグリズリーズのセドリック・カワードは15日（火）のウォリアーズ戦で自己最多の44得点を記録し、135-129の勝利に貢献した。地元紙のコラムニストは、カワードが今冬のオールスター候補の議論に入るべきだと主張している。",
+      "summaryEn": "Mavericks big man Moussa Cisse has played just 45 total minutes across 13 appearances this season, down sharply from 13.9 minutes per game last season. Cisse said he is not looking for \"handouts\" but admitted he was not necessarily expecting to play so infrequently. Head coach Dusty May said the limited role is more about Dallas' frontcourt depth than anything Cisse is doing wrong.\nGrizzlies forward Cedric Coward scored a career-high 44 points in Monday's 135-129 win over Golden State. A local columnist contends Coward should at least be part of the All-Star conversation this winter.",
+      "roomHeads": {
+        "DAL": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」",
+        "MEM": "セドリック・カワード、自己最多44得点でオールスター候補論も"
+      },
+      "roomHeadsEn": {
+        "DAL": "Moussa Cisse not looking for \"handouts\" amid limited role",
+        "MEM": "Cedric Coward scores career-high 44 as All-Star case builds"
+      }
+    },
+    {
       "id": "gh-20261215-mohamed-diawara-calf-will-not-return-rockets",
       "level": "reported",
       "teams": [
@@ -114,29 +133,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ニックスのモハメド・ディアワラは15日（火）のロケッツ戦、前半に8分間出場した後、左ふくらはぎの負傷でこの試合には戻らないことが決まった。負傷の程度はまだ明らかになっていない。",
       "summaryEn": "Knicks forward Mohamed Diawara played eight minutes in the first half of Monday's game against the Rockets before being shut down with a left calf injury and ruled out for the remainder of the game. The severity of the injury remains unclear."
-    },
-    {
-      "id": "gh-20261215-joan-beringer-knee-will-not-return-jazz",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョアン・ベリンガー、左膝捻挫でジャズ戦は戻らず　復帰戦の前半で途中退場",
-      "headlineEn": "Joan Beringer will not return vs. Jazz with sprained left knee in return game",
-      "date": "2026-12-15",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news?playerNewsId=0000019d-4be8-d9a8-a9dd-fbe902bc0000",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ティンバーウルブズのジョアン・ベリンガーは、左膝捻挫による1試合の欠場から復帰した15日（火）のジャズ戦で、ハーフタイムにこの試合には戻らないことが発表された。8分間の出場で無得点、3リバウンド、1スティールだった。",
-      "summaryEn": "Timberwolves forward Joan Beringer returned Monday against the Jazz after a one-game absence with a sprained left knee, but the team announced at halftime that he would not return. He went scoreless with three rebounds and one steal in eight minutes.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines"
-        }
-      ]
     },
     {
       "id": "gh-20261215-darryn-peterson-limps-locker-room-timberwolves",
@@ -819,6 +815,25 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
+      "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
+      "date": "2026-12-15",
+      "time": "01:00",
+      "ts": "2026-12-15T01:00:24+09:00",
+      "sourceName": "バスケットカウント",
+      "url": "https://basket-count.com/article/detail/282114",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
+      "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
+    },
+    {
       "id": "gh-20261215-miles-mcbride-soreness-evaluating-options",
       "level": "reported",
       "teams": [
@@ -836,6 +851,25 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの痛みを抱え、今後の対応を検討しており、15日（火）のロケッツ戦も欠場して2試合連続の欠場となる見通し。昨季は同じ部位の手術で約2か月欠場していた。延長契約の合意にも至らない見通しで、来夏にフリーエージェントになる可能性が報じられている。",
       "summaryEn": "Knicks guard Miles McBride is experiencing soreness from his sports hernia and evaluating his options, and he is set to miss a second straight game Tuesday against the Rockets. He missed about two months last season after surgery on the same injury. He is also not expected to reach an extension agreement with New York, which would make him a free agent next summer."
+    },
+    {
+      "id": "gh-20261215-daron-holmes-recalled-nuggets",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ダロン・ホームズ2世、Gリーグからナゲッツへリコール　22得点連発の後",
+      "headlineEn": "DaRon Holmes II recalled by Nuggets after back-to-back 22-point G League games",
+      "date": "2026-12-15",
+      "time": "00:43",
+      "ts": "2026-12-15T00:43:51+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/daron-holmes-news-recalled-to-nba-543508",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ナゲッツはダロン・ホームズ2世をGリーグのグランドラピッズ・ゴールドから呼び戻した。ホームズはGリーグで22得点の試合を続けていた。ナゲッツではニコラ・ヨキッチとマービン・バグリーの後ろのローテーションで、出場機会は限られる見通し。",
+      "summaryEn": "The Nuggets recalled DaRon Holmes II from the G League's Grand Rapids Gold. Holmes is coming off a couple of 22-point performances with the Gold. He sits behind Nikola Jokic and Marvin Bagley in Denver's rotation, so his minutes figure to remain occasional."
     },
     {
       "id": "gh-20261215-rasheer-fleming-recalled-suns",
@@ -876,6 +910,29 @@ window.NBA_FEED = {
       "summaryEn": "Michael Porter Jr. scored 28 points against Sacramento in his Pelicans debut, setting a franchise record for a debut. Porter, on an expiring $40.8MM contract, is currently eligible for a three-year extension, and New Orleans is said to want a long-term deal. League sources believe the Pelicans would have to give up one of the first-round picks received from Brooklyn to unload Terance Mann's contract, with the price likely falling to multiple second-round picks if they wait until summer."
     },
     {
+      "id": "gh-20261215-joan-beringer-knee-will-not-return-jazz",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョアン・ベリンガー、左膝捻挫でジャズ戦は戻らず　復帰戦の前半で途中退場",
+      "headlineEn": "Joan Beringer will not return vs. Jazz with sprained left knee in return game",
+      "date": "2026-12-15",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news?playerNewsId=0000019d-4be8-d9a8-a9dd-fbe902bc0000",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズのジョアン・ベリンガーは、左膝捻挫による1試合の欠場から復帰した15日（火）のジャズ戦で、ハーフタイムにこの試合には戻らないことが発表された。8分間の出場で無得点、3リバウンド、1スティールだった。",
+      "summaryEn": "Timberwolves forward Joan Beringer returned Monday against the Jazz after a one-game absence with a sprained left knee, but the team announced at halftime that he would not return. He went scoreless with three rebounds and one steal in eight minutes.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines"
+        }
+      ]
+    },
+    {
       "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
       "level": "feature",
       "teams": [
@@ -905,6 +962,54 @@ window.NBA_FEED = {
       "ts": "2026-12-15T04:26:27+09:00",
       "sourceName": "Heavy Sports",
       "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-davis-celtics-announcers",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "BOS"
+      ],
+      "headline": "アンソニー・デイビス、セルティックス実況陣に怪我歴をいじられる　「ストリートクローズ」",
+      "headlineEn": "Celtics announcers troll Anthony Davis over injury history",
+      "summary": "ウィザーズ戦のセルティックス実況で、ドリュー・カーターとブライアン・スカラブリーニがアンソニー・デイビスの怪我の多さを「半分人間、半分シーズン」「ストリートクローズ」「デイ・トゥ・デイビス」と掛け合いでいじった。映像はSNSで拡散した。",
+      "summaryEn": "Celtics announcers Drew Carter and Brian Scalabrine trolled Anthony Davis over his injury history during the Wizards game, trading lines like 'Half man, half a season,' 'Street Clothes' and 'Day-to-Davis.' The clip circulated on social media.",
+      "date": "2026-12-15",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/15/sports/ex-laker-anthony-davis-trolled-by-celtics-announcers-over-injury-history/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-harden-cavs-meeting",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
+      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
+      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
+      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T06:23:42+09:00",
+      "sourceName": "theScore",
+      "url": "https://cms.thescore.com/nba/news/3684217",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-barkley-the-view",
+      "level": "gossip",
+      "teams": [],
+      "headline": "チャールズ・バークリー、「意地悪な女性たち」発言に『The View』司会陣が反撃",
+      "headlineEn": "'The View' co-hosts hit back at Charles Barkley's 'bitter women' dig",
+      "summary": "チャールズ・バークリーがポッドキャストで『The View』の司会陣を「意地悪な女性たち」と呼んだことに、番組側が放送で反応した。ウーピー・ゴールドバーグは「いつでもこの席に歓迎する。苦いのは私たちのチョコレートだけ」と返し、シャキール・オニールの煽り動画も流れた。",
+      "summaryEn": "'The View' co-hosts responded on air after Charles Barkley called them 'a bunch of bitter women' on a podcast. Whoopi Goldberg told him he was always welcome at the table and joked that the only bitter thing there was their chocolate, after a viral Shaquille O'Neal clip egged them on.",
+      "date": "2026-12-15",
+      "sourceName": "People",
+      "url": "https://people.com/the-view-co-hosts-react-charles-barkley-calling-bitter-women-sunny-hostin-whoopi-goldberg-12378632",
       "genre": "ドロドロ",
       "top": false
     },
@@ -2056,126 +2161,6 @@ window.NBA_FEED = {
       "summaryEn": "Hoops Rumors previewed the Thunder's trade market outlook. Missing Jalen Williams, Cason Wallace and Chet Holmgren to injuries, Oklahoma City has won just four of its last 14 games and sits at 12-12."
     },
     {
-      "id": "gh-20261213-grant-nelson-out-celtics",
-      "date": "2026-12-13",
-      "time": "06:45",
-      "ts": "2026-12-13T06:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "グラント・ネルソン、14日（月）セルティックス戦は欠場へ　右足首捻挫",
-      "headlineEn": "Grant Nelson out Sunday vs. Celtics with right ankle sprain",
-      "summary": "ネッツのグラント・ネルソンは、右足首捻挫のため米日曜（日本時間14日月曜）のセルティックス戦を欠場する。ネルソンは米木曜のペリカンズ戦で右足首を捻挫して途中退場しており、NBA公式インジャリーレポート（米東部時間12月12日午後4時45分版）で欠場として掲載された。離脱期間は未発表。",
-      "summaryEn": "The Nets' Grant Nelson will miss Sunday's game against Boston (Monday JST) with a right ankle sprain. Nelson left Thursday's game against New Orleans after spraining his right ankle and was listed as out in the NBA's official injury report (4:45 p.m. ET edition, Dec. 12). No absence timeline has been announced.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_45PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261213-gary-trent-jr-out-grizzlies",
-      "date": "2026-12-13",
-      "time": "06:00",
-      "ts": "2026-12-13T06:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "ゲイリー・トレントJr.、13日（日）グリズリーズ戦も欠場へ　左内転筋の痛み",
-      "headlineEn": "Gary Trent Jr. out Saturday vs. Grizzlies with left adductor soreness",
-      "summary": "バックスのゲイリー・トレントJr.が、左内転筋の痛みのため米土曜（日本時間13日日曜）のグリズリーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後4時版）で、出場微妙から欠場に変更された。11日（金）のラプターズ戦も同じ理由で欠場と発表されていた。",
-      "summaryEn": "The Bucks' Gary Trent Jr. will miss Saturday's game against Memphis (Sunday JST) with left adductor soreness. He was downgraded from questionable to out on the NBA's official injury report (4 p.m. ET edition, Dec. 12). He had also been ruled out of Friday's game against Toronto (JST) for the same reason.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_04_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "level": "rumor",
-      "date": "2026-12-13",
-      "time": "05:58",
-      "ts": "2026-12-13T05:58:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "reporter": "Jake Fischer",
-      "top": false,
-      "id": "gh-20261213-pelicans-porter-green-longterm-fischer",
-      "teams": [
-        "NOP",
-        "SAC",
-        "BKN",
-        "CHA",
-        "LAC"
-      ],
-      "category": "トレード",
-      "headline": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま／キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず／コン・カニップル、ハムストリング負傷から来週にも復帰の可能性／ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道／クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道",
-      "headlineEn": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates / Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer / Kon Knueppel could return next week from hamstring injury / Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price / Clippers believe they can land a first-round pick for Brook Lopez, per Fischer",
-      "summary": "ジェイク・フィッシャー記者によると、ペリカンズはマイケル・ポーターJr.とジェイレン・グリーンを長期契約で残す立場にある。ポーターJr.獲得後もハーブ・ジョーンズとベネディクト・マサリンが有力な放出候補である方針は変わらず、球団はザイオン・ウィリアムソンを中心に据える姿勢を維持しているという。\nジェイク・フィッシャー記者によると、ジュリアス・ランドルとドマンタス・サボニスを軸とするキングスとネッツの協議は、トレードの具体的枠組みを含む段階には達していない。キングスはサボニスの対価にドラフト補償を求めているが、ネッツにとっては受け入れられない条件だという。\nジェイク・フィッシャー記者によると、ナズ・リードはホーネッツにトレードを要求しておらず、リードをキングスへ送ってドマンタス・サボニスを得る本格的な協議もない。一方で期限前にリードが市場に出る可能性は残り、他球団からの問い合わせも実際に来ているという。マイケル・スコット記者は、キングスに加えてナゲッツなどもリードに関心を示していると伝えている。\nジェイク・フィッシャー記者によると、ハムストリングの負傷で今季6分しか出場していないコン・カニップルは、早ければ来週にも復帰できる可能性がある。ホーネッツでは復帰が攻撃の安定につながることへの期待もあるという。\nジェイク・フィッシャー記者によると、ネッツのセンター、デイロン・シャープにはリーグ内で強い関心が集まっている。ブルックリンは25歳のシャープに高い対価を設定しており、今季は平均4.0アシスト、1.8ターンオーバーなどキャリアハイの数字を残しているという。\nジェイク・フィッシャー記者によると、各球団がフロントコートの層を厚くしようとする中、クリッパーズはブルック・ロペスを放出すれば1巡目指名権を回収できると見ている。具体的な交渉相手や合意は報じられていない。",
-      "summaryEn": "Jake Fischer reports the Pelicans are positioned to give Michael Porter Jr. and Jalen Green long-term deals to stay in New Orleans. Herb Jones and Bennedict Mathurin remain strong trade candidates, and the team remains committed to building around Zion Williamson.\nJake Fischer reports Kings-Nets discussions around a Julius Randle-for-Domantas Sabonis swap have not reached an advanced point including full trade frameworks. Sacramento is targeting draft compensation for Sabonis, which Fischer says is a non-starter for Brooklyn.\nJake Fischer reports Naz Reid has not requested a trade from the Hornets and there have been no meaningful discussions about sending him to Sacramento for Domantas Sabonis. Reid could still be made available before the deadline, and teams are calling about him. Michael Scotto reports that the Nuggets, among others, are also interested in Reid in addition to the Kings.\nJake Fischer reports Kon Knueppel, who has played just six minutes this season due to a hamstring injury, could return as soon as next week. Charlotte hopes his return could help stabilize the offense.\nJake Fischer reports Nets center Day’Ron Sharpe is generating significant interest around the league. Brooklyn has set a high asking price for the 25-year-old, who is averaging career highs including 4.0 assists against 1.8 turnovers per game.\nAccording to Jake Fischer, with teams around the league looking to shore up their frontcourt depth, the Clippers believe they can bring back a first-round pick if they trade Brook Lopez. No specific suitor or agreement has been reported.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/nuggets-among-teams-interested-in-naz-reid/93196501007/"
-        }
-      ],
-      "roomHeads": {
-        "NOP": "ペリカンズ、マイケル・ポーターJr.とジェイレン・グリーンに長期契約の可能性　ハーブ・ジョーンズとベネディクト・マサリンは放出候補のまま",
-        "SAC": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず",
-        "BKN": "キングスとネッツのジュリアス・ランドル⇔ドマンタス・サボニス協議、具体的枠組みには未到達と報道／ネッツのデイロン・シャープに強い関心　ブルックリンは高い対価を設定と報道",
-        "CHA": "ナズ・リードはトレードを要求していないとフィッシャー　ホーネッツとキングスのサボニス協議も本格化せず／コン・カニップル、ハムストリング負傷から来週にも復帰の可能性",
-        "LAC": "クリッパーズ、ブルック・ロペスの対価に1巡目指名権を回収できると見ていると報道"
-      },
-      "roomHeadsEn": {
-        "NOP": "Pelicans could give Porter Jr. and Green long-term deals; Jones, Mathurin remain trade candidates",
-        "SAC": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer",
-        "BKN": "Kings-Nets Randle-for-Sabonis talks have not reached advanced stage, per Fischer / Nets center Day’Ron Sharpe drawing significant interest; Brooklyn sets high asking price",
-        "CHA": "Naz Reid has not requested a trade; no meaningful Hornets-Kings Sabonis talks, per Fischer / Kon Knueppel could return next week from hamstring injury",
-        "LAC": "Clippers believe they can land a first-round pick for Brook Lopez, per Fischer"
-      }
-    },
-    {
-      "id": "gh-20261213-rss-nets-notes-murphy-cap-space",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BKN"
-      ],
-      "headline": "ネッツ、マーフィー獲得で来夏4000万ドル超のキャップ空き見込み　1巡目指名権11本保有",
-      "headlineEn": "Nets project over $40MM in cap space next summer after Murphy trade, hold 11 first-round picks",
-      "date": "2026-12-13",
-      "time": "05:00",
-      "ts": "2026-12-13T05:00:34+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-murphy-demin-wagner-brown.html",
-      "reporter": "Eli Cohen",
-      "category": "分析",
-      "top": false,
-      "summary": "ネッツはマイケル・ポーターJr.とテレンス・マンの放出により、来夏に4000万ドル超、2028年にはほぼその倍のキャップ空きが見込まれ、1巡目指名権11本と2巡目指名権18本を保有する。先発を外れたエゴール・デミンにはジャズが関心を示す一方、膝の痛みで6試合欠場中のモリッツ・ヴァーグナーはまだ復帰できる状態ではないという。ルーキー・ミケル・ブラウンJr.はペリカンズ戦で29得点を挙げ、ジュリアス・ランドルから将来性を高く評価された。",
-      "summaryEn": "By moving Michael Porter Jr. and Terance Mann, the Nets project to have over $40MM in cap space next summer and nearly double that in 2028, while holding 11 first-round picks and 18 second-round picks. Egor Demin has been demoted from the starting lineup amid reported Jazz interest, and Moritz Wagner, who has missed six games with knee soreness, is not yet ready to return. Rookie Mikel Brown Jr. scored 29 points against the Pelicans and drew strong praise from Julius Randle."
-    },
-    {
-      "id": "gh-20261213-jaylin-williams-practice-return",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイリン・ウィリアムズ、腰の負傷から練習参加　復帰近し",
-      "headlineEn": "Jaylin Williams participates in practice as return from back injury nears",
-      "date": "2026-12-13",
-      "time": "03:28",
-      "ts": "2026-12-13T03:28:29+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-12/report-jaylin-williams-participates-in-practice",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "腰を痛めているジェイリン・ウィリアムズが練習に参加したと報じられた。11月3日以降は2試合の出場にとどまっており、復帰が近い兆しとみられる。次戦は14日（月）のラプターズ戦で、出場可否は公式インジャリーレポートで判明する見通し。",
-      "summaryEn": "Jaylin Williams, dealing with a back injury, reportedly participated in practice. He has played only two games since Nov. 3, so this is a sign his return is nearing. Oklahoma City next plays Toronto on Sunday, and the injury report should clarify his availability."
-    },
-    {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
       "level": "reported",
       "teams": [
@@ -2193,145 +2178,6 @@ window.NBA_FEED = {
       "top": true,
       "summary": "マーベリックスのカイリー・アービングは左親指を骨折し、デイ・トゥ・デイの状態と報じられた。手術は不要で、副木を着用して出場を続ける計画だという。ダスティ・メイHCは、トレイルブレイザーズ戦で負傷したと説明し、月曜のバックス戦に出場できるかは明言しなかった。",
       "summaryEn": "Mavericks guard Kyrie Irving has fractured his left thumb and is day to day, according to reports. Surgery is not required, and the plan is for him to play through it wearing a splint. Coach Dusty May said Irving was hurt against Portland and did not confirm his availability for Monday against Milwaukee."
-    },
-    {
-      "id": "gh-20261213-rss-southeast-notes-dru-smith",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ドルー・スミス、守備でローテーション入りをアピール　スポールストラHCも評価　ヒート",
-      "headlineEn": "Dru Smith making case for Heat rotation minutes with disruptive defense",
-      "date": "2026-12-13",
-      "time": "02:45",
-      "ts": "2026-12-13T02:45:10+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-smith-knueppel-kispert-carrington-ukomadu.html",
-      "category": "話題",
-      "top": false,
-      "summary": "ヒートのドルー・スミスは守備での圧力でローテーション入りをアピールしており、キャバリアーズ戦では23分で6得点4リバウンド6アシスト5スティール1ブロックを記録した。エリック・スポールストラHCは練習でも同様の働きを見せていると評価した。左ハムストリングの負傷でリハビリ中のコン・カニップルはベンチでメモを取りながら試合に関与し、ジョン・ウコマドゥのウィザーズとのツーウェイ契約は2年契約だという。",
-      "summaryEn": "Heat guard Dru Smith is making his case for rotation minutes with his disruptive defense, posting six points, four rebounds, six assists, five steals and a block in 23 minutes against Cleveland. Coach Erik Spoelstra said Smith has been doing the same in practice. Kon Knueppel is taking notes on the bench while rehabbing a left hamstring strain, and John Ukomadu's two-way deal with the Wizards is a two-year contract."
-    },
-    {
-      "id": "gh-20261212-pelle-larsson-ankle-sprain-doubtful",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ペレ・ラーソン、13日（日）ニックス戦は欠場へ　左足首捻挫",
-      "headlineEn": "Pelle Larsson out Saturday vs. Knicks with left ankle sprain",
-      "date": "2026-12-13",
-      "time": "02:45",
-      "ts": "2026-12-13T02:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ヒートのペレ・ラーソンは左足首捻挫のため、13日（日）のニックス戦を欠場する。NBA公式インジャリーレポートで、出場困難（ダウトフル）から欠場（アウト）に変更された。ラーソンは練習で左足首を捻挫し、先週は右足首も捻挫していたが、その後の試合には出場していた。",
-      "summaryEn": "Heat wing Pelle Larsson will miss Saturday's game against the Knicks with a left ankle sprain. He was downgraded from doubtful to out on the NBA's official injury report. Larsson sprained his left ankle during a workout, a week after spraining his right ankle, though he had played in the games since.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261213-draymond-green-out-cavaliers",
-      "date": "2026-12-13",
-      "time": "02:30",
-      "ts": "2026-12-13T02:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ドレイモンド・グリーン、13日（日）キャバリアーズ戦欠場　右肩は軽症でデイ・トゥ・デイ",
-      "headlineEn": "Draymond Green out Saturday vs. Cavaliers; right shoulder considered minor, day-to-day",
-      "summary": "ウォリアーズのドレイモンド・グリーンが、右肩のインピンジメントのため米土曜（日本時間13日日曜）のキャバリアーズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月12日午後0時30分版）で、出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。スティーブ・カーHCは右肩のケガを軽いものとし、見通しはデイ・トゥ・デイだと説明している。",
-      "summaryEn": "The Warriors' Draymond Green will miss Saturday's game against Cleveland (Sunday JST) due to right shoulder impingement. He was downgraded from questionable to out in the NBA's official injury report (12:30 p.m. ET edition, Dec. 12). Head coach Steve Kerr called the shoulder issue minor and Green's status day-to-day.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_12_30PM.pdf",
-      "top": false,
-      "minor": true,
-      "related": [
-        {
-          "label": "FantasyPros",
-          "url": "https://www.fantasypros.com/nba/news/626200/draymond-green-shoulder-considered-day-to-day.php?amp"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261213-rss-spurs-notes-wembanyama-rebounding",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、NBAカップ決勝の敗因はリバウンドと指摘　スパーズ",
-      "headlineEn": "Victor Wembanyama says rebounding was difference in Spurs' NBA Cup final loss",
-      "date": "2026-12-13",
-      "time": "01:01",
-      "ts": "2026-12-13T01:01:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/spurs-notes-wembanyama-rebounding-injuries-schedule-kornet-reed.html",
-      "category": "話題",
-      "top": false,
-      "summary": "ビクター・ウェンバンヤマはNBAカップ決勝でセルティックスに94-84で敗れた要因として、オフェンシブリバウンドで17対5と大きく劣ったことを挙げた。スパーズはディアロン・フォックスの右ハムストリング負傷など怪我人が続き、ルーク・コーネットも個人的な理由で欠場した。一方、ふくらはぎの負傷から練習に復帰したトバイアス・ハリスはスパーズデビューが近いという。",
-      "summaryEn": "Victor Wembanyama pointed to a 17-5 deficit in offensive rebounds as the difference in the Spurs' 94-84 NBA Cup final loss to the Celtics. San Antonio's injuries continue to mount, including De'Aaron Fox's right hamstring strain, and Luke Kornet was out again for personal reasons. Tobias Harris has returned to practice after rehabbing a calf injury and is close to making his Spurs debut."
-    },
-    {
-      "id": "gh-20261213-gossip-lebron-bryce-own-time",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、息子ブライス・ジェームズの大学自己最多に「自分のペースで」",
-      "headlineEn": "LeBron James tells son Bryce 'you're on your own time' after career high",
-      "summary": "アリゾナ大のブライス・ジェームズが9分で7得点と大学自己最多を記録。父レブロン・ジェームズはハイライト映像をインスタグラムで共有し、「自分のペースで進め。積み重ねていけ」とエールを送った。",
-      "summaryEn": "Bryce James scored a college career-high seven points in nine minutes for Arizona. His father LeBron James shared the highlights on Instagram, telling him to stay the course and keep stacking days.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T22:25:31+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_on_your_own_time_lebron_james_sends_message_to_son_bryce_after_his_latest_performance/s1_17664_44705439",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-george-air-guitar-stephenson",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ポール・ジョージ、NBAカップ決勝のエアギターはランス・スティーブンソンへのオマージュ",
-      "headlineEn": "Paul George says NBA Cup Final air guitar was a nod to Lance Stephenson",
-      "summary": "ポール・ジョージはNBAカップ決勝で最後の3P後に見せたエアギターについて、ペイサーズ時代の相棒ランス・スティーブンソンへの意図的なオマージュだったと明かした。2人は2010年から2014年までインディアナで4シーズン共にプレーした。",
-      "summaryEn": "Paul George revealed that his air-guitar celebration after his last 3-pointer in the NBA Cup Final was an intentional nod to former Pacers teammate Lance Stephenson. The two played four seasons together in Indiana from 2010 to 2014.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T14:09:22+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-still-gonna-be-hall-famer-fans-react-paul-george-s-honest-admission-what-capturing-nba-cup-means-after-years-falling-short",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261213-gossip-caitlin-clark-harrison-barnes-idol",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ケイトリン・クラーク、憧れのハリソン・バーンズにサイン入りジャージーをおねだり",
-      "headlineEn": "Caitlin Clark asks idol Harrison Barnes for signed jersey",
-      "summary": "NBAカップ決勝を観戦したケイトリン・クラークは、ハリソン・バーンズに子どもの頃の憧れだったと明かし、サイン入りジャージーを求めた。2人の交流動画はSNSで拡散した。",
-      "summaryEn": "Caitlin Clark attended the NBA Cup final and told Harrison Barnes he had been her childhood idol, asking him for a signed jersey. Video of their interaction spread on social media.",
-      "date": "2026-12-13",
-      "ts": "2026-12-13T13:42:36+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/us/wnba/news-caitlin-calling-anyone-goat-wnba-fans-stunned-by-caitlin-clark-s-unexpected-idol-admission-about-harrison-barnes",
-      "genre": "キラキラ",
-      "top": false
     },
     {
       "id": "gh-20261212-celtics-win-nba-cup-final",
@@ -2644,111 +2490,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261215-rss-southwest-notes-cisse-coward",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "DAL",
-        "MEM"
-      ],
-      "headline": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」／セドリック・カワード、自己最多44得点でオールスター候補論も",
-      "headlineEn": "Moussa Cisse not looking for \"handouts\" amid limited role / Cedric Coward scores career-high 44 as All-Star case builds",
-      "date": "2026-12-15",
-      "time": "12:44",
-      "ts": "2026-12-15T12:44:23+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-cisse-rockets-coward-gillespie.html",
-      "category": "分析",
-      "top": false,
-      "summary": "マーベリックスのムーサ・シセは今季13試合で合計45分しか出場しておらず、昨季の平均13.9分から大きく減っている。シセは「施しは求めていない」としつつ、ここまで出場が少ないとは想定していなかったと語った。ダスティ・メイHCは、フロントコートの層の厚さによるもので、シセ自身の問題ではないと説明した。\nグリズリーズのセドリック・カワードは15日（火）のウォリアーズ戦で自己最多の44得点を記録し、135-129の勝利に貢献した。地元紙のコラムニストは、カワードが今冬のオールスター候補の議論に入るべきだと主張している。",
-      "summaryEn": "Mavericks big man Moussa Cisse has played just 45 total minutes across 13 appearances this season, down sharply from 13.9 minutes per game last season. Cisse said he is not looking for \"handouts\" but admitted he was not necessarily expecting to play so infrequently. Head coach Dusty May said the limited role is more about Dallas' frontcourt depth than anything Cisse is doing wrong.\nGrizzlies forward Cedric Coward scored a career-high 44 points in Monday's 135-129 win over Golden State. A local columnist contends Coward should at least be part of the All-Star conversation this winter.",
-      "roomHeads": {
-        "DAL": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」",
-        "MEM": "セドリック・カワード、自己最多44得点でオールスター候補論も"
-      },
-      "roomHeadsEn": {
-        "DAL": "Moussa Cisse not looking for \"handouts\" amid limited role",
-        "MEM": "Cedric Coward scores career-high 44 as All-Star case builds"
-      }
-    },
-    {
-      "id": "gh-20261215-luka-doncic-workout-road-trip",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "LAL",
-        "GSW"
-      ],
-      "minor": true,
-      "headline": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
-      "headlineEn": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
-      "date": "2026-12-15",
-      "time": "13:55",
-      "ts": "2026-12-15T13:55:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
-      "reporter": "Dan Woike",
-      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの打撲で2試合連続で欠場した。ワークアウトを行う予定で、J・J・レディックHCは、17日（木）からの3連戦の遠征中に復帰できることに期待を示している。遠征はウルブズとの2試合とナゲッツ戦で構成される。\nウォリアーズのドレイモンド・グリーンは、2試合の欠場から復帰した後、右肩の負傷について週末に注射を受けたと明かした。肩は先週の試合前に固まり、その後悪化したという。グリーンは完治していないと認めつつ、痛みの管理が中心の段階として出場を続ける意向を示した。",
-      "summaryEn": "Lakers star Luka Doncic missed a second consecutive game due to a calf contusion. He is scheduled to work out on Tuesday, and head coach JJ Redick said the team is hopeful he will play during the upcoming three-game road trip, which includes two games in Minnesota and a visit to Denver.\nWarriors forward Draymond Green said after returning from a two-game absence that he received an injection over the weekend for his right shoulder, which had locked up before a game last week and worsened afterward. Green said the issue has not cleared up, but described it as pain management and said he intends to play through it.",
-      "top": false,
-      "roomHeads": {
-        "LAL": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
-        "GSW": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ"
-      },
-      "roomHeadsEn": {
-        "LAL": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
-        "GSW": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain / Draymond Green received injection for right shoulder, plans to play through pain"
-      }
-    },
-    {
-      "id": "gh-20261215-gossip-davis-celtics-announcers",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "BOS"
-      ],
-      "headline": "アンソニー・デイビス、セルティックス実況陣に怪我歴をいじられる　「ストリートクローズ」",
-      "headlineEn": "Celtics announcers troll Anthony Davis over injury history",
-      "summary": "ウィザーズ戦のセルティックス実況で、ドリュー・カーターとブライアン・スカラブリーニがアンソニー・デイビスの怪我の多さを「半分人間、半分シーズン」「ストリートクローズ」「デイ・トゥ・デイビス」と掛け合いでいじった。映像はSNSで拡散した。",
-      "summaryEn": "Celtics announcers Drew Carter and Brian Scalabrine trolled Anthony Davis over his injury history during the Wizards game, trading lines like 'Half man, half a season,' 'Street Clothes' and 'Day-to-Davis.' The clip circulated on social media.",
-      "date": "2026-12-15",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/15/sports/ex-laker-anthony-davis-trolled-by-celtics-announcers-over-injury-history/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-harden-cavs-meeting",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
-      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
-      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
-      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T06:23:42+09:00",
-      "sourceName": "theScore",
-      "url": "https://cms.thescore.com/nba/news/3684217",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-barkley-the-view",
-      "level": "gossip",
-      "teams": [],
-      "headline": "チャールズ・バークリー、「意地悪な女性たち」発言に『The View』司会陣が反撃",
-      "headlineEn": "'The View' co-hosts hit back at Charles Barkley's 'bitter women' dig",
-      "summary": "チャールズ・バークリーがポッドキャストで『The View』の司会陣を「意地悪な女性たち」と呼んだことに、番組側が放送で反応した。ウーピー・ゴールドバーグは「いつでもこの席に歓迎する。苦いのは私たちのチョコレートだけ」と返し、シャキール・オニールの煽り動画も流れた。",
-      "summaryEn": "'The View' co-hosts responded on air after Charles Barkley called them 'a bunch of bitter women' on a podcast. Whoopi Goldberg told him he was always welcome at the table and joked that the only bitter thing there was their chocolate, after a viral Shaquille O'Neal clip egged them on.",
-      "date": "2026-12-15",
-      "sourceName": "People",
-      "url": "https://people.com/the-view-co-hosts-react-charles-barkley-calling-bitter-women-sunny-hostin-whoopi-goldberg-12378632",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
@@ -2807,5 +2548,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-15T17:23:17+09:00",
   "version": 1
-}
-;
+};
