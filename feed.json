@@ -2678,40 +2678,29 @@
       "level": "reported",
       "category": "怪我",
       "teams": [
-        "LAL"
+        "LAL",
+        "GSW"
       ],
       "minor": true,
-      "headline": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待",
-      "headlineEn": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip",
+      "headline": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
+      "headlineEn": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
       "date": "2026-12-15",
       "time": "13:55",
       "ts": "2026-12-15T13:55:00+09:00",
       "sourceName": "Hoops Rumors",
       "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
       "reporter": "Dan Woike",
-      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの打撲で2試合連続で欠場した。ワークアウトを行う予定で、J・J・レディックHCは、17日（木）からの3連戦の遠征中に復帰できることに期待を示している。遠征はウルブズとの2試合とナゲッツ戦で構成される。",
-      "summaryEn": "Lakers star Luka Doncic missed a second consecutive game due to a calf contusion. He is scheduled to work out on Tuesday, and head coach JJ Redick said the team is hopeful he will play during the upcoming three-game road trip, which includes two games in Minnesota and a visit to Denver.",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-draymond-green-shoulder-injection",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "GSW"
-      ],
-      "minor": true,
-      "headline": "ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
-      "headlineEn": "Draymond Green received injection for right shoulder, plans to play through pain",
-      "date": "2026-12-15",
-      "time": "13:55",
-      "ts": "2026-12-15T13:55:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
-      "reporter": "Anthony Slater",
-      "summary": "ウォリアーズのドレイモンド・グリーンは、2試合の欠場から復帰した後、右肩の負傷について週末に注射を受けたと明かした。肩は先週の試合前に固まり、その後悪化したという。グリーンは完治していないと認めつつ、痛みの管理が中心の段階として出場を続ける意向を示した。",
-      "summaryEn": "Warriors forward Draymond Green said after returning from a two-game absence that he received an injection over the weekend for his right shoulder, which had locked up before a game last week and worsened afterward. Green said the issue has not cleared up, but described it as pain management and said he intends to play through it.",
-      "top": false
+      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの打撲で2試合連続で欠場した。ワークアウトを行う予定で、J・J・レディックHCは、17日（木）からの3連戦の遠征中に復帰できることに期待を示している。遠征はウルブズとの2試合とナゲッツ戦で構成される。\nウォリアーズのドレイモンド・グリーンは、2試合の欠場から復帰した後、右肩の負傷について週末に注射を受けたと明かした。肩は先週の試合前に固まり、その後悪化したという。グリーンは完治していないと認めつつ、痛みの管理が中心の段階として出場を続ける意向を示した。",
+      "summaryEn": "Lakers star Luka Doncic missed a second consecutive game due to a calf contusion. He is scheduled to work out on Tuesday, and head coach JJ Redick said the team is hopeful he will play during the upcoming three-game road trip, which includes two games in Minnesota and a visit to Denver.\nWarriors forward Draymond Green said after returning from a two-game absence that he received an injection over the weekend for his right shoulder, which had locked up before a game last week and worsened afterward. Green said the issue has not cleared up, but described it as pain management and said he intends to play through it.",
+      "top": false,
+      "roomHeads": {
+        "LAL": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
+        "GSW": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ"
+      },
+      "roomHeadsEn": {
+        "LAL": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
+        "GSW": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain / Draymond Green received injection for right shoulder, plans to play through pain"
+      }
     },
     {
       "id": "gh-20261215-gossip-davis-celtics-announcers",
