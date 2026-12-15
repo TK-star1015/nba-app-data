@@ -2131,6 +2131,14 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-picks-sec{grid-column:1/-1}.trade-pick-round{margin-top:10px}.trade-pick-round:first-of-type{margin-top:0}.trade-pick-round-title{margin:0 0 2px;font-size:12px;font-weight:800;letter-spacing:.04em}.trade-picks{margin:0;padding:0;list-style:none}.trade-picks li{display:flex;gap:10px;padding:6px 0;border-top:1px solid var(--line);font-size:12px;line-height:1.55}.trade-picks li:first-child{border-top:0}.trade-pick-year{flex:none;width:34px;font-weight:800;font-variant-numeric:tabular-nums}.trade-pick-text{min-width:0;overflow-wrap:break-word}.trade-picks-legend{margin:6px 0 0;color:var(--muted);font-size:11px;line-height:1.5}
 @media(max-width:640px){.trade-grid{grid-template-columns:1fr}.trade-window-date{display:none}}
 
+
+.trade-rumor-head{font-size:12px;font-weight:700;letter-spacing:.04em;margin:18px 0 6px;color:var(--sub,#707070)}
+.trade-rumor-row{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line,#E5E7EB);font-size:14px;line-height:1.45}
+.trade-rumor-date{flex:0 0 42px;font-size:12px;color:var(--sub,#707070)}
+.trade-rumor-kind{flex:0 0 auto;font-size:11px;padding:1px 7px;border-radius:999px;background:#F5F6F7;color:#171717}
+.trade-rumor-kind.idea{background:#FFF3D6}
+.trade-rumor-row a{color:inherit;text-decoration:none}
+.trade-rumor-note{font-size:12px;color:var(--sub,#707070);margin:4px 0 0}
 </style>
 <style>
 /* ============================================================
@@ -2674,7 +2682,7 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
       <div class="masthead-title"><svg class="masthead-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2v20"/><path d="M4.7 5.2c3.4 2.5 3.4 11.1 0 13.6"/><path d="M19.3 5.2c-3.4 2.5-3.4 11.1 0 13.6"/></svg><span data-i18n="docTitle">NBA BEAT</span></div>
       <!-- 管理人の見解への入口：ドア（Lucide door-open）のボタン。アイコンの下の
            「出入り禁止」は管理人室のドアに貼った札の遊びで、ボタンは通常どおり押せる -->
-      <button class="editor-door" id="editorDoorBtn" type="button" data-i18n-title="editorDoorLabel" title="管理人の見解を開く" aria-label="管理人の見解を開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.562Z"/></svg><span class="editor-door-sign" data-i18n="editorSign">出入り禁止</span></button>
+      <button class="editor-door" id="editorDoorBtn" type="button" data-i18n-title="editorDoorLabel" title="トレードページを開く" aria-label="トレードページを開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.562Z"/></svg><span class="editor-door-sign" data-i18n="editorSign">出入り禁止</span></button>
     </div>
   </header>
 
@@ -3078,10 +3086,10 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
        戻るボタンで元の画面・元のスクロール位置に戻る）。中身は renderEditorColumn が入れる -->
   <div id="editorView" hidden>
     <div class="section-head past-top-head">
-      <div><span class="sec-en" aria-hidden="true">EDITOR'S TAKE</span><h2 data-i18n="editorH">管理人の見解</h2></div>
+      <div><span class="sec-en" aria-hidden="true">TRADE</span><h2 data-i18n="editorH">トレード</h2></div>
       <button class="btn" id="editorBackBtn" type="button"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg><span data-i18n="pastTopBack">戻る</span></button>
     </div>
-    <nav class="editor-date-nav" id="editorDateNav" data-i18n-aria="editorDateNav" aria-label="掲載日一覧"></nav>
+    <nav class="editor-date-nav" id="editorDateNav" style="display:none" data-i18n-aria="editorDateNav" aria-label="掲載日一覧"></nav>
 
     <section class="trade-window" aria-label="トレードチェック">
       <button class="trade-window-btn" id="tradeWindowBtn" type="button" aria-expanded="false" aria-controls="tradeCheckPanel">
@@ -3166,7 +3174,7 @@ var UI={
   toFeed:"関連フィードへ",
   backToMap:"更新マップに戻る",
   pastTopLink:"過去のTOP NEWS", pastTopH:"過去のTOP NEWS", pastTopBack:"戻る", pastTopEmpty:"過去のTOP NEWSはまだありません。", pastTopEmptySub:"新しい公式・報道が増えると、ここに移ります。",
-  editorH:"管理人の見解", editorDateNav:"掲載日一覧", editorSign:"出入り禁止", editorDoorLabel:"管理人の見解を開く", editorEmpty:"まだ記事がありません。", editorEmptySub:"その日のニュースへの見解が、ここに並びます。",
+  editorH:"トレード", editorDateNav:"掲載日一覧", editorSign:"出入り禁止", editorDoorLabel:"トレードページを開く", editorEmpty:"まだ記事がありません。", editorEmptySub:"その日のニュースへの見解が、ここに並びます。",
   detailLatest:"最新", detailAll:"すべて",
   detailLatestNote:"公式 → 報道 → 噂 の順、同ステータス内は新しい順",
   detailEmpty:"このチームの記事はまだありません",
@@ -3246,7 +3254,7 @@ var UI={
   toFeed:"Go to related feed",
   backToMap:"Back to update map",
   pastTopLink:"Past TOP NEWS", pastTopH:"Past TOP NEWS", pastTopBack:"Back", pastTopEmpty:"No past TOP NEWS yet.", pastTopEmptySub:"Older top stories will move here as new ones arrive.",
-  editorH:"Editor's Take", editorDateNav:"Entry dates", editorSign:"KEEP OUT", editorDoorLabel:"Open Editor's Take", editorEmpty:"No entries yet.", editorEmptySub:"The editor's takes on the day's news will appear here.",
+  editorH:"Trade", editorDateNav:"Entry dates", editorSign:"KEEP OUT", editorDoorLabel:"Open Trade page", editorEmpty:"No entries yet.", editorEmptySub:"The editor's takes on the day's news will appear here.",
   detailLatest:"Latest", detailAll:"All",
   detailLatestNote:"Ordered by status — Official → Reported → Rumor — then newest first",
   detailEmpty:"No articles for this team yet",
@@ -5336,8 +5344,21 @@ function columnChipLabel(dateStr){
   var wd=new Date(parseInt(m[1],10),mo-1,dy).getDay();
   return state.lang==="en"?(MO_EN[mo-1]+" "+dy+" ("+WD_EN[wd]+")"):(mo+"/"+dy+"（"+WD_JA[wd]+"）");
 }
+var TRADE_ITEMS=[["ESPN", "Shams Charania", "12/08", "rumor", "キングスがサボニス／ラビーン／モンクの市場を探る", "Kings explore the market for Sabonis, LaVine and Monk", "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kings-searching-for-trades-for-domantas-sabonis-zach-lavine-and-malik-monk/93142227007/"], ["ESPN", "Shams Charania", "12/08", "rumor", "クリッパーズの八村／ロペス／ジョーンズJr.／ダン／ストルースに強い関心", "Strong interest in Clippers' Hachimura, Lopez, Jones Jr., Dunn and Strus", "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/the-clippers-have-a-slew-of-high-value-role-players/93142225007/"], ["ESPN", "Shams Charania", "12/13", "rumor", "ペイサーズがガードとシュート力を探し、シェパード／ウォーカー／2巡目を売り出す", "Pacers seek guard help and shooting; Sheppard, Walker and seconds available", "https://www.indystar.com/story/sports/nba/pacers/2026/12/13/indiana-pacers-are-seeking-deal-before-nba-trade-deadline-according-to-espn-shams-charania/93222744007/"], ["ESPN", "Shams Charania", "12/14", "rumor", "76ersがエンビードの控えセンターを最優先で探す", "76ers prioritize a backup center for Embiid", "https://heavy.com/sports/nba/philadelphia-76ers/76ers-trade-plans-shams-backup-center/"], ["ESPN", "Windhorst／MacMahon", "12/11", "rumor", "ペリカンズはザイオンを本人が要求しない限り動かさない", "Pelicans won't move Zion unless he presses the issue", "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-likely-not-getting-traded-unless-he-presses-the-issue/93192886007/"], ["ESPN", "Bobby Marks", "12/15", "idea", "全30チームの優先事項とTrade Lab提案", "All 30 teams' priorities and Trade Lab proposals", "https://www.espn.ph/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"], ["The Stein Line", "Marc Stein", "12/10", "rumor", "クリッパーズがブルック・ロペスに1巡目指名権を要求する", "Clippers ask a first-round pick for Brook Lopez", "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html"], ["The Stein Line", "Marc Stein", "12/15", "rumor", "76ersがアンソニー・デイビス市場で注視すべきチームになる", "76ers a team to watch for Anthony Davis", "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html"], ["The Stein Line", "Marc Stein", "12/15", "rumor", "キングスがアーロン・ゴードンに関心を登録する", "Kings register interest in Aaron Gordon", "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html"], ["The Stein Line", "Jake Fischer", "11/25", "rumor", "ラプターズ／ウォリアーズ／ホークスがデイビスが市場に出れば動く", "Raptors, Warriors and Hawks would move if Davis hits the market", "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers"], ["The Stein Line", "Jake Fischer", "12/12", "rumor", "ペリカンズがハーブ・ジョーンズとマサリンを強い候補として残す", "Pelicans keep Herb Jones and Mathurin as strong candidates", "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html"], ["The Stein Line", "Jake Fischer", "12/07", "rumor", "ラプターズがロペスとターナーをセンター候補に入れる", "Raptors list Lopez and Turner as center targets", "https://heavy.com/sports/nba/toronto-raptors/myles-turner-raptors-list-trade-targets/"], ["HoopsHype", "Michael Scotto", "12/09", "rumor", "キングスがジュリアス・ランドルに関心を持つ", "Kings interested in Julius Randle", "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/sacramento-interested-in-julius-randle/93167162007/"], ["HoopsHype", "Michael Scotto", "12/14", "rumor", "ネッツがジョーダン・プールの満了契約を期限前に再放出する可能性がある", "Nets could flip Jordan Poole's expiring deal before the deadline", "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/nets-could-flip-jordan-pooles-expiring-contract-before-february-trade-deadline/93228296007/"], ["Hoops Rumors", "Fischer発", "11/25", "rumor", "ナゲッツがジーク・ナジを放出する機会を探す", "Nuggets explore moving Zeke Nnaji", "https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html"], ["Hoops Rumors", "Stein発", "11/21", "rumor", "レイカーズが期限前に積極的に動き、控えセンターを探す", "Lakers to be active before the deadline, seek a backup center", "https://www.hoopsrumors.com/2026/11/pelinka-lakers-will-be-active-before-trade-deadline.html"], ["NBC Sports", "Kurt Helin", "12/11", "rumor", "ホークス／ウォリアーズ／ラプターズ／ブレイザーズ／ピストンズがデイビスに関心", "Hawks, Warriors, Raptors, Blazers and Pistons interested in Davis", "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors"], ["NBC Sports", "Shams発", "11/13", "rumor", "デジョンテ・マレーがペリカンズにトレードを要求する", "Dejounte Murray requests a trade from the Pelicans", "https://www.nbcsports.com/nba/news/dejounte-murray-reportedly-requests-trade-from-pelicans"], ["Sports Illustrated", "Scotto発", "12/09", "rumor", "キングスがネッツのジュリアス・ランドルに関心", "Kings interested in the Nets' Julius Randle", "https://www.si.com/nba/kings/onsi/blockbuster-kings-nets-trade-proposal-swaps-two-all-star-centers"], ["Sports Illustrated", "", "12/14", "idea", "キングス⇄バックス7選手の交換案", "Seven-player Kings-Bucks swap idea", "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap"], ["New York Post", "Stefan Bondy", "12/10", "rumor", "ニックスがマイルズ・マクブライドを市場に出す", "Knicks shopping Miles McBride", "https://realnypost.com/news/knicks-shopping-miles-mcbride-in-trade-situation-complicated-by-cap-concerns-ff343ac6b50e5832f070"], ["ClutchPoints", "Brett Siegel", "12/10", "rumor", "ロペスに優勝候補から関心、ウォリアーズがポルジンギスの予備的交渉", "Contenders eye Lopez; Warriors in preliminary Porzingis talks", "https://clutchpoints.com/nba/nba-stories/nba-rumors-clutchpoints-insider-provides-update-on-possible-brook-lopez-kristaps-porzingis-trades"], ["ClutchPoints", "", "12/13", "idea", "76ersがジェイレン・スミスを獲得する提案", "Proposal: 76ers acquire Jalen Smith", "https://clutchpoints.com/nba/philadelphia-76ers/trade-76ers-make-asap-crucial-dec-15-date-ramps-up-trade-deadline-buzz"], ["USA Today", "", "12/15", "idea", "デイビス／カイリー／ヒーロー／サボニスらの移籍予測", "Trade predictions: Davis, Kyrie, Herro, Sabonis and more", "https://www.usatoday.com/story/sports/nba/2026/12/15/nba-trade-predictions-2027-deadline-anthony-davis/93229013007/"], ["Milwaukee Journal Sentinel", "Jim Owczarski", "11/03", "rumor", "バックスが断れないオファーならヒーローを放出し得る", "Bucks could move Herro for an offer they can't refuse", "https://www.jsonline.com/story/sports/nba/bucks/2026/11/03/tyler-herro-on-impending-free-agency-contract-extension-want-to-be-here-in-milwaukee/92521031007/"], ["Chicago Sun-Times", "Joe Cowley", "11/28", "rumor", "ブルズがケイレブ・ウィルソン以外の全員を放出可能とみなす", "Bulls view everyone but Caleb Wilson as available", "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/"], ["The Salt Lake Tribune", "Shreyas Laddha", "12/10", "rumor", "ジャズがトレ・ジョーンズ／ジェイレン・スミス／ディアン／ハケスJr.／デミンに関心", "Jazz interested in Tre Jones, Jalen Smith, Dieng, Jaquez Jr. and Demin", "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html"], ["NBC Sports Bay Area", "Monte Poole", "12/11", "rumor", "ウォリアーズはプール／マーフィー絡みなら協議に応じる", "Warriors would talk if Poole or Murphy is involved", "https://www.hoopsrumors.com/2026/12/warriors-notes-trade-market-moody-lendeborg-podziemski-green.html"], ["cleveland.com", "Chris Fedor", "12/14", "rumor", "他球団がモブリー／アレン／ミッチェルを問い合わせ、キャブスはモブリーを拒否", "Teams ask about Mobley, Allen and Mitchell; Cavs keep rejecting Mobley", "https://www.talkbasket.net/234069-cavaliers-draw-trade-interest-in-mobley-allen-and-mitchell"], ["Detroit Free Press", "Omari Sankofa II", "12/14", "idea", "ピストンズが検討すべき6案（デイビス／ランドル／ヒーロー他）", "Six moves the Pistons should consider", "https://www.freep.com/story/sports/nba/pistons/2026/12/14/detroit-pistons-nba-trade-deadline-6-moves/93225321007/"]];
+function renderTradePage(el){
+  var en=(typeof state!=="undefined"&&state.lang==="en");
+  var html='<p class="trade-rumor-note">'+(en?"Rumors and proposals by media, Nov 1 - Dec 15, 2026. Proposals are not reporting.":"2026年11月1日〜12月15日、各メディアの噂と案。案は報道ではない。")+'</p>';
+  var media=[];TRADE_ITEMS.forEach(function(it){if(media.indexOf(it[0])<0)media.push(it[0])});
+  media.forEach(function(m){
+    html+='<div class="trade-rumor-head">'+m+'</div>';
+    TRADE_ITEMS.filter(function(it){return it[0]===m}).forEach(function(it){
+      html+='<div class="trade-rumor-row"><span class="trade-rumor-date">'+it[2]+'</span><span class="trade-rumor-kind'+(it[3]==="idea"?" idea":"")+'">'+(it[3]==="idea"?(en?"Idea":"案"):(en?"Rumor":"噂"))+'</span><a href="'+it[6]+'" target="_blank" rel="noopener">'+(en?it[5]:it[4])+(it[1]?' <span style="color:#707070">('+it[1]+')</span>':'')+'</a></div>';
+    });
+  });
+  el.innerHTML=html;
+}
 function renderEditorColumn(){
-  var el=document.getElementById("editorList");
+  var el=document.getElementById("editorList");if(el){renderTradePage(el);return;}
   if(!el)return;
   var list=mergedColumnEntries();
   var nav=document.getElementById("editorDateNav");
