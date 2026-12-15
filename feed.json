@@ -2544,6 +2544,34 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261215-rss-southwest-notes-cisse-coward",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "DAL",
+    "MEM"
+   ],
+   "headline": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」／セドリック・カワード、自己最多44得点でオールスター候補論も",
+   "headlineEn": "Moussa Cisse not looking for \"handouts\" amid limited role / Cedric Coward scores career-high 44 as All-Star case builds",
+   "date": "2026-12-15",
+   "time": "12:44",
+   "ts": "2026-12-15T12:44:23+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-cisse-rockets-coward-gillespie.html",
+   "category": "分析",
+   "top": false,
+   "summary": "マーベリックスのムーサ・シセは今季13試合で合計45分しか出場しておらず、昨季の平均13.9分から大きく減っている。シセは「施しは求めていない」としつつ、ここまで出場が少ないとは想定していなかったと語った。ダスティ・メイHCは、フロントコートの層の厚さによるもので、シセ自身の問題ではないと説明した。\nグリズリーズのセドリック・カワードは15日（火）のウォリアーズ戦で自己最多の44得点を記録し、135-129の勝利に貢献した。地元紙のコラムニストは、カワードが今冬のオールスター候補の議論に入るべきだと主張している。",
+   "summaryEn": "Mavericks big man Moussa Cisse has played just 45 total minutes across 13 appearances this season, down sharply from 13.9 minutes per game last season. Cisse said he is not looking for \"handouts\" but admitted he was not necessarily expecting to play so infrequently. Head coach Dusty May said the limited role is more about Dallas' frontcourt depth than anything Cisse is doing wrong.\nGrizzlies forward Cedric Coward scored a career-high 44 points in Monday's 135-129 win over Golden State. A local columnist contends Coward should at least be part of the All-Star conversation this winter.",
+   "roomHeads": {
+    "DAL": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」",
+    "MEM": "セドリック・カワード、自己最多44得点でオールスター候補論も"
+   },
+   "roomHeadsEn": {
+    "DAL": "Moussa Cisse not looking for \"handouts\" amid limited role",
+    "MEM": "Cedric Coward scores career-high 44 as All-Star case builds"
+   }
   }
  ],
  "retracted": [
@@ -2600,6 +2628,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T12:36:49+09:00",
+ "updatedAt": "2026-12-15T12:51:48+09:00",
  "version": 1
 }
