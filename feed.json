@@ -2743,6 +2743,30 @@
    "top": false,
    "summary": "ESPNのシャムズ・シャラニア記者によると、2027年NBAカップ決勝の開催地候補の筆頭に、デューク大学のキャメロン・インドア・スタジアムが挙がっている。NBAは開催地をまだ正式に発表しておらず、決まれば大学施設での決勝開催は2例目になる。収容人数は約9,300人で、今年の決勝会場ヒンクル・フィールドハウス（約9,100人）と同規模だ。",
    "summaryEn": "Duke's Cameron Indoor Stadium is the early favorite to host the 2027 NBA Cup final, sources told ESPN's Shams Charania. The NBA has not officially named a host site, and Cameron Indoor would become the second collegiate venue to host the championship game. The 9,300-seat arena is similar in size to the 9,100-seat Hinkle Fieldhouse."
+  },
+  {
+   "id": "gh-20261215-spectrum-sportsnet-stopping-lakers-payments",
+   "level": "reported",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "レイカーズ地元放映のSpectrum SportsNet、年2億ドルの放映権料支払い停止を通告　今季限りで放送終了へ",
+   "headlineEn": "Spectrum SportsNet tells Lakers it will stop $200M annual rights payments, end broadcasts after season",
+   "date": "2026-12-15",
+   "time": "10:00",
+   "ts": "2026-12-15T10:00:23+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/spectrum-sportsnet-stopping-payments-to-lakers.html",
+   "category": "話題",
+   "top": false,
+   "summary": "レイカーズの地元放映を担うSpectrum SportsNetは、2026-27季の残りの放映権料を支払わず、レギュラーシーズン終了をもって試合放送を終えると球団に通告した。年2億ドル規模の契約は2031-32季までのはずで、最初の未払いは12月31日になる見通し。レイカーズは声明で、ロサンゼルスへの約束から退こうとする動きだと反発した。",
+   "summaryEn": "Spectrum SportsNet, the Lakers' local broadcaster, told the team it will not pay rights fees for the rest of the 2026-27 season and will stop airing games after the regular season. The roughly $200 million annual deal was set to run through 2031-32, with the first missed payment due Dec. 31. The Lakers pushed back in a statement, calling it an attempt to walk away from a commitment to Los Angeles.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/sports-business/articles/lakers-hit-200m-tv-bombshell-003854449.html"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2799,6 +2823,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T09:51:20+09:00",
+ "updatedAt": "2026-12-15T10:06:28+09:00",
  "version": 1
 }
