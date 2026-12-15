@@ -341,8 +341,8 @@ window.NBA_FEED = {
    "teams": [
     "UTA"
    ],
-   "headline": "ダリン・ピーターソン、右内転筋の負傷でティンバーウルブズ戦は戻らず　第2Qに途中退場",
-   "headlineEn": "Darryn Peterson will not return vs. Timberwolves with right adductor injury after second-quarter exit",
+   "headline": "ダリン・ピーターソン、鼠径部の張りで1〜2週間の離脱見込み　右内転筋の負傷で途中退場",
+   "headlineEn": "Darryn Peterson expected to miss 1-2 weeks with strained groin after exiting vs. Timberwolves",
    "date": "2026-12-15",
    "time": "12:04",
    "ts": "2026-12-15T12:04:51+09:00",
@@ -351,12 +351,16 @@ window.NBA_FEED = {
    "reporter": "Ben Anderson",
    "category": "怪我",
    "top": false,
-   "summary": "ジャズのダリン・ピーターソンは15日（火）のティンバーウルブズ戦第2クオーターに足を引きずってロッカールームへ下がり、右内転筋の負傷でこの試合には戻らないことが決まった。10分間の出場で1得点、1リバウンド、2アシスト、1スティール、1ブロックを記録した。負傷の程度はまだ明らかになっていない。",
-   "summaryEn": "Jazz rookie Darryn Peterson limped to the locker room in the second quarter of Monday's game against the Timberwolves and has been ruled out for the remainder of the game with a right adductor injury. He finished with one point, one rebound, two assists, one steal and one block in 10 minutes. The severity of the injury remains unclear.",
+   "summary": "ジャズのダリン・ピーターソンは15日（火）のティンバーウルブズ戦第2クオーターに足を引きずってロッカールームへ下がり、右内転筋の負傷でこの試合には戻らないことが決まった。その後の報道では鼠径部の張りとされ、1〜2週間の離脱が見込まれている。",
+   "summaryEn": "Jazz rookie Darryn Peterson limped to the locker room in the second quarter of Monday's game against the Timberwolves and was ruled out for the remainder of the game with a right adductor injury. He is now expected to miss one to two weeks with a strained groin, according to Tim MacMahon of ESPN.",
    "related": [
     {
      "label": "NBC Sports",
      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury"
     }
    ]
   },
@@ -2651,6 +2655,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T02:51:13+09:00",
+ "updatedAt": "2026-12-16T02:52:05+09:00",
  "version": 1
 };
