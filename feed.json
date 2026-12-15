@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-rss-davis-irving-trade-predictions",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "WAS",
+        "DAL"
+      ],
+      "headline": "アンソニー・デイビスやカイリー・アービングは移籍するか、トレード期限前の主要7選手の去就を予想",
+      "headlineEn": "Will Anthony Davis or Kyrie Irving be traded? Predicting 7 major trade decisions",
+      "date": "2026-12-15",
+      "time": "20:06",
+      "ts": "2026-12-15T20:06:48+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-move-predicting-7-110648067.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "USA TODAY Sportsの分析記事は、アンソニー・デイビスやカイリー・アービングがトレードされるかどうかを含め、トレード期限を前に主要7選手の去就を予想している。確定した動きではなく、期限前の見通しを整理した内容である。",
+      "summaryEn": "A USA TODAY Sports analysis predicts the futures of seven major players ahead of the trade deadline, including whether Anthony Davis or Kyrie Irving will be traded. It is a look ahead at possible decisions, not a report of completed moves."
+    },
+    {
       "id": "gh-20261215-sixers-anthony-davis-team-to-watch",
       "level": "rumor",
       "teams": [
@@ -2546,6 +2566,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T17:23:17+09:00",
+  "updatedAt": "2026-12-15T20:21:44+09:00",
   "version": 1
 }
