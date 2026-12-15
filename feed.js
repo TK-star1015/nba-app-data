@@ -1,6 +1,23 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261216-warriors-shopping-porzingis-contract-shams",
+   "level": "rumor",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者",
+   "headlineEn": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania",
+   "date": "2026-12-16",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/rumors/",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "Shams Charania記者は、ウォリアーズが再び電話をかけ始め、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードの可能性を探っていると述べた。ポルジンギスのNBAキャリアは実質終わっているとみられ、引き取る相手チームは最終的にバイアウトする形になるという。ウォリアーズは満了が近い契約を優先してきた一方、より長期のサラリー負担を引き受けるかどうかが焦点で、その場合はアンソニー・デイビスのような大型案件となり、ジミー・バトラーかドレイモンド・グリーンを軸に1巡目指名権も必要になるとした。",
+   "summaryEn": "Shams Charania said the Warriors are back on the phones exploring trade possibilities using Kristaps Porzingis' $20 million contract. Porzingis' NBA career is effectively over, so an acquiring team would ultimately buy him out. Golden State has prioritized expiring contracts, but the question is whether it would take on longer-term salary; a bigger swing, such as for Anthony Davis, would center on Jimmy Butler or Draymond Green and require first-round draft assets."
+  },
+  {
    "id": "gh-20261216-rss-espn-2027-draft-lottery-projections",
    "level": "rumor",
    "provisional": true,
