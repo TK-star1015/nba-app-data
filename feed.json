@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261215-jalen-brunson-wrist-locker-room-rockets",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、左手首を痛めた様子でロケッツ戦を途中退場",
+      "headlineEn": "Jalen Brunson heads to locker room vs. Rockets after appearing to hurt wrist",
+      "date": "2026-12-15",
+      "time": "11:14",
+      "ts": "2026-12-15T11:14:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jalen-brunson-injury-heads-to-locker-room-monday-543650",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジェイレン・ブランソンは15日（火）のロケッツ戦で左手首を痛めた様子を見せ、ロッカールームへ下がったとStefan Bondy記者が報じた。試合前は左手首の痛みで出場微妙とされながら出場可能となっていた。復帰できるかどうかはまだ分かっていない。",
+      "summaryEn": "Jalen Brunson went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, Stefan Bondy of The New York Post reported. He had been cleared to play through left wrist soreness before tipoff. It is not yet known whether he can return."
+    },
+    {
       "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
       "level": "feature",
       "teams": [
@@ -2881,6 +2900,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T11:07:43+09:00",
+  "updatedAt": "2026-12-15T11:21:14+09:00",
   "version": 1
 }
