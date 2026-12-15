@@ -2549,6 +2549,57 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
+      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
+      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
+      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T20:30:00+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
+      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
+      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
+      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T07:29:38+09:00",
+      "sourceName": "WVBO-FM",
+      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-curry-book-fairs",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
+      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
+      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
+      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T23:00:00+09:00",
+      "sourceName": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
   "retracted": [
@@ -2605,6 +2656,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-15T22:36:00+09:00",
+  "updatedAt": "2026-12-15T23:21:00+09:00",
   "version": 1
 }
