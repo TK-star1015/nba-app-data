@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T07:15:00+09:00",
- "edition": "2026-12-15_05_15PM",
+ "updatedAt": "2026-12-16T07:30:00+09:00",
+ "edition": "2026-12-15_05_30PM",
  "teams": {
   "SAS": [
    {
@@ -123,6 +123,67 @@
     "reason": "Illness",
     "reasonJa": "体調不良",
     "lastSeen": "2026-12-16"
+   }
+  ],
+  "ORL": [
+   {
+    "name": "アレックス・モラレス",
+    "nameEn": "Alex Morales",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-13"
+   },
+   {
+    "name": [
+     "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
+     "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
+    ],
+    "nameEn": "Franz Wagner",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-16",
+    "outlook": "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
+   },
+   {
+    "name": "イザイヤ・ネルソン",
+    "nameEn": "Izaiyah Nelson",
+    "status": "Out",
+    "reason": "Left Ankle injury recovery",
+    "reasonJa": "左足首の負傷（回復中）",
+    "lastSeen": "2026-12-16",
+    "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月1日頃の見通し（ESPN推定）",
+    "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
+   },
+   {
+    "name": "ジョナサン・アイザック",
+    "nameEn": "Jonathan Isaac",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-16"
+   },
+   {
+    "name": "ノア・ペンダ",
+    "nameEn": "Noah Penda",
+    "status": "Out",
+    "reason": "Right Partially torn hamstring",
+    "reasonJa": "右ハムストリングの部分断裂",
+    "lastSeen": "2026-12-16",
+    "outlook": "右ハムストリング部分断裂で、復帰は12月16日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 16 with a partially torn right hamstring (ESPN estimate)"
+   },
+   {
+    "name": "パオロ・バンケロ",
+    "nameEn": "Paolo Banchero",
+    "status": "Out",
+    "reason": "Right High Ankle Sprain",
+    "reasonJa": "右足首の高位捻挫",
+    "lastSeen": "2026-12-16",
+    "outlook": "復帰時期は未定、12月16日頃の見通し（ESPN推定）",
+    "outlookEn": "No timetable to return; expected back around Dec. 16 (ESPN estimate)"
    }
   ],
   "GSW": [
@@ -482,8 +543,8 @@
     "name": "コリン・マリー＝ボイルズ",
     "nameEn": "Collin Murray-Boyles",
     "status": "Questionable",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
+    "reason": "Left Shin / Tibia",
+    "reasonJa": "左すね・脛骨の負傷",
     "lastSeen": "2026-12-16"
    }
   ],
@@ -607,67 +668,6 @@
     "reason": "Left Hamstring Injury Management",
     "reasonJa": "左ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-15"
-   }
-  ],
-  "ORL": [
-   {
-    "name": "アレックス・モラレス",
-    "nameEn": "Alex Morales",
-    "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
-    "lastSeen": "2026-12-13"
-   },
-   {
-    "name": [
-     "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
-     "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
-    ],
-    "nameEn": "Franz Wagner",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-15",
-    "outlook": "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
-   },
-   {
-    "name": "イザイヤ・ネルソン",
-    "nameEn": "Izaiyah Nelson",
-    "status": "Out",
-    "reason": "Left Ankle injury recovery",
-    "reasonJa": "左足首の負傷（回復中）",
-    "lastSeen": "2026-12-15",
-    "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月1日頃の見通し（ESPN推定）",
-    "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
-   },
-   {
-    "name": "ジョナサン・アイザック",
-    "nameEn": "Jonathan Isaac",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "ノア・ペンダ",
-    "nameEn": "Noah Penda",
-    "status": "Out",
-    "reason": "Right Partially torn hamstring",
-    "reasonJa": "右ハムストリングの部分断裂",
-    "lastSeen": "2026-12-15",
-    "outlook": "右ハムストリング部分断裂で、復帰は12月16日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 16 with a partially torn right hamstring (ESPN estimate)"
-   },
-   {
-    "name": "パオロ・バンケロ",
-    "nameEn": "Paolo Banchero",
-    "status": "Out",
-    "reason": "Right High Ankle Sprain",
-    "reasonJa": "右足首の高位捻挫",
-    "lastSeen": "2026-12-15",
-    "outlook": "復帰時期は未定、12月16日頃の見通し（ESPN推定）",
-    "outlookEn": "No timetable to return; expected back around Dec. 16 (ESPN estimate)"
    }
   ],
   "MEM": [
