@@ -1,6 +1,45 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261216-rss-cavs-rumors-thibodeau-harden",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "CLE"
+   ],
+   "headline": "トム・シボドー、キャバリアーズHC職が空けば関心か　ナズ・リードとジェイレン・スミスは補強候補として監視か",
+   "headlineEn": "Tom Thibodeau could have interest in Cavaliers coaching job if it opens; Naz Reid, Jalen Smith on Cleveland's radar",
+   "date": "2026-12-16",
+   "time": "04:09",
+   "ts": "2026-12-16T04:09:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/cavs-rumors-thomas-watson-thibodeau-allen-more.html",
+   "reporter": "Chris Fedor",
+   "category": "トレード",
+   "top": false,
+   "summary": "キャバリアーズの地元記者クリス・フェダーによると、トム・シボドーはキャバリアーズのヘッドコーチ職が空けば関心を示す可能性が高いという。シボドーは10月にチーム周辺に姿を見せており、ドノバン・ミッチェルや首席アシスタントのジョニー・ブライアントと縁がある。ただしシーズン途中の交代でも、外部からの後任招聘は春まで見送られる可能性も指摘されている。またフェダーはポッドキャストで、ナズ・リードとジェイレン・スミスがキャバリアーズの補強候補として監視されており、球団内にはジェームズ・ハーデンとの関係を見直すべきか疑問視する声もあると語った。ケニー・アトキンソンHCは5人目の先発枠を「流動的」とし、不調脱出へさまざまな起用を試す考えを示している。",
+   "summaryEn": "Tom Thibodeau would likely have interest in the Cavaliers' head coaching job if it were to become available, according to Chris Fedor of Cleveland.com. Thibodeau spent time around the team in October and has ties to Donovan Mitchell and lead assistant Johnnie Bryant, though even an in-season change might not bring an outside replacement until the spring. Fedor also said on a podcast that Naz Reid and Jalen Smith have been on Cleveland's radar as big-man targets, and that some inside the organization are wondering whether the team should move on from James Harden. Head coach Kenny Atkinson, meanwhile, called the fifth starting spot \"fluid\" as the Cavs try to break out of their slump."
+  },
+  {
+   "id": "gh-20261216-cj-mccollum-calf-reevaluated-10-14-days",
+   "level": "reported",
+   "teams": [
+    "ATL"
+   ],
+   "headline": "CJ・マッカラム、バスケットボール活動再開　左ふくらはぎ負傷、10〜14日後に再評価",
+   "headlineEn": "CJ McCollum progresses to basketball activities, to be re-evaluated in 10-14 days",
+   "date": "2026-12-16",
+   "time": "03:49",
+   "ts": "2026-12-16T03:49:23+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/cj-mccollum-injury-progressing-in-recovery-543802",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ホークスは米15日、左ふくらはぎの肉離れで離脱中のCJ・マッカラムがバスケットボール活動を再開できる段階まで回復したと発表した。約10〜14日後に再評価し、その時点で経過を公表する予定。マッカラムは11月15日のバックス戦で負傷し、以来欠場が続いている。",
+   "summaryEn": "The Hawks announced Tuesday that CJ McCollum, sidelined by a left calf strain, has progressed to basketball activities. He will be re-evaluated in approximately 10 to 14 days, with an update to follow at that time. McCollum sustained the injury on Nov. 15 at Milwaukee and has been out since."
+  },
+  {
    "id": "gh-20261216-evan-mobley-questionable-illness-spurs",
    "level": "official",
    "teams": [
@@ -2655,6 +2694,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T02:52:05+09:00",
+ "updatedAt": "2026-12-16T04:22:10+09:00",
  "version": 1
 };
