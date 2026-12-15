@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "gh-20261216-steins-latest-pacers-knicks-nets-bucks",
+   "level": "rumor",
+   "category": "トレード",
+   "teams": [
+    "IND",
+    "NYK",
+    "BKN",
+    "MIL"
+   ],
+   "headline": "ペイサーズ、パスカル・シアカムとアンドリュー・ネムハードへのオファーは想定せず　放出候補はベン・シェパードら2人／ニックスの放出候補はマイルズ・マクブライドとパコム・ダディエか　タイラー・コーレック放出には消極的／ネッツ、トレイ・マーフィーは再建の軸として長期保有の方針か／バックスも期限前に積極的に動く意向か　満了契約は7700万ドル超",
+   "headlineEn": "Pacers not expecting trade offers for Pascal Siakam or Andrew Nembhard; Ben Sheppard among two available / Miles McBride and Pacome Dadiet seen as Knicks' likeliest trade candidates, club reluctant to part with Tyler Kolek / Nets view Trey Murphy III as long-term piece / Bucks intend to be active on trade market with over $77MM in expiring contracts",
+   "date": "2026-12-16",
+   "time": "00:35",
+   "ts": "2026-12-16T00:35:59+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+   "reporter": "Marc Stein",
+   "summary": "マーク・スタイン記者によると、ペイサーズは今季、パスカル・シアカムとアンドリュー・ネムハードへのトレードオファーが来ることは想定していないという。放出可能と見られるのはルーキー契約最終年の2人で、合計1350万ドルを組み合わせてプレーオフ経験のあるベテランウイング獲得を狙う案も検討されている。\nニックスはセンター補強を検討する中で、マイルズ・マクブライドとパコム・ダディエが最も放出の可能性が高い候補とされ、タイラー・コーレックの放出には消極的だという。ネッツはトレイ・マーフィーへの問い合わせが来ても、再建計画の軸として長期保有する方針を崩していないとされる。バックスはタイラー・ヒーロー（3300万ドル）とカイル・クーズマ（2050万ドル）を含む7700万ドル超の満了契約を抱え、期限前に積極的に動く意向だという。オリンピアコスを離れたジョン・コンカーも、注目すべきフリーエージェントとして挙げられている。",
+   "summaryEn": "Marc Stein reports the Pacers do not expect to field trade offers for Pascal Siakam or Andrew Nembhard this season. The two players on expiring rookie-scale deals are considered available, and Indiana has looked into packaging their combined $13.5MM salary to acquire a playoff-tested veteran wing.\nAs the Knicks explore adding a center, Miles McBride and Pacome Dadiet are seen as their most likely trade candidates, while the club is reluctant to part with Tyler Kolek. The Nets have insisted Trey Murphy III is part of their rebuilding plan and view him as a long-term piece. Milwaukee intends to be active on the trade market with over $77MM in expiring contracts, including Tyler Herro ($33MM) and Kyle Kuzma ($20.5MM). Veteran wing John Konchar, who parted ways with Olympiacos last month, is also considered a free agent worth monitoring.",
+   "top": false,
+   "roomHeads": {
+    "IND": "ペイサーズ、パスカル・シアカムとアンドリュー・ネムハードへのオファーは想定せず　放出候補はベン・シェパードら2人",
+    "NYK": "ニックスの放出候補はマイルズ・マクブライドとパコム・ダディエか　タイラー・コーレック放出には消極的",
+    "BKN": "ネッツ、トレイ・マーフィーは再建の軸として長期保有の方針か",
+    "MIL": "バックスも期限前に積極的に動く意向か　満了契約は7700万ドル超"
+   },
+   "roomHeadsEn": {
+    "IND": "Pacers not expecting trade offers for Pascal Siakam or Andrew Nembhard; Ben Sheppard among two available",
+    "NYK": "Miles McBride and Pacome Dadiet seen as Knicks' likeliest trade candidates, club reluctant to part with Tyler Kolek",
+    "BKN": "Nets view Trey Murphy III as long-term piece",
+    "MIL": "Bucks intend to be active on trade market with over $77MM in expiring contracts"
+   }
+  },
+  {
    "id": "gh-20261216-jalen-brunson-ap-male-athlete-year",
    "level": "reported",
    "teams": [
@@ -2595,6 +2629,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T00:22:28+09:00",
+ "updatedAt": "2026-12-16T00:51:43+09:00",
  "version": 1
 }
