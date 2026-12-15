@@ -214,10 +214,10 @@ window.NBA_FEED = {
       "date": "2026-12-15",
       "time": "08:15",
       "ts": "2026-12-15T08:15:00+09:00",
-      "headline": "キーショーン・ジョージ、15日（火）セルティックス戦は出場可能へ　左手首の打撲",
-      "headlineEn": "Kyshawn George available Monday vs. Celtics with left wrist contusion",
-      "summary": "ウィザーズのキーショーン・ジョージは、左手首の打撲で出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のセルティックス戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、ジョージは前戦のホーネッツ戦に出場していた。",
-      "summaryEn": "The Wizards' Kyshawn George has been upgraded from questionable to available for Monday's game against Boston (Tuesday JST) with a left wrist contusion. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); George had played in the previous game against Charlotte.",
+      "headline": "キーショーン・ジョージ、15日（火）セルティックス戦は出場可能へ　左手首の打撲／ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫",
+      "headlineEn": "Kyshawn George available Monday vs. Celtics with left wrist contusion / Dominick Barlow available Monday vs. Magic with right knee sprain",
+      "summary": "ウィザーズのキーショーン・ジョージは、左手首の打撲で出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のセルティックス戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、ジョージは前戦のホーネッツ戦に出場していた。\nシクサーズのドミニク・バーローは、右膝捻挫で出場見込み（プロバブル）とされていた米月曜（日本時間15日火曜）のマジック戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場していた。",
+      "summaryEn": "The Wizards' Kyshawn George has been upgraded from questionable to available for Monday's game against Boston (Tuesday JST) with a left wrist contusion. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); George had played in the previous game against Charlotte.\nThe 76ers' Dominick Barlow has been upgraded from probable to available for Monday's game against Orlando (Tuesday JST) with a right knee sprain. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); Barlow had exited the previous game against the Magic with a non-contact right knee injury.",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf",
       "sourceName": "NBA公式レポート",
       "level": "official",
@@ -225,27 +225,17 @@ window.NBA_FEED = {
       "top": false,
       "minor": true,
       "teams": [
-        "WAS"
-      ]
-    },
-    {
-      "id": "gh-20261215-dominick-barlow-available-magic",
-      "date": "2026-12-15",
-      "time": "08:15",
-      "ts": "2026-12-15T08:15:00+09:00",
-      "headline": "ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫",
-      "headlineEn": "Dominick Barlow available Monday vs. Magic with right knee sprain",
-      "summary": "シクサーズのドミニク・バーローは、右膝捻挫で出場見込み（プロバブル）とされていた米月曜（日本時間15日火曜）のマジック戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月14日午後6時15分版）によるもので、バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場していた。",
-      "summaryEn": "The 76ers' Dominick Barlow has been upgraded from probable to available for Monday's game against Orlando (Tuesday JST) with a right knee sprain. The update appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 14); Barlow had exited the previous game against the Magic with a non-contact right knee injury.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_06_15PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
+        "WAS",
         "PHI"
-      ]
+      ],
+      "roomHeads": {
+        "WAS": "キーショーン・ジョージ、15日（火）セルティックス戦は出場可能へ　左手首の打撲／ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫",
+        "PHI": "キーショーン・ジョージ、15日（火）セルティックス戦は出場可能へ　左手首の打撲／ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫／ドミニク・バーロー、15日（火）マジック戦は出場可能へ　右膝捻挫"
+      },
+      "roomHeadsEn": {
+        "WAS": "Kyshawn George available Monday vs. Celtics with left wrist contusion / Dominick Barlow available Monday vs. Magic with right knee sprain",
+        "PHI": "Kyshawn George available Monday vs. Celtics with left wrist contusion / Dominick Barlow available Monday vs. Magic with right knee sprain / Dominick Barlow available Monday vs. Magic with right knee sprain"
+      }
     },
     {
       "date": "2026-12-15",
@@ -279,46 +269,37 @@ window.NBA_FEED = {
       "date": "2026-12-15",
       "time": "07:30",
       "ts": "2026-12-15T07:30:00+09:00",
-      "headline": "ディラン・ハーパー、16日（水）キャバリアーズ戦は出場微妙　右足首の痛み／ルーク・コーネットは私的理由で欠場へ",
-      "headlineEn": "Dylan Harper questionable Tuesday at Cavaliers with right ankle soreness; Luke Kornet out for personal reasons",
-      "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米火曜（日本時間16日水曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）として掲載された。前戦のクリッパーズ戦は欠場しており、復帰の可能性が出てきた形となる。ルーク・コーネットは私的理由で同戦を欠場し、ディアロン・フォックス（右ハムストリングの肉離れ）、ケルドン・ジョンソン（右ハムストリングの肉離れ）、ジェイデン・クエインタンス（右膝の手術）も引き続き欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後5時30分版）による。",
-      "summaryEn": "The Spurs' Dylan Harper was listed as questionable for Tuesday's game at the Cavaliers (Wednesday JST) with right ankle soreness. He missed the previous game against the Clippers, so a return is now possible. Luke Kornet will miss the game for personal reasons, while De'Aaron Fox (right hamstring strain), Keldon Johnson (right hamstring strain) and Jayden Quaintance (right knee surgery) remain listed as out. The listings appeared in the NBA's official injury report (5:30 p.m. ET edition, Dec. 14).",
+      "headline": "ディラン・ハーパー、16日（水）キャバリアーズ戦は出場微妙　右足首の痛み／ルーク・コーネットは私的理由で欠場へ／ジェイレン・デューレン、15日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れと左足首捻挫",
+      "headlineEn": "Dylan Harper questionable Tuesday at Cavaliers with right ankle soreness; Luke Kornet out for personal reasons / Jalen Duren out Monday vs. Nets with right hamstring strain and left ankle sprain",
+      "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米火曜（日本時間16日水曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）として掲載された。前戦のクリッパーズ戦は欠場しており、復帰の可能性が出てきた形となる。ルーク・コーネットは私的理由で同戦を欠場し、ディアロン・フォックス（右ハムストリングの肉離れ）、ケルドン・ジョンソン（右ハムストリングの肉離れ）、ジェイデン・クエインタンス（右膝の手術）も引き続き欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後5時30分版）による。\nピストンズのジェイレン・デューレンは、右ハムストリングの肉離れと左足首捻挫のため米月曜（日本時間15日火曜）のネッツ戦を欠場する。出場困難（ダウトフル）となっていたが、NBA公式インジャリーレポート（米東部時間12月14日午後5時30分版）で欠場（アウト）に変更された。デューレンは間もなく復帰見込みも5対5の練習は未実施と14日に報じられており、復帰は次戦以降に持ち越された。",
+      "summaryEn": "The Spurs' Dylan Harper was listed as questionable for Tuesday's game at the Cavaliers (Wednesday JST) with right ankle soreness. He missed the previous game against the Clippers, so a return is now possible. Luke Kornet will miss the game for personal reasons, while De'Aaron Fox (right hamstring strain), Keldon Johnson (right hamstring strain) and Jayden Quaintance (right knee surgery) remain listed as out. The listings appeared in the NBA's official injury report (5:30 p.m. ET edition, Dec. 14).\nThe Pistons' Jalen Duren will miss Monday's game against the Nets (Tuesday JST) with a right hamstring strain and left ankle sprain. He had been listed as doubtful, but was downgraded to out in the NBA's official injury report (5:30 p.m. ET edition, Dec. 14). Duren was reported on Dec. 14 to be nearing a return but not yet doing five-on-five work, so his return will wait until at least the next game.",
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_30PM.pdf",
       "sourceName": "NBA公式レポート",
       "level": "official",
       "category": "怪我",
       "top": false,
       "teams": [
-        "SAS"
-      ]
-    },
-    {
-      "id": "gh-20261215-jalen-duren-doubtful-nets",
-      "date": "2026-12-15",
-      "time": "07:30",
-      "ts": "2026-12-15T07:30:00+09:00",
-      "headline": "ジェイレン・デューレン、15日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れと左足首捻挫",
-      "headlineEn": "Jalen Duren out Monday vs. Nets with right hamstring strain and left ankle sprain",
-      "summary": "ピストンズのジェイレン・デューレンは、右ハムストリングの肉離れと左足首捻挫のため米月曜（日本時間15日火曜）のネッツ戦を欠場する。出場困難（ダウトフル）となっていたが、NBA公式インジャリーレポート（米東部時間12月14日午後5時30分版）で欠場（アウト）に変更された。デューレンは間もなく復帰見込みも5対5の練習は未実施と14日に報じられており、復帰は次戦以降に持ち越された。",
-      "summaryEn": "The Pistons' Jalen Duren will miss Monday's game against the Nets (Tuesday JST) with a right hamstring strain and left ankle sprain. He had been listed as doubtful, but was downgraded to out in the NBA's official injury report (5:30 p.m. ET edition, Dec. 14). Duren was reported on Dec. 14 to be nearing a return but not yet doing five-on-five work, so his return will wait until at least the next game.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_05_30PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
+        "SAS",
         "DET"
-      ]
+      ],
+      "roomHeads": {
+        "SAS": "ディラン・ハーパー、16日（水）キャバリアーズ戦は出場微妙　右足首の痛み／ルーク・コーネットは私的理由で欠場へ／ジェイレン・デューレン、15日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れと左足首捻挫",
+        "DET": "ディラン・ハーパー、16日（水）キャバリアーズ戦は出場微妙　右足首の痛み／ルーク・コーネットは私的理由で欠場へ／ジェイレン・デューレン、15日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れと左足首捻挫／ジェイレン・デューレン、15日（火）ネッツ戦は欠場へ　右ハムストリングの肉離れと左足首捻挫"
+      },
+      "roomHeadsEn": {
+        "SAS": "Dylan Harper questionable Tuesday at Cavaliers with right ankle soreness; Luke Kornet out for personal reasons / Jalen Duren out Monday vs. Nets with right hamstring strain and left ankle sprain",
+        "DET": "Dylan Harper questionable Tuesday at Cavaliers with right ankle soreness; Luke Kornet out for personal reasons / Jalen Duren out Monday vs. Nets with right hamstring strain and left ankle sprain / Jalen Duren out Monday vs. Nets with right hamstring strain and left ankle sprain"
+      }
     },
     {
       "id": "gh-20261215-lamelo-ball-trending-return-jazz",
       "level": "reported",
       "teams": [
-        "MIN"
+        "MIN",
+        "ORL"
       ],
-      "headline": "ラメロ・ボール、15日（火）ジャズ戦での復帰に前向き　シュートアラウンドと試合前アップ次第",
-      "headlineEn": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups",
+      "headline": "ラメロ・ボール、15日（火）ジャズ戦での復帰に前向き　シュートアラウンドと試合前アップ次第／パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ",
+      "headlineEn": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups / Paolo Banchero still has no return timetable, doing on-court work without contact",
       "date": "2026-12-15",
       "time": "06:51",
       "ts": "2026-12-15T06:51:15+09:00",
@@ -328,28 +309,16 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ティンバーウルブズのクリス・フィンチHCは、左足首捻挫で7試合連続欠場中のラメロ・ボールが15日（火）ジャズ戦での復帰に向けて前向きな状態だと語った。出場可否はシュートアラウンドと試合前のウォームアップを経て判断される。フィンチHCは「今夜でなくても、かなり近い」と述べた。",
-      "summaryEn": "Timberwolves head coach Chris Finch said LaMelo Ball, who has missed seven straight games with a left ankle sprain, is trending toward returning Monday against Utah. Ball still needs to go through shootaround and pre-game warm-ups before being cleared. Finch said that if not Monday, his return is really close."
-    },
-    {
-      "id": "gh-20261215-paolo-banchero-no-timetable",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ",
-      "headlineEn": "Paolo Banchero still has no return timetable, doing on-court work without contact",
-      "date": "2026-12-15",
-      "time": "06:51",
-      "ts": "2026-12-15T06:51:15+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-ball-doncic-wagner-banchero-murphy-bucks.html",
-      "reporter": "Jason Beede",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マジックのショーン・スウィーニーHCは、右足首の高位捻挫で7週間欠場中のパオロ・バンケロについて、復帰時期は依然として未定だと語った。バンケロはコート上での練習を続けているが、まだコンタクトは行っていない。",
-      "summaryEn": "Magic head coach Sean Sweeney said Paolo Banchero, who has been out for seven weeks with a high right ankle sprain, still has no return timetable. Banchero continues to do on-court work but is not taking contact yet."
+      "summary": "ティンバーウルブズのクリス・フィンチHCは、左足首捻挫で7試合連続欠場中のラメロ・ボールが15日（火）ジャズ戦での復帰に向けて前向きな状態だと語った。出場可否はシュートアラウンドと試合前のウォームアップを経て判断される。フィンチHCは「今夜でなくても、かなり近い」と述べた。\nマジックのショーン・スウィーニーHCは、右足首の高位捻挫で7週間欠場中のパオロ・バンケロについて、復帰時期は依然として未定だと語った。バンケロはコート上での練習を続けているが、まだコンタクトは行っていない。",
+      "summaryEn": "Timberwolves head coach Chris Finch said LaMelo Ball, who has missed seven straight games with a left ankle sprain, is trending toward returning Monday against Utah. Ball still needs to go through shootaround and pre-game warm-ups before being cleared. Finch said that if not Monday, his return is really close.\nMagic head coach Sean Sweeney said Paolo Banchero, who has been out for seven weeks with a high right ankle sprain, still has no return timetable. Banchero continues to do on-court work but is not taking contact yet.",
+      "roomHeads": {
+        "MIN": "ラメロ・ボール、15日（火）ジャズ戦での復帰に前向き　シュートアラウンドと試合前アップ次第／パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ",
+        "ORL": "ラメロ・ボール、15日（火）ジャズ戦での復帰に前向き　シュートアラウンドと試合前アップ次第／パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ／パオロ・バンケロ、復帰時期は未定のまま　コート練習は継続もコンタクトはまだ"
+      },
+      "roomHeadsEn": {
+        "MIN": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups / Paolo Banchero still has no return timetable, doing on-court work without contact",
+        "ORL": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups / Paolo Banchero still has no return timetable, doing on-court work without contact / Paolo Banchero still has no return timetable, doing on-court work without contact"
+      }
     },
     {
       "id": "gh-20261215-bronny-james-out-pelicans-illness",
@@ -391,12 +360,12 @@ window.NBA_FEED = {
     },
     {
       "id": "gh-20261215-dean-wade-targeting-thursday-return",
-      "level": "reported",
+      "level": "rumor",
       "teams": [
         "PHI"
       ],
-      "headline": "ディーン・ウェイド、18日（金）マーベリックス戦での復帰を目指す　左ハムストリング負傷管理で8試合連続欠場へ",
-      "headlineEn": "Dean Wade hoping to return Thursday vs. Mavericks after missing eighth straight game with left hamstring injury management",
+      "headline": "ディーン・ウェイド、18日（金）マーベリックス戦での復帰を目指す　左ハムストリング負傷管理で8試合連続欠場へ／シクサーズ、控えセンターを探してトレード市場で活発に　700万〜800万ドル級のビッグマン狙いか",
+      "headlineEn": "Dean Wade hoping to return Thursday vs. Mavericks after missing eighth straight game with left hamstring injury management / Sixers active on trade market, searching for backup center in $7-8M range",
       "date": "2026-12-15",
       "time": "05:56",
       "ts": "2026-12-15T05:56:54+09:00",
@@ -405,8 +374,14 @@ window.NBA_FEED = {
       "reporter": "Shams Charania",
       "category": "怪我",
       "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングの負傷管理で日本時間15日（火）のマジック戦も8試合連続で欠場するディーン・ウェイドは、ジェイレン・ブラウンと同様に日本時間18日（金）のマーベリックス戦での復帰を目指している。",
-      "summaryEn": "ESPN's Shams Charania reports Dean Wade, who will miss his eighth straight game Monday in Orlando with left hamstring injury management, is hoping to return Thursday against Dallas, the same game Jaylen Brown is targeting."
+      "summary": "ESPNのシャムズ・シャラニア記者によると、左ハムストリングの負傷管理で日本時間15日（火）のマジック戦も8試合連続で欠場するディーン・ウェイドは、ジェイレン・ブラウンと同様に日本時間18日（金）のマーベリックス戦での復帰を目指している。\nESPNのシャムズ・シャラニア記者によると、シクサーズはトレード市場で活発に動き、控えセンターを探している。複数の契約と2巡目指名権をまとめて、年俸700万〜800万ドル級の控えビッグマンの獲得を狙う可能性があるという。オフシーズンにFA契約した多くの選手が日本時間16日（水）からトレード可能になる。",
+      "summaryEn": "ESPN's Shams Charania reports Dean Wade, who will miss his eighth straight game Monday in Orlando with left hamstring injury management, is hoping to return Thursday against Dallas, the same game Jaylen Brown is targeting.\nESPN's Shams Charania reports the 76ers are active on the trade market and searching for a backup center. Philadelphia could potentially aggregate a couple of contracts along with second-round picks to find a reserve big man in the $7-8MM range. Many players who signed free agent contracts over the offseason become trade-eligible on Tuesday, Dec. 15.",
+      "roomHeads": {
+        "PHI": "ディーン・ウェイド、18日（金）マーベリックス戦での復帰を目指す　左ハムストリング負傷管理で8試合連続欠場へ／シクサーズ、控えセンターを探してトレード市場で活発に　700万〜800万ドル級のビッグマン狙いか／シクサーズ、控えセンターを探してトレード市場で活発に　700万〜800万ドル級のビッグマン狙いか"
+      },
+      "roomHeadsEn": {
+        "PHI": "Dean Wade hoping to return Thursday vs. Mavericks after missing eighth straight game with left hamstring injury management / Sixers active on trade market, searching for backup center in $7-8M range / Sixers active on trade market, searching for backup center in $7-8M range"
+      }
     },
     {
       "id": "gh-20261215-bennedict-mathurin-karlo-matkovic-out-lakers",
@@ -2756,25 +2731,6 @@ window.NBA_FEED = {
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
     },
     {
-      "id": "gh-20261215-sixers-seeking-backup-center-shams",
-      "level": "rumor",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "シクサーズ、控えセンターを探してトレード市場で活発に　700万〜800万ドル級のビッグマン狙いか",
-      "headlineEn": "Sixers active on trade market, searching for backup center in $7-8M range",
-      "date": "2026-12-15",
-      "time": "05:56",
-      "ts": "2026-12-15T05:56:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/sixers-jaylen-brown-reportedly-targeting-thursday-return.html",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのシャムズ・シャラニア記者によると、シクサーズはトレード市場で活発に動き、控えセンターを探している。複数の契約と2巡目指名権をまとめて、年俸700万〜800万ドル級の控えビッグマンの獲得を狙う可能性があるという。オフシーズンにFA契約した多くの選手が日本時間16日（水）からトレード可能になる。",
-      "summaryEn": "ESPN's Shams Charania reports the 76ers are active on the trade market and searching for a backup center. Philadelphia could potentially aggregate a couple of contracts along with second-round picks to find a reserve big man in the $7-8MM range. Many players who signed free agent contracts over the offseason become trade-eligible on Tuesday, Dec. 15."
-    },
-    {
       "id": "gh-20261215-jalen-johnson-ankle-reevaluate-10-14-days",
       "level": "reported",
       "teams": [
@@ -2953,4 +2909,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-15T11:23:58+09:00",
   "version": 1
-};
+}
+;
