@@ -1,6 +1,23 @@
 {
   "articles": [
     {
+      "id": "gh-20261216-cavs-major-roster-changes-jarrett-allen-shams",
+      "level": "rumor",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者",
+      "headlineEn": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
+      "date": "2026-12-16",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/rumors/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "Shams Charania記者は、キャバリアーズのシーズンが今のままの流れで続けば、球団内部でも大きなロスター変更が必要になると理解されていると述べた。ドノバン・ミッチェルを中心に構築し、エバン・モーブリーを信じ続け、ジェームズ・ハーデンには大型契約があるため、リーグ各チームはジャレット・アレンを候補として見ているという。クリーブランドは2月までの間に注目すべきチームの一つだとした。",
+      "summaryEn": "Shams Charania said that if the Cavaliers' season keeps going the way it is, there is an internal understanding that major roster changes will have to come. With Donovan Mitchell as the centerpiece, continued belief in Evan Mobley, and James Harden on a large contract, teams around the league are looking at Jarrett Allen as a candidate. Cleveland is one of the teams to watch between now and February."
+    },
+    {
       "id": "gh-20261216-alex-sarr-questionable-celtics",
       "level": "official",
       "teams": [
@@ -2616,6 +2633,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T06:53:09+09:00",
+  "updatedAt": "2026-12-16T07:16:54+09:00",
   "version": 1
 }
