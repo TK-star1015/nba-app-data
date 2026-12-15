@@ -1073,6 +1073,40 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
+      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
+      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
+      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T20:30:00+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
+      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
+      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
+      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T07:29:38+09:00",
+      "sourceName": "WVBO-FM",
+      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
       "level": "reported",
       "teams": [
@@ -1895,6 +1929,23 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261214-gossip-curry-book-fairs",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
+      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
+      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
+      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T23:00:00+09:00",
+      "sourceName": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261213-payton-pritchard-out-nets",
       "date": "2026-12-13",
       "time": "23:30",
@@ -2084,140 +2135,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "10勝14敗と苦しむキャバリアーズは13日（日）のウォリアーズ戦で先発を変更し、ルーキーガードのマリーク・トーマスを起用、加入後20試合すべて先発だったペイトン・ワトソンをベンチに回した。ケニー・アトキンソンHCはトーマスの明るさが現状の助けになるとし、ワトソンには控えでより自由にプレーさせたい考えだという。ジェイロン・タイソンも出場時間が大幅に減るか、ローテーション外になる可能性があると地元記者が伝えた。",
       "summaryEn": "The 10-14 Cavaliers changed their starting lineup for Saturday's game against Golden State, inserting rookie guard Meleek Thomas and moving Peyton Watson, who had started his first 20 games with Cleveland, to the bench. Head coach Kenny Atkinson said Thomas's upbeat personality helps where the team is right now and hopes Watson will have more freedom to make plays with the reserves. Jaylon Tyson might also see his minutes drastically reduced or be pulled from the rotation entirely, per a local report."
-    },
-    {
-      "id": "gh-20261213-joan-beringer-out-suns",
-      "date": "2026-12-13",
-      "time": "10:00",
-      "ts": "2026-12-13T10:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "MIN"
-      ],
-      "top": false,
-      "minor": true,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_08_00PM.pdf",
-      "headline": "ジョアン・ベリンガー、13日（日）サンズ戦は欠場へ　左膝の痛みで2試合連続",
-      "headlineEn": "Joan Beringer out Saturday at Suns with left knee soreness, second straight absence",
-      "summary": "左膝の痛みで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジョアン・ベリンガーは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後8時版）で欠場（アウト）に変更された。ベリンガーは前戦のキングス戦も同じ痛みで欠場しており、2試合連続の欠場となる。",
-      "summaryEn": "The Timberwolves' Joan Beringer, who had been questionable with left knee soreness, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 12). Beringer also missed the previous game against Sacramento with the same soreness, making this his second straight absence."
-    },
-    {
-      "id": "gh-20261213-charles-bassey-available-cavaliers",
-      "date": "2026-12-13",
-      "time": "09:15",
-      "ts": "2026-12-13T09:15:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "GSW"
-      ],
-      "top": false,
-      "minor": true,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_15PM.pdf",
-      "headline": "チャールズ・バッシー、13日（日）キャバリアーズ戦は出場可能へ　左大腿四頭筋の痛み",
-      "headlineEn": "Charles Bassey available Saturday at Cavaliers despite left quadriceps soreness",
-      "summary": "左大腿四頭筋の痛みで出場微妙（クエスチョナブル）となっていたウォリアーズのチャールズ・バッシーは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時15分版）で、出場可能（アベイラブル）に変更された。",
-      "summaryEn": "The Warriors' Charles Bassey, who had been questionable with left quadriceps soreness, is now available for Saturday's game at Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:15 p.m. ET edition, Dec. 12)."
-    },
-    {
-      "date": "2026-12-13",
-      "time": "09:00",
-      "ts": "2026-12-13T09:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_07_00PM.pdf",
-      "id": "gh-20261213-og-anunoby-available-heat",
-      "teams": [
-        "NYK",
-        "MIN",
-        "GSW"
-      ],
-      "headline": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ／ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ／ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り",
-      "headlineEn": "OG Anunoby available Saturday at Heat despite right hamstring strain / Jaylen Clark out Saturday at Suns with right hamstring strain / De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness",
-      "summary": "右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたニックスのOG・アヌノビーは、米土曜（日本時間13日日曜）のヒート戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。アヌノビーは日本時間11日（金）のホーネッツ戦を右ハムストリングの張りで欠場していた。\n右ハムストリングの肉離れで出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラークは、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で欠場（アウト）に変更された。クラークは11月14日から離脱中で、5対5のフルコンタクト練習は解禁されていたが、復帰は次戦以降に持ち越しとなった。\n右腰の張りで出場濃厚（プロバブル）となっていたウォリアーズのディアンソニー・メルトンは、米土曜（日本時間13日日曜）のキャバリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後7時版）で、出場可能（アベイラブル）に変更された。",
-      "summaryEn": "The Knicks' OG Anunoby, who had been questionable with a right hamstring strain, is now available for Saturday's game at Miami (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Anunoby missed Thursday's game against Charlotte (Friday JST) with right hamstring tightness.\nThe Timberwolves' Jaylen Clark, who had been questionable with a right hamstring strain, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12). Clark has been out since November 14 and had been cleared for full-contact 5-on-5 work, but his return will wait until at least the next game.\nThe Warriors' De'Anthony Melton, who had been probable with right low back tightness, is now available for Saturday's game against Cleveland (Sunday JST). He was upgraded to available in the NBA's official injury report (7:00 p.m. ET edition, Dec. 12).",
-      "roomHeads": {
-        "NYK": "OG・アヌノビー、13日（日）ヒート戦は出場可能へ　右ハムストリングの肉離れ",
-        "MIN": "ジェイレン・クラーク、13日（日）サンズ戦は欠場へ　右ハムストリングの肉離れ",
-        "GSW": "ディアンソニー・メルトン、13日（日）キャバリアーズ戦は出場可能へ　右腰の張り"
-      },
-      "roomHeadsEn": {
-        "NYK": "OG Anunoby available Saturday at Heat despite right hamstring strain",
-        "MIN": "Jaylen Clark out Saturday at Suns with right hamstring strain",
-        "GSW": "De'Anthony Melton available Saturday vs. Cavaliers despite right low back tightness"
-      }
-    },
-    {
-      "id": "gh-20261212-craig-porter-jr-meleek-thomas-questionable-warriors",
-      "date": "2026-12-13",
-      "time": "08:30",
-      "ts": "2026-12-13T08:30:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CLE",
-        "MIN"
-      ],
-      "headline": "クレイグ・ポーターJr.とマリーク・トーマス、13日（日）ウォリアーズ戦は出場可能へ　体調不良から回復／テレンス・シャノンJr.、13日（日）サンズ戦は欠場へ　左手首の打撲",
-      "headlineEn": "Craig Porter Jr. and Meleek Thomas available Saturday vs. Warriors after illness / Terrence Shannon Jr. out Saturday at Suns with left wrist contusion",
-      "summary": "体調不良で出場微妙（クエスチョナブル）となっていたキャバリアーズのクレイグ・ポーターJr.とマリーク・トーマスは、米土曜（日本時間13日日曜）のウォリアーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で、2人とも出場可能（アベイラブル）に変更された。ネイクワン・トムリンは腰部のストレス反応で同戦も欠場する。\n左手首の打撲で出場微妙（クエスチョナブル）となっていたティンバーウルブズのテレンス・シャノンJr.は、米土曜（日本時間13日日曜）のサンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月12日午後6時30分版）で欠場（アウト）に変更された。離脱期間は未発表。",
-      "summaryEn": "Cleveland's Craig Porter Jr. and Meleek Thomas, who had been questionable due to illness, are now available for Saturday's game against Golden State (Sunday JST). Both were upgraded to available in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). Nae'Qwan Tomlin remains out for the game with a low back stress reaction.\nThe Timberwolves' Terrence Shannon Jr., who had been questionable with a left wrist contusion, has been ruled out for Saturday's game at Phoenix (Sunday JST). He was downgraded to out in the NBA's official injury report (6:30 p.m. ET edition, Dec. 12). No absence timeline has been announced.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_30PM.pdf",
-      "top": false,
-      "minor": true,
-      "roomHeads": {
-        "CLE": "クレイグ・ポーターJr.とマリーク・トーマス、13日（日）ウォリアーズ戦は出場可能へ　体調不良から回復",
-        "MIN": "テレンス・シャノンJr.、13日（日）サンズ戦は欠場へ　左手首の打撲"
-      },
-      "roomHeadsEn": {
-        "CLE": "Craig Porter Jr. and Meleek Thomas available Saturday vs. Warriors after illness",
-        "MIN": "Terrence Shannon Jr. out Saturday at Suns with left wrist contusion"
-      }
-    },
-    {
-      "id": "gh-20261213-deandre-ayton-questionable-hornets",
-      "date": "2026-12-13",
-      "time": "08:00",
-      "ts": "2026-12-13T08:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ディアンドレ・エイトン、13日（日）ホーネッツ戦は出場可能へ　体調不良から回復",
-      "headlineEn": "Deandre Ayton available Saturday vs. Hornets after illness",
-      "summary": "ウィザーズのディアンドレ・エイトンは、体調不良で出場微妙（クエスチョナブル）とされていた米土曜（日本時間13日日曜）のホーネッツ戦について、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月12日午後6時版）で更新された。",
-      "summaryEn": "The Wizards' Deandre Ayton has been upgraded to available for Saturday's game against Charlotte (Sunday JST) after being listed as questionable due to an illness. The update came in the NBA's official injury report (6:00 p.m. ET edition, Dec. 12).",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-12_06_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261213-rss-thunder-trade-market-preview",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "OKC"
-      ],
-      "headline": "サンダー、相次ぐ負傷で勝率5割　トレード市場の見通しをHoops Rumorsが分析",
-      "headlineEn": "Thunder at .500 amid wave of injuries as Hoops Rumors previews trade market",
-      "date": "2026-12-13",
-      "time": "06:53",
-      "ts": "2026-12-13T06:53:38+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-market-preview-oklahoma-city-thunder.html",
-      "category": "トレード",
-      "top": false,
-      "summary": "Hoops Rumorsがサンダーのトレード市場見通しを分析した。ジェイレン・ウィリアムズやケイソン・ウォーレス、チェット・ホルムグレンら主力を負傷で欠き、直近14試合で4勝と苦しんで12勝12敗の勝率5割となっている。",
-      "summaryEn": "Hoops Rumors previewed the Thunder's trade market outlook. Missing Jalen Williams, Cason Wallace and Chet Holmgren to injuries, Oklahoma City has won just four of its last 14 games and sits at 12-12."
     },
     {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
@@ -2549,57 +2466,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
-      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
-      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
-      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T20:30:00+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
-      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
-      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
-      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T07:29:38+09:00",
-      "sourceName": "WVBO-FM",
-      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-curry-book-fairs",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
-      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
-      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
-      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T23:00:00+09:00",
-      "sourceName": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
-      "genre": "ほのぼの",
-      "top": false
     }
   ],
   "retracted": [
