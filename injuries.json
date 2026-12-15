@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T10:00:00+09:00",
- "edition": "2026-12-14_08_00PM",
+ "updatedAt": "2026-12-15T10:15:00+09:00",
+ "edition": "2026-12-14_08_15PM",
  "teams": {
   "BKN": [
    {
@@ -642,16 +642,6 @@
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
     "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "ジャレン・ジャクソンJr.",
-    "nameEn": "Jaren Jackson Jr.",
-    "status": "Questionable",
-    "reason": "Right MCL Tear",
-    "reasonJa": "右内側側副靭帯の断裂",
-    "lastSeen": "2026-12-15",
-    "outlook": "出場微妙まで回復、復帰は12月14日頃の見通し（ESPN推定）",
-    "outlookEn": "Upgraded to questionable; expected back around Dec. 14 (ESPN estimate)"
    }
   ],
   "NOP": [
