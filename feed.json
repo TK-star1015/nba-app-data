@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261215-darryn-peterson-limps-locker-room-timberwolves",
+   "level": "reported",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ダリン・ピーターソン、ティンバーウルブズ戦第2Qに足を引きずって途中退場　復帰は微妙",
+   "headlineEn": "Darryn Peterson limps to locker room in second quarter vs. Timberwolves, questionable to return",
+   "date": "2026-12-15",
+   "time": "11:53",
+   "ts": "2026-12-15T11:53:53+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/darryn-peterson-injury-limps-to-locker-room-543653",
+   "reporter": "Ben Anderson",
+   "category": "怪我",
+   "top": false,
+   "summary": "ジャズのダリン・ピーターソンは15日（火）のティンバーウルブズ戦第2クオーターに、詳細不明の負傷で足を引きずりながらロッカールームへ下がった。下半身の負傷とみられるが、チームから追加情報は出ておらず、復帰は微妙な状況とされている。",
+   "summaryEn": "Jazz rookie Darryn Peterson went to the locker room during the second quarter of Monday's game against the Timberwolves due to an undisclosed injury, limping off the court. He appears to have suffered a lower-body injury, but the team has yet to release additional information, and he is questionable to return."
+  },
+  {
    "id": "gh-20261215-jalen-brunson-wrist-locker-room-rockets",
    "level": "reported",
    "teams": [
@@ -2533,6 +2552,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T11:37:01+09:00",
+ "updatedAt": "2026-12-15T12:06:57+09:00",
  "version": 1
 }
