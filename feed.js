@@ -1,6 +1,64 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261215-sixers-anthony-davis-team-to-watch",
+   "level": "rumor",
+   "teams": [
+    "PHI",
+    "WAS"
+   ],
+   "headline": "76ersもアンソニー・デイビスのトレード市場で注目チームに浮上か",
+   "headlineEn": "Sixers emerge as team to watch for Anthony Davis trade",
+   "date": "2026-12-15",
+   "time": "15:08",
+   "ts": "2026-12-15T15:08:51+09:00",
+   "sourceName": "RealGM",
+   "url": "https://basketball.realgm.com/wiretap/288840/Sixers-Emerge-As-Team-To-Watch-For-Anthony-Davis-Trade",
+   "reporter": "Marc Stein",
+   "category": "トレード",
+   "top": false,
+   "summary": "マーク・スタイン記者によると、76ersがアンソニー・デイビス獲得に動く可能性のある「注目チーム」として浮上した。サラリーを合わせる材料としてジョエル・エンビードを出す案が考えられるが、エンビードの契約はプレーヤーオプションで1年長く、ウィザーズは引き受ける対価に1巡目指名権2本を求めると見られている。76ersがトレード可能な1巡目指名権は2033年の1本のみとされる。",
+   "summaryEn": "According to Marc Stein, the 76ers have emerged as a team to watch for a potential Anthony Davis trade. Joel Embiid could be offered as a salary match, though his deal runs an extra year due to a player option, and the Wizards are believed to want two first-round picks to take on his contract. Philadelphia has only one tradeable first-round pick, in 2033."
+  },
+  {
+   "id": "gh-20261215-daron-holmes-recalled-nuggets",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "ダロン・ホームズ2世、Gリーグからナゲッツへリコール　22得点連発の後",
+   "headlineEn": "DaRon Holmes II recalled by Nuggets after back-to-back 22-point G League games",
+   "date": "2026-12-15",
+   "time": "00:43",
+   "ts": "2026-12-15T00:43:51+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/daron-holmes-news-recalled-to-nba-543508",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "ナゲッツはダロン・ホームズ2世をGリーグのグランドラピッズ・ゴールドから呼び戻した。ホームズはGリーグで22得点の試合を続けていた。ナゲッツではニコラ・ヨキッチとマービン・バグリーの後ろのローテーションで、出場機会は限られる見通し。",
+   "summaryEn": "The Nuggets recalled DaRon Holmes II from the G League's Grand Rapids Gold. Holmes is coming off a couple of 22-point performances with the Gold. He sits behind Nikola Jokic and Marvin Bagley in Denver's rotation, so his minutes figure to remain occasional."
+  },
+  {
+   "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
+   "level": "reported",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
+   "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
+   "date": "2026-12-15",
+   "time": "01:00",
+   "ts": "2026-12-15T01:00:24+09:00",
+   "sourceName": "バスケットカウント",
+   "url": "https://basket-count.com/article/detail/282114",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
+   "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
+  },
+  {
    "id": "gh-20261215-collin-gillespie-ankle-exit-hawks",
    "level": "reported",
    "teams": [
@@ -2710,6 +2768,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-15T14:37:33+09:00",
+ "updatedAt": "2026-12-15T15:22:09+09:00",
  "version": 1
 };
