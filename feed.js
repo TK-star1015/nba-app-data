@@ -1,6 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261216-tyrese-haliburton-questionable-warriors",
+      "level": "official",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み",
+      "headlineEn": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness",
+      "date": "2026-12-16",
+      "time": "07:15",
+      "ts": "2026-12-16T07:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "右ふくらはぎの張りと痛みで14日（月）のピストンズ戦を欠場したペイサーズのタイリース・ハリバートンは、17日（木）のウォリアーズ戦（米16日）について出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）に掲載されたもので、欠場確定からは一歩前進した形となる。MRI検査では異常が見つかっておらず、復帰時期は未定となっている。",
+      "summaryEn": "Pacers guard Tyrese Haliburton, who missed Sunday's game against Detroit with right calf tightness and soreness, is listed as questionable for Wednesday's game against Golden State (Thursday JST). He appears in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), a step forward from being ruled out. An MRI came back clean, and no return date has been set."
+    },
+    {
+      "id": "gh-20261216-suns-gillespie-out-kennard-doubtful-peat-out-pistons",
+      "level": "official",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ",
+      "headlineEn": "Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out",
+      "date": "2026-12-16",
+      "time": "07:15",
+      "ts": "2026-12-16T07:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのコリン・ギレスピーは、17日（木）のピストンズ戦（米16日）を右足首捻挫で欠場することが確定した。15日（火）のホークス戦で右足首を痛めて途中退場しており、デビン・ブッカーは数試合の欠場を見込んでいた。頸部・胸部の捻挫でホークス戦を欠場したルーク・ケナードは出場困難（ダウトフル）に格上げされ、左足首の痛みで欠場したコア・ピートは左足首の骨浮腫で再び欠場となった。いずれもNBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）によるもので、復帰見通しは示されていない。",
+      "summaryEn": "Suns guard Collin Gillespie has been ruled out for Wednesday's game at Detroit (Thursday JST) with a right ankle sprain. He exited Monday's game against Atlanta with the injury, and Devin Booker had expected him to miss a few games. Luke Kennard, who missed the Atlanta game with a cervical thoracic sprain, was upgraded to doubtful, while Koa Peat is out again, now listed with left ankle bony edema. All three appear in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), with no return outlook given."
+    },
+    {
       "id": "gh-20261216-cavs-major-roster-changes-jarrett-allen-shams",
       "level": "rumor",
       "teams": [
@@ -2635,5 +2672,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-16T07:16:54+09:00",
   "version": 1
-}
-;
+};
