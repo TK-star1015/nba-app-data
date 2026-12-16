@@ -224,6 +224,23 @@
       }
     },
     {
+      "id": "gh-20261216-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズのホールインワンに「やらせ」疑惑　代理人は「本物だ」",
+      "headlineEn": "LeBron James' hole-in-one faces fake claims; agent insists it's real",
+      "summary": "日曜日にゴルフで人生初のホールインワンを決めた動画が拡散したが、編集ややらせを疑う声も相次いだ。代理人のリッチ・ポールは火曜日の番組で「本物だ。彼はホールインワンを決めた」と否定した。",
+      "summaryEn": "Video of LeBron James' first career hole-in-one on Sunday went viral, but skeptics claimed it was edited or staged. His agent Rich Paul insisted on Tuesday's show that it was real.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T07:41:29+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-it-s-real-lebron-james-agent-rich-paul-shuts-down-skeptics-claiming-76ers-star-s-hole-in-one-golf-shot-was-fake",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261216-tyrese-haliburton-questionable-warriors",
       "level": "official",
       "teams": [
@@ -267,6 +284,42 @@
       "top": false,
       "summary": "ウィザーズのアレックス・サールは、17日（木）セルティックス戦（米16日）について左足の炎症／痛みで出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後4時45分版）で新たに掲載されたもので、試合は日本時間17日午前9時開始予定となっている。",
       "summaryEn": "Wizards center Alex Sarr has been listed as questionable for Wednesday's game at Boston (Thursday JST) due to left foot inflammation/soreness. He was newly added in the NBA's official injury report (4:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 7 p.m. ET Wednesday."
+    },
+    {
+      "id": "gh-20261216-feature-kawamura-yuki-sportiva-injury-return",
+      "level": "feature",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、右足リスフラン靭帯部分断裂から年明け復帰目指す　Sportiva特集",
+      "headlineEn": "Yuki Kawamura targets New Year return from Lisfranc injury, Sportiva feature",
+      "date": "2026-12-16",
+      "time": "06:40",
+      "ts": "2026-12-16T06:40:00+09:00",
+      "sourceName": "Sportiva",
+      "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/basketball/2026/12/16/nba_1/",
+      "reporter": "宮地陽子",
+      "category": "怪我",
+      "top": false,
+      "summary": "Sportivaが、Gリーグ・サンディエゴ・クリッパーズの河村勇輝を特集した。開幕戦で右足を踏まれ、右足甲のリスフラン靭帯部分断裂と右足親指の関節包断裂と診断され、全治は2カ月半から3カ月、早くても2カ月の見通し。年明けの復帰が見込まれ、手術を回避できたことに本人は安堵したという。",
+      "summaryEn": "Sportiva profiles San Diego Clippers guard Yuki Kawamura, who suffered a partial Lisfranc ligament tear in his right foot and a torn joint capsule in his right big toe in the season opener. His recovery is expected to take two and a half to three months, or two months at best, with a return around the New Year. Kawamura was relieved to avoid surgery."
+    },
+    {
+      "id": "gh-20261216-gossip-mccain-tiktok",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジャレッド・マケイン、ドラマのコミカルな曲を歌うTikTokが拡散",
+      "headlineEn": "Jared McCain goes viral singing a comedic TV song on TikTok",
+      "summary": "マケインが米ドラマ『The Rookie』の劇中歌「Daddy Cop」を歌う32秒の動画を投稿し、12月15日時点で18万超のいいねを集めた。",
+      "summaryEn": "Jared McCain posted a 32-second TikTok singing 'Daddy Cop' from the TV series The Rookie, drawing more than 180,000 likes as of Dec. 15.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T06:12:26+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/jared-mccain-viral-tiktok/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261216-rss-espn-2027-draft-lottery-projections",
@@ -445,6 +498,23 @@
       "summaryEn": "The Bulls assigned Dailyn Swain to the G League's Windy City Bulls, just two days after recalling him. He is expected to get developmental minutes there rather than a regular NBA role for now, having moved between the two levels frequently this season."
     },
     {
+      "id": "gh-20261216-gossip-delonte-west-courtside",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "デロンテ・ウェスト、セルティックス戦をコートサイド観戦　元気な姿に反響",
+      "headlineEn": "Delonte West spotted courtside at Celtics game, fans delighted",
+      "summary": "元セルティックスのデロンテ・ウェストが、ブルックリンで行われたセルティックス対ネッツ戦をコートサイドで観戦した。2026年を通して生活を立て直してきた姿として、動画が話題になった。",
+      "summaryEn": "Former Celtics guard Delonte West sat courtside for Boston's game against the Nets in Brooklyn. The clip drew attention as another sign of how he has rebuilt his life through 2026.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T03:09:08+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/delonte_west_was_looking_like_a_completely_different_man_while_sitting_courtside_next_to_beautiful_woman_at_celtics_game/s1_17759_44716481",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261216-evan-mobley-questionable-illness-spurs",
       "level": "official",
       "teams": [
@@ -578,57 +648,6 @@
       }
     },
     {
-      "id": "gh-20261216-gossip-delonte-west-courtside",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "デロンテ・ウェスト、セルティックス戦をコートサイド観戦　元気な姿に反響",
-      "headlineEn": "Delonte West spotted courtside at Celtics game, fans delighted",
-      "summary": "元セルティックスのデロンテ・ウェストが、ブルックリンで行われたセルティックス対ネッツ戦をコートサイドで観戦した。2026年を通して生活を立て直してきた姿として、動画が話題になった。",
-      "summaryEn": "Former Celtics guard Delonte West sat courtside for Boston's game against the Nets in Brooklyn. The clip drew attention as another sign of how he has rebuilt his life through 2026.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T03:09:08+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/delonte_west_was_looking_like_a_completely_different_man_while_sitting_courtside_next_to_beautiful_woman_at_celtics_game/s1_17759_44716481",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261216-gossip-lebron-hole-in-one",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズのホールインワンに「やらせ」疑惑　代理人は「本物だ」",
-      "headlineEn": "LeBron James' hole-in-one faces fake claims; agent insists it's real",
-      "summary": "日曜日にゴルフで人生初のホールインワンを決めた動画が拡散したが、編集ややらせを疑う声も相次いだ。代理人のリッチ・ポールは火曜日の番組で「本物だ。彼はホールインワンを決めた」と否定した。",
-      "summaryEn": "Video of LeBron James' first career hole-in-one on Sunday went viral, but skeptics claimed it was edited or staged. His agent Rich Paul insisted on Tuesday's show that it was real.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T07:41:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-it-s-real-lebron-james-agent-rich-paul-shuts-down-skeptics-claiming-76ers-star-s-hole-in-one-golf-shot-was-fake",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261216-gossip-mccain-tiktok",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジャレッド・マケイン、ドラマのコミカルな曲を歌うTikTokが拡散",
-      "headlineEn": "Jared McCain goes viral singing a comedic TV song on TikTok",
-      "summary": "マケインが米ドラマ『The Rookie』の劇中歌「Daddy Cop」を歌う32秒の動画を投稿し、12月15日時点で18万超のいいねを集めた。",
-      "summaryEn": "Jared McCain posted a 32-second TikTok singing 'Daddy Cop' from the TV series The Rookie, drawing more than 180,000 likes as of Dec. 15.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T06:12:26+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/jared-mccain-viral-tiktok/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261215-kings-interest-aaron-gordon-stein",
       "level": "rumor",
       "teams": [
@@ -697,6 +716,23 @@
       "top": false,
       "summary": "12月15日となり、今オフにFAとして契約した88選手が正式にトレード可能になったとHoops Rumorsが数えた。新しくトレード可能になった選手の一覧をまとめた記事で、今季移籍する見込みがほぼない選手も多く含まれている。",
       "summaryEn": "December 15 has arrived, and by Hoops Rumors' count, 88 players who signed as free agents this offseason have officially become eligible to be traded. The article lists the newly trade-eligible players, many of whom almost certainly are not going anywhere this season."
+    },
+    {
+      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
+      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
+      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
+      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T20:30:00+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261215-rss-davis-irving-trade-predictions",
@@ -1248,6 +1284,23 @@
       }
     },
     {
+      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
+      "level": "gossip",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
+      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
+      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
+      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T07:29:38+09:00",
+      "sourceName": "WVBO-FM",
+      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261215-lamelo-ball-trending-return-jazz",
       "level": "reported",
       "teams": [
@@ -1275,6 +1328,23 @@
         "MIN": "LaMelo Ball trending toward return Monday vs. Jazz, pending shootaround and warm-ups",
         "ORL": "Paolo Banchero still has no return timetable, doing on-court work without contact"
       }
+    },
+    {
+      "id": "gh-20261215-gossip-harden-cavs-meeting",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
+      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
+      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
+      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T06:23:42+09:00",
+      "sourceName": "theScore",
+      "url": "https://cms.thescore.com/nba/news/3684217",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261215-bronny-james-out-pelicans-illness",
@@ -1443,6 +1513,23 @@
       "top": false,
       "summary": "Andscapeのマーク・J・スピアーズ記者が、トレードで加入したマイケル・ポーターJr.とザイオン・ウィリアムソンの新コンビを特集した。ポーターJr.はペリカンズデビュー戦で球団記録の28得点を挙げ、「ザイオンのような選手とプレーしたことがない。お互いのゲームが補完し合う」と語った。ウィリアムソンも新生ペリカンズの構成を気に入っているとし、ジョー・デュマーズ氏への感謝を語った。今季26試合中23試合に出場し、平均23.1得点5.7リバウンド3.1アシストを記録している。",
       "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
+    },
+    {
+      "id": "gh-20261215-gossip-durant-fan-phone",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
+      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
+      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
+      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T04:26:27+09:00",
+      "sourceName": "Heavy Sports",
+      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261215-sengun-questionable-vanvleet-out-knicks",
@@ -1640,74 +1727,6 @@
       "top": false,
       "summary": "マイケル・ポーターJr.はペリカンズデビュー戦となったキングス戦で28得点を挙げ、デビュー戦の球団記録を更新した。4080万ドルの満了契約を抱えるポーターJr.は現在3年の延長契約が可能で、ペリカンズは長期契約を望んでいるとされる。一方、テレンス・マンの契約を引き取ってもらうにはネッツから得た1巡目指名権の放出が必要になるとリーグ関係者は見ており、夏まで待てば対価は2巡目指名権複数本まで下がる見通しだという。",
       "summaryEn": "Michael Porter Jr. scored 28 points against Sacramento in his Pelicans debut, setting a franchise record for a debut. Porter, on an expiring $40.8MM contract, is currently eligible for a three-year extension, and New Orleans is said to want a long-term deal. League sources believe the Pelicans would have to give up one of the first-round picks received from Brooklyn to unload Terance Mann's contract, with the price likely falling to multiple second-round picks if they wait until summer."
-    },
-    {
-      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
-      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
-      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
-      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T20:30:00+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
-      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
-      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
-      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T07:29:38+09:00",
-      "sourceName": "WVBO-FM",
-      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-harden-cavs-meeting",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
-      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
-      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
-      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T06:23:42+09:00",
-      "sourceName": "theScore",
-      "url": "https://cms.thescore.com/nba/news/3684217",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-durant-fan-phone",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
-      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
-      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
-      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T04:26:27+09:00",
-      "sourceName": "Heavy Sports",
-      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261215-joan-beringer-knee-will-not-return-jazz",
@@ -2657,6 +2676,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T14:19:27+09:00",
+  "updatedAt": "2026-12-16T15:21:34+09:00",
   "version": 1
 }
