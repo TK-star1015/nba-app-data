@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T06:30:00+09:00",
- "edition": "2026-12-16_04_30PM",
+ "updatedAt": "2026-12-17T07:45:00+09:00",
+ "edition": "2026-12-16_05_45PM",
  "teams": {
   "CLE": [
    {
@@ -565,6 +565,14 @@
     "outlookEn": "To be re-evaluated around Dec. 6; expected back around Dec. 12 (ESPN estimate)"
    },
    {
+    "name": "クインテン・ポスト",
+    "nameEn": "Quinten Post",
+    "status": "Questionable",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "スコッティ・ピッペンJr.",
     "nameEn": "Scotty Pippen Jr.",
     "status": "Questionable",
@@ -740,8 +748,8 @@
     "name": "ハイメ・ハケスJr.",
     "nameEn": "Jaime Jaquez Jr.",
     "status": "Out",
-    "reason": "Left Ankle",
-    "reasonJa": "左足首の負傷",
+    "reason": "Left Ankle Inflammation",
+    "reasonJa": "左足首の炎症",
     "lastSeen": "2026-12-17"
    },
    {
@@ -871,14 +879,40 @@
     "lastSeen": "2026-12-17"
    }
   ],
-  "DEN": [
+  "PHI": [
    {
-    "name": "スペンサー・ジョーンズ",
-    "nameEn": "Spencer Jones",
+    "name": "アリエル・ハクポーティ",
+    "nameEn": "Ariel Hukporti",
     "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
-    "lastSeen": "2026-12-16"
+    "reason": "Right Achilles Tendon Rupture / Tear",
+    "reasonJa": "右アキレス腱の断裂",
+    "lastSeen": "2026-12-17",
+    "outlook": "右アキレス腱断裂で今季絶望",
+    "outlookEn": "Out for the season with a ruptured right Achilles"
+   },
+   {
+    "name": "ディーン・ウェイド",
+    "nameEn": "Dean Wade",
+    "status": "Questionable",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ジェイレン・ブラウン",
+    "nameEn": "Jaylen Brown",
+    "status": "Questionable",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ラバロン・フィロンJr.",
+    "nameEn": "Labaron Philon Jr.",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
    }
   ],
   "POR": [
@@ -888,7 +922,7 @@
     "status": "Out",
     "reason": "Right Calf Injury Management",
     "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-17",
     "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
     "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
    },
@@ -898,15 +932,7 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-16"
-   },
-   {
-    "name": "ジュルー・ホリデー",
-    "nameEn": "Jrue Holiday",
-    "status": "Out",
-    "reason": "Left Shoulder Strain",
-    "reasonJa": "左肩の肉離れ",
-    "lastSeen": "2026-12-16"
+    "lastSeen": "2026-12-17"
    },
    {
     "name": "シェイドン・シャープ",
@@ -914,7 +940,7 @@
     "status": "Out",
     "reason": "Right Meniscus Surgery",
     "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-17",
     "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
     "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
    },
@@ -924,37 +950,27 @@
     "status": "Out",
     "reason": "Left Ankle Fracture",
     "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-17",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   },
+   {
+    "name": "ジュルー・ホリデー",
+    "nameEn": "Jrue Holiday",
+    "status": "Doubtful",
+    "reason": "Left Shoulder Strain",
+    "reasonJa": "左肩の肉離れ",
+    "lastSeen": "2026-12-17"
    }
   ],
-  "PHI": [
+  "DEN": [
    {
-    "name": "アリエル・ハクポーティ",
-    "nameEn": "Ariel Hukporti",
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
     "status": "Out",
-    "reason": "Right Achilles Tendon Rupture / Tear",
-    "reasonJa": "右アキレス腱の断裂",
-    "lastSeen": "2026-12-15",
-    "outlook": "右アキレス腱断裂で今季絶望",
-    "outlookEn": "Out for the season with a ruptured right Achilles"
-   },
-   {
-    "name": "ディーン・ウェイド",
-    "nameEn": "Dean Wade",
-    "status": "Out",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "ジェイレン・ブラウン",
-    "nameEn": "Jaylen Brown",
-    "status": "Out",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-15"
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-16"
    }
   ],
   "ATL": [
