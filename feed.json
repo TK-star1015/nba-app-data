@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261216-stephen-curry-questionable-pacers-elbow",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、17日（木）ペイサーズ戦は欠場へ　右肘の炎症と痛み",
+   "headlineEn": "Stephen Curry ruled out Wednesday at Pacers with right elbow inflammation and soreness",
+   "date": "2026-12-17",
+   "time": "06:30",
+   "ts": "2026-12-17T06:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_04_30PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "ウォリアーズのステフィン・カリーは、米水曜（日本時間17日木曜）のペイサーズ戦について、右肘の炎症と痛みで出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後4時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors guard Stephen Curry has been downgraded from questionable to out for Wednesday's game at Indiana (Thursday JST) with right elbow inflammation and soreness, according to the NBA's official injury report (4:30 p.m. ET edition, Dec. 16). No absence timeline or return outlook was given.",
+   "roomHeads": {
+    "GSW": "ステフィン・カリー、17日（木）ペイサーズ戦は欠場へ　右肘の炎症と痛み"
+   },
+   "roomHeadsEn": {
+    "GSW": "Stephen Curry ruled out Wednesday at Pacers with right elbow inflammation and soreness"
+   }
+  },
+  {
    "id": "gh-20261217-derrick-white-out-rest-pritchard-available-tomlin-out",
    "level": "official",
    "teams": [
@@ -532,30 +556,6 @@
    "top": false,
    "summary": "Yahoo Sportsは、スパーズに113対117で敗れたキャバリアーズが直近17試合で12敗と沈下を続けていると分析し、クリーブランドに変化が訪れるのかを問うている。",
    "summaryEn": "Yahoo Sports notes Cleveland has lost 12 of its past 17 games following Tuesday's 117-113 home loss to the Spurs, and asks whether changes are ahead for the Cavaliers."
-  },
-  {
-   "id": "gh-20261216-stephen-curry-questionable-pacers-elbow",
-   "level": "official",
-   "teams": [
-    "GSW"
-   ],
-   "headline": "ステフィン・カリー、17日（木）ペイサーズ戦は出場微妙　右肘の炎症と痛み",
-   "headlineEn": "Stephen Curry questionable Wednesday at Pacers with right elbow inflammation and soreness",
-   "date": "2026-12-16",
-   "time": "23:30",
-   "ts": "2026-12-16T23:30:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_09_30AM.pdf",
-   "category": "怪我",
-   "top": false,
-   "summary": "ウォリアーズのステフィン・カリーは、米水曜（日本時間17日木曜）のペイサーズ戦について、右肘の炎症と痛みで出場微妙（クエスチョナブル）としてNBA公式インジャリーレポート（米東部時間12月16日午前9時30分版）に新規掲載された。離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Warriors guard Stephen Curry has been newly listed as questionable for Wednesday's game at Indiana (Thursday JST) with right elbow inflammation and soreness in the NBA's official injury report (9:30 a.m. ET edition, Dec. 16). No absence timeline or return outlook was given.",
-   "roomHeads": {
-    "GSW": "ステフィン・カリー、17日（木）ペイサーズ戦は出場微妙　右肘の炎症と痛み"
-   },
-   "roomHeadsEn": {
-    "GSW": "Stephen Curry questionable Wednesday at Pacers with right elbow inflammation and soreness"
-   }
   },
   {
    "id": "gh-20261216-rss-southwest-notes-udoka-lively",
@@ -2689,6 +2689,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T06:36:49+09:00",
+ "updatedAt": "2026-12-17T06:36:57+09:00",
  "version": 1
 }
