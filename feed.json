@@ -1,6 +1,34 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-deanthony-melton-questionable-battle-murray-boyles-out",
+   "level": "official",
+   "teams": [
+    "GSW",
+    "TOR"
+   ],
+   "headline": "ディアンソニー・メルトン、17日（木）ペイサーズ戦は出場微妙へ　左膝の痛み／ジェイミソン・バトルとコリン・マリー＝ボイルズ、17日（木）スパーズ戦は欠場へ　腰の張りと左すね／脛骨の打撲",
+   "headlineEn": "De'Anthony Melton questionable Wednesday at Pacers with left knee soreness / Jamison Battle and Collin Murray-Boyles out Wednesday vs. Spurs with low back tightness and left shin/tibia contusion",
+   "date": "2026-12-17",
+   "time": "08:15",
+   "ts": "2026-12-17T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ウォリアーズのディアンソニー・メルトンは左膝の痛みで、米水曜（日本時間17日木曜）のペイサーズ戦の出場が微妙（クエスチョナブル）として新たに掲載された。ラプターズのジェイミソン・バトル（腰の張り）とコリン・マリー＝ボイルズ（左すね／脛骨の打撲）は、出場微妙から同日のスパーズ戦の欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後6時15分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors guard De'Anthony Melton has been newly listed as questionable for Wednesday's game at Indiana (Thursday JST) with left knee soreness. Raptors forward Jamison Battle (low back tightness) and forward Collin Murray-Boyles (left shin/tibia contusion) were downgraded from questionable to out for Wednesday's game against San Antonio. The updates appeared in the NBA's official injury report (6:15 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "GSW": "ディアンソニー・メルトン、17日（木）ペイサーズ戦は出場微妙へ　左膝の痛み",
+    "TOR": "ジェイミソン・バトルとコリン・マリー＝ボイルズ、17日（木）スパーズ戦は欠場へ　腰の張りと左すね／脛骨の打撲"
+   },
+   "roomHeadsEn": {
+    "GSW": "De'Anthony Melton questionable Wednesday at Pacers with left knee soreness",
+    "TOR": "Jamison Battle and Collin Murray-Boyles out Wednesday vs. Spurs with low back tightness and left shin/tibia contusion"
+   }
+  },
+  {
    "id": "gh-20261217-jalen-duren-available-isaiah-joe-out-luke-kennard-out",
    "level": "official",
    "teams": [
@@ -2818,6 +2846,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T08:06:56+09:00",
+ "updatedAt": "2026-12-17T08:22:01+09:00",
  "version": 1
 }
