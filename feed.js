@@ -42,13 +42,23 @@ window.NBA_FEED = {
    "date": "2026-12-17",
    "time": "05:51",
    "ts": "2026-12-17T05:51:16+09:00",
-   "sourceName": "theScore",
-   "url": "https://www.thescore.com/nba/news/3680670/report-nba-expected-to-award-expansion-to-las-vegas-seattle",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner",
    "reporter": "Shams Charania",
    "category": "話題",
    "top": false,
-   "summary": "NBA理事会はラスベガスの拡張チームを来週、シアトルのチームを2027年に承認する見込みで、両チームは2029-30シーズンにプレーを開始する予定とされる。ラスベガスはローリー夫妻のグループが新アリーナ込みで130億ドル、シアトルはサマンサ・ホロウェイ氏が80億ドルを支払う見込みで、現30チームのオーナーには1人あたり約6億ドルが入ると報じられた。",
-   "summaryEn": "The NBA's Board of Governors is expected to approve the Las Vegas expansion team next week and the Seattle team in 2027, with both franchises expected to begin play in the 2029-30 season. The Laurie group is reportedly set to pay $13 billion for Las Vegas including a new arena, while Samantha Holloway will pay a reported $8 billion for Seattle, netting current owners approximately $600 million each."
+   "summary": "NBA理事会はラスベガスの拡張チームを来週、シアトルのチームを2027年に承認する見込みで、両チームは2029-30シーズンにプレーを開始する予定とされる。ラスベガスはローリー夫妻のグループが新アリーナ込みで130億ドル（球団評価額105億ドル）、シアトルはサマンサ・ホロウェイ氏が80億ドルを支払う見込みで、評価額は計185億ドル、現30チームのオーナーには1人あたり約6億ドルが入ると報じられた。",
+   "summaryEn": "The NBA's Board of Governors is expected to approve the Las Vegas expansion team next week and the Seattle team in 2027, with both franchises expected to begin play in the 2029-30 season. The Laurie group is reportedly set to pay $13 billion for Las Vegas including a new arena (a $10.5 billion franchise valuation), while Samantha Holloway will pay a reported $8 billion for Seattle, for $18.5 billion in total valuations netting current owners approximately $600 million each.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/las-vegas-franchise-could-be-approved-next-week.html"
+    },
+    {
+     "label": "theScore",
+     "url": "https://www.thescore.com/nba/news/3680670/report-nba-expected-to-award-expansion-to-las-vegas-seattle"
+    }
+   ]
   },
   {
    "id": "gh-20261217-edwards-divincenzo-return-timelines-shams",
@@ -2679,6 +2689,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T06:21:56+09:00",
+ "updatedAt": "2026-12-17T06:36:49+09:00",
  "version": 1
 };
