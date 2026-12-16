@@ -2145,6 +2145,13 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-tab.on{background:#171717;color:#fff;border-color:#171717}
 .trade-rumor-head{width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
 .trade-rumor-head .chev{font-size:11px}
+
+.trade-entry{display:flex;align-items:center;gap:10px;width:100%;margin:8px 0 0;padding:12px 14px;border:1px solid var(--line,#E5E7EB);border-radius:12px;background:var(--surface,#fff);color:inherit;cursor:pointer;text-align:left}
+.trade-entry-chip{flex:none;font-size:11px;font-weight:700;background:#171717;color:#fff;border-radius:999px;padding:3px 9px}
+.trade-entry-main{flex:1;min-width:0}
+.trade-entry-title{display:block;font-size:15px;font-weight:700}
+.trade-entry-sub{display:block;font-size:12px;color:#707070;margin-top:1px}
+.trade-entry-chev{flex:none;font-size:18px;color:#707070}
 </style>
 <style>
 /* ============================================================
@@ -2688,7 +2695,7 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
       <div class="masthead-title"><svg class="masthead-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2v20"/><path d="M4.7 5.2c3.4 2.5 3.4 11.1 0 13.6"/><path d="M19.3 5.2c-3.4 2.5-3.4 11.1 0 13.6"/></svg><span data-i18n="docTitle">NBA BEAT</span></div>
       <!-- 管理人の見解への入口：ドア（Lucide door-open）のボタン。アイコンの下の
            「出入り禁止」は管理人室のドアに貼った札の遊びで、ボタンは通常どおり押せる -->
-      <button class="editor-door" id="editorDoorBtn" type="button" data-i18n-title="editorDoorLabel" title="トレードページを開く" aria-label="トレードページを開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.562Z"/></svg><span class="editor-door-sign" data-i18n="editorSign">出入り禁止</span></button>
+      <button class="editor-door" id="editorDoorBtn" type="button" data-i18n-title="editorDoorLabel" title="トレードページを開く" aria-label="トレードページを開く"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M10 12v.01"/><path d="M13 4.562v16.157a1 1 0 0 1-1.242.97L5 20V5.562a2 2 0 0 1 1.515-1.94l4-1A2 2 0 0 1 13 4.562Z"/></svg><span class="editor-door-sign" data-i18n="editorSign">トレード</span></button>
     </div>
   </header>
 
@@ -2795,6 +2802,11 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
     <span class="trade-strip-chip" id="tradeStripChip">トレード内訳</span>
     <span class="trade-strip-txt" id="tradeStripTxt"></span>
     <span class="trade-strip-chev" aria-hidden="true">›</span>
+  </button>
+  <button type="button" class="trade-entry" id="tradeEntryBtn">
+    <span class="trade-entry-chip" data-i18n="tradeEntryChip">専用ページ</span>
+    <span class="trade-entry-main"><span class="trade-entry-title" data-i18n="tradeEntryTitle">トレード噂・案</span><span class="trade-entry-sub" data-i18n="tradeEntrySub">各メディア別に主な26件。タップで開く</span></span>
+    <span class="trade-entry-chev" aria-hidden="true">›</span>
   </button>
 
 
@@ -3097,10 +3109,10 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
     </div>
     <nav class="editor-date-nav" id="editorDateNav" style="display:none" data-i18n-aria="editorDateNav" aria-label="掲載日一覧"></nav>
 
-    <section class="trade-window" aria-label="トレードチェック">
+    <section class="trade-window" aria-label="全チームのサラリー・資産・ルール">
       <button class="trade-window-btn" id="tradeWindowBtn" type="button" aria-expanded="false" aria-controls="tradeCheckPanel">
-        <span class="trade-window-kicker">TRADE CHECK</span>
-        <span class="trade-window-title" id="tradeWindowTitle">トレードチェック</span>
+        <span class="trade-window-kicker">SALARY / ASSETS / RULES</span>
+        <span class="trade-window-title" id="tradeWindowTitle">全チームのサラリー・資産・ルール</span>
         <span class="trade-window-date">2026-12-09</span>
         <span class="trade-window-open" id="tradeWindowOpen">開く</span>
       </button>
@@ -3180,7 +3192,7 @@ var UI={
   toFeed:"関連フィードへ",
   backToMap:"更新マップに戻る",
   pastTopLink:"過去のTOP NEWS", pastTopH:"過去のTOP NEWS", pastTopBack:"戻る", pastTopEmpty:"過去のTOP NEWSはまだありません。", pastTopEmptySub:"新しい公式・報道が増えると、ここに移ります。",
-  editorH:"トレード", editorDateNav:"掲載日一覧", editorSign:"出入り禁止", editorDoorLabel:"トレードページを開く", editorEmpty:"まだ記事がありません。", editorEmptySub:"その日のニュースへの見解が、ここに並びます。",
+  editorH:"トレード", editorDateNav:"掲載日一覧", editorSign:"トレード", editorDoorLabel:"トレードページを開く", tradeEntryChip:"専用ページ", tradeEntryTitle:"トレード噂・案", tradeEntrySub:"各メディア別に主な26件。タップで開く", editorEmpty:"まだ記事がありません。", editorEmptySub:"その日のニュースへの見解が、ここに並びます。",
   detailLatest:"最新", detailAll:"すべて",
   detailLatestNote:"公式 → 報道 → 噂 の順、同ステータス内は新しい順",
   detailEmpty:"このチームの記事はまだありません",
@@ -3260,7 +3272,7 @@ var UI={
   toFeed:"Go to related feed",
   backToMap:"Back to update map",
   pastTopLink:"Past TOP NEWS", pastTopH:"Past TOP NEWS", pastTopBack:"Back", pastTopEmpty:"No past TOP NEWS yet.", pastTopEmptySub:"Older top stories will move here as new ones arrive.",
-  editorH:"Trade", editorDateNav:"Entry dates", editorSign:"KEEP OUT", editorDoorLabel:"Open Trade page", editorEmpty:"No entries yet.", editorEmptySub:"The editor's takes on the day's news will appear here.",
+  editorH:"Trade", editorDateNav:"Entry dates", editorSign:"TRADE", editorDoorLabel:"Open Trade page", tradeEntryChip:"PAGE", tradeEntryTitle:"Trade rumors & ideas", tradeEntrySub:"Top 26 by media. Tap to open", editorEmpty:"No entries yet.", editorEmptySub:"The editor's takes on the day's news will appear here.",
   detailLatest:"Latest", detailAll:"All",
   detailLatestNote:"Ordered by status — Official → Reported → Rumor — then newest first",
   detailEmpty:"No articles for this team yet",
@@ -6116,6 +6128,7 @@ function closeEditor(){
   if(ob){try{ob.focus({preventScroll:true});}catch(e){}}
 }
 document.getElementById("editorDoorBtn").addEventListener("click",openEditor);
+var _te=document.getElementById("tradeEntryBtn");if(_te)_te.addEventListener("click",openEditor);
 document.getElementById("editorBackBtn").addEventListener("click",closeEditor);
 document.getElementById("editorBackBtn2").addEventListener("click",closeEditor);
 /* 日付チップのタップでその日のエントリーへスクロールする（イベント委譲：
@@ -9740,7 +9753,7 @@ function row(label,value){return '<div class="trade-row"><span>'+esc(label)+'</s
 function item(ok,label){return '<li><span class="trade-mark '+(ok?"trade-yes":"trade-no")+'">'+(ok?"○":"×")+'</span><span>'+esc(label)+'</span></li>';}
 function render(){
   var isEn=en();
-  document.getElementById("tradeWindowTitle").textContent=isEn?"Trade check":"トレードチェック";
+  document.getElementById("tradeWindowTitle").textContent=isEn?"Every team: salary, assets & rules":"全チームのサラリー・資産・ルール";
   var panel=document.getElementById("tradeCheckPanel");
   document.getElementById("tradeWindowOpen").textContent=panel.hidden?(isEn?"Open":"開く"):(isEn?"Close":"閉じる");
   var nav=document.getElementById("tradeTeamNav");
