@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T08:30:00+09:00",
- "edition": "2026-12-16_06_30PM",
+ "updatedAt": "2026-12-17T08:45:00+09:00",
+ "edition": "2026-12-16_06_45PM",
  "teams": {
   "CLE": [
    {
@@ -287,6 +287,16 @@
     "lastSeen": "2026-12-17"
    }
   ],
+  "BOS": [
+   {
+    "name": "ポール・ジョージ",
+    "nameEn": "Paul George",
+    "status": "Out",
+    "reason": "Left Knee Stiffness",
+    "reasonJa": "左膝の張り",
+    "lastSeen": "2026-12-17"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -438,8 +448,8 @@
     "name": "コリン・マリー＝ボイルズ",
     "nameEn": "Collin Murray-Boyles",
     "status": "Out",
-    "reason": "Left Shin / Tibia",
-    "reasonJa": "左すね・脛骨の負傷",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
     "lastSeen": "2026-12-17"
    },
    {
@@ -805,18 +815,18 @@
     "reason": "Right Knee Arthroscopy",
     "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-17",
-    "outlook": "右膝の関節鏡手術で最大2か月の離脱、復帰は12月21日頃の見通し（ESPN推定）",
-    "outlookEn": "Out up to two months after right knee arthroscopy; expected back around Dec. 21 (ESPN estimate)"
+    "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
+    "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
    },
    {
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
+    "reason": "Right Achilles Tendon",
+    "reasonJa": "右アキレス腱の負傷",
     "lastSeen": "2026-12-17",
-    "outlook": "1月の復帰を目標に調整中",
-    "outlookEn": "Targeting a return in January"
+    "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
+    "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
    },
    {
     "name": "ジェイデン・マクダニエルズ",
