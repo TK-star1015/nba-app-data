@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261216-devin-booker-discusses-trade-speculation",
+      "level": "rumor",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デビン・ブッカー、トレード憶測に「見ている。自分には何も影響しない」　サンズは11勝14敗",
+      "headlineEn": "Devin Booker on trade speculation: 'I obviously see it. It doesn't do anything to me'",
+      "date": "2026-12-16",
+      "time": "09:47",
+      "ts": "2026-12-16T09:47:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-devin-booker-discusses-trade-speculation.html",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "summary": "サンズのデビン・ブッカーは、自身を巡るトレード憶測が増えていることについて「もちろん見ている。率直に言って、自分には何も影響しない」と語った。The RingerのMichael Pina記者がブッカーをネッツへ送る仮定のトレード案を示し、Zach Lowe記者も11勝14敗のサンズについて、若手やドラフト資産の不足からブッカー放出を検討すると述べたことが背景にある。ブッカーはホークス戦で両チーム最多33得点を挙げ、サンズは3連敗を止めた。",
+      "summaryEn": "Suns guard Devin Booker acknowledged the uptick in trade speculation around him, saying, 'I obviously see it. It doesn't do anything to me to be completely honest.' The chatter followed a hypothetical trade floated by The Ringer's Michael Pina sending Booker to the Nets, and Zach Lowe saying he would entertain trading Booker given the 11-14 Suns' lack of young talent and draft assets. Booker scored a game-high 33 points in the win over Atlanta that snapped a three-game losing streak."
+    },
+    {
       "id": "gh-20261216-evan-mobley-available-illness-spurs",
       "level": "official",
       "teams": [
@@ -17,6 +36,23 @@ window.NBA_FEED = {
       "top": false,
       "summary": "キャバリアーズのエバン・モーブリーは、体調不良で出場微妙（クエスチョナブル）とされていた米火曜（日本時間16日水曜）のスパーズ戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月15日午後7時45分版）によるもので、試合開始は日本時間16日午前10時予定となっている。",
       "summaryEn": "The Cavaliers' Evan Mobley has been upgraded from questionable to available for Tuesday's game against San Antonio (Wednesday JST) due to an illness. The update appeared in the NBA's official injury report (7:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 8 p.m. ET Tuesday."
+    },
+    {
+      "id": "gh-20261216-jake-fischer-expansion-board-governors-east-move",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBA理事会、オンライン会合の議題に拡張時の西→東移動チームか　ラスベガス・シアトル参入見据えとJake Fischer記者",
+      "headlineEn": "Which West team moves East when Las Vegas and Seattle join expected among Board of Governors topics, per Jake Fischer",
+      "date": "2026-12-16",
+      "time": "09:40",
+      "ts": "2026-12-16T09:40:45+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n4qq5cjh3s22",
+      "reporter": "Jake Fischer",
+      "category": "話題",
+      "top": false,
+      "summary": "Jake Fischer記者は、NBA理事会のオンライン会合で議論が見込まれる議題の一つとして、ラスベガスとシアトルがNBAに参入した際に、ウェスタン・カンファレンスのどのチームがイーストへ移るべきかという問題を挙げた。詳細は同記者の拡張関連の最新情報で扱われている。",
+      "summaryEn": "Jake Fischer reported that among the expected topics of discussion during the NBA's virtual Board of Governors meeting is which Western Conference team ought to move East once Las Vegas and Seattle enter the NBA landscape. More detail is in his latest expansion intel."
     },
     {
       "id": "gh-20261216-dayron-sharpe-probable-mavericks",
@@ -54,44 +90,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米火曜（日本時間16日水曜）のキャバリアーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月15日午後6時30分版）で示された。前戦のクリッパーズ戦も欠場しており、復帰は次戦以降に持ち越された。",
       "summaryEn": "Spurs guard Dylan Harper will miss Tuesday's game at the Cavaliers (Wednesday JST) with right ankle soreness. He was downgraded from questionable to out in the NBA's official injury report (6:30 p.m. ET edition, Dec. 15). Harper also missed the previous game against the Clippers, so his return will wait until at least the next game."
-    },
-    {
-      "id": "gh-20261216-kawhi-leonard-recalled-raptors-905",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "カワイ・レナード、Gリーグのラプターズ905からリコール　左膝の腫れからの復帰過程",
-      "headlineEn": "Kawhi Leonard recalled from G League's Raptors 905 amid left knee swelling recovery",
-      "date": "2026-12-16",
-      "time": "00:07",
-      "ts": "2026-12-16T00:07:39+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/kawhi-leonard-injury-recalled-monday-543733",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ラプターズのカワイ・レナードは、Gリーグのラプターズ905からリコールされた。左膝の腫れからの復帰過程で、905では練習の機会を積んだとみられる。復帰時期はまだ示されていない。",
-      "summaryEn": "The Raptors recalled Kawhi Leonard from the G League's Raptors 905. He presumably joined the affiliate for practice reps as he works his way back from swelling in his left knee, with no return date announced yet."
-    },
-    {
-      "id": "gh-20261216-dailyn-swain-assigned-windy-city-bulls",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "デイリン・スウェイン、Gリーグのウィンディシティ・ブルズへ派遣　リコールから2日で再び",
-      "headlineEn": "Dailyn Swain assigned to G League's Windy City Bulls, two days after recall",
-      "date": "2026-12-16",
-      "time": "03:22",
-      "ts": "2026-12-16T03:22:18+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-assigned-to-g-league-on-tuesday-543801",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ブルズのデイリン・スウェインはGリーグのウィンディシティ・ブルズへ派遣された。リコールから2日での再派遣で、当面はGリーグでの出場機会を積む形とみられる。今季は両レベルを行き来している。",
-      "summaryEn": "The Bulls assigned Dailyn Swain to the G League's Windy City Bulls, just two days after recalling him. He is expected to get developmental minutes there rather than a regular NBA role for now, having moved between the two levels frequently this season."
     },
     {
       "id": "gh-20261216-sengun-hartenstein-questionable-mathurin-matkovic-out",
@@ -148,32 +146,6 @@ window.NBA_FEED = {
       "roomHeadsEn": {
         "IND": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness",
         "PHX": "Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out"
-      }
-    },
-    {
-      "id": "gh-20261216-cavs-major-roster-changes-jarrett-allen-shams",
-      "level": "rumor",
-      "teams": [
-        "CLE",
-        "GSW"
-      ],
-      "headline": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者／ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者",
-      "headlineEn": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania / Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania",
-      "date": "2026-12-16",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/rumors/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "Shams Charania記者は、キャバリアーズのシーズンが今のままの流れで続けば、球団内部でも大きなロスター変更が必要になると理解されていると述べた。ドノバン・ミッチェルを中心に構築し、エバン・モーブリーを信じ続け、ジェームズ・ハーデンには大型契約があるため、リーグ各チームはジャレット・アレンを候補として見ているという。クリーブランドは2月までの間に注目すべきチームの一つだとした。\nShams Charania記者は、ウォリアーズが再び電話をかけ始め、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードの可能性を探っていると述べた。ポルジンギスのNBAキャリアは実質終わっているとみられ、引き取る相手チームは最終的にバイアウトする形になるという。ウォリアーズは満了が近い契約を優先してきた一方、より長期のサラリー負担を引き受けるかどうかが焦点で、その場合はアンソニー・デイビスのような大型案件となり、ジミー・バトラーかドレイモンド・グリーンを軸に1巡目指名権も必要になるとした。",
-      "summaryEn": "Shams Charania said that if the Cavaliers' season keeps going the way it is, there is an internal understanding that major roster changes will have to come. With Donovan Mitchell as the centerpiece, continued belief in Evan Mobley, and James Harden on a large contract, teams around the league are looking at Jarrett Allen as a candidate. Cleveland is one of the teams to watch between now and February.\nShams Charania said the Warriors are back on the phones exploring trade possibilities using Kristaps Porzingis' $20 million contract. Porzingis' NBA career is effectively over, so an acquiring team would ultimately buy him out. Golden State has prioritized expiring contracts, but the question is whether it would take on longer-term salary; a bigger swing, such as for Anthony Davis, would center on Jimmy Butler or Draymond Green and require first-round draft assets.",
-      "roomHeads": {
-        "CLE": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者",
-        "GSW": "ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者"
-      },
-      "roomHeadsEn": {
-        "CLE": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
-        "GSW": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania"
       }
     },
     {
@@ -348,6 +320,25 @@ window.NBA_FEED = {
       "reporter": "Michael Scotto"
     },
     {
+      "id": "gh-20261216-dailyn-swain-assigned-windy-city-bulls",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "デイリン・スウェイン、Gリーグのウィンディシティ・ブルズへ派遣　リコールから2日で再び",
+      "headlineEn": "Dailyn Swain assigned to G League's Windy City Bulls, two days after recall",
+      "date": "2026-12-16",
+      "time": "03:22",
+      "ts": "2026-12-16T03:22:18+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-assigned-to-g-league-on-tuesday-543801",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズのデイリン・スウェインはGリーグのウィンディシティ・ブルズへ派遣された。リコールから2日での再派遣で、当面はGリーグでの出場機会を積む形とみられる。今季は両レベルを行き来している。",
+      "summaryEn": "The Bulls assigned Dailyn Swain to the G League's Windy City Bulls, just two days after recalling him. He is expected to get developmental minutes there rather than a regular NBA role for now, having moved between the two levels frequently this season."
+    },
+    {
       "id": "gh-20261216-evan-mobley-questionable-illness-spurs",
       "level": "official",
       "teams": [
@@ -436,6 +427,51 @@ window.NBA_FEED = {
       "summaryEn": "ESPN's Bobby Marks examined the top priorities, targets and draft assets for all 30 teams as trade season gets underway, including ESPN Trade Lab proposals."
     },
     {
+      "id": "gh-20261216-kawhi-leonard-recalled-raptors-905",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、Gリーグのラプターズ905からリコール　左膝の腫れからの復帰過程",
+      "headlineEn": "Kawhi Leonard recalled from G League's Raptors 905 amid left knee swelling recovery",
+      "date": "2026-12-16",
+      "time": "00:07",
+      "ts": "2026-12-16T00:07:39+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/kawhi-leonard-injury-recalled-monday-543733",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのカワイ・レナードは、Gリーグのラプターズ905からリコールされた。左膝の腫れからの復帰過程で、905では練習の機会を積んだとみられる。復帰時期はまだ示されていない。",
+      "summaryEn": "The Raptors recalled Kawhi Leonard from the G League's Raptors 905. He presumably joined the affiliate for practice reps as he works his way back from swelling in his left knee, with no return date announced yet."
+    },
+    {
+      "id": "gh-20261216-cavs-major-roster-changes-jarrett-allen-shams",
+      "level": "rumor",
+      "teams": [
+        "CLE",
+        "GSW"
+      ],
+      "headline": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者／ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者",
+      "headlineEn": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania / Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania",
+      "date": "2026-12-16",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/rumors/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "Shams Charania記者は、キャバリアーズのシーズンが今のままの流れで続けば、球団内部でも大きなロスター変更が必要になると理解されていると述べた。ドノバン・ミッチェルを中心に構築し、エバン・モーブリーを信じ続け、ジェームズ・ハーデンには大型契約があるため、リーグ各チームはジャレット・アレンを候補として見ているという。クリーブランドは2月までの間に注目すべきチームの一つだとした。\nShams Charania記者は、ウォリアーズが再び電話をかけ始め、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードの可能性を探っていると述べた。ポルジンギスのNBAキャリアは実質終わっているとみられ、引き取る相手チームは最終的にバイアウトする形になるという。ウォリアーズは満了が近い契約を優先してきた一方、より長期のサラリー負担を引き受けるかどうかが焦点で、その場合はアンソニー・デイビスのような大型案件となり、ジミー・バトラーかドレイモンド・グリーンを軸に1巡目指名権も必要になるとした。",
+      "summaryEn": "Shams Charania said that if the Cavaliers' season keeps going the way it is, there is an internal understanding that major roster changes will have to come. With Donovan Mitchell as the centerpiece, continued belief in Evan Mobley, and James Harden on a large contract, teams around the league are looking at Jarrett Allen as a candidate. Cleveland is one of the teams to watch between now and February.\nShams Charania said the Warriors are back on the phones exploring trade possibilities using Kristaps Porzingis' $20 million contract. Porzingis' NBA career is effectively over, so an acquiring team would ultimately buy him out. Golden State has prioritized expiring contracts, but the question is whether it would take on longer-term salary; a bigger swing, such as for Anthony Davis, would center on Jimmy Butler or Draymond Green and require first-round draft assets.",
+      "roomHeads": {
+        "CLE": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者",
+        "GSW": "ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者"
+      },
+      "roomHeadsEn": {
+        "CLE": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
+        "GSW": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania"
+      }
+    },
+    {
       "id": "gh-20261216-gossip-delonte-west-courtside",
       "level": "gossip",
       "teams": [
@@ -450,6 +486,40 @@ window.NBA_FEED = {
       "sourceName": "Yardbarker",
       "url": "https://www.yardbarker.com/nba/articles/delonte_west_was_looking_like_a_completely_different_man_while_sitting_courtside_next_to_beautiful_woman_at_celtics_game/s1_17759_44716481",
       "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-lebron-hole-in-one",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズのホールインワンに「やらせ」疑惑　代理人は「本物だ」",
+      "headlineEn": "LeBron James' hole-in-one faces fake claims; agent insists it's real",
+      "summary": "日曜日にゴルフで人生初のホールインワンを決めた動画が拡散したが、編集ややらせを疑う声も相次いだ。代理人のリッチ・ポールは火曜日の番組で「本物だ。彼はホールインワンを決めた」と否定した。",
+      "summaryEn": "Video of LeBron James' first career hole-in-one on Sunday went viral, but skeptics claimed it was edited or staged. His agent Rich Paul insisted on Tuesday's show that it was real.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T07:41:29+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-it-s-real-lebron-james-agent-rich-paul-shuts-down-skeptics-claiming-76ers-star-s-hole-in-one-golf-shot-was-fake",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-mccain-tiktok",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジャレッド・マケイン、ドラマのコミカルな曲を歌うTikTokが拡散",
+      "headlineEn": "Jared McCain goes viral singing a comedic TV song on TikTok",
+      "summary": "マケインが米ドラマ『The Rookie』の劇中歌「Daddy Cop」を歌う32秒の動画を投稿し、12月15日時点で18万超のいいねを集めた。",
+      "summaryEn": "Jared McCain posted a 32-second TikTok singing 'Daddy Cop' from the TV series The Rookie, drawing more than 180,000 likes as of Dec. 15.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T06:12:26+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/jared-mccain-viral-tiktok/",
+      "genre": "キラキラ",
       "top": false
     },
     {
@@ -1638,6 +1708,23 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261215-gossip-washington-rollins-scuffle",
+      "level": "gossip",
+      "teams": [
+        "DAL",
+        "MIL"
+      ],
+      "headline": "P.J.・ワシントンとライアン・ロリンズ、乱闘が客席最前列までなだれ込み両者退場",
+      "headlineEn": "P.J. Washington and Ryan Rollins ejected as scuffle spills into first row",
+      "summary": "残り3分5秒、リバウンド争いからユニフォームの引っ張り合いに発展し、2人はコートサイド最前列までなだれ込んで退場となった。会場DJは直後に「I Won't Back Down」などを流した。",
+      "summaryEn": "With 3:05 left, a rebound battle escalated into jersey-pulling and P.J. Washington and Ryan Rollins spilled into the first row before both were ejected. The arena DJ then played 'I Won't Back Down.'",
+      "date": "2026-12-15",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/p-j-washington-ryan-rollins-ejected-after-scuffle-spills-into-first-row",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
       "level": "reported",
       "teams": [
@@ -2079,317 +2166,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "date": "2026-12-14",
-      "time": "03:45",
-      "ts": "2026-12-14T03:45:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
-      "id": "gh-20261214-george-queta-out-nets",
-      "teams": [
-        "BOS",
-        "OKC"
-      ],
-      "headline": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため／アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため",
-      "headlineEn": "Paul George and Neemias Queta out Sunday vs. Nets for rest / Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
-      "summary": "出場微妙（クエスチョナブル）となっていたセルティックスのポール・ジョージとネミアス・クエタは、米日曜（日本時間14日月曜）のネッツ戦をいずれも休養のため欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）で、2人とも欠場（アウト）に変更された。\nサンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
-      "summaryEn": "The Celtics' Paul George and Neemias Queta, who had been listed as questionable, have both been ruled out for Sunday's game against Brooklyn (Monday JST) for rest. Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).\nThe Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).",
-      "roomHeads": {
-        "BOS": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため",
-        "OKC": "アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため"
-      },
-      "roomHeadsEn": {
-        "BOS": "Paul George and Neemias Queta out Sunday vs. Nets for rest",
-        "OKC": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms"
-      }
-    },
-    {
-      "id": "gh-20261214-dunk-contest-million-card-shams",
-      "level": "reported",
-      "teams": [],
-      "headline": "ダンクコンテスト優勝者に推定100万ドルの1点物トレーディングカード　スター招致へNBAが新策",
-      "headlineEn": "NBA to offer Dunk Contest winner one-of-one trading card estimated at $1 million",
-      "date": "2026-12-14",
-      "time": "03:27",
-      "ts": "2026-12-14T03:27:06+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/nba/news/nba-to-entice-dunk-contest-participants-with-trading-card-estmated-at-1-million",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "フェニックスで2月20日に行われるオールスター・サタデーナイトのダンクコンテストで、NBAは優勝者に推定100万ドル相当の1点物のトップス製トレーディングカードを贈ると、ESPNのシャムズ・シャラニア記者が報じた。スター選手の出場を促す狙いで、AJ・ディバンツァ、カメロン・ブーザー、ケイレブ・ウィルソンら若手スターの参加意欲が高まるとリーグは見ているという。",
-      "summaryEn": "The NBA will present the winner of the All-Star Saturday Night Dunk Contest in Phoenix on Feb. 20 with a one-of-one Topps trading card estimated to be worth $1 million, ESPN's Shams Charania reported. The league believes the reward will make younger stars such as AJ Dybantsa, Cameron Boozer and Caleb Wilson more inclined to participate.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nba-entice-dunk-contest-participants-182706261.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261214-leonard-miller-out-rockets",
-      "date": "2026-12-14",
-      "time": "03:00",
-      "ts": "2026-12-14T03:00:00+09:00",
-      "level": "official",
-      "category": "怪我",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "レナード・ミラー、14日（月）ロケッツ戦は欠場へ　体調不良のため",
-      "headlineEn": "Leonard Miller out Sunday vs. Rockets due to illness",
-      "summary": "ブルズのレナード・ミラーは、米日曜（日本時間14日月曜）のロケッツ戦を体調不良のため欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時版）で、出場微妙（クエスチョナブル）から欠場（アウト）に変更された。復帰時期は示されていない。",
-      "summaryEn": "The Bulls' Leonard Miller will miss Sunday's game against Houston (Monday JST) due to illness. He was downgraded from questionable to out in the NBA's official injury report (1:00 p.m. ET edition, Dec. 13). No return timeline was given.",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_00PM.pdf",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261214-bulls-sign-drew-peterson",
-      "date": "2026-12-14",
-      "time": "02:17",
-      "ts": "2026-12-14T02:17:11+09:00",
-      "level": "official",
-      "category": "契約",
-      "teams": [
-        "CHI"
-      ],
-      "top": false,
-      "headline": "ブルズ、ドリュー・ピーターソンと非保証契約　標準契約15人枠を埋める",
-      "headlineEn": "Bulls sign Drew Peterson to non-guaranteed deal, fill 15th standard roster spot",
-      "summary": "ブルズはフリーエージェントのガード／フォワード、ドリュー・ピーターソンと契約し、標準契約15人枠を埋めたと発表した。契約は非保証で、ツーウェイ選手の起用枠を最大限使うための一時的な措置とみられている。ピーターソンは今季Gリーグのウィンディシティ・ブルズで平均18.4得点、7.9リバウンド、6.1アシストを記録している。",
-      "summaryEn": "The Bulls announced they have signed free agent guard/forward Drew Peterson, filling their 15th standard roster spot. The deal is non-guaranteed and is viewed as a temporary move to maximize two-way player availability. Peterson has averaged 18.4 points, 7.9 rebounds and 6.1 assists for the G League's Windy City Bulls this season.",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "reporter": "K.C. Johnson",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/bulls-sign-drew-peterson-to-non-guaranteed-contract.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261214-rss-suns-notes-crossroads",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHX"
-      ],
-      "headline": "サンズ、10勝14敗で岐路か　直近8試合で7敗、さらなるロスター変更の可能性も",
-      "headlineEn": "Suns at a crossroads at 10-14 after losing seven of eight, more roster changes could follow",
-      "date": "2026-12-14",
-      "time": "01:32",
-      "ts": "2026-12-14T01:32:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/suns-notes-crossroads-murray-fleming-bridges-maluach.html",
-      "category": "分析",
-      "top": false,
-      "summary": "サンズはウルブズ戦に敗れて10勝14敗となり、直近8試合で7敗、そのうち5敗が2桁点差だった。昨季9位だった守備効率は今季24位まで落ちており、地元記者のケラン・オルソンは、チームが岐路に近づいていると指摘した。厳しい日程が続く中でこの流れが変わらなければ、さらなるロスター変更もありうるとしている。",
-      "summaryEn": "The Suns fell to 10-14 with the loss to Minnesota, their seventh defeat in eight games, five of them by double digits. After ranking ninth in defensive rating last season, Phoenix is 24th this season, and local reporter Kellan Olson wrote that the team may be approaching a crossroads. With a difficult schedule ahead, more roster changes could come if the trend continues."
-    },
-    {
-      "id": "gh-20261214-khalifa-diop-recalled-cavaliers",
-      "level": "reported",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "カリファ・ディオプ、Gリーグからキャバリアーズへリコール",
-      "headlineEn": "Khalifa Diop recalled from G League by Cavaliers",
-      "date": "2026-12-14",
-      "time": "00:41",
-      "ts": "2026-12-14T00:41:54+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/khalifa-diop-news-back-with-parent-club-543375",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "キャバリアーズはカリファ・ディオプをGリーグのクリーブランド・チャージからリコールした。4日間の派遣で2試合に出場し、最初の試合では今季最多の19得点を記録した。11月中旬の膝の負傷からの復帰後、Gリーグで調子を上げている。",
-      "summaryEn": "The Cavaliers recalled Khalifa Diop from the G League's Cleveland Charge. During a four-day stint he played two games and scored a season-high 19 points in the first. He has built momentum in the G League since returning from a knee injury in mid-November."
-    },
-    {
-      "id": "gh-20261214-dailyn-swain-recalled-bulls",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "デイリン・スウェイン、Gリーグからブルズへリコール",
-      "headlineEn": "Dailyn Swain recalled from G League by Bulls",
-      "date": "2026-12-14",
-      "time": "00:41",
-      "ts": "2026-12-14T00:41:43+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-543374",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ブルズはルーキー、デイリン・スウェインをGリーグのウィンディシティ・ブルズからリコールした。直前のGリーグ戦では25得点を記録しており、14日（月）のロケッツ戦で出場可能となる見込み。今季ブルズでは平均9.6分の出場となっている。",
-      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls. He is coming off a 25-point G League outing and should be available Sunday against the Rockets. Swain is averaging 9.6 minutes per game for Chicago this season."
-    },
-    {
-      "id": "gh-20261214-baba-miller-recalled-clippers",
-      "date": "2026-12-14",
-      "time": "00:17",
-      "ts": "2026-12-14T00:17:01+09:00",
-      "level": "reported",
-      "category": "話題",
-      "teams": [
-        "LAC"
-      ],
-      "minor": true,
-      "top": false,
-      "headline": "ババ・ミラー、Gリーグからクリッパーズへリコール",
-      "headlineEn": "Baba Miller recalled to Clippers from G League",
-      "summary": "クリッパーズはババ・ミラーをGリーグのサンディエゴ・クリッパーズからリコールした。ミラーは金曜（日本時間土曜）にGリーグへ派遣されたばかりだった。",
-      "summaryEn": "The Clippers recalled Baba Miller from the G League's San Diego Clippers. Miller had only been assigned to the G League on Friday.",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/baba-miller-news-recalled-to-nba-543370"
-    },
-    {
-      "id": "gh-20261214-karim-lopez-high-grade-hamstring-strain",
-      "date": "2026-12-14",
-      "time": "00:05",
-      "ts": "2026-12-14T00:05:44+09:00",
-      "level": "reported",
-      "category": "怪我",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "カリム・ロペス、重度のハムストリング肉離れで当面離脱　Gリーグ派遣中に負傷",
-      "headlineEn": "Karim Lopez out a while with high-grade hamstring strain suffered on G League assignment",
-      "summary": "グリズリーズのカリム・ロペスは、Gリーグのメンフィス・ハッスルへの派遣中に重度のハムストリング肉離れを負い、当面離脱する見通しとなった。トゥオマス・イイサロHCが13日（日）のバックス戦前に明かした。2026年ドラフト21位のロペスは今季、NBAでは7試合で計21分間の出場にとどまっている。",
-      "summaryEn": "The Grizzlies' Karim Lopez will be out a while after suffering a high-grade hamstring strain while on a G League assignment with the Memphis Hustle, head coach Tuomas Iisalo said before Saturday's win over Milwaukee. Lopez, the 21st pick in the 2026 draft, has played just 21 minutes across seven NBA appearances this season.",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html",
-      "top": false,
-      "minor": true
-    },
-    {
-      "id": "gh-20261214-gossip-curry-book-fairs",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
-      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
-      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
-      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T23:00:00+09:00",
-      "sourceName": "Times of India",
-      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kuzma-clothes-300k",
-      "level": "gossip",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
-      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
-      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
-      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T21:48:51+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
-      "level": "gossip",
-      "teams": [
-        "LAC",
-        "CLE"
-      ],
-      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
-      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
-      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
-      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T19:55:09+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "BKN"
-      ],
-      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
-      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
-      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
-      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T14:17:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-ausar-thompson-ejection",
-      "level": "gossip",
-      "teams": [
-        "DET",
-        "IND"
-      ],
-      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
-      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
-      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
-      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T12:25:07+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
-      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
-      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
-      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:54:06+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-gossip-kawamura-adidas-pe",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
-      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
-      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
-      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
-      "date": "2026-12-14",
-      "ts": "2026-12-14T10:00:00+09:00",
-      "sourceName": "MANTANWEB",
-      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
       "level": "reported",
       "teams": [
@@ -2719,93 +2495,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261216-jake-fischer-expansion-board-governors-east-move",
-      "level": "rumor",
-      "teams": [],
-      "headline": "NBA理事会、オンライン会合の議題に拡張時の西→東移動チームか　ラスベガス・シアトル参入見据えとJake Fischer記者",
-      "headlineEn": "Which West team moves East when Las Vegas and Seattle join expected among Board of Governors topics, per Jake Fischer",
-      "date": "2026-12-16",
-      "time": "09:40",
-      "ts": "2026-12-16T09:40:45+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n4qq5cjh3s22",
-      "reporter": "Jake Fischer",
-      "category": "話題",
-      "top": false,
-      "summary": "Jake Fischer記者は、NBA理事会のオンライン会合で議論が見込まれる議題の一つとして、ラスベガスとシアトルがNBAに参入した際に、ウェスタン・カンファレンスのどのチームがイーストへ移るべきかという問題を挙げた。詳細は同記者の拡張関連の最新情報で扱われている。",
-      "summaryEn": "Jake Fischer reported that among the expected topics of discussion during the NBA's virtual Board of Governors meeting is which Western Conference team ought to move East once Las Vegas and Seattle enter the NBA landscape. More detail is in his latest expansion intel."
-    },
-    {
-      "id": "gh-20261216-devin-booker-discusses-trade-speculation",
-      "level": "rumor",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "デビン・ブッカー、トレード憶測に「見ている。自分には何も影響しない」　サンズは11勝14敗",
-      "headlineEn": "Devin Booker on trade speculation: 'I obviously see it. It doesn't do anything to me'",
-      "date": "2026-12-16",
-      "time": "09:47",
-      "ts": "2026-12-16T09:47:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/suns-devin-booker-discusses-trade-speculation.html",
-      "reporter": "",
-      "category": "トレード",
-      "top": false,
-      "summary": "サンズのデビン・ブッカーは、自身を巡るトレード憶測が増えていることについて「もちろん見ている。率直に言って、自分には何も影響しない」と語った。The RingerのMichael Pina記者がブッカーをネッツへ送る仮定のトレード案を示し、Zach Lowe記者も11勝14敗のサンズについて、若手やドラフト資産の不足からブッカー放出を検討すると述べたことが背景にある。ブッカーはホークス戦で両チーム最多33得点を挙げ、サンズは3連敗を止めた。",
-      "summaryEn": "Suns guard Devin Booker acknowledged the uptick in trade speculation around him, saying, 'I obviously see it. It doesn't do anything to me to be completely honest.' The chatter followed a hypothetical trade floated by The Ringer's Michael Pina sending Booker to the Nets, and Zach Lowe saying he would entertain trading Booker given the 11-14 Suns' lack of young talent and draft assets. Booker scored a game-high 33 points in the win over Atlanta that snapped a three-game losing streak."
-    },
-    {
-      "id": "gh-20261216-gossip-lebron-hole-in-one",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズのホールインワンに「やらせ」疑惑　代理人は「本物だ」",
-      "headlineEn": "LeBron James' hole-in-one faces fake claims; agent insists it's real",
-      "summary": "日曜日にゴルフで人生初のホールインワンを決めた動画が拡散したが、編集ややらせを疑う声も相次いだ。代理人のリッチ・ポールは火曜日の番組で「本物だ。彼はホールインワンを決めた」と否定した。",
-      "summaryEn": "Video of LeBron James' first career hole-in-one on Sunday went viral, but skeptics claimed it was edited or staged. His agent Rich Paul insisted on Tuesday's show that it was real.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T07:41:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-it-s-real-lebron-james-agent-rich-paul-shuts-down-skeptics-claiming-76ers-star-s-hole-in-one-golf-shot-was-fake",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261216-gossip-mccain-tiktok",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジャレッド・マケイン、ドラマのコミカルな曲を歌うTikTokが拡散",
-      "headlineEn": "Jared McCain goes viral singing a comedic TV song on TikTok",
-      "summary": "マケインが米ドラマ『The Rookie』の劇中歌「Daddy Cop」を歌う32秒の動画を投稿し、12月15日時点で18万超のいいねを集めた。",
-      "summaryEn": "Jared McCain posted a 32-second TikTok singing 'Daddy Cop' from the TV series The Rookie, drawing more than 180,000 likes as of Dec. 15.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T06:12:26+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/jared-mccain-viral-tiktok/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-washington-rollins-scuffle",
-      "level": "gossip",
-      "teams": [
-        "DAL",
-        "MIL"
-      ],
-      "headline": "P.J.・ワシントンとライアン・ロリンズ、乱闘が客席最前列までなだれ込み両者退場",
-      "headlineEn": "P.J. Washington and Ryan Rollins ejected as scuffle spills into first row",
-      "summary": "残り3分5秒、リバウンド争いからユニフォームの引っ張り合いに発展し、2人はコートサイド最前列までなだれ込んで退場となった。会場DJは直後に「I Won't Back Down」などを流した。",
-      "summaryEn": "With 3:05 left, a rebound battle escalated into jersey-pulling and P.J. Washington and Ryan Rollins spilled into the first row before both were ejected. The arena DJ then played 'I Won't Back Down.'",
-      "date": "2026-12-15",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/nba/news/p-j-washington-ryan-rollins-ejected-after-scuffle-spills-into-first-row",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
@@ -2864,5 +2553,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-16T11:21:00+09:00",
   "version": 1
-}
-;
+};
