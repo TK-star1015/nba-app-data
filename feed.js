@@ -20,7 +20,7 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ピストンズの1巡目指名エブカ・オコーリエは足首捻挫から復帰し、ケイド・カニングハム欠場の中で直近3試合15分以上出場、直近2試合で2桁得点を記録した。ペイサーズのジェニー・ブーチェックACはWNBAインディアナ・フィーバーのHC候補にはならず、将来のNBAヘッドコーチを目指すとリック・カーライルHCが説明した。\nイビツァ・ズバッツは直近3試合連続ダブルダブルで、14日（月）のピストンズ戦では今季最多28得点16リバウンドを記録した。キャバリアーズは15日（火）にスパーズへ117-113で敗れて借金6となり、フロントは評価モードに入っていると伝えられた。",
+      "summary": "ピストンズの1巡目指名エブカ・オコーリエは足首捻挫から復帰し、ケイド・カニングハム欠場の中で直近3試合15分以上出場、直近2試合で2桁得点を記録した。ペイサーズのジェニー・ブーチェックACはWNBAインディアナ・フィーバーのHC候補にはならず、将来のNBAヘッドコーチを目指すとリック・カーライルHCが説明した。\nイビツァ・ズバッツは直近3試合連続ダブルダブルで、14日（月）のピストンズ戦では今季最多28得点16リバウンドを記録した。キャバリアーズは16日（水）にスパーズへ117-113で敗れて借金6となり、フロントは評価モードに入っていると伝えられた。",
       "summaryEn": "Pistons first-round pick Ebuka Okorie has returned from an ankle sprain and played at least 15 minutes in each of the past three games with Cade Cunningham sidelined, scoring in double digits in the last two. Pacers assistant Jenny Boucek will not be a candidate for the WNBA Indiana Fever head-coaching job and remains focused on becoming an NBA head coach, Rick Carlisle said.\nIvica Zubac has posted double-doubles in three straight games, including a season-best 28 points and 16 rebounds against Detroit on Sunday. The Cavaliers fell six games below .500 with Tuesday's 117-113 loss to San Antonio, and their front office is reported to be in evaluation mode.",
       "roomHeads": {
         "DET": "エブカ・オコーリエ、足首負傷から復帰し直近3試合15分以上",
@@ -2791,6 +2791,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T07:51:42+09:00",
+  "updatedAt": "2026-12-17T07:52:08+09:00",
   "version": 1
 };
