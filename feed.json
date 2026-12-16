@@ -2855,6 +2855,26 @@
    "minor": true,
    "summary": "ブルズのケイレブ・ウィルソンは17日（木）、Gリーグのウィンディシティ・ブルズへ派遣された（シカゴ・サンタイムズのジョー・カウリー記者）。手の負傷からの復帰に向け、Gリーグで段階を上げていく。",
    "summaryEn": "Bulls forward Caleb Wilson was assigned to the G League's Windy City Bulls on Wednesday, per Joe Cowley of the Chicago Sun-Times. He will ramp up there as he works back from a hand injury."
+  },
+  {
+   "id": "gh-20261217-rss-yahoo-best-clutch-players",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAL",
+    "NYK"
+   ],
+   "headline": "2026-27季のクラッチ選手特集、オースティン・リーブスやジェイレン・ブランソンらをスタッツで検証",
+   "headlineEn": "Best clutch players of the 2026-27 season: Austin Reaves, Jalen Brunson and more, by the stats",
+   "date": "2026-12-17",
+   "time": "03:52",
+   "ts": "2026-12-17T03:52:48+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsのエリック・サムルスキ氏が、各種スタッツを検証して2026-27季のベスト・クラッチ選手とクラッチに強いチームを分析した。オースティン・リーブスやジェイレン・ブランソンらが取り上げられている。",
+   "summaryEn": "Yahoo Sports' Eric Samulski breaks down a range of NBA stats to identify the best clutch player and clutch team of the 2026-27 season, featuring Austin Reaves, Jalen Brunson and more."
   }
  ],
  "retracted": [
@@ -2912,6 +2932,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T04:04:27+09:00",
+ "updatedAt": "2026-12-17T04:10:00+09:00",
  "version": 1
 }
