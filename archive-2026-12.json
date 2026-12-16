@@ -2,6 +2,157 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261213-keegan-murray-questionable-pelicans",
+      "date": "2026-12-14",
+      "time": "06:15",
+      "ts": "2026-12-14T06:15:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "SAC"
+      ],
+      "top": false,
+      "minor": false,
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_04_15PM.pdf",
+      "headline": "キーガン・マレー、14日（月）ペリカンズ戦は欠場へ　左足首の負傷管理",
+      "headlineEn": "Keegan Murray out Sunday vs. Pelicans with left ankle injury management",
+      "summary": "左足首の負傷管理で出場微妙（クエスチョナブル）となっていたキングスのキーガン・マレーは、米日曜（日本時間14日月曜）のペリカンズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後4時15分版）でステータスが変更された。マレーは今季序盤に左足首の負傷で7試合を欠場しており、レポートに復帰見通しは示されていない。",
+      "summaryEn": "The Kings' Keegan Murray, who had been questionable with left ankle injury management, has been ruled out for Sunday's game against New Orleans (Monday JST). His status was changed in the NBA's official injury report (4:15 p.m. ET edition, Dec. 13). Murray missed seven games earlier this season with a left ankle injury, and the report gives no return outlook."
+    },
+    {
+      "id": "gh-20261214-luka-doncic-practices-sunday",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "LAL"
+      ],
+      "minor": true,
+      "headline": "ルカ・ドンチッチ、ふくらはぎの負傷から練習に復帰　15日（火）の復帰を目指す",
+      "headlineEn": "Luka Doncic practices Sunday after calf injury, aiming to return Monday",
+      "date": "2026-12-14",
+      "time": "05:36",
+      "ts": "2026-12-14T05:36:00+09:00",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/626266/luka-doncic-calf-practices-sunday.php",
+      "reporter": "Jovan Buha",
+      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの負傷で欠場した試合の後、日本時間14日（月）の練習に参加した。地元記者ジョバン・ブーハの報道によるもので、ドンチッチは15日（火）の試合での先発復帰を目指して状態を上げているという。",
+      "summaryEn": "Lakers star Luka Doncic practiced Sunday after sitting out with a calf injury, according to Jovan Buha. Doncic is looking to progress enough to return to the starting lineup for Monday night's game.",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-rasheer-fleming-assigned-valley-suns",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ラシーア・フレミング、Gリーグのバレー・サンズへ派遣　今季2試合目へ",
+      "headlineEn": "Rasheer Fleming assigned to G League Valley Suns for second stint this season",
+      "date": "2026-12-14",
+      "time": "05:35",
+      "ts": "2026-12-14T05:35:11+09:00",
+      "sourceName": "Arizona Sports",
+      "url": "https://arizonasports.com/nba/phoenix-suns/rasheer-fleming-assigned-g-league",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "サンズは2年目のフォワード、ラシーア・フレミングをGリーグ傘下のバレー・サンズへ派遣した。14日（月）のストックトン・キングス戦に出場する予定で、今季2試合目のGリーグ出場となる。今季サンズでは9試合で平均5.3分の出場にとどまっている。",
+      "summaryEn": "The Suns assigned second-year forward Rasheer Fleming to their G League affiliate, the Valley Suns. He is set to play against the Stockton Kings on Sunday, his second G League game this season. Fleming has averaged just 5.3 minutes across nine games for Phoenix this season."
+    },
+    {
+      "id": "gh-20261213-tyrese-haliburton-questionable-pistons",
+      "date": "2026-12-14",
+      "time": "05:30",
+      "ts": "2026-12-14T05:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、14日（月）ピストンズ戦は欠場へ　右ふくらはぎの張りと痛み",
+      "headlineEn": "Tyrese Haliburton out Sunday vs. Pistons with right calf tightness and soreness",
+      "summary": "右ふくらはぎの張りと痛みで出場微妙（クエスチョナブル）となっていたペイサーズのタイリース・ハリバートンは、日本時間14日（月）のピストンズ戦を欠場することが確定した。リック・カーライルHCによると、朝は状態が良かったものの午後に違和感が出たという。MRI検査では異常は見つからず治療を受けており、次回17日（木）のウォリアーズ戦が復帰の機会となる。ハリバートンは左ハムストリングの負傷から12月1日に復帰したばかりだった。この欠場で今季18試合目の欠場となり、オールNBA選出など主要表彰の65試合基準には届かなくなった。",
+      "summaryEn": "Pacers guard Tyrese Haliburton, who had been questionable with right calf tightness and soreness, has been ruled out for Sunday's game against Detroit. Coach Rick Carlisle said Haliburton felt good in the morning but experienced discomfort later in the afternoon. An MRI came back clean and he is undergoing treatment, with Wednesday's game against Golden State his next chance to return. Haliburton had only just returned on Dec. 1 from a left hamstring injury. The absence is his 18th missed game of the season, meaning he will not meet the 65-game criteria for major postseason awards such as All-NBA.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_03_30PM.pdf",
+      "top": false,
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/626267/tyrese-haliburton-calf-ruled-out-sunday.php"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-calf-out-sunday-wont-meet-65-game-criteria.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261214-collin-murray-boyles-doubtful-thunder",
+      "date": "2026-12-14",
+      "time": "04:30",
+      "ts": "2026-12-14T04:30:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "コリン・マリー＝ボイルズ、14日（月）サンダー戦は欠場へ　左すねの打撲",
+      "headlineEn": "Collin Murray-Boyles out Sunday vs. Thunder with left shin contusion",
+      "summary": "ラプターズのコリン・マリー＝ボイルズは、左すね（脛骨）の打撲のため米日曜（日本時間14日月曜）のサンダー戦を欠場する。出場困難（ダウトフル）となっていたが、NBA公式インジャリーレポート（米東部時間12月13日午後2時30分版）で欠場（アウト）に変更された。復帰時期は示されていない。",
+      "summaryEn": "The Raptors' Collin Murray-Boyles will miss Sunday's game against the Thunder (Monday JST) due to a left shin (tibia) contusion. He had been listed as doubtful, but was downgraded to out in the NBA's official injury report (2:30 p.m. ET edition, Dec. 13). No return timeline was given.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_02_30PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261214-trey-murphy-nets-trade-reaction-scotto",
+      "level": "reported",
+      "teams": [
+        "BKN",
+        "NOP"
+      ],
+      "headline": "トレイ・マーフィー、ネッツ移籍に「驚いたが本当に興奮している」",
+      "headlineEn": "Trey Murphy III on Nets trade: 'Was shocked but really excited'",
+      "date": "2026-12-14",
+      "time": "04:22",
+      "ts": "2026-12-14T04:22:26+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4l5gbam322z",
+      "reporter": "Michael Scotto",
+      "category": "トレード",
+      "top": false,
+      "minor": true,
+      "summary": "ネッツへ移籍したトレイ・マーフィーは「ドラフトのようなもので、自分ではほとんどコントロールできない。驚いたが、本当に興奮している。ここは世界最高の都市だ」と語った。マイケル・スコット氏によると、ネッツのショーン・マークスGMとペリカンズのジョー・デュマース氏は、両チームの対戦後にマークスGMのオフィスでこのトレードをまとめたという。",
+      "summaryEn": "Trey Murphy III, traded to the Nets, said: \"It's like the draft process. You don't really have a lot of control over anything. Was shocked but really excited. This is the greatest city in the world.\" According to Michael Scotto, Nets GM Sean Marks and the Pelicans' Joe Dumars did the deal in Marks' office after the teams played."
+    },
+    {
+      "id": "gh-20261214-kawhi-leonard-assigned-raptors-905-again",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、再びGリーグのラプターズ905へ派遣　15日（火）に練習参加見込み",
+      "headlineEn": "Kawhi Leonard assigned back to Raptors 905, expected to practise Monday",
+      "date": "2026-12-14",
+      "time": "04:08",
+      "ts": "2026-12-14T04:08:53+09:00",
+      "sourceName": "Sportsnet",
+      "url": "https://www.sportsnet.ca/nba/article/raptors-assign-kawhi-leonard-to-905-as-ramp-up-continues/",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズは、左膝の腫れから回復中のカワイ・レナードを再びGリーグ傘下のラプターズ905へ派遣した。先週905からリコールされたばかりで、15日（火）に905の練習に参加する見込み。レナードは先週、905で実戦形式のコンタクト練習を行い、反応は良好だったと報じられている。",
+      "summaryEn": "The Raptors assigned Kawhi Leonard, who is working back from a swollen left knee, back to their G League affiliate, Raptors 905. He had only been recalled from the 905 on Friday and is expected to practise with the affiliate on Monday. Leonard went through a live contact workout with the 905 last week and responded well, according to Sportsnet's Michael Grange.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/player/kawhi-leonard-3195"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "time": "03:45",
       "ts": "2026-12-14T03:45:00+09:00",
