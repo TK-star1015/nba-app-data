@@ -2620,6 +2620,56 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261216-gossip-randle-pass-fan",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "DET"
+      ],
+      "headline": "ジュリアス・ランドル、誤ったパスが最前列の女性ファンの顔を直撃　鼻血に「なぜ声をかけない」と批判も",
+      "headlineEn": "Julius Randle's errant pass bloodies a courtside fan, drawing criticism",
+      "summary": "ピストンズ戦でジュリアス・ランドルのパスが最前列の女性ファンの顔に当たり、鼻血を流す様子が拡散した。ランドルがすぐに声をかけなかったことへの批判も出ている。",
+      "summaryEn": "Julius Randle's pass hit a courtside fan in the face during the Pistons game, leaving her with a bloody nose in a viral clip. Some fans also criticized Randle for not checking on her right away.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T13:15:00+09:00",
+      "sourceName": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/amp/sports/bizarre-scenes-julius-randles-errant-pass-leaves-courtside-fan-bloodied-during-nets-vs-pistons-nba-game-video-goes-viral",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-gossip-shaq-youth-complex",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、ラスベガスに2400万ドルの青少年施設を開設",
+      "headlineEn": "Shaquille O'Neal opens $24 million youth complex in Las Vegas",
+      "summary": "シャキール・オニールがラスベガスで、自身の財団などが手がけた2400万ドルの青少年施設の開設式に出席した。教育やメンタルヘルス、スポーツなどを支援し、2027年1月に子どもたちを迎える予定。",
+      "summaryEn": "Shaquille O'Neal attended the opening of a $24 million youth complex in Las Vegas created by his foundation and local partners. It will support education, mental health and athletics, welcoming students in January 2027.",
+      "date": "2026-12-15",
+      "ts": "2026-12-15T05:03:37+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-shaquille-oneal-opens-twenty-four-million-complex-to-support-underprivileged-kids/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-curry-book-fairs",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を発表",
+      "headlineEn": "Stephen and Ayesha Curry to give books to over 17,000 Oakland students",
+      "summary": "ステフィン・カリーとアイシャ・カリーの財団は、オークランドの公立小学校50校で冬のブックフェアを開くと発表した。1万7000人超の児童がそれぞれ4冊を選べるという。",
+      "summaryEn": "Stephen and Ayesha Curry's foundation announced winter book fairs at all 50 Oakland public elementary schools. More than 17,000 students will each choose four books to keep.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T23:00:00+09:00",
+      "sourceName": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
   "retracted": [
@@ -2676,6 +2726,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T15:21:34+09:00",
+  "updatedAt": "2026-12-16T17:24:16+09:00",
   "version": 1
 }
