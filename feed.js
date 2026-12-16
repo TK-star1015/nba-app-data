@@ -1,58 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261217-gossip-hartenstein-bikes",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
-      "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
-      "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
-      "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T01:58:51+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261216-gossip-evan-turner-roasts-jokic",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "POR"
-      ],
-      "headline": "エバン・ターナー、ジャ・モラントに押されたニコラ・ヨキッチをXでからかう",
-      "headlineEn": "Evan Turner roasts Nikola Jokic on X after Ja Morant altercation",
-      "summary": "ニコラ・ヨキッチとジャ・モラントが終盤の小競り合いで両者退場となった後、エバン・ターナーはXで「兄弟に24時間守ってもらえ。180ポンドの男との取っ組み合いに負けた」とヨキッチをからかった。",
-      "summaryEn": "After Nikola Jokic and Ja Morant were both ejected for a late-game altercation, Evan Turner mocked Jokic on X, writing that he needs his brothers around 24/7 after losing a tussle with a 180-pound man.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T22:22:56+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/evan-turner-roasts-nikola-jokic-after-ja-morant-altercation",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261216-gossip-curry-father-1083",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、父デル・カリーに並ぶ1083試合出場を家族写真で祝う",
-      "headlineEn": "Stephen Curry marks matching father Dell's 1,083 games with family photos",
-      "summary": "ステフィン・カリーは父デル・カリーに並ぶ通算1083試合出場を記念し、幼少期の写真と家族への感謝をInstagramに投稿した。投稿は2時間で11万1000件を超える「いいね」を集めた。",
-      "summaryEn": "Stephen Curry celebrated matching his father Dell Curry with 1,083 career regular-season games by posting childhood photos and a message of thanks to his family on Instagram. The post drew more than 111,000 likes within two hours.",
-      "date": "2026-12-16",
-      "ts": "2026-12-16T10:03:13+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-family-message/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261217-nurse-dismisses-embiid-trade",
       "level": "reported",
       "teams": [
@@ -69,6 +17,25 @@ window.NBA_FEED = {
       "top": false,
       "summary": "シクサーズのニック・ナースHCは、アンソニー・デイビスを巡る噂が飛ぶ中、球団がジョエル・エンビードの放出を検討しているとの見方を否定した。ナースHCは、毎シーズンあらゆるスター選手がトレードの噂に名前を挙げられると付け加えた。",
       "summaryEn": "76ers coach Nick Nurse dismissed the narrative that the team is looking to trade Joel Embiid amid Anthony Davis rumors. Nurse added that all kinds of stars are included in trade rumors every season."
+    },
+    {
+      "id": "gh-20261217-darryn-peterson-reevaluated-10-days",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ダリン・ピーターソン、右内転筋の負傷と診断　10日後に再評価へ",
+      "headlineEn": "Darryn Peterson diagnosed with right adductor injury, to be reevaluated in 10 days",
+      "date": "2026-12-17",
+      "time": "04:18",
+      "ts": "2026-12-17T04:18:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html",
+      "reporter": "Luke Adams",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジャズはダリン・ピーターソンが右内転筋の負傷と診断され、10日後に再評価を受けると発表した。ピーターソンは15日（火）のティンバーウルブズ戦で途中退場し、当初は鼠径部の張りで1〜2週間の離脱が見込まれていた。今季ここまで全27試合に先発し、平均15.6得点を記録している。",
+      "summaryEn": "The Jazz announced that Darryn Peterson has been diagnosed with a right adductor injury and will be reevaluated in 10 days. Peterson exited Monday's game against the Timberwolves early and was initially expected to miss one to two weeks with a strained groin. He has started all 27 games this season, averaging 15.6 points."
     },
     {
       "id": "gh-20261217-terrence-shannon-jr-out-bones-hyland-questionable",
@@ -114,6 +81,45 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ESPNが、セルティックスのジョー・マズーラHCと総合格闘技（MMA）の関わりを特集した。マズーラのMMAへの傾倒は、NBAのコーチとしてより良くなろうとする探究心を映し出す窓だと位置付けられている。",
       "summaryEn": "ESPN profiled Celtics coach Joe Mazzulla and his connection to mixed martial arts. His dedication to MMA is presented as a window into his quest to keep getting better as an NBA coach."
+    },
+    {
+      "id": "gh-20261217-caleb-wilson-gleague-windy-city",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ケイレブ・ウィルソン、Gリーグのウィンディシティ・ブルズへ派遣　手の負傷からの復帰へ段階を上げる",
+      "headlineEn": "Caleb Wilson assigned to G League's Windy City Bulls to ramp up return from hand injury",
+      "date": "2026-12-17",
+      "time": "03:57",
+      "ts": "2026-12-17T03:57:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-ramping-up-in-g-league-543940",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズのケイレブ・ウィルソンは17日（木）、Gリーグのウィンディシティ・ブルズへ派遣された（シカゴ・サンタイムズのジョー・カウリー記者）。手の負傷からの復帰に向け、Gリーグで段階を上げていく。",
+      "summaryEn": "Bulls forward Caleb Wilson was assigned to the G League's Windy City Bulls on Wednesday, per Joe Cowley of the Chicago Sun-Times. He will ramp up there as he works back from a hand injury."
+    },
+    {
+      "id": "gh-20261217-rss-yahoo-best-clutch-players",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL",
+        "NYK"
+      ],
+      "headline": "2026-27季のクラッチ選手特集、オースティン・リーブスやジェイレン・ブランソンらをスタッツで検証",
+      "headlineEn": "Best clutch players of the 2026-27 season: Austin Reaves, Jalen Brunson and more, by the stats",
+      "date": "2026-12-17",
+      "time": "03:52",
+      "ts": "2026-12-17T03:52:48+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsのエリック・サムルスキ氏が、各種スタッツを検証して2026-27季のベスト・クラッチ選手とクラッチに強いチームを分析した。オースティン・リーブスやジェイレン・ブランソンらが取り上げられている。",
+      "summaryEn": "Yahoo Sports' Eric Samulski breaks down a range of NBA stats to identify the best clutch player and clutch team of the 2026-27 season, featuring Austin Reaves, Jalen Brunson and more."
     },
     {
       "id": "gh-20261217-rollins-washington-fined-25k",
@@ -344,6 +350,25 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20261217-jimmy-butler-earlier-return-target",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラー、右膝前十字靱帯断裂からの復帰目標を前倒し　「今でも試合には出られると思う」",
+      "headlineEn": "Jimmy Butler moves up return target from torn right ACL, says he could probably play now",
+      "date": "2026-12-17",
+      "time": "02:18",
+      "ts": "2026-12-17T02:18:18+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/jimmy-butler-target-return-date-rehab/1988968/",
+      "reporter": "Nick Friedell",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのジミー・バトラーはThe Athleticの取材で、右膝前十字靱帯断裂からの回復が当初の約1年という見通しより進んでおり、復帰目標日を前倒しして内心で設定していると明かした。具体的な日付は公表しておらず、「今でも試合には出られると思う。ただし全速力ではない」と語った。ウォリアーズは10日（木）の更新で、個人練習の範囲と強度を拡大し、今後数週間でチーム練習の一部へ進む見通しだとしていた。",
+      "summaryEn": "Warriors star Jimmy Butler told The Athletic that his recovery from a torn right ACL is ahead of the original roughly one-year timeline and that he has privately set an earlier target date for his return. He declined to make the date public, saying he could probably play in a game now, though not at full speed. In their Dec. 10 update, the Warriors said Butler had expanded his individual on-court workouts and was expected to graduate to parts of team practice in the coming weeks."
+    },
+    {
       "id": "gh-20261217-sarr-jovic-miller-available",
       "level": "official",
       "teams": [
@@ -425,6 +450,23 @@ window.NBA_FEED = {
         "TOR": "Raptors holding off on major moves until Kawhi Leonard returns",
         "DEN": "Nuggets strongly prefer not to move Jamal Murray"
       }
+    },
+    {
+      "id": "gh-20261217-gossip-hartenstein-bikes",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
+      "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
+      "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
+      "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T01:58:51+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261216-rss-cavaliers-sinking-changes",
@@ -1167,6 +1209,41 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ラプターズのカワイ・レナードは、Gリーグのラプターズ905からリコールされた。左膝の腫れからの復帰過程で、905では練習の機会を積んだとみられる。復帰時期はまだ示されていない。",
       "summaryEn": "The Raptors recalled Kawhi Leonard from the G League's Raptors 905. He presumably joined the affiliate for practice reps as he works his way back from swelling in his left knee, with no return date announced yet."
+    },
+    {
+      "id": "gh-20261216-gossip-evan-turner-roasts-jokic",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "headline": "エバン・ターナー、ジャ・モラントに押されたニコラ・ヨキッチをXでからかう",
+      "headlineEn": "Evan Turner roasts Nikola Jokic on X after Ja Morant altercation",
+      "summary": "ニコラ・ヨキッチとジャ・モラントが終盤の小競り合いで両者退場となった後、エバン・ターナーはXで「兄弟に24時間守ってもらえ。180ポンドの男との取っ組み合いに負けた」とヨキッチをからかった。",
+      "summaryEn": "After Nikola Jokic and Ja Morant were both ejected for a late-game altercation, Evan Turner mocked Jokic on X, writing that he needs his brothers around 24/7 after losing a tussle with a 180-pound man.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T22:22:56+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/evan-turner-roasts-nikola-jokic-after-ja-morant-altercation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-curry-father-1083",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、父デル・カリーに並ぶ1083試合出場を家族写真で祝う",
+      "headlineEn": "Stephen Curry marks matching father Dell's 1,083 games with family photos",
+      "summary": "ステフィン・カリーは父デル・カリーに並ぶ通算1083試合出場を記念し、幼少期の写真と家族への感謝をInstagramに投稿した。投稿は2時間で11万1000件を超える「いいね」を集めた。",
+      "summaryEn": "Stephen Curry celebrated matching his father Dell Curry with 1,083 career regular-season games by posting childhood photos and a message of thanks to his family on Instagram. The post drew more than 111,000 likes within two hours.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T10:03:13+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-family-message/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261216-gossip-pritchard-baby",
@@ -2164,264 +2241,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261215-jaylen-clark-terrence-shannon-jr-out-jazz",
-      "date": "2026-12-15",
-      "time": "03:45",
-      "ts": "2026-12-15T03:45:00+09:00",
-      "headline": "ジェイレン・クラークとテレンス・シャノンJr.、15日（火）ジャズ戦は欠場へ　右ハムストリングの肉離れ／左手首の打撲",
-      "headlineEn": "Jaylen Clark (right hamstring strain) and Terrence Shannon Jr. (left wrist contusion) out Monday at Jazz",
-      "summary": "出場微妙（クエスチョナブル）となっていたティンバーウルブズのジェイレン・クラーク（右ハムストリングの肉離れ）とテレンス・シャノンJr.（左手首の打撲）は、米月曜（日本時間15日火曜）のジャズ戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月14日午後1時45分版）で、2人とも欠場（アウト）に変更された。クラークは11月14日から離脱中で5対5のフルコンタクト練習解禁後も復帰に至っておらず、シャノンJr.も13日（日）のサンズ戦に続く欠場となる。",
-      "summaryEn": "The Timberwolves' Jaylen Clark (right hamstring strain) and Terrence Shannon Jr. (left wrist contusion), who had been questionable, have been ruled out for Monday's game at Utah (Tuesday JST). Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 14). Clark has been out since November 14 and has yet to return despite being cleared for full-contact 5-on-5 work, while Shannon Jr. will miss a second straight game after sitting out Saturday at Phoenix.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_01_45PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "teams": [
-        "MIN"
-      ]
-    },
-    {
-      "id": "gh-20261215-joel-embiid-probable-magic-hip",
-      "date": "2026-12-15",
-      "time": "02:15",
-      "ts": "2026-12-15T02:15:00+09:00",
-      "headline": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り／ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫",
-      "headlineEn": "Joel Embiid probable Monday at Magic with left hip soreness/tightness / Pelle Larsson available Monday at Bulls after left ankle sprain",
-      "summary": "シクサーズのジョエル・エンビードは、左股関節の痛み／張りのため米月曜（日本時間15日火曜）のマジック戦で出場見込み（プロバブル）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）に載ったもので、欠場は確定していない。離脱期間や復帰見通しは示されていない。\nヒートのペレ・ラーソンは、左足首捻挫のため出場微妙（クエスチョナブル）とされていた米月曜（日本時間15日火曜）のブルズ戦で出場可能（アベイラブル）に変更された。NBA公式インジャリーレポート（米東部時間12月14日午後12時15分版）で更新された。ラーソンは13日（日）のニックス戦を左足首捻挫で欠場していた。",
-      "summaryEn": "The 76ers' Joel Embiid was newly listed as probable for Monday's game at Orlando (Tuesday JST) with left hip soreness/tightness. He appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14) and has not been ruled out. No absence timeline or return outlook was given.\nThe Heat's Pelle Larsson was upgraded from questionable to available for Monday's game at Chicago (Tuesday JST) after a left ankle sprain. The change appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 14). Larsson missed Sunday's game against the Knicks with the sprain.",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-14_12_15PM.pdf",
-      "sourceName": "NBA公式レポート",
-      "level": "official",
-      "category": "怪我",
-      "top": false,
-      "teams": [
-        "PHI",
-        "MIA"
-      ],
-      "roomHeads": {
-        "PHI": "ジョエル・エンビード、15日（火）マジック戦は出場見込み　左股関節の痛み／張り",
-        "MIA": "ペレ・ラーソン、15日（火）ブルズ戦は出場可能へ　左足首捻挫"
-      },
-      "roomHeadsEn": {
-        "PHI": "Joel Embiid probable Monday at Magic with left hip soreness/tightness",
-        "MIA": "Pelle Larsson available Monday at Bulls after left ankle sprain"
-      }
-    },
-    {
-      "id": "gh-20261215-rss-cavaliers-notes-mobley",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE"
-      ],
-      "headline": "他球団がまずエバン・モーブリーを問い合わせ、ジャレット・アレンにも関心　キャバリアーズは現状維持の姿勢か",
-      "headlineEn": "Rival teams asking first about Evan Mobley, with interest in Jarrett Allen as Cavaliers present stay-the-course front",
-      "date": "2026-12-15",
-      "time": "02:00",
-      "ts": "2026-12-15T02:00:25+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/cavaliers-notes-mobley-mitchell-harden-allen-trade-talks.html",
-      "reporter": "Chris Fedor",
-      "category": "トレード",
-      "top": false,
-      "summary": "キャバリアーズは不調の中でも他球団との協議で感情を出さず現状維持の姿勢を示していると、地元記者のクリス・フェダーが伝えた。トレード協議では他球団がまずエバン・モーブリーについて問い合わせており、ジャレット・アレンに関心を示す球団や、ドノバン・ミッチェルの動向をうかがう球団もあるという。一方、ジェームズ・ハーデンの移籍は「ほぼ不可能」とされている。また、元キャバリアーズ選手がハーデン獲得を指して「この時代は2月に終わった」と語ったほか、50点差大敗後のミーティングでハーデンは「閉鎖的」と評されたと伝えられている。",
-      "summaryEn": "The Cavaliers are presenting an unemotional stay-the-course front in discussions with rival teams despite their slump, according to Chris Fedor of Cleveland.com. Rival teams are asking first about Evan Mobley in trade discussions, while some have expressed interest in Jarrett Allen and several are curious about Donovan Mitchell's availability. James Harden, by contrast, is described as borderline impossible to move. A former Cavaliers player also said of the Harden acquisition that \"this era of Cavs basketball ended in February,\" and Harden was characterized as \"close-minded\" in the team meeting after the 50-point loss.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/cavs-reportedly-blame-james-harden-190539504.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261215-miles-mcbride-soreness-evaluating-options",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "マイルズ・マクブライド、スポーツヘルニアの痛みで対応を検討中　2試合連続欠場へ",
-      "headlineEn": "Miles McBride evaluating options amid sports hernia soreness, to miss second straight game",
-      "date": "2026-12-15",
-      "time": "01:00",
-      "ts": "2026-12-15T01:00:32+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-candidates-brunson-towns-mcbride.html",
-      "reporter": "Stefan Bondy",
-      "category": "怪我",
-      "top": false,
-      "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの痛みを抱え、今後の対応を検討しており、15日（火）のロケッツ戦も欠場して2試合連続の欠場となる見通し。昨季は同じ部位の手術で約2か月欠場していた。延長契約の合意にも至らない見通しで、来夏にフリーエージェントになる可能性が報じられている。",
-      "summaryEn": "Knicks guard Miles McBride is experiencing soreness from his sports hernia and evaluating his options, and he is set to miss a second straight game Tuesday against the Rockets. He missed about two months last season after surgery on the same injury. He is also not expected to reach an extension agreement with New York, which would make him a free agent next summer."
-    },
-    {
-      "id": "gh-20261215-rui-hachimura-heros-award-black-samurai",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁主宰の「BLACK SAMURAI」がHEROs AWARD 2026を受賞",
-      "headlineEn": "Rui Hachimura's BLACK SAMURAI project wins HEROs AWARD 2026",
-      "date": "2026-12-15",
-      "time": "01:00",
-      "ts": "2026-12-15T01:00:24+09:00",
-      "sourceName": "バスケットカウント",
-      "url": "https://basket-count.com/article/detail/282114",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "八村塁が主宰する次世代育成プロジェクト「BLACK SAMURAI」が、スポーツを通じた社会貢献活動を表彰する第10回「HEROs AWARD 2026」を受賞した。2026年は神戸、名古屋、富山の3都市でイベントを実施した。八村は「バスケに限らず、自分で決めたことに覚悟を持って臨み、恐れず世界へ挑戦してほしい」とコメントした。",
-      "summaryEn": "Rui Hachimura's youth development project BLACK SAMURAI won the 10th HEROs AWARD 2026, which honors social contribution through sports. The project held events in Kobe, Nagoya and Toyama in 2026. Hachimura said he wants young people to commit to what they choose and challenge the world without fear, not only in basketball."
-    },
-    {
-      "id": "gh-20261215-daron-holmes-recalled-nuggets",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ダロン・ホームズ2世、Gリーグからナゲッツへリコール　22得点連発の後",
-      "headlineEn": "DaRon Holmes II recalled by Nuggets after back-to-back 22-point G League games",
-      "date": "2026-12-15",
-      "time": "00:43",
-      "ts": "2026-12-15T00:43:51+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/daron-holmes-news-recalled-to-nba-543508",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ナゲッツはダロン・ホームズ2世をGリーグのグランドラピッズ・ゴールドから呼び戻した。ホームズはGリーグで22得点の試合を続けていた。ナゲッツではニコラ・ヨキッチとマービン・バグリーの後ろのローテーションで、出場機会は限られる見通し。",
-      "summaryEn": "The Nuggets recalled DaRon Holmes II from the G League's Grand Rapids Gold. Holmes is coming off a couple of 22-point performances with the Gold. He sits behind Nikola Jokic and Marvin Bagley in Denver's rotation, so his minutes figure to remain occasional."
-    },
-    {
-      "id": "gh-20261215-rasheer-fleming-recalled-suns",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ラシーア・フレミング、Gリーグからサンズに復帰　26得点13リバウンドの翌日",
-      "headlineEn": "Rasheer Fleming recalled by Suns after 26 points, 13 rebounds in G League",
-      "date": "2026-12-15",
-      "time": "00:22",
-      "ts": "2026-12-15T00:22:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/rasheer-fleming-news-back-from-g-league-assignment-543503",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "サンズはラシーア・フレミングをGリーグのバレー・サンズから呼び戻した。フレミングは14日（月）のストックトン・キングス戦で26得点13リバウンドのダブルダブルを記録していた。今季のGリーグ出場は2試合目で、サンズでは直近4試合いずれも出場4分未満にとどまっている。",
-      "summaryEn": "The Suns recalled Rasheer Fleming from the G League's Valley Suns. Fleming had recorded a double-double with 26 points and 13 rebounds against the Stockton Kings on Sunday. It was his second G League appearance this season, and he has played fewer than four minutes in each of his last four NBA games."
-    },
-    {
-      "id": "gh-20261215-rss-pelicans-notes-mpj",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "マイケル・ポーターJr.、ペリカンズデビュー戦で球団記録の28得点　延長契約の行方も注目",
-      "headlineEn": "Michael Porter Jr. scores franchise-record 28 in Pelicans debut, with extension outlook in focus",
-      "date": "2026-12-15",
-      "time": "00:01",
-      "ts": "2026-12-15T00:01:03+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pelicans-notes-mpj-williamson-mann-kansas-city.html",
-      "category": "分析",
-      "top": false,
-      "summary": "マイケル・ポーターJr.はペリカンズデビュー戦となったキングス戦で28得点を挙げ、デビュー戦の球団記録を更新した。4080万ドルの満了契約を抱えるポーターJr.は現在3年の延長契約が可能で、ペリカンズは長期契約を望んでいるとされる。一方、テレンス・マンの契約を引き取ってもらうにはネッツから得た1巡目指名権の放出が必要になるとリーグ関係者は見ており、夏まで待てば対価は2巡目指名権複数本まで下がる見通しだという。",
-      "summaryEn": "Michael Porter Jr. scored 28 points against Sacramento in his Pelicans debut, setting a franchise record for a debut. Porter, on an expiring $40.8MM contract, is currently eligible for a three-year extension, and New Orleans is said to want a long-term deal. League sources believe the Pelicans would have to give up one of the first-round picks received from Brooklyn to unload Terance Mann's contract, with the price likely falling to multiple second-round picks if they wait until summer."
-    },
-    {
-      "id": "gh-20261215-gossip-lamelo-kuminga-frustration",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、ジョナサン・クミンガの独断プレーに苛立ち　試合後は不仲を否定",
-      "headlineEn": "LaMelo Ball frustrated by Jonathan Kuminga's decisions, denies tension",
-      "summary": "ジャズ戦でジョナサン・クミンガがボールの要求に応じず自らボールを運ぶ場面などが拡散し、ファンから批判が相次いだ。ボールは試合後「チーム全員を信頼している。彼は永遠の仲間だ」と不仲説を否定した。",
-      "summaryEn": "Clips of Jonathan Kuminga ignoring LaMelo Ball's calls for the ball against Utah spread online and drew fan criticism. Ball denied any tension afterward, saying he trusts everyone on the team and calling Kuminga his guy forever.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T20:30:00+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-seem-like-problem-every-where-he-go-getting-traded-nba-fans-react-lamelo-ball-getting-heated-jonathan-kuminga-s-fumbles",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-haliburton-holiday-gifts",
-      "level": "gossip",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、地元ウィスコンシンの学生17人にクリスマスプレゼントを贈る",
-      "headlineEn": "Tyrese Haliburton funds holiday gifts for 17 Wisconsin students",
-      "summary": "地元オシュコシュの学区17校から1人ずつ選ばれた学生に、ハリバートン家の財団が資金を出し、個別に選んだクリスマスプレゼントを贈った。",
-      "summaryEn": "Tyrese Haliburton's family foundation funded personalized holiday gifts for 17 students, one from each school in his hometown Oshkosh district.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T07:29:38+09:00",
-      "sourceName": "WVBO-FM",
-      "url": "https://www.1039wvbo.com/2026/12/14/nba-star-tyrese-haliburton-funds-holiday-gifts-for-wisconsin-students/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-harden-cavs-meeting",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、50点差敗戦後のチーム会合で「聞く耳持たず」か",
-      "headlineEn": "James Harden reportedly 'close-minded' in Cavs team meeting",
-      "summary": "ヒートに50点差で敗れた後のチーム会合で、複数の選手がジェームズ・ハーデンとドノバン・ミッチェルに意見をぶつけたと報じられた。ミッチェルは受け止めた一方、ハーデンはチームメートの提案に「聞く耳を持たなかった」と関係者が語ったという。",
-      "summaryEn": "After Cleveland's 50-point loss to Miami, multiple players reportedly challenged James Harden and Donovan Mitchell in a team meeting. Mitchell took the criticism in stride, but Harden was 'close-minded' to his teammates' suggestions, sources said.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T06:23:42+09:00",
-      "sourceName": "theScore",
-      "url": "https://cms.thescore.com/nba/news/3684217",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-durant-fan-phone",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、「スマホ取り上げろ」のファンに「20年やってる、朝食でも楽しめ」",
-      "headlineEn": "Kevin Durant tells fan demanding phone ban: 'I been doin this 20 years'",
-      "summary": "SNSに時間を使いすぎだと批判し、チームがスマホを取り上げるべきだと提案したファンに対し、ケビン・デュラントは「20年やってる。座って朝食を楽しみ、隔日19時半に俺を見てろ」と返した。",
-      "summaryEn": "After a fan said Houston should take his phone away for spending too much time on social media, Kevin Durant replied that he has been doing this for 20 years and told the fan to enjoy breakfast and keep watching him.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T04:26:27+09:00",
-      "sourceName": "Heavy Sports",
-      "url": "https://heavy.com/sports/nba/houston-rockets/rockets-kevin-durant-priceless-fans-demand/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-joan-beringer-knee-will-not-return-jazz",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョアン・ベリンガー、左膝捻挫でジャズ戦は戻らず　復帰戦の前半で途中退場",
-      "headlineEn": "Joan Beringer will not return vs. Jazz with sprained left knee in return game",
-      "date": "2026-12-15",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news?playerNewsId=0000019d-4be8-d9a8-a9dd-fbe902bc0000",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ティンバーウルブズのジョアン・ベリンガーは、左膝捻挫による1試合の欠場から復帰した15日（火）のジャズ戦で、ハーフタイムにこの試合には戻らないことが発表された。8分間の出場で無得点、3リバウンド、1スティールだった。",
-      "summaryEn": "Timberwolves forward Joan Beringer returned Monday against the Jazz after a one-game absence with a sprained left knee, but the team announced at halftime that he would not return. He went scoreless with three rebounds and one steal in eight minutes.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines"
-        }
-      ]
-    },
-    {
       "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
       "level": "feature",
       "teams": [
@@ -2436,194 +2255,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
       "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
-    },
-    {
-      "id": "gh-20261215-gossip-davis-celtics-announcers",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "BOS"
-      ],
-      "headline": "アンソニー・デイビス、セルティックス実況陣に怪我歴をいじられる　「ストリートクローズ」",
-      "headlineEn": "Celtics announcers troll Anthony Davis over injury history",
-      "summary": "ウィザーズ戦のセルティックス実況で、ドリュー・カーターとブライアン・スカラブリーニがアンソニー・デイビスの怪我の多さを「半分人間、半分シーズン」「ストリートクローズ」「デイ・トゥ・デイビス」と掛け合いでいじった。映像はSNSで拡散した。",
-      "summaryEn": "Celtics announcers Drew Carter and Brian Scalabrine trolled Anthony Davis over his injury history during the Wizards game, trading lines like 'Half man, half a season,' 'Street Clothes' and 'Day-to-Davis.' The clip circulated on social media.",
-      "date": "2026-12-15",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/15/sports/ex-laker-anthony-davis-trolled-by-celtics-announcers-over-injury-history/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-barkley-the-view",
-      "level": "gossip",
-      "teams": [],
-      "headline": "チャールズ・バークリー、「意地悪な女性たち」発言に『The View』司会陣が反撃",
-      "headlineEn": "'The View' co-hosts hit back at Charles Barkley's 'bitter women' dig",
-      "summary": "チャールズ・バークリーがポッドキャストで『The View』の司会陣を「意地悪な女性たち」と呼んだことに、番組側が放送で反応した。ウーピー・ゴールドバーグは「いつでもこの席に歓迎する。苦いのは私たちのチョコレートだけ」と返し、シャキール・オニールの煽り動画も流れた。",
-      "summaryEn": "'The View' co-hosts responded on air after Charles Barkley called them 'a bunch of bitter women' on a podcast. Whoopi Goldberg told him he was always welcome at the table and joked that the only bitter thing there was their chocolate, after a viral Shaquille O'Neal clip egged them on.",
-      "date": "2026-12-15",
-      "sourceName": "People",
-      "url": "https://people.com/the-view-co-hosts-react-charles-barkley-calling-bitter-women-sunny-hostin-whoopi-goldberg-12378632",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-usher-vucevic-coaching",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "ORL"
-      ],
-      "headline": "歌手アッシャー、コートサイドでニコラ・ヴーチェヴィッチに「指導」　NBA公式も拡散",
-      "headlineEn": "Usher 'coaches' Nikola Vucevic courtside, clip shared by NBA",
-      "summary": "マジック対76ers戦で、歌手のアッシャーが第1クォーターに最前列へ近づいたニコラ・ヴーチェヴィッチへ身振り手振りで話しかける様子が映った。NBA公式も「コートサイドで指導していた」と動画を共有した。",
-      "summaryEn": "During the Magic-76ers game, singer Usher was seen gesturing as he spoke with Nikola Vucevic, who had come to the front row in the first quarter. The NBA shared the clip, joking that Usher was coaching him courtside.",
-      "date": "2026-12-15",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/watch-singer-usher-give-nikola-vucevic-some-unexpected-coaching-during-magic-vs-76ers/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-coward-curry-trash-talk",
-      "level": "gossip",
-      "teams": [
-        "MEM",
-        "GSW"
-      ],
-      "headline": "セドリック・カワード、44得点後にステフィン・カリーへ「今はカリーが俺と同じコートにいる」",
-      "headlineEn": "Cedric Coward after 44 vs Warriors: 'Steph Curry is on the court with me'",
-      "summary": "セドリック・カワードはウォリアーズ戦でキャリアハイの44得点を挙げ、試合後に「去年は『ステフィン・カリーと同じコートにいる』と思ったが、今は『カリーが俺と同じコートにいる』という感じだ」と語った。",
-      "summaryEn": "Cedric Coward scored a career-high 44 points against the Warriors and said afterward that last year he felt he was on the court with Steph Curry, but now it feels like Curry is on the court with him.",
-      "date": "2026-12-15",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/15/sports/cedric-coward-delivers-bold-steph-curry-message-after-career-high-vs-warriors/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-washington-rollins-scuffle",
-      "level": "gossip",
-      "teams": [
-        "DAL",
-        "MIL"
-      ],
-      "headline": "P.J.・ワシントンとライアン・ロリンズ、乱闘が客席最前列までなだれ込み両者退場",
-      "headlineEn": "P.J. Washington and Ryan Rollins ejected as scuffle spills into first row",
-      "summary": "残り3分5秒、リバウンド争いからユニフォームの引っ張り合いに発展し、2人はコートサイド最前列までなだれ込んで退場となった。会場DJは直後に「I Won't Back Down」などを流した。",
-      "summaryEn": "With 3:05 left, a rebound battle escalated into jersey-pulling and P.J. Washington and Ryan Rollins spilled into the first row before both were ejected. The arena DJ then played 'I Won't Back Down.'",
-      "date": "2026-12-15",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/nba/news/p-j-washington-ryan-rollins-ejected-after-scuffle-spills-into-first-row",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-gossip-shaq-youth-complex",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、ラスベガスに2400万ドルの青少年施設を開設",
-      "headlineEn": "Shaquille O'Neal opens $24 million youth complex in Las Vegas",
-      "summary": "シャキール・オニールがラスベガスで、自身の財団などが手がけた2400万ドルの青少年施設の開設式に出席した。教育やメンタルヘルス、スポーツなどを支援し、2027年1月に子どもたちを迎える予定。",
-      "summaryEn": "Shaquille O'Neal attended the opening of a $24 million youth complex in Las Vegas created by his foundation and local partners. It will support education, mental health and athletics, welcoming students in January 2027.",
-      "date": "2026-12-15",
-      "ts": "2026-12-15T05:03:37+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-shaquille-oneal-opens-twenty-four-million-complex-to-support-underprivileged-kids/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261214-mitchell-robinson-kicked-out-knicks",
-      "level": "reported",
-      "teams": [
-        "BOS",
-        "NYK"
-      ],
-      "headline": "ミッチェル・ロビンソン、古巣ニックスについて「ニューヨークから追い出された」と発言",
-      "headlineEn": "Mitchell Robinson says Knicks 'kicked me out of New York' after return with Celtics",
-      "date": "2026-12-14",
-      "time": "22:59",
-      "ts": "2026-12-14T22:59:18+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/mitchell-robinson-knicks-kicked-me-out-of-new-york.html",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "セルティックスのミッチェル・ロビンソンは14日（月）、FAでニックスを離れてから初めてニューヨークでプレーし、試合後に「ニューヨークから追い出された。戻りたくない」と繰り返し語った。一方で「優勝で終わった。恨みはない。ビジネスだ」とも述べている。ニックスはセカンドエプロン回避のため財政的に再契約できず、ロビンソンは3年4740万ドルでセルティックスに加入した。",
-      "summaryEn": "Celtics center Mitchell Robinson played in New York on Sunday for the first time since leaving the Knicks in free agency and repeatedly said afterward that the Knicks 'kicked me out of New York.' He also said it 'ended with a championship' and that he has no hard feelings. New York could not afford to re-sign him while staying out of the second apron, and Robinson joined Boston on a three-year, $47.4 million deal."
-    },
-    {
-      "id": "gh-20261214-rss-atlantic-notes-brunson",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK",
-        "TOR",
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブランソン、クラッチ場面で苦戦　FG38.1％、マイク・ブラウンHCは「シュートを打ち続けるべき」",
-      "headlineEn": "Jalen Brunson struggling in clutch, shooting 38.1%; Mike Brown says he has to keep shooting",
-      "date": "2026-12-14",
-      "time": "12:58",
-      "ts": "2026-12-14T12:58:21+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-brunson-walter-barrett-sixers.html",
-      "category": "分析",
-      "top": false,
-      "summary": "13勝12敗で直近7試合で6敗のニックスでは、ジェイレン・ブランソンのクラッチ場面での不振が目立ち、今季はFG38.1％、3ポイント28.7％にとどまっている。マイク・ブラウンHCは「シュートを打ち続けるべきだ」とし、ブランソンへの信頼を強調した。ラプターズではジャコビー・ウォルターが先発に復帰して21得点を記録し、23日ぶりに復帰したRJ・バレットはスコッティ・バーンズの好調ぶりを踏まえた役割を語った。東1位の76ersは本拠地でブーイングを受け、ニック・ナースHCもチームの出来を認めた。",
-      "summaryEn": "The Knicks are 13-12 and have lost six of their last seven, with Jalen Brunson's clutch struggles standing out as he shoots 38.1% from the field and 28.7% from three in clutch situations this season. Coach Mike Brown said Brunson has to keep shooting and emphasized his faith in him. For Toronto, Ja'Kobe Walter returned to the starting lineup and scored 21 points, while RJ Barrett, back after 23 days out, discussed his role alongside the in-form Scottie Barnes. The East-leading Sixers were booed at home, and coach Nick Nurse agreed with fans' assessment of the performance."
-    },
-    {
-      "id": "gh-20261214-rui-hachimura-14pts-spurs",
-      "level": "reported",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "八村塁、14得点8リバウンドもクリッパーズは最大24点リードから逆転負けで4連敗",
-      "headlineEn": "Rui Hachimura scores 14 with 8 rebounds as Clippers blow 24-point lead in OT loss, fourth straight defeat",
-      "date": "2026-12-14",
-      "time": "11:47",
-      "ts": "2026-12-14T11:47:45+09:00",
-      "sourceName": "スポニチアネックス",
-      "url": "https://news.yahoo.co.jp/articles/0e746a93c07e11f1968751c1000b3b7cb5081e4a",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "クリッパーズの八村塁は14日（日本時間）、敵地スパーズ戦に先発し32分59秒出場。3ポイント2本を含む14得点8リバウンド1アシストを記録した。チームは前半に最大24点のリードを奪ったが後半に追いつかれ、延長戦の末106-111で敗れて4連敗となった。",
-      "summaryEn": "Clippers forward Rui Hachimura started at San Antonio on Dec. 13 and played 32:59, finishing with 14 points, including two 3-pointers, eight rebounds and one assist. Los Angeles led by as many as 24 in the first half but was caught after halftime and lost 111-106 in overtime, its fourth straight defeat."
-    },
-    {
-      "id": "gh-20261214-injury-notes-wilson-leonard-duren",
-      "level": "reported",
-      "teams": [
-        "CHI",
-        "TOR",
-        "DET"
-      ],
-      "headline": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待　カワイ・レナードは年明け以降の復帰見通し、ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施",
-      "headlineEn": "Caleb Wilson hoping for contact clearance this week; Kawhi Leonard likely out until after New Year; Jalen Duren nearing return but not yet in 5-on-5",
-      "date": "2026-12-14",
-      "time": "11:08",
-      "ts": "2026-12-14T11:08:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-wilson-powell-jackson-ball-irving-leonard-duren.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "右手骨折で1か月以上離脱しているブルズのケイレブ・ウィルソンは、4〜6週間の回復見通しの5週目に入り、球団は今週中に医師からコンタクト練習の許可が出ることを期待している。ティアゴ・スプリッターHCは、許可後はコーチとのコンタクトから段階的に負荷を上げると説明した。ラプターズのカワイ・レナードは回復が進んでいるものの、復帰は年明け以降になる見通しと報じられた。ピストンズのジェイレン・デューレンは間もなく復帰する見込みだが、まだ5対5の練習は行っておらず、個人練習中心の段階だという。",
-      "summaryEn": "Bulls rookie Caleb Wilson, out for over a month with a right-hand fracture, is entering the fifth week of his four-to-six-week recovery timeline, and the team hopes doctors clear him for contact before the week is out. Coach Tiago Splitter said Wilson would then build up gradually, starting with contact work against coaches. Raptors forward Kawhi Leonard is progressing but likely will not return until after the new year, according to TSN's Josh Lewenberg. Pistons center Jalen Duren is expected back very soon but is not yet doing five-on-five workouts and remains limited to individual work.",
-      "roomHeads": {
-        "CHI": "ケイレブ・ウィルソン、今週中のコンタクト練習解禁に期待",
-        "TOR": "カワイ・レナードは年明け以降の復帰見通し",
-        "DET": "ジェイレン・デューレンは間もなく復帰見込みも5対5は未実施"
-      },
-      "roomHeadsEn": {
-        "CHI": "Caleb Wilson hoping for contact clearance this week",
-        "TOR": "Kawhi Leonard likely out until after New Year",
-        "DET": "Jalen Duren nearing return but not yet in 5-on-5"
-      }
     },
     {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
@@ -2955,83 +2586,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261217-caleb-wilson-gleague-windy-city",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ケイレブ・ウィルソン、Gリーグのウィンディシティ・ブルズへ派遣　手の負傷からの復帰へ段階を上げる",
-      "headlineEn": "Caleb Wilson assigned to G League's Windy City Bulls to ramp up return from hand injury",
-      "date": "2026-12-17",
-      "time": "03:57",
-      "ts": "2026-12-17T03:57:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/caleb-wilson-injury-ramping-up-in-g-league-543940",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ブルズのケイレブ・ウィルソンは17日（木）、Gリーグのウィンディシティ・ブルズへ派遣された（シカゴ・サンタイムズのジョー・カウリー記者）。手の負傷からの復帰に向け、Gリーグで段階を上げていく。",
-      "summaryEn": "Bulls forward Caleb Wilson was assigned to the G League's Windy City Bulls on Wednesday, per Joe Cowley of the Chicago Sun-Times. He will ramp up there as he works back from a hand injury."
-    },
-    {
-      "id": "gh-20261217-rss-yahoo-best-clutch-players",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL",
-        "NYK"
-      ],
-      "headline": "2026-27季のクラッチ選手特集、オースティン・リーブスやジェイレン・ブランソンらをスタッツで検証",
-      "headlineEn": "Best clutch players of the 2026-27 season: Austin Reaves, Jalen Brunson and more, by the stats",
-      "date": "2026-12-17",
-      "time": "03:52",
-      "ts": "2026-12-17T03:52:48+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/best-clutch-players-2026-27-185248758.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsのエリック・サムルスキ氏が、各種スタッツを検証して2026-27季のベスト・クラッチ選手とクラッチに強いチームを分析した。オースティン・リーブスやジェイレン・ブランソンらが取り上げられている。",
-      "summaryEn": "Yahoo Sports' Eric Samulski breaks down a range of NBA stats to identify the best clutch player and clutch team of the 2026-27 season, featuring Austin Reaves, Jalen Brunson and more."
-    },
-    {
-      "id": "gh-20261217-darryn-peterson-reevaluated-10-days",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ダリン・ピーターソン、右内転筋の負傷と診断　10日後に再評価へ",
-      "headlineEn": "Darryn Peterson diagnosed with right adductor injury, to be reevaluated in 10 days",
-      "date": "2026-12-17",
-      "time": "04:18",
-      "ts": "2026-12-17T04:18:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/darryn-peterson-groin-expected-to-miss-1-2-weeks.html",
-      "reporter": "Luke Adams",
-      "category": "怪我",
-      "top": false,
-      "summary": "ジャズはダリン・ピーターソンが右内転筋の負傷と診断され、10日後に再評価を受けると発表した。ピーターソンは15日（火）のティンバーウルブズ戦で途中退場し、当初は鼠径部の張りで1〜2週間の離脱が見込まれていた。今季ここまで全27試合に先発し、平均15.6得点を記録している。",
-      "summaryEn": "The Jazz announced that Darryn Peterson has been diagnosed with a right adductor injury and will be reevaluated in 10 days. Peterson exited Monday's game against the Timberwolves early and was initially expected to miss one to two weeks with a strained groin. He has started all 27 games this season, averaging 15.6 points."
-    },
-    {
-      "id": "gh-20261217-jimmy-butler-earlier-return-target",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジミー・バトラー、右膝前十字靱帯断裂からの復帰目標を前倒し　「今でも試合には出られると思う」",
-      "headlineEn": "Jimmy Butler moves up return target from torn right ACL, says he could probably play now",
-      "date": "2026-12-17",
-      "time": "02:18",
-      "ts": "2026-12-17T02:18:18+09:00",
-      "sourceName": "NBC Sports Bay Area",
-      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/jimmy-butler-target-return-date-rehab/1988968/",
-      "reporter": "Nick Friedell",
-      "category": "怪我",
-      "top": false,
-      "summary": "ウォリアーズのジミー・バトラーはThe Athleticの取材で、右膝前十字靱帯断裂からの回復が当初の約1年という見通しより進んでおり、復帰目標日を前倒しして内心で設定していると明かした。具体的な日付は公表しておらず、「今でも試合には出られると思う。ただし全速力ではない」と語った。ウォリアーズは10日（木）の更新で、個人練習の範囲と強度を拡大し、今後数週間でチーム練習の一部へ進む見通しだとしていた。",
-      "summaryEn": "Warriors star Jimmy Butler told The Athletic that his recovery from a torn right ACL is ahead of the original roughly one-year timeline and that he has privately set an earlier target date for his return. He declined to make the date public, saying he could probably play in a game now, though not at full speed. In their Dec. 10 update, the Warriors said Butler had expanded his individual on-court workouts and was expected to graduate to parts of team practice in the coming weeks."
     }
   ],
   "retracted": [
