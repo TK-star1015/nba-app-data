@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T03:00:00+09:00",
- "edition": "2026-12-16_01_00PM",
+ "updatedAt": "2026-12-17T03:30:00+09:00",
+ "edition": "2026-12-16_01_30PM",
  "teams": {
   "CLE": [
    {
@@ -347,6 +347,14 @@
     "reason": "Right Heel Bursitis",
     "reasonJa": "右かかとの滑液包炎",
     "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-17"
    }
   ],
   "BKN": [
@@ -385,13 +393,61 @@
     "reason": "Bilateral Patellar Tendinopathy Injury Management",
     "reasonJa": "両膝蓋腱の腱障害（経過観察）",
     "lastSeen": "2026-12-15"
+   }
+  ],
+  "SAS": [
+   {
+    "name": "ディアロン・フォックス",
+    "nameEn": "De'Aaron Fox",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-17",
+    "outlook": "右ハムストリング肉離れで数週間の離脱、復帰は1月6日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to miss several weeks with a right hamstring strain; expected back around Jan. 6 (ESPN estimate)"
    },
    {
-    "name": "デイロン・シャープ",
-    "nameEn": "Day'Ron Sharpe",
-    "status": "Probable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
+    "name": "ジェイデン・クエインタンス",
+    "nameEn": "Jayden Quaintance",
+    "status": "Out",
+    "reason": "Right Knee Surgery",
+    "reasonJa": "右膝の手術",
+    "lastSeen": "2026-12-17",
+    "outlook": "右膝の手術後、復帰時期は未定で週単位の離脱継続。復帰は1月1日頃の見通し（ESPN推定）",
+    "outlookEn": "Without a return timetable after right knee surgery and considered week-to-week; expected back around Jan. 1 (ESPN estimate)"
+   },
+   {
+    "name": "ケルドン・ジョンソン",
+    "nameEn": "Keldon Johnson",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-17",
+    "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
+   },
+   {
+    "name": "トバイアス・ハリス",
+    "nameEn": "Tobias Harris",
+    "status": "Out",
+    "reason": "Left Calf Injury Management",
+    "reasonJa": "左ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ディラン・ハーパー",
+    "nameEn": "Dylan Harper",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ビクター・ウェンバンヤマ",
+    "nameEn": "Victor Wembanyama",
+    "status": "Questionable",
+    "reason": "Right Glute Contusion",
+    "reasonJa": "右臀部の打撲",
     "lastSeen": "2026-12-17"
    }
   ],
@@ -581,14 +637,6 @@
     "lastSeen": "2026-12-11",
     "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
     "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
-   },
-   {
-    "name": "キーガン・マレー",
-    "nameEn": "Keegan Murray",
-    "status": "Questionable",
-    "reason": "Left Ankle Injury Management",
-    "reasonJa": "左足首の負傷（経過観察）",
-    "lastSeen": "2026-12-17"
    }
   ],
   "OKC": [
@@ -692,8 +740,8 @@
     "name": "ハイメ・ハケスJr.",
     "nameEn": "Jaime Jaquez Jr.",
     "status": "Out",
-    "reason": "Left Ankle Inflammation",
-    "reasonJa": "左足首の炎症",
+    "reason": "Left Ankle",
+    "reasonJa": "左足首の負傷",
     "lastSeen": "2026-12-17"
    },
    {
@@ -709,7 +757,7 @@
    {
     "name": "ネイト・エイメント",
     "nameEn": "Nate Ament",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
     "lastSeen": "2026-12-17"
@@ -717,7 +765,7 @@
    {
     "name": "カイル・クーズマ",
     "nameEn": "Kyle Kuzma",
-    "status": "Probable",
+    "status": "Questionable",
     "reason": "Right Adductor Injury Management",
     "reasonJa": "右内転筋の負傷（経過観察）",
     "lastSeen": "2026-12-17"
@@ -813,44 +861,6 @@
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-17"
-   }
-  ],
-  "SAS": [
-   {
-    "name": "ディアロン・フォックス",
-    "nameEn": "De'Aaron Fox",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-16"
-   },
-   {
-    "name": "ディラン・ハーパー",
-    "nameEn": "Dylan Harper",
-    "status": "Out",
-    "reason": "Right Ankle Soreness",
-    "reasonJa": "右足首の痛み",
-    "lastSeen": "2026-12-16"
-   },
-   {
-    "name": "ジェイデン・クエインタンス",
-    "nameEn": "Jayden Quaintance",
-    "status": "Out",
-    "reason": "Right Knee Surgery",
-    "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-16",
-    "outlook": "右膝の手術後、復帰は12月13日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 13 after right knee surgery (ESPN estimate)"
-   },
-   {
-    "name": "ケルドン・ジョンソン",
-    "nameEn": "Keldon Johnson",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-16",
-    "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
    }
   ],
   "DEN": [
