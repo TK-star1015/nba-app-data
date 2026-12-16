@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T02:30:00+09:00",
- "edition": "2026-12-16_12_30PM",
+ "updatedAt": "2026-12-17T02:45:00+09:00",
+ "edition": "2026-12-16_12_45PM",
  "teams": {
   "ORL": [
    {
@@ -761,19 +761,21 @@
     "lastSeen": "2026-12-07"
    },
    {
+    "name": "ジョアン・ベリンガー",
+    "nameEn": "Joan Beringer",
+    "status": "Out",
+    "reason": "Left Knee Sprain",
+    "reasonJa": "左膝の捻挫",
+    "lastSeen": "2026-12-17",
+    "outlook": "左膝後方関節包捻挫で7〜10日後に再評価、少なくとも4試合欠場の見込み",
+    "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
+   },
+   {
     "name": "ジェイレン・クラーク",
     "nameEn": "Jaylen Clark",
     "status": "Questionable",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ジョアン・ベリンガー",
-    "nameEn": "Joan Beringer",
-    "status": "Questionable",
-    "reason": "Left Knee Sprain",
-    "reasonJa": "左膝の捻挫",
     "lastSeen": "2026-12-17"
    },
    {
