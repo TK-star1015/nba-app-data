@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T14:00:00+09:00",
- "edition": "2026-12-16_12_00AM",
+ "updatedAt": "2026-12-16T23:30:00+09:00",
+ "edition": "2026-12-16_09_30AM",
  "teams": {
   "ORL": [
    {
@@ -13,10 +13,7 @@
     "lastSeen": "2026-12-13"
    },
    {
-    "name": [
-     "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
-     "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
-    ],
+    "name": "フランツ・ワグナー",
     "nameEn": "Franz Wagner",
     "status": "Out",
     "reason": "Left Ankle Sprain",
@@ -97,11 +94,9 @@
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Questionable",
-    "reason": "Right Oblique Tear",
-    "reasonJa": "右腹斜筋の断裂",
-    "lastSeen": "2026-12-08",
-    "outlook": "12月7日のペリカンズ戦か、10日のナゲッツ戦での復帰が目標",
-    "outlookEn": "Targeting a return on Dec. 7 at New Orleans or Dec. 10 vs. Denver"
+    "reason": "Right Elbow Inflammation / Soreness",
+    "reasonJa": "右肘の炎症・痛み",
+    "lastSeen": "2026-12-16"
    }
   ],
   "IND": [
@@ -429,8 +424,8 @@
     "name": "コリン・マリー＝ボイルズ",
     "nameEn": "Collin Murray-Boyles",
     "status": "Questionable",
-    "reason": "Left Shin / Tibia",
-    "reasonJa": "左すね・脛骨の負傷",
+    "reason": "Left Shin / Tibia Contusion",
+    "reasonJa": "左すね・脛骨の打撲",
     "lastSeen": "2026-12-16"
    }
   ],
@@ -675,8 +670,8 @@
     "name": "ケイレブ・ウィルソン",
     "nameEn": "Caleb Wilson",
     "status": "Out",
-    "reason": "Right Metacarpal",
-    "reasonJa": "右中手骨の負傷",
+    "reason": "Right Metacarpal Fracture",
+    "reasonJa": "右中手骨の骨折",
     "lastSeen": "2026-12-16",
     "outlook": "接触プレーや練習の許可はまだで、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Not yet cleared for contact or practice; expected back around Dec. 21 (ESPN estimate)"
@@ -775,8 +770,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-16",
     "outlook": "右膝の関節鏡手術で最大2か月の離脱、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Out up to two months after right knee arthroscopy; expected back around Dec. 21 (ESPN estimate)"
