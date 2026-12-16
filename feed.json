@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-pj-washington-finger-sprain-reevaluate",
+   "level": "reported",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "P.J.・ワシントン、左手薬指捻挫で少なくとも1週間欠場へ　7〜10日後に再評価",
+   "headlineEn": "P.J. Washington to miss at least a week with left fourth finger sprain, re-evaluated in 7-10 days",
+   "date": "2026-12-17",
+   "time": "08:31",
+   "ts": "2026-12-17T08:31:04+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pj-washington-to-miss-at-least-a-week-with-finger-sprain.html",
+   "reporter": "Mike Curtis",
+   "category": "怪我",
+   "top": false,
+   "summary": "マーベリックスのP.J.・ワシントンはMRI検査の結果、左手薬指の捻挫と診断され、7〜10日後に再評価される見込みだと、ダラス・モーニング・ニューズのMike Curtis記者が伝えた。少なくとも1週間の欠場が見込まれる。今季は平均14.0得点7.6リバウンドを記録し、出場22試合中20試合で先発している。",
+   "summaryEn": "Mavericks forward P.J. Washington has been diagnosed with a sprain of the fourth finger on his left hand following an MRI and will be re-evaluated in seven to 10 days, Mike Curtis of the Dallas Morning News reports. He is expected to miss at least a week. Washington is averaging 14.0 points and 7.6 rebounds this season and has started 20 of his 22 games."
+  },
+  {
    "id": "gh-20261217-deanthony-melton-questionable-battle-murray-boyles-out",
    "level": "official",
    "teams": [
@@ -2846,6 +2865,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T08:22:01+09:00",
+ "updatedAt": "2026-12-17T08:36:46+09:00",
  "version": 1
 }
