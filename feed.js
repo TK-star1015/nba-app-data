@@ -1,6 +1,39 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-derrick-white-out-rest-pritchard-available-tomlin-out",
+   "level": "official",
+   "teams": [
+    "BOS",
+    "CLE",
+    "DET",
+    "TOR"
+   ],
+   "headline": "デリック・ホワイト、17日（木）ウィザーズ戦は休養で欠場へ／ペイトン・プリチャードは出場可能へ　私事／ネイクワン・トムリン、17日（木）マジック戦は欠場へ　腰のストレス反応／アイザイア・ジョー、17日（木）サンズ戦は出場見込み　体調不良／ジェイミソン・バトル、17日（木）スパーズ戦は出場微妙　腰の張り",
+   "headlineEn": "Derrick White out Wednesday vs. Wizards for rest / Payton Pritchard upgraded to available after personal reasons / Nae'Qwan Tomlin out Wednesday at Magic with low back stress reaction / Isaiah Joe probable Wednesday vs. Suns with illness / Jamison Battle questionable Wednesday vs. Spurs with low back tightness",
+   "date": "2026-12-17",
+   "time": "03:00",
+   "ts": "2026-12-17T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "セルティックスのデリック・ホワイトは、休養のため出場困難（ダウトフル）とされていた米水曜（日本時間17日木曜）のウィザーズ戦について、欠場（アウト）が決まった。一方、私事で出場見込み（プロバブル）だったペイトン・プリチャードは出場可能（アベイラブル）に格上げされた。キャバリアーズのネイクワン・トムリンは腰のストレス反応で同日のマジック戦を欠場し、ピストンズのアイザイア・ジョーは体調不良ながら同日のサンズ戦は出場見込み、ラプターズのジェイミソン・バトルは腰の張りで同日のスパーズ戦は出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月16日午後1時版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Celtics guard Derrick White, who had been doubtful for rest, has been ruled out for Wednesday's game against Washington (Thursday JST), while Payton Pritchard was upgraded from probable to available after being listed for personal reasons. Cavaliers forward Nae'Qwan Tomlin will miss Wednesday's game at Orlando with a low back stress reaction, Pistons guard Isaiah Joe is probable for Wednesday's game against Phoenix despite an illness, and Raptors forward Jamison Battle is questionable for Wednesday's game against San Antonio with low back tightness. The updates appeared in the NBA's official injury report (1:00 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "BOS": "デリック・ホワイト、17日（木）ウィザーズ戦は休養で欠場へ／ペイトン・プリチャードは出場可能へ　私事",
+    "CLE": "ネイクワン・トムリン、17日（木）マジック戦は欠場へ　腰のストレス反応",
+    "DET": "アイザイア・ジョー、17日（木）サンズ戦は出場見込み　体調不良",
+    "TOR": "ジェイミソン・バトル、17日（木）スパーズ戦は出場微妙　腰の張り"
+   },
+   "roomHeadsEn": {
+    "BOS": "Derrick White out Wednesday vs. Wizards for rest / Payton Pritchard upgraded to available after personal reasons",
+    "CLE": "Nae'Qwan Tomlin out Wednesday at Magic with low back stress reaction",
+    "DET": "Isaiah Joe probable Wednesday vs. Suns with illness",
+    "TOR": "Jamison Battle questionable Wednesday vs. Spurs with low back tightness"
+   }
+  },
+  {
    "id": "gh-20261217-jaylen-brown-dean-wade-full-practice",
    "level": "reported",
    "teams": [
@@ -2776,6 +2809,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T03:06:38+09:00",
+ "updatedAt": "2026-12-17T03:07:06+09:00",
  "version": 1
 };
