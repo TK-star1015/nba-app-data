@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261217-rss-knicks-notes-bridges-wiseman-drummond-kolek",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ミケル・ブリッジス、直近9試合で平均17.3得点と復調／ジェームズ・ワイズマンがアンドレ・ドラモンドに代わりローテーション入り／タイラー・コレック出場時のネットレーティングはチーム3位の+8.9",
+      "headlineEn": "Mikal Bridges averaging 17.3 points over last nine games / James Wiseman takes Andre Drummond's rotation spot / Knicks' net rating with Tyler Kolek on court is +8.9, third-best on team",
+      "date": "2026-12-17",
+      "time": "01:36",
+      "ts": "2026-12-17T01:36:55+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスの先発ウィング陣は昨季より生産性が落ちていたが、ミケル・ブリッジスは直近9試合で平均17.3得点、FG成功率52.8％と復調し、月曜のロケッツ戦ではチーム最多30得点を挙げた。OG・アヌノビーとジョシュ・ハートも直近で効果的になっており、14勝12敗のニックスが東部順位を上げる材料になっている。\nアンドレ・ドラモンドは月曜に今季初のDNP-CDとなり、代わりに起用されたジェームズ・ワイズマンが17分で6得点6リバウンドを記録した。ただしカール＝アンソニー・タウンズ不在時のニックスは100ポゼッション当たり8.6点のマイナスで、控えセンターは今季の弱点となっており、トレード市場での補強が見込まれる。\nニックスがタイラー・コレックの放出に消極的との報道を受け、コレックのローテーション復帰と好影響が注目されており、出場時のチームのネットレーティングは+8.9でチーム3位となっている。",
+      "summaryEn": "The Knicks' starting wings had lagged behind last season's production, but Mikal Bridges has averaged 17.3 points on 52.8% shooting over his past nine games, including a team-high 30 points in Monday's win in Houston. OG Anunoby and Josh Hart have also been more effective lately for the 14-12 Knicks.\nAndre Drummond was a DNP-CD for the first time this season on Monday, with James Wiseman taking his rotation spot and contributing six points and six rebounds in 17 minutes. Still, New York has been outscored by 8.6 points per 100 possessions when Karl-Anthony Towns is off the court, making backup center an issue the club will likely try to address on the trade market.\nFollowing a report that the Knicks are reluctant to trade Tyler Kolek, his recent return to the rotation and positive impact have drawn attention, with New York posting a +8.9 net rating when Kolek is on the floor, the third-best mark on the team."
+    },
+    {
       "id": "gh-20261217-rss-trade-rumors-irving-cisse-sixers-raptors-murray",
       "level": "rumor",
       "provisional": true,
@@ -2615,6 +2634,6 @@ window.NBA_FEED = {
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-17T00:36:31+09:00",
+  "updatedAt": "2026-12-17T01:51:53+09:00",
   "version": 1
 };
