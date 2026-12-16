@@ -1,6 +1,40 @@
 {
  "articles": [
   {
+   "id": "gh-20261216-knicks-radar-jalen-smith-brook-lopez-begley",
+   "level": "rumor",
+   "teams": [
+    "NYK",
+    "CHI",
+    "LAC",
+    "NOP"
+   ],
+   "headline": "ニックス、センターとガード補強で複数チームと接触　ジェイレン・スミス、ブルック・ロペス、クリス・ダン、イヴ・ミッシが候補かとIan Begley記者",
+   "headlineEn": "Knicks in contact with multiple teams for center and guard upgrades; Jalen Smith, Brook Lopez, Kris Dunn and Yves Missi among targets, per Ian Begley",
+   "date": "2026-12-16",
+   "time": "12:38",
+   "ts": "2026-12-16T12:38:25+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+   "reporter": "Ian Begley",
+   "category": "トレード",
+   "top": false,
+   "summary": "SNYのIan Begley記者によると、ニックスはセンターとガードの補強を目指して複数チームと接触しており、ブルズ、クリッパーズ、ペリカンズもその相手だという。リーグ関係者の話として、ブルズのジェイレン・スミス、クリッパーズのブルック・ロペスとクリス・ダン、ペリカンズのイヴ・ミッシがニックスの候補に挙がっている。最近ニックスと話した少なくとも1チームは、その姿勢を「積極的」と評したという。スミス、ロペス、ダンはいずれも今季で契約満了となり、市場に出れば複数の関心を集める見込みとされる。",
+   "summaryEn": "According to SNY's Ian Begley, the Knicks have been in contact with multiple teams, including the Bulls, Clippers and Pelicans, as they look for upgrades at center and guard. League sources say Chicago's Jalen Smith, the Clippers' Brook Lopez and Kris Dunn, and New Orleans' Yves Missi are among the players on New York's radar. At least one team that recently talked to the Knicks described their approach as aggressive. Smith, Lopez and Dunn are all on expiring contracts and are expected to draw robust markets if made available.",
+   "roomHeads": {
+    "NYK": "ニックス、センターとガード補強で複数チームと接触　ジェイレン・スミス、ブルック・ロペス、クリス・ダン、イヴ・ミッシが候補か",
+    "CHI": "ジェイレン・スミス、ニックスの補強候補か",
+    "LAC": "ブルック・ロペスとクリス・ダン、ニックスの補強候補か",
+    "NOP": "イヴ・ミッシ、ニックスの補強候補か"
+   },
+   "roomHeadsEn": {
+    "NYK": "Knicks in contact with multiple teams for center and guard upgrades; Jalen Smith, Brook Lopez, Kris Dunn and Yves Missi among targets",
+    "CHI": "Jalen Smith among Knicks' trade targets",
+    "LAC": "Brook Lopez and Kris Dunn among Knicks' trade targets",
+    "NOP": "Yves Missi among Knicks' trade targets"
+   }
+  },
+  {
    "id": "gh-20261216-lillard-out-camara-available-nuggets",
    "level": "official",
    "teams": [
@@ -2595,6 +2629,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T12:37:05+09:00",
+ "updatedAt": "2026-12-16T12:51:50+09:00",
  "version": 1
 }
