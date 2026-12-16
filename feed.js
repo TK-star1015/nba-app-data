@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261216-rss-heat-hottest-team",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート、開幕4連敗から16試合で14勝　アデトクンボと噛み合いリーグ最熱のチームに",
+      "headlineEn": "Heat have won 14 of 16 after 0-4 start, gelling around Giannis Antetokounmpo as NBA's hottest team",
+      "date": "2026-12-16",
+      "time": "20:08",
+      "ts": "2026-12-16T20:08:43+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/miami-vibes-heat-found-form-110843796.html",
+      "category": "分析",
+      "top": false,
+      "summary": "開幕4連敗と出遅れたヒートは、スーパースターのヤニス・アデトクンボとチームが噛み合い、直近16試合で14勝を挙げた。Yahoo Sportsは、リーグで最も勢いのあるチームになった経緯を分析している。",
+      "summaryEn": "After dropping their first four games of the season, the Miami Heat have gelled around superstar Giannis Antetokounmpo and won 14 of their last 16 games. Yahoo Sports examines how Miami became the NBA's hottest team."
+    },
+    {
       "id": "gh-20261216-pelicans-benson-keep-new-orleans",
       "level": "reported",
       "teams": [
@@ -2558,6 +2577,6 @@ window.NBA_FEED = {
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T17:24:16+09:00",
+  "updatedAt": "2026-12-16T20:35:55+09:00",
   "version": 1
 };
