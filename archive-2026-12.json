@@ -2,6 +2,195 @@
   "version": 1,
   "articles": [
     {
+      "date": "2026-12-14",
+      "time": "03:45",
+      "ts": "2026-12-14T03:45:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "top": false,
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_45PM.pdf",
+      "id": "gh-20261214-george-queta-out-nets",
+      "teams": [
+        "BOS",
+        "OKC"
+      ],
+      "headline": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため／アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため",
+      "headlineEn": "Paul George and Neemias Queta out Sunday vs. Nets for rest / Isaiah Hartenstein out Sunday vs. Raptors with low back spasms",
+      "summary": "出場微妙（クエスチョナブル）となっていたセルティックスのポール・ジョージとネミアス・クエタは、米日曜（日本時間14日月曜）のネッツ戦をいずれも休養のため欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）で、2人とも欠場（アウト）に変更された。\nサンダーのアイザイア・ハーテンシュタインは、腰のけいれんのため米日曜（日本時間14日月曜）のラプターズ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時45分版）に欠場（アウト）として新たに掲載された。",
+      "summaryEn": "The Celtics' Paul George and Neemias Queta, who had been listed as questionable, have both been ruled out for Sunday's game against Brooklyn (Monday JST) for rest. Both were downgraded to out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).\nThe Thunder's Isaiah Hartenstein will miss Sunday's game against Toronto (Monday JST) with low back spasms. He was newly listed as out in the NBA's official injury report (1:45 p.m. ET edition, Dec. 13).",
+      "roomHeads": {
+        "BOS": "ポール・ジョージとネミアス・クエタ、14日（月）ネッツ戦は欠場へ　休養のため",
+        "OKC": "アイザイア・ハーテンシュタイン、14日（月）ラプターズ戦は欠場へ　腰のけいれんのため"
+      },
+      "roomHeadsEn": {
+        "BOS": "Paul George and Neemias Queta out Sunday vs. Nets for rest",
+        "OKC": "Isaiah Hartenstein out Sunday vs. Raptors with low back spasms"
+      }
+    },
+    {
+      "id": "gh-20261214-dunk-contest-million-card-shams",
+      "level": "reported",
+      "teams": [],
+      "headline": "ダンクコンテスト優勝者に推定100万ドルの1点物トレーディングカード　スター招致へNBAが新策",
+      "headlineEn": "NBA to offer Dunk Contest winner one-of-one trading card estimated at $1 million",
+      "date": "2026-12-14",
+      "time": "03:27",
+      "ts": "2026-12-14T03:27:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/nba/news/nba-to-entice-dunk-contest-participants-with-trading-card-estmated-at-1-million",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "フェニックスで2月20日に行われるオールスター・サタデーナイトのダンクコンテストで、NBAは優勝者に推定100万ドル相当の1点物のトップス製トレーディングカードを贈ると、ESPNのシャムズ・シャラニア記者が報じた。スター選手の出場を促す狙いで、AJ・ディバンツァ、カメロン・ブーザー、ケイレブ・ウィルソンら若手スターの参加意欲が高まるとリーグは見ているという。",
+      "summaryEn": "The NBA will present the winner of the All-Star Saturday Night Dunk Contest in Phoenix on Feb. 20 with a one-of-one Topps trading card estimated to be worth $1 million, ESPN's Shams Charania reported. The league believes the reward will make younger stars such as AJ Dybantsa, Cameron Boozer and Caleb Wilson more inclined to participate.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/nba-entice-dunk-contest-participants-182706261.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261214-leonard-miller-out-rockets",
+      "date": "2026-12-14",
+      "time": "03:00",
+      "ts": "2026-12-14T03:00:00+09:00",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "レナード・ミラー、14日（月）ロケッツ戦は欠場へ　体調不良のため",
+      "headlineEn": "Leonard Miller out Sunday vs. Rockets due to illness",
+      "summary": "ブルズのレナード・ミラーは、米日曜（日本時間14日月曜）のロケッツ戦を体調不良のため欠場する。NBA公式インジャリーレポート（米東部時間12月13日午後1時版）で、出場微妙（クエスチョナブル）から欠場（アウト）に変更された。復帰時期は示されていない。",
+      "summaryEn": "The Bulls' Leonard Miller will miss Sunday's game against Houston (Monday JST) due to illness. He was downgraded from questionable to out in the NBA's official injury report (1:00 p.m. ET edition, Dec. 13). No return timeline was given.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_01_00PM.pdf",
+      "top": false,
+      "minor": true
+    },
+    {
+      "id": "gh-20261214-bulls-sign-drew-peterson",
+      "date": "2026-12-14",
+      "time": "02:17",
+      "ts": "2026-12-14T02:17:11+09:00",
+      "level": "official",
+      "category": "契約",
+      "teams": [
+        "CHI"
+      ],
+      "top": false,
+      "headline": "ブルズ、ドリュー・ピーターソンと非保証契約　標準契約15人枠を埋める",
+      "headlineEn": "Bulls sign Drew Peterson to non-guaranteed deal, fill 15th standard roster spot",
+      "summary": "ブルズはフリーエージェントのガード／フォワード、ドリュー・ピーターソンと契約し、標準契約15人枠を埋めたと発表した。契約は非保証で、ツーウェイ選手の起用枠を最大限使うための一時的な措置とみられている。ピーターソンは今季Gリーグのウィンディシティ・ブルズで平均18.4得点、7.9リバウンド、6.1アシストを記録している。",
+      "summaryEn": "The Bulls announced they have signed free agent guard/forward Drew Peterson, filling their 15th standard roster spot. The deal is non-guaranteed and is viewed as a temporary move to maximize two-way player availability. Peterson has averaged 18.4 points, 7.9 rebounds and 6.1 assists for the G League's Windy City Bulls this season.",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
+      "reporter": "K.C. Johnson",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/bulls-sign-drew-peterson-to-non-guaranteed-contract.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261214-rss-suns-notes-crossroads",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHX"
+      ],
+      "headline": "サンズ、10勝14敗で岐路か　直近8試合で7敗、さらなるロスター変更の可能性も",
+      "headlineEn": "Suns at a crossroads at 10-14 after losing seven of eight, more roster changes could follow",
+      "date": "2026-12-14",
+      "time": "01:32",
+      "ts": "2026-12-14T01:32:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-notes-crossroads-murray-fleming-bridges-maluach.html",
+      "category": "分析",
+      "top": false,
+      "summary": "サンズはウルブズ戦に敗れて10勝14敗となり、直近8試合で7敗、そのうち5敗が2桁点差だった。昨季9位だった守備効率は今季24位まで落ちており、地元記者のケラン・オルソンは、チームが岐路に近づいていると指摘した。厳しい日程が続く中でこの流れが変わらなければ、さらなるロスター変更もありうるとしている。",
+      "summaryEn": "The Suns fell to 10-14 with the loss to Minnesota, their seventh defeat in eight games, five of them by double digits. After ranking ninth in defensive rating last season, Phoenix is 24th this season, and local reporter Kellan Olson wrote that the team may be approaching a crossroads. With a difficult schedule ahead, more roster changes could come if the trend continues."
+    },
+    {
+      "id": "gh-20261214-khalifa-diop-recalled-cavaliers",
+      "level": "reported",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "カリファ・ディオプ、Gリーグからキャバリアーズへリコール",
+      "headlineEn": "Khalifa Diop recalled from G League by Cavaliers",
+      "date": "2026-12-14",
+      "time": "00:41",
+      "ts": "2026-12-14T00:41:54+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/khalifa-diop-news-back-with-parent-club-543375",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "キャバリアーズはカリファ・ディオプをGリーグのクリーブランド・チャージからリコールした。4日間の派遣で2試合に出場し、最初の試合では今季最多の19得点を記録した。11月中旬の膝の負傷からの復帰後、Gリーグで調子を上げている。",
+      "summaryEn": "The Cavaliers recalled Khalifa Diop from the G League's Cleveland Charge. During a four-day stint he played two games and scored a season-high 19 points in the first. He has built momentum in the G League since returning from a knee injury in mid-November."
+    },
+    {
+      "id": "gh-20261214-dailyn-swain-recalled-bulls",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "デイリン・スウェイン、Gリーグからブルズへリコール",
+      "headlineEn": "Dailyn Swain recalled from G League by Bulls",
+      "date": "2026-12-14",
+      "time": "00:41",
+      "ts": "2026-12-14T00:41:43+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-recalled-from-g-league-543374",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズはルーキー、デイリン・スウェインをGリーグのウィンディシティ・ブルズからリコールした。直前のGリーグ戦では25得点を記録しており、14日（月）のロケッツ戦で出場可能となる見込み。今季ブルズでは平均9.6分の出場となっている。",
+      "summaryEn": "The Bulls recalled rookie Dailyn Swain from the G League's Windy City Bulls. He is coming off a 25-point G League outing and should be available Sunday against the Rockets. Swain is averaging 9.6 minutes per game for Chicago this season."
+    },
+    {
+      "id": "gh-20261214-baba-miller-recalled-clippers",
+      "date": "2026-12-14",
+      "time": "00:17",
+      "ts": "2026-12-14T00:17:01+09:00",
+      "level": "reported",
+      "category": "話題",
+      "teams": [
+        "LAC"
+      ],
+      "minor": true,
+      "top": false,
+      "headline": "ババ・ミラー、Gリーグからクリッパーズへリコール",
+      "headlineEn": "Baba Miller recalled to Clippers from G League",
+      "summary": "クリッパーズはババ・ミラーをGリーグのサンディエゴ・クリッパーズからリコールした。ミラーは金曜（日本時間土曜）にGリーグへ派遣されたばかりだった。",
+      "summaryEn": "The Clippers recalled Baba Miller from the G League's San Diego Clippers. Miller had only been assigned to the G League on Friday.",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/baba-miller-news-recalled-to-nba-543370"
+    },
+    {
+      "id": "gh-20261214-karim-lopez-high-grade-hamstring-strain",
+      "date": "2026-12-14",
+      "time": "00:05",
+      "ts": "2026-12-14T00:05:44+09:00",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "カリム・ロペス、重度のハムストリング肉離れで当面離脱　Gリーグ派遣中に負傷",
+      "headlineEn": "Karim Lopez out a while with high-grade hamstring strain suffered on G League assignment",
+      "summary": "グリズリーズのカリム・ロペスは、Gリーグのメンフィス・ハッスルへの派遣中に重度のハムストリング肉離れを負い、当面離脱する見通しとなった。トゥオマス・イイサロHCが13日（日）のバックス戦前に明かした。2026年ドラフト21位のロペスは今季、NBAでは7試合で計21分間の出場にとどまっている。",
+      "summaryEn": "The Grizzlies' Karim Lopez will be out a while after suffering a high-grade hamstring strain while on a G League assignment with the Memphis Hustle, head coach Tuomas Iisalo said before Saturday's win over Milwaukee. Lopez, the 21st pick in the 2026 draft, has played just 21 minutes across seven NBA appearances this season.",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-johnson-williams-lavine-murray-lopez.html",
+      "top": false,
+      "minor": true
+    },
+    {
       "id": "gh-20261214-gossip-lebron-hole-in-one",
       "level": "gossip",
       "teams": [
@@ -85,6 +274,128 @@
       "date": "2026-12-14",
       "sourceName": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/nba/victor-wembanyama-clipboard-fans-react/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-curry-book-fairs",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー夫妻、オークランドの小学生1万7000人超に本を贈る企画を実施",
+      "headlineEn": "Stephen and Ayesha Curry bring book fairs to over 17,000 Oakland students",
+      "summary": "夫妻の財団Eat, Learn & Playが12月を通じオークランドの公立小学校50校でブックフェアを開催し、生徒が1人4冊ずつ、計6万8000冊超の本を無料で持ち帰れるようにする。",
+      "summaryEn": "Stephen and Ayesha Curry's Eat, Learn & Play foundation is holding Winter Book Fairs at all 50 Oakland public elementary schools in December, letting over 17,000 students take home four books each, more than 68,000 books in total.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T23:00:00+09:00",
+      "sourceName": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/sports/nba/top-stories/every-kid-deserves-the-chance-stephen-curry-and-ayesha-currys-new-initiative-aims-to-give-over-15000-children-a-brighter-future-in-oakland/articleshow/136720594.cms",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kuzma-clothes-300k",
+      "level": "gossip",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カイル・クーズマ、若い頃は服に年30万ドル　今は「同じジーンズを3試合連続」",
+      "headlineEn": "Kyle Kuzma spent $300K a year on clothes, now repeats same jeans",
+      "summary": "トンネルファッションで知られるカイル・クーズマは、若い頃に服へ年間30万ドルを使っていたと明かした。今はその熱も冷め、直近3試合は同じジーンズを穿いているという。",
+      "summaryEn": "Known for his tunnel fits, Kyle Kuzma revealed he once spent $300,000 a year on clothes. He says that obsession has faded, noting he has worn the same jeans for three straight games.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T21:48:51+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/kyle-kuzma-reveals-he-spent-300k-dollars-a-year-on-clothes",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-max-strus-cavs-struggle",
+      "level": "gossip",
+      "teams": [
+        "LAC",
+        "CLE"
+      ],
+      "headline": "マックス・ストラス、古巣キャブスの不調に「見るのが好き。トレードされたからね」",
+      "headlineEn": "Max Strus admits he loves watching former team Cavs struggle",
+      "summary": "ポッドキャストに出演したマックス・ストラスは、古巣キャバリアーズの不調について「正直、見るのが好きだ。トレードされたんだから」と本音を明かした。一方でクリーブランドへの愛着も語り、元チームメートの成功は願っているとした。",
+      "summaryEn": "On a podcast, Max Strus admitted he loves watching the struggling Cavaliers, saying, 'They traded me, man. How can I not?' He also professed his affection for Cleveland and said he wants his former teammates to succeed.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T19:55:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/they_traded_me_ex_cavs_star_admits_he_enjoys_watching_donovan_mitchell_james_harden_more_lose/s1_17730_44709396",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-poole-draymond-lip-reader",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "BKN"
+      ],
+      "headline": "ジョーダン・プールとドレイモンド・グリーンの抱擁、読唇術師が会話を解析",
+      "headlineEn": "Lip reader breaks down Jordan Poole and Draymond Green's hug",
+      "summary": "試合後に抱擁したジョーダン・プールとドレイモンド・グリーンの会話について、読唇術師はプールが「何とかしよう」と繰り返したと解析した。グリーン本人は互いに褒め合ったと説明しており、再会を巡る憶測が広がっている。",
+      "summaryEn": "A lip reader interpreted Jordan Poole as repeatedly telling Draymond Green, 'We'll figure it out,' during their postgame hug. Green said they exchanged compliments, while the clip continues to fuel reunion speculation.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T14:17:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/lip-reader-weighs-in-on-viral-jordan-poole-and-draymond-green-exchange",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-ausar-thompson-ejection",
+      "level": "gossip",
+      "teams": [
+        "DET",
+        "IND"
+      ],
+      "headline": "アサー・トンプソン、舌戦の末に退場　荒れた一戦はテクニカル10個",
+      "headlineEn": "Ausar Thompson ejected after heated exchange in 10-technical game",
+      "summary": "ペイサーズ戦の終盤、アーロン・ニスミスとの舌戦を再開したアサー・トンプソンが2つ目のテクニカルで退場した。試合全体ではテクニカルファウルが10個出て、ピストンズはダンカン・ロビンソンも退場となった。",
+      "summaryEn": "Late against Indiana, Ausar Thompson re-engaged in a heated exchange with Aaron Nesmith and was ejected for his second technical. The game produced 10 technical fouls in all, and Detroit also lost Duncan Robinson to an ejection.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T12:25:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/get_him_out_ausar_thompsons_ejection_sparks_chaos_as_ten_technical_fouls_mar_pacers_pistons_showdown/s1_17730_44708377",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-mamukelashvili-viral-fan",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "サンドロ・マムケラシビリ、買い物中の珍妙なお願い動画が拡散「不意を突かれた」",
+      "headlineEn": "Sandro Mamukelashvili 'caught off guard' as bizarre fan request goes viral",
+      "summary": "クリスマスの買い物中に見知らぬ男から妹を妊娠させてほしいと頼まれる動画が拡散したサンドロ・マムケラシビリは、練習後に「不意を突かれた。そんなことを頼まれたのは初めて。まずは彼女とだね」と笑って振り返った。",
+      "summaryEn": "Sandro Mamukelashvili laughed off a viral video of a stranger asking him to get his sister pregnant while Christmas shopping, saying he was caught off guard and had never been asked that before.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:54:06+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-caught-me-off-guard-fifty-two-m-los-angeles-lakers-star-sandro-mamukelashvili-addresses-unbelievable-encounter-after-strangers-bizarre-pregnancy-request-goes-viral/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-gossip-kawamura-adidas-pe",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "河村勇輝、adidas初のプレーヤーエディション発売　高校時代のグリーンがテーマ",
+      "headlineEn": "Yuki Kawamura's first adidas player edition drops, themed on his high school green",
+      "summary": "河村勇輝のプレーヤーエディション「Crazy Energy Japan PE」が12月15日に発売される。軌跡をたどる3部作の第1弾で、高校時代のチームカラーだったグリーンをキーカラーに、「YUKI」の刻印が入る。",
+      "summaryEn": "Yuki Kawamura's first adidas player edition, the Crazy Energy Japan PE, goes on sale Dec. 15 as the first of a three-part series, using the green of his high school team colors with a 'YUKI' engraving.",
+      "date": "2026-12-14",
+      "ts": "2026-12-14T10:00:00+09:00",
+      "sourceName": "MANTANWEB",
+      "url": "https://mantan-web.jp/prtimes/article/20261214prt00m200000153a.html",
       "genre": "キラキラ",
       "top": false
     },
