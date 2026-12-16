@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T08:15:00+09:00",
- "edition": "2026-12-16_06_15PM",
+ "updatedAt": "2026-12-17T08:30:00+09:00",
+ "edition": "2026-12-16_06_30PM",
  "teams": {
   "CLE": [
    {
@@ -75,6 +75,14 @@
   ],
   "GSW": [
    {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
     "status": "Out",
@@ -101,22 +109,6 @@
     "reason": "Right Elbow Inflammation / Soreness",
     "reasonJa": "右肘の炎症・痛み",
     "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Questionable",
-    "reason": "Right Shoulder Impingement",
-    "reasonJa": "右肩のインピンジメント",
-    "lastSeen": "2026-12-17"
    }
   ],
   "IND": [
@@ -139,14 +131,6 @@
     "lastSeen": "2026-12-17",
     "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
-   },
-   {
-    "name": "タイリース・ハリバートン",
-    "nameEn": "Tyrese Haliburton",
-    "status": "Questionable",
-    "reason": "Right Calf Tightness / Soreness",
-    "reasonJa": "右ふくらはぎの張り・痛み",
-    "lastSeen": "2026-12-17"
    }
   ],
   "LAC": [
@@ -454,8 +438,8 @@
     "name": "コリン・マリー＝ボイルズ",
     "nameEn": "Collin Murray-Boyles",
     "status": "Out",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
+    "reason": "Left Shin / Tibia",
+    "reasonJa": "左すね・脛骨の負傷",
     "lastSeen": "2026-12-17"
    },
    {
@@ -864,8 +848,8 @@
     "name": "ボーンズ・ハイランド",
     "nameEn": "Bones Hyland",
     "status": "Questionable",
-    "reason": "Right Shin / Tibia",
-    "reasonJa": "右すね・脛骨の負傷",
+    "reason": "Right Shin / Tibia Contusion",
+    "reasonJa": "右すね・脛骨の打撲",
     "lastSeen": "2026-12-17"
    },
    {
