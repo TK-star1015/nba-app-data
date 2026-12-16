@@ -1,6 +1,36 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-wembanyama-questionable-fox-out-harper-questionable",
+   "level": "official",
+   "teams": [
+    "SAS",
+    "SAC",
+    "DAL"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場微妙　右臀部打撲／ディアロン・フォックスは欠場へ　右ハムストリング肉離れ／ディラン・ハーパーも出場微妙　右足首捻挫／トバイアス・ハリス、ケルドン・ジョンソン、ルーク・コーネット、ジェイデン・クエインタンスも欠場へ／キーガン・マレー、17日（木）サンダー戦は出場可能へ／トビ・ラワル、17日（木）ネッツ戦は欠場へ　左足首捻挫",
+   "headlineEn": "Victor Wembanyama questionable Thursday at Raptors with right glute contusion / De'Aaron Fox out with right hamstring strain / Dylan Harper questionable with right ankle sprain / Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance also out / Keegan Murray upgraded to available Thursday at Thunder / Tobi Lawal out Thursday at Nets with left ankle sprain",
+   "date": "2026-12-17",
+   "time": "03:30",
+   "ts": "2026-12-17T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "スパーズのビクター・ウェンバンヤマは右臀部打撲、ディラン・ハーパーは右足首捻挫で、米水曜（日本時間17日木曜）のラプターズ戦はともに出場微妙（クエスチョナブル）となった。同戦はディアロン・フォックスとケルドン・ジョンソンが右ハムストリング肉離れ、トバイアス・ハリスが左ふくらはぎの負傷管理、ルーク・コーネットが私的理由、ジェイデン・クエインタンスが右膝手術後で、いずれも欠場（アウト）する。一方、キングスのキーガン・マレーは出場微妙から同日のサンダー戦で出場可能（アベイラブル）に格上げされ、マーベリックスのトビ・ラワルは左足首捻挫で同日のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月16日午後1時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Spurs center Victor Wembanyama (right glute contusion) and guard Dylan Harper (right ankle sprain) are both questionable for Wednesday's game at Toronto (Thursday JST). De'Aaron Fox and Keldon Johnson (right hamstring strains), Tobias Harris (left calf injury management), Luke Kornet (personal reasons) and Jayden Quaintance (right knee surgery) are all out for the same game. Kings forward Keegan Murray was upgraded from questionable to available for Wednesday's game at Oklahoma City, while Mavericks forward Tobi Lawal will miss Wednesday's game at Brooklyn with a left ankle sprain, according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 16), which gave no absence timelines or return outlooks.",
+   "roomHeads": {
+    "SAS": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場微妙　右臀部打撲／ディアロン・フォックスは欠場へ　右ハムストリング肉離れ／ディラン・ハーパーも出場微妙　右足首捻挫／トバイアス・ハリス、ケルドン・ジョンソン、ルーク・コーネット、ジェイデン・クエインタンスも欠場へ",
+    "SAC": "キーガン・マレー、17日（木）サンダー戦は出場可能へ",
+    "DAL": "トビ・ラワル、17日（木）ネッツ戦は欠場へ　左足首捻挫"
+   },
+   "roomHeadsEn": {
+    "SAS": "Victor Wembanyama questionable Thursday at Raptors with right glute contusion / De'Aaron Fox out with right hamstring strain / Dylan Harper questionable with right ankle sprain / Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance also out",
+    "SAC": "Keegan Murray upgraded to available Thursday at Thunder",
+    "DAL": "Tobi Lawal out Thursday at Nets with left ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261217-kuzma-questionable-sharpe-available-ament-out",
    "level": "official",
    "teams": [
@@ -2844,6 +2874,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T03:21:43+09:00",
+ "updatedAt": "2026-12-17T03:37:25+09:00",
  "version": 1
 };
