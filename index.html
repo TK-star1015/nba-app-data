@@ -5377,11 +5377,11 @@ function renderTradePage(el){
   var en=(typeof state!=="undefined"&&state.lang==="en");
   var _rc=TRADE_ITEMS.filter(function(it){return it[3]==="rumor"}).length,_ic=TRADE_ITEMS.length-_rc;
   var tabs=[["all",(en?"All ":"全部 ")+TRADE_ITEMS.length],["rumor",(en?"Rumors ":"噂 ")+_rc],["idea",(en?"Ideas ":"案 ")+_ic]];
-  var html='<p class="trade-rumor-note">'+(en?"Top 32 rumors and proposals by media, Nov 1 - Dec 16, 2026. Proposals are not reporting. The Athletic is excluded (paid articles are not used, even via secondary reports).":"2026年11月1日〜12月16日、各メディアの噂と案から主な32件。案は報道ではない。The Athleticは有料記事のため二次報道経由でも扱わない。")+'</p>';
-  html+='<div class="trade-tabs">'+tabs.map(function(t){return '<button type="button" class="trade-tab'+(TRADE_FILTER===t[0]?" on":"")+'" data-tf="'+t[0]+'">'+t[1]+'</button>'}).join("")+'</div>';
+  var html='<p class="trade-rumor-note">'+(en?"Top 32 rumors and proposals by media, Nov 1 - Dec 16, 2026. Proposals are not reporting. Grouped by originating media; links may go to secondary reports. The Athletic is excluded (paid articles are not used, even via secondary reports).":"2026年11月1日〜12月16日、各メディアの噂と案から主な32件。案は報道ではない。見出しは発信元メディア別で、リンク先は二次報道の場合がある。The Athleticは有料記事のため二次報道経由でも扱わない。")+'</p>';
+  html+='<div class="trade-tabs">'+'<button type="button" class="trade-tab" id="tradeToggleAll">'+(en?'Open/close all':'全部開閉')+'</button>'+tabs.map(function(t){return '<button type="button" class="trade-tab'+(TRADE_FILTER===t[0]?" on":"")+'" data-tf="'+t[0]+'" aria-pressed="'+(TRADE_FILTER===t[0])+'">'+t[1]+'</button>'}).join("")+'</div>';
   var media=[];TRADE_ITEMS.forEach(function(it){if(media.indexOf(it[0])<0)media.push(it[0])});
   media.forEach(function(m){
-    var rows=TRADE_ITEMS.filter(function(it){return it[0]===m&&(TRADE_FILTER==="all"||it[3]===TRADE_FILTER)});
+    var rows=TRADE_ITEMS.filter(function(it){return it[0]===m&&(TRADE_FILTER==="all"||it[3]===TRADE_FILTER)}).slice().sort(function(a,b){return b[2].localeCompare(a[2])});
     if(!rows.length)return;
     var closed=!!TRADE_CLOSED[m];
     html+='<button type="button" class="trade-rumor-head" data-media="'+m+'" aria-expanded="'+(!closed)+'"><span>'+m+' ('+rows.length+')</span><span class="chev">'+(closed?"▶":"▼")+'</span></button>';
@@ -5393,6 +5393,7 @@ function renderTradePage(el){
   el.innerHTML=html;
   Array.prototype.forEach.call(el.querySelectorAll("[data-tf]"),function(b){b.onclick=function(){TRADE_FILTER=b.getAttribute("data-tf");renderTradePage(el)}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-media]"),function(b){b.onclick=function(){var m=b.getAttribute("data-media");TRADE_CLOSED[m]=!TRADE_CLOSED[m];renderTradePage(el)}});
+  var _ta=el.querySelector("#tradeToggleAll");if(_ta)_ta.onclick=function(){var anyOpen=media.some(function(m){return !TRADE_CLOSED[m]});media.forEach(function(m){TRADE_CLOSED[m]=anyOpen});renderTradePage(el)};
 }
 function renderEditorColumn(){
   var el=document.getElementById("editorList");if(el){renderTradePage(el);return;}
