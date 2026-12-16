@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-quinten-post-questionable-heat-ankle",
+   "level": "official",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "クインテン・ポスト、17日（木）ヒート戦は出場微妙　左足首捻挫",
+   "headlineEn": "Quinten Post questionable Wednesday vs. Heat with left ankle sprain",
+   "date": "2026-12-17",
+   "time": "07:00",
+   "ts": "2026-12-17T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "グリズリーズのクインテン・ポストは、左足首捻挫で米水曜（日本時間17日木曜）のヒート戦について新たに掲載され、出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月16日午後5時版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Grizzlies center Quinten Post has been newly listed as questionable for Wednesday's game against the Heat (Thursday JST) with a left ankle sprain, according to the NBA's official injury report (5:00 p.m. ET edition, Dec. 16). No absence timeline or return outlook was given.",
+   "roomHeads": {
+    "MEM": "クインテン・ポスト、17日（木）ヒート戦は出場微妙　左足首捻挫"
+   },
+   "roomHeadsEn": {
+    "MEM": "Quinten Post questionable Wednesday vs. Heat with left ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261216-stephen-curry-questionable-pacers-elbow",
    "level": "official",
    "teams": [
@@ -2689,6 +2714,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T06:36:57+09:00",
+ "updatedAt": "2026-12-17T07:07:07+09:00",
  "version": 1
 }
