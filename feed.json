@@ -1,6 +1,40 @@
 {
   "articles": [
     {
+      "id": "gh-20261217-rss-trade-rumors-irving-cisse-sixers-raptors-murray",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL",
+        "PHI",
+        "TOR",
+        "DEN"
+      ],
+      "headline": "カイリー・アービング、今季中の移籍は見込まれずマーベリックス残留へ／シクサーズ、控えセンター市場へ8〜12チームと競合か／ラプターズ、補強よりカワイ・レナード復帰後の見極め優先／ナゲッツ、ジャマール・マレーの放出は極力避けたい意向",
+      "headlineEn": "Kyrie Irving expected to stay with Mavericks this season / Sixers in backup-center market with 8-12 teams competing / Raptors holding off on major moves until Kawhi Leonard returns / Nuggets strongly prefer not to move Jamal Murray",
+      "date": "2026-12-17",
+      "time": "00:27",
+      "ts": "2026-12-17T00:27:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "The AthleticのChristian Clark記者によると、マーベリックス内外の関係者から、カイリー・アービングが2月11日のトレード期限前に放出可能になるという感触は得られておらず、少なくとも今季終了まではダラスに残ると見られている。マーベリックスは小規模な動きで2巡目指名権の補充を図る可能性が高く、ムーサ・シセは放出候補の一人で、ウォルター・クレイトンJr.を15人枠へ昇格させるための枠空けも見込まれる。\nシクサーズはドミニク・バーロウやジャバリ・ウォーカーをセンターの恒久的な解決策とは見ておらず、ビッグマン市場に入る見通しだが、控えセンターを求めるチームは少なくとも8チーム、最大12チームに上るとされ、2巡目指名権1〜2個では有意な補強は難しいと見られている。\nラプターズはビッグマン、外角を伸ばせるウィング、シュートとパスができるガードを必要としているが、カワイ・レナードが出場できる状態のロスターを長く見極めるまでは大きな動きをしない構えだという。\nナゲッツについては、ニコラ・ヨキッチだけが不可侵というShams Charania記者の報道を否定しない一方で、ジャマール・マレーの放出は本当に避けたい意向だと地元記者が強調しており、Charania記者もマレーの価格は非常に高いと伝えている。",
+      "summaryEn": "Christian Clark of The Athletic has heard nothing from sources in and around the Mavericks to suggest Kyrie Irving will be available before the February 11 trade deadline, with those sources expecting Irving to remain in Dallas for at least the rest of the season. Dallas is considered more likely to make smaller moves to replenish its second-round picks, with Moussa Cisse a potential trade candidate and a roster spot expected to be opened to promote two-way player Walter Clayton Jr.\nThe Sixers do not view small-ball centers Dominick Barlow and Jabari Walker as permanent solutions at the five and will be in the market for a big man, but at least eight and perhaps up to 12 teams are expected to seek a backup center, so a meaningful upgrade will likely cost more than a second-round pick or two.\nThe Raptors could use another big man, a floor-spacing wing and/or a guard who can shoot and pass, but are in a holding pattern until they get a longer look at the roster with Kawhi Leonard available.\nIn Denver, a local reporter stresses the Nuggets would really prefer not to move Jamal Murray, without disputing Shams Charania's report that Nikola Jokic is the only untouchable player; Charania also said Murray's price would be sky high.",
+      "roomHeads": {
+        "DAL": "カイリー・アービング、今季中の移籍は見込まれずマーベリックス残留へ",
+        "PHI": "シクサーズ、控えセンター市場へ8〜12チームと競合か",
+        "TOR": "ラプターズ、補強よりカワイ・レナード復帰後の見極め優先",
+        "DEN": "ナゲッツ、ジャマール・マレーの放出は極力避けたい意向"
+      },
+      "roomHeadsEn": {
+        "DAL": "Kyrie Irving expected to stay with Mavericks this season",
+        "PHI": "Sixers in backup-center market with 8-12 teams competing",
+        "TOR": "Raptors holding off on major moves until Kawhi Leonard returns",
+        "DEN": "Nuggets strongly prefer not to move Jamal Murray"
+      }
+    },
+    {
       "id": "gh-20261216-rss-cavaliers-sinking-changes",
       "level": "rumor",
       "provisional": true,
@@ -2581,6 +2615,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T23:52:00+09:00",
+  "updatedAt": "2026-12-17T00:36:31+09:00",
   "version": 1
 }
