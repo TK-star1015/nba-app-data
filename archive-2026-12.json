@@ -2,6 +2,205 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261214-bennedict-mathurin-out-kings",
+      "date": "2026-12-14",
+      "time": "10:00",
+      "ts": "2026-12-14T10:00:00+09:00",
+      "headline": "ベネディクト・マサリン、14日（月）キングス戦は欠場へ　左足底筋膜炎／カルロ・マトコビッチ、14日（月）キングス戦は欠場へ　左アキレス腱炎",
+      "headlineEn": "Bennedict Mathurin out Sunday at Kings with left plantar fasciitis / Karlo Matkovic out Sunday at Kings with left Achilles tendinitis",
+      "summary": "左足底筋膜炎で出場微妙（クエスチョナブル）となっていたペリカンズのベネディクト・マサリンは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に変更されたもので、離脱期間や復帰見通しは示されていない。\n左アキレス腱炎で出場濃厚（プロバブル）とされていたペリカンズのカルロ・マトコビッチは、米日曜（日本時間14日月曜）のキングス戦を欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後8時版）でステータスが欠場（アウト）に格下げされたもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Pelicans' Bennedict Mathurin, who had been questionable with left plantar fasciitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was changed to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.\nThe Pelicans' Karlo Matkovic, who had been probable with left Achilles tendinitis, has been ruled out for Sunday's game at Sacramento (Monday JST). His status was downgraded to out in the NBA's official injury report (8:00 p.m. ET edition, Dec. 13), with no absence timeline or return outlook given.",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_08_00PM.pdf",
+      "sourceName": "NBA公式レポート",
+      "level": "official",
+      "category": "怪我",
+      "top": false,
+      "teams": [
+        "NOP"
+      ]
+    },
+    {
+      "id": "gh-20261214-rss-pacific-notes-kings-murray",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングス、HC探しは広範囲に　キーガン・マレーにはわずかな関心とアミック記者",
+      "headlineEn": "Kings casting wide net in coaching search; Keegan Murray drawing a tiny bit of interest, per Amick",
+      "date": "2026-12-14",
+      "time": "09:58",
+      "ts": "2026-12-14T09:58:04+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-kings-coaching-search-murray-doncic-curry.html",
+      "category": "分析",
+      "top": false,
+      "summary": "キングスは次期ヘッドコーチ探しで候補を広く見ているが、歴代の解任の多さが候補者への説得材料として重荷になっていると地元メディアが伝えた。セルティックスのアシスタントコーチ、サム・カッセルの名前も挙がる一方、サム・アミック記者は具体的な結びつきはまだ聞いていないという。アミック記者はキーガン・マレーについても、明確な獲得候補は見当たらないものの「わずかな関心」が寄せられていると述べ、5年1億4000万ドル契約の1年目であることが市場を限るとみられている。",
+      "summaryEn": "The Kings are casting an extremely wide net in their head-coaching search, but their history of dismissing coaches is a roadblock in convincing candidates, according to a local report. Celtics assistant Sam Cassell is a name that has come up, though Sam Amick said he has yet to hear specific links between Cassell and the job. Amick also said Keegan Murray has gotten a tiny bit of trade interest with no clear suitors, and that being in the first year of a five-year, $140MM contract will likely limit his market."
+    },
+    {
+      "id": "gh-20261213-khaman-maluach-left-ankle-sprain",
+      "level": "official",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "カマン・マルアチ、15日（火）ホークス戦は出場微妙　左足首捻挫／ルーク・ケナード、15日（火）ホークス戦も欠場へ　頸部・胸部の捻挫",
+      "headlineEn": "Khaman Maluach questionable Monday vs. Hawks with left ankle sprain / Luke Kennard out Monday vs. Hawks with cervical thoracic sprain",
+      "date": "2026-12-14",
+      "time": "09:15",
+      "ts": "2026-12-14T09:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_07_15PM.pdf",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/suns-notes-crossroads-murray-fleming-bridges-maluach.html"
+        }
+      ],
+      "category": "怪我",
+      "top": false,
+      "summary": "左足首捻挫でウルブズ戦を途中退場したサンズのカマン・マルアチは、米月曜（日本時間15日火曜）のホークス戦で出場微妙（クエスチョナブル）となった。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）に新規掲載されたもので、欠場は確定しておらず、離脱期間や復帰見通しは示されていない。マルアチはウルブズ戦が4試合連続の先発だった。\n頸部・胸部の痛みでウルブズ戦を欠場したサンズのルーク・ケナードは、米月曜（日本時間15日火曜）のホークス戦も欠場することが確定した。NBA公式インジャリーレポート（米東部時間12月13日午後7時15分版）では欠場（アウト）とされ、理由の表記は痛みから頸部・胸部の捻挫に変わった。復帰見通しは示されていない。",
+      "summaryEn": "Suns center Khaman Maluach, who exited the Timberwolves game with a left ankle sprain, is questionable for Monday's game against Atlanta (Tuesday JST). He was newly listed in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13); he has not been ruled out, and no absence timeline or return outlook is given. Maluach had made his fourth straight start against Minnesota.\nSuns guard Luke Kennard, who missed the Timberwolves game with cervical thoracic soreness, has also been ruled out for Monday's game against Atlanta (Tuesday JST). He is listed as out in the NBA's official injury report (7:15 p.m. ET edition, Dec. 13), with the reason now given as a cervical thoracic sprain rather than soreness. No return outlook is given."
+    },
+    {
+      "id": "gh-20261213-tobias-harris-season-debut-sunday",
+      "level": "official",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマとトバイアス・ハリス、14日（月）クリッパーズ戦は出場可能へ　ハリスは今季初出場／ディラン・ハーパー、14日（月）クリッパーズ戦は欠場へ　右足首の痛み",
+      "headlineEn": "Victor Wembanyama and Tobias Harris available Monday vs. Clippers; Harris to make season debut / Dylan Harper out Monday vs. Clippers with right ankle soreness",
+      "date": "2026-12-14",
+      "time": "08:15",
+      "ts": "2026-12-14T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのビクター・ウェンバンヤマとトバイアス・ハリスは、米日曜（日本時間14日月曜）のクリッパーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で両名のステータス変更が示された。ハリスはふくらはぎの負傷から復帰し、今季初出場を果たす見通しが報じられていた。\nスパーズのディラン・ハーパーは右足首の痛みのため、米日曜（日本時間14日月曜）のクリッパーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月13日午後6時15分版）で示された。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Spurs’ Victor Wembanyama and Tobias Harris have been upgraded from questionable to available for Sunday’s game against the LA Clippers (Monday JST). Both status changes were shown on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). Harris had been reported to be returning from a calf injury to make his season debut.\nSpurs guard Dylan Harper will miss Sunday’s game against the LA Clippers (Monday JST) with right ankle soreness. He was downgraded from questionable to out on the NBA’s official injury report (6:15 p.m. ET edition, Dec. 13). No absence period or return outlook was given.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/12/tobias-harris-to-make-season-debut-on-sunday/93211320007/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261214-rss-nuggets-notes-jokic-reid",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ナゲッツ、13勝10敗で西9位と苦戦　ヨキッチの負担増に懸念、期限前はキャメロン・ジョンソン放出が有力か",
+      "headlineEn": "Nuggets struggling at 13-10 and ninth in the West amid concern over Jokic's workload; Cameron Johnson seen as likeliest to be dealt",
+      "date": "2026-12-14",
+      "time": "08:07",
+      "ts": "2026-12-14T08:07:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nuggets-notes-jokic-reid-trade-deadline-adelman.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ナゲッツは13勝10敗で西カンファレンス9位と苦戦しており、地元記者はニコラ・ヨキッチがキャプテンやポイントガード役まで担う負担の大きさを懸念材料として挙げた。来季にプレーヤーオプションを持つヨキッチを引き留めるには優勝争いへの本気度を示す必要がある一方、チームは第2エプロンを320万ドル上回っており、期限前に放出が最も有力なのは満了契約のキャメロン・ジョンソンとみられている。マイケル・スコット記者はナズ・リードがデンバーか他球団へ動く可能性にも言及した。",
+      "summaryEn": "The Nuggets are 13-10 and ninth in the West, with a local columnist citing the heavy burden on Nikola Jokic, who has had to serve as captain and point guard, as a concern. Denver must show Jokic, who holds a player option for next season, that it is serious about contending, but the team sits $3.2MM over the second apron and expiring-contract forward Cameron Johnson is viewed as the most likely player to be dealt. Michael Scotto also mentioned Naz Reid could be on the move, whether to Denver or elsewhere."
+    },
+    {
+      "id": "gh-20261214-mavs-de-larrea-biberovic-3on3",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "セルヒオ・デ・ラレアとタリク・ビベロビッチ、3対3練習に参加　復帰へ前進",
+      "headlineEn": "Sergio de Larrea and Tarik Biberovic do 3-on-3 work, inching closer to returns",
+      "date": "2026-12-14",
+      "time": "07:26",
+      "ts": "2026-12-14T07:26:18+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/mavs-notes-gafford-irving-de-larrea-biberovic-martin-more.html",
+      "reporter": "Grant Afseth",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのセルヒオ・デ・ラレア（10月26日から右膝捻挫で離脱中）とタリク・ビベロビッチ（右かかとの滑液包炎で今季未出場）は、土曜の練習で3対3のワークを行い、復帰に近づいている。ダスティ・メイHCは「良い方向に進んでいる」としつつ、まだ試合の体型やスピードには達していないと説明した。",
+      "summaryEn": "Mavericks guard Sergio de Larrea, sidelined since Oct. 26 with a sprained right knee, and rookie Tarik Biberovic, yet to debut this season due to right heel bursitis, did 3-on-3 work in Saturday's practice and are inching closer to returning. Head coach Dusty May said they are moving in the right direction but are not yet in game shape or at game speed."
+    },
+    {
+      "id": "gh-20261214-jaylen-brown-dean-wade-out-magic-again",
+      "level": "official",
+      "category": "怪我",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、15日（火）マジック戦も欠場へ　左ハムストリング負傷管理／ドミニク・バーロー、15日（火）マジック戦は出場見込み　右膝捻挫",
+      "headlineEn": "Jaylen Brown and Dean Wade out again Monday vs. Magic with left hamstring injury management / Dominick Barlow probable Monday vs. Magic with right knee sprain",
+      "date": "2026-12-14",
+      "time": "07:00",
+      "ts": "2026-12-14T07:00:00+09:00",
+      "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドは、左ハムストリングの負傷管理のため日本時間15日（火）のマジック戦も欠場する。両名は前戦のマジック戦も同じ理由で欠場しており、NBA公式インジャリーレポート（米東部時間12月13日午後5時版）で欠場（アウト）と掲載された。右アキレス腱断裂のアリエル・ハクポーティも同戦を欠場する。\nシクサーズのドミニク・バーローは、右膝捻挫のため日本時間15日（火）のマジック戦は出場見込み（プロバブル）とNBA公式インジャリーレポート（米東部時間12月13日午後5時版）に掲載された。バーローは前戦のマジック戦で非接触で右膝を痛めて途中退場し、精密検査を受ける予定とされていた。",
+      "summaryEn": "The 76ers' Jaylen Brown and Dean Wade will miss Monday's game against Orlando (Tuesday JST) for left hamstring injury management, after sitting out the previous game against the Magic for the same reason. Both were listed as out on the NBA's official injury report (5 p.m. ET edition, Dec. 13), as was Ariel Hukporti with a ruptured right Achilles tendon.\nThe 76ers' Dominick Barlow is listed as probable for Monday's game against Orlando (Tuesday JST) with a right knee sprain on the NBA's official injury report (5 p.m. ET edition, Dec. 13). Barlow exited the previous game against the Magic with a non-contact right knee injury and was set for further evaluation.",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-13_05_00PM.pdf",
+      "top": false
+    },
+    {
+      "id": "gh-20261214-deaaron-fox-hamstring-miss-several-weeks",
+      "level": "reported",
+      "teams": [
+        "SAS",
+        "MEM"
+      ],
+      "headline": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ／ジェラミ・グラント、左ふくらはぎ負傷から13日（日）バックス戦で復帰へ　9試合欠場",
+      "headlineEn": "De'Aaron Fox to miss several weeks with right hamstring strain / Jerami Grant set to return Saturday vs. Bucks after nine-game absence with calf strain",
+      "date": "2026-12-14",
+      "time": "06:58",
+      "ts": "2026-12-14T06:58:36+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-fox-grant-holiday-lillard-larsson.html",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのディアロン・フォックスは右ハムストリングを損傷し、数週間欠場する見通しだと、ESPNのシャムズ・シャラニア記者が報じた。フォックスはNBAカップ決勝セルティックス戦の第3クォーターに右ハムストリングを痛めて途中退場していた。\nグリズリーズのジェラミ・グラントは、13日（日）のバックス戦に向けたインジャリーレポートに掲載されておらず、左ふくらはぎの肉離れによる9試合の欠場から復帰する見通しとなった。地元メディアのマイケル・ウォレス氏が伝えた。",
+      "summaryEn": "San Antonio Spurs guard De'Aaron Fox has sustained a right hamstring strain and will miss several weeks, ESPN's Shams Charania reported. Fox had exited the NBA Cup final against the Celtics in the third quarter after injuring his right hamstring.\nGrizzlies forward Jerami Grant is not on the injury report ahead of Saturday's game against Milwaukee and is set to return after missing nine games with a left calf strain, according to Michael Wallace of Grind City Media via Hoops Rumors.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/deaaron-fox-to-miss-multiple-weeks-with-hamstring-strain.html"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-g-deaaron-fox-expected-to-miss-multiple-weeks-with-hamstring-strain-sustained-in-nba-cup-loss-to-celtics-222011951.html"
+        }
+      ],
+      "roomHeads": {
+        "SAS": "ディアロン・フォックス、右ハムストリング損傷で数週間欠場へ",
+        "MEM": "ジェラミ・グラント、左ふくらはぎ負傷から13日（日）バックス戦で復帰へ　9試合欠場"
+      },
+      "roomHeadsEn": {
+        "SAS": "De'Aaron Fox to miss several weeks with right hamstring strain",
+        "MEM": "Jerami Grant set to return Saturday vs. Bucks after nine-game absence with calf strain"
+      }
+    },
+    {
+      "id": "gh-20261214-franz-wagner-reevaluated-7-10-days",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "フランツ・ワグナー、左足首捻挫で7〜10日後に再評価へ　MRIで大きな損傷なし",
+      "headlineEn": "Franz Wagner to be reevaluated in 7-to-10 days with left ankle sprain, MRI shows no major injury",
+      "date": "2026-12-14",
+      "time": "06:25",
+      "ts": "2026-12-14T06:25:02+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/franz-wagner-suffers-left-ankle-sprain-saturday.html",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのフランツ・ワグナーは左足首捻挫のため、7〜10日後に再評価を受ける見通しだと、ESPNのシャムズ・シャラニア記者が報じた。MRI検査では大きな損傷は確認されなかったという。今季は平均24.7得点、7.7アシスト、6.7リバウンドを記録している。",
+      "summaryEn": "Orlando Magic star Franz Wagner will be reevaluated in 7-to-10 days with a left ankle sprain, ESPN's Shams Charania reported. An MRI showed no major injury. Wagner is averaging 24.7 points, 7.7 assists and 6.7 rebounds this season."
+    },
+    {
       "id": "gh-20261213-keegan-murray-questionable-pelicans",
       "date": "2026-12-14",
       "time": "06:15",
