@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-rss-mazzulla-fight-life",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "BOS"
+   ],
+   "headline": "セルティックスのジョー・マズーラHC、総合格闘技への傾倒をESPNが特集",
+   "headlineEn": "ESPN profiles Celtics coach Joe Mazzulla's dedication to MMA",
+   "date": "2026-12-17",
+   "time": "04:07",
+   "ts": "2026-12-17T04:07:54+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50792577/joe-mazzulla-boston-celtics-mma-ufc",
+   "reporter": "Ryan Hockensmith",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNが、セルティックスのジョー・マズーラHCと総合格闘技（MMA）の関わりを特集した。マズーラのMMAへの傾倒は、NBAのコーチとしてより良くなろうとする探究心を映し出す窓だと位置付けられている。",
+   "summaryEn": "ESPN profiled Celtics coach Joe Mazzulla and his connection to mixed martial arts. His dedication to MMA is presented as a window into his quest to keep getting better as an NBA coach."
+  },
+  {
    "id": "gh-20261217-rollins-washington-fined-25k",
    "level": "reported",
    "teams": [
@@ -2932,6 +2952,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T04:10:00+09:00",
+ "updatedAt": "2026-12-17T04:24:00+09:00",
  "version": 1
 };
