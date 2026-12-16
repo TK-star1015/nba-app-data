@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T03:30:00+09:00",
- "edition": "2026-12-16_01_30PM",
+ "updatedAt": "2026-12-17T04:15:00+09:00",
+ "edition": "2026-12-16_02_15PM",
  "teams": {
   "CLE": [
    {
@@ -847,19 +847,27 @@
     "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
    },
    {
+    "name": "テレンス・シャノンJr.",
+    "nameEn": "Terrence Shannon Jr",
+    "status": "Out",
+    "reason": "Left Wrist Contusion",
+    "reasonJa": "左手首の打撲",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ボーンズ・ハイランド",
+    "nameEn": "Bones Hyland",
+    "status": "Questionable",
+    "reason": "Right Shin / Tibia Contusion",
+    "reasonJa": "右すね・脛骨の打撲",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "ジェイレン・クラーク",
     "nameEn": "Jaylen Clark",
     "status": "Questionable",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "テレンス・シャノンJr.",
-    "nameEn": "Terrence Shannon Jr",
-    "status": "Questionable",
-    "reason": "Left Wrist Contusion",
-    "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-17"
    }
   ],
