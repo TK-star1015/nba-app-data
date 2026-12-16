@@ -2602,6 +2602,35 @@ window.NBA_FEED = {
    "top": false,
    "summary": "Yahoo Sportsのパワーランキングは、不調な時期を乗り越え7連勝中のNBAカップ王者セルティックスが、順位をどこまで上げるかを焦点にしている。",
    "summaryEn": "Yahoo Sports' power rankings ask how high the NBA Cup champion Boston Celtics jump after shaking off a rough spell to win seven consecutive games."
+  },
+  {
+   "id": "gh-20261216-rss-southwest-notes-udoka-lively",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "HOU",
+    "DAL"
+   ],
+   "headline": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず／デレック・ライブリー2世、ダンク写真投稿で復帰接近か",
+   "headlineEn": "No league discipline announced for Ime Udoka after ejection / Dereck Lively II posts dunk photo as return nears",
+   "date": "2026-12-16",
+   "time": "23:13",
+   "ts": "2026-12-16T23:13:46+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-udoka-j-smith-washington-lively-harris.html",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツのイーメ・ウドカHCは15日（火）のニックス戦で、3秒ルールのノーコールに抗議して審判に暴言を吐き、2度のテクニカルファウルで退場となった。こうした行為には罰金が科されることもあるが、NBAは16日（水）時点で処分を発表していない。\n右足手術からの復帰を目指すマーベリックスのデレック・ライブリー2世は、2025年11月21日以来欠場が続いているが、16日（水）にダンクする自身の写真を「そのうちに」と添えてSNSに投稿し、復帰が近づいている様子が伝えられた。",
+   "summaryEn": "Rockets head coach Ime Udoka was ejected from Monday's game against New York after receiving two technical fouls for yelling at officials over a no-call on a three-second violation. Such outbursts can lead to fines, but the NBA had not announced any discipline as of Tuesday.\nMavericks center Dereck Lively II, sidelined since November 21, 2025, as he works back from right foot surgery, posted a photo of himself dunking on Tuesday captioned \"In due time,\" suggesting his return is getting closer.",
+   "roomHeads": {
+    "HOU": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず",
+    "DAL": "デレック・ライブリー2世、ダンク写真投稿で復帰接近か"
+   },
+   "roomHeadsEn": {
+    "HOU": "No league discipline announced for Ime Udoka after ejection",
+    "DAL": "Dereck Lively II posts dunk photo as return nears"
+   }
   }
  ],
  "retracted": [
@@ -2658,6 +2687,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T22:36:01+09:00",
+ "updatedAt": "2026-12-16T23:22:10+09:00",
  "version": 1
 };
