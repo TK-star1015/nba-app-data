@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T09:15:00+09:00",
- "edition": "2026-12-15_07_15PM",
+ "updatedAt": "2026-12-16T09:45:00+09:00",
+ "edition": "2026-12-15_07_45PM",
  "teams": {
   "SAS": [
    {
@@ -51,14 +51,6 @@
     "lastSeen": "2026-12-16",
     "outlook": "腰の疲労反応で、復帰は12月15日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 15 with a low back stress reaction (ESPN estimate)"
-   },
-   {
-    "name": "エバン・モーブリー",
-    "nameEn": "Evan Mobley",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-16"
    }
   ],
   "DEN": [
