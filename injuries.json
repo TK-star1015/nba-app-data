@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T09:45:00+09:00",
- "edition": "2026-12-15_07_45PM",
+ "updatedAt": "2026-12-16T12:30:00+09:00",
+ "edition": "2026-12-15_10_30PM",
  "teams": {
   "SAS": [
    {
@@ -65,6 +65,16 @@
   ],
   "POR": [
    {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Out",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-16",
+    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
     "name": "ヤン・ハンセン",
     "nameEn": "Hansen Yang",
     "status": "Out",
@@ -99,24 +109,6 @@
     "lastSeen": "2026-12-16",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   },
-   {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Doubtful",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-16",
-    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "トゥマニ・カマラ",
-    "nameEn": "Toumani Camara",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-16"
    }
   ],
   "ORL": [
