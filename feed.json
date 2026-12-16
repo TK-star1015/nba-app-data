@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "id": "gh-20261216-gossip-pritchard-baby",
+   "level": "gossip",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ペイトン・プリチャード夫妻に第一子誕生　長女パーカー・マリーちゃん",
+   "headlineEn": "Payton Pritchard and wife Emma welcome first child, daughter Parker Marie",
+   "summary": "セルティックスのペイトン・プリチャードと妻エマさんが、第一子となる長女パーカー・マリーちゃんの誕生を発表した。パーカーちゃんは12月13日に生まれ、夫妻は15日にインスタグラムで報告した。",
+   "summaryEn": "Celtics guard Payton Pritchard and his wife Emma announced the birth of their first child, daughter Parker Marie. Parker was born on Dec. 13, and the couple shared the news on Instagram on Dec. 15.",
+   "date": "2026-12-16",
+   "sourceName": "People",
+   "url": "https://people.com/nba-star-payton-pritchard-wife-emma-welcome-daughter-12384217",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261216-gossip-mobley-foster-christmas",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モーブリー、里子60人にクリスマスの買い物体験をプレゼント",
+   "headlineEn": "Evan Mobley gives 60 foster children a Christmas shopping experience",
+   "summary": "エバン・モーブリーの財団が第2回「モーブリー・ホリデー・マジック」を開催し、里子60人と家族を招いた。子どもたちは食事と予算のレッスンの後、ウォルマートで自分が欲しいプレゼントを選んだ。",
+   "summaryEn": "Evan Mobley's foundation hosted its second annual Mobley Holiday Magic event for 60 foster children and their families. After dinner and a budgeting lesson, the children picked out gifts they wanted at Walmart.",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T21:00:00+09:00",
+   "sourceName": "Fear The Sword",
+   "url": "https://www.fearthesword.com/cavs-features-profiles/55450/cavs-evan-mobley-cleveland-cavaliers-the-mobley-foundation-christmas",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261216-gossip-curry-coat-drive",
+   "level": "gossip",
+   "teams": [
+    "GSW",
+    "IND"
+   ],
+   "headline": "ステフィン・カリー、ペイサーズ助監督のコート寄付イベントにサプライズ参加",
+   "headlineEn": "Stephen Curry makes surprise visit to Pacers assistant's coat drive",
+   "summary": "ステフィン・カリーが、インディアナポリスで開かれたペイサーズのロイド・ピアース助監督による第4回コート寄付イベントにサプライズで参加した。イベントには選手やファン、地域のパートナーが集まり、支援を必要とする住民を支えた。",
+   "summaryEn": "Stephen Curry made a surprise visit to Pacers assistant Lloyd Pierce's fourth annual coat drive in Indianapolis. The event brought together players, fans and community partners to support local neighbors in need.",
+   "date": "2026-12-16",
+   "sourceName": "Fieldhouse Files",
+   "url": "https://www.fieldhousefiles.com/p/lloyd-pierce-fourth-annual-coat-drive-assist-from-curry",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261216-rss-heat-hottest-team",
    "level": "rumor",
    "provisional": true,
@@ -2687,6 +2737,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T23:22:10+09:00",
+ "updatedAt": "2026-12-16T23:24:19+09:00",
  "version": 1
 }
