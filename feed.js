@@ -1,6 +1,24 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-nurse-dismisses-embiid-trade",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ニック・ナースHC、シクサーズのジョエル・エンビード放出説を否定　「毎季あらゆるスターが噂に入る」",
+   "headlineEn": "Nick Nurse dismisses idea 76ers are looking to trade Joel Embiid amid Anthony Davis rumors",
+   "date": "2026-12-17",
+   "time": "04:47",
+   "ts": "2026-12-17T04:47:54+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
+   "category": "トレード",
+   "top": false,
+   "summary": "シクサーズのニック・ナースHCは、アンソニー・デイビスを巡る噂が飛ぶ中、球団がジョエル・エンビードの放出を検討しているとの見方を否定した。ナースHCは、毎シーズンあらゆるスター選手がトレードの噂に名前を挙げられると付け加えた。",
+   "summaryEn": "76ers coach Nick Nurse dismissed the narrative that the team is looking to trade Joel Embiid amid Anthony Davis rumors. Nurse added that all kinds of stars are included in trade rumors every season."
+  },
+  {
    "id": "gh-20261217-terrence-shannon-jr-out-bones-hyland-questionable",
    "level": "official",
    "teams": [
@@ -3019,6 +3037,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T04:37:39+09:00",
+ "updatedAt": "2026-12-17T05:22:07+09:00",
  "version": 1
 };
