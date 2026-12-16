@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T04:15:00+09:00",
- "edition": "2026-12-16_02_15PM",
+ "updatedAt": "2026-12-17T06:30:00+09:00",
+ "edition": "2026-12-16_04_30PM",
  "teams": {
   "CLE": [
    {
@@ -95,19 +95,19 @@
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
    },
    {
+    "name": "ステフィン・カリー",
+    "nameEn": "Stephen Curry",
+    "status": "Out",
+    "reason": "Right Elbow Inflammation / Soreness",
+    "reasonJa": "右肘の炎症・痛み",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "ドレイモンド・グリーン",
     "nameEn": "Draymond Green",
     "status": "Questionable",
     "reason": "Right Shoulder Impingement",
     "reasonJa": "右肩のインピンジメント",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ステフィン・カリー",
-    "nameEn": "Stephen Curry",
-    "status": "Questionable",
-    "reason": "Right Elbow Inflammation / Soreness",
-    "reasonJa": "右肘の炎症・痛み",
     "lastSeen": "2026-12-17"
    }
   ],
@@ -257,6 +257,14 @@
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
    },
    {
+    "name": "アイザイア・ジョー",
+    "nameEn": "Isaiah Joe",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "ジェイレン・デューレン",
     "nameEn": "Jalen Duren",
     "status": "Questionable",
@@ -265,14 +273,6 @@
     "lastSeen": "2026-12-17",
     "outlook": "間もなく復帰見込みも5対5の練習は未実施（12月14日報道）",
     "outlookEn": "Nearing a return but not yet doing five-on-five work (reported Dec. 14)"
-   },
-   {
-    "name": "アイザイア・ジョー",
-    "nameEn": "Isaiah Joe",
-    "status": "Probable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
    }
   ],
   "WAS": [
