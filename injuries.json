@@ -1,8 +1,20 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T02:45:00+09:00",
- "edition": "2026-12-16_12_45PM",
+ "updatedAt": "2026-12-17T03:00:00+09:00",
+ "edition": "2026-12-16_01_00PM",
  "teams": {
+  "CLE": [
+   {
+    "name": "ネイクワン・トムリン",
+    "nameEn": "Nae'Qwan Tomlin",
+    "status": "Out",
+    "reason": "Low Back Stress Reaction",
+    "reasonJa": "腰の疲労反応",
+    "lastSeen": "2026-12-17",
+    "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
+    "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
+   }
+  ],
   "ORL": [
    {
     "name": "アレックス・モラレス",
@@ -253,6 +265,14 @@
     "lastSeen": "2026-12-17",
     "outlook": "間もなく復帰見込みも5対5の練習は未実施（12月14日報道）",
     "outlookEn": "Nearing a return but not yet doing five-on-five work (reported Dec. 14)"
+   },
+   {
+    "name": "アイザイア・ジョー",
+    "nameEn": "Isaiah Joe",
+    "status": "Probable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
    }
   ],
   "WAS": [
@@ -410,6 +430,14 @@
     "status": "Questionable",
     "reason": "Left Shin / Tibia Contusion",
     "reasonJa": "左すね・脛骨の打撲",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ジェイミソン・バトル",
+    "nameEn": "Jamison Battle",
+    "status": "Questionable",
+    "reason": "Low Back Tightness",
+    "reasonJa": "腰の張り",
     "lastSeen": "2026-12-17"
    }
   ],
@@ -823,18 +851,6 @@
     "lastSeen": "2026-12-16",
     "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
-   }
-  ],
-  "CLE": [
-   {
-    "name": "ネイクワン・トムリン",
-    "nameEn": "Nae'Qwan Tomlin",
-    "status": "Out",
-    "reason": "Low Back Stress Reaction",
-    "reasonJa": "腰の疲労反応",
-    "lastSeen": "2026-12-16",
-    "outlook": "腰の疲労反応で、復帰は12月15日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 15 with a low back stress reaction (ESPN estimate)"
    }
   ],
   "DEN": [
