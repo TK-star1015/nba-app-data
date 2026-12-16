@@ -2585,6 +2585,23 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ESPNのパワーランキング第8週は、選手層の厚さが重要になるシーズンとして、全30チームそれぞれで最も重要な控え選手を選出した。ESPNのインサイダー陣が各チームのベンチの要を挙げている。",
    "summaryEn": "ESPN's Week 8 Power Rankings crown the most important reserve on every one of the 30 rosters, in a season where depth is paramount. ESPN's insiders picked the key bench player for each team."
+  },
+  {
+   "id": "gh-20261216-rss-yahoo-power-rankings-celtics",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "Yahooパワーランキング、NBAカップ優勝のセルティックスはどこまで順位を上げるか",
+   "headlineEn": "NBA power rankings: How high do the Celtics jump with the NBA Cup title?",
+   "date": "2026-12-16",
+   "time": "22:19",
+   "ts": "2026-12-16T22:19:07+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-high-celtics-131907857.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsのパワーランキングは、不調な時期を乗り越え7連勝中のNBAカップ王者セルティックスが、順位をどこまで上げるかを焦点にしている。",
+   "summaryEn": "Yahoo Sports' power rankings ask how high the NBA Cup champion Boston Celtics jump after shaking off a rough spell to win seven consecutive games."
   }
  ],
  "retracted": [
@@ -2641,6 +2658,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T21:37:03+09:00",
+ "updatedAt": "2026-12-16T22:36:01+09:00",
  "version": 1
 };
