@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "gh-20261217-nba-expansion-las-vegas-seattle-approval-shams",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBA拡張、ラスベガスは来週・シアトルは2027年に承認見込み　2029-30季開始へとShams Charania記者",
+      "headlineEn": "NBA expected to approve Las Vegas expansion next week and Seattle in 2027, with play to begin in 2029-30, per Shams Charania",
+      "date": "2026-12-17",
+      "time": "05:51",
+      "ts": "2026-12-17T05:51:16+09:00",
+      "sourceName": "theScore",
+      "url": "https://www.thescore.com/nba/news/3680670/report-nba-expected-to-award-expansion-to-las-vegas-seattle",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "NBA理事会はラスベガスの拡張チームを来週、シアトルのチームを2027年に承認する見込みで、両チームは2029-30シーズンにプレーを開始する予定とされる。ラスベガスはローリー夫妻のグループが新アリーナ込みで130億ドル、シアトルはサマンサ・ホロウェイ氏が80億ドルを支払う見込みで、現30チームのオーナーには1人あたり約6億ドルが入ると報じられた。",
+      "summaryEn": "The NBA's Board of Governors is expected to approve the Las Vegas expansion team next week and the Seattle team in 2027, with both franchises expected to begin play in the 2029-30 season. The Laurie group is reportedly set to pay $13 billion for Las Vegas including a new arena, while Samantha Holloway will pay a reported $8 billion for Seattle, netting current owners approximately $600 million each."
+    },
+    {
+      "id": "gh-20261217-edwards-divincenzo-return-timelines-shams",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズ、1月中旬〜下旬の復帰見込み／ドンテ・ディビンチェンゾは12月末見込みとShams Charania記者",
+      "headlineEn": "Anthony Edwards expected back in mid-to-late January, Donte DiVincenzo by end of December, per Shams Charania",
+      "date": "2026-12-17",
+      "time": "05:47",
+      "ts": "2026-12-17T05:47:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/rumors/",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": true,
+      "summary": "ティンバーウルブズは、アキレス腱を負傷しているドンテ・ディビンチェンゾが12月末までに、膝を負傷しているアンソニー・エドワーズが1月中旬〜下旬までに復帰すると見込んでいる。ESPNのShams Charania記者がNBA Todayで語った内容をAPHoopsが引用した。",
+      "summaryEn": "The Timberwolves expect Donte DiVincenzo (Achilles) to return by the end of December and Anthony Edwards (knee) in mid-to-late January. APHoops quoted ESPN's Shams Charania speaking on NBA Today."
+    },
+    {
       "id": "gh-20261217-nurse-dismisses-embiid-trade",
       "level": "reported",
       "teams": [
@@ -2643,6 +2679,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T05:24:00+09:00",
+  "updatedAt": "2026-12-17T05:56:29+09:00",
   "version": 1
 }
