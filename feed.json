@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261216-damon-jones-sold-lue-info-gamblers",
+      "level": "reported",
+      "teams": [
+        "LAC",
+        "LAL"
+      ],
+      "headline": "デイモン・ジョーンズ、タイ・ルーHCから得た非公開情報を賭博者に販売　検察が量刑意見書で指摘、禁錮21か月を求刑",
+      "headlineEn": "Prosecutors: Damon Jones sold nonpublic info from Ty Lue to gamblers; 21-month sentence sought",
+      "date": "2026-12-16",
+      "time": "11:43",
+      "ts": "2026-12-16T11:43:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+      "reporter": "David Purdum",
+      "category": "話題",
+      "top": false,
+      "summary": "連邦検察は量刑意見書で、元NBAアシスタントコーチのデイモン・ジョーンズが2022年12月から2024年3月にかけて複数回、クリッパーズのタイ・ルーHCからスター選手の医療情報を含む非公開情報を得て、ルーHCに知らせず賭博者に販売・販売を試みたと指摘した。ジョーンズはマリク・ビーズリーへの買収も試みたとされ、通信詐欺共謀で有罪を認めている。量刑言い渡しは1月6日予定で、検察は禁錮21か月を求めている。",
+      "summaryEn": "Federal prosecutors said in a sentencing memo that former NBA assistant coach Damon Jones repeatedly obtained nonpublic Clippers information from head coach Ty Lue between December 2022 and March 2024, including confidential medical information about a star player, and sold or tried to sell it to gamblers without Lue's knowledge. Jones also allegedly tried to bribe Malik Beasley and has pleaded guilty to wire fraud conspiracy. Sentencing is set for Jan. 6, with prosecutors recommending 21 months in prison."
+    },
+    {
       "id": "gh-20261216-devin-booker-discusses-trade-speculation",
       "level": "rumor",
       "teams": [
@@ -2551,6 +2571,6 @@
     "gh-20261211-nets-pelicans-murphy-poole-trade",
     "gh-20261215-rss-cavaliers-notes-mobley"
   ],
-  "updatedAt": "2026-12-16T11:21:00+09:00",
+  "updatedAt": "2026-12-16T12:07:21+09:00",
   "version": 1
 }
