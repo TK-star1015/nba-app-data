@@ -2135,14 +2135,20 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-rumor-head{font-size:12px;font-weight:700;letter-spacing:.04em;margin:18px 0 6px;color:var(--sub,#707070)}
 .trade-rumor-row{display:flex;gap:8px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line,#E5E7EB);font-size:14px;line-height:1.45}
 .trade-rumor-date{flex:0 0 42px;font-size:12px;color:var(--sub,#707070)}
-.trade-rumor-kind{flex:0 0 auto;font-size:11px;padding:1px 7px;border-radius:999px;background:#F5F6F7;color:#171717}
-.trade-rumor-kind.idea{background:#FFF3D6}
+.trade-rumor-kind{flex:0 0 auto;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:#FEF3C7;color:#92400E}
+.trade-rumor-kind.idea{background:#DBEAFE;color:#1E40AF}
 .trade-rumor-row a{color:inherit;text-decoration:none}
 .trade-rumor-note{font-size:12px;color:var(--sub,#707070);margin:4px 0 0}
 
 .trade-tabs{display:flex;gap:6px;margin:10px 0 4px}
 .trade-tab{font-size:12px;height:30px;padding:0 14px;border-radius:999px;border:1px solid var(--line,#E5E7EB);background:transparent;color:inherit;cursor:pointer}
-.trade-tab.on{background:#171717;color:#fff;border-color:#171717}
+.trade-tab{font-weight:700}
+.trade-tab[data-tf="all"]{background:#F5F6F7;color:#171717}
+.trade-tab[data-tf="rumor"]{background:#FEF3C7;color:#92400E;border-color:#FDE68A}
+.trade-tab[data-tf="idea"]{background:#DBEAFE;color:#1E40AF;border-color:#BFDBFE}
+.trade-tab.on[data-tf="all"]{background:#171717;color:#fff;border-color:#171717}
+.trade-tab.on[data-tf="rumor"]{background:#D97706;color:#fff;border-color:#D97706}
+.trade-tab.on[data-tf="idea"]{background:#2563EB;color:#fff;border-color:#2563EB}
 .trade-rumor-head{width:100%;text-align:left;background:none;border:0;padding:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
 .trade-rumor-head .chev{font-size:11px}
 
@@ -5366,7 +5372,8 @@ var TRADE_ITEMS=[["ESPN", "Shams Charania", "12/08", "rumor", "キングスが�
 var TRADE_FILTER="all";var TRADE_CLOSED={};
 function renderTradePage(el){
   var en=(typeof state!=="undefined"&&state.lang==="en");
-  var tabs=[["all",en?"All":"全部"],["rumor",en?"Rumors":"噂"],["idea",en?"Ideas":"案"]];
+  var _rc=TRADE_ITEMS.filter(function(it){return it[3]==="rumor"}).length,_ic=TRADE_ITEMS.length-_rc;
+  var tabs=[["all",(en?"All ":"全部 ")+TRADE_ITEMS.length],["rumor",(en?"Rumors ":"噂 ")+_rc],["idea",(en?"Ideas ":"案 ")+_ic]];
   var html='<p class="trade-rumor-note">'+(en?"Top 26 rumors and proposals by media, Nov 1 - Dec 15, 2026. Proposals are not reporting. The Athletic is excluded (paid articles are not used, even via secondary reports).":"2026年11月1日〜12月15日、各メディアの噂と案から主な26件。案は報道ではない。The Athleticは有料記事のため二次報道経由でも扱わない。")+'</p>';
   html+='<div class="trade-tabs">'+tabs.map(function(t){return '<button type="button" class="trade-tab'+(TRADE_FILTER===t[0]?" on":"")+'" data-tf="'+t[0]+'">'+t[1]+'</button>'}).join("")+'</div>';
   var media=[];TRADE_ITEMS.forEach(function(it){if(media.indexOf(it[0])<0)media.push(it[0])});
