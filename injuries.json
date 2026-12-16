@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T02:15:00+09:00",
- "edition": "2026-12-16_12_15PM",
+ "updatedAt": "2026-12-17T02:30:00+09:00",
+ "edition": "2026-12-16_12_30PM",
  "teams": {
   "ORL": [
    {
@@ -297,17 +297,17 @@
     "outlookEn": "Progressed to non-contact practice; to be re-evaluated around Dec. 21, expected back around Dec. 22 (ESPN estimate)"
    },
    {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
+    "name": "ジェット・ハワード",
+    "nameEn": "Jett Howard",
     "status": "Out",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-17"
    },
    {
     "name": "P.J.・ワシントン",
     "nameEn": "P.J. Washington",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Fourth Finger Sprain",
     "reasonJa": "左薬指の捻挫",
     "lastSeen": "2026-12-17"
@@ -315,25 +315,17 @@
    {
     "name": "セルヒオ・デ・ラレア",
     "nameEn": "Sergio de Larrea",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-17"
    },
    {
-    "name": "ジェット・ハワード",
-    "nameEn": "Jett Howard",
-    "status": "Questionable",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "カイリー・アービング",
-    "nameEn": "Kyrie Irving",
-    "status": "Questionable",
-    "reason": "Left Thumb Splint",
-    "reasonJa": "左親指の副木固定",
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Out",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
     "lastSeen": "2026-12-17"
    }
   ],
