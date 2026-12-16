@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "id": "gh-20261216-evan-mobley-available-illness-spurs",
+   "level": "official",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モーブリー、16日（水）スパーズ戦は出場可能へ　体調不良",
+   "headlineEn": "Evan Mobley upgraded to available Tuesday vs. Spurs due to illness",
+   "date": "2026-12-16",
+   "time": "09:45",
+   "ts": "2026-12-16T09:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "キャバリアーズのエバン・モーブリーは、体調不良で出場微妙（クエスチョナブル）とされていた米火曜（日本時間16日水曜）のスパーズ戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月15日午後7時45分版）によるもので、試合開始は日本時間16日午前10時予定となっている。",
+   "summaryEn": "The Cavaliers' Evan Mobley has been upgraded from questionable to available for Tuesday's game against San Antonio (Wednesday JST) due to an illness. The update appeared in the NBA's official injury report (7:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 8 p.m. ET Tuesday."
+  },
+  {
    "id": "gh-20261216-dayron-sharpe-probable-mavericks",
    "level": "official",
    "teams": [
@@ -2775,6 +2793,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T09:07:30+09:00",
+ "updatedAt": "2026-12-16T09:51:39+09:00",
  "version": 1
 }
