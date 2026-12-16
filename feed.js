@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-kyrie-irving-available-nets-washington-out",
+   "level": "official",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "カイリー・アービング、17日（木）ネッツ戦は出場可能へ　左親指の副木／P.J.・ワシントンは欠場へ　左手薬指捻挫／ジェット・ハワードとセルヒオ・デ・ラレアも欠場へ　右膝捻挫",
+   "headlineEn": "Kyrie Irving upgraded to available Wednesday at Nets with left thumb splint / P.J. Washington out with left fourth finger sprain / Jett Howard and Sergio de Larrea also out with right knee sprains",
+   "date": "2026-12-17",
+   "time": "02:30",
+   "ts": "2026-12-17T02:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "マーベリックスのカイリー・アービングは、左親指の副木で出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のネッツ戦について、出場可能（アベイラブル）に格上げされた。一方、P.J.・ワシントンは左手薬指捻挫で出場困難（ダウトフル）から欠場（アウト）となり、ジェット・ハワードとセルヒオ・デ・ラレアもいずれも右膝捻挫で欠場が決まった。NBA公式インジャリーレポート（米東部時間12月16日午後0時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Mavericks guard Kyrie Irving has been upgraded from questionable to available for Wednesday's game at Brooklyn (Thursday JST) after being listed with a left thumb splint. P.J. Washington, who had been doubtful with a left fourth finger sprain, was downgraded to out, and Jett Howard and Sergio de Larrea were also ruled out with right knee sprains. The updates appeared in the NBA's official injury report (12:30 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "DAL": "カイリー・アービング、17日（木）ネッツ戦は出場可能へ　左親指の副木／P.J.・ワシントンは欠場へ　左手薬指捻挫／ジェット・ハワードとセルヒオ・デ・ラレアも欠場へ　右膝捻挫"
+   },
+   "roomHeadsEn": {
+    "DAL": "Kyrie Irving upgraded to available Wednesday at Nets with left thumb splint / P.J. Washington out with left fourth finger sprain / Jett Howard and Sergio de Larrea also out with right knee sprains"
+   }
+  },
+  {
    "id": "gh-20261217-sarr-jovic-miller-available",
    "level": "official",
    "teams": [
@@ -2664,6 +2688,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-17T02:21:23+09:00",
+ "updatedAt": "2026-12-17T02:37:05+09:00",
  "version": 1
 };
