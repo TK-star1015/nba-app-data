@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-caleb-wilson-miss-two-more-weeks",
+   "level": "reported",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ケイレブ・ウィルソン、右手骨折から少なくともあと2週間欠場へ　管理下の接触練習は許可",
+   "headlineEn": "Caleb Wilson to miss at least two more weeks with right hand fracture, cleared for controlled contact",
+   "date": "2026-12-17",
+   "time": "07:07",
+   "ts": "2026-12-17T07:07:45+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4sy2ml3zs2f",
+   "reporter": "Michael Scotto",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ブルズは、ルーキーフォワードのケイレブ・ウィルソンが少なくともあと2週間欠場すると発表した。ウィルソンは管理下の接触練習が許可された。11月11日に右手を骨折していた。",
+   "summaryEn": "The Chicago Bulls say rookie forward Caleb Wilson will miss at least the next two weeks. Wilson has now been cleared for controlled contact. He suffered a fracture in his right hand on November 11."
+  },
+  {
    "id": "gh-20261217-anthony-davis-trade-end-january-shams",
    "level": "rumor",
    "teams": [
@@ -2736,6 +2756,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T07:16:54+09:00",
+ "updatedAt": "2026-12-17T07:21:23+09:00",
  "version": 1
 }
