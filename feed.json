@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-jaylen-brown-dean-wade-full-practice",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウンとディーン・ウェイド、17日（木）練習にフル参加　左ハムストリング負傷から復帰へ前進",
+   "headlineEn": "Jaylen Brown and Dean Wade full participants in Wednesday practice as they progress from left hamstring injuries",
+   "date": "2026-12-17",
+   "time": "03:00",
+   "ts": "2026-12-17T03:00:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-practices-fully-wednesday-543921",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/dean-wade-news-logs-full-practice-wednesday-543920"
+    }
+   ],
+   "reporter": "Noah Levick",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "シクサーズのジェイレン・ブラウンは、左ハムストリング負傷からの回復過程で、米水曜（日本時間17日木曜）の練習にフル参加した。ディーン・ウェイドも同じ練習にフル参加したと、NBCスポーツ・フィラデルフィアのNoah Levick記者が報じた。",
+   "summaryEn": "76ers forward Jaylen Brown was a full participant in Wednesday's practice as he works back from a left hamstring injury. Dean Wade also logged a full practice Wednesday, according to Noah Levick of NBC Sports Philadelphia."
+  },
+  {
    "id": "gh-20261217-joan-beringer-out-lakers-left-knee",
    "level": "official",
    "teams": [
@@ -2750,6 +2776,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T02:52:42+09:00",
+ "updatedAt": "2026-12-17T03:06:38+09:00",
  "version": 1
 }
