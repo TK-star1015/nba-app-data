@@ -2737,6 +2737,42 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261216-jake-fischer-expansion-board-governors-east-move",
+   "level": "rumor",
+   "teams": [],
+   "headline": "NBA理事会、オンライン会合の議題に拡張時の西→東移動チームか　ラスベガス・シアトル参入見据えとJake Fischer記者",
+   "headlineEn": "Which West team moves East when Las Vegas and Seattle join expected among Board of Governors topics, per Jake Fischer",
+   "date": "2026-12-16",
+   "time": "09:40",
+   "ts": "2026-12-16T09:40:45+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n4qq5cjh3s22",
+   "reporter": "Jake Fischer",
+   "category": "話題",
+   "top": false,
+   "summary": "Jake Fischer記者は、NBA理事会のオンライン会合で議論が見込まれる議題の一つとして、ラスベガスとシアトルがNBAに参入した際に、ウェスタン・カンファレンスのどのチームがイーストへ移るべきかという問題を挙げた。詳細は同記者の拡張関連の最新情報で扱われている。",
+   "summaryEn": "Jake Fischer reported that among the expected topics of discussion during the NBA's virtual Board of Governors meeting is which Western Conference team ought to move East once Las Vegas and Seattle enter the NBA landscape. More detail is in his latest expansion intel."
+  },
+  {
+   "id": "gh-20261216-devin-booker-discusses-trade-speculation",
+   "level": "rumor",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "デビン・ブッカー、トレード憶測に「見ている。自分には何も影響しない」　サンズは11勝14敗",
+   "headlineEn": "Devin Booker on trade speculation: 'I obviously see it. It doesn't do anything to me'",
+   "date": "2026-12-16",
+   "time": "09:47",
+   "ts": "2026-12-16T09:47:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/suns-devin-booker-discusses-trade-speculation.html",
+   "reporter": "",
+   "category": "トレード",
+   "top": false,
+   "summary": "サンズのデビン・ブッカーは、自身を巡るトレード憶測が増えていることについて「もちろん見ている。率直に言って、自分には何も影響しない」と語った。The RingerのMichael Pina記者がブッカーをネッツへ送る仮定のトレード案を示し、Zach Lowe記者も11勝14敗のサンズについて、若手やドラフト資産の不足からブッカー放出を検討すると述べたことが背景にある。ブッカーはホークス戦で両チーム最多33得点を挙げ、サンズは3連敗を止めた。",
+   "summaryEn": "Suns guard Devin Booker acknowledged the uptick in trade speculation around him, saying, 'I obviously see it. It doesn't do anything to me to be completely honest.' The chatter followed a hypothetical trade floated by The Ringer's Michael Pina sending Booker to the Nets, and Zach Lowe saying he would entertain trading Booker given the 11-14 Suns' lack of young talent and draft assets. Booker scored a game-high 33 points in the win over Atlanta that snapped a three-game losing streak."
   }
  ],
  "retracted": [
@@ -2793,6 +2829,6 @@ window.NBA_FEED = {
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T09:51:39+09:00",
+ "updatedAt": "2026-12-16T09:51:54+09:00",
  "version": 1
 };
