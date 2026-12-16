@@ -127,28 +127,11 @@ window.NBA_FEED = {
       "id": "gh-20261216-tyrese-haliburton-questionable-warriors",
       "level": "official",
       "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み",
-      "headlineEn": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness",
-      "date": "2026-12-16",
-      "time": "07:15",
-      "ts": "2026-12-16T07:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "右ふくらはぎの張りと痛みで14日（月）のピストンズ戦を欠場したペイサーズのタイリース・ハリバートンは、17日（木）のウォリアーズ戦（米16日）について出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）に掲載されたもので、欠場確定からは一歩前進した形となる。MRI検査では異常が見つかっておらず、復帰時期は未定となっている。",
-      "summaryEn": "Pacers guard Tyrese Haliburton, who missed Sunday's game against Detroit with right calf tightness and soreness, is listed as questionable for Wednesday's game against Golden State (Thursday JST). He appears in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), a step forward from being ruled out. An MRI came back clean, and no return date has been set."
-    },
-    {
-      "id": "gh-20261216-suns-gillespie-out-kennard-doubtful-peat-out-pistons",
-      "level": "official",
-      "teams": [
+        "IND",
         "PHX"
       ],
-      "headline": "コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ",
-      "headlineEn": "Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out",
+      "headline": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み／コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ",
+      "headlineEn": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness / Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out",
       "date": "2026-12-16",
       "time": "07:15",
       "ts": "2026-12-16T07:15:00+09:00",
@@ -156,26 +139,42 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf",
       "category": "怪我",
       "top": false,
-      "minor": true,
-      "summary": "サンズのコリン・ギレスピーは、17日（木）のピストンズ戦（米16日）を右足首捻挫で欠場することが確定した。15日（火）のホークス戦で右足首を痛めて途中退場しており、デビン・ブッカーは数試合の欠場を見込んでいた。頸部・胸部の捻挫でホークス戦を欠場したルーク・ケナードは出場困難（ダウトフル）に格上げされ、左足首の痛みで欠場したコア・ピートは左足首の骨浮腫で再び欠場となった。いずれもNBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）によるもので、復帰見通しは示されていない。",
-      "summaryEn": "Suns guard Collin Gillespie has been ruled out for Wednesday's game at Detroit (Thursday JST) with a right ankle sprain. He exited Monday's game against Atlanta with the injury, and Devin Booker had expected him to miss a few games. Luke Kennard, who missed the Atlanta game with a cervical thoracic sprain, was upgraded to doubtful, while Koa Peat is out again, now listed with left ankle bony edema. All three appear in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), with no return outlook given."
+      "summary": "右ふくらはぎの張りと痛みで14日（月）のピストンズ戦を欠場したペイサーズのタイリース・ハリバートンは、17日（木）のウォリアーズ戦（米16日）について出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）に掲載されたもので、欠場確定からは一歩前進した形となる。MRI検査では異常が見つかっておらず、復帰時期は未定となっている。\nサンズのコリン・ギレスピーは、17日（木）のピストンズ戦（米16日）を右足首捻挫で欠場することが確定した。15日（火）のホークス戦で右足首を痛めて途中退場しており、デビン・ブッカーは数試合の欠場を見込んでいた。頸部・胸部の捻挫でホークス戦を欠場したルーク・ケナードは出場困難（ダウトフル）に格上げされ、左足首の痛みで欠場したコア・ピートは左足首の骨浮腫で再び欠場となった。いずれもNBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）によるもので、復帰見通しは示されていない。",
+      "summaryEn": "Pacers guard Tyrese Haliburton, who missed Sunday's game against Detroit with right calf tightness and soreness, is listed as questionable for Wednesday's game against Golden State (Thursday JST). He appears in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), a step forward from being ruled out. An MRI came back clean, and no return date has been set.\nSuns guard Collin Gillespie has been ruled out for Wednesday's game at Detroit (Thursday JST) with a right ankle sprain. He exited Monday's game against Atlanta with the injury, and Devin Booker had expected him to miss a few games. Luke Kennard, who missed the Atlanta game with a cervical thoracic sprain, was upgraded to doubtful, while Koa Peat is out again, now listed with left ankle bony edema. All three appear in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), with no return outlook given.",
+      "roomHeads": {
+        "IND": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み",
+        "PHX": "コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ"
+      },
+      "roomHeadsEn": {
+        "IND": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness",
+        "PHX": "Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out"
+      }
     },
     {
       "id": "gh-20261216-cavs-major-roster-changes-jarrett-allen-shams",
       "level": "rumor",
       "teams": [
-        "CLE"
+        "CLE",
+        "GSW"
       ],
-      "headline": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者",
-      "headlineEn": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
+      "headline": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者／ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者",
+      "headlineEn": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania / Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania",
       "date": "2026-12-16",
       "sourceName": "HoopsHype",
       "url": "https://www.hoopshype.com/rumors/",
       "reporter": "Shams Charania",
       "category": "トレード",
       "top": false,
-      "summary": "Shams Charania記者は、キャバリアーズのシーズンが今のままの流れで続けば、球団内部でも大きなロスター変更が必要になると理解されていると述べた。ドノバン・ミッチェルを中心に構築し、エバン・モーブリーを信じ続け、ジェームズ・ハーデンには大型契約があるため、リーグ各チームはジャレット・アレンを候補として見ているという。クリーブランドは2月までの間に注目すべきチームの一つだとした。",
-      "summaryEn": "Shams Charania said that if the Cavaliers' season keeps going the way it is, there is an internal understanding that major roster changes will have to come. With Donovan Mitchell as the centerpiece, continued belief in Evan Mobley, and James Harden on a large contract, teams around the league are looking at Jarrett Allen as a candidate. Cleveland is one of the teams to watch between now and February."
+      "summary": "Shams Charania記者は、キャバリアーズのシーズンが今のままの流れで続けば、球団内部でも大きなロスター変更が必要になると理解されていると述べた。ドノバン・ミッチェルを中心に構築し、エバン・モーブリーを信じ続け、ジェームズ・ハーデンには大型契約があるため、リーグ各チームはジャレット・アレンを候補として見ているという。クリーブランドは2月までの間に注目すべきチームの一つだとした。\nShams Charania記者は、ウォリアーズが再び電話をかけ始め、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードの可能性を探っていると述べた。ポルジンギスのNBAキャリアは実質終わっているとみられ、引き取る相手チームは最終的にバイアウトする形になるという。ウォリアーズは満了が近い契約を優先してきた一方、より長期のサラリー負担を引き受けるかどうかが焦点で、その場合はアンソニー・デイビスのような大型案件となり、ジミー・バトラーかドレイモンド・グリーンを軸に1巡目指名権も必要になるとした。",
+      "summaryEn": "Shams Charania said that if the Cavaliers' season keeps going the way it is, there is an internal understanding that major roster changes will have to come. With Donovan Mitchell as the centerpiece, continued belief in Evan Mobley, and James Harden on a large contract, teams around the league are looking at Jarrett Allen as a candidate. Cleveland is one of the teams to watch between now and February.\nShams Charania said the Warriors are back on the phones exploring trade possibilities using Kristaps Porzingis' $20 million contract. Porzingis' NBA career is effectively over, so an acquiring team would ultimately buy him out. Golden State has prioritized expiring contracts, but the question is whether it would take on longer-term salary; a bigger swing, such as for Anthony Davis, would center on Jimmy Butler or Draymond Green and require first-round draft assets.",
+      "roomHeads": {
+        "CLE": "キャバリアーズ、不調続けば大きなロスター変更も　ジャレット・アレンが候補として注視とShams Charania記者",
+        "GSW": "ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者"
+      },
+      "roomHeadsEn": {
+        "CLE": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
+        "GSW": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania"
+      }
     },
     {
       "id": "gh-20261216-alex-sarr-questionable-celtics",
@@ -194,23 +193,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ウィザーズのアレックス・サールは、17日（木）セルティックス戦（米16日）について左足の炎症／痛みで出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後4時45分版）で新たに掲載されたもので、試合は日本時間17日午前9時開始予定となっている。",
       "summaryEn": "Wizards center Alex Sarr has been listed as questionable for Wednesday's game at Boston (Thursday JST) due to left foot inflammation/soreness. He was newly added in the NBA's official injury report (4:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 7 p.m. ET Wednesday."
-    },
-    {
-      "id": "gh-20261216-warriors-shopping-porzingis-contract-shams",
-      "level": "rumor",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ウォリアーズ、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードを再び模索とShams Charania記者",
-      "headlineEn": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania",
-      "date": "2026-12-16",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/rumors/",
-      "reporter": "Shams Charania",
-      "category": "トレード",
-      "top": false,
-      "summary": "Shams Charania記者は、ウォリアーズが再び電話をかけ始め、クリスタプス・ポルジンギスの2,000万ドル契約を使ったトレードの可能性を探っていると述べた。ポルジンギスのNBAキャリアは実質終わっているとみられ、引き取る相手チームは最終的にバイアウトする形になるという。ウォリアーズは満了が近い契約を優先してきた一方、より長期のサラリー負担を引き受けるかどうかが焦点で、その場合はアンソニー・デイビスのような大型案件となり、ジミー・バトラーかドレイモンド・グリーンを軸に1巡目指名権も必要になるとした。",
-      "summaryEn": "Shams Charania said the Warriors are back on the phones exploring trade possibilities using Kristaps Porzingis' $20 million contract. Porzingis' NBA career is effectively over, so an acquiring team would ultimately buy him out. Golden State has prioritized expiring contracts, but the question is whether it would take on longer-term salary; a bigger swing, such as for Anthony Davis, would center on Jimmy Butler or Draymond Green and require first-round draft assets."
     },
     {
       "id": "gh-20261216-rss-espn-2027-draft-lottery-projections",
@@ -2882,4 +2864,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-16T11:21:00+09:00",
   "version": 1
-};
+}
+;
