@@ -1,6 +1,28 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-anthony-davis-trade-end-january-shams",
+   "level": "rumor",
+   "teams": [
+    "WAS",
+    "GSW",
+    "ATL",
+    "TOR"
+   ],
+   "headline": "アンソニー・デイビスのトレード、1月末までの決着見込み　ウォリアーズ／ホークス／ラプターズが主な候補とShams Charania記者",
+   "headlineEn": "Anthony Davis trade expected to be resolved by end of January, with Warriors, Hawks and Raptors leading suitors, per Shams Charania",
+   "date": "2026-12-17",
+   "time": "07:12",
+   "ts": "2026-12-17T07:12:00+09:00",
+   "sourceName": "APHoops",
+   "url": "https://x.com/APH00PS/status/2133306419680051433",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "Shams Charania記者はNBA Todayで、アンソニー・デイビスのトレードは1月末までに決着する見込みだと語った。主な移籍先候補はウォリアーズ、ホークス、ラプターズで、他のチームも様子をうかがっているという。デイビス本人にも行き先について一定の影響力がある見通しとされる。",
+   "summaryEn": "Shams Charania said on NBA Today that an Anthony Davis trade is expected to be resolved by the end of January. The Warriors, Hawks and Raptors are the leading suitors, with other teams also monitoring the situation. Davis himself is expected to have some influence over his destination."
+  },
+  {
    "id": "gh-20261217-quinten-post-questionable-heat-ankle",
    "level": "official",
    "teams": [
@@ -2714,6 +2736,7 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T07:07:07+09:00",
+ "updatedAt": "2026-12-17T07:16:54+09:00",
  "version": 1
-};
+}
+;
