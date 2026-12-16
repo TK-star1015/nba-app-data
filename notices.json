@@ -1,6 +1,14 @@
 {
- "updatedAt": "2026-12-08T22:41:00+09:00",
+ "updatedAt": "2026-12-17T00:50:00+09:00",
  "notices": [
+  {
+   "id": "n20261217-trade-page",
+   "date": "2026-12-17",
+   "title": "トレード専用ページを作りました",
+   "titleEn": "A dedicated trade page is here",
+   "body": "トレードの噂と案を、各メディア別にまとめた専用ページを作りました。TOP NEWSの下の「トレード噂・案」から開けます。噂は琥珀、案は青で区別しています。ページ上部には「全チームのサラリー・資産・ルール」もあります。表示が古いままのときは、アプリを一度閉じて開き直してください。",
+   "bodyEn": "Trade rumors and proposals, grouped by media, from the \"Trade rumors & ideas\" window under TOP NEWS. Rumors are amber, ideas are blue. Every team's salary, assets and rules are at the top of the page. If things look out of date, close and reopen the app."
+  },
   {
    "id": "n20261208-room-density",
    "date": "2026-12-08",
