@@ -315,8 +315,8 @@
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": true,
-   "summary": "ポートランドのデイミアン・リラードは、2025年に問題となったのと同じ右ふくらはぎに新たな血栓ができている可能性について、NBAの出場可否審査パネル（fitness to play panel）の審査を受けていると、関係者の話としてShams CharaniaがESPNに伝えた。リラードはほぼ直近3週間欠場が続いており、関係者全員が慎重を期す中、クリアランスの判断は近く出る見込みだという。CharaniaはNBA Todayで、リラード側とブレイザーズにはふくらはぎに問題はなく最終的に大丈夫だろうとの楽観がある一方、複数の専門医の診察や多くの画像検査を経る過程だと述べたという。リラード本人はXで「この件は自分で話す。みんな一番乗りしたがっている」と投稿し、報道に反発する姿勢を示した。",
-   "summaryEn": "Portland's Damian Lillard is under review by the NBA's fitness-to-play panel for the possibility of a new blood clot in the same right calf that was an issue in 2025, sources told ESPN's Shams Charania. Lillard has missed nearly the last three weeks, and a decision on his clearance is expected soon as all parties exercise caution. Charania also said on NBA Today that there is optimism within Lillard's camp and the Blazers that he has no issue in that calf and will end up being fine, though the process has involved multiple specialists and extensive imaging. Lillard pushed back on X, writing that he would speak for himself on the matter and suggesting reporters were pressed to be first.",
+   "summary": "ポートランドのデイミアン・リラードは、2025年に問題となったのと同じ右ふくらはぎに新たな血栓ができている可能性について、NBAの出場可否審査パネル（fitness to play panel）の審査を受けていると、関係者の話としてShams CharaniaがESPNに伝えた。リラードはほぼ直近3週間欠場が続いており、関係者全員が慎重を期す中、クリアランスの判断は近く出る見込みだという。CharaniaはNBA Todayで、リラード側とブレイザーズにはふくらはぎに問題はなく最終的に大丈夫だろうとの楽観がある一方、複数の専門医の診察や多くの画像検査を経る過程だと述べたという。リラード本人はXで「この件は自分で話す。みんな一番乗りしたがっている」と投稿し、報道に反発する姿勢を示した。その後リラードは試合前の取材で、血栓はないと主張し、血液検査・超音波・CT検査や専門医の診察を受けたうえで「出場する準備はできている」「守られる必要はない」と述べたとESPNとAP通信が伝えた。",
+   "summaryEn": "Portland's Damian Lillard is under review by the NBA's fitness-to-play panel for the possibility of a new blood clot in the same right calf that was an issue in 2025, sources told ESPN's Shams Charania. Lillard has missed nearly the last three weeks, and a decision on his clearance is expected soon as all parties exercise caution. Charania also said on NBA Today that there is optimism within Lillard's camp and the Blazers that he has no issue in that calf and will end up being fine, though the process has involved multiple specialists and extensive imaging. Lillard pushed back on X, writing that he would speak for himself on the matter and suggesting reporters were pressed to be first.Lillard later insisted in a pregame media session that he does not have a blood clot, saying he has undergone blood tests, ultrasounds, CT scans and specialist visits and is ready to play, adding that he does not need to be protected, according to ESPN and the Associated Press.",
    "related": [
     {
      "label": "Hoops Rumors",
@@ -329,6 +329,10 @@
     {
      "label": "NBC Sports",
      "url": "https://www.nbcsports.com/nba/news/damian-lillards-return-reportedly-under-review-due-to-blood-clot-in-calf"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot"
     }
    ]
   },
@@ -2629,6 +2633,6 @@
   "gh-20261211-nets-pelicans-murphy-poole-trade",
   "gh-20261215-rss-cavaliers-notes-mobley"
  ],
- "updatedAt": "2026-12-16T12:51:50+09:00",
+ "updatedAt": "2026-12-16T13:40:00+09:00",
  "version": 1
 }
