@@ -1,6 +1,22 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261217-feature-las-vegas-expansion-fos",
+      "level": "feature",
+      "teams": [],
+      "headline": "ラスベガス拡張はローリー夫妻へ、総額130億ドルで来週承認投票　シアトルは合意まだとFront Office Sports特集",
+      "headlineEn": "Las Vegas expansion headed to the Lauries in $13B deal with vote next week, while Seattle deal is not set, Front Office Sports feature",
+      "date": "2026-12-17",
+      "time": "08:28",
+      "ts": "2026-12-17T08:28:12+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/sources-no-deal-set-seattle-nba-expansion-franchise/",
+      "category": "話題",
+      "top": false,
+      "summary": "Front Office Sportsが、ラスベガスとシアトルの拡張を巡る現在地を伝えた。ラスベガスはナンシー・ウォルトン・ローリー氏と夫ビル氏のグループが獲得する見込みで、総額は拡張料105億ドルと新アリーナ25億ドルを合わせて130億ドル、NBA理事会は来週に承認投票を行う。シルバー総裁は、アリーナがほぼNBA仕様のシアトルより、新アリーナ建設が必要なラスベガスを優先して進めてきたと説明している。一方シアトルは、ホロウェイ氏のグループが有力ながら合意はまだまとまっておらず、協議は60億〜70億ドルの範囲で行われてきたという。両チームとも2029-30シーズンの開始が目標とされる。",
+      "summaryEn": "Front Office Sports reports on where Las Vegas and Seattle expansion stand. Las Vegas is expected to go to Nancy Walton Laurie and her husband Bill, at a total cost of $13 billion — a $10.5 billion expansion fee plus $2.5 billion for a new arena — with the Board of Governors set to vote next week. Commissioner Adam Silver has said Las Vegas was prioritized over Seattle because Seattle's arena is essentially NBA-ready, while Las Vegas needs a new building. Seattle, meanwhile, has no finalized deal despite Samantha Holloway's group being the frontrunner, with discussions said to have been in the $6 billion to $7 billion range. Both teams are targeted to begin play in 2029-30."
+    },
+    {
       "id": "gh-20261217-lakers-doncic-banner-crypto-arena",
       "level": "reported",
       "teams": [
@@ -2851,6 +2867,7 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T14:52:00+09:00",
+  "updatedAt": "2026-12-17T15:21:52+09:00",
   "version": 1
-};
+}
+;
