@@ -2717,6 +2717,25 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261218-stephen-curry-elbow-play-through-pain-shams",
+   "level": "reported",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、右肘の腫れと痛みを抱えて出場を続ける計画とShams Charania記者　次戦は19日（土）ラプターズ戦",
+   "headlineEn": "Stephen Curry plans to play through right elbow swelling and pain, per Shams Charania; next chance Friday vs. Raptors",
+   "date": "2026-12-18",
+   "time": "06:05",
+   "ts": "2026-12-18T06:05:55+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/shams-stephen-curry-elbow-to-play-through-pain",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": false,
+   "summary": "ESPNのShams Charania記者によると、ウォリアーズのステフィン・カリーはシュートする右肘に腫れと長引く痛みを抱えている。カリーは17日（木）のペイサーズ戦を欠場したが、ウォリアーズは痛みを抱えながら出場を続ける計画だという。次に出場できるのは19日（土）のラプターズ戦になる。",
+   "summaryEn": "According to ESPN's Shams Charania, Warriors star Stephen Curry is dealing with swelling and nagging pain in his right shooting elbow. Curry missed Wednesday's loss to the Pacers, but Golden State plans for him to play through the injury. His next chance to suit up comes Friday against the Raptors."
   }
  ],
  "retracted": [
@@ -2774,6 +2793,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T06:10:14+09:00",
+ "updatedAt": "2026-12-18T06:25:03+09:00",
  "version": 1
 }
