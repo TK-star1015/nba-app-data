@@ -2,6 +2,312 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261216-gossip-randle-pass-fan",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "DET"
+      ],
+      "headline": "ジュリアス・ランドル、誤ったパスが最前列の女性ファンの顔を直撃　鼻血に「なぜ声をかけない」と批判も",
+      "headlineEn": "Julius Randle's errant pass bloodies a courtside fan, drawing criticism",
+      "summary": "ピストンズ戦でジュリアス・ランドルのパスが最前列の女性ファンの顔に当たり、鼻血を流す様子が拡散した。ランドルがすぐに声をかけなかったことへの批判も出ている。",
+      "summaryEn": "Julius Randle's pass hit a courtside fan in the face during the Pistons game, leaving her with a bloody nose in a viral clip. Some fans also criticized Randle for not checking on her right away.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T13:15:00+09:00",
+      "sourceName": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/amp/sports/bizarre-scenes-julius-randles-errant-pass-leaves-courtside-fan-bloodied-during-nets-vs-pistons-nba-game-video-goes-viral",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261215-kings-interest-aaron-gordon-stein",
+      "level": "rumor",
+      "teams": [
+        "SAC",
+        "DEN"
+      ],
+      "headline": "キングス、ナゲッツのアーロン・ゴードンに関心か　パワーフォワード補強を狙う",
+      "headlineEn": "Kings have registered interest in Nuggets' Aaron Gordon",
+      "date": "2026-12-15",
+      "time": "23:32",
+      "ts": "2026-12-15T23:32:30+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "キングスがナゲッツのアーロン・ゴードンに関心を示したチームの一つだと、マーク・スタイン記者が報じた。キングスはパワーフォワードの補強を狙い、過去1週間でジュリアス・ランドルやナズ・リードとも名前が挙がっている。ナゲッツは2月11日のトレード期限までに何らかの動きをすると見られているが、ゴードンのような主力スターターを出すかは不明だ。",
+      "summaryEn": "The Kings are among the teams to have expressed interest in Nuggets forward Aaron Gordon, Marc Stein reports. Sacramento is looking to upgrade at power forward and has also been connected to Julius Randle and Naz Reid within the past week. Denver is increasingly viewed as likely to make a move before the February 11 deadline, but whether it would involve a starter like Gordon remains unclear."
+    },
+    {
+      "id": "gh-20261215-allstar-2027-us-vs-world-format",
+      "level": "reported",
+      "teams": [],
+      "headline": "2027年NBAオールスター、米国対世界方式が継続　ライジングスターズはルーキー対2年目に復活",
+      "headlineEn": "2027 NBA All-Star to keep U.S. vs. World format; Rookies vs. Sophomores returns",
+      "date": "2026-12-15",
+      "time": "22:47",
+      "ts": "2026-12-15T22:47:49+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-announces-return-of-us-vs-world-tournament-and-rookies-vs-sophomores-game-at-2027-all-star-weekend-134749328.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは2027年オールスター（フェニックス開催）で、米国対世界のトーナメント方式を2年連続で採用すると発表した。ライジングスターズは、2011年以来となるルーキー対2年目の形式が復活し、10人ずつの2チームが10分×4ピリオドで対戦する。オールスターは2月21日（米国時間）、ライジングスターズは2月19日（米国時間）に開催される。",
+      "summaryEn": "The NBA announced the U.S. vs. World tournament format will return for the 2027 All-Star Game in Phoenix for a second year. The Rising Stars game will revive the Rookies vs. Sophomores format for the first time since 2011, with two 10-player teams playing four 10-minute periods. The All-Star Game is Feb. 21 and Rising Stars Feb. 19 (U.S. time)."
+    },
+    {
+      "id": "gh-20261215-2027-all-star-voting-open",
+      "level": "reported",
+      "teams": [],
+      "headline": "2027年NBAオールスターのファン投票が開始、1月19日（米国時間）まで",
+      "headlineEn": "Voting open for 2027 NBA All-Star Game starters through Jan. 19",
+      "date": "2026-12-15",
+      "time": "22:08",
+      "ts": "2026-12-15T22:08:50+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/2027-nba-star-voting-open-130850254.html",
+      "category": "話題",
+      "top": false,
+      "summary": "2027年NBAオールスターゲームのスターターを選ぶファン投票が始まった。投票は1月19日（米国時間）まで、NBAアプリまたはNBA.com/voteでNBA IDを使って1日1回行える。試合は2027年2月21日にフェニックスのモーテージ・マッチアップ・センターで、USA対ワールド形式で行われる。",
+      "summaryEn": "Fan voting is open for the 2027 NBA All-Star Game starters and runs through Jan. 19 on the NBA App or at NBA.com/vote, with one ballot per day using an NBA ID. The game will be played Feb. 21, 2027, at Mortgage Matchup Center in Phoenix in a USA vs. World format."
+    },
+    {
+      "id": "gh-20261215-rss-88-players-newly-trade-eligible",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "今オフFA契約の88選手がトレード可能に、12月15日で解禁",
+      "headlineEn": "88 players who signed as free agents this offseason are now eligible to be traded",
+      "date": "2026-12-15",
+      "time": "21:30",
+      "ts": "2026-12-15T21:30:07+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/88-nba-players-newly-eligible-to-be-traded.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "12月15日となり、今オフにFAとして契約した88選手が正式にトレード可能になったとHoops Rumorsが数えた。新しくトレード可能になった選手の一覧をまとめた記事で、今季移籍する見込みがほぼない選手も多く含まれている。",
+      "summaryEn": "December 15 has arrived, and by Hoops Rumors' count, 88 players who signed as free agents this offseason have officially become eligible to be traded. The article lists the newly trade-eligible players, many of whom almost certainly are not going anywhere this season."
+    },
+    {
+      "id": "gh-20261215-rss-davis-irving-trade-predictions",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "WAS",
+        "DAL"
+      ],
+      "headline": "アンソニー・デイビスやカイリー・アービングは移籍するか、トレード期限前の主要7選手の去就を予想",
+      "headlineEn": "Will Anthony Davis or Kyrie Irving be traded? Predicting 7 major trade decisions",
+      "date": "2026-12-15",
+      "time": "20:06",
+      "ts": "2026-12-15T20:06:48+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/anthony-davis-move-predicting-7-110648067.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "USA TODAY Sportsの分析記事は、アンソニー・デイビスやカイリー・アービングがトレードされるかどうかを含め、トレード期限を前に主要7選手の去就を予想している。確定した動きではなく、期限前の見通しを整理した内容である。",
+      "summaryEn": "A USA TODAY Sports analysis predicts the futures of seven major players ahead of the trade deadline, including whether Anthony Davis or Kyrie Irving will be traded. It is a look ahead at possible decisions, not a report of completed moves."
+    },
+    {
+      "id": "gh-20261215-sixers-anthony-davis-team-to-watch",
+      "level": "rumor",
+      "teams": [
+        "PHI",
+        "WAS"
+      ],
+      "headline": "76ersもアンソニー・デイビスのトレード市場で注目チームに浮上か",
+      "headlineEn": "Sixers emerge as team to watch for Anthony Davis trade",
+      "date": "2026-12-15",
+      "time": "15:08",
+      "ts": "2026-12-15T15:08:51+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288840/Sixers-Emerge-As-Team-To-Watch-For-Anthony-Davis-Trade",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "マーク・スタイン記者によると、76ersがアンソニー・デイビス獲得に動く可能性のある「注目チーム」として浮上した。サラリーを合わせる材料としてジョエル・エンビードを出す案が考えられるが、エンビードの契約はプレーヤーオプションで1年長く、ウィザーズは引き受ける対価に1巡目指名権2本を求めると見られている。76ersがトレード可能な1巡目指名権は2033年の1本のみとされる。その後、ニック・ナースHCは17日（木）、76ersがエンビードのトレードを検討しているという見方を否定し、「スター選手は毎季あらゆるトレードの噂に名前が挙がる」と語った。",
+      "summaryEn": "According to Marc Stein, the 76ers have emerged as a team to watch for a potential Anthony Davis trade. Joel Embiid could be offered as a salary match, though his deal runs an extra year due to a player option, and the Wizards are believed to want two first-round picks to take on his contract. Philadelphia has only one tradeable first-round pick, in 2033. Head coach Nick Nurse later dismissed the idea that the 76ers are looking to trade Embiid on Wednesday, noting that all kinds of stars are included in trade rumors every season.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261215-collin-gillespie-ankle-exit-hawks",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "コリン・ギレスピー、右足首を痛めてホークス戦を途中退場　ブッカーは数試合欠場の見通し",
+      "headlineEn": "Collin Gillespie exits vs. Hawks with right ankle injury; Booker expects him to miss a few games",
+      "date": "2026-12-15",
+      "time": "14:25",
+      "ts": "2026-12-15T14:25:41+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/collin-gillespie-ankle-scores-25-points-vs-atl",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのコリン・ギレスピーは15日（火）のホークス戦終盤、右足首を痛めて途中退場した。25得点・3ポイント7本を記録していた。デビン・ブッカーは、ギレスピーが数試合欠場することになるとの見通しを示した。正式な離脱期間は示されていない。",
+      "summaryEn": "Suns guard Collin Gillespie exited late in Monday's game against Atlanta with a right ankle injury after scoring 25 points with seven three-pointers. Devin Booker said he expects Gillespie to miss a few games. No official timeline has been given."
+    },
+    {
+      "id": "gh-20261215-luka-doncic-workout-road-trip",
+      "level": "reported",
+      "category": "怪我",
+      "teams": [
+        "LAL",
+        "GSW"
+      ],
+      "minor": true,
+      "headline": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待／ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ",
+      "headlineEn": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip / Draymond Green received injection for right shoulder, plans to play through pain",
+      "date": "2026-12-15",
+      "time": "13:55",
+      "ts": "2026-12-15T13:55:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html",
+      "reporter": "Dan Woike",
+      "summary": "レイカーズのルカ・ドンチッチは、ふくらはぎの打撲で2試合連続で欠場した。ワークアウトを行う予定で、J・J・レディックHCは、17日（木）からの3連戦の遠征中に復帰できることに期待を示している。遠征はウルブズとの2試合とナゲッツ戦で構成される。\nウォリアーズのドレイモンド・グリーンは、2試合の欠場から復帰した後、右肩の負傷について週末に注射を受けたと明かした。肩は先週の試合前に固まり、その後悪化したという。グリーンは完治していないと認めつつ、痛みの管理が中心の段階として出場を続ける意向を示した。",
+      "summaryEn": "Lakers star Luka Doncic missed a second consecutive game due to a calf contusion. He is scheduled to work out on Tuesday, and head coach JJ Redick said the team is hopeful he will play during the upcoming three-game road trip, which includes two games in Minnesota and a visit to Denver.\nWarriors forward Draymond Green said after returning from a two-game absence that he received an injection over the weekend for his right shoulder, which had locked up before a game last week and worsened afterward. Green said the issue has not cleared up, but described it as pain management and said he intends to play through it.",
+      "top": false,
+      "roomHeads": {
+        "LAL": "ルカ・ドンチッチ、ふくらはぎ打撲で2試合連続欠場　遠征中の復帰に期待",
+        "GSW": "ドレイモンド・グリーン、右肩に注射を受け復帰　完治しておらず痛みと付き合いながら出場へ"
+      },
+      "roomHeadsEn": {
+        "LAL": "Luka Doncic misses second straight game with calf contusion; Lakers hopeful he returns on road trip",
+        "GSW": "Draymond Green received injection for right shoulder, plans to play through pain"
+      }
+    },
+    {
+      "id": "gh-20261215-pj-washington-hand-xray-negative",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "P.J.・ワシントン、左手のX線検査は陰性　バックス戦の小競り合いで退場後",
+      "headlineEn": "P.J. Washington's left-hand X-rays come back negative after ejection vs. Bucks",
+      "date": "2026-12-15",
+      "time": "13:00",
+      "ts": "2026-12-15T13:00:50+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/x-rays-negative-on-p-j-washingtons-hand",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのP.J.・ワシントンは、バックス戦終盤にライアン・ロリンズとの小競り合いで退場した後、左手のX線検査を受け、結果は陰性だった。次戦ネッツ戦に向けたインジャリーレポートで出場可否の見通しがより明確になる見込み。",
+      "summaryEn": "Mavericks forward P.J. Washington had X-rays on his left hand after being ejected late against the Bucks following a scuffle with Ryan Rollins, and the results came back negative. The injury report ahead of the next game against the Nets should clarify his status."
+    },
+    {
+      "id": "gh-20261215-rss-southwest-notes-cisse-coward",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL",
+        "MEM"
+      ],
+      "headline": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」／セドリック・カワード、自己最多44得点でオールスター候補論も",
+      "headlineEn": "Moussa Cisse not looking for \"handouts\" amid limited role / Cedric Coward scores career-high 44 as All-Star case builds",
+      "date": "2026-12-15",
+      "time": "12:44",
+      "ts": "2026-12-15T12:44:23+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-cisse-rockets-coward-gillespie.html",
+      "category": "分析",
+      "top": false,
+      "summary": "マーベリックスのムーサ・シセは今季13試合で合計45分しか出場しておらず、昨季の平均13.9分から大きく減っている。シセは「施しは求めていない」としつつ、ここまで出場が少ないとは想定していなかったと語った。ダスティ・メイHCは、フロントコートの層の厚さによるもので、シセ自身の問題ではないと説明した。\nグリズリーズのセドリック・カワードは15日（火）のウォリアーズ戦で自己最多の44得点を記録し、135-129の勝利に貢献した。地元紙のコラムニストは、カワードが今冬のオールスター候補の議論に入るべきだと主張している。",
+      "summaryEn": "Mavericks big man Moussa Cisse has played just 45 total minutes across 13 appearances this season, down sharply from 13.9 minutes per game last season. Cisse said he is not looking for \"handouts\" but admitted he was not necessarily expecting to play so infrequently. Head coach Dusty May said the limited role is more about Dallas' frontcourt depth than anything Cisse is doing wrong.\nGrizzlies forward Cedric Coward scored a career-high 44 points in Monday's 135-129 win over Golden State. A local columnist contends Coward should at least be part of the All-Star conversation this winter.",
+      "roomHeads": {
+        "DAL": "ムーサ・シセ、出場機会の少なさに「施しは求めていない」",
+        "MEM": "セドリック・カワード、自己最多44得点でオールスター候補論も"
+      },
+      "roomHeadsEn": {
+        "DAL": "Moussa Cisse not looking for \"handouts\" amid limited role",
+        "MEM": "Cedric Coward scores career-high 44 as All-Star case builds"
+      }
+    },
+    {
+      "id": "gh-20261215-mohamed-diawara-calf-will-not-return-rockets",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "モハメド・ディアワラ、左ふくらはぎの負傷でロケッツ戦は戻らず　前半8分で途中退場",
+      "headlineEn": "Mohamed Diawara will not return vs. Rockets with left calf injury after eight first-half minutes",
+      "date": "2026-12-15",
+      "time": "12:31",
+      "ts": "2026-12-15T12:31:04+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/mohamed-diawara-calf-will-not-return-monday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ニックスのモハメド・ディアワラは15日（火）のロケッツ戦、前半に8分間出場した後、左ふくらはぎの負傷でこの試合には戻らないことが決まった。負傷の程度はまだ明らかになっていない。",
+      "summaryEn": "Knicks forward Mohamed Diawara played eight minutes in the first half of Monday's game against the Rockets before being shut down with a left calf injury and ruled out for the remainder of the game. The severity of the injury remains unclear."
+    },
+    {
+      "id": "gh-20261215-darryn-peterson-limps-locker-room-timberwolves",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ダリン・ピーターソン、鼠径部の張りで1〜2週間の離脱見込み　右内転筋の負傷で途中退場",
+      "headlineEn": "Darryn Peterson expected to miss 1-2 weeks with strained groin after exiting vs. Timberwolves",
+      "date": "2026-12-15",
+      "time": "12:04",
+      "ts": "2026-12-15T12:04:51+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/darryn-peterson-injury-wont-return-monday-543655",
+      "reporter": "Ben Anderson",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジャズのダリン・ピーターソンは15日（火）のティンバーウルブズ戦第2クオーターに足を引きずってロッカールームへ下がり、右内転筋の負傷でこの試合には戻らないことが決まった。その後の報道では鼠径部の張りとされ、1〜2週間の離脱が見込まれている。",
+      "summaryEn": "Jazz rookie Darryn Peterson limped to the locker room in the second quarter of Monday's game against the Timberwolves and was ruled out for the remainder of the game with a right adductor injury. He is now expected to miss one to two weeks with a strained groin, according to Tim MacMahon of ESPN.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-14/darryn-peterson-adductor-will-not-return-monday"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50790557/sources-jazz-rookie-peterson-1-2-weeks-groin-injury"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261215-jalen-brunson-wrist-locker-room-rockets",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、左手首を痛めた様子で途中退場もロケッツ戦に復帰",
+      "headlineEn": "Jalen Brunson returns vs. Rockets after briefly heading to locker room with wrist issue",
+      "date": "2026-12-15",
+      "time": "11:29",
+      "ts": "2026-12-15T11:29:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jalen-brunson-news-cleared-to-return-543651",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジェイレン・ブランソンは15日（火）のロケッツ戦で左手首を痛めた様子を見せてロッカールームへ下がったが、その後試合に復帰した。試合前は左手首の痛みで出場微妙とされながら出場可能となっていた。",
+      "summaryEn": "Jalen Brunson briefly went to the locker room during Monday's game against the Rockets after appearing to hurt his wrist, but he has since returned to the game. He had been cleared to play through left wrist soreness before tipoff.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/jalen-brunson-injury-heads-to-locker-room-monday-543650"
+        }
+      ]
+    },
+    {
       "id": "gh-20261215-jaren-jackson-jr-available-timberwolves",
       "level": "official",
       "teams": [
