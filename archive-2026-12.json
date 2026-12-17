@@ -2,6 +2,215 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261216-rss-espn-trade-eligible-players",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ボビー・マークス記者、2026-27季にトレード可能な全選手と移籍できない選手を一覧化",
+      "headlineEn": "Bobby Marks lists every player eligible to be traded in 2026-27",
+      "date": "2026-12-16",
+      "time": "05:14",
+      "ts": "2026-12-16T05:14:37+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams",
+      "reporter": "Bobby Marks",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのボビー・マークス記者が、トレードシーズンの本格化を受けて2026-27季にトレード可能な選手と、移籍できない選手を全チーム分一覧化した。12月15日の解禁で多くの今オフFA契約選手が動かせるようになった。",
+      "summaryEn": "With trade season underway, ESPN's Bobby Marks listed every player who can and cannot be moved in 2026-27, after the Dec. 15 date made many offseason free-agent signings trade-eligible."
+    },
+    {
+      "id": "gh-20261216-kings-chris-kelly-stake-sale",
+      "level": "rumor",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キングスの少数株主クリス・ケリー、保有株5％の売却へ　売却支援にガラティオトを起用か",
+      "headlineEn": "Kings minority owner Chris Kelly selling 5% stake, hires Galatioto Sports Partners",
+      "date": "2026-12-16",
+      "time": "04:54",
+      "ts": "2026-12-16T04:54:44+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-minority-shareholder-selling-5-stake-in-team.html",
+      "reporter": "Scott Soshnick, Kurt Badenhausen",
+      "category": "話題",
+      "top": false,
+      "summary": "元Facebook幹部のクリス・ケリーが、キングスの少数株主として保有する株式5％の売却を進めており、売却支援にガラティオト・スポーツ・パートナーズを起用したとSporticoが複数の関係者の話として報じた。ケリーは球団の経営委員会メンバーで、売却時にはその席も株式とともに移る。Sporticoは10月時点でキングスの球団価値を57億1000万ドル（リーグ16位）と推定している。",
+      "summaryEn": "Former Facebook executive Chris Kelly is selling his 5% minority stake in the Kings and has hired Galatioto Sports Partners to facilitate the sale, multiple sources told Sportico. Kelly sits on the Kings' executive board, and his board seat will transfer with his shares. Sportico estimated the Kings' value at $5.71 billion in October, ranking 16th among NBA teams."
+    },
+    {
+      "id": "gh-20261216-rss-cavs-rumors-thibodeau-harden",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "トム・シボドー、キャバリアーズHC職が空けば関心か　ナズ・リードとジェイレン・スミスは補強候補として監視か",
+      "headlineEn": "Tom Thibodeau could have interest in Cavaliers coaching job if it opens; Naz Reid, Jalen Smith on Cleveland's radar",
+      "date": "2026-12-16",
+      "time": "04:09",
+      "ts": "2026-12-16T04:09:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavs-rumors-thomas-watson-thibodeau-allen-more.html",
+      "reporter": "Chris Fedor",
+      "category": "トレード",
+      "top": false,
+      "summary": "キャバリアーズの地元記者クリス・フェダーによると、トム・シボドーはキャバリアーズのヘッドコーチ職が空けば関心を示す可能性が高いという。シボドーは10月にチーム周辺に姿を見せており、ドノバン・ミッチェルや首席アシスタントのジョニー・ブライアントと縁がある。ただしシーズン途中の交代でも、外部からの後任招聘は春まで見送られる可能性も指摘されている。またフェダーはポッドキャストで、ナズ・リードとジェイレン・スミスがキャバリアーズの補強候補として監視されており、球団内にはジェームズ・ハーデンとの関係を見直すべきか疑問視する声もあると語った。ケニー・アトキンソンHCは5人目の先発枠を「流動的」とし、不調脱出へさまざまな起用を試す考えを示している。",
+      "summaryEn": "Tom Thibodeau would likely have interest in the Cavaliers' head coaching job if it were to become available, according to Chris Fedor of Cleveland.com. Thibodeau spent time around the team in October and has ties to Donovan Mitchell and lead assistant Johnnie Bryant, though even an in-season change might not bring an outside replacement until the spring. Fedor also said on a podcast that Naz Reid and Jalen Smith have been on Cleveland's radar as big-man targets, and that some inside the organization are wondering whether the team should move on from James Harden. Head coach Kenny Atkinson, meanwhile, called the fifth starting spot \"fluid\" as the Cavs try to break out of their slump."
+    },
+    {
+      "id": "gh-20261216-cj-mccollum-calf-reevaluated-10-14-days",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "CJ・マッカラム、バスケットボール活動再開　左ふくらはぎ負傷、10〜14日後に再評価",
+      "headlineEn": "CJ McCollum progresses to basketball activities, to be re-evaluated in 10-14 days",
+      "date": "2026-12-16",
+      "time": "03:49",
+      "ts": "2026-12-16T03:49:23+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/cj-mccollum-injury-progressing-in-recovery-543802",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスは米15日、左ふくらはぎの肉離れで離脱中のCJ・マッカラムがバスケットボール活動を再開できる段階まで回復したと発表した。約10〜14日後に再評価し、その時点で経過を公表する予定。マッカラムは11月15日のバックス戦で負傷し、以来欠場が続いている。",
+      "summaryEn": "The Hawks announced Tuesday that CJ McCollum, sidelined by a left calf strain, has progressed to basketball activities. He will be re-evaluated in approximately 10 to 14 days, with an update to follow at that time. McCollum sustained the injury on Nov. 15 at Milwaukee and has been out since.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4q6h7s6ms2v"
+        }
+      ],
+      "reporter": "Michael Scotto"
+    },
+    {
+      "id": "gh-20261216-dailyn-swain-assigned-windy-city-bulls",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "デイリン・スウェイン、Gリーグのウィンディシティ・ブルズへ派遣　リコールから2日で再び",
+      "headlineEn": "Dailyn Swain assigned to G League's Windy City Bulls, two days after recall",
+      "date": "2026-12-16",
+      "time": "03:22",
+      "ts": "2026-12-16T03:22:18+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dailyn-swain-news-assigned-to-g-league-on-tuesday-543801",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズのデイリン・スウェインはGリーグのウィンディシティ・ブルズへ派遣された。リコールから2日での再派遣で、当面はGリーグでの出場機会を積む形とみられる。今季は両レベルを行き来している。",
+      "summaryEn": "The Bulls assigned Dailyn Swain to the G League's Windy City Bulls, just two days after recalling him. He is expected to get developmental minutes there rather than a regular NBA role for now, having moved between the two levels frequently this season."
+    },
+    {
+      "id": "gh-20261216-evan-mobley-questionable-illness-spurs",
+      "level": "official",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "エバン・モーブリー、16日（水）スパーズ戦は出場微妙　体調不良",
+      "headlineEn": "Evan Mobley questionable Tuesday vs. Spurs due to illness",
+      "date": "2026-12-16",
+      "time": "02:45",
+      "ts": "2026-12-16T02:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_12_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "キャバリアーズのエバン・モーブリーは、16日（水）スパーズ戦（米15日）について体調不良で出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後0時45分版）で新たに掲載されたもので、試合は日本時間16日午前10時開始予定となっている。",
+      "summaryEn": "Cavaliers forward Evan Mobley has been listed as questionable for Tuesday's game against San Antonio (Wednesday JST) due to an illness. He was newly added in the NBA's official injury report (12:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 8 p.m. ET Tuesday."
+    },
+    {
+      "id": "gh-20261216-steins-latest-pacers-knicks-nets-bucks",
+      "level": "rumor",
+      "category": "トレード",
+      "teams": [
+        "IND",
+        "NYK",
+        "BKN",
+        "MIL"
+      ],
+      "headline": "ペイサーズ、パスカル・シアカムとアンドリュー・ネムハードへのオファーは想定せず　放出候補はベン・シェパードら2人／ニックスの放出候補はマイルズ・マクブライドとパコム・ダディエか　タイラー・コーレック放出には消極的／ネッツ、トレイ・マーフィーは再建の軸として長期保有の方針か／バックスも期限前に積極的に動く意向か　満了契約は7700万ドル超",
+      "headlineEn": "Pacers not expecting trade offers for Pascal Siakam or Andrew Nembhard; Ben Sheppard among two available / Miles McBride and Pacome Dadiet seen as Knicks' likeliest trade candidates, club reluctant to part with Tyler Kolek / Nets view Trey Murphy III as long-term piece / Bucks intend to be active on trade market with over $77MM in expiring contracts",
+      "date": "2026-12-16",
+      "time": "00:35",
+      "ts": "2026-12-16T00:35:59+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+      "reporter": "Marc Stein",
+      "summary": "マーク・スタイン記者によると、ペイサーズは今季、パスカル・シアカムとアンドリュー・ネムハードへのトレードオファーが来ることは想定していないという。放出可能と見られるのはルーキー契約最終年の2人で、合計1350万ドルを組み合わせてプレーオフ経験のあるベテランウイング獲得を狙う案も検討されている。\nニックスはセンター補強を検討する中で、マイルズ・マクブライドとパコム・ダディエが最も放出の可能性が高い候補とされ、タイラー・コーレックの放出には消極的だという。ネッツはトレイ・マーフィーへの問い合わせが来ても、再建計画の軸として長期保有する方針を崩していないとされる。バックスはタイラー・ヒーロー（3300万ドル）とカイル・クーズマ（2050万ドル）を含む7700万ドル超の満了契約を抱え、期限前に積極的に動く意向だという。オリンピアコスを離れたジョン・コンカーも、注目すべきフリーエージェントとして挙げられている。",
+      "summaryEn": "Marc Stein reports the Pacers do not expect to field trade offers for Pascal Siakam or Andrew Nembhard this season. The two players on expiring rookie-scale deals are considered available, and Indiana has looked into packaging their combined $13.5MM salary to acquire a playoff-tested veteran wing.\nAs the Knicks explore adding a center, Miles McBride and Pacome Dadiet are seen as their most likely trade candidates, while the club is reluctant to part with Tyler Kolek. The Nets have insisted Trey Murphy III is part of their rebuilding plan and view him as a long-term piece. Milwaukee intends to be active on the trade market with over $77MM in expiring contracts, including Tyler Herro ($33MM) and Kyle Kuzma ($20.5MM). Veteran wing John Konchar, who parted ways with Olympiacos last month, is also considered a free agent worth monitoring.",
+      "top": false,
+      "roomHeads": {
+        "IND": "ペイサーズ、パスカル・シアカムとアンドリュー・ネムハードへのオファーは想定せず　放出候補はベン・シェパードら2人",
+        "NYK": "ニックスの放出候補はマイルズ・マクブライドとパコム・ダディエか　タイラー・コーレック放出には消極的",
+        "BKN": "ネッツ、トレイ・マーフィーは再建の軸として長期保有の方針か",
+        "MIL": "バックスも期限前に積極的に動く意向か　満了契約は7700万ドル超"
+      },
+      "roomHeadsEn": {
+        "IND": "Pacers not expecting trade offers for Pascal Siakam or Andrew Nembhard; Ben Sheppard among two available",
+        "NYK": "Miles McBride and Pacome Dadiet seen as Knicks' likeliest trade candidates, club reluctant to part with Tyler Kolek",
+        "BKN": "Nets view Trey Murphy III as long-term piece",
+        "MIL": "Bucks intend to be active on trade market with over $77MM in expiring contracts"
+      }
+    },
+    {
+      "id": "gh-20261216-jalen-brunson-ap-male-athlete-year",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、AP通信の年間最優秀男子選手に選出　ニックスを1973年以来の優勝に導く",
+      "headlineEn": "Jalen Brunson named AP Male Athlete of the Year after leading Knicks to first title since 1973",
+      "date": "2026-12-16",
+      "time": "00:14",
+      "ts": "2026-12-16T00:14:09+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50789260/knicks-star-jalen-brunson-wins-ap-male-athlete-year",
+      "category": "話題",
+      "top": false,
+      "summary": "ニックスのジェイレン・ブランソンが、AP通信の年間最優秀男子選手に選ばれた。NBA選手の受賞は史上6人目。ブランソンは今季、ニックスを1973年以来となる優勝に導いた。",
+      "summaryEn": "Knicks star Jalen Brunson was voted The Associated Press Male Athlete of the Year, becoming just the sixth NBA player to win the honor. Brunson led New York to its first championship since 1973."
+    },
+    {
+      "id": "gh-20261216-rss-bobby-marks-trade-preview-30-teams",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ボビー・マークス記者、全30チームのトレード期限前の優先事項と指名権資産を展望",
+      "headlineEn": "Bobby Marks previews trade priorities, targets and draft assets for all 30 teams",
+      "date": "2026-12-16",
+      "time": "00:11",
+      "ts": "2026-12-16T00:11:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+      "reporter": "Bobby Marks",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのボビー・マークス記者が、トレードシーズンの本格化を受けて全30チームの優先事項、補強ターゲット、ドラフト指名権の資産を整理した展望記事を公開した。ESPN Trade Labによるトレード案も含まれる。",
+      "summaryEn": "ESPN's Bobby Marks examined the top priorities, targets and draft assets for all 30 teams as trade season gets underway, including ESPN Trade Lab proposals."
+    },
+    {
+      "id": "gh-20261216-kawhi-leonard-recalled-raptors-905",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、Gリーグのラプターズ905からリコール　左膝の腫れからの復帰過程",
+      "headlineEn": "Kawhi Leonard recalled from G League's Raptors 905 amid left knee swelling recovery",
+      "date": "2026-12-16",
+      "time": "00:07",
+      "ts": "2026-12-16T00:07:39+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/kawhi-leonard-injury-recalled-monday-543733",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのカワイ・レナードは、Gリーグのラプターズ905からリコールされた。左膝の腫れからの復帰過程で、905では練習の機会を積んだとみられる。復帰時期はまだ示されていない。",
+      "summaryEn": "The Raptors recalled Kawhi Leonard from the G League's Raptors 905. He presumably joined the affiliate for practice reps as he works his way back from swelling in his left knee, with no return date announced yet."
+    },
+    {
       "id": "gh-20261216-gossip-randle-pass-fan",
       "level": "gossip",
       "teams": [
@@ -95,6 +304,108 @@
         "CLE": "Cavaliers could face major roster changes if season keeps going this way, with Jarrett Allen viewed as a candidate, per Shams Charania",
         "GSW": "Warriors back on the phones exploring trades using Kristaps Porzingis' $20 million contract, per Shams Charania"
       }
+    },
+    {
+      "id": "gh-20261216-gossip-evan-turner-roasts-jokic",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "headline": "エバン・ターナー、ジャ・モラントに押されたニコラ・ヨキッチをXでからかう",
+      "headlineEn": "Evan Turner roasts Nikola Jokic on X after Ja Morant altercation",
+      "summary": "ニコラ・ヨキッチとジャ・モラントが終盤の小競り合いで両者退場となった後、エバン・ターナーはXで「兄弟に24時間守ってもらえ。180ポンドの男との取っ組み合いに負けた」とヨキッチをからかった。",
+      "summaryEn": "After Nikola Jokic and Ja Morant were both ejected for a late-game altercation, Evan Turner mocked Jokic on X, writing that he needs his brothers around 24/7 after losing a tussle with a 180-pound man.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T22:22:56+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/evan-turner-roasts-nikola-jokic-after-ja-morant-altercation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-mobley-foster-christmas",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "エバン・モーブリー、里子60人にクリスマスの買い物体験をプレゼント",
+      "headlineEn": "Evan Mobley gives 60 foster children a Christmas shopping experience",
+      "summary": "エバン・モーブリーの財団が第2回「モーブリー・ホリデー・マジック」を開催し、里子60人と家族を招いた。子どもたちは食事と予算のレッスンの後、ウォルマートで自分が欲しいプレゼントを選んだ。",
+      "summaryEn": "Evan Mobley's foundation hosted its second annual Mobley Holiday Magic event for 60 foster children and their families. After dinner and a budgeting lesson, the children picked out gifts they wanted at Walmart.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T21:00:00+09:00",
+      "sourceName": "Fear The Sword",
+      "url": "https://www.fearthesword.com/cavs-features-profiles/55450/cavs-evan-mobley-cleveland-cavaliers-the-mobley-foundation-christmas",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-curry-father-1083",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、父デル・カリーに並ぶ1083試合出場を家族写真で祝う",
+      "headlineEn": "Stephen Curry marks matching father Dell's 1,083 games with family photos",
+      "summary": "ステフィン・カリーは父デル・カリーに並ぶ通算1083試合出場を記念し、幼少期の写真と家族への感謝をInstagramに投稿した。投稿は2時間で11万1000件を超える「いいね」を集めた。",
+      "summaryEn": "Stephen Curry celebrated matching his father Dell Curry with 1,083 career regular-season games by posting childhood photos and a message of thanks to his family on Instagram. The post drew more than 111,000 likes within two hours.",
+      "date": "2026-12-16",
+      "ts": "2026-12-16T10:03:13+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-family-message/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-wembanyama-cartoon-rebound",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "CLE"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、片手でひょいとつかむ「漫画みたいな」リバウンドが話題",
+      "headlineEn": "Victor Wembanyama's effortless one-handed 'cartoonish' rebound goes viral",
+      "summary": "ビクター・ウェンバンヤマはキャバリアーズ戦で、エバン・モーブリーのフリースロー失敗を右手一本で楽々つかむリバウンドを見せた。ボックスアウトを試みたタイリース・プロクターとの身長差も相まって、映像がSNSで拡散した。",
+      "summaryEn": "Victor Wembanyama grabbed an Evan Mobley free-throw miss with one effortless right hand against the Cavaliers. The clip spread on social media, with Tyrese Proctor's box-out attempt barely mattering against the height difference.",
+      "date": "2026-12-16",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/victor_wembanyama_pulls_the_most_cartoonish_rebound_of_all_time/s1_127_44719965",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-pritchard-baby",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ペイトン・プリチャード夫妻に第一子誕生　長女パーカー・マリーちゃん",
+      "headlineEn": "Payton Pritchard and wife Emma welcome first child, daughter Parker Marie",
+      "summary": "セルティックスのペイトン・プリチャードと妻エマさんが、第一子となる長女パーカー・マリーちゃんの誕生を発表した。パーカーちゃんは12月13日に生まれ、夫妻は15日にインスタグラムで報告した。",
+      "summaryEn": "Celtics guard Payton Pritchard and his wife Emma announced the birth of their first child, daughter Parker Marie. Parker was born on Dec. 13, and the couple shared the news on Instagram on Dec. 15.",
+      "date": "2026-12-16",
+      "sourceName": "People",
+      "url": "https://people.com/nba-star-payton-pritchard-wife-emma-welcome-daughter-12384217",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-gossip-curry-coat-drive",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "IND"
+      ],
+      "headline": "ステフィン・カリー、ペイサーズ助監督のコート寄付イベントにサプライズ参加",
+      "headlineEn": "Stephen Curry makes surprise visit to Pacers assistant's coat drive",
+      "summary": "ステフィン・カリーが、インディアナポリスで開かれたペイサーズのロイド・ピアース助監督による第4回コート寄付イベントにサプライズで参加した。イベントには選手やファン、地域のパートナーが集まり、支援を必要とする住民を支えた。",
+      "summaryEn": "Stephen Curry made a surprise visit to Pacers assistant Lloyd Pierce's fourth annual coat drive in Indianapolis. The event brought together players, fans and community partners to support local neighbors in need.",
+      "date": "2026-12-16",
+      "sourceName": "Fieldhouse Files",
+      "url": "https://www.fieldhousefiles.com/p/lloyd-pierce-fourth-annual-coat-drive-assist-from-curry",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261215-kings-interest-aaron-gordon-stein",
