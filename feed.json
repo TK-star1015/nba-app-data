@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-rss-gordon-trade-grades-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "DEN",
+    "LAC"
+   ],
+   "headline": "アーロン・ゴードンのトレード採点、ナゲッツとクリッパーズどちらが得をしたかYahooが検証",
+   "headlineEn": "Aaron Gordon trade grades: Who won the Nuggets-Clippers deal?",
+   "date": "2026-12-17",
+   "time": "12:41",
+   "ts": "2026-12-17T12:41:32+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-grades-won-034132201.html",
+   "category": "分析",
+   "top": false,
+   "summary": "アーロン・ゴードンがクリッパーズへ移籍する5選手のトレードについて、Yahoo Sportsが両チームの採点を行った。ナゲッツとクリッパーズのどちらが得をしたかを検証する分析記事。",
+   "summaryEn": "Yahoo Sports grades the five-player trade sending Aaron Gordon to the Clippers, examining whether the Nuggets or the Clippers came out ahead."
+  },
+  {
    "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
    "level": "reported",
    "teams": [
@@ -2751,6 +2771,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T12:37:00+09:00",
+ "updatedAt": "2026-12-17T12:56:00+09:00",
  "version": 1
 }
