@@ -2640,6 +2640,26 @@
      "url": "https://www.tsn.ca/nba/article/raptors-star-f-barnes-helped-to-locker-room-after-apparent-leg-injury/"
     }
    ]
+  },
+  {
+   "id": "gh-20261217-jimmy-butler-joins-warriors-road-trip-indianapolis",
+   "level": "reported",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ジミー・バトラー、ウォリアーズの遠征に合流　インディアナポリスで個人練習、チーム練習・コンタクト解禁が近づく",
+   "headlineEn": "Jimmy Butler joins Warriors on road trip in Indianapolis, does individual workout as practice clearance nears",
+   "date": "2026-12-17",
+   "time": "11:51",
+   "ts": "2026-12-17T11:51:09+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/jimmy-butler-nearing-return-rejoins-025109916.html",
+   "reporter": "Anthony Slater",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "右膝前十字靱帯断裂から回復中のウォリアーズのジミー・バトラーが、インディアナポリスでの遠征に合流し、17日（木）朝に個人練習を行った。ESPNのアンソニー・スレイター記者によると、バトラーは練習とコンタクトの解禁が近づくにつれてリハビリの強度を上げていく見通しで、モーゼス・ムーディの方が回復はやや先行している。バトラーは1月19日の負傷以来、今季まだ出場していない。",
+   "summaryEn": "Warriors star Jimmy Butler, recovering from a torn right ACL, has joined the team on its road trip in Indianapolis and completed an individual workout on Thursday morning. ESPN's Anthony Slater reported Butler will continue to increase his rehab intensity as he nears clearance for practice and contact, with Moses Moody slightly ahead of him in the rehab timeline. Butler has not played this season since injuring his knee on Jan. 19."
   }
  ],
  "retracted": [
@@ -2697,6 +2717,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T12:07:00+09:00",
+ "updatedAt": "2026-12-17T12:24:00+09:00",
  "version": 1
 }
