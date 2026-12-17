@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-jokic-morant-fined-25k",
+   "level": "reported",
+   "teams": [
+    "DEN",
+    "POR"
+   ],
+   "headline": "ニコラ・ヨキッチとジャ・モラント、小競り合いで各2.5万ドルの罰金　ヨキッチにはフレグラント1も遡及認定",
+   "headlineEn": "Nikola Jokic and Ja Morant fined $25,000 each for altercation; Jokic also assessed retroactive flagrant 1",
+   "date": "2026-12-18",
+   "time": "01:04",
+   "ts": "2026-12-18T01:04:20+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html",
+   "category": "話題",
+   "top": false,
+   "summary": "NBAは、ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントに各2.5万ドルの罰金を科したと発表した。両者は16日（水）のポートランド戦第4クォーター残り2分45秒に小競り合いを起こし、ブレイザーズのベンチ付近までなだれ込んで退場となっていた。ヨキッチについては、その直前にモラントを蹴ったプレーにフレグラント・ファウル1が遡及して認定された。",
+   "summaryEn": "The NBA fined Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant $25,000 each for their involvement in an on-court altercation during Tuesday's game in Portland. The two grabbed and shoved one another with 2:45 left in the fourth quarter, spilling into the Blazers' bench area before both were ejected. Jokic was also retroactively assessed a flagrant foul 1 for kicking Morant below the belt moments earlier."
+  },
+  {
    "id": "gh-20261217-brad-stevens-celtics-extension",
    "level": "reported",
    "teams": [
@@ -2670,6 +2689,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T23:51:44+09:00",
+ "updatedAt": "2026-12-18T01:05:53+09:00",
  "version": 1
 };
