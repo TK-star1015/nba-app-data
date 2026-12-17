@@ -1,6 +1,46 @@
 {
   "articles": [
     {
+      "id": "gh-20261217-clippers-veterans-calls-nuggets-fischer-stein",
+      "level": "rumor",
+      "teams": [
+        "LAC",
+        "DEN"
+      ],
+      "headline": "クリッパーズ、契約満了間近のベテランへの問い合わせ増加　ナゲッツと2〜3人の枠組み協議かとJake Fischer／Marc Stein記者",
+      "headlineEn": "Clippers receiving more calls on expiring veterans, have discussed two- or three-player frameworks with Nuggets, per Jake Fischer and Marc Stein",
+      "date": "2026-12-17",
+      "time": "10:02",
+      "ts": "2026-12-17T10:02:43+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/clippers-taking-calls-on-veterans-have-engaged-with-nuggets.html",
+      "reporter": "Jake Fischer / Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリッパーズは契約満了間近のベテラン選手たちへのトレード問い合わせが増えているとJake Fischer記者が伝えた。Marc Stein記者によるとナゲッツが特に積極的に接触し、デリック・ジョーンズJr.、クリス・ダン、マックス・ストゥルースらに関心を示してきたという。両チームはロサンゼルスからデンバーへ2人または3人を送る複数の枠組みを協議しており、今夜まとまらなければトレード期限に向けて交渉を続ける見込みとされる。ブルック・ロペスもフロントコート補強を目指すチームから大きな関心を集める見込みだという。",
+      "summaryEn": "The Clippers have begun receiving an increased number of trade calls regarding their veteran players on expiring contracts, Jake Fischer reports. Marc Stein reports the Nuggets have been particularly engaged and have shown interest in Derrick Jones Jr., Kris Dunn and Max Strus at different points this year. The two teams have worked through multiple frameworks that would send either two or three players from Los Angeles to Denver, and if no deal is reached tonight, they are expected to continue negotiations leading up to the trade deadline. Brook Lopez is also expected to generate significant interest from teams looking to shore up their frontcourt rotation."
+    },
+    {
+      "id": "gh-20261217-wendell-carter-jr-exits-cavaliers-left-foot-ankle",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ウェンデル・カーターJr.、左足／足首を痛めた様子でキャバリアーズ戦第2クオーターに途中退場",
+      "headlineEn": "Wendell Carter Jr. exits vs. Cavaliers in second quarter with apparent left foot/ankle injury",
+      "date": "2026-12-17",
+      "time": "10:15",
+      "ts": "2026-12-17T10:15:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/wendell-carter-4407",
+      "reporter": "Jason Beede",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マジックのウェンデル・カーターJr.は17日（木）のキャバリアーズ戦第2クオーター、左足／足首を痛めた様子でロッカールームへ下がった。オーランド・センチネルのJason Beede記者が伝えた。負傷の程度やこの試合に戻るかどうかはまだ明らかになっていない。",
+      "summaryEn": "Magic center Wendell Carter Jr. exited to the locker room in the second quarter of Wednesday's game against the Cavaliers due to an apparent left foot/ankle injury, Jason Beede of the Orlando Sentinel reports. The severity of the injury and whether he will return remain unclear."
+    },
+    {
       "id": "gh-20261217-naz-reid-interest-scotto",
       "level": "rumor",
       "teams": [
@@ -424,8 +464,8 @@
       "reporter": "Shams Charania",
       "category": "話題",
       "top": false,
-      "summary": "NBA理事会はラスベガスの拡張チームを来週、シアトルのチームを2027年に承認する見込みで、両チームは2029-30シーズンにプレーを開始する予定とされる。ラスベガスはローリー夫妻のグループが新アリーナ込みで130億ドル（球団評価額105億ドル）、シアトルはサマンサ・ホロウェイ氏が80億ドルを支払う見込みで、評価額は計185億ドル、現30チームのオーナーには1人あたり約6億ドルが入ると報じられた。",
-      "summaryEn": "The NBA's Board of Governors is expected to approve the Las Vegas expansion team next week and the Seattle team in 2027, with both franchises expected to begin play in the 2029-30 season. The Laurie group is reportedly set to pay $13 billion for Las Vegas including a new arena (a $10.5 billion franchise valuation), while Samantha Holloway will pay a reported $8 billion for Seattle, for $18.5 billion in total valuations netting current owners approximately $600 million each.",
+      "summary": "NBA理事会はラスベガスの拡張チームを来週、シアトルのチームを2027年に承認する見込みで、両チームは2029-30シーズンにプレーを開始する予定とされる。ラスベガスはローリー夫妻のグループが新アリーナ込みで130億ドル（球団評価額105億ドル）、シアトルはサマンサ・ホロウェイ氏が80億ドルを支払う見込みで、評価額は計185億ドル、現30チームのオーナーには1人あたり約6億ドルが入ると報じられた。一方、Front Office Sportsは交渉に詳しい関係者の話として、シアトルについては合意はまだまとまっておらず、協議は60億〜70億ドルの範囲で行われてきたと伝えている。",
+      "summaryEn": "The NBA's Board of Governors is expected to approve the Las Vegas expansion team next week and the Seattle team in 2027, with both franchises expected to begin play in the 2029-30 season. The Laurie group is reportedly set to pay $13 billion for Las Vegas including a new arena (a $10.5 billion franchise valuation), while Samantha Holloway will pay a reported $8 billion for Seattle, for $18.5 billion in total valuations netting current owners approximately $600 million each. Front Office Sports, however, reports that no deal has yet been finalized for Seattle, with discussions between the two sides having been in the $6 billion to $7 billion range, according to sources familiar with the negotiations.",
       "related": [
         {
           "label": "Hoops Rumors",
@@ -434,6 +474,10 @@
         {
           "label": "theScore",
           "url": "https://www.thescore.com/nba/news/3680670/report-nba-expected-to-award-expansion-to-las-vegas-seattle"
+        },
+        {
+          "label": "Front Office Sports",
+          "url": "https://frontofficesports.com/article/sources-no-deal-set-seattle-nba-expansion-franchise/"
         }
       ]
     },
@@ -3042,6 +3086,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T10:05:50+09:00",
+  "updatedAt": "2026-12-17T10:22:47+09:00",
   "version": 1
 }
