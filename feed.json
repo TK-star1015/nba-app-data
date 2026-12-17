@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-rss-yahoo-jokic-nuggets-next-dealing",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "DEN"
+   ],
+   "headline": "ニコラ・ヨキッチとナゲッツの次の一手、アーロン・ゴードンのトレード後もデンバーは動き続ける可能性をYahooが分析",
+   "headlineEn": "What's next for Nikola Jokic and the Nuggets? Why Denver might not be done dealing",
+   "date": "2026-12-18",
+   "time": "06:40",
+   "ts": "2026-12-18T06:40:12+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/article/whats-next-for-nikola-jokic-and-the-nuggets-why-denver-might-not-be-done-dealing-214111753.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsが、アーロン・ゴードンのトレードで一つの時代が終わったナゲッツについて、ニコラ・ヨキッチを中心とするチームの今後を分析した。デンバーはこの取引で動きを終えたわけではなく、さらなる補強・再編に動く可能性があると見ている。",
+   "summaryEn": "Yahoo Sports analyzes what's next for Nikola Jokic and the Nuggets after the Aaron Gordon trade marked the end of an era in Denver, suggesting the Nuggets might not be done dealing."
+  },
+  {
    "id": "gh-20261218-curry-green-melton-questionable-raptors",
    "level": "official",
    "teams": [
@@ -2817,6 +2836,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T06:35:11+09:00",
+ "updatedAt": "2026-12-18T06:51:47+09:00",
  "version": 1
 }
