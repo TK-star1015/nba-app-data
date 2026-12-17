@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
+   "level": "reported",
+   "teams": [
+    "DEN",
+    "LAC"
+   ],
+   "headline": "八村塁、ナゲッツへトレード　ゴードンらとの交換でクリッパーズから移籍",
+   "headlineEn": "Rui Hachimura traded to Nuggets from Clippers in deal for Aaron Gordon",
+   "date": "2026-12-17",
+   "time": "12:18",
+   "ts": "2026-12-17T12:18:56+09:00",
+   "sourceName": "RealGM",
+   "reporter": "Shams Charania",
+   "url": "https://basketball.realgm.com/wiretap/288870/Nuggets-Acquire-Rui-Hachimura-Derrick-Jones-Jr-Kris-Dunn-From-Clippers-For-Aaron-Gordon-2031-FRP",
+   "category": "トレード",
+   "top": true,
+   "summary": "ナゲッツはアーロン・ゴードン、ジーク・ナジ、キャバリアーズ経由の2031年1巡目指名権と2巡目指名権1本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得する。ESPNのシャムズ・シャラニア記者が伝えた。再集約期限の夜にまとまった取引で、期限内に動いた選手は2月11日のトレード期限までに再び組み合わせて動かせる。",
+   "summaryEn": "The Nuggets are sending Aaron Gordon, Zeke Nnaji, a 2031 first-round pick via Cleveland and a second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, sources told ESPN's Shams Charania. The deal came together on the night of the NBA's re-aggregation deadline, so players moved by then can be packaged again before the Feb. 11 trade deadline."
+  },
+  {
    "id": "gh-20261217-kyrie-irving-left-knee-soreness-exits-nets",
    "level": "reported",
    "teams": [
@@ -2717,6 +2737,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T12:24:00+09:00",
+ "updatedAt": "2026-12-17T12:21:00+09:00",
  "version": 1
 };
