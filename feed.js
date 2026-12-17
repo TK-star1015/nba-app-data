@@ -1,6 +1,56 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-bradley-beal-jordan-miller-out-clippers-heat",
+   "level": "official",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場",
+   "headlineEn": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery",
+   "date": "2026-12-18",
+   "time": "07:00",
+   "ts": "2026-12-18T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "クリッパーズのブラッドリー・ビールは右膝の負傷管理のため、米金曜（日本時間19日土曜）のヒート戦を欠場する。左肩回旋筋腱板手術のジョーダン・ミラーも欠場で、トレードで加入したアーロン・ゴードンとジーク・ナジはチーム不在（Not With Team）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、ビールとミラーの復帰見通しは示されていない。",
+   "summaryEn": "Clippers guard Bradley Beal will miss Friday's game against Miami (Saturday JST) for right knee injury management. Jordan Miller is also out following left rotator cuff surgery, while newly acquired Aaron Gordon and Zeke Nnaji are listed as not with the team. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no return outlook for Beal or Miller.",
+   "roomHeads": {
+    "LAC": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場"
+   },
+   "roomHeadsEn": {
+    "LAC": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery"
+   }
+  },
+  {
+   "id": "gh-20261218-miles-mcbride-mohamed-diawara-jordan-clarkson-out-knicks-wizards",
+   "level": "official",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "マイルズ・マクブライドとモハメド・ディアワラ、19日（土）ウィザーズ戦を欠場　左恥骨部痛と左ふくらはぎ肉離れ／ジョーダン・クラークソンも右足底筋膜炎で欠場",
+   "headlineEn": "Miles McBride and Mohamed Diawara out Friday vs. Wizards with left athletic pubalgia and left calf strain / Jordan Clarkson also out with right plantar fasciitis",
+   "date": "2026-12-18",
+   "time": "07:00",
+   "ts": "2026-12-18T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ニックスのマイルズ・マクブライド（左恥骨部痛）とモハメド・ディアワラ（左ふくらはぎ肉離れ）は、米金曜（日本時間19日土曜）のウィザーズ戦を欠場する。右足底筋膜炎のジョーダン・クラークソンも欠場として掲載され、クラークソンについては17日に1週間後の再評価が伝えられていた。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、マクブライドとディアワラの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Knicks guard Miles McBride (left athletic pubalgia) and forward Mohamed Diawara (left calf strain) will miss Friday's game against Washington (Saturday JST). Jordan Clarkson is also listed out with right plantar fasciitis, after a one-week re-evaluation timeline was reported on Dec. 17. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook for McBride or Diawara.",
+   "roomHeads": {
+    "NYK": "マイルズ・マクブライドとモハメド・ディアワラ、19日（土）ウィザーズ戦を欠場　左恥骨部痛と左ふくらはぎ肉離れ／ジョーダン・クラークソンも右足底筋膜炎で欠場"
+   },
+   "roomHeadsEn": {
+    "NYK": "Miles McBride and Mohamed Diawara out Friday vs. Wizards with left athletic pubalgia and left calf strain / Jordan Clarkson also out with right plantar fasciitis"
+   }
+  },
+  {
    "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
    "level": "official",
    "teams": [
@@ -2861,6 +2911,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T06:55:08+09:00",
+ "updatedAt": "2026-12-18T07:04:49+09:00",
  "version": 1
 };
