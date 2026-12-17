@@ -2847,6 +2847,58 @@
      "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4tob5xptc2c"
     }
    ]
+  },
+  {
+   "id": "gh-20261217-gossip-morant-jokic-son",
+   "level": "gossip",
+   "teams": [
+    "POR",
+    "DEN"
+   ],
+   "headline": "ジャ・モラント、ニコラ・ヨキッチに「息子みたいに頭をつかんだ」「文句があるなら来い」",
+   "headlineEn": "Ja Morant on Nikola Jokic: 'Grabbed me like I'm his son' — 'pull up on me'",
+   "summary": "ジャ・モラントはニコラ・ヨキッチとの小競り合いで両者退場となった試合後、「息子みたいに後頭部をつかんできた」と不満をぶちまけ、「文句があるなら来い。俺は見つけやすい」と語った。ヨキッチは「なぜ退場なのか知りたい」と首をかしげた。",
+   "summaryEn": "After both were ejected for their scuffle, Ja Morant said Nikola Jokic grabbed him by the back of the head 'like I'm his son' and added, 'If somebody else got something, they can pull up on me.' Jokic said he just wanted to know why he was ejected.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T03:41:38+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/portland-trail-blazers/ja-morant-nikola-jokic-message-brawl/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261217-gossip-booker-red-wings-shoes",
+   "level": "gossip",
+   "teams": [
+    "PHX",
+    "DET"
+   ],
+   "headline": "デビン・ブッカー、地元ミシガンでレッドウィングス仕様の赤いシューズを披露",
+   "headlineEn": "Devin Booker shows off red Red Wings-themed shoes in home-state Michigan",
+   "summary": "ミシガン州グランドラピッズ出身のデビン・ブッカーは、デトロイトでのピストンズ戦前に地元NHLレッドウィングスの配色をあしらった赤いナイキ「Book 2」を披露した。試合では40得点を挙げ、サンズが120-108で勝った。",
+   "summaryEn": "Grand Rapids native Devin Booker unveiled red Nike Book 2s in a Detroit Red Wings scheme before facing the Pistons in Detroit. He scored 40 points as the Suns won 120-108.",
+   "date": "2026-12-17",
+   "sourceName": "theScore (AP)",
+   "url": "https://cms.thescore.com/nba/news/3686141",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261217-gossip-embiid-kids-one-day",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
+   "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
+   "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
+   "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T12:31:59+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
+   "genre": "ほのぼの",
+   "top": false
   }
  ],
  "retracted": [
@@ -2904,6 +2956,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T15:39:04+09:00",
+ "updatedAt": "2026-12-17T17:22:51+09:00",
  "version": 1
 }
