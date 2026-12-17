@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-jaylen-brown-dean-wade-available-mavericks",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウンとディーン・ウェイド、18日（金）マーベリックス戦は出場可能へ　左ハムストリングの負傷管理",
+   "headlineEn": "Jaylen Brown and Dean Wade available Thursday vs. Mavericks with left hamstring injury management",
+   "date": "2026-12-18",
+   "time": "08:30",
+   "ts": "2026-12-18T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "シクサーズのジェイレン・ブラウンとディーン・ウェイドは、左ハムストリングの負傷管理のため出場微妙（クエスチョナブル）とされていたが、米木曜（日本時間18日金曜）のマーベリックス戦は出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月17日午後6時30分版）では、両選手とも出場可能として掲載されている。",
+   "summaryEn": "76ers forwards Jaylen Brown and Dean Wade, previously listed as questionable due to left hamstring injury management, have been upgraded to available for Thursday's game against the Mavericks (Friday JST). Both players are listed as available in the NBA's official injury report (6:30 p.m. ET edition, Dec. 17).",
+   "roomHeads": {
+    "PHI": "ジェイレン・ブラウンとディーン・ウェイド、18日（金）マーベリックス戦は出場可能へ　左ハムストリングの負傷管理"
+   },
+   "roomHeadsEn": {
+    "PHI": "Jaylen Brown and Dean Wade available Thursday vs. Mavericks with left hamstring injury management"
+   }
+  },
+  {
    "id": "gh-20261218-deaaron-fox-keldon-johnson-quaintance-out-bulls",
    "level": "official",
    "teams": [
@@ -3079,6 +3103,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T08:09:44+09:00",
+ "updatedAt": "2026-12-18T08:34:42+09:00",
  "version": 1
 }
