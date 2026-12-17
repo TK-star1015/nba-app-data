@@ -1,6 +1,30 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261217-kyrie-irving-left-knee-soreness-exits-nets",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "カイリー・アービング、左膝の痛みでネッツ戦に戻らず途中退場　左親指骨折からの復帰戦で20分出場",
+      "headlineEn": "Kyrie Irving exits return vs. Nets with left knee soreness, ruled out after 20 minutes",
+      "date": "2026-12-17",
+      "time": "11:32",
+      "ts": "2026-12-17T11:32:55+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+      "category": "怪我",
+      "top": false,
+      "summary": "左親指骨折で1試合を欠場し、副木を着けて復帰したカイリー・アービングは、ネッツ戦で20分出場して5得点にとどまり、左膝の痛みで残り試合の欠場が決まった。左膝は2025年3月に前十字靱帯を断裂し、2025-26季を全休したのと同じ膝で、離脱期間は未発表。",
+      "summaryEn": "Kyrie Irving returned from a left thumb fracture wearing a splint but played only 20 minutes against the Nets before Dallas ruled him out with left knee soreness. It is the same knee in which he tore his ACL in March 2025, costing him the entire 2025-26 season, and no absence timeline has been announced.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/kyrie-irving-knee-will-not-return-against-nets"
+        }
+      ]
+    },
+    {
       "id": "gh-20261217-alex-caruso-exits-kings-left-ankle",
       "level": "reported",
       "teams": [
@@ -2645,6 +2669,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T11:23:45+09:00",
+  "updatedAt": "2026-12-17T11:51:28+09:00",
   "version": 1
 };
