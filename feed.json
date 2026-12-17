@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-philon-probable-jabari-walker-questionable-mavericks-illness",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ラバロン・フィロンJr.、18日（金）マーベリックス戦は出場見込みへ　体調不良／ジャバリ・ウォーカーは出場微妙　体調不良",
+   "headlineEn": "Labaron Philon Jr. upgraded to probable Thursday vs. Mavericks with illness; Jabari Walker questionable with illness",
+   "date": "2026-12-18",
+   "time": "02:45",
+   "ts": "2026-12-18T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "シクサーズのラバロン・フィロンJr.は、体調不良のため出場微妙（クエスチョナブル）とされていた米木曜（日本時間18日金曜）のマーベリックス戦について、出場見込み（プロバブル）に格上げされた。一方、ジャバリ・ウォーカーは体調不良のため同戦で出場微妙として新規掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後0時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "76ers guard Labaron Philon Jr. has been upgraded from questionable to probable for Thursday's game against the Mavericks (Friday JST) after being listed with an illness. Jabari Walker, meanwhile, has been newly listed as questionable for the same game with an illness. The updates appeared in the NBA's official injury report (12:45 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook.",
+   "roomHeads": {
+    "PHI": "ラバロン・フィロンJr.、18日（金）マーベリックス戦は出場見込みへ　体調不良／ジャバリ・ウォーカーは出場微妙　体調不良"
+   },
+   "roomHeadsEn": {
+    "PHI": "Labaron Philon Jr. upgraded to probable Thursday vs. Mavericks with illness; Jabari Walker questionable with illness"
+   }
+  },
+  {
    "id": "gh-20261218-haywood-highsmith-g-league-contract",
    "level": "reported",
    "teams": [],
@@ -2725,6 +2750,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T02:05:44+09:00",
+ "updatedAt": "2026-12-18T02:53:56+09:00",
  "version": 1
 }
