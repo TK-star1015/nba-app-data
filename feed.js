@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-raptors-jamal-murray-all-in-lewenberg",
+   "level": "rumor",
+   "teams": [
+    "TOR",
+    "DEN"
+   ],
+   "headline": "ラプターズ、ジャマール・マレーが放出可能なら全力で獲得を狙う意向とTSN記者　ただし移籍の可能性は低い見通し",
+   "headlineEn": "Raptors would go all-in for Jamal Murray if he becomes available, per TSN, though a trade remains a long shot",
+   "date": "2026-12-18",
+   "time": "06:59",
+   "ts": "2026-12-18T06:59:58+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barnes-roster-battle-murray.html",
+   "reporter": "Josh Lewenberg",
+   "category": "トレード",
+   "top": false,
+   "summary": "TSNのジョシュ・ルウェンバーグ記者によると、ジャマール・マレーはラプターズのフロントオフィスに長く支持者がいる選手で、リーグ関係者2人は、トロントがマレーを獲得できる状況になれば全力で狙うチームだと見ている。ただしマレーは厳密には不可侵ではないとされる一方、移籍候補としては可能性が低いと見られており、デンバーがアーロン・ゴードンのトレードで第2エプロンを下回ったことで、その見通しはさらに強まったという。",
+   "summaryEn": "Jamal Murray has long had fans in the Raptors' front office, according to Josh Lewenberg of TSN, who cited two league sources viewing Toronto as a team willing to go all-in to acquire the Nuggets guard if he becomes available. Murray is technically not considered untouchable but is viewed as a long-shot trade candidate, especially after Denver ducked out of second-apron territory by moving Aaron Gordon."
+  },
+  {
    "id": "gh-20261218-bradley-beal-jordan-miller-out-clippers-heat",
    "level": "official",
    "teams": [
@@ -300,8 +320,8 @@ window.NBA_FEED = {
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "スコッティ・バーンズは右膝打撲で途中退場したスパーズ戦の翌日、練習を欠席し、念のため右膝のMRI検査を受けることになった。ダルコ・ラヤコビッチHCによれば動き自体は良好だが、朝に膝の張りがあったという。19日（土）のウォリアーズ戦と21日（月）の試合への出場可否は未定で、離脱期間は発表されていない。その後、TSNのジョシュ・ルウェンバーグ記者によると、バーンズの膝の状態は18日（金）になって好転しているという。",
-   "summaryEn": "Scottie Barnes missed practice the day after exiting against the Spurs with a right knee contusion and will have an MRI on the knee as a precaution. Coach Darko Rajakovic said Barnes is moving well but his knee was stiff in the morning. His availability for Friday against Golden State and Sunday is unclear, and no absence timeline has been announced. Josh Lewenberg of TSN later reported that Barnes was feeling better on Thursday.",
+   "summary": "スコッティ・バーンズは右膝打撲で途中退場したスパーズ戦の翌日、練習を欠席し、念のため右膝のMRI検査を受けることになった。ダルコ・ラヤコビッチHCによれば動き自体は良好だが、朝に膝の張りがあったという。19日（土）のウォリアーズ戦と21日（月）の試合への出場可否は未定で、離脱期間は発表されていない。その後、TSNのジョシュ・ルウェンバーグ記者によると、バーンズの膝の状態は18日（金）になって好転しているという。その後の会見でバーンズは歩き回れる状態で、スパーズ戦でも再出場を望んだがチームが止めたと明かし、膝は想定より良い状態だと述べた。MRIは念のための検査とされている。",
+   "summaryEn": "Scottie Barnes missed practice the day after exiting against the Spurs with a right knee contusion and will have an MRI on the knee as a precaution. Coach Darko Rajakovic said Barnes is moving well but his knee was stiff in the morning. His availability for Friday against Golden State and Sunday is unclear, and no absence timeline has been announced. Josh Lewenberg of TSN later reported that Barnes was feeling better on Thursday. Barnes later said he was up and walking around, had wanted to check back into the Spurs game before the team held him out, and felt his knee was doing better than he anticipated; the MRI is described as precautionary.",
    "related": [
     {
      "label": "HoopsHype",
@@ -310,6 +330,10 @@ window.NBA_FEED = {
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barnes-roster-battle-murray.html"
     }
    ]
   },
@@ -2911,6 +2935,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T07:04:49+09:00",
+ "updatedAt": "2026-12-18T07:08:18+09:00",
  "version": 1
 };
