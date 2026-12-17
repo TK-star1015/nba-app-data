@@ -2826,6 +2826,31 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261218-kawhi-leonard-arthroscopic-knee-surgery",
+   "level": "reported",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "カワイ・レナード、左膝の関節鏡手術を実施　オールスター明けまで離脱、レギュラーシーズン終了前の復帰見込み",
+   "headlineEn": "Kawhi Leonard undergoes arthroscopic surgery on left knee; out until after All-Star break, expected back before end of regular season",
+   "date": "2026-12-18",
+   "time": "04:18",
+   "ts": "2026-12-18T04:18:19+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4v72kw57c2y",
+   "reporter": "Michael Scotto",
+   "category": "怪我",
+   "top": true,
+   "summary": "ラプターズのカワイ・レナードは、左膝の腫れに対処するため関節鏡手術を受けたと、マイケル・スコット記者が伝えた。手術はNYUランゴーン・メディカルセンターでジョナサン・グラショー医師が執刀した。レナードはオールスターブレイク明けまで離脱し、レギュラーシーズン終了前の復帰が見込まれており、ラプターズはオールスターブレイク後に改めて状態を更新する予定。",
+   "summaryEn": "Raptors star Kawhi Leonard has undergone arthroscopic surgery to address swelling in his left knee, according to Michael Scotto. Dr. Jonathan Glashow performed the procedure at NYU Langone Medical Center. Leonard is out until after the All-Star break and is expected to return before the end of the regular season, with Toronto to provide another update after the break.",
+   "related": [
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288883/Kawhi-Leonard-Undergoes-Arthroscopic-Knee-Surgery-Out-Until-After-All-Star-Break"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2883,6 +2908,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T03:53:20+09:00",
+ "updatedAt": "2026-12-18T04:23:09+09:00",
  "version": 1
 };
