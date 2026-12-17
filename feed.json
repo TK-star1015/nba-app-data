@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-curry-green-melton-questionable-raptors",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、19日（土）ラプターズ戦は出場微妙へ　右肘の炎症と痛み／ドレイモンド・グリーンも出場微妙　左腹部の負傷管理／ディアンソニー・メルトンも出場微妙　左膝の痛み",
+   "headlineEn": "Stephen Curry questionable Friday at Raptors with right elbow inflammation and soreness / Draymond Green questionable with left abdominal injury management / De'Anthony Melton questionable with left knee soreness",
+   "date": "2026-12-18",
+   "time": "06:30",
+   "ts": "2026-12-18T06:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウォリアーズのステフィン・カリーは、米金曜（日本時間19日土曜）のラプターズ戦について右肘の炎症と痛みで出場微妙（クエスチョナブル）として掲載された。カリーは17日（木）のペイサーズ戦を欠場しており、痛みを抱えながら出場を続ける計画と報じられていたが、次戦の出場は未定の扱いとなった。ドレイモンド・グリーン（左腹部の負傷管理）とディアンソニー・メルトン（左膝の痛み、17日は欠場）も出場微妙で、NBA公式インジャリーレポート（米東部時間12月17日午後4時30分版）では離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors guard Stephen Curry has been listed as questionable for Friday's game at Toronto (Saturday JST) with right elbow inflammation and soreness. Curry missed Thursday's game at Indiana and had been reported to plan to play through the pain, but his availability for the next game remains undecided. Draymond Green (left abdominal injury management) and De'Anthony Melton (left knee soreness, out Thursday) are also questionable, with no absence timeline or return outlook given in the NBA's official injury report (4:30 p.m. ET edition, Dec. 17).",
+   "roomHeads": {
+    "GSW": "ステフィン・カリー、19日（土）ラプターズ戦は出場微妙へ　右肘の炎症と痛み／ドレイモンド・グリーンも出場微妙　左腹部の負傷管理／ディアンソニー・メルトンも出場微妙　左膝の痛み"
+   },
+   "roomHeadsEn": {
+    "GSW": "Stephen Curry questionable Friday at Raptors with right elbow inflammation and soreness / Draymond Green questionable with left abdominal injury management / De'Anthony Melton questionable with left knee soreness"
+   }
+  },
+  {
    "id": "gh-20261218-moritz-wagner-probable-magic",
    "level": "official",
    "teams": [
@@ -2793,6 +2817,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T06:25:03+09:00",
+ "updatedAt": "2026-12-18T06:35:11+09:00",
  "version": 1
 }
