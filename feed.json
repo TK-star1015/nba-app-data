@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場微妙へ　体調不良／ジャボンテ・グリーンとポール・リードは出場困難　左内転筋の肉離れと右足首捻挫",
+   "headlineEn": "Isaiah Joe questionable Friday vs. Cavaliers with illness / Javonte Green and Paul Reed doubtful with left adductor strain and right ankle sprain",
+   "date": "2026-12-18",
+   "time": "06:45",
+   "ts": "2026-12-18T06:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ピストンズのアイザイア・ジョーは、米金曜（日本時間19日土曜）のキャバリアーズ戦について体調不良で出場微妙（クエスチョナブル）として掲載された。17日（木）のサンズ戦を欠場したジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は出場困難（ダウトフル）で、ケイド・カニングハム（右膝の腱障害）とトーリアン・プリンス（右膝の関節鏡手術後）も欠場する。NBA公式インジャリーレポート（米東部時間12月17日午後4時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pistons guard Isaiah Joe has been listed as questionable for Friday's game against Cleveland (Saturday JST) due to illness. Javonte Green (left adductor strain) and Paul Reed (right ankle sprain), who both missed Thursday's game against Phoenix, are doubtful, while Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) remain out. The updates appeared in the NBA's official injury report (4:45 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook.",
+   "roomHeads": {
+    "DET": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場微妙へ　体調不良／ジャボンテ・グリーンとポール・リードは出場困難　左内転筋の肉離れと右足首捻挫"
+   },
+   "roomHeadsEn": {
+    "DET": "Isaiah Joe questionable Friday vs. Cavaliers with illness / Javonte Green and Paul Reed doubtful with left adductor strain and right ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261218-rss-yahoo-jokic-nuggets-next-dealing",
    "level": "rumor",
    "provisional": true,
@@ -2836,6 +2861,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T06:51:47+09:00",
+ "updatedAt": "2026-12-18T06:55:08+09:00",
  "version": 1
 }
