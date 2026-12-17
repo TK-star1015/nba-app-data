@@ -1,6 +1,29 @@
 {
   "articles": [
     {
+      "id": "gh-20261218-shams-expansion-draft-protect-roster-three-second-rounders",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBA拡張ドラフト、全選手を守る代わりに2巡目指名権3本を差し出す案が理事会で提示とShams Charania記者",
+      "headlineEn": "NBA proposal would let teams protect entire roster in expansion draft by offering three second-round picks, per Shams Charania",
+      "date": "2026-12-18",
+      "time": "05:39",
+      "ts": "2026-12-18T05:39:00+09:00",
+      "sourceName": "X",
+      "url": "https://twitter.com/ShamsCharania/status/2133661753238257931",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "Shams Charania記者は関係者の話として、水曜日のNBA理事会で提示された案では、既存チームが将来の2巡目指名権3本のパッケージを差し出すことで、ラスベガスとシアトルの拡張ドラフトで全選手を守れるようになると伝えた。あくまで提示された提案であり、正式に決まった制度ではない。",
+      "summaryEn": "Shams Charania reported, citing sources, that a proposal presented at Wednesday's Board of Governors meeting would give existing teams the ability to offer a package of three future second-round picks to protect their entire roster during the expansion draft for Las Vegas and Seattle. It is a proposal, not an adopted rule.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/17/nba-proposes-allowing-teams-to-forfeit-three-second-rounders-to-avoid-losing/93283668007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261218-stein-cam-johnson-windhorst-gordon-retrade",
       "level": "rumor",
       "teams": [
@@ -2722,6 +2745,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-18T05:21:17+09:00",
+  "updatedAt": "2026-12-18T05:52:55+09:00",
   "version": 1
 }
