@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T09:30:00+09:00",
- "edition": "2026-12-16_07_30PM",
+ "updatedAt": "2026-12-17T10:45:00+09:00",
+ "edition": "2026-12-16_08_45PM",
  "teams": {
   "CLE": [
    {
@@ -767,17 +767,9 @@
    {
     "name": "キャメロン・カー",
     "nameEn": "Cameron Carr",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Questionable",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
     "lastSeen": "2026-12-17"
    }
   ],
@@ -791,6 +783,14 @@
     "lastSeen": "2026-12-17",
     "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
+   },
+   {
+    "name": "ボーンズ・ハイランド",
+    "nameEn": "Bones Hyland",
+    "status": "Out",
+    "reason": "Right Shin / Tibia Contusion",
+    "reasonJa": "右すね・脛骨の打撲",
+    "lastSeen": "2026-12-17"
    },
    {
     "name": "ドンテ・ディビンチェンゾ",
@@ -826,22 +826,6 @@
     "status": "Out",
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ボーンズ・ハイランド",
-    "nameEn": "Bones Hyland",
-    "status": "Questionable",
-    "reason": "Right Shin / Tibia Contusion",
-    "reasonJa": "右すね・脛骨の打撲",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ジェイレン・クラーク",
-    "nameEn": "Jaylen Clark",
-    "status": "Questionable",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
     "lastSeen": "2026-12-17"
    }
   ],
