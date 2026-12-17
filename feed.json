@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-sengun-available-kuzma-out-bucks-rockets",
+   "level": "official",
+   "teams": [
+    "HOU",
+    "MIL"
+   ],
+   "headline": "アルペレン・シェングン、17日（木）バックス戦は出場可能へ　体調不良／カイル・クーズマ、17日（木）ロケッツ戦は欠場へ　右内転筋の負傷管理",
+   "headlineEn": "Alperen Sengun available Wednesday vs. Bucks with illness / Kyle Kuzma out Wednesday at Rockets with right adductor injury management",
+   "date": "2026-12-17",
+   "time": "09:30",
+   "ts": "2026-12-17T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ロケッツのアルペレン・シェングンは体調不良のため、米水曜（日本時間17日木曜）のバックス戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。一方、バックスのカイル・クーズマは右内転筋の負傷管理のため、同日のロケッツ戦について出場微妙から欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後7時30分版）によるもので、クーズマの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Rockets center Alperen Sengun has been upgraded from questionable to available for Wednesday's game against Milwaukee (Thursday JST) after being listed with an illness. Bucks forward Kyle Kuzma, meanwhile, was downgraded from questionable to out for Wednesday's game at Houston with right adductor injury management. The updates appeared in the NBA's official injury report (7:30 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given for Kuzma.",
+   "roomHeads": {
+    "HOU": "アルペレン・シェングン、17日（木）バックス戦は出場可能へ　体調不良",
+    "MIL": "カイル・クーズマ、17日（木）ロケッツ戦は欠場へ　右内転筋の負傷管理"
+   },
+   "roomHeadsEn": {
+    "HOU": "Alperen Sengun available Wednesday vs. Bucks with illness",
+    "MIL": "Kyle Kuzma out Wednesday at Rockets with right adductor injury management"
+   }
+  },
+  {
    "id": "gh-20261217-hartenstein-out-kings-cameron-carr-questionable",
    "level": "official",
    "teams": [
@@ -2964,6 +2991,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T09:22:34+09:00",
+ "updatedAt": "2026-12-17T09:36:28+09:00",
  "version": 1
 }
