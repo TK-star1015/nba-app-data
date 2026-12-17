@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261217-doncic-clark-available-carr-out-lakers-wolves",
+   "level": "official",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "headline": "ルカ・ドンチッチ、17日（木）ウルブズ戦は出場可能へ　右ふくらはぎ打撲／キャメロン・カーは欠場へ　体調不良／ジェイレン・クラーク、17日（木）レイカーズ戦は出場可能へ　右ハムストリングの肉離れ",
+   "headlineEn": "Luka Doncic available Wednesday at Timberwolves with right calf contusion / Cameron Carr out with illness / Jaylen Clark available Wednesday vs. Lakers with right hamstring strain",
+   "date": "2026-12-17",
+   "time": "09:45",
+   "ts": "2026-12-17T09:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "レイカーズのルカ・ドンチッチは右ふくらはぎ打撲のため、米水曜（日本時間17日木曜）のティンバーウルブズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。一方、同僚のキャメロン・カーは体調不良のため出場微妙から欠場（アウト）へ格下げされ、ティンバーウルブズのジェイレン・クラークは右ハムストリングの肉離れから同日のレイカーズ戦で出場可能となった。NBA公式インジャリーレポート（米東部時間12月16日午後7時45分版）によるもので、カーの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Lakers guard Luka Doncic has been upgraded from questionable to available for Wednesday's game at Minnesota (Thursday JST) after being listed with a right calf contusion. Teammate Cameron Carr, meanwhile, was downgraded from questionable to out with an illness, while Timberwolves guard Jaylen Clark was upgraded to available for Wednesday's game against the Lakers with a right hamstring strain. The updates appeared in the NBA's official injury report (7:45 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given for Carr.",
+   "roomHeads": {
+    "LAL": "ルカ・ドンチッチ、17日（木）ウルブズ戦は出場可能へ　右ふくらはぎ打撲／キャメロン・カーは欠場へ　体調不良",
+    "MIN": "ジェイレン・クラーク、17日（木）レイカーズ戦は出場可能へ　右ハムストリングの肉離れ"
+   },
+   "roomHeadsEn": {
+    "LAL": "Luka Doncic available Wednesday at Timberwolves with right calf contusion / Cameron Carr out with illness",
+    "MIN": "Jaylen Clark available Wednesday vs. Lakers with right hamstring strain"
+   }
+  },
+  {
    "id": "gh-20261217-sengun-available-kuzma-out-bucks-rockets",
    "level": "official",
    "teams": [
@@ -2991,6 +3018,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T09:36:28+09:00",
+ "updatedAt": "2026-12-17T09:51:33+09:00",
  "version": 1
 };
