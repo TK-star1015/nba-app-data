@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-hartenstein-out-kings-cameron-carr-questionable",
+   "level": "official",
+   "teams": [
+    "OKC",
+    "LAL"
+   ],
+   "headline": "アイザイア・ハーテンシュタイン、17日（木）キングス戦は欠場へ　腰のけいれん／キャメロン・カー、17日（木）ウルブズ戦は出場微妙　体調不良",
+   "headlineEn": "Isaiah Hartenstein out Wednesday vs. Kings with low back spasms / Cameron Carr questionable Wednesday at Timberwolves with illness",
+   "date": "2026-12-17",
+   "time": "09:15",
+   "ts": "2026-12-17T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンダーのアイザイア・ハーテンシュタインは腰のけいれんのため、米水曜（日本時間17日木曜）のキングス戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた。一方、レイカーズのキャメロン・カーは体調不良のため、同日のウルブズ戦について出場微妙として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月16日午後7時15分版）によるもので、両選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Thunder center Isaiah Hartenstein has been downgraded from questionable to out for Wednesday's game against Sacramento (Thursday JST) with low back spasms. Lakers guard Cameron Carr, meanwhile, has been newly listed as questionable for Wednesday's game at Minnesota with an illness. The updates appeared in the NBA's official injury report (7:15 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given for either player.",
+   "roomHeads": {
+    "OKC": "アイザイア・ハーテンシュタイン、17日（木）キングス戦は欠場へ　腰のけいれん",
+    "LAL": "キャメロン・カー、17日（木）ウルブズ戦は出場微妙　体調不良"
+   },
+   "roomHeadsEn": {
+    "OKC": "Isaiah Hartenstein out Wednesday vs. Kings with low back spasms",
+    "LAL": "Cameron Carr questionable Wednesday at Timberwolves with illness"
+   }
+  },
+  {
    "id": "gh-20261217-wembanyama-harper-available-post-out",
    "level": "official",
    "teams": [
@@ -2937,6 +2964,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T09:02:45+09:00",
+ "updatedAt": "2026-12-17T09:22:34+09:00",
  "version": 1
 }
