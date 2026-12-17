@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261217-wembanyama-harper-available-post-out",
+   "level": "official",
+   "teams": [
+    "SAS",
+    "MEM"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場可能へ　右臀部打撲／ディラン・ハーパーも出場可能へ　右足首捻挫／クインテン・ポスト、17日（木）ヒート戦は欠場へ　左足首捻挫",
+   "headlineEn": "Victor Wembanyama available Wednesday at Raptors with right glute contusion / Dylan Harper also available with right ankle sprain / Quinten Post out Wednesday vs. Heat with left ankle sprain",
+   "date": "2026-12-17",
+   "time": "09:00",
+   "ts": "2026-12-17T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "スパーズのビクター・ウェンバンヤマ（右臀部打撲）とディラン・ハーパー（右足首捻挫）は、米水曜（日本時間17日木曜）のラプターズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。一方、グリズリーズのクインテン・ポストは左足首捻挫で、同日のヒート戦について出場微妙から欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後7時版）によるもので、ポストの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Spurs center Victor Wembanyama (right glute contusion) and guard Dylan Harper (right ankle sprain) have been upgraded from questionable to available for Wednesday's game at Toronto (Thursday JST). Grizzlies center Quinten Post, meanwhile, was downgraded from questionable to out for Wednesday's game against Miami with a left ankle sprain. The updates appeared in the NBA's official injury report (7:00 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given for Post.",
+   "roomHeads": {
+    "SAS": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場可能へ　右臀部打撲／ディラン・ハーパーも出場可能へ　右足首捻挫",
+    "MEM": "クインテン・ポスト、17日（木）ヒート戦は欠場へ　左足首捻挫"
+   },
+   "roomHeadsEn": {
+    "SAS": "Victor Wembanyama available Wednesday at Raptors with right glute contusion / Dylan Harper also available with right ankle sprain",
+    "MEM": "Quinten Post out Wednesday vs. Heat with left ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261217-paul-george-out-wizards-left-knee-stiffness",
    "level": "official",
    "teams": [
@@ -2910,6 +2937,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-17T08:52:12+09:00",
+ "updatedAt": "2026-12-17T09:02:45+09:00",
  "version": 1
 }
