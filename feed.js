@@ -6,23 +6,73 @@ window.NBA_FEED = {
    "teams": [
     "PHI"
    ],
-   "headline": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場見込み",
-   "headlineEn": "Jabari Walker ruled out Thursday vs. Mavericks with illness; Labaron Philon Jr. probable",
+   "headline": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に",
+   "headlineEn": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available",
    "date": "2026-12-18",
-   "time": "07:15",
-   "ts": "2026-12-18T07:15:00+09:00",
+   "time": "07:30",
+   "ts": "2026-12-18T07:30:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_15PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "シクサーズのジャバリ・ウォーカーは体調不良のため、米木曜（日本時間18日金曜）のマーベリックス戦を欠場する。当初は出場微妙（クエスチョナブル）として掲載されていたが、欠場（アウト）に格下げされた。同じく体調不良のラバロン・フィロンJr.は出場見込み（プロバブル）のままで、NBA公式インジャリーレポート（米東部時間12月17日午後5時15分版）では離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "76ers forward Jabari Walker will miss Thursday's game against the Mavericks (Friday JST) due to illness. Walker had initially been listed as questionable before being downgraded to out. Labaron Philon Jr., also dealing with an illness, remains probable, and the NBA's official injury report (5:15 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
+   "summary": "シクサーズのジャバリ・ウォーカーは体調不良のため、米木曜（日本時間18日金曜）のマーベリックス戦を欠場する。当初は出場微妙（クエスチョナブル）として掲載されていたが、欠場（アウト）に格下げされた。同じく体調不良だったラバロン・フィロンJr.は出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされ、NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）ではウォーカーの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "76ers forward Jabari Walker will miss Thursday's game against the Mavericks (Friday JST) due to illness. Walker had initially been listed as questionable before being downgraded to out. Labaron Philon Jr., also dealing with an illness, was upgraded from probable to available, and the NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Walker.",
    "roomHeads": {
-    "PHI": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場見込み"
+    "PHI": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に"
    },
    "roomHeadsEn": {
-    "PHI": "Jabari Walker ruled out Thursday vs. Mavericks with illness; Labaron Philon Jr. probable"
+    "PHI": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available"
+   }
+  },
+  {
+   "id": "gh-20261218-jrue-holiday-out-pacers-left-shoulder-strain",
+   "level": "official",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ",
+   "headlineEn": "Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain",
+   "date": "2026-12-18",
+   "time": "07:30",
+   "ts": "2026-12-18T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "トレイルブレイザーズのジュルー・ホリデーは左肩の肉離れのため、米木曜（日本時間18日金曜）のペイサーズ戦を欠場する。当初は出場困難（ダウトフル）として掲載されていたが、欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Trail Blazers guard Jrue Holiday will miss Thursday's game against the Pacers (Friday JST) due to a left shoulder strain. Holiday had initially been listed as doubtful before being downgraded to out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
+   "roomHeads": {
+    "POR": "ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ"
+   },
+   "roomHeadsEn": {
+    "POR": "Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain"
+   }
+  },
+  {
+   "id": "gh-20261218-keegan-murray-out-pelicans-left-ankle-management",
+   "level": "official",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "キーガン・マレー、19日（土）ペリカンズ戦を欠場へ　左足首の負傷管理／ベン・シモンズも欠場",
+   "headlineEn": "Keegan Murray out Friday vs. Pelicans for left ankle injury management; Ben Simmons also out",
+   "date": "2026-12-18",
+   "time": "07:30",
+   "ts": "2026-12-18T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "キングスのキーガン・マレーは左足首の負傷管理のため、米金曜（日本時間19日土曜）のペリカンズ戦を欠場する。右アキレス腱修復手術のベン・シモンズも欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では、マレーの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Kings forward Keegan Murray will miss Friday's game against the Pelicans (Saturday JST) for left ankle injury management. Ben Simmons, recovering from right Achilles tendon repair surgery, is also listed as out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Murray.",
+   "roomHeads": {
+    "SAC": "キーガン・マレー、19日（土）ペリカンズ戦を欠場へ　左足首の負傷管理／ベン・シモンズも欠場"
+   },
+   "roomHeadsEn": {
+    "SAC": "Keegan Murray out Friday vs. Pelicans for left ankle injury management; Ben Simmons also out"
    }
   },
   {
@@ -2935,6 +2985,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T07:25:05+09:00",
+ "updatedAt": "2026-12-18T07:35:31+09:00",
  "version": 1
 };
