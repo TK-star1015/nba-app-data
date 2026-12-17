@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-17T09:15:00+09:00",
- "edition": "2026-12-16_07_15PM",
+ "updatedAt": "2026-12-17T09:30:00+09:00",
+ "edition": "2026-12-16_07_30PM",
  "teams": {
   "CLE": [
    {
@@ -729,6 +729,14 @@
     "lastSeen": "2026-12-17"
    },
    {
+    "name": "カイル・クーズマ",
+    "nameEn": "Kyle Kuzma",
+    "status": "Out",
+    "reason": "Right Adductor Injury Management",
+    "reasonJa": "右内転筋の負傷（経過観察）",
+    "lastSeen": "2026-12-17"
+   },
+   {
     "name": "マイルズ・ターナー",
     "nameEn": "Myles Turner",
     "status": "Out",
@@ -744,32 +752,6 @@
     "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "カイル・クーズマ",
-    "nameEn": "Kyle Kuzma",
-    "status": "Questionable",
-    "reason": "Right Adductor Injury Management",
-    "reasonJa": "右内転筋の負傷（経過観察）",
-    "lastSeen": "2026-12-17"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "フレッド・バンブリート",
-    "nameEn": "Fred VanVleet",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "アルペレン・シェングン",
-    "nameEn": "Alperen Sengun",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-17"
    }
   ],
@@ -1005,6 +987,16 @@
     "reason": "Left Thumb Sprain",
     "reasonJa": "左親指の捻挫",
     "lastSeen": "2026-12-17"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "フレッド・バンブリート",
+    "nameEn": "Fred VanVleet",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-15"
    }
   ]
  }
