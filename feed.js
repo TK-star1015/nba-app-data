@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-kyrie-irving-haliburton-out-de-larrea-doubtful-lawal-mcconnell-questionable",
+   "level": "official",
+   "teams": [
+    "DAL",
+    "IND"
+   ],
+   "headline": "カイリー・アービング、18日（金）シクサーズ戦は欠場へ　左膝の負傷管理／セルヒオ・デ・ラレアとトビ・ラワルも欠場へ／タイリース・ハリバートン、18日（金）ブレイザーズ戦は欠場へ　左ハムストリングの張りと痛み／T.J.・マコネルは出場可能に",
+   "headlineEn": "Kyrie Irving out Thursday at 76ers with left knee injury management; Sergio de Larrea and Tobi Lawal also out / Tyrese Haliburton out Thursday vs. Trail Blazers with left hamstring tightness/soreness; T.J. McConnell available",
+   "date": "2026-12-18",
+   "time": "07:45",
+   "ts": "2026-12-18T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "マーベリックスのカイリー・アービングは左膝の負傷管理のため、米木曜（日本時間18日金曜）のシクサーズ戦を欠場する。出場困難（ダウトフル）だったセルヒオ・デ・ラレア（右膝捻挫）と出場微妙（クエスチョナブル）だったトビ・ラワル（左足首捻挫）も欠場（アウト）に格下げされた。ペイサーズではタイリース・ハリバートン（左ハムストリングの張りと痛み）がブレイザーズ戦を欠場する一方、T.J.・マコネル（左ハムストリングの負傷管理）は出場微妙から出場可能（アベイラブル）に格上げされ、NBA公式インジャリーレポート（米東部時間12月17日午後5時45分版）では離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Mavericks guard Kyrie Irving will miss Thursday's game at Philadelphia (Friday JST) due to left knee injury management. Sergio de Larrea (right knee sprain), previously doubtful, and Tobi Lawal (left ankle sprain), previously questionable, were both downgraded to out. For Indiana, Tyrese Haliburton (left hamstring tightness/soreness) will miss Thursday's game against Portland, while T.J. McConnell (left hamstring injury management) was upgraded from questionable to available; the NBA's official injury report (5:45 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
+   "roomHeads": {
+    "DAL": "カイリー・アービング、18日（金）シクサーズ戦は欠場へ　左膝の負傷管理／セルヒオ・デ・ラレアとトビ・ラワルも欠場へ",
+    "IND": "タイリース・ハリバートン、18日（金）ブレイザーズ戦は欠場へ　左ハムストリングの張りと痛み／T.J.・マコネルは出場可能に"
+   },
+   "roomHeadsEn": {
+    "DAL": "Kyrie Irving out Thursday at 76ers with left knee injury management; Sergio de Larrea and Tobi Lawal also out",
+    "IND": "Tyrese Haliburton out Thursday vs. Trail Blazers with left hamstring tightness/soreness; T.J. McConnell available"
+   }
+  },
+  {
    "id": "gh-20261218-philon-probable-jabari-walker-questionable-mavericks-illness",
    "level": "official",
    "teams": [
@@ -455,33 +482,6 @@ window.NBA_FEED = {
      "url": "https://www.sportsnet.ca/nba/article/barnes-set-for-mri-due-to-stiff-knee-after-injury-scare-against-spurs/"
     }
    ]
-  },
-  {
-   "id": "gh-20261218-kyrie-irving-haliburton-out-de-larrea-doubtful-lawal-mcconnell-questionable",
-   "level": "official",
-   "teams": [
-    "DAL",
-    "IND"
-   ],
-   "headline": "カイリー・アービング、18日（金）シクサーズ戦は欠場へ　左膝の負傷管理／セルヒオ・デ・ラレアは出場困難へ　右膝捻挫／トビ・ラワルは出場微妙へ　左足首捻挫／タイリース・ハリバートン、18日（金）ブレイザーズ戦は欠場へ　左ハムストリングの張りと痛み／T.J.・マコネルは出場微妙　左ハムストリングの負傷管理",
-   "headlineEn": "Kyrie Irving out Thursday at 76ers with left knee injury management / Sergio de Larrea doubtful with right knee sprain / Tobi Lawal questionable with left ankle sprain / Tyrese Haliburton out Thursday vs. Trail Blazers with left hamstring tightness/soreness / T.J. McConnell questionable with left hamstring injury management",
-   "date": "2026-12-18",
-   "time": "03:00",
-   "ts": "2026-12-18T03:00:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_01_00PM.pdf",
-   "category": "怪我",
-   "top": false,
-   "summary": "前戦で左膝の痛みにより途中退場したマーベリックスのカイリー・アービングは、米木曜（日本時間18日金曜）のシクサーズ戦を左膝の負傷管理で欠場する。一方、セルヒオ・デ・ラレア（右膝捻挫）は欠場から出場困難（ダウトフル）へ、トビ・ラワル（左足首捻挫）は欠場から出場微妙（クエスチョナブル）へそれぞれ格上げされた。ペイサーズでは、前戦で左ハムストリングを痛めて途中退場したタイリース・ハリバートンがブレイザーズ戦を欠場し、T.J.・マコネルも左ハムストリングの負傷管理で出場微妙として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後1時版）によるもので、両選手とも離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Mavericks guard Kyrie Irving, who exited the previous game with left knee soreness, will miss Thursday's game at Philadelphia (Friday JST) due to left knee injury management. Sergio de Larrea (right knee sprain) was upgraded from out to doubtful and Tobi Lawal (left ankle sprain) from out to questionable. For Indiana, Tyrese Haliburton will miss Thursday's game against Portland after leaving the previous game with a left hamstring issue, and T.J. McConnell was listed as questionable with left hamstring injury management. The updates appeared in the NBA's official injury report (1:00 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook for either star.",
-   "roomHeads": {
-    "DAL": "カイリー・アービング、18日（金）シクサーズ戦は欠場へ　左膝の負傷管理／セルヒオ・デ・ラレアは出場困難へ　右膝捻挫／トビ・ラワルは出場微妙へ　左足首捻挫",
-    "IND": "タイリース・ハリバートン、18日（金）ブレイザーズ戦は欠場へ　左ハムストリングの張りと痛み／T.J.・マコネルは出場微妙　左ハムストリングの負傷管理"
-   },
-   "roomHeadsEn": {
-    "DAL": "Kyrie Irving out Thursday at 76ers with left knee injury management / Sergio de Larrea doubtful with right knee sprain / Tobi Lawal questionable with left ankle sprain",
-    "IND": "Tyrese Haliburton out Thursday vs. Trail Blazers with left hamstring tightness/soreness / T.J. McConnell questionable with left hamstring injury management"
-   }
   },
   {
    "id": "gh-20261218-haywood-highsmith-g-league-contract",
@@ -2985,6 +2985,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T07:35:31+09:00",
+ "updatedAt": "2026-12-18T07:49:51+09:00",
  "version": 1
 };
