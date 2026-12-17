@@ -1,6 +1,27 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261218-rss-espn-nuggets-clippers-trade-grades",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DEN",
+        "LAC"
+      ],
+      "headline": "ナゲッツとクリッパーズのトレード採点、アーロン・ゴードンにどれだけ残っているかESPNが検証",
+      "headlineEn": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+      "date": "2026-12-18",
+      "time": "04:29",
+      "ts": "2026-12-18T04:29:34+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+      "reporter": "Zach Kram",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNが今季の大型トレードを採点する特集で、アーロン・ゴードンとジーク・ナジ、指名権をクリッパーズへ出し、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得したナゲッツの取引を取り上げた。ゴードンにどれだけの力が残っているかを軸に、両チームの評価を検証する分析記事。",
+      "summaryEn": "ESPN grades the biggest trades of the season, including the deal that sent Aaron Gordon, Zeke Nnaji and picks to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, examining how much Gordon has left."
+    },
+    {
       "id": "gh-20261218-hachimura-jones-dunn-out-trade-pending-holmes-available-hawks",
       "level": "official",
       "teams": [
@@ -2857,8 +2878,8 @@ window.NBA_FEED = {
       "teams": [
         "TOR"
       ],
-      "headline": "カワイ・レナード、左膝の関節鏡手術を実施　オールスター明けまで離脱、レギュラーシーズン終了前の復帰見込み",
-      "headlineEn": "Kawhi Leonard undergoes arthroscopic surgery on left knee; out until after All-Star break, expected back before end of regular season",
+      "headline": "カワイ・レナード、左膝の関節鏡手術を実施　少なくとも2か月離脱し2か月後に再評価、シーズン終了前の復帰見込み",
+      "headlineEn": "Kawhi Leonard undergoes arthroscopic surgery on left knee; out at least two months, to be re-evaluated in two months, expected back before end of season",
       "date": "2026-12-18",
       "time": "04:18",
       "ts": "2026-12-18T04:18:19+09:00",
@@ -2867,12 +2888,20 @@ window.NBA_FEED = {
       "reporter": "Michael Scotto",
       "category": "怪我",
       "top": true,
-      "summary": "ラプターズのカワイ・レナードは、左膝の腫れに対処するため関節鏡手術を受けたと、マイケル・スコット記者が伝えた。手術はNYUランゴーン・メディカルセンターでジョナサン・グラショー医師が執刀した。レナードはオールスターブレイク明けまで離脱し、レギュラーシーズン終了前の復帰が見込まれており、ラプターズはオールスターブレイク後に改めて状態を更新する予定。",
-      "summaryEn": "Raptors star Kawhi Leonard has undergone arthroscopic surgery to address swelling in his left knee, according to Michael Scotto. Dr. Jonathan Glashow performed the procedure at NYU Langone Medical Center. Leonard is out until after the All-Star break and is expected to return before the end of the regular season, with Toronto to provide another update after the break.",
+      "summary": "ラプターズは、カワイ・レナードが左膝の腫れに対処するため関節鏡手術を受けたと発表した。手術はNYUランゴーン・メディカルセンターでジョナサン・グラショー医師が執刀した。レナードは過去数か月、保存療法を続け、フルコンタクトの5対5まで進んだものの腫れが再発したため手術に踏み切った。ESPNのシャムズ・シャラニア記者によると離脱は少なくとも2か月で、2か月後に再評価を受ける。ラプターズはオールスターブレイク後に状態を更新する予定で、レギュラーシーズン終了前の復帰が見込まれている。",
+      "summaryEn": "The Raptors announced that Kawhi Leonard has undergone arthroscopic surgery to address swelling in his left knee, performed by Dr. Jonathan Glashow at NYU Langone Medical Center. Leonard had spent the past couple of months on conservative treatment and progressed to full-contact five-on-five scrimmages before the swelling returned, leading to the decision to have surgery. According to ESPN's Shams Charania, he will miss at least two months and be re-evaluated in two months. Toronto will provide another update after the All-Star break, and Leonard is expected to return before the end of the regular season.",
       "related": [
         {
           "label": "RealGM",
           "url": "https://basketball.realgm.com/wiretap/288883/Kawhi-Leonard-Undergoes-Arthroscopic-Knee-Surgery-Out-Until-After-All-Star-Break"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/shams-kawhi-leonard-knee-will-miss-two-months"
         }
       ]
     }
@@ -2932,7 +2961,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-18T04:24:42+09:00",
+  "updatedAt": "2026-12-18T04:40:29+09:00",
   "version": 1
-}
-;
+};
