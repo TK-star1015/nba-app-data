@@ -17,8 +17,8 @@ window.NBA_FEED = {
       "url": "https://basketball.realgm.com/wiretap/288870/Nuggets-Acquire-Rui-Hachimura-Derrick-Jones-Jr-Kris-Dunn-From-Clippers-For-Aaron-Gordon-2031-FRP",
       "category": "トレード",
       "top": true,
-      "summary": "ナゲッツはアーロン・ゴードン、ジーク・ナジ、キャバリアーズ経由の2031年1巡目指名権と2巡目指名権1本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得する。ESPNのシャムズ・シャラニア記者が伝えた。再集約期限の夜にまとまった取引で、期限内に動いた選手は2月11日のトレード期限までに再び組み合わせて動かせる。 セカンドエプロン超過中のナゲッツは複数選手の給与を合算して受け取るトレードができないため、アーロン・ゴードン（約3200万ドル）⇔八村塁（約1400万ドル）＋デリック・ジョーンズJr.（約1050万ドル）、ジーク・ナジ⇔クリス・ダンと分けて成立させた構造とみられる。契約面ではゴードンにトレードボーナス3%と今季168万ドルのアンライクリー・インセンティブ、ジョーンズJr.にトレードボーナス5%が付いており、八村・ダン・ナジにはボーナス類はない。",
-      "summaryEn": "The Nuggets are sending Aaron Gordon, Zeke Nnaji, a 2031 first-round pick via Cleveland and a second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, sources told ESPN's Shams Charania. The deal came together on the night of the NBA's re-aggregation deadline, so players moved by then can be packaged again before the Feb. 11 trade deadline. Because Denver is over the second apron and cannot aggregate salaries to take back a larger contract, the deal is structured as Aaron Gordon (about $32M) for Rui Hachimura (about $14M) plus Derrick Jones Jr. (about $10.5M), with Zeke Nnaji for Kris Dunn as the separate piece. Gordon's contract carries a 3% trade bonus and $1.68M in unlikely incentives this season, and Jones Jr. has a 5% trade bonus, while Hachimura, Dunn and Nnaji have no such bonuses."
+      "summary": "ナゲッツはアーロン・ゴードン、ジーク・ナジ、キャバリアーズ経由の2031年1巡目指名権と2巡目指名権1本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得する。ESPNのシャムズ・シャラニア記者が伝えた。再集約期限の夜にまとまった取引で、期限内に動いた選手は2月11日のトレード期限までに再び組み合わせて動かせる。 セカンドエプロン超過中のナゲッツは通常、複数選手の給与を合算するトレードができないが、このトレードでセカンドエプロンを下回るため、アーロン・ゴードンとジーク・ナジの契約を合算することが認められた。ゴードンは約3200万ドル、八村塁は約1400万ドル、デリック・ジョーンズJr.は約1050万ドル。契約面ではゴードンにトレードボーナス3%と今季168万ドルのアンライクリー・インセンティブ、ジョーンズJr.にトレードボーナス5%が付いており、八村・ダン・ナジにはボーナス類はない。",
+      "summaryEn": "The Nuggets are sending Aaron Gordon, Zeke Nnaji, a 2031 first-round pick via Cleveland and a second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, sources told ESPN's Shams Charania. The deal came together on the night of the NBA's re-aggregation deadline, so players moved by then can be packaged again before the Feb. 11 trade deadline. Denver was allowed to aggregate the contracts of Aaron Gordon and Zeke Nnaji because the trade leaves the Nuggets under the second apron, even though second-apron teams normally cannot aggregate salaries. Gordon makes about $32M, Rui Hachimura about $14M and Derrick Jones Jr. about $10.5M. Gordon's contract carries a 3% trade bonus and $1.68M in unlikely incentives this season, and Jones Jr. has a 5% trade bonus, while Hachimura, Dunn and Nnaji have no such bonuses."
     },
     {
       "id": "gh-20261217-kyrie-irving-left-knee-soreness-exits-nets",
@@ -2737,6 +2737,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-17T12:32:53+09:00",
+  "updatedAt": "2026-12-17T12:36:43+09:00",
   "version": 1
 };
