@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-scottie-barnes-knee-mri-missed-practice",
+   "level": "reported",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "スコッティ・バーンズ、右膝のMRI検査へ　練習を欠席、動きは良好も朝に張り",
+   "headlineEn": "Scottie Barnes to have MRI on right knee, misses practice; moving well but stiff in the morning",
+   "date": "2026-12-18",
+   "time": "03:16",
+   "ts": "2026-12-18T03:16:44+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/scottie-barnes-knee-misses-practice-to-have-mri",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "スコッティ・バーンズは右膝打撲で途中退場したスパーズ戦の翌日、練習を欠席し、念のため右膝のMRI検査を受けることになった。ダルコ・ラヤコビッチHCによれば動き自体は良好だが、朝に膝の張りがあったという。19日（土）のウォリアーズ戦と21日（月）の試合への出場可否は未定で、離脱期間は発表されていない。",
+   "summaryEn": "Scottie Barnes missed practice the day after exiting against the Spurs with a right knee contusion and will have an MRI on the knee as a precaution. Coach Darko Rajakovic said Barnes is moving well but his knee was stiff in the morning. His availability for Friday against Golden State and Sunday is unclear, and no absence timeline has been announced.",
+   "related": [
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/17/darko-rajakovic-says-that-scottie-barnes-is-getting-an-mri-on-his-knee-today/93280601007/"
+    }
+   ]
+  },
+  {
    "id": "gh-20261218-kyrie-irving-haliburton-out-de-larrea-doubtful-lawal-mcconnell-questionable",
    "level": "official",
    "teams": [
@@ -132,6 +157,82 @@ window.NBA_FEED = {
    ]
   },
   {
+   "id": "gh-20261217-gossip-doncic-heckler",
+   "level": "gossip",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "headline": "ルカ・ドンチッチ、「泣き虫」野次に「面と向かって言えないだろ」と反撃",
+   "headlineEn": "Luka Doncic fires back at 'crybaby' heckler: 'You wouldn't say that to my face'",
+   "summary": "ウルブズ戦のコートサイドで「泣き虫」と野次られたルカ・ドンチッチが、ファンの方を向いて「面と向かってそんなことは言えないだろ」と言い返した様子がXで拡散した。ドンチッチは42得点でレイカーズの121-118の勝利に貢献した。",
+   "summaryEn": "A courtside Timberwolves fan who called Luka Doncic a crybaby got a blunt reply — 'You wouldn't say that to my face' — in a clip that spread on X. Doncic scored 42 points in the Lakers' 121-118 win.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:58:21+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/basketball/news-you-wouldn-t-say-that-sh-t-my-face-luka-doncic-confronts-timberwolves-fan-over-crybaby-remark",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261217-gossip-finch-reaves-sideline",
+   "level": "gossip",
+   "teams": [
+    "MIN",
+    "LAL"
+   ],
+   "headline": "クリス・フィンチHC、オースティン・リーブスに「話しかけるな」　ベンチ前の一幕が拡散",
+   "headlineEn": "Chris Finch tells Austin Reaves 'I don't want you to talk to me' in viral sideline moment",
+   "summary": "第3クォーター、ファウルの判定後にクリス・フィンチHCがオースティン・リーブスに近づき、「話しかけるな」と言ったように見える場面が拡散した。リーブスは手を上げたまま驚いた表情で立ち尽くし、この試合35得点10リバウンドを記録した。",
+   "summaryEn": "In the third quarter, Chris Finch stepped toward Austin Reaves after a foul call and appeared to mouth 'I don't want you to talk to me' in a viral clip. Reaves stood stunned with his hand raised, then finished with 35 points and 10 rebounds.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T22:57:14+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-you-to-talk-timberwolves-hc-snaps-at-austin-reaves-as-lakers-star-stands-helpless/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261217-mannix-celtics-davis-kings-nets-sabonis-randle",
+   "level": "rumor",
+   "teams": [
+    "BOS",
+    "WAS",
+    "SAC",
+    "BKN"
+   ],
+   "headline": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か／キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
+   "headlineEn": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks / Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
+   "date": "2026-12-17",
+   "time": "22:54",
+   "ts": "2026-12-17T22:54:31+09:00",
+   "sourceName": "Sports Illustrated",
+   "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+   "reporter": "Chris Mannix",
+   "category": "トレード",
+   "top": false,
+   "summary": "クリス・マニックス記者によれば、セルティックスはアンソニー・デイビスについて周囲に問い合わせ、慎重に検討を進めている。デイビスは来季6200万ドルの選手オプションを持ち長期契約を希望しており、ウィザーズの要求対価には1巡目指名権2本が含まれるとされる。キングスとネッツは、ドマンタス・サボニスをブルックリンへ、ジュリアス・ランドルをサクラメントへ送る枠組みの複数案を協議し続けているが、合意が差し迫っているわけではないという。",
+   "summaryEn": "Chris Mannix reports the Celtics have been calling around on Anthony Davis and doing their due diligence. Davis holds a $62 million player option for next season and is seeking a long-term contract, and Washington's asking price is said to include two first-round picks. The Kings and Nets continue to discuss variations of a deal sending Domantas Sabonis to Brooklyn for Julius Randle, but nothing is imminent.",
+   "roomHeads": {
+    "BOS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
+    "WAS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
+    "SAC": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
+    "BKN": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない"
+   },
+   "roomHeadsEn": {
+    "BOS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
+    "WAS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
+    "SAC": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
+    "BKN": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent"
+   },
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html"
+    }
+   ]
+  },
+  {
    "id": "gh-20261217-kawhi-leonard-punishment-nbpa-deal-espn",
    "level": "reported",
    "teams": [
@@ -253,6 +354,23 @@ window.NBA_FEED = {
      "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4tob5xptc2c"
     }
    ]
+  },
+  {
+   "id": "gh-20261217-gossip-embiid-kids-one-day",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
+   "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
+   "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
+   "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T12:31:59+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
@@ -898,6 +1016,21 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261217-gossip-shaq-a-claus-25",
+   "level": "gossip",
+   "teams": [],
+   "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
+   "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
+   "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
+   "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T06:17:00+09:00",
+   "sourceName": "WCIA (PR Newswire)",
+   "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261217-derrick-white-out-rest-pritchard-available-tomlin-out",
    "level": "official",
    "teams": [
@@ -1121,6 +1254,24 @@ window.NBA_FEED = {
    "summaryEn": "The NBA fined Bucks guard Ryan Rollins and Mavericks forward P.J. Washington $25,000 each. The two were ejected in the fourth quarter of Monday's game after their altercation spilled into the first row of the stands. No suspension was announced."
   },
   {
+   "id": "gh-20261217-gossip-morant-jokic-son",
+   "level": "gossip",
+   "teams": [
+    "POR",
+    "DEN"
+   ],
+   "headline": "ジャ・モラント、ニコラ・ヨキッチに「息子みたいに頭をつかんだ」「文句があるなら来い」",
+   "headlineEn": "Ja Morant on Nikola Jokic: 'Grabbed me like I'm his son' — 'pull up on me'",
+   "summary": "ジャ・モラントはニコラ・ヨキッチとの小競り合いで両者退場となった試合後、「息子みたいに後頭部をつかんできた」と不満をぶちまけ、「文句があるなら来い。俺は見つけやすい」と語った。ヨキッチは「なぜ退場なのか知りたい」と首をかしげた。",
+   "summaryEn": "After both were ejected for their scuffle, Ja Morant said Nikola Jokic grabbed him by the back of the head 'like I'm his son' and added, 'If somebody else got something, they can pull up on me.' Jokic said he just wanted to know why he was ejected.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T03:41:38+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/portland-trail-blazers/ja-morant-nikola-jokic-message-brawl/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261217-wembanyama-questionable-fox-out-harper-questionable",
    "level": "official",
    "teams": [
@@ -1212,6 +1363,25 @@ window.NBA_FEED = {
    "summaryEn": "76ers forward Jaylen Brown was a full participant in Wednesday's practice as he works back from a left hamstring injury. Dean Wade also logged a full practice Wednesday, according to Noah Levick of NBC Sports Philadelphia. Labaron Philon Jr. was absent from the session because of an illness."
   },
   {
+   "id": "gh-20261217-joan-beringer-knee-reevaluated-7-10-days",
+   "level": "reported",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ジョアン・ベリンガー、左膝後方関節包捻挫と診断　7〜10日後に再評価、少なくとも4試合欠場へ",
+   "headlineEn": "Joan Beringer diagnosed with left knee posterior capsule sprain, to be re-evaluated in 7-10 days and miss at least four games",
+   "date": "2026-12-17",
+   "time": "02:45",
+   "ts": "2026-12-17T02:45:50+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/joan-beringer-injury-to-miss-at-least-seven-days-543915",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ティンバーウルブズのジョアン・ベリンガーは左膝後方関節包捻挫と診断され、7〜10日後に再評価される。ジャズ戦で負傷し、少なくとも次の4試合を欠場する見込みで、欠場中はルディ・ゴベールやトレイ・ライルズの出場機会が増える可能性がある。",
+   "summaryEn": "Timberwolves center Joan Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days. He was injured against Utah and is set to miss at least Minnesota's next four games, with Rudy Gobert and Trey Lyles candidates for increased minutes."
+  },
+  {
    "id": "gh-20261217-joan-beringer-out-lakers-left-knee",
    "level": "official",
    "teams": [
@@ -1234,25 +1404,6 @@ window.NBA_FEED = {
    "roomHeadsEn": {
     "MIN": "Joan Beringer ruled out Wednesday vs. Lakers with left knee sprain"
    }
-  },
-  {
-   "id": "gh-20261217-joan-beringer-knee-reevaluated-7-10-days",
-   "level": "reported",
-   "teams": [
-    "MIN"
-   ],
-   "headline": "ジョアン・ベリンガー、左膝後方関節包捻挫と診断　7〜10日後に再評価、少なくとも4試合欠場へ",
-   "headlineEn": "Joan Beringer diagnosed with left knee posterior capsule sprain, to be re-evaluated in 7-10 days and miss at least four games",
-   "date": "2026-12-17",
-   "time": "02:45",
-   "ts": "2026-12-17T02:45:50+09:00",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/joan-beringer-injury-to-miss-at-least-seven-days-543915",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "ティンバーウルブズのジョアン・ベリンガーは左膝後方関節包捻挫と診断され、7〜10日後に再評価される。ジャズ戦で負傷し、少なくとも次の4試合を欠場する見込みで、欠場中はルディ・ゴベールやトレイ・ライルズの出場機会が増える可能性がある。",
-   "summaryEn": "Timberwolves center Joan Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days. He was injured against Utah and is set to miss at least Minnesota's next four games, with Rudy Gobert and Trey Lyles candidates for increased minutes."
   },
   {
    "id": "gh-20261217-ime-udoka-fined-50k",
@@ -1346,6 +1497,23 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261217-gossip-hartenstein-bikes",
+   "level": "gossip",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
+   "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
+   "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
+   "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T01:58:51+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261217-rss-knicks-notes-bridges-wiseman-drummond-kolek",
    "level": "rumor",
    "provisional": true,
@@ -1363,6 +1531,23 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ニックスの先発ウィング陣は昨季より生産性が落ちていたが、ミケル・ブリッジスは直近9試合で平均17.3得点、FG成功率52.8％と復調し、月曜のロケッツ戦ではチーム最多30得点を挙げた。OG・アヌノビーとジョシュ・ハートも直近で効果的になっており、14勝12敗のニックスが東部順位を上げる材料になっている。\nアンドレ・ドラモンドは月曜に今季初のDNP-CDとなり、代わりに起用されたジェームズ・ワイズマンが17分で6得点6リバウンドを記録した。ただしカール＝アンソニー・タウンズ不在時のニックスは100ポゼッション当たり8.6点のマイナスで、控えセンターは今季の弱点となっており、トレード市場での補強が見込まれる。\nニックスがタイラー・コレックの放出に消極的との報道を受け、コレックのローテーション復帰と好影響が注目されており、出場時のチームのネットレーティングは+8.9でチーム3位となっている。",
    "summaryEn": "The Knicks' starting wings had lagged behind last season's production, but Mikal Bridges has averaged 17.3 points on 52.8% shooting over his past nine games, including a team-high 30 points in Monday's win in Houston. OG Anunoby and Josh Hart have also been more effective lately for the 14-12 Knicks.\nAndre Drummond was a DNP-CD for the first time this season on Monday, with James Wiseman taking his rotation spot and contributing six points and six rebounds in 17 minutes. Still, New York has been outscored by 8.6 points per 100 possessions when Karl-Anthony Towns is off the court, making backup center an issue the club will likely try to address on the trade market.\nFollowing a report that the Knicks are reluctant to trade Tyler Kolek, his recent return to the rotation and positive impact have drawn attention, with New York posting a +8.9 net rating when Kolek is on the floor, the third-best mark on the team."
+  },
+  {
+   "id": "gh-20261217-gossip-wade-fall-bikes",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ディーン・ウェイドとタッコ・フォール、子どもたちに自転車200台をプレゼント",
+   "headlineEn": "Dean Wade and Tacko Fall give away 200 bikes to Philadelphia kids",
+   "summary": "ディーン・ウェイドとタッコ・フォールがフィラデルフィアのボーイズ＆ガールズクラブで子どもたちに自転車200台を配った。セネガルで自転車を買えなかったフォールは「子どもたちが幸せそうなのを見るのは大きな意味がある」と語った。",
+   "summaryEn": "Dean Wade and Tacko Fall distributed 200 bicycles to children at a Philadelphia Boys & Girls Club. Fall, whose family could not afford a bike growing up in Senegal, said seeing the kids happy 'means a lot.'",
+   "date": "2026-12-17",
+   "ts": "2026-12-17T01:30:04+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-dean-wade-tacko-fall-raising-canes-bike-giveaway/",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261217-rss-trade-rumors-irving-cisse-sixers-raptors-murray",
@@ -1399,56 +1584,6 @@ window.NBA_FEED = {
    }
   },
   {
-   "id": "gh-20261217-gossip-shaq-a-claus-25",
-   "level": "gossip",
-   "teams": [],
-   "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
-   "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
-   "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
-   "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T06:17:00+09:00",
-   "sourceName": "WCIA (PR Newswire)",
-   "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-hartenstein-bikes",
-   "level": "gossip",
-   "teams": [
-    "OKC"
-   ],
-   "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
-   "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
-   "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
-   "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T01:58:51+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-morant-jokic-son",
-   "level": "gossip",
-   "teams": [
-    "POR",
-    "DEN"
-   ],
-   "headline": "ジャ・モラント、ニコラ・ヨキッチに「息子みたいに頭をつかんだ」「文句があるなら来い」",
-   "headlineEn": "Ja Morant on Nikola Jokic: 'Grabbed me like I'm his son' — 'pull up on me'",
-   "summary": "ジャ・モラントはニコラ・ヨキッチとの小競り合いで両者退場となった試合後、「息子みたいに後頭部をつかんできた」と不満をぶちまけ、「文句があるなら来い。俺は見つけやすい」と語った。ヨキッチは「なぜ退場なのか知りたい」と首をかしげた。",
-   "summaryEn": "After both were ejected for their scuffle, Ja Morant said Nikola Jokic grabbed him by the back of the head 'like I'm his son' and added, 'If somebody else got something, they can pull up on me.' Jokic said he just wanted to know why he was ejected.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T03:41:38+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/portland-trail-blazers/ja-morant-nikola-jokic-message-brawl/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
    "id": "gh-20261217-gossip-booker-red-wings-shoes",
    "level": "gossip",
    "teams": [
@@ -1463,76 +1598,6 @@ window.NBA_FEED = {
    "sourceName": "theScore (AP)",
    "url": "https://cms.thescore.com/nba/news/3686141",
    "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-embiid-kids-one-day",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
-   "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
-   "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
-   "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T12:31:59+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-doncic-heckler",
-   "level": "gossip",
-   "teams": [
-    "LAL",
-    "MIN"
-   ],
-   "headline": "ルカ・ドンチッチ、「泣き虫」野次に「面と向かって言えないだろ」と反撃",
-   "headlineEn": "Luka Doncic fires back at 'crybaby' heckler: 'You wouldn't say that to my face'",
-   "summary": "ウルブズ戦のコートサイドで「泣き虫」と野次られたルカ・ドンチッチが、ファンの方を向いて「面と向かってそんなことは言えないだろ」と言い返した様子がXで拡散した。ドンチッチは42得点でレイカーズの121-118の勝利に貢献した。",
-   "summaryEn": "A courtside Timberwolves fan who called Luka Doncic a crybaby got a blunt reply — 'You wouldn't say that to my face' — in a clip that spread on X. Doncic scored 42 points in the Lakers' 121-118 win.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T22:58:21+09:00",
-   "sourceName": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/basketball/news-you-wouldn-t-say-that-sh-t-my-face-luka-doncic-confronts-timberwolves-fan-over-crybaby-remark",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-finch-reaves-sideline",
-   "level": "gossip",
-   "teams": [
-    "MIN",
-    "LAL"
-   ],
-   "headline": "クリス・フィンチHC、オースティン・リーブスに「話しかけるな」　ベンチ前の一幕が拡散",
-   "headlineEn": "Chris Finch tells Austin Reaves 'I don't want you to talk to me' in viral sideline moment",
-   "summary": "第3クォーター、ファウルの判定後にクリス・フィンチHCがオースティン・リーブスに近づき、「話しかけるな」と言ったように見える場面が拡散した。リーブスは手を上げたまま驚いた表情で立ち尽くし、この試合35得点10リバウンドを記録した。",
-   "summaryEn": "In the third quarter, Chris Finch stepped toward Austin Reaves after a foul call and appeared to mouth 'I don't want you to talk to me' in a viral clip. Reaves stood stunned with his hand raised, then finished with 35 points and 10 rebounds.",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T22:57:14+09:00",
-   "sourceName": "EssentiallySports",
-   "url": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-you-to-talk-timberwolves-hc-snaps-at-austin-reaves-as-lakers-star-stands-helpless/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261217-gossip-wade-fall-bikes",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "ディーン・ウェイドとタッコ・フォール、子どもたちに自転車200台をプレゼント",
-   "headlineEn": "Dean Wade and Tacko Fall give away 200 bikes to Philadelphia kids",
-   "summary": "ディーン・ウェイドとタッコ・フォールがフィラデルフィアのボーイズ＆ガールズクラブで子どもたちに自転車200台を配った。セネガルで自転車を買えなかったフォールは「子どもたちが幸せそうなのを見るのは大きな意味がある」と語った。",
-   "summaryEn": "Dean Wade and Tacko Fall distributed 200 bicycles to children at a Philadelphia Boys & Girls Club. Fall, whose family could not afford a bike growing up in Senegal, said seeing the kids happy 'means a lot.'",
-   "date": "2026-12-17",
-   "ts": "2026-12-17T01:30:04+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-dean-wade-tacko-fall-raising-canes-bike-giveaway/",
-   "genre": "ほのぼの",
    "top": false
   },
   {
@@ -1584,6 +1649,24 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261216-gossip-evan-turner-roasts-jokic",
+   "level": "gossip",
+   "teams": [
+    "DEN",
+    "POR"
+   ],
+   "headline": "エバン・ターナー、ジャ・モラントに押されたニコラ・ヨキッチをXでからかう",
+   "headlineEn": "Evan Turner roasts Nikola Jokic on X after Ja Morant altercation",
+   "summary": "ニコラ・ヨキッチとジャ・モラントが終盤の小競り合いで両者退場となった後、エバン・ターナーはXで「兄弟に24時間守ってもらえ。180ポンドの男との取っ組み合いに負けた」とヨキッチをからかった。",
+   "summaryEn": "After Nikola Jokic and Ja Morant were both ejected for a late-game altercation, Evan Turner mocked Jokic on X, writing that he needs his brothers around 24/7 after losing a tussle with a 180-pound man.",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T22:22:56+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/evan-turner-roasts-nikola-jokic-after-ja-morant-altercation",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261216-rss-yahoo-power-rankings-celtics",
    "level": "rumor",
    "provisional": true,
@@ -1599,6 +1682,23 @@ window.NBA_FEED = {
    "top": false,
    "summary": "Yahoo Sportsのパワーランキングは、不調な時期を乗り越え7連勝中のNBAカップ王者セルティックスが、順位をどこまで上げるかを焦点にしている。",
    "summaryEn": "Yahoo Sports' power rankings ask how high the NBA Cup champion Boston Celtics jump after shaking off a rough spell to win seven consecutive games."
+  },
+  {
+   "id": "gh-20261216-rss-espn-power-rankings-bench",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ESPNパワーランキング第8週、全30チームで最も影響力のあるベンチ選手を選出",
+   "headlineEn": "ESPN Power Rankings Week 8: the most impactful bench player on all 30 teams",
+   "date": "2026-12-16",
+   "time": "21:11",
+   "ts": "2026-12-16T21:11:38+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNのパワーランキング第8週は、選手層の厚さが重要になるシーズンとして、全30チームそれぞれで最も重要な控え選手を選出した。ESPNのインサイダー陣が各チームのベンチの要を挙げている。",
+   "summaryEn": "ESPN's Week 8 Power Rankings crown the most important reserve on every one of the 30 rosters, in a season where depth is paramount. ESPN's insiders picked the key bench player for each team."
   },
   {
    "id": "gh-20261216-futuresports-nba-team-index-futures",
@@ -1623,21 +1723,21 @@ window.NBA_FEED = {
    "summaryEn": "Futures tied to the performance of all 30 NBA teams have launched on the Chicago Mercantile Exchange with the league's approval. Each FutureSports index is set by a public formula combining box score stats with wins and losses, starting each season at 7,500 and ranging from 0 to 15,000, with weekly and monthly contracts available."
   },
   {
-   "id": "gh-20261216-rss-espn-power-rankings-bench",
-   "level": "rumor",
-   "provisional": true,
-   "teams": [],
-   "headline": "ESPNパワーランキング第8週、全30チームで最も影響力のあるベンチ選手を選出",
-   "headlineEn": "ESPN Power Rankings Week 8: the most impactful bench player on all 30 teams",
+   "id": "gh-20261216-gossip-mobley-foster-christmas",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "エバン・モーブリー、里子60人にクリスマスの買い物体験をプレゼント",
+   "headlineEn": "Evan Mobley gives 60 foster children a Christmas shopping experience",
+   "summary": "エバン・モーブリーの財団が第2回「モーブリー・ホリデー・マジック」を開催し、里子60人と家族を招いた。子どもたちは食事と予算のレッスンの後、ウォルマートで自分が欲しいプレゼントを選んだ。",
+   "summaryEn": "Evan Mobley's foundation hosted its second annual Mobley Holiday Magic event for 60 foster children and their families. After dinner and a budgeting lesson, the children picked out gifts they wanted at Walmart.",
    "date": "2026-12-16",
-   "time": "21:11",
-   "ts": "2026-12-16T21:11:38+09:00",
-   "sourceName": "ESPN",
-   "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
-   "category": "分析",
-   "top": false,
-   "summary": "ESPNのパワーランキング第8週は、選手層の厚さが重要になるシーズンとして、全30チームそれぞれで最も重要な控え選手を選出した。ESPNのインサイダー陣が各チームのベンチの要を挙げている。",
-   "summaryEn": "ESPN's Week 8 Power Rankings crown the most important reserve on every one of the 30 rosters, in a season where depth is paramount. ESPN's insiders picked the key bench player for each team."
+   "ts": "2026-12-16T21:00:00+09:00",
+   "sourceName": "Fear The Sword",
+   "url": "https://www.fearthesword.com/cavs-features-profiles/55450/cavs-evan-mobley-cleveland-cavaliers-the-mobley-foundation-christmas",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261216-rss-heat-hottest-team",
@@ -1784,6 +1884,23 @@ window.NBA_FEED = {
    "top": false,
    "summary": "連邦検察は量刑意見書で、元NBAアシスタントコーチのデイモン・ジョーンズが2022年12月から2024年3月にかけて複数回、クリッパーズのタイ・ルーHCからスター選手の医療情報を含む非公開情報を得て、ルーHCに知らせず賭博者に販売・販売を試みたと指摘した。ジョーンズはマリク・ビーズリーへの買収も試みたとされ、通信詐欺共謀で有罪を認めている。量刑言い渡しは1月6日予定で、検察は禁錮21か月を求めている。",
    "summaryEn": "Federal prosecutors said in a sentencing memo that former NBA assistant coach Damon Jones repeatedly obtained nonpublic Clippers information from head coach Ty Lue between December 2022 and March 2024, including confidential medical information about a star player, and sold or tried to sell it to gamblers without Lue's knowledge. Jones also allegedly tried to bribe Malik Beasley and has pleaded guilty to wire fraud conspiracy. Sentencing is set for Jan. 6, with prosecutors recommending 21 months in prison."
+  },
+  {
+   "id": "gh-20261216-gossip-curry-father-1083",
+   "level": "gossip",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、父デル・カリーに並ぶ1083試合出場を家族写真で祝う",
+   "headlineEn": "Stephen Curry marks matching father Dell's 1,083 games with family photos",
+   "summary": "ステフィン・カリーは父デル・カリーに並ぶ通算1083試合出場を記念し、幼少期の写真と家族への感謝をInstagramに投稿した。投稿は2時間で11万1000件を超える「いいね」を集めた。",
+   "summaryEn": "Stephen Curry celebrated matching his father Dell Curry with 1,083 career regular-season games by posting childhood photos and a message of thanks to his family on Instagram. The post drew more than 111,000 likes within two hours.",
+   "date": "2026-12-16",
+   "ts": "2026-12-16T10:03:13+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-family-message/",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261216-devin-booker-discusses-trade-speculation",
@@ -2271,41 +2388,6 @@ window.NBA_FEED = {
    "top": false
   },
   {
-   "id": "gh-20261216-gossip-evan-turner-roasts-jokic",
-   "level": "gossip",
-   "teams": [
-    "DEN",
-    "POR"
-   ],
-   "headline": "エバン・ターナー、ジャ・モラントに押されたニコラ・ヨキッチをXでからかう",
-   "headlineEn": "Evan Turner roasts Nikola Jokic on X after Ja Morant altercation",
-   "summary": "ニコラ・ヨキッチとジャ・モラントが終盤の小競り合いで両者退場となった後、エバン・ターナーはXで「兄弟に24時間守ってもらえ。180ポンドの男との取っ組み合いに負けた」とヨキッチをからかった。",
-   "summaryEn": "After Nikola Jokic and Ja Morant were both ejected for a late-game altercation, Evan Turner mocked Jokic on X, writing that he needs his brothers around 24/7 after losing a tussle with a 180-pound man.",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T22:22:56+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/evan-turner-roasts-nikola-jokic-after-ja-morant-altercation",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261216-gossip-curry-father-1083",
-   "level": "gossip",
-   "teams": [
-    "GSW"
-   ],
-   "headline": "ステフィン・カリー、父デル・カリーに並ぶ1083試合出場を家族写真で祝う",
-   "headlineEn": "Stephen Curry marks matching father Dell's 1,083 games with family photos",
-   "summary": "ステフィン・カリーは父デル・カリーに並ぶ通算1083試合出場を記念し、幼少期の写真と家族への感謝をInstagramに投稿した。投稿は2時間で11万1000件を超える「いいね」を集めた。",
-   "summaryEn": "Stephen Curry celebrated matching his father Dell Curry with 1,083 career regular-season games by posting childhood photos and a message of thanks to his family on Instagram. The post drew more than 111,000 likes within two hours.",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T10:03:13+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/golden-state-warriors/steph-curry-family-message/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
    "id": "gh-20261216-gossip-pritchard-baby",
    "level": "gossip",
    "teams": [
@@ -2318,23 +2400,6 @@ window.NBA_FEED = {
    "date": "2026-12-16",
    "sourceName": "People",
    "url": "https://people.com/nba-star-payton-pritchard-wife-emma-welcome-daughter-12384217",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261216-gossip-mobley-foster-christmas",
-   "level": "gossip",
-   "teams": [
-    "CLE"
-   ],
-   "headline": "エバン・モーブリー、里子60人にクリスマスの買い物体験をプレゼント",
-   "headlineEn": "Evan Mobley gives 60 foster children a Christmas shopping experience",
-   "summary": "エバン・モーブリーの財団が第2回「モーブリー・ホリデー・マジック」を開催し、里子60人と家族を招いた。子どもたちは食事と予算のレッスンの後、ウォルマートで自分が欲しいプレゼントを選んだ。",
-   "summaryEn": "Evan Mobley's foundation hosted its second annual Mobley Holiday Magic event for 60 foster children and their families. After dinner and a budgeting lesson, the children picked out gifts they wanted at Walmart.",
-   "date": "2026-12-16",
-   "ts": "2026-12-16T21:00:00+09:00",
-   "sourceName": "Fear The Sword",
-   "url": "https://www.fearthesword.com/cavs-features-profiles/55450/cavs-evan-mobley-cleveland-cavaliers-the-mobley-foundation-christmas",
    "genre": "ほのぼの",
    "top": false
   },
@@ -2777,6 +2842,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T03:06:04+09:00",
+ "updatedAt": "2026-12-18T03:26:44+09:00",
  "version": 1
 };
