@@ -1,6 +1,32 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261219-mohamed-diawara-calf-reevaluated-one-week",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "モハメド・ディアワラ、左ふくらはぎ肉離れで1週間後に再評価　少なくとも1週間離脱へ",
+      "headlineEn": "Mohamed Diawara to be re-evaluated in one week with left calf strain, out at least one week",
+      "date": "2026-12-19",
+      "time": "07:56",
+      "ts": "2026-12-19T07:56:08+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/mohamed-diawara-calf-out-at-least-one-week",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ニックスのモハメド・ディアワラは左ふくらはぎの肉離れで、1週間後に再評価を受ける見通しとなった。少なくとも1週間の離脱が見込まれる。ディアワラは日本時間15日（火）のロケッツ戦で左ふくらはぎを痛め、17日（木）のペリカンズ戦を欠場していた。",
+      "summaryEn": "Knicks forward Mohamed Diawara will be re-evaluated in one week for a strained left calf and is expected to miss at least one week. Diawara strained his left calf during Monday's win over the Rockets and missed Wednesday's game against the Pelicans.",
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/627726/mohamed-diawara-calf-to-miss-least-one-week.php"
+        }
+      ]
+    },
+    {
       "id": "gh-20261219-anthony-davis-out-knicks-noa-essengue-questionable-spurs",
       "level": "official",
       "teams": [
@@ -3003,6 +3029,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T08:09:42+09:00",
+  "updatedAt": "2026-12-19T08:22:21+09:00",
   "version": 1
 };
