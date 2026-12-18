@@ -3416,7 +3416,7 @@ var ARTICLES_JA=[
     アプリ内表示（モック）では外部取得が届かない環境があり、feed.json の記事が
     リンク側にだけ出てモックに出ない食い違いが起きた。そのため feed.json の掲載分は
     スナップショットにも同じ id・URL・見出しで入れておく。取得が届く環境では
-    mergeGithubFeed が id／URL／見出しの重複として自動で除くので二重表示にはならない */
+    mergeGithubFeed が id／見出しの重複として自動で除くので二重表示にはならない */
  {id:"gh-20261125-kpj-agreement-stein",cat:"rumor",s:"rumor",teams:["ORL","DEN"],type:"契約",src:"Marc Stein",media:"The Stein Line",official:false,ord:1125.9,date:"11/25（水）",dateShort:"11/25",title:"KPJ、次チームとの合意に近づく",body:"Marc Steinが、FAのケビン・ポーターJr.が次チームとの合意に近づいていると伝えた。正式な合意発表はまだない。",url:"https://x.com/TheSteinLine",noTop:true,ghFeed:true},
  /* ===== 過去記事：2026-27シーズン開幕（10/20）〜11/22の調査済みニュース37件（past:true） ===== */
  {id:"mcdaniels-ext",cat:"important",s:"almost",teams:["MIN"],type:"契約",src:"AP通信",media:"Hoops Rumors",official:false,ord:1020,date:"10/20（火）",dateShort:"10/20",title:"ジェイデン・マクダニエルズ、1年4,000万ドルで契約延長",body:"ティンバーウルブズのジェイデン・マクダニエルズが1年4,000万ドルで契約を延長した。",url:"https://www.hoopsrumors.com/2026/10/timberwolves-jaden-mcdaniels-agree-to-one-year-extension.html",past:true},
@@ -4059,11 +4059,13 @@ function teamArticles(abbr){
    選手ルームには配信しない（特集は選手ルームの対象外） */
 function roomFeatureArticles(abbr){
   if(isPlayerRoomKey(abbr))return [];
-  var seenId={},seenUrl={},seenTitle={},out=[];
+  var seenId={},seenTitle={},out=[];
   function push(n){
     if(!n)return;
-    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
-    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    /* id・見出しのどちらも違う記事は、同一URLでも別記事として残す
+       （同じ公式PDFを出典にする別々の記事が落ちる不具合の修正） */
+    if(seenId[n.id]||seenTitle[n.title])return;
+    seenId[n.id]=1; seenTitle[n.title]=1;
     out.push(n);
   }
   activeArticles().filter(function(n){return n.cat==="feature";}).forEach(push);
@@ -6350,11 +6352,11 @@ function roomArticleIsEssential(n){
    オフコート側の種類フィルターはルームには効かせない */
 function roomGossipArticles(abbr){
   if(isPlayerRoomKey(abbr))return [];
-  var seenId={},seenUrl={},seenTitle={},out=[];
+  var seenId={},seenTitle={},out=[];
   function push(n){
     if(!n||(n.teams||[]).indexOf(abbr)<0)return;
-    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
-    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    if(seenId[n.id]||seenTitle[n.title])return;
+    seenId[n.id]=1; seenTitle[n.title]=1;
     out.push(n);
   }
   activeArticles().filter(function(n){return n.cat==="gossip";}).forEach(push);
@@ -7649,6 +7651,22 @@ function feedNormText(s){
     .toLowerCase()
     .replace(/[\s・=＝.．\-‐'’]+/g,"");
 }
+/* 英字needleの単語境界照合用（2026-12-19 不具合修正）：feedNormText は
+   区切りを除去して連結するため、そのままでは単語の切れ目が分からず、
+   辞書展開の短い英名（八村→"rui"）が無関係な英単語（"recruiting"）の
+   部分文字列に一致して誤ヒットした（"ball"→"basketball" も同型）。
+   こちらは区切りを空白1つに置き換えて切れ目を残す。所有格の "'s" は
+   区切りにし（"Curry's" でも "curry" が当たる）、名前の中のアポストロフィは
+   除去する（"O'Neal"→"oneal"、辞書の形とそろう）。日本語needleは
+   従来どおり feedNormText 側（連結形）で照合する */
+function feedNormTextBounded(s){
+  return String(s||"")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g,"").normalize("NFC")
+    .toLowerCase()
+    .replace(/['’]s(?=$|[^a-z])/g," ")
+    .replace(/[\s・=＝.．\-‐]+/g," ")
+    .replace(/['’]/g,"");
+}
 /* 英名⇔カタカナ名の対応表（選手名表記ルールの辞書）。クエリが辞書の
    形（フルネーム／姓のみ／名のみ、英名・カタカナ名のどちら）と結び付いたら、
    その選手の形を照合候補に加える（英語名でカタカナ記事が、カタカナ名で
@@ -7702,7 +7720,8 @@ function feedHaystack(title,body,src,teams){
     if(t){parts.push(t[1]);parts.push(t[2]);}
     if(TEAM_FULL_EN[abbr])parts.push(TEAM_FULL_EN[abbr]);
   });
-  return feedNormText(parts.join(" "));
+  var joined=parts.join(" ");
+  return {flat:feedNormText(joined),bounded:feedNormTextBounded(joined)};
 }
 function feedArticleHaystack(n){
   var h=feedHaystack(n.title,n.body,n.src,n.teams);
@@ -7712,11 +7731,15 @@ function feedArticleHaystack(n){
   if(n.cat==="gossip")extra.push("オフコート","off the court");
   if(n.cat==="feature")extra.push("特集","feature","features");
   (n.related||[]).forEach(function(r){if(r&&r.label)extra.push(r.label);});
-  h+=" "+feedNormText(extra.join(" "));
+  h.flat+=" "+feedNormText(extra.join(" "));
+  h.bounded+=" "+feedNormTextBounded(extra.join(" "));
   var pair=FEED_ARTICLE_PAIR[n.id];
   if(pair){
     var other=state.lang==="en"?pair.ja:pair.en;
-    if(other&&other!==n)h+=" "+feedHaystack(other.title,other.body,other.src,other.teams);
+    if(other&&other!==n){
+      var oh=feedHaystack(other.title,other.body,other.src,other.teams);
+      h.flat+=" "+oh.flat; h.bounded+=" "+oh.bounded;
+    }
   }
   return h;
 }
@@ -7727,7 +7750,7 @@ function gossipSearchHaystack(n){
   var h=feedArticleHaystack(n);
   var others=(state.lang==="en"?GH_GOSSIP_JA:GH_GOSSIP_EN)||[];
   for(var i=0;i<others.length;i++){
-    if(others[i]&&others[i].id===n.id&&others[i]!==n){h+=" "+feedHaystack(others[i].title,others[i].body,others[i].src,others[i].teams);break;}
+    if(others[i]&&others[i].id===n.id&&others[i]!==n){var oh=feedHaystack(others[i].title,others[i].body,others[i].src,others[i].teams);h.flat+=" "+oh.flat;h.bounded+=" "+oh.bounded;break;}
   }
   return h;
 }
@@ -7738,7 +7761,7 @@ function featureSearchHaystack(n){
   var h=feedArticleHaystack(n);
   var others=(state.lang==="en"?GH_FEATURE_JA:GH_FEATURE_EN)||[];
   for(var i=0;i<others.length;i++){
-    if(others[i]&&others[i].id===n.id&&others[i]!==n){h+=" "+feedHaystack(others[i].title,others[i].body,others[i].src,others[i].teams);break;}
+    if(others[i]&&others[i].id===n.id&&others[i]!==n){var oh=feedHaystack(others[i].title,others[i].body,others[i].src,others[i].teams);h.flat+=" "+oh.flat;h.bounded+=" "+oh.bounded;break;}
   }
   return h;
 }
@@ -7747,12 +7770,26 @@ function feedQueryTokens(){
      正規化を通し、正規化で空になる語（区切りだけの入力）は落とす */
   return feedQuery.trim().split(/\s+/).map(function(t){return feedNormText(t);}).filter(function(t){return !!t;});
 }
+/* needle1つの照合：英数字だけのneedleは、区切りを残した bounded 側で
+   前後が英字でない位置（単語境界）に現れる時だけ一致とする。
+   日本語を含むneedleは従来どおり連結形（flat）への部分一致 */
+function feedNeedleInHaystack(h,nd){
+  if(!/^[a-z0-9]+$/.test(nd))return h.flat.indexOf(nd)>=0;
+  var hay=h.bounded,from=0;
+  while(true){
+    var i=hay.indexOf(nd,from);
+    if(i<0)return false;
+    var before=i>0?hay.charAt(i-1):"",after=hay.charAt(i+nd.length);
+    if(!/[a-z]/.test(before)&&!/[a-z]/.test(after))return true;
+    from=i+1;
+  }
+}
 function feedMatchesTokens(h,toks){
   /* 1語の照合は、その語自体か辞書で結び付く別表記のどれかが記事側の
-     正規化テキストに含まれれば一致とする */
+     正規化テキストに含まれれば一致とする（英字needleは単語境界必須） */
   return toks.every(function(tok){
     var needles=feedTokenNeedles(tok);
-    return needles.some(function(nd){return h.indexOf(nd)>=0;});
+    return needles.some(function(nd){return feedNeedleInHaystack(h,nd);});
   });
 }
 /* ===== 期間フィルター（ジャンル別ニュース）=====
@@ -9376,15 +9413,15 @@ var GH_GOSSIP_JA=[];
 var GH_GOSSIP_EN=[];
 function ghGossipArticles(){return state.lang==="en"?GH_GOSSIP_EN:GH_GOSSIP_JA;}
 /* ゴシップコーナー用に、組み込みゴシップ記事と GH ゴシップをマージする。
-   重複（id／URL／見出し）は除外し、新しい順（ord 降順）に並べる。
+   重複（id／見出し）は除外し、新しい順（ord 降順）に並べる。
    GH ゴシップにも通常フィードと同じ種類フィルタ（state.type）を効かせる */
 function mergedGossipArticles(builtin){
-  var seenId={},seenUrl={},seenTitle={};
+  var seenId={},seenTitle={};
   var out=[];
   function push(n){
     if(!n)return;
-    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
-    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    if(seenId[n.id]||seenTitle[n.title])return;
+    seenId[n.id]=1; seenTitle[n.title]=1;
     out.push(n);
   }
   (builtin||[]).forEach(push);
@@ -9399,15 +9436,15 @@ var GH_FEATURE_JA=[];
 var GH_FEATURE_EN=[];
 function ghFeatureArticles(){return state.lang==="en"?GH_FEATURE_EN:GH_FEATURE_JA;}
 /* 特集コーナー用に、組み込み特集記事と GH 特集をマージする。
-   重複（id／URL／見出し）は除外し、新しい順（ord 降順）に並べる。
+   重複（id／見出し）は除外し、新しい順（ord 降順）に並べる。
    GH 特集にもゴシップと同じく種類フィルタ（state.type）を効かせる */
 function mergedFeatureArticles(builtin){
-  var seenId={},seenUrl={},seenTitle={};
+  var seenId={},seenTitle={};
   var out=[];
   function push(n){
     if(!n)return;
-    if(seenId[n.id]||(n.url&&seenUrl[n.url])||seenTitle[n.title])return;
-    seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; seenTitle[n.title]=1;
+    if(seenId[n.id]||seenTitle[n.title])return;
+    seenId[n.id]=1; seenTitle[n.title]=1;
     out.push(n);
   }
   (builtin||[]).forEach(push);
@@ -9664,8 +9701,10 @@ function applyRetractedIds(list){
    「持っている側」で補完する：保持済みコピーに無く、新しく来たコピーに
    あれば取り込む（保持済み側が既に持っていればそちらが残るので結果は同じ）。
    分類・見出し・top 等の他の項目の優先順位は従来どおり変えない。
-   保持先の全配列（日英の通常記事＋ゴシップ専用）を対象に、id／URL／見出しの
-   いずれかで一致する記事へ補完する。実際に補完したら true を返す */
+   保持先の全配列（日英の通常記事＋ゴシップ専用）を対象に、id／見出しの
+   いずれかで一致する記事へ補完する。URLだけの一致では補完しない
+   （同一URLの別記事へ要約等を誤って渡さないため）。実際に補完したら
+   true を返す */
 function ghSupplementExisting(c){
   /* 要約の補完は言語別に行う：日本語コピーには日本語要約（summary）、
      英語コピーには英語要約（summaryEn）だけを渡す。英語要約が無い時は
@@ -9698,7 +9737,6 @@ function ghSupplementExisting(c){
     list.forEach(function(n){
       if(!n)return;
       var hit=(String(n.id||"")===c.rawId)
-        ||(n.url&&n.url===c.rawUrl)
         ||(n.title&&(n.title===c.rawTitle||n.title===c.ja.title||n.title===c.en.title));
       if(!hit)return;
       if(body&&!String(n.body||"").trim()){n.body=body;changed=true;}
@@ -9721,12 +9759,17 @@ function mergeGithubFeed(data){
   /* 取り下げ（retracted）を先に適用する：この回のデータで新たに指定された
      id は、既に表示中の記事（内蔵／取り込み済み）からもこの時点で落とす */
   var retractedRemoved=applyRetractedIds(data?data.retracted:null);
-  var seenId={},seenUrl={},seenTitle={};
+  var seenId={},seenTitle={};
   /* 重複判定は通常記事＋保持済み GH ゴシップの両方を対象にする
-     （組み込みゴシップは通常記事側に cat:"gossip" として入っている） */
-  ARTICLES_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
-  GH_GOSSIP_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
-  GH_FEATURE_JA.forEach(function(n){seenId[n.id]=1; if(n.url)seenUrl[n.url]=1; if(n.title)seenTitle[n.title]=1;});
+     （組み込みゴシップは通常記事側に cat:"gossip" として入っている）。
+     判定は id／見出しのみで、URLだけの一致では落とさない：同じ公式
+     インジャリーレポートPDFを出典にする別々の記事（id・見出しが違う）
+     が1件に潰れて表示から消える不具合があったため（2026-12-19修正）。
+     feed.js／feed.json／焼き込みの同一記事コピーは id（または見出し）が
+     一致するので、従来どおり1件化される */
+  ARTICLES_JA.forEach(function(n){seenId[n.id]=1; if(n.title)seenTitle[n.title]=1;});
+  GH_GOSSIP_JA.forEach(function(n){seenId[n.id]=1; if(n.title)seenTitle[n.title]=1;});
+  GH_FEATURE_JA.forEach(function(n){seenId[n.id]=1; if(n.title)seenTitle[n.title]=1;});
   var added=[];
   var gossipAdded=false;
   var featureAdded=false;
@@ -9735,14 +9778,14 @@ function mergeGithubFeed(data){
     var c=ghConvertArticle(a,idx); if(!c)return;
     /* 取り下げ済みの id は、同じ回の articles に残っていても取り込まない */
     if(RETRACTED_IDS[c.rawId])return;
-    if(seenId[c.rawId]||seenUrl[c.rawUrl]||seenTitle[c.rawTitle]||seenTitle[c.ja.title]){
+    if(seenId[c.rawId]||seenTitle[c.rawTitle]||seenTitle[c.ja.title]){
       /* 重複として落とす前に、要約・関連リンクだけは持っている側で補完する
          （古い feed.js の要約なしコピーが先勝ちしても、後から来た feed.json の
          要約が詳細シートに出るようにするため。ghSupplementExisting 参照） */
       if(ghSupplementExisting(c))supplemented=true;
       return;
     }
-    seenId[c.rawId]=1; seenUrl[c.rawUrl]=1; seenTitle[c.rawTitle]=1; seenTitle[c.ja.title]=1;
+    seenId[c.rawId]=1; seenTitle[c.rawTitle]=1; seenTitle[c.ja.title]=1;
     if(c.ja.ghGossip){
       /* ゴシップは独立フロー：通常記事には入れず専用保持先へだけ入れる。
          更新マップ（未読・ステータス・最終更新）にも反映しない */
