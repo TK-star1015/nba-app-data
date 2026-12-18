@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T07:30:00+09:00",
- "edition": "2026-12-18_05_30PM",
+ "updatedAt": "2026-12-19T07:45:00+09:00",
+ "edition": "2026-12-18_05_45PM",
  "teams": {
   "GSW": [
    {
@@ -105,6 +105,14 @@
     "lastSeen": "2026-12-19"
    },
    {
+    "name": "ランドリー・シャメット",
+    "nameEn": "Landry Shamet",
+    "status": "Out",
+    "reason": "Right Calf",
+    "reasonJa": "右ふくらはぎの負傷",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "マイルズ・マクブライド",
     "nameEn": "Miles McBride",
     "status": "Out",
@@ -151,11 +159,11 @@
     "lastSeen": "2026-12-19"
    },
    {
-    "name": "アレックス・サール",
-    "nameEn": "Alex Sarr",
+    "name": "アンソニー・デイビス",
+    "nameEn": "Anthony Davis",
     "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
+    "reason": "Mid / Upper Back Spasm",
+    "reasonJa": "背中中部／上部のけいれん",
     "lastSeen": "2026-12-19"
    }
   ],
@@ -371,6 +379,14 @@
   ],
   "BKN": [
    {
+    "name": "エゴール・デミン",
+    "nameEn": "Egor Demin",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "グラント・ネルソン",
     "nameEn": "Grant Nelson",
     "status": "Out",
@@ -395,14 +411,6 @@
     "reason": "Bilateral Patellar Tendinopathy Injury Management",
     "reasonJa": "両膝蓋腱の腱障害（経過観察）",
     "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "エゴール・デミン",
-    "nameEn": "Egor Demin",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-19"
    }
   ],
   "UTA": [
@@ -628,8 +636,8 @@
     "name": "デイビオン・ミッチェル",
     "nameEn": "Davion Mitchell",
     "status": "Doubtful",
-    "reason": "Bilateral Hamstring Soreness",
-    "reasonJa": "両ハムストリングの痛み",
+    "reason": "Bilateral Hamstring",
+    "reasonJa": "両ハムストリングの負傷",
     "lastSeen": "2026-12-19"
    }
   ],
@@ -888,8 +896,8 @@
     "name": "アーロン・ウィギンズ",
     "nameEn": "Aaron Wiggins",
     "status": "Out",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
+    "reason": "Left Achilles Tendinitis / Tendinopathy",
+    "reasonJa": "左アキレス腱の腱炎・腱障害",
     "lastSeen": "2026-12-19"
    },
    {
@@ -948,7 +956,7 @@
     "status": "Out",
     "reason": "Right Foot Surgery",
     "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "ノンコンタクト練習に移行し12月21日頃に再評価、復帰は12月22日頃の見通し（ESPN推定）",
     "outlookEn": "Progressed to non-contact practice; to be re-evaluated around Dec. 21, expected back around Dec. 22 (ESPN estimate)"
    },
@@ -958,7 +966,7 @@
     "status": "Out",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "カイリー・アービング",
@@ -966,7 +974,7 @@
     "status": "Out",
     "reason": "Left Knee Injury Management",
     "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "P.J.・ワシントン",
@@ -974,23 +982,7 @@
     "status": "Out",
     "reason": "Left Fourth Finger Sprain",
     "reasonJa": "左薬指の捻挫",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "セルヒオ・デ・ラレア",
-    "nameEn": "Sergio de Larrea",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Out",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "トビ・ラワル",
@@ -999,6 +991,22 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-18"
+   },
+   {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Doubtful",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "セルヒオ・デ・ラレア",
+    "nameEn": "Sergio de Larrea",
+    "status": "Questionable",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-19"
    }
   ],
   "PHI": [
