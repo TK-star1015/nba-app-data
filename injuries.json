@@ -1,9 +1,17 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T04:00:00+09:00",
- "edition": "2026-12-18_02_00PM",
+ "updatedAt": "2026-12-19T07:15:00+09:00",
+ "edition": "2026-12-18_05_15PM",
  "teams": {
   "GSW": [
+   {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-19"
+   },
    {
     "name": "ドレイモンド・グリーン",
     "nameEn": "Draymond Green",
@@ -31,14 +39,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-19"
    },
    {
     "name": "ステフィン・カリー",
@@ -843,6 +843,112 @@
     "lastSeen": "2026-12-19"
    }
   ],
+  "POR": [
+   {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Out",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-19",
+    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
+    "status": "Out",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2026-12-19",
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
+   },
+   {
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2026-12-19",
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   },
+   {
+    "name": "ヤン・ハンセン",
+    "nameEn": "Hansen Yang",
+    "status": "Questionable",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "ジュルー・ホリデー",
+    "nameEn": "Jrue Holiday",
+    "status": "Questionable",
+    "reason": "Left Shoulder Strain",
+    "reasonJa": "左肩の肉離れ",
+    "lastSeen": "2026-12-19"
+   }
+  ],
+  "ATL": [
+   {
+    "name": "アーロン・ウィギンズ",
+    "nameEn": "Aaron Wiggins",
+    "status": "Out",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "エイサ・ニューウェル",
+    "nameEn": "Asa Newell",
+    "status": "Out",
+    "reason": "Left Great Toe Surgery",
+    "reasonJa": "左母趾の手術",
+    "lastSeen": "2026-12-19",
+    "outlook": "左母趾の手術で、再評価は2027年3月17日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated around March 17, 2027 after left great toe surgery (ESPN estimate)"
+   },
+   {
+    "name": "CJ・マッカラム",
+    "nameEn": "CJ McCollum",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-19",
+    "outlook": "少なくとも4週間の離脱、復帰は12月19日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 19 after missing at least four weeks (ESPN estimate)"
+   },
+   {
+    "name": "ヘンリ・ヴェーサル",
+    "nameEn": "Henri Veesaar",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-19",
+    "outlook": "右前十字靭帯断裂で今季絶望",
+    "outlookEn": "Out for the season with a torn right ACL"
+   },
+   {
+    "name": "ジェイレン・ジョンソン",
+    "nameEn": "Jalen Johnson",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "ムハメド・ゲイェ",
+    "nameEn": "Mouhamed Gueye",
+    "status": "Out",
+    "reason": "Left Foot Fracture",
+    "reasonJa": "左足の骨折",
+    "lastSeen": "2026-12-19",
+    "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
+    "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -923,54 +1029,6 @@
     "lastSeen": "2026-12-18"
    }
   ],
-  "POR": [
-   {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Out",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-18",
-    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "ヤン・ハンセン",
-    "nameEn": "Hansen Yang",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "ジュルー・ホリデー",
-    "nameEn": "Jrue Holiday",
-    "status": "Out",
-    "reason": "Left Shoulder Strain",
-    "reasonJa": "左肩の肉離れ",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "シェイドン・シャープ",
-    "nameEn": "Shaedon Sharpe",
-    "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-18",
-    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
-    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
-   },
-   {
-    "name": "ビト・クレイチ",
-    "nameEn": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-18",
-    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
-    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   }
-  ],
   "IND": [
    {
     "name": "ベン・シェパード",
@@ -999,56 +1057,6 @@
     "reason": "Left Hamstring Tightness / Soreness",
     "reasonJa": "左ハムストリングの張り・痛み",
     "lastSeen": "2026-12-18"
-   }
-  ],
-  "ATL": [
-   {
-    "name": "エイサ・ニューウェル",
-    "nameEn": "Asa Newell",
-    "status": "Out",
-    "reason": "Left Great toe surgery",
-    "reasonJa": "左母趾の手術",
-    "lastSeen": "2026-12-18",
-    "outlook": "左母趾の手術で、再評価は2027年3月17日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated around March 17, 2027 after left great toe surgery (ESPN estimate)"
-   },
-   {
-    "name": "CJ・マッカラム",
-    "nameEn": "CJ McCollum",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-18",
-    "outlook": "少なくとも4週間の離脱、復帰は12月19日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 19 after missing at least four weeks (ESPN estimate)"
-   },
-   {
-    "name": "ヘンリ・ヴェーサル",
-    "nameEn": "Henri Veesaar",
-    "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
-    "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-18",
-    "outlook": "右前十字靭帯断裂で今季絶望",
-    "outlookEn": "Out for the season with a torn right ACL"
-   },
-   {
-    "name": "ジェイレン・ジョンソン",
-    "nameEn": "Jalen Johnson",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "ムハメド・ゲイェ",
-    "nameEn": "Mouhamed Gueye",
-    "status": "Out",
-    "reason": "Left Foot Fracture",
-    "reasonJa": "左足の骨折",
-    "lastSeen": "2026-12-18",
-    "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
    }
   ],
   "DEN": [
