@@ -1,6 +1,44 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261218-pacers-blazers-preseason-china-2027",
+      "level": "reported",
+      "teams": [
+        "IND",
+        "POR"
+      ],
+      "headline": "ペイサーズとトレイルブレイザーズ、2027年10月9日と11日にマカオでプレシーズン2試合へ　NBAチャイナゲームズ",
+      "headlineEn": "Pacers and Trail Blazers to play two preseason games in Macao on Oct. 9 and 11, 2027, in NBA China Games",
+      "date": "2026-12-18",
+      "time": "12:32",
+      "ts": "2026-12-18T12:32:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacers-trail-blazers-to-play-two-preseason-games-in-china.html",
+      "category": "話題",
+      "top": false,
+      "summary": "ペイサーズとトレイルブレイザーズは、NBAチャイナゲームズ2027の一環として2027年10月9日と11日にマカオでプレシーズン2試合を行う。リーグがプレスリリースで発表したもので、マカオでのプレシーズン開催は3年連続となる。",
+      "summaryEn": "The Pacers and Trail Blazers will play a pair of preseason games on Oct. 9 and Oct. 11 in Macao as part of the NBA China Games 2027, the league announced in a press release. It will be the third straight year the NBA has held preseason games in Macao."
+    },
+    {
+      "id": "gh-20261218-aaron-wiggins-achilles-will-not-return-nuggets",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "アーロン・ウィギンズ、アキレス腱の問題で18日（金）ナゲッツ戦の後半は出場せず",
+      "headlineEn": "Aaron Wiggins (Achilles) will not return Thursday vs. Nuggets",
+      "date": "2026-12-18",
+      "time": "12:26",
+      "ts": "2026-12-18T12:26:20+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/aaron-wiggins-achilles-will-not-return-vs-den",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスのアーロン・ウィギンズはアキレス腱の問題のため、米木曜（日本時間18日金曜）のナゲッツ戦の後半に出場しない。今季ホークスのローテーションで大きな役割を担ってきたが、この試合は後半を欠場することになった。",
+      "summaryEn": "Hawks guard Aaron Wiggins will not return to Thursday's game against the Nuggets due to an Achilles issue. He has been a big part of Atlanta's rotation this year but will not be available for the second half."
+    },
+    {
       "id": "gh-20261218-tyler-herro-questionable-suns-right-foot",
       "level": "official",
       "teams": [
@@ -2764,6 +2802,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-18T11:23:33+09:00",
+  "updatedAt": "2026-12-18T12:37:53+09:00",
   "version": 1
 };
