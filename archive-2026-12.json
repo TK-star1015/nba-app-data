@@ -2,6 +2,284 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261217-wembanyama-questionable-fox-out-harper-questionable",
+      "level": "official",
+      "teams": [
+        "SAS",
+        "SAC",
+        "DAL"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場微妙　右臀部打撲／ディアロン・フォックスは欠場へ　右ハムストリング肉離れ／ディラン・ハーパーも出場微妙　右足首捻挫／トバイアス・ハリス、ケルドン・ジョンソン、ルーク・コーネット、ジェイデン・クエインタンスも欠場へ／キーガン・マレー、17日（木）サンダー戦は出場可能へ／トビ・ラワル、17日（木）ネッツ戦は欠場へ　左足首捻挫",
+      "headlineEn": "Victor Wembanyama questionable Thursday at Raptors with right glute contusion / De'Aaron Fox out with right hamstring strain / Dylan Harper questionable with right ankle sprain / Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance also out / Keegan Murray upgraded to available Thursday at Thunder / Tobi Lawal out Thursday at Nets with left ankle sprain",
+      "date": "2026-12-17",
+      "time": "03:30",
+      "ts": "2026-12-17T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのビクター・ウェンバンヤマは右臀部打撲、ディラン・ハーパーは右足首捻挫で、米水曜（日本時間17日木曜）のラプターズ戦はともに出場微妙（クエスチョナブル）となった。同戦はディアロン・フォックスとケルドン・ジョンソンが右ハムストリング肉離れ、トバイアス・ハリスが左ふくらはぎの負傷管理、ルーク・コーネットが私的理由、ジェイデン・クエインタンスが右膝手術後で、いずれも欠場（アウト）する。一方、キングスのキーガン・マレーは出場微妙から同日のサンダー戦で出場可能（アベイラブル）に格上げされ、マーベリックスのトビ・ラワルは左足首捻挫で同日のネッツ戦を欠場する。NBA公式インジャリーレポート（米東部時間12月16日午後1時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Spurs center Victor Wembanyama (right glute contusion) and guard Dylan Harper (right ankle sprain) are both questionable for Wednesday's game at Toronto (Thursday JST). De'Aaron Fox and Keldon Johnson (right hamstring strains), Tobias Harris (left calf injury management), Luke Kornet (personal reasons) and Jayden Quaintance (right knee surgery) are all out for the same game. Kings forward Keegan Murray was upgraded from questionable to available for Wednesday's game at Oklahoma City, while Mavericks forward Tobi Lawal will miss Wednesday's game at Brooklyn with a left ankle sprain, according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 16), which gave no absence timelines or return outlooks.",
+      "roomHeads": {
+        "SAS": "ビクター・ウェンバンヤマ、17日（木）ラプターズ戦は出場微妙　右臀部打撲／ディアロン・フォックスは欠場へ　右ハムストリング肉離れ／ディラン・ハーパーも出場微妙　右足首捻挫／トバイアス・ハリス、ケルドン・ジョンソン、ルーク・コーネット、ジェイデン・クエインタンスも欠場へ",
+        "SAC": "キーガン・マレー、17日（木）サンダー戦は出場可能へ",
+        "DAL": "トビ・ラワル、17日（木）ネッツ戦は欠場へ　左足首捻挫"
+      },
+      "roomHeadsEn": {
+        "SAS": "Victor Wembanyama questionable Thursday at Raptors with right glute contusion / De'Aaron Fox out with right hamstring strain / Dylan Harper questionable with right ankle sprain / Tobias Harris, Keldon Johnson, Luke Kornet and Jayden Quaintance also out",
+        "SAC": "Keegan Murray upgraded to available Thursday at Thunder",
+        "DAL": "Tobi Lawal out Thursday at Nets with left ankle sprain"
+      }
+    },
+    {
+      "id": "gh-20261217-kuzma-questionable-sharpe-available-ament-out",
+      "level": "official",
+      "teams": [
+        "MIL",
+        "BKN"
+      ],
+      "headline": "カイル・クーズマ、17日（木）ロケッツ戦は出場微妙へ　右内転筋の負傷管理／デイロン・シャープ、17日（木）マーベリックス戦は出場可能へ　左膝の痛み／ネイト・エイメント、17日（木）ロケッツ戦は欠場へ　腰椎のけいれん",
+      "headlineEn": "Kyle Kuzma downgraded to questionable Thursday at Rockets with right adductor injury management / Day'Ron Sharpe upgraded to available Thursday vs. Mavericks with left knee soreness / Nate Ament out Thursday at Rockets with lumbar spine spasm",
+      "date": "2026-12-17",
+      "time": "03:15",
+      "ts": "2026-12-17T03:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_01_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスのカイル・クーズマは、右内転筋の負傷管理で出場見込み（プロバブル）とされていた米水曜（日本時間17日木曜）のロケッツ戦について、出場微妙（クエスチョナブル）に格下げされた。同じくバックスのネイト・エイメントは腰椎のけいれんで同戦を欠場（アウト）する。一方、ネッツのデイロン・シャープは左膝の痛みで出場見込みとされていた同日のマーベリックス戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月16日午後1時15分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bucks forward Kyle Kuzma has been downgraded from probable to questionable for Wednesday's game at Houston (Thursday JST) with right adductor injury management, while teammate Nate Ament has been ruled out for the same game with a lumbar spine spasm. Nets center Day'Ron Sharpe was upgraded from probable to available for Wednesday's game against Dallas despite left knee soreness. The updates appeared in the NBA's official injury report (1:15 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "MIL": "カイル・クーズマ、17日（木）ロケッツ戦は出場微妙へ　右内転筋の負傷管理／ネイト・エイメント、17日（木）ロケッツ戦は欠場へ　腰椎のけいれん",
+        "BKN": "デイロン・シャープ、17日（木）マーベリックス戦は出場可能へ　左膝の痛み"
+      },
+      "roomHeadsEn": {
+        "MIL": "Kyle Kuzma downgraded to questionable Thursday at Rockets with right adductor injury management / Nate Ament out Thursday at Rockets with lumbar spine spasm",
+        "BKN": "Day'Ron Sharpe upgraded to available Thursday vs. Mavericks with left knee soreness"
+      }
+    },
+    {
+      "id": "gh-20261217-jaylen-brown-dean-wade-full-practice",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウンとディーン・ウェイド、17日（木）練習にフル参加　左ハムストリング負傷から復帰へ前進／ラバロン・フィロンJr.は体調不良で練習欠席",
+      "headlineEn": "Jaylen Brown and Dean Wade full participants in Wednesday practice as they progress from left hamstring injuries; Labaron Philon Jr. misses practice due to illness",
+      "date": "2026-12-17",
+      "time": "03:00",
+      "ts": "2026-12-17T03:00:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jaylen-brown-injury-practices-fully-wednesday-543921",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/dean-wade-news-logs-full-practice-wednesday-543920"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/labaron-philon-injury-misses-practice-with-illness-543927"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/noahlevick.bsky.social/post/3n4sjus4dzs2j"
+        }
+      ],
+      "reporter": "Noah Levick",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "シクサーズのジェイレン・ブラウンは、左ハムストリング負傷からの回復過程で、米水曜（日本時間17日木曜）の練習にフル参加した。ディーン・ウェイドも同じ練習にフル参加したと、NBCスポーツ・フィラデルフィアのNoah Levick記者が報じた。ラバロン・フィロンJr.は体調不良のため同練習を欠席した。",
+      "summaryEn": "76ers forward Jaylen Brown was a full participant in Wednesday's practice as he works back from a left hamstring injury. Dean Wade also logged a full practice Wednesday, according to Noah Levick of NBC Sports Philadelphia. Labaron Philon Jr. was absent from the session because of an illness."
+    },
+    {
+      "id": "gh-20261217-joan-beringer-knee-reevaluated-7-10-days",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョアン・ベリンガー、左膝後方関節包捻挫と診断　7〜10日後に再評価、少なくとも4試合欠場へ",
+      "headlineEn": "Joan Beringer diagnosed with left knee posterior capsule sprain, to be re-evaluated in 7-10 days and miss at least four games",
+      "date": "2026-12-17",
+      "time": "02:45",
+      "ts": "2026-12-17T02:45:50+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/joan-beringer-injury-to-miss-at-least-seven-days-543915",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズのジョアン・ベリンガーは左膝後方関節包捻挫と診断され、7〜10日後に再評価される。ジャズ戦で負傷し、少なくとも次の4試合を欠場する見込みで、欠場中はルディ・ゴベールやトレイ・ライルズの出場機会が増える可能性がある。",
+      "summaryEn": "Timberwolves center Joan Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days. He was injured against Utah and is set to miss at least Minnesota's next four games, with Rudy Gobert and Trey Lyles candidates for increased minutes."
+    },
+    {
+      "id": "gh-20261217-joan-beringer-out-lakers-left-knee",
+      "level": "official",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョアン・ベリンガー、17日（木）レイカーズ戦は欠場へ　左膝捻挫",
+      "headlineEn": "Joan Beringer ruled out Wednesday vs. Lakers with left knee sprain",
+      "date": "2026-12-17",
+      "time": "02:45",
+      "ts": "2026-12-17T02:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ティンバーウルブズのジョアン・ベリンガーは、左膝捻挫で出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のレイカーズ戦について、欠場（アウト）に格下げされた。ベリンガーは15日のジャズ戦で左膝捻挫から復帰したものの、前半で途中退場して戻らなかった。NBA公式インジャリーレポート（米東部時間12月16日午後0時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Timberwolves forward Joan Beringer has been downgraded from questionable to out for Wednesday's game against the Lakers (Thursday JST) with a left knee sprain. Beringer had returned from the sprain against Utah on Monday but left in the first half and did not return. The update appeared in the NBA's official injury report (12:45 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "MIN": "ジョアン・ベリンガー、17日（木）レイカーズ戦は欠場へ　左膝捻挫"
+      },
+      "roomHeadsEn": {
+        "MIN": "Joan Beringer ruled out Wednesday vs. Lakers with left knee sprain"
+      }
+    },
+    {
+      "id": "gh-20261217-ime-udoka-fined-50k",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "イーメ・ウドカHC、審判への暴言と退場後の速やかな退場怠りで5万ドルの罰金",
+      "headlineEn": "Rockets coach Ime Udoka fined $50K for profane language toward officials and failing to leave court promptly",
+      "date": "2026-12-17",
+      "time": "02:43",
+      "ts": "2026-12-17T02:43:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/rockets-ime-udoka-fined-50k-by-nba.html",
+      "category": "話題",
+      "top": false,
+      "summary": "ロケッツのイーメ・ウドカHCは、ニックス戦で審判に侮辱的で下品な言葉を向け、退場後に速やかにコートを離れなかったとして、NBAから5万ドルの罰金を科された。ウドカHCは過去3年間にも審判批判や退場後の対応で、2万5000ドルの罰金を2回、5万ドルの罰金を2回受けている。",
+      "summaryEn": "Rockets head coach Ime Udoka has been fined $50K by the NBA for directing profane and derogatory language toward game officials and failing to leave the court in a timely manner after being ejected against New York. Udoka previously received two $25K fines and two additional $50K fines for similar violations over the past three years."
+    },
+    {
+      "id": "gh-20261217-kyrie-irving-available-nets-washington-out",
+      "level": "official",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "カイリー・アービング、17日（木）ネッツ戦は出場可能へ　左親指の副木／P.J.・ワシントンは欠場へ　左手薬指捻挫／ジェット・ハワードとセルヒオ・デ・ラレアも欠場へ　右膝捻挫",
+      "headlineEn": "Kyrie Irving upgraded to available Wednesday at Nets with left thumb splint / P.J. Washington out with left fourth finger sprain / Jett Howard and Sergio de Larrea also out with right knee sprains",
+      "date": "2026-12-17",
+      "time": "02:30",
+      "ts": "2026-12-17T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "マーベリックスのカイリー・アービングは、左親指の副木で出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のネッツ戦について、出場可能（アベイラブル）に格上げされた。一方、P.J.・ワシントンは左手薬指捻挫で出場困難（ダウトフル）から欠場（アウト）となり、ジェット・ハワードとセルヒオ・デ・ラレアもいずれも右膝捻挫で欠場が決まった。NBA公式インジャリーレポート（米東部時間12月16日午後0時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Mavericks guard Kyrie Irving has been upgraded from questionable to available for Wednesday's game at Brooklyn (Thursday JST) after being listed with a left thumb splint. P.J. Washington, who had been doubtful with a left fourth finger sprain, was downgraded to out, and Jett Howard and Sergio de Larrea were also ruled out with right knee sprains. The updates appeared in the NBA's official injury report (12:30 p.m. ET edition, Dec. 16), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "DAL": "カイリー・アービング、17日（木）ネッツ戦は出場可能へ　左親指の副木／P.J.・ワシントンは欠場へ　左手薬指捻挫／ジェット・ハワードとセルヒオ・デ・ラレアも欠場へ　右膝捻挫"
+      },
+      "roomHeadsEn": {
+        "DAL": "Kyrie Irving upgraded to available Wednesday at Nets with left thumb splint / P.J. Washington out with left fourth finger sprain / Jett Howard and Sergio de Larrea also out with right knee sprains"
+      }
+    },
+    {
+      "id": "gh-20261217-jimmy-butler-earlier-return-target",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラー、右膝前十字靱帯断裂からの復帰目標を前倒し　「今でも試合には出られると思う」",
+      "headlineEn": "Jimmy Butler moves up return target from torn right ACL, says he could probably play now",
+      "date": "2026-12-17",
+      "time": "02:18",
+      "ts": "2026-12-17T02:18:18+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/jimmy-butler-target-return-date-rehab/1988968/",
+      "reporter": "Nick Friedell",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのジミー・バトラーはThe Athleticの取材で、右膝前十字靱帯断裂からの回復が当初の約1年という見通しより進んでおり、復帰目標日を前倒しして内心で設定していると明かした。具体的な日付は公表しておらず、「今でも試合には出られると思う。ただし全速力ではない」と語った。ウォリアーズは10日（木）の更新で、個人練習の範囲と強度を拡大し、今後数週間でチーム練習の一部へ進む見通しだとしていた。",
+      "summaryEn": "Warriors star Jimmy Butler told The Athletic that his recovery from a torn right ACL is ahead of the original roughly one-year timeline and that he has privately set an earlier target date for his return. He declined to make the date public, saying he could probably play in a game now, though not at full speed. In their Dec. 10 update, the Warriors said Butler had expanded his individual on-court workouts and was expected to graduate to parts of team practice in the coming weeks."
+    },
+    {
+      "id": "gh-20261217-sarr-jovic-miller-available",
+      "level": "official",
+      "teams": [
+        "WAS",
+        "MIA",
+        "CHI"
+      ],
+      "headline": "アレックス・サール、17日（木）セルティックス戦は出場可能へ　左足の炎症／痛み／ニコラ・ヨビッチ、17日（木）グリズリーズ戦は出場可能へ　左肘／レナード・ミラーも17日（木）ジャズ戦出場可能へ",
+      "headlineEn": "Alex Sarr upgraded to available Wednesday vs. Celtics with left foot inflammation/soreness / Nikola Jovic available Wednesday at Grizzlies with left elbow inflammation/soreness / Leonard Miller available Wednesday vs. Jazz",
+      "date": "2026-12-17",
+      "time": "02:15",
+      "ts": "2026-12-17T02:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_12_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアレックス・サールは、左足の炎症／痛みで出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のセルティックス戦について、出場可能（アベイラブル）に格上げされた。ヒートのニコラ・ヨビッチも左肘の炎症／痛みで出場微妙だった同日のグリズリーズ戦で出場可能となり、ブルズのレナード・ミラーも同日のジャズ戦で出場微妙から出場可能に格上げされた。NBA公式インジャリーレポート（米東部時間12月16日午後0時15分版）による。",
+      "summaryEn": "Wizards center Alex Sarr has been upgraded from questionable to available for Wednesday's game at Boston (Thursday JST) after being listed with left foot inflammation/soreness. Heat forward Nikola Jovic, who had been questionable with left elbow inflammation/soreness, was also upgraded to available for Wednesday's game at Memphis, and Bulls forward Leonard Miller was upgraded from questionable to available for Wednesday's game against Utah. The updates appeared in the NBA's official injury report (12:15 p.m. ET edition, Dec. 16).",
+      "roomHeads": {
+        "WAS": "アレックス・サール、17日（木）セルティックス戦は出場可能へ　左足の炎症／痛み",
+        "MIA": "ニコラ・ヨビッチ、17日（木）グリズリーズ戦は出場可能へ　左肘の炎症／痛み",
+        "CHI": "レナード・ミラー、17日（木）ジャズ戦は出場可能へ"
+      },
+      "roomHeadsEn": {
+        "WAS": "Alex Sarr upgraded to available Wednesday vs. Celtics with left foot inflammation/soreness",
+        "MIA": "Nikola Jovic upgraded to available Wednesday at Grizzlies with left elbow inflammation/soreness",
+        "CHI": "Leonard Miller upgraded to available Wednesday vs. Jazz"
+      }
+    },
+    {
+      "id": "gh-20261217-rss-knicks-notes-bridges-wiseman-drummond-kolek",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ミケル・ブリッジス、直近9試合で平均17.3得点と復調／ジェームズ・ワイズマンがアンドレ・ドラモンドに代わりローテーション入り／タイラー・コレック出場時のネットレーティングはチーム3位の+8.9",
+      "headlineEn": "Mikal Bridges averaging 17.3 points over last nine games / James Wiseman takes Andre Drummond's rotation spot / Knicks' net rating with Tyler Kolek on court is +8.9, third-best on team",
+      "date": "2026-12-17",
+      "time": "01:36",
+      "ts": "2026-12-17T01:36:55+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bridges-wings-wiseman-drummond-kolek.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスの先発ウィング陣は昨季より生産性が落ちていたが、ミケル・ブリッジスは直近9試合で平均17.3得点、FG成功率52.8％と復調し、月曜のロケッツ戦ではチーム最多30得点を挙げた。OG・アヌノビーとジョシュ・ハートも直近で効果的になっており、14勝12敗のニックスが東部順位を上げる材料になっている。\nアンドレ・ドラモンドは月曜に今季初のDNP-CDとなり、代わりに起用されたジェームズ・ワイズマンが17分で6得点6リバウンドを記録した。ただしカール＝アンソニー・タウンズ不在時のニックスは100ポゼッション当たり8.6点のマイナスで、控えセンターは今季の弱点となっており、トレード市場での補強が見込まれる。\nニックスがタイラー・コレックの放出に消極的との報道を受け、コレックのローテーション復帰と好影響が注目されており、出場時のチームのネットレーティングは+8.9でチーム3位となっている。",
+      "summaryEn": "The Knicks' starting wings had lagged behind last season's production, but Mikal Bridges has averaged 17.3 points on 52.8% shooting over his past nine games, including a team-high 30 points in Monday's win in Houston. OG Anunoby and Josh Hart have also been more effective lately for the 14-12 Knicks.\nAndre Drummond was a DNP-CD for the first time this season on Monday, with James Wiseman taking his rotation spot and contributing six points and six rebounds in 17 minutes. Still, New York has been outscored by 8.6 points per 100 possessions when Karl-Anthony Towns is off the court, making backup center an issue the club will likely try to address on the trade market.\nFollowing a report that the Knicks are reluctant to trade Tyler Kolek, his recent return to the rotation and positive impact have drawn attention, with New York posting a +8.9 net rating when Kolek is on the floor, the third-best mark on the team."
+    },
+    {
+      "id": "gh-20261217-rss-trade-rumors-irving-cisse-sixers-raptors-murray",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL",
+        "PHI",
+        "TOR",
+        "DEN"
+      ],
+      "headline": "カイリー・アービング、今季中の移籍は見込まれずマーベリックス残留へ／シクサーズ、控えセンター市場へ8〜12チームと競合か／ラプターズ、補強よりカワイ・レナード復帰後の見極め優先／ナゲッツ、ジャマール・マレーの放出は極力避けたい意向",
+      "headlineEn": "Kyrie Irving expected to stay with Mavericks this season / Sixers in backup-center market with 8-12 teams competing / Raptors holding off on major moves until Kawhi Leonard returns / Nuggets strongly prefer not to move Jamal Murray",
+      "date": "2026-12-17",
+      "time": "00:27",
+      "ts": "2026-12-17T00:27:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-irving-cisse-sixers-raptors-murray.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "The AthleticのChristian Clark記者によると、マーベリックス内外の関係者から、カイリー・アービングが2月11日のトレード期限前に放出可能になるという感触は得られておらず、少なくとも今季終了まではダラスに残ると見られている。マーベリックスは小規模な動きで2巡目指名権の補充を図る可能性が高く、ムーサ・シセは放出候補の一人で、ウォルター・クレイトンJr.を15人枠へ昇格させるための枠空けも見込まれる。\nシクサーズはドミニク・バーロウやジャバリ・ウォーカーをセンターの恒久的な解決策とは見ておらず、ビッグマン市場に入る見通しだが、控えセンターを求めるチームは少なくとも8チーム、最大12チームに上るとされ、2巡目指名権1〜2個では有意な補強は難しいと見られている。\nラプターズはビッグマン、外角を伸ばせるウィング、シュートとパスができるガードを必要としているが、カワイ・レナードが出場できる状態のロスターを長く見極めるまでは大きな動きをしない構えだという。\nナゲッツについては、ニコラ・ヨキッチだけが不可侵というShams Charania記者の報道を否定しない一方で、ジャマール・マレーの放出は本当に避けたい意向だと地元記者が強調しており、Charania記者もマレーの価格は非常に高いと伝えている。",
+      "summaryEn": "Christian Clark of The Athletic has heard nothing from sources in and around the Mavericks to suggest Kyrie Irving will be available before the February 11 trade deadline, with those sources expecting Irving to remain in Dallas for at least the rest of the season. Dallas is considered more likely to make smaller moves to replenish its second-round picks, with Moussa Cisse a potential trade candidate and a roster spot expected to be opened to promote two-way player Walter Clayton Jr.\nThe Sixers do not view small-ball centers Dominick Barlow and Jabari Walker as permanent solutions at the five and will be in the market for a big man, but at least eight and perhaps up to 12 teams are expected to seek a backup center, so a meaningful upgrade will likely cost more than a second-round pick or two.\nThe Raptors could use another big man, a floor-spacing wing and/or a guard who can shoot and pass, but are in a holding pattern until they get a longer look at the roster with Kawhi Leonard available.\nIn Denver, a local reporter stresses the Nuggets would really prefer not to move Jamal Murray, without disputing Shams Charania's report that Nikola Jokic is the only untouchable player; Charania also said Murray's price would be sky high.",
+      "roomHeads": {
+        "DAL": "カイリー・アービング、今季中の移籍は見込まれずマーベリックス残留へ",
+        "PHI": "シクサーズ、控えセンター市場へ8〜12チームと競合か",
+        "TOR": "ラプターズ、補強よりカワイ・レナード復帰後の見極め優先",
+        "DEN": "ナゲッツ、ジャマール・マレーの放出は極力避けたい意向"
+      },
+      "roomHeadsEn": {
+        "DAL": "Kyrie Irving expected to stay with Mavericks this season",
+        "PHI": "Sixers in backup-center market with 8-12 teams competing",
+        "TOR": "Raptors holding off on major moves until Kawhi Leonard returns",
+        "DEN": "Nuggets strongly prefer not to move Jamal Murray"
+      }
+    },
+    {
       "id": "gh-20261217-gossip-morant-jokic-son",
       "level": "gossip",
       "teams": [
@@ -152,6 +430,42 @@
       "sourceName": "WCIA (PR Newswire)",
       "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
       "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-doncic-heckler",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "MIN"
+      ],
+      "headline": "ルカ・ドンチッチ、「泣き虫」野次に「面と向かって言えないだろ」と反撃",
+      "headlineEn": "Luka Doncic fires back at 'crybaby' heckler: 'You wouldn't say that to my face'",
+      "summary": "ウルブズ戦のコートサイドで「泣き虫」と野次られたルカ・ドンチッチが、ファンの方を向いて「面と向かってそんなことは言えないだろ」と言い返した様子がXで拡散した。ドンチッチは42得点でレイカーズの121-118の勝利に貢献した。",
+      "summaryEn": "A courtside Timberwolves fan who called Luka Doncic a crybaby got a blunt reply — 'You wouldn't say that to my face' — in a clip that spread on X. Doncic scored 42 points in the Lakers' 121-118 win.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:58:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-you-wouldn-t-say-that-sh-t-my-face-luka-doncic-confronts-timberwolves-fan-over-crybaby-remark",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-finch-reaves-sideline",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "クリス・フィンチHC、オースティン・リーブスに「話しかけるな」　ベンチ前の一幕が拡散",
+      "headlineEn": "Chris Finch tells Austin Reaves 'I don't want you to talk to me' in viral sideline moment",
+      "summary": "第3クォーター、ファウルの判定後にクリス・フィンチHCがオースティン・リーブスに近づき、「話しかけるな」と言ったように見える場面が拡散した。リーブスは手を上げたまま驚いた表情で立ち尽くし、この試合35得点10リバウンドを記録した。",
+      "summaryEn": "In the third quarter, Chris Finch stepped toward Austin Reaves after a foul call and appeared to mouth 'I don't want you to talk to me' in a viral clip. Reaves stood stunned with his hand raised, then finished with 35 points and 10 rebounds.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:57:14+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-you-to-talk-timberwolves-hc-snaps-at-austin-reaves-as-lakers-star-stands-helpless/",
+      "genre": "ドロドロ",
       "top": false
     },
     {
