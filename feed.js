@@ -104,59 +104,12 @@ window.NBA_FEED = {
       "id": "gh-20261218-deaaron-fox-keldon-johnson-quaintance-out-bulls",
       "level": "official",
       "teams": [
-        "SAS"
-      ],
-      "headline": "ディアロン・フォックス、19日（土）ブルズ戦を欠場へ　右ハムストリング肉離れ／ケルドン・ジョンソンとジェイデン・クエインタンスも欠場",
-      "headlineEn": "De'Aaron Fox out Friday vs. Bulls with right hamstring strain; Keldon Johnson and Jayden Quaintance also out",
-      "date": "2026-12-18",
-      "time": "08:00",
-      "ts": "2026-12-18T08:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "スパーズのディアロン・フォックスは右ハムストリングの肉離れのため、米金曜（日本時間19日土曜）のブルズ戦を欠場する。ケルドン・ジョンソン（右ハムストリング肉離れ）とジェイデン・クエインタンス（右膝手術）も欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Spurs guard De'Aaron Fox will miss Friday's game against the Bulls (Saturday JST) due to a right hamstring strain. Keldon Johnson (right hamstring strain) and Jayden Quaintance (right knee surgery) are also listed as out. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
-      "roomHeads": {
-        "SAS": "ディアロン・フォックス、19日（土）ブルズ戦を欠場へ　右ハムストリング肉離れ／ケルドン・ジョンソンとジェイデン・クエインタンスも欠場"
-      },
-      "roomHeadsEn": {
-        "SAS": "De'Aaron Fox out Friday vs. Bulls with right hamstring strain; Keldon Johnson and Jayden Quaintance also out"
-      }
-    },
-    {
-      "id": "gh-20261218-cameron-boozer-gg-jackson-ty-jerome-out-rockets-post-doubtful",
-      "level": "official",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "キャメロン・ブーザー、19日（土）ロケッツ戦を欠場へ　右足首内側捻挫／GGジャクソン、タイ・ジェロームらも欠場、クインテン・ポストは出場困難",
-      "headlineEn": "Cameron Boozer out Friday vs. Rockets with right medial ankle sprain; GG Jackson and Ty Jerome among others out, Quinten Post doubtful",
-      "date": "2026-12-18",
-      "time": "08:00",
-      "ts": "2026-12-18T08:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "グリズリーズのキャメロン・ブーザーは右足首内側の捻挫のため、米金曜（日本時間19日土曜）のロケッツ戦を欠場する。GGジャクソン（左第5中足骨骨折）、タイ・ジェローム（右ハムストリング肉離れ）、カリム・ロペス（右ハムストリング肉離れ）、リッチー・ソーンダース（右膝手術）も欠場で、クインテン・ポスト（左足首捻挫）は出場困難（ダウトフル）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Grizzlies forward Cameron Boozer will miss Friday's game against the Rockets (Saturday JST) due to a right medial ankle sprain. GG Jackson (left fifth metatarsal fracture), Ty Jerome (right hamstring strain), Karim Lopez (right hamstring strain) and Richie Saunders (right knee surgery) are also out, while Quinten Post (left ankle sprain) is listed as doubtful. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
-      "roomHeads": {
-        "MEM": "キャメロン・ブーザー、19日（土）ロケッツ戦を欠場へ　右足首内側捻挫／GGジャクソン、タイ・ジェロームらも欠場、クインテン・ポストは出場困難"
-      },
-      "roomHeadsEn": {
-        "MEM": "Cameron Boozer out Friday vs. Rockets with right medial ankle sprain; GG Jackson and Ty Jerome among others out, Quinten Post doubtful"
-      }
-    },
-    {
-      "id": "gh-20261218-collin-gillespie-koa-peat-mark-williams-out-bucks-kennard-questionable",
-      "level": "official",
-      "teams": [
+        "SAS",
+        "MEM",
         "PHX"
       ],
-      "headline": "コリン・ギレスピー、19日（土）バックス戦を欠場へ　右足首捻挫／コア・ピートとマーク・ウィリアムズも欠場、ルーク・ケナードは出場微妙",
-      "headlineEn": "Collin Gillespie out Friday at Bucks with right ankle sprain; Koa Peat and Mark Williams also out, Luke Kennard questionable",
+      "headline": "ディアロン・フォックス、19日（土）ブルズ戦を欠場へ　右ハムストリング肉離れ／ケルドン・ジョンソンとジェイデン・クエインタンスも欠場／キャメロン・ブーザー、19日（土）ロケッツ戦を欠場へ　右足首内側捻挫／GGジャクソン、タイ・ジェロームらも欠場、クインテン・ポストは出場困難／コリン・ギレスピー、19日（土）バックス戦を欠場へ　右足首捻挫／コア・ピートとマーク・ウィリアムズも欠場、ルーク・ケナードは出場微妙",
+      "headlineEn": "De'Aaron Fox out Friday vs. Bulls with right hamstring strain; Keldon Johnson and Jayden Quaintance also out / Cameron Boozer out Friday vs. Rockets with right medial ankle sprain; GG Jackson and Ty Jerome among others out, Quinten Post doubtful / Collin Gillespie out Friday at Bucks with right ankle sprain; Koa Peat and Mark Williams also out, Luke Kennard questionable",
       "date": "2026-12-18",
       "time": "08:00",
       "ts": "2026-12-18T08:00:00+09:00",
@@ -164,13 +117,16 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_06_00PM.pdf",
       "category": "怪我",
       "top": false,
-      "minor": true,
-      "summary": "サンズのコリン・ギレスピーは右足首捻挫のため、米金曜（日本時間19日土曜）のバックス戦を欠場する。コア・ピート（左足首の骨髄浮腫）とマーク・ウィリアムズ（左肩手術）も欠場で、ルーク・ケナード（頸部・胸部の捻挫）は出場微妙（クエスチョナブル）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Suns guard Collin Gillespie will miss Friday's game at Milwaukee (Saturday JST) due to a right ankle sprain. Koa Peat (left ankle bone edema) and Mark Williams (left shoulder surgery) are also out, while Luke Kennard (cervical/thoracic sprain) is listed as questionable. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
+      "summary": "スパーズのディアロン・フォックスは右ハムストリングの肉離れのため、米金曜（日本時間19日土曜）のブルズ戦を欠場する。ケルドン・ジョンソン（右ハムストリング肉離れ）とジェイデン・クエインタンス（右膝手術）も欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。\nグリズリーズのキャメロン・ブーザーは右足首内側の捻挫のため、米金曜（日本時間19日土曜）のロケッツ戦を欠場する。GGジャクソン（左第5中足骨骨折）、タイ・ジェローム（右ハムストリング肉離れ）、カリム・ロペス（右ハムストリング肉離れ）、リッチー・ソーンダース（右膝手術）も欠場で、クインテン・ポスト（左足首捻挫）は出場困難（ダウトフル）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。\nサンズのコリン・ギレスピーは右足首捻挫のため、米金曜（日本時間19日土曜）のバックス戦を欠場する。コア・ピート（左足首の骨髄浮腫）とマーク・ウィリアムズ（左肩手術）も欠場で、ルーク・ケナード（頸部・胸部の捻挫）は出場微妙（クエスチョナブル）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後6時版）では離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Spurs guard De'Aaron Fox will miss Friday's game against the Bulls (Saturday JST) due to a right hamstring strain. Keldon Johnson (right hamstring strain) and Jayden Quaintance (right knee surgery) are also listed as out. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.\nGrizzlies forward Cameron Boozer will miss Friday's game against the Rockets (Saturday JST) due to a right medial ankle sprain. GG Jackson (left fifth metatarsal fracture), Ty Jerome (right hamstring strain), Karim Lopez (right hamstring strain) and Richie Saunders (right knee surgery) are also out, while Quinten Post (left ankle sprain) is listed as doubtful. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.\nSuns guard Collin Gillespie will miss Friday's game at Milwaukee (Saturday JST) due to a right ankle sprain. Koa Peat (left ankle bone edema) and Mark Williams (left shoulder surgery) are also out, while Luke Kennard (cervical/thoracic sprain) is listed as questionable. The NBA's official injury report (6 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
       "roomHeads": {
+        "SAS": "ディアロン・フォックス、19日（土）ブルズ戦を欠場へ　右ハムストリング肉離れ／ケルドン・ジョンソンとジェイデン・クエインタンスも欠場",
+        "MEM": "キャメロン・ブーザー、19日（土）ロケッツ戦を欠場へ　右足首内側捻挫／GGジャクソン、タイ・ジェロームらも欠場、クインテン・ポストは出場困難",
         "PHX": "コリン・ギレスピー、19日（土）バックス戦を欠場へ　右足首捻挫／コア・ピートとマーク・ウィリアムズも欠場、ルーク・ケナードは出場微妙"
       },
       "roomHeadsEn": {
+        "SAS": "De'Aaron Fox out Friday vs. Bulls with right hamstring strain; Keldon Johnson and Jayden Quaintance also out",
+        "MEM": "Cameron Boozer out Friday vs. Rockets with right medial ankle sprain; GG Jackson and Ty Jerome among others out, Quinten Post doubtful",
         "PHX": "Collin Gillespie out Friday at Bucks with right ankle sprain; Koa Peat and Mark Williams also out, Luke Kennard questionable"
       }
     },
@@ -205,60 +161,12 @@ window.NBA_FEED = {
       "id": "gh-20261218-philon-probable-jabari-walker-questionable-mavericks-illness",
       "level": "official",
       "teams": [
-        "PHI"
-      ],
-      "headline": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に",
-      "headlineEn": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available",
-      "date": "2026-12-18",
-      "time": "07:30",
-      "ts": "2026-12-18T07:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "シクサーズのジャバリ・ウォーカーは体調不良のため、米木曜（日本時間18日金曜）のマーベリックス戦を欠場する。当初は出場微妙（クエスチョナブル）として掲載されていたが、欠場（アウト）に格下げされた。同じく体調不良だったラバロン・フィロンJr.は出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされ、NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）ではウォーカーの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "76ers forward Jabari Walker will miss Thursday's game against the Mavericks (Friday JST) due to illness. Walker had initially been listed as questionable before being downgraded to out. Labaron Philon Jr., also dealing with an illness, was upgraded from probable to available, and the NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Walker.",
-      "roomHeads": {
-        "PHI": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に"
-      },
-      "roomHeadsEn": {
-        "PHI": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available"
-      }
-    },
-    {
-      "id": "gh-20261218-jrue-holiday-out-pacers-left-shoulder-strain",
-      "level": "official",
-      "teams": [
-        "POR"
-      ],
-      "headline": "ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ",
-      "headlineEn": "Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain",
-      "date": "2026-12-18",
-      "time": "07:30",
-      "ts": "2026-12-18T07:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "トレイルブレイザーズのジュルー・ホリデーは左肩の肉離れのため、米木曜（日本時間18日金曜）のペイサーズ戦を欠場する。当初は出場困難（ダウトフル）として掲載されていたが、欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Trail Blazers guard Jrue Holiday will miss Thursday's game against the Pacers (Friday JST) due to a left shoulder strain. Holiday had initially been listed as doubtful before being downgraded to out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.",
-      "roomHeads": {
-        "POR": "ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ"
-      },
-      "roomHeadsEn": {
-        "POR": "Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain"
-      }
-    },
-    {
-      "id": "gh-20261218-keegan-murray-out-pelicans-left-ankle-management",
-      "level": "official",
-      "teams": [
+        "PHI",
+        "POR",
         "SAC"
       ],
-      "headline": "キーガン・マレー、19日（土）ペリカンズ戦を欠場へ　左足首の負傷管理／ベン・シモンズも欠場",
-      "headlineEn": "Keegan Murray out Friday vs. Pelicans for left ankle injury management; Ben Simmons also out",
+      "headline": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に／ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ／キーガン・マレー、19日（土）ペリカンズ戦を欠場へ　左足首の負傷管理／ベン・シモンズも欠場",
+      "headlineEn": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available / Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain / Keegan Murray out Friday vs. Pelicans for left ankle injury management; Ben Simmons also out",
       "date": "2026-12-18",
       "time": "07:30",
       "ts": "2026-12-18T07:30:00+09:00",
@@ -267,12 +175,16 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "キングスのキーガン・マレーは左足首の負傷管理のため、米金曜（日本時間19日土曜）のペリカンズ戦を欠場する。右アキレス腱修復手術のベン・シモンズも欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では、マレーの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Kings forward Keegan Murray will miss Friday's game against the Pelicans (Saturday JST) for left ankle injury management. Ben Simmons, recovering from right Achilles tendon repair surgery, is also listed as out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Murray.",
+      "summary": "シクサーズのジャバリ・ウォーカーは体調不良のため、米木曜（日本時間18日金曜）のマーベリックス戦を欠場する。当初は出場微妙（クエスチョナブル）として掲載されていたが、欠場（アウト）に格下げされた。同じく体調不良だったラバロン・フィロンJr.は出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされ、NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）ではウォーカーの離脱期間や復帰見通しは示されていない。\nトレイルブレイザーズのジュルー・ホリデーは左肩の肉離れのため、米木曜（日本時間18日金曜）のペイサーズ戦を欠場する。当初は出場困難（ダウトフル）として掲載されていたが、欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では離脱期間や復帰見通しは示されていない。\nキングスのキーガン・マレーは左足首の負傷管理のため、米金曜（日本時間19日土曜）のペリカンズ戦を欠場する。右アキレス腱修復手術のベン・シモンズも欠場として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時30分版）では、マレーの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "76ers forward Jabari Walker will miss Thursday's game against the Mavericks (Friday JST) due to illness. Walker had initially been listed as questionable before being downgraded to out. Labaron Philon Jr., also dealing with an illness, was upgraded from probable to available, and the NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Walker.\nTrail Blazers guard Jrue Holiday will miss Thursday's game against the Pacers (Friday JST) due to a left shoulder strain. Holiday had initially been listed as doubtful before being downgraded to out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook.\nKings forward Keegan Murray will miss Friday's game against the Pelicans (Saturday JST) for left ankle injury management. Ben Simmons, recovering from right Achilles tendon repair surgery, is also listed as out. The NBA's official injury report (5:30 p.m. ET edition, Dec. 17) gave no absence timeline or return outlook for Murray.",
       "roomHeads": {
+        "PHI": "ジャバリ・ウォーカー、18日（金）マーベリックス戦を欠場へ　体調不良／ラバロン・フィロンJr.は出場可能に",
+        "POR": "ジュルー・ホリデー、18日（金）ペイサーズ戦を欠場へ　左肩の肉離れ",
         "SAC": "キーガン・マレー、19日（土）ペリカンズ戦を欠場へ　左足首の負傷管理／ベン・シモンズも欠場"
       },
       "roomHeadsEn": {
+        "PHI": "Jabari Walker out Thursday vs. Mavericks with illness; Labaron Philon Jr. available",
+        "POR": "Jrue Holiday ruled out Thursday vs. Pacers with left shoulder strain",
         "SAC": "Keegan Murray out Friday vs. Pelicans for left ankle injury management; Ben Simmons also out"
       }
     },
@@ -280,35 +192,11 @@ window.NBA_FEED = {
       "id": "gh-20261218-bradley-beal-jordan-miller-out-clippers-heat",
       "level": "official",
       "teams": [
-        "LAC"
-      ],
-      "headline": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場",
-      "headlineEn": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery",
-      "date": "2026-12-18",
-      "time": "07:00",
-      "ts": "2026-12-18T07:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_05_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "クリッパーズのブラッドリー・ビールは右膝の負傷管理のため、米金曜（日本時間19日土曜）のヒート戦を欠場する。左肩回旋筋腱板手術のジョーダン・ミラーも欠場で、トレードで加入したアーロン・ゴードンとジーク・ナジはチーム不在（Not With Team）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、ビールとミラーの復帰見通しは示されていない。",
-      "summaryEn": "Clippers guard Bradley Beal will miss Friday's game against Miami (Saturday JST) for right knee injury management. Jordan Miller is also out following left rotator cuff surgery, while newly acquired Aaron Gordon and Zeke Nnaji are listed as not with the team. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no return outlook for Beal or Miller.",
-      "roomHeads": {
-        "LAC": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場"
-      },
-      "roomHeadsEn": {
-        "LAC": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery"
-      }
-    },
-    {
-      "id": "gh-20261218-miles-mcbride-mohamed-diawara-jordan-clarkson-out-knicks-wizards",
-      "level": "official",
-      "teams": [
+        "LAC",
         "NYK"
       ],
-      "headline": "マイルズ・マクブライドとモハメド・ディアワラ、19日（土）ウィザーズ戦を欠場　左恥骨部痛と左ふくらはぎ肉離れ／ジョーダン・クラークソンも右足底筋膜炎で欠場",
-      "headlineEn": "Miles McBride and Mohamed Diawara out Friday vs. Wizards with left athletic pubalgia and left calf strain / Jordan Clarkson also out with right plantar fasciitis",
+      "headline": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場／マイルズ・マクブライドとモハメド・ディアワラ、19日（土）ウィザーズ戦を欠場　左恥骨部痛と左ふくらはぎ肉離れ／ジョーダン・クラークソンも右足底筋膜炎で欠場",
+      "headlineEn": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery / Miles McBride and Mohamed Diawara out Friday vs. Wizards with left athletic pubalgia and left calf strain / Jordan Clarkson also out with right plantar fasciitis",
       "date": "2026-12-18",
       "time": "07:00",
       "ts": "2026-12-18T07:00:00+09:00",
@@ -317,12 +205,14 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ニックスのマイルズ・マクブライド（左恥骨部痛）とモハメド・ディアワラ（左ふくらはぎ肉離れ）は、米金曜（日本時間19日土曜）のウィザーズ戦を欠場する。右足底筋膜炎のジョーダン・クラークソンも欠場として掲載され、クラークソンについては17日に1週間後の再評価が伝えられていた。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、マクブライドとディアワラの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Knicks guard Miles McBride (left athletic pubalgia) and forward Mohamed Diawara (left calf strain) will miss Friday's game against Washington (Saturday JST). Jordan Clarkson is also listed out with right plantar fasciitis, after a one-week re-evaluation timeline was reported on Dec. 17. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook for McBride or Diawara.",
+      "summary": "クリッパーズのブラッドリー・ビールは右膝の負傷管理のため、米金曜（日本時間19日土曜）のヒート戦を欠場する。左肩回旋筋腱板手術のジョーダン・ミラーも欠場で、トレードで加入したアーロン・ゴードンとジーク・ナジはチーム不在（Not With Team）として掲載された。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、ビールとミラーの復帰見通しは示されていない。\nニックスのマイルズ・マクブライド（左恥骨部痛）とモハメド・ディアワラ（左ふくらはぎ肉離れ）は、米金曜（日本時間19日土曜）のウィザーズ戦を欠場する。右足底筋膜炎のジョーダン・クラークソンも欠場として掲載され、クラークソンについては17日に1週間後の再評価が伝えられていた。NBA公式インジャリーレポート（米東部時間12月17日午後5時版）によるもので、マクブライドとディアワラの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Clippers guard Bradley Beal will miss Friday's game against Miami (Saturday JST) for right knee injury management. Jordan Miller is also out following left rotator cuff surgery, while newly acquired Aaron Gordon and Zeke Nnaji are listed as not with the team. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no return outlook for Beal or Miller.\nKnicks guard Miles McBride (left athletic pubalgia) and forward Mohamed Diawara (left calf strain) will miss Friday's game against Washington (Saturday JST). Jordan Clarkson is also listed out with right plantar fasciitis, after a one-week re-evaluation timeline was reported on Dec. 17. The updates appeared in the NBA's official injury report (5 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook for McBride or Diawara.",
       "roomHeads": {
+        "LAC": "ブラッドリー・ビール、19日（土）ヒート戦を欠場　右膝の負傷管理／ジョーダン・ミラーも左肩回旋筋腱板手術で欠場",
         "NYK": "マイルズ・マクブライドとモハメド・ディアワラ、19日（土）ウィザーズ戦を欠場　左恥骨部痛と左ふくらはぎ肉離れ／ジョーダン・クラークソンも右足底筋膜炎で欠場"
       },
       "roomHeadsEn": {
+        "LAC": "Bradley Beal out Friday vs. Heat for right knee injury management / Jordan Miller also out after left rotator cuff surgery",
         "NYK": "Miles McBride and Mohamed Diawara out Friday vs. Wizards with left athletic pubalgia and left calf strain / Jordan Clarkson also out with right plantar fasciitis"
       }
     },
@@ -3181,4 +3071,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-18T11:23:33+09:00",
   "version": 1
-};
+}
+;
