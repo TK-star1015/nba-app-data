@@ -130,6 +130,32 @@
    "summaryEn": "Hawks guard Aaron Wiggins will not return to Thursday's game against the Nuggets due to an Achilles issue. He has been a big part of Atlanta's rotation this year but will not be available for the second half."
   },
   {
+   "id": "gh-20261218-aaron-nesmith-turned-ankle-carlisle-ok",
+   "level": "reported",
+   "teams": [
+    "IND"
+   ],
+   "headline": "アーロン・ネスミス、18日（金）ブレイザーズ戦終盤に足首を軽くひねる　カーライルHC「大丈夫だと思う」",
+   "headlineEn": "Aaron Nesmith slightly turns ankle late vs. Blazers, Carlisle thinks he'll be OK",
+   "date": "2026-12-18",
+   "time": "11:54",
+   "ts": "2026-12-18T11:54:49+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/tonyreast.bsky.social/post/3n4vyku4uds2m",
+   "reporter": "Tony East",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ペイサーズのアーロン・ネスミスは18日（金）のブレイザーズ戦第4クォーター終盤に足首を軽くひねった。リック・カーライルHCは「大丈夫だと思う」と話し、ネスミス本人も足首について「大丈夫」と答えて取材に応じた（Tony East記者）。",
+   "summaryEn": "Pacers forward Aaron Nesmith slightly turned his ankle late in the fourth quarter against the Trail Blazers. Head coach Rick Carlisle said he thinks Nesmith will be OK, and Nesmith himself said \"I'll be alright\" when asked about the ankle (Tony East).",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/aaron-nesmith-scores-team-high-22-points-in-loss"
+    }
+   ]
+  },
+  {
    "id": "gh-20261218-tyler-herro-questionable-suns-right-foot",
    "level": "official",
    "teams": [
@@ -2913,6 +2939,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T15:22:51+09:00",
+ "updatedAt": "2026-12-18T15:53:41+09:00",
  "version": 1
 }
