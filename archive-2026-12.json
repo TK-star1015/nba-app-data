@@ -2,6 +2,223 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261217-gossip-morant-jokic-son",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "DEN"
+      ],
+      "headline": "ジャ・モラント、ニコラ・ヨキッチに「息子みたいに頭をつかんだ」「文句があるなら来い」",
+      "headlineEn": "Ja Morant on Nikola Jokic: 'Grabbed me like I'm his son' — 'pull up on me'",
+      "summary": "ジャ・モラントはニコラ・ヨキッチとの小競り合いで両者退場となった試合後、「息子みたいに後頭部をつかんできた」と不満をぶちまけ、「文句があるなら来い。俺は見つけやすい」と語った。ヨキッチは「なぜ退場なのか知りたい」と首をかしげた。",
+      "summaryEn": "After both were ejected for their scuffle, Ja Morant said Nikola Jokic grabbed him by the back of the head 'like I'm his son' and added, 'If somebody else got something, they can pull up on me.' Jokic said he just wanted to know why he was ejected.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T03:41:38+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/portland-trail-blazers/ja-morant-nikola-jokic-message-brawl/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-hartenstein-bikes",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
+      "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
+      "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
+      "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T01:58:51+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-wade-fall-bikes",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ディーン・ウェイドとタッコ・フォール、子どもたちに自転車200台をプレゼント",
+      "headlineEn": "Dean Wade and Tacko Fall give away 200 bikes to Philadelphia kids",
+      "summary": "ディーン・ウェイドとタッコ・フォールがフィラデルフィアのボーイズ＆ガールズクラブで子どもたちに自転車200台を配った。セネガルで自転車を買えなかったフォールは「子どもたちが幸せそうなのを見るのは大きな意味がある」と語った。",
+      "summaryEn": "Dean Wade and Tacko Fall distributed 200 bicycles to children at a Philadelphia Boys & Girls Club. Fall, whose family could not afford a bike growing up in Senegal, said seeing the kids happy 'means a lot.'",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T01:30:04+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-dean-wade-tacko-fall-raising-canes-bike-giveaway/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-booker-red-wings-shoes",
+      "level": "gossip",
+      "teams": [
+        "PHX",
+        "DET"
+      ],
+      "headline": "デビン・ブッカー、地元ミシガンでレッドウィングス仕様の赤いシューズを披露",
+      "headlineEn": "Devin Booker shows off red Red Wings-themed shoes in home-state Michigan",
+      "summary": "ミシガン州グランドラピッズ出身のデビン・ブッカーは、デトロイトでのピストンズ戦前に地元NHLレッドウィングスの配色をあしらった赤いナイキ「Book 2」を披露した。試合では40得点を挙げ、サンズが120-108で勝った。",
+      "summaryEn": "Grand Rapids native Devin Booker unveiled red Nike Book 2s in a Detroit Red Wings scheme before facing the Pistons in Detroit. He scored 40 points as the Suns won 120-108.",
+      "date": "2026-12-17",
+      "sourceName": "theScore (AP)",
+      "url": "https://cms.thescore.com/nba/news/3686141",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261216-rss-cavaliers-sinking-changes",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、東部で沈下続く　直近17試合で12敗、変化はあるか",
+      "headlineEn": "The Cavaliers continue to sink in the East. Are changes ahead in Cleveland?",
+      "date": "2026-12-16",
+      "time": "23:44",
+      "ts": "2026-12-16T23:44:21+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/the-cavaliers-continue-to-sink-in-the-east-are-changes-ahead-in-cleveland-144421389.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、スパーズに113対117で敗れたキャバリアーズが直近17試合で12敗と沈下を続けていると分析し、クリーブランドに変化が訪れるのかを問うている。",
+      "summaryEn": "Yahoo Sports notes Cleveland has lost 12 of its past 17 games following Tuesday's 117-113 home loss to the Spurs, and asks whether changes are ahead for the Cavaliers."
+    },
+    {
+      "id": "gh-20261216-rss-southwest-notes-udoka-lively",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "HOU",
+        "DAL"
+      ],
+      "headline": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず／デレック・ライブリー2世、ダンク写真投稿で復帰接近か",
+      "headlineEn": "No league discipline announced for Ime Udoka after ejection / Dereck Lively II posts dunk photo as return nears",
+      "date": "2026-12-16",
+      "time": "23:13",
+      "ts": "2026-12-16T23:13:46+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-udoka-j-smith-washington-lively-harris.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ロケッツのイーメ・ウドカHCは15日（火）のニックス戦で、3秒ルールのノーコールに抗議して審判に暴言を吐き、2度のテクニカルファウルで退場となった。こうした行為には罰金が科されることもあるが、NBAは16日（水）時点で処分を発表していない。\n右足手術からの復帰を目指すマーベリックスのデレック・ライブリー2世は、2025年11月21日以来欠場が続いているが、16日（水）にダンクする自身の写真を「そのうちに」と添えてSNSに投稿し、復帰が近づいている様子が伝えられた。",
+      "summaryEn": "Rockets head coach Ime Udoka was ejected from Monday's game against New York after receiving two technical fouls for yelling at officials over a no-call on a three-second violation. Such outbursts can lead to fines, but the NBA had not announced any discipline as of Tuesday.\nMavericks center Dereck Lively II, sidelined since November 21, 2025, as he works back from right foot surgery, posted a photo of himself dunking on Tuesday captioned \"In due time,\" suggesting his return is getting closer.",
+      "roomHeads": {
+        "HOU": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず",
+        "DAL": "デレック・ライブリー2世、ダンク写真投稿で復帰接近か"
+      },
+      "roomHeadsEn": {
+        "HOU": "No league discipline announced for Ime Udoka after ejection",
+        "DAL": "Dereck Lively II posts dunk photo as return nears"
+      }
+    },
+    {
+      "id": "gh-20261216-rss-yahoo-power-rankings-celtics",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "Yahooパワーランキング、NBAカップ優勝のセルティックスはどこまで順位を上げるか",
+      "headlineEn": "NBA power rankings: How high do the Celtics jump with the NBA Cup title?",
+      "date": "2026-12-16",
+      "time": "22:19",
+      "ts": "2026-12-16T22:19:07+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-high-celtics-131907857.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsのパワーランキングは、不調な時期を乗り越え7連勝中のNBAカップ王者セルティックスが、順位をどこまで上げるかを焦点にしている。",
+      "summaryEn": "Yahoo Sports' power rankings ask how high the NBA Cup champion Boston Celtics jump after shaking off a rough spell to win seven consecutive games."
+    },
+    {
+      "id": "gh-20261216-rss-espn-power-rankings-bench",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPNパワーランキング第8週、全30チームで最も影響力のあるベンチ選手を選出",
+      "headlineEn": "ESPN Power Rankings Week 8: the most impactful bench player on all 30 teams",
+      "date": "2026-12-16",
+      "time": "21:11",
+      "ts": "2026-12-16T21:11:38+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNのパワーランキング第8週は、選手層の厚さが重要になるシーズンとして、全30チームそれぞれで最も重要な控え選手を選出した。ESPNのインサイダー陣が各チームのベンチの要を挙げている。",
+      "summaryEn": "ESPN's Week 8 Power Rankings crown the most important reserve on every one of the 30 rosters, in a season where depth is paramount. ESPN's insiders picked the key bench player for each team."
+    },
+    {
+      "id": "gh-20261216-futuresports-nba-team-index-futures",
+      "level": "reported",
+      "teams": [],
+      "headline": "NBA全30チームの成績連動先物、CMEで取引開始　リーグ承認の公式データ指数を使用",
+      "headlineEn": "NBA team index futures launch on CME with league approval, tracking all 30 teams",
+      "date": "2026-12-16",
+      "time": "21:11",
+      "ts": "2026-12-16T21:11:25+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/288862/FutureSports-Launches-NBA-Team-Index-Futures-With-League-Approval",
+      "related": [
+        {
+          "label": "CME Group",
+          "url": "https://cmeg.mediaroom.com/2026-11-30-CME-Group-to-Launch-Worlds-First-Basketball-Futures-on-December-15"
+        }
+      ],
+      "category": "話題",
+      "top": false,
+      "summary": "FutureSportsが算出するNBA全30チームの指数に連動する先物が、リーグの承認を得てシカゴ・マーカンタイル取引所（CME）で取引を開始した。各指数はボックススコアと勝敗を組み合わせた公開式で決まり、シーズン開始時は7,500、0から15,000の範囲で動く。週間・月間の先物契約で取引できる。",
+      "summaryEn": "Futures tied to the performance of all 30 NBA teams have launched on the Chicago Mercantile Exchange with the league's approval. Each FutureSports index is set by a public formula combining box score stats with wins and losses, starting each season at 7,500 and ranging from 0 to 15,000, with weekly and monthly contracts available."
+    },
+    {
+      "id": "gh-20261216-rss-heat-hottest-team",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート、開幕4連敗から16試合で14勝　アデトクンボと噛み合いリーグ最熱のチームに",
+      "headlineEn": "Heat have won 14 of 16 after 0-4 start, gelling around Giannis Antetokounmpo as NBA's hottest team",
+      "date": "2026-12-16",
+      "time": "20:08",
+      "ts": "2026-12-16T20:08:43+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/miami-vibes-heat-found-form-110843796.html",
+      "category": "分析",
+      "top": false,
+      "summary": "開幕4連敗と出遅れたヒートは、スーパースターのヤニス・アデトクンボとチームが噛み合い、直近16試合で14勝を挙げた。Yahoo Sportsは、リーグで最も勢いのあるチームになった経緯を分析している。",
+      "summaryEn": "After dropping their first four games of the season, the Miami Heat have gelled around superstar Giannis Antetokounmpo and won 14 of their last 16 games. Yahoo Sports examines how Miami became the NBA's hottest team."
+    },
+    {
+      "id": "gh-20261216-jokic-morant-ejected-scuffle",
+      "level": "reported",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "headline": "ニコラ・ヨキッチとジャ・モラント、終盤の小競り合いで両者退場　ナゲッツがブレイザーズに勝利",
+      "headlineEn": "Nikola Jokic and Ja Morant both ejected after late-game scuffle in Nuggets' win over Trail Blazers",
+      "date": "2026-12-16",
+      "time": "16:30",
+      "ts": "2026-12-16T16:30:25+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/nikola-joki-ja-morant-ejected-121858321.html"
+        }
+      ],
+      "category": "話題",
+      "top": false,
+      "summary": "ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントが、試合終盤の小競り合いがポートランドのベンチ付近までなだれ込んだ末に、両者とも退場処分となった。試合はナゲッツが勝利した。",
+      "summaryEn": "Denver's Nikola Jokic and Portland's Ja Morant were both ejected after a late-game scuffle spilled over into the Portland bench. The Nuggets went on to win the game."
+    },
+    {
       "id": "gh-20261216-pelicans-benson-keep-new-orleans",
       "level": "reported",
       "teams": [
