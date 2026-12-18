@@ -1,0 +1,409 @@
+{
+ "updatedAt": "2026-12-19",
+ "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
+ "items": [
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-08",
+   "kind": "rumor",
+   "titleJa": "キングスがサボニス／ラビーン／モンクの市場を探る",
+   "titleEn": "Kings explore the market for Sabonis, LaVine and Monk",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kings-searching-for-trades-for-domantas-sabonis-zach-lavine-and-malik-monk/93142227007/",
+   "teams": [
+    "SAC"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-08",
+   "kind": "rumor",
+   "titleJa": "クリッパーズの八村／ロペス／ジョーンズJr.／ダン／ストルースに強い関心",
+   "titleEn": "Strong interest in Clippers' Hachimura, Lopez, Jones Jr., Dunn and Strus",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/the-clippers-have-a-slew-of-high-value-role-players/93142225007/",
+   "teams": [
+    "LAC"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-13",
+   "kind": "rumor",
+   "titleJa": "ペイサーズがガードとシュート力を探し、シェパード／ウォーカー／2巡目を売り出す",
+   "titleEn": "Pacers seek guard help and shooting; Sheppard, Walker and seconds available",
+   "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/13/indiana-pacers-are-seeking-deal-before-nba-trade-deadline-according-to-espn-shams-charania/93222744007/",
+   "teams": [
+    "IND"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "76ersがエンビードの控えセンターを最優先で探す",
+   "titleEn": "76ers prioritize a backup center for Embiid",
+   "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-trade-plans-shams-backup-center/",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Windhorst／MacMahon",
+   "date": "2026-12-11",
+   "kind": "rumor",
+   "titleJa": "ペリカンズはザイオンを本人が要求しない限り動かさない",
+   "titleEn": "Pelicans won't move Zion unless he presses the issue",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-likely-not-getting-traded-unless-he-presses-the-issue/93192886007/",
+   "teams": [
+    "NOP"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Bobby Marks",
+   "date": "2026-12-15",
+   "kind": "idea",
+   "titleJa": "全30チームの優先事項とTrade Lab提案",
+   "titleEn": "All 30 teams' priorities and Trade Lab proposals",
+   "url": "https://www.espn.ph/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "teams": []
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "キャブスが不調ならアレンを放出候補に、ウォリアーズがポルジンギスの契約でトレード模索",
+   "titleEn": "Cavs could make Allen available if slump continues; Warriors explore Porzingis contract trades",
+   "url": "https://www.hoopshype.com/rumors/",
+   "teams": [
+    "CLE",
+    "GSW"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ナゲッツがヨキッチ以外は不可侵でないと各チームに伝える",
+   "titleEn": "Nuggets tell teams only Jokic is untouchable",
+   "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-jamal-murray-trade-stance-shams/",
+   "teams": [
+    "DEN"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Bobby Marks",
+   "date": "2026-12-16",
+   "kind": "idea",
+   "titleJa": "全30チームの期限前の優先事項とTrade Lab案",
+   "titleEn": "All 30 teams' deadline priorities and Trade Lab ideas",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "teams": []
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-10",
+   "kind": "rumor",
+   "titleJa": "クリッパーズがブルック・ロペスに1巡目指名権を要求する",
+   "titleEn": "Clippers ask a first-round pick for Brook Lopez",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+   "teams": [
+    "LAC"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "76ersがアンソニー・デイビス市場で注視すべきチームになる",
+   "titleEn": "76ers a team to watch for Anthony Davis",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
+   "teams": [
+    "PHI"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "キングスがアーロン・ゴードンに関心を登録する",
+   "titleEn": "Kings register interest in Aaron Gordon",
+   "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+   "teams": [
+    "SAC",
+    "DEN"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-11-25",
+   "kind": "rumor",
+   "titleJa": "ラプターズ／ウォリアーズ／ホークスがデイビスが市場に出れば動く",
+   "titleEn": "Raptors, Warriors and Hawks would move if Davis hits the market",
+   "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers",
+   "teams": [
+    "TOR",
+    "GSW",
+    "ATL"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-12",
+   "kind": "rumor",
+   "titleJa": "ペリカンズがハーブ・ジョーンズとマサリンを強い候補として残す",
+   "titleEn": "Pelicans keep Herb Jones and Mathurin as strong candidates",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+   "teams": [
+    "NOP"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-07",
+   "kind": "rumor",
+   "titleJa": "ラプターズがロペスとターナーをセンター候補に入れる",
+   "titleEn": "Raptors list Lopez and Turner as center targets",
+   "url": "https://heavy.com/sports/nba/toronto-raptors/myles-turner-raptors-list-trade-targets/",
+   "teams": [
+    "TOR"
+   ]
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ペイサーズ／ニックス／ネッツ／バックスの期限前の動き",
+   "titleEn": "Pacers, Knicks, Nets and Bucks before the deadline",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+   "teams": [
+    "IND",
+    "NYK",
+    "BKN",
+    "MIL"
+   ]
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-09",
+   "kind": "rumor",
+   "titleJa": "キングスがジュリアス・ランドルに関心を持つ",
+   "titleEn": "Kings interested in Julius Randle",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/sacramento-interested-in-julius-randle/93167162007/",
+   "teams": [
+    "SAC",
+    "MIN"
+   ]
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "ネッツがジョーダン・プールの満了契約を期限前に再放出する可能性がある",
+   "titleEn": "Nets could flip Jordan Poole's expiring deal before the deadline",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/nets-could-flip-jordan-pooles-expiring-contract-before-february-trade-deadline/93228296007/",
+   "teams": [
+    "BKN"
+   ]
+  },
+  {
+   "media": "Hoops Rumors",
+   "reporter": "Fischer発",
+   "date": "2026-11-25",
+   "kind": "rumor",
+   "titleJa": "ナゲッツがジーク・ナジを放出する機会を探す",
+   "titleEn": "Nuggets explore moving Zeke Nnaji",
+   "url": "https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html",
+   "teams": [
+    "DEN"
+   ]
+  },
+  {
+   "media": "Hoops Rumors",
+   "reporter": "Stein発",
+   "date": "2026-11-21",
+   "kind": "rumor",
+   "titleJa": "レイカーズが期限前に積極的に動き、控えセンターを探す",
+   "titleEn": "Lakers to be active before the deadline, seek a backup center",
+   "url": "https://www.hoopsrumors.com/2026/11/pelinka-lakers-will-be-active-before-trade-deadline.html",
+   "teams": [
+    "LAL"
+   ]
+  },
+  {
+   "media": "NBC Sports",
+   "reporter": "Kurt Helin",
+   "date": "2026-12-11",
+   "kind": "rumor",
+   "titleJa": "ホークス／ウォリアーズ／ラプターズ／ブレイザーズ／ピストンズがデイビスに関心",
+   "titleEn": "Hawks, Warriors, Raptors, Blazers and Pistons interested in Davis",
+   "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
+   "teams": [
+    "ATL",
+    "GSW",
+    "TOR",
+    "POR",
+    "DET"
+   ]
+  },
+  {
+   "media": "Sports Illustrated",
+   "reporter": "",
+   "date": "2026-12-14",
+   "kind": "idea",
+   "titleJa": "キングス⇄バックス7選手の交換案",
+   "titleEn": "Seven-player Kings-Bucks swap idea",
+   "url": "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
+   "teams": [
+    "SAC",
+    "MIL"
+   ]
+  },
+  {
+   "media": "ClutchPoints",
+   "reporter": "Brett Siegel",
+   "date": "2026-12-10",
+   "kind": "rumor",
+   "titleJa": "ロペスに優勝候補から関心、ウォリアーズがポルジンギスの予備的交渉",
+   "titleEn": "Contenders eye Lopez; Warriors in preliminary Porzingis talks",
+   "url": "https://clutchpoints.com/nba/nba-stories/nba-rumors-clutchpoints-insider-provides-update-on-possible-brook-lopez-kristaps-porzingis-trades",
+   "teams": [
+    "LAC",
+    "GSW"
+   ]
+  },
+  {
+   "media": "ClutchPoints",
+   "reporter": "",
+   "date": "2026-12-13",
+   "kind": "idea",
+   "titleJa": "76ersがジェイレン・スミスを獲得する提案",
+   "titleEn": "Proposal: 76ers acquire Jalen Smith",
+   "url": "https://clutchpoints.com/nba/philadelphia-76ers/trade-76ers-make-asap-crucial-dec-15-date-ramps-up-trade-deadline-buzz",
+   "teams": [
+    "PHI",
+    "IND"
+   ]
+  },
+  {
+   "media": "USA Today",
+   "reporter": "",
+   "date": "2026-12-15",
+   "kind": "idea",
+   "titleJa": "デイビス／カイリー／ヒーロー／サボニスらの移籍予測",
+   "titleEn": "Trade predictions: Davis, Kyrie, Herro, Sabonis and more",
+   "url": "https://www.usatoday.com/story/sports/nba/2026/12/15/nba-trade-predictions-2027-deadline-anthony-davis/93229013007/",
+   "teams": [
+    "DAL",
+    "MIL",
+    "SAC"
+   ]
+  },
+  {
+   "media": "Milwaukee Journal Sentinel",
+   "reporter": "Jim Owczarski",
+   "date": "2026-11-03",
+   "kind": "rumor",
+   "titleJa": "バックスが断れないオファーならヒーローを放出し得る",
+   "titleEn": "Bucks could move Herro for an offer they can't refuse",
+   "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/11/03/tyler-herro-on-impending-free-agency-contract-extension-want-to-be-here-in-milwaukee/92521031007/",
+   "teams": [
+    "MIL"
+   ]
+  },
+  {
+   "media": "Chicago Sun-Times",
+   "reporter": "Joe Cowley",
+   "date": "2026-11-28",
+   "kind": "rumor",
+   "titleJa": "ブルズがケイレブ・ウィルソン以外の全員を放出可能とみなす",
+   "titleEn": "Bulls view everyone but Caleb Wilson as available",
+   "url": "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/",
+   "teams": [
+    "CHI"
+   ]
+  },
+  {
+   "media": "The Salt Lake Tribune",
+   "reporter": "Shreyas Laddha",
+   "date": "2026-12-10",
+   "kind": "rumor",
+   "titleJa": "ジャズがトレ・ジョーンズ／ジェイレン・スミス／ディアン／ハケスJr.／デミンに関心",
+   "titleEn": "Jazz interested in Tre Jones, Jalen Smith, Dieng, Jaquez Jr. and Demin",
+   "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html",
+   "teams": [
+    "UTA"
+   ]
+  },
+  {
+   "media": "cleveland.com",
+   "reporter": "Chris Fedor",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "他球団がモブリー／アレン／ミッチェルを問い合わせ、キャブスはモブリーを拒否",
+   "titleEn": "Teams ask about Mobley, Allen and Mitchell; Cavs keep rejecting Mobley",
+   "url": "https://www.talkbasket.net/234069-cavaliers-draw-trade-interest-in-mobley-allen-and-mitchell",
+   "teams": [
+    "CLE"
+   ]
+  },
+  {
+   "media": "Detroit Free Press",
+   "reporter": "Omari Sankofa II",
+   "date": "2026-12-14",
+   "kind": "idea",
+   "titleJa": "ピストンズが検討すべき6案（デイビス／ランドル／ヒーロー他）",
+   "titleEn": "Six moves the Pistons should consider",
+   "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/14/detroit-pistons-nba-trade-deadline-6-moves/93225321007/",
+   "teams": [
+    "DET"
+   ]
+  },
+  {
+   "media": "SNY",
+   "reporter": "Ian Begley",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ニックスがスミス／ロペス／ダン／ミッシ候補に接触",
+   "titleEn": "Knicks contact teams about Smith, Lopez, Dunn and Missi",
+   "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+   "teams": [
+    "NYK"
+   ]
+  },
+  {
+   "media": "The Consensus",
+   "reporter": "",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "76ers／ペイサーズ／ウルブズ／キャブス／クリッパーズ／マジック／ナゲッツの市場動向",
+   "titleEn": "Market watch: 76ers, Pacers, Timberwolves, Cavaliers, Clippers, Magic and Nuggets",
+   "url": "https://theconsensus.substack.com/p/league-confidential-december-15-trade",
+   "teams": [
+    "PHI",
+    "IND",
+    "MIN",
+    "CLE",
+    "LAC",
+    "ORL",
+    "DEN"
+   ]
+  }
+ ]
+}
