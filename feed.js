@@ -2861,6 +2861,91 @@ window.NBA_FEED = {
       ],
       "top": false,
       "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
+      "id": "gh-20261219-scottie-barnes-knee-further-examination-lewenberg",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝の過伸展で追加検査へ　ラプターズは20日（日）に続報予定",
+      "headlineEn": "Scottie Barnes undergoing further examination on hyperextended right knee; Raptors update expected Sunday",
+      "date": "2026-12-19",
+      "time": "07:19",
+      "ts": "2026-12-19T07:19:06.966000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/jlewenberg.bsky.social/post/3n4xzmromys2w",
+      "reporter": "Josh Lewenberg",
+      "category": "怪我",
+      "top": false,
+      "summary": "ダルコ・ラヤコビッチHCは、スコッティ・バーンズが右膝の「過伸展」について追加検査を受けていると説明した。ラプターズは20日（日）に続報を出す見通しで、離脱期間はまだ発表されていない。バーンズはスパーズ戦で右膝を痛めて途中退場し、その後はMRI検査を受けることになっていた。",
+      "summaryEn": "Coach Darko Rajakovic said Scottie Barnes is undergoing further examination on his hyperextended right knee. The Raptors expect to provide an update on Sunday, and no absence timeline has been announced. Barnes exited against the Spurs with the knee injury and was set for an MRI.",
+      "minor": true,
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n4xzsuey3s2q"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-bruce-thornton-g-league-assignment-shankar",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ブルース・ソーントン、Gリーグへ派遣",
+      "headlineEn": "Bruce Thornton sent to G League",
+      "date": "2026-12-19",
+      "time": "03:53",
+      "ts": "2026-12-19T03:53:54.034000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4xo5t5qek2k",
+      "reporter": "Varun Shankar",
+      "category": "契約",
+      "top": false,
+      "summary": "ロケッツのブルース・ソーントンがGリーグへ派遣された。地元紙ヒューストン・クロニクルのバルン・シャンカル記者が伝えた。派遣期間は報じられていない。",
+      "summaryEn": "Rockets guard Bruce Thornton has been sent to the G League, according to Varun Shankar of the Houston Chronicle. The length of the assignment was not reported.",
+      "minor": true
+    },
+    {
+      "id": "gh-20261219-aaron-gordon-clippers-number-32-murray",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "アーロン・ゴードン、クリッパーズで背番号32に　ブレイク・グリフィンの旧番号",
+      "headlineEn": "Aaron Gordon to wear No. 32 with Clippers, Blake Griffin's old number",
+      "date": "2026-12-19",
+      "time": "07:51",
+      "ts": "2026-12-19T07:51:30.596000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n4y3gpbh7s2s",
+      "reporter": "Law Murray",
+      "category": "話題",
+      "top": false,
+      "summary": "トレードでクリッパーズに加入したアーロン・ゴードンの背番号は32になる。トレント・レドゥン氏によると、ブレイク・グリフィンが着けていた番号で、亡くなったドリュー・ゴードンの番号でもある。レドゥン氏が着用を認める判断をし、グリフィンも了承しているという。",
+      "summaryEn": "Aaron Gordon will wear No. 32 with the Clippers after arriving in the trade. According to Trent Redden, it is Blake Griffin's old number and also the late Drew Gordon's number; Redden made the decision to allow it and Griffin is aware.",
+      "minor": true
+    },
+    {
+      "id": "gh-20261219-stephen-curry-li-ning-decision-poole",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、Li-Ningとの10年4億ドル超契約を選んだ理由を語る「性能と快適さで勝った」",
+      "headlineEn": "Stephen Curry explains choosing Li-Ning in 10-year, $400M-plus deal: 'It won on performance and comfort'",
+      "date": "2026-12-19",
+      "time": "03:37",
+      "ts": "2026-12-19T03:37:57+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-chose-li-ning/1988659/",
+      "reporter": "Monte Poole",
+      "category": "話題",
+      "top": false,
+      "summary": "ステフィン・カリーはNBCスポーツ・ベイエリアのモンテ・プール記者の取材で、夏にLi-Ningとの契約を選んだ経緯を語った。6月に報じられた契約は10年で4億ドル超とされ、カリーは昨季終盤に着用したウェイ・オブ・ウェイドのシューズが性能と快適さで勝ったと説明した。カリー・ブランドとLi-Ningの提携で「数か月後に驚きを用意している」とも話している。",
+      "summaryEn": "Stephen Curry told Monte Poole of NBC Sports Bay Area what went into his summer decision to sign with Li-Ning. The deal reported in June is for 10 years and worth over $400 million, and Curry said the Way of Wade shoe he wore late last season won on performance and comfort. He also said he has surprises coming in a couple of months through the Curry Brand and Li-Ning partnership."
     }
   ],
   "retracted": [
@@ -2918,7 +3003,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T08:04:46+09:00",
+  "updatedAt": "2026-12-19T08:09:20+09:00",
   "version": 1
-}
-;
+};
