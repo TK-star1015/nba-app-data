@@ -1,6 +1,49 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-kuzma-available-levert-questionable-ament-out-suns",
+   "level": "official",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "カイル・クーズマ、19日（土）サンズ戦は出場可能へ　右内転筋の負傷管理／カリス・ルバートは出場微妙　左膝の痛み／ネイト・エイメントは欠場へ　腰椎のけいれん",
+   "headlineEn": "Kyle Kuzma available Saturday vs. Suns (right adductor injury management) / Caris LeVert questionable with left knee soreness / Nate Ament out with lumbar spine spasm",
+   "date": "2026-12-19",
+   "time": "04:00",
+   "ts": "2026-12-19T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "バックスのカイル・クーズマは右内転筋の負傷管理で出場可能（アベイラブル）に格上げされ、米金曜（日本時間19日土曜）のサンズ戦に出場できる見通しとなった。カリス・ルバートは左膝の痛みで出場微妙（クエスチョナブル）として新規掲載され、ネイト・エイメントは腰椎のけいれんで欠場（アウト）が確定した（NBA公式インジャリーレポート米東部時間12月18日午後2時版）。離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Bucks forward Kyle Kuzma has been upgraded to available for Friday's game against the Suns (Saturday JST) after right adductor injury management. Caris LeVert has been newly listed as questionable with left knee soreness, and Nate Ament has been ruled out with a lumbar spine spasm in the NBA's official injury report (2:00 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "MIL": "カイル・クーズマ、19日（土）サンズ戦は出場可能へ　右内転筋の負傷管理／カリス・ルバートは出場微妙　左膝の痛み／ネイト・エイメントは欠場へ　腰椎のけいれん"
+   },
+   "roomHeadsEn": {
+    "MIL": "Kyle Kuzma available Saturday vs. Suns (right adductor injury management) / Caris LeVert questionable with left knee soreness / Nate Ament out with lumbar spine spasm"
+   }
+  },
+  {
+   "id": "gh-20261219-rss-wolves-notes-ball-lyles-finch",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ラメロ・ボール、足首捻挫で7試合欠場から復帰後も好調　17アシストでキャリアハイ／トレイ・ライルズ、スモールボールセンターで今季最多21得点／クリス・フィンチHC、最優秀コーチ候補との地元紙の見方",
+   "headlineEn": "LaMelo Ball sharp since returning from seven-game ankle absence, career-high 17 assists / Trey Lyles scores season-high 21 as small-ball center / Chris Finch making Coach of the Year case, local columnist argues",
+   "date": "2026-12-19",
+   "time": "03:55",
+   "ts": "2026-12-19T03:55:47+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/wolves-notes-ball-hyland-shannon-lyles-finch.html",
+   "category": "分析",
+   "top": false,
+   "summary": "ティンバーウルブズのラメロ・ボールは足首の捻挫で7試合を欠場した後、復帰2試合で29得点7アシスト、キャリアハイの17アシストと好調を維持している。アンソニー・エドワーズが膝の手術からの回復で引き続き欠場する中でもチームは20勝8敗で、ボーンズ・ハイランドはフルメンバーでの戦いに期待を示した。ジョアン・ベリンガーの欠場でスモールボールセンターを務めたトレイ・ライルズは今季最多21得点を記録し、クリス・フィンチHCは最優秀コーチ候補に値すると地元紙が論じている。",
+   "summaryEn": "Timberwolves guard LaMelo Ball has looked sharp in two games back from a seven-game absence with a sprained ankle, posting 29 points and seven assists, then a career-high 17 assists. Minnesota is 20-8 despite Anthony Edwards still recovering from knee surgery, and Bones Hyland said he cannot wait to see the roster at full strength. Trey Lyles scored a season-high 21 points as a small-ball center with Joan Beringer sidelined, and a local columnist argues head coach Chris Finch is making a strong Coach of the Year case."
+  },
+  {
    "id": "gh-20261219-bryce-mcgowens-out-kings-flu",
    "level": "official",
    "teams": [
@@ -2901,25 +2944,6 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "id": "gh-20261219-rss-wolves-notes-ball-lyles-finch",
-   "level": "rumor",
-   "provisional": true,
-   "teams": [
-    "MIN"
-   ],
-   "headline": "ラメロ・ボール、足首捻挫で7試合欠場から復帰後も好調　17アシストでキャリアハイ／トレイ・ライルズ、スモールボールセンターで今季最多21得点／クリス・フィンチHC、最優秀コーチ候補との地元紙の見方",
-   "headlineEn": "LaMelo Ball sharp since returning from seven-game ankle absence, career-high 17 assists / Trey Lyles scores season-high 21 as small-ball center / Chris Finch making Coach of the Year case, local columnist argues",
-   "date": "2026-12-19",
-   "time": "03:55",
-   "ts": "2026-12-19T03:55:47+09:00",
-   "sourceName": "Hoops Rumors",
-   "url": "https://www.hoopsrumors.com/2026/12/wolves-notes-ball-hyland-shannon-lyles-finch.html",
-   "category": "分析",
-   "top": false,
-   "summary": "ティンバーウルブズのラメロ・ボールは足首の捻挫で7試合を欠場した後、復帰2試合で29得点7アシスト、キャリアハイの17アシストと好調を維持している。アンソニー・エドワーズが膝の手術からの回復で引き続き欠場する中でもチームは20勝8敗で、ボーンズ・ハイランドはフルメンバーでの戦いに期待を示した。ジョアン・ベリンガーの欠場でスモールボールセンターを務めたトレイ・ライルズは今季最多21得点を記録し、クリス・フィンチHCは最優秀コーチ候補に値すると地元紙が論じている。",
-   "summaryEn": "Timberwolves guard LaMelo Ball has looked sharp in two games back from a seven-game absence with a sprained ankle, posting 29 points and seven assists, then a career-high 17 assists. Minnesota is 20-8 despite Anthony Edwards still recovering from knee surgery, and Bones Hyland said he cannot wait to see the roster at full strength. Trey Lyles scored a season-high 21 points as a small-ball center with Joan Beringer sidelined, and a local columnist argues head coach Chris Finch is making a strong Coach of the Year case."
   }
  ],
  "retracted": [
@@ -2977,6 +3001,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T04:06:09+09:00",
+ "updatedAt": "2026-12-19T04:09:03+09:00",
  "version": 1
 };
