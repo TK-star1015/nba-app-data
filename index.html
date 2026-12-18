@@ -9888,7 +9888,7 @@ function render(){
     return (PICKS[t.abbr]||[]).map(function(r){
       var parts=String(isEn?r[2]:r[1]).split(isEn?"; ":"；");
       var text=(parts[round]||"").replace(/^(1st|2nd|1巡|2巡) /,"");
-      var ownHeld=isEn?/\bown\b/.test(text):text.indexOf("自前")>=0;
+      var ownHeld=isEn?(/\bown\b/.test(text)||text.indexOf("may get")>=0||text.indexOf("conditional split")>=0):(text.indexOf("自前")>=0||text.indexOf("取得候補")>=0||text.indexOf("条件付き配分")>=0);
       var mark=ownHeld?"":'<span style="color:#D92D20;font-weight:800;margin-right:4px" aria-label="'+(isEn?"own pick not held":"自前なし")+'">×</span>';
       return '<li><span class="trade-pick-year">'+r[0]+'</span><span class="trade-pick-text">'+mark+esc(text)+'</span></li>';
     }).join("");
@@ -9913,7 +9913,7 @@ function render(){
       '<section class="trade-sec"><h4>'+(isEn?"TRADE LIMITS":"トレード制限")+'</h4><ul class="trade-list">'+tradeItems+'</ul></section>'+
       '<section class="trade-sec"><h4>'+(isEn?"ITEM LIMITS":"アイテム使用制限")+'</h4><ul class="trade-list">'+itemItems+'</ul></section>'+
       '<section class="trade-sec"><h4>'+(isEn?"TRADE CONDITIONS":"トレード可能な条件")+'</h4><ul class="trade-list">'+conditionItems+'</ul></section>'+
-      '<section class="trade-sec trade-picks-sec"><h4>'+(isEn?"DRAFT PICKS":"指名権")+'</h4>'+picksHtml+'<p class="trade-picks-legend">'+(isEn?"× = own pick not held / own = own pick / → = outgoing to / may get = other-team pick it can receive / ※check = needs verification":"×＝自前が手元にない／自前＝自枠保有／→＝放出先／取得候補＝取得し得る他チーム元枠／※要確認＝要確認")+'</p></section>'+
+      '<section class="trade-sec trade-picks-sec"><h4>'+(isEn?"DRAFT PICKS":"指名権")+'</h4>'+picksHtml+'<p class="trade-picks-legend">'+(isEn?"× = no pick that year / own = own pick / → = outgoing to / may get = other-team pick it can receive / ※check = needs verification":"×＝その年の指名権が全くない／自前＝自枠保有／→＝放出先／取得候補＝取得し得る他チーム元枠／※要確認＝要確認")+'</p></section>'+
       '<section class="trade-sec"><h4>TPE</h4><ul class="trade-tpe">'+tpeHtml+'</ul><p class="trade-note" style="margin:4px 0 0">'+esc(isEn?"Each TPE can absorb up to its balance +$250,000 (no +$250k if landing above the 1st apron).":"各TPEは残額+$250,000まで取得可（1stエプロン超で着地する場合は+$250kなし）。")+'</p></section>'+
     '</div>'+
     '<p class="trade-note">'+(isEn?"Data as of 2026-12-09 (BKN/NOP reflect the 2026-12-11 trade). Amounts are remaining TPE balances.":"データ基準日：2026-12-09（BKN／NOPは2026-12-11トレード反映）。TPE金額は残額。")+'</p>';
