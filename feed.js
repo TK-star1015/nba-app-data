@@ -491,18 +491,18 @@ window.NBA_FEED = {
    "teams": [
     "BKN"
    ],
-   "headline": "モリッツ・ワグナー、19日（土）マジック戦は出場見込みへ　左膝の負傷管理、9試合欠場からの復帰へ",
-   "headlineEn": "Moritz Wagner probable Saturday vs. Magic with left knee injury management, set to return after nine-game absence",
-   "date": "2026-12-18",
-   "time": "06:00",
-   "ts": "2026-12-18T06:00:00+09:00",
+   "headline": "モリッツ・ワグナー、19日（土）マジック戦は出場可能へ　左膝の負傷管理、9試合欠場から復帰へ／エゴール・デミンは体調不良で出場微妙",
+   "headlineEn": "Moritz Wagner available Saturday vs. Magic with left knee injury management, set to return after nine-game absence / Egor Demin questionable with illness",
+   "date": "2026-12-19",
+   "time": "00:30",
+   "ts": "2026-12-19T00:30:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_00PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_10_30AM.pdf",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "ネッツのモリッツ・ワグナーは、米金曜（日本時間19日土曜）のマジック戦に左膝の負傷管理で出場見込み（プロバブル）として掲載された。左膝の問題で直近9試合を欠場しており、古巣マジック戦での復帰が見込まれる。NBA公式インジャリーレポート（米東部時間12月17日午後4時版）によるもので、出場時間の制限などは示されていない。",
-   "summaryEn": "Nets forward-center Moritz Wagner was listed as probable for Friday's game against Orlando (Saturday JST) with left knee injury management. He has missed the last nine games with the left knee issue and is expected to return against his former team. The update appeared in the NBA's official injury report (4:00 p.m. ET edition, Dec. 17), which gave no minutes restriction.",
+   "summary": "ネッツのモリッツ・ワグナーは、米金曜（日本時間19日土曜）のマジック戦に左膝の負傷管理で出場可能（アベイラブル）へ格上げされた。左膝の問題で直近9試合を欠場しており、古巣マジック戦での復帰となる。一方、エゴール・デミンは体調不良で同戦は出場微妙（クエスチョナブル）として新たに掲載された。いずれもNBA公式インジャリーレポート（米東部時間12月18日午前10時30分版）によるもので、出場時間の制限などは示されていない。",
+   "summaryEn": "Nets forward-center Moritz Wagner was upgraded to available for Friday's game against Orlando (Saturday JST) with left knee injury management. He has missed the last nine games with the left knee issue and is set to return against his former team. Egor Demin, meanwhile, was newly listed as questionable for the same game with an illness. Both updates appeared in the NBA's official injury report (10:30 a.m. ET edition, Dec. 18), which gave no minutes restriction.",
    "related": [
     {
      "label": "NBC Sports",
@@ -2800,6 +2800,7 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T00:07:23+09:00",
+ "updatedAt": "2026-12-19T00:30:00+09:00",
  "version": 1
-};
+}
+;
