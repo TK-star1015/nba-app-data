@@ -1,6 +1,103 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ジャボンテ・グリーンとポール・リード、19日（土）キャバリアーズ戦は欠場へ　左内転筋の肉離れと右足首捻挫／アイザイア・ジョーは出場微妙のまま　体調不良",
+   "headlineEn": "Javonte Green and Paul Reed out Friday vs. Cavaliers with left adductor strain and right ankle sprain / Isaiah Joe remains questionable with illness",
+   "date": "2026-12-19",
+   "time": "02:45",
+   "ts": "2026-12-19T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ピストンズのジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は、米金曜（日本時間19日土曜）のキャバリアーズ戦について出場困難（ダウトフル）から欠場（アウト）に格下げされた。アイザイア・ジョーは体調不良で出場微妙（クエスチョナブル）のままで、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pistons forward Javonte Green (left adductor strain) and center Paul Reed (right ankle sprain) have been downgraded from doubtful to out for Friday's game against Cleveland (Saturday JST). Isaiah Joe remains questionable due to illness, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).",
+   "roomHeads": {
+    "DET": "ジャボンテ・グリーンとポール・リード、19日（土）キャバリアーズ戦は欠場へ　左内転筋の肉離れと右足首捻挫／アイザイア・ジョーは出場微妙のまま　体調不良"
+   },
+   "roomHeadsEn": {
+    "DET": "Javonte Green and Paul Reed out Friday vs. Cavaliers with left adductor strain and right ankle sprain / Isaiah Joe remains questionable with illness"
+   }
+  },
+  {
+   "id": "gh-20261218-curry-green-melton-questionable-raptors",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ドレイモンド・グリーン、19日（土）ラプターズ戦は欠場へ　左腹部の負傷管理／ステフィン・カリーとディアンソニー・メルトンは出場微妙のまま",
+   "headlineEn": "Draymond Green out Friday at Raptors with left abdominal injury management / Stephen Curry and De'Anthony Melton remain questionable",
+   "date": "2026-12-19",
+   "time": "02:45",
+   "ts": "2026-12-19T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウォリアーズのドレイモンド・グリーンは左腹部の負傷管理のため、米金曜（日本時間19日土曜）のラプターズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。ステフィン・カリー（右肘の炎症と痛み）とディアンソニー・メルトン（左膝の痛み）は出場微妙のままで、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors forward Draymond Green has been downgraded from questionable to out for Friday's game at Toronto (Saturday JST) due to left abdominal injury management. Stephen Curry (right elbow inflammation and soreness) and De'Anthony Melton (left knee soreness) remain questionable, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).",
+   "roomHeads": {
+    "GSW": "ドレイモンド・グリーン、19日（土）ラプターズ戦は欠場へ　左腹部の負傷管理／ステフィン・カリーとディアンソニー・メルトンは出場微妙のまま"
+   },
+   "roomHeadsEn": {
+    "GSW": "Draymond Green out Friday at Raptors with left abdominal injury management / Stephen Curry and De'Anthony Melton remain questionable"
+   }
+  },
+  {
+   "id": "gh-20261219-alex-sarr-questionable-knicks-illness",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "アレックス・サール、19日（土）ニックス戦は出場微妙へ　体調不良",
+   "headlineEn": "Alex Sarr questionable Friday vs. Knicks with illness",
+   "date": "2026-12-19",
+   "time": "02:45",
+   "ts": "2026-12-19T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウィザーズのアレックス・サールは体調不良のため、米金曜（日本時間19日土曜）のニックス戦は出場微妙（クエスチョナブル）としてNBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に新規掲載された。離脱期間や復帰見通しはレポートに示されていない。",
+   "summaryEn": "Wizards center Alex Sarr has been newly listed as questionable for Friday's game against New York (Saturday JST) due to illness in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18). The report does not give a timeline for his return.",
+   "roomHeads": {
+    "WAS": "アレックス・サール、19日（土）ニックス戦は出場微妙へ　体調不良"
+   },
+   "roomHeadsEn": {
+    "WAS": "Alex Sarr questionable Friday vs. Knicks with illness"
+   }
+  },
+  {
+   "id": "gh-20261219-kuminga-hyland-available-shannon-out-lakers",
+   "level": "official",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ジョナサン・クミンガとボーンズ・ハイランド、19日（土）レイカーズ戦は出場可能へ　右足の炎症・痛みと右足首捻挫／テレンス・シャノンJr.は欠場へ　左手首打撲",
+   "headlineEn": "Jonathan Kuminga and Bones Hyland available Friday vs. Lakers / Terrence Shannon Jr. out with left wrist contusion",
+   "date": "2026-12-19",
+   "time": "02:45",
+   "ts": "2026-12-19T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ティンバーウルブズのジョナサン・クミンガ（右足の炎症・痛み）とボーンズ・ハイランド（右足首捻挫）は、米金曜（日本時間19日土曜）のレイカーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。一方、テレンス・シャノンJr.は左手首打撲で出場微妙から欠場（アウト）に格下げされ、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Timberwolves forward Jonathan Kuminga (right foot inflammation and soreness) and guard Bones Hyland (right ankle sprain) have been upgraded from questionable to available for Friday's game against the Lakers (Saturday JST). Terrence Shannon Jr. has been downgraded from questionable to out with a left wrist contusion, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).",
+   "roomHeads": {
+    "MIN": "ジョナサン・クミンガとボーンズ・ハイランド、19日（土）レイカーズ戦は出場可能へ　右足の炎症・痛みと右足首捻挫／テレンス・シャノンJr.は欠場へ　左手首打撲"
+   },
+   "roomHeadsEn": {
+    "MIN": "Jonathan Kuminga and Bones Hyland available Friday vs. Lakers / Terrence Shannon Jr. out with left wrist contusion"
+   }
+  },
+  {
    "id": "gh-20261219-rss-players-cant-be-traded",
    "level": "rumor",
    "provisional": true,
@@ -575,31 +672,6 @@ window.NBA_FEED = {
    "summaryEn": "Jamal Murray has long had fans in the Raptors' front office, according to Josh Lewenberg of TSN, who cited two league sources viewing Toronto as a team willing to go all-in to acquire the Nuggets guard if he becomes available. Murray is technically not considered untouchable but is viewed as a long-shot trade candidate, especially after Denver ducked out of second-apron territory by moving Aaron Gordon."
   },
   {
-   "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
-   "level": "official",
-   "teams": [
-    "DET"
-   ],
-   "headline": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場微妙へ　体調不良／ジャボンテ・グリーンとポール・リードは出場困難　左内転筋の肉離れと右足首捻挫",
-   "headlineEn": "Isaiah Joe questionable Friday vs. Cavaliers with illness / Javonte Green and Paul Reed doubtful with left adductor strain and right ankle sprain",
-   "date": "2026-12-18",
-   "time": "06:45",
-   "ts": "2026-12-18T06:45:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_45PM.pdf",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "ピストンズのアイザイア・ジョーは、米金曜（日本時間19日土曜）のキャバリアーズ戦について体調不良で出場微妙（クエスチョナブル）として掲載された。17日（木）のサンズ戦を欠場したジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は出場困難（ダウトフル）で、ケイド・カニングハム（右膝の腱障害）とトーリアン・プリンス（右膝の関節鏡手術後）も欠場する。NBA公式インジャリーレポート（米東部時間12月17日午後4時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Pistons guard Isaiah Joe has been listed as questionable for Friday's game against Cleveland (Saturday JST) due to illness. Javonte Green (left adductor strain) and Paul Reed (right ankle sprain), who both missed Thursday's game against Phoenix, are doubtful, while Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) remain out. The updates appeared in the NBA's official injury report (4:45 p.m. ET edition, Dec. 17), which gave no absence timeline or return outlook.",
-   "roomHeads": {
-    "DET": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場微妙へ　体調不良／ジャボンテ・グリーンとポール・リードは出場困難　左内転筋の肉離れと右足首捻挫"
-   },
-   "roomHeadsEn": {
-    "DET": "Isaiah Joe questionable Friday vs. Cavaliers with illness / Javonte Green and Paul Reed doubtful with left adductor strain and right ankle sprain"
-   }
-  },
-  {
    "id": "gh-20261218-rss-yahoo-jokic-nuggets-next-dealing",
    "level": "rumor",
    "provisional": true,
@@ -617,30 +689,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "Yahoo Sportsが、アーロン・ゴードンのトレードで一つの時代が終わったナゲッツについて、ニコラ・ヨキッチを中心とするチームの今後を分析した。デンバーはこの取引で動きを終えたわけではなく、さらなる補強・再編に動く可能性があると見ている。",
    "summaryEn": "Yahoo Sports analyzes what's next for Nikola Jokic and the Nuggets after the Aaron Gordon trade marked the end of an era in Denver, suggesting the Nuggets might not be done dealing."
-  },
-  {
-   "id": "gh-20261218-curry-green-melton-questionable-raptors",
-   "level": "official",
-   "teams": [
-    "GSW"
-   ],
-   "headline": "ステフィン・カリー、19日（土）ラプターズ戦は出場微妙へ　右肘の炎症と痛み／ドレイモンド・グリーンも出場微妙　左腹部の負傷管理／ディアンソニー・メルトンも出場微妙　左膝の痛み",
-   "headlineEn": "Stephen Curry questionable Friday at Raptors with right elbow inflammation and soreness / Draymond Green questionable with left abdominal injury management / De'Anthony Melton questionable with left knee soreness",
-   "date": "2026-12-18",
-   "time": "06:30",
-   "ts": "2026-12-18T06:30:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_04_30PM.pdf",
-   "category": "怪我",
-   "top": false,
-   "summary": "ウォリアーズのステフィン・カリーは、米金曜（日本時間19日土曜）のラプターズ戦について右肘の炎症と痛みで出場微妙（クエスチョナブル）として掲載された。カリーは17日（木）のペイサーズ戦を欠場しており、痛みを抱えながら出場を続ける計画と報じられていたが、次戦の出場は未定の扱いとなった。ドレイモンド・グリーン（左腹部の負傷管理）とディアンソニー・メルトン（左膝の痛み、17日は欠場）も出場微妙で、NBA公式インジャリーレポート（米東部時間12月17日午後4時30分版）では離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Warriors guard Stephen Curry has been listed as questionable for Friday's game at Toronto (Saturday JST) with right elbow inflammation and soreness. Curry missed Thursday's game at Indiana and had been reported to plan to play through the pain, but his availability for the next game remains undecided. Draymond Green (left abdominal injury management) and De'Anthony Melton (left knee soreness, out Thursday) are also questionable, with no absence timeline or return outlook given in the NBA's official injury report (4:30 p.m. ET edition, Dec. 17).",
-   "roomHeads": {
-    "GSW": "ステフィン・カリー、19日（土）ラプターズ戦は出場微妙へ　右肘の炎症と痛み／ドレイモンド・グリーンも出場微妙　左腹部の負傷管理／ディアンソニー・メルトンも出場微妙　左膝の痛み"
-   },
-   "roomHeadsEn": {
-    "GSW": "Stephen Curry questionable Friday at Raptors with right elbow inflammation and soreness / Draymond Green questionable with left abdominal injury management / De'Anthony Melton questionable with left knee soreness"
-   }
   },
   {
    "id": "gh-20261218-stephen-curry-elbow-play-through-pain-shams",
@@ -2862,6 +2910,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T02:38:43+09:00",
+ "updatedAt": "2026-12-19T02:54:47+09:00",
  "version": 1
 };
