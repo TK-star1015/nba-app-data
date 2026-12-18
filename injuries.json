@@ -1,9 +1,17 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T02:30:00+09:00",
- "edition": "2026-12-18_12_30PM",
+ "updatedAt": "2026-12-19T02:45:00+09:00",
+ "edition": "2026-12-18_12_45PM",
  "teams": {
   "GSW": [
+   {
+    "name": "ドレイモンド・グリーン",
+    "nameEn": "Draymond Green",
+    "status": "Out",
+    "reason": "Left Abdominal Injury Management",
+    "reasonJa": "左腹部の負傷（経過観察）",
+    "lastSeen": "2026-12-19"
+   },
    {
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
@@ -30,14 +38,6 @@
     "status": "Questionable",
     "reason": "Left Knee Soreness",
     "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Questionable",
-    "reason": "Left Abdominal Injury Management",
-    "reasonJa": "左腹部の負傷（経過観察）",
     "lastSeen": "2026-12-19"
    },
    {
@@ -157,6 +157,14 @@
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
     "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "アレックス・サール",
+    "nameEn": "Alex Sarr",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-19"
    }
   ],
   "OKC": [
@@ -269,6 +277,22 @@
     "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
    },
    {
+    "name": "ジャボンテ・グリーン",
+    "nameEn": "Javonte Green",
+    "status": "Out",
+    "reason": "Left Adductor Strain",
+    "reasonJa": "左内転筋の肉離れ",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "ポール・リード",
+    "nameEn": "Paul Reed",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "トーリアン・プリンス",
     "nameEn": "Taurean Prince",
     "status": "Out",
@@ -277,22 +301,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "右膝関節鏡手術（11月18日）後、12月16日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
-   },
-   {
-    "name": "ジャボンテ・グリーン",
-    "nameEn": "Javonte Green",
-    "status": "Doubtful",
-    "reason": "Left Adductor Strain",
-    "reasonJa": "左内転筋の肉離れ",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ポール・リード",
-    "nameEn": "Paul Reed",
-    "status": "Doubtful",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-19"
    },
    {
     "name": "アイザイア・ジョー",
@@ -326,8 +334,8 @@
     "name": "イザイヤ・ネルソン",
     "nameEn": "Izaiyah Nelson",
     "status": "Out",
-    "reason": "Left Ankle injury",
-    "reasonJa": "左足首の負傷",
+    "reason": "Left Ankle injury recovery",
+    "reasonJa": "左足首の負傷（回復中）",
     "lastSeen": "2026-12-19",
     "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
@@ -664,8 +672,8 @@
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
+    "reason": "Right Achilles Tendon",
+    "reasonJa": "右アキレス腱の負傷",
     "lastSeen": "2026-12-19",
     "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
@@ -681,25 +689,9 @@
     "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
    },
    {
-    "name": "ボーンズ・ハイランド",
-    "nameEn": "Bones Hyland",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ジョナサン・クミンガ",
-    "nameEn": "Jonathan Kuminga",
-    "status": "Questionable",
-    "reason": "Right Foot Inflammation / Soreness",
-    "reasonJa": "右足の炎症・痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
     "name": "テレンス・シャノンJr.",
     "nameEn": "Terrence Shannon Jr",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-19"
