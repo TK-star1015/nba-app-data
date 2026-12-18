@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T08:30:00+09:00",
- "edition": "2026-12-18_06_30PM",
+ "updatedAt": "2026-12-19T08:45:00+09:00",
+ "edition": "2026-12-18_06_45PM",
  "teams": {
   "GSW": [
    {
@@ -435,20 +435,20 @@
     "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
    },
    {
+    "name": "ノア・エッセング",
+    "nameEn": "Noa Essengue",
+    "status": "Out",
+    "reason": "Left Neck Stiffness / Soreness",
+    "reasonJa": "左首の張り・痛み",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "ノーマン・パウエル",
     "nameEn": "Norman Powell",
     "status": "Out",
     "reason": "Right Hamstring Injury Management",
     "reasonJa": "右ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-14"
-   },
-   {
-    "name": "ノア・エッセング",
-    "nameEn": "Noa Essengue",
-    "status": "Questionable",
-    "reason": "Left Neck Stiffness / Soreness",
-    "reasonJa": "左首の張り・痛み",
-    "lastSeen": "2026-12-19"
    }
   ],
   "SAS": [
@@ -503,7 +503,7 @@
    {
     "name": "スティーブン・アダムズ",
     "nameEn": "Steven Adams",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Low Back Spasms",
     "reasonJa": "腰のけいれん",
     "lastSeen": "2026-12-19"
@@ -717,6 +717,14 @@
     "lastSeen": "2026-12-19"
    },
    {
+    "name": "ルーク・ケナード",
+    "nameEn": "Luke Kennard",
+    "status": "Out",
+    "reason": "Cervical Thoracic Sprain",
+    "reasonJa": "頸部・胸部の捻挫",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "マーク・ウィリアムズ",
     "nameEn": "Mark Williams",
     "status": "Out",
@@ -725,14 +733,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   },
-   {
-    "name": "ルーク・ケナード",
-    "nameEn": "Luke Kennard",
-    "status": "Questionable",
-    "reason": "Cervical Thoracic Sprain",
-    "reasonJa": "頸部・胸部の捻挫",
-    "lastSeen": "2026-12-19"
    }
   ],
   "MIL": [
