@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T03:30:00+09:00",
- "edition": "2026-12-18_01_30PM",
+ "updatedAt": "2026-12-19T04:00:00+09:00",
+ "edition": "2026-12-18_02_00PM",
  "teams": {
   "GSW": [
    {
@@ -765,9 +765,17 @@
    {
     "name": "ネイト・エイメント",
     "nameEn": "Nate Ament",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "カリス・ルバート",
+    "nameEn": "Caris LeVert",
+    "status": "Questionable",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
     "lastSeen": "2026-12-19"
    },
    {
@@ -776,14 +784,6 @@
     "status": "Questionable",
     "reason": "Right Foot Soreness",
     "reasonJa": "右足の痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "カイル・クーズマ",
-    "nameEn": "Kyle Kuzma",
-    "status": "Probable",
-    "reason": "Right Adductor Injury Management",
-    "reasonJa": "右内転筋の負傷（経過観察）",
     "lastSeen": "2026-12-19"
    }
   ],
