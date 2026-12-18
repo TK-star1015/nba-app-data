@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T03:00:00+09:00",
- "edition": "2026-12-18_01_00PM",
+ "updatedAt": "2026-12-19T03:30:00+09:00",
+ "edition": "2026-12-18_01_30PM",
  "teams": {
   "GSW": [
    {
@@ -827,19 +827,19 @@
     "lastSeen": "2026-12-19"
    },
    {
+    "name": "ブライス・マクゴーウェンズ",
+    "nameEn": "Bryce McGowens",
+    "status": "Out",
+    "reason": "Flu-Like Symptoms",
+    "reasonJa": "インフルエンザ様症状",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "カルロ・マトコビッチ",
     "nameEn": "Karlo Matkovic",
     "status": "Out",
     "reason": "Left Achilles Tendinitis",
     "reasonJa": "左アキレス腱の腱炎",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ブライス・マクゴーウェンズ",
-    "nameEn": "Bryce McGowens",
-    "status": "Questionable",
-    "reason": "Flu-Like Symptoms",
-    "reasonJa": "インフルエンザ様症状",
     "lastSeen": "2026-12-19"
    }
   ],
