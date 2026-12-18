@@ -2944,6 +2944,44 @@
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+  },
+  {
+   "id": "gh-20261219-tyrese-haliburton-hamstring-extended-absence-shams",
+   "level": "reported",
+   "teams": [
+    "IND"
+   ],
+   "headline": "タイリース・ハリバートン、左ハムストリングの肉離れ再発で長期離脱へ　復帰時期は精査中とShams Charania記者",
+   "headlineEn": "Tyrese Haliburton to miss extended time with re-aggravated left hamstring strain, timetable being evaluated, per Shams Charania",
+   "date": "2026-12-19",
+   "time": "04:59",
+   "ts": "2026-12-19T04:59:00+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": true,
+   "summary": "ペイサーズのタイリース・ハリバートンは、左ハムストリングの肉離れを再発させ、長期離脱となる見通しだとESPNのShams Charania記者が伝えた。医師と本人は明確な復帰時期の見通しを立てるため、引き続き状態を精査している。ハリバートンは17日（木）のウォリアーズ戦の第3クォーターに途中退場していた。",
+   "summaryEn": "Pacers star Tyrese Haliburton will miss extended time with a re-aggravated strain of his left hamstring, sources told ESPN's Shams Charania. Doctors and Haliburton are continuing to evaluate the injury for a clear timetable. Haliburton left Wednesday's game against the Golden State Warriors in the third quarter."
+  },
+  {
+   "id": "gh-20261219-rss-norm-nixon-buss-era-lakers",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ノーム・ニクソン、バス家時代の終わりを振り返り新オーナー陣へメッセージ　ショウタイム時代のレジェンドが語る",
+   "headlineEn": "Norm Nixon reflects on end of Buss era with message for new Lakers owners",
+   "date": "2026-12-19",
+   "time": "04:51",
+   "ts": "2026-12-19T04:51:41+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/showtime-lakers-legend-reflects-end-195141345.html",
+   "category": "分析",
+   "top": false,
+   "summary": "ショウタイム時代のレイカーズのレジェンド、ノーム・ニクソンが、バス家時代の終わりを振り返り、新オーナー陣へのメッセージを語った。ニクソンはカリフォルニア・ポストに対し、球団に関するさまざまな話題について自身の見方を示した。",
+   "summaryEn": "Showtime Lakers legend Norm Nixon reflected on the end of the Buss era and offered a message for the franchise's new owners. Nixon shared his perspective on a variety of topics about the team with the California Post."
   }
  ],
  "retracted": [
@@ -3001,6 +3039,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T04:09:03+09:00",
+ "updatedAt": "2026-12-19T05:06:59+09:00",
  "version": 1
 }
