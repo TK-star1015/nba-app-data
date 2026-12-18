@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T00:30:00+09:00",
- "edition": "2026-12-18_10_30AM",
+ "updatedAt": "2026-12-19T02:30:00+09:00",
+ "edition": "2026-12-18_12_30PM",
  "teams": {
   "GSW": [
    {
@@ -326,8 +326,8 @@
     "name": "イザイヤ・ネルソン",
     "nameEn": "Izaiyah Nelson",
     "status": "Out",
-    "reason": "Left Ankle injury recovery",
-    "reasonJa": "左足首の負傷（回復中）",
+    "reason": "Left Ankle injury",
+    "reasonJa": "左足首の負傷",
     "lastSeen": "2026-12-19",
     "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
@@ -359,6 +359,14 @@
     "lastSeen": "2026-12-19",
     "outlook": "復帰時期は未定、12月23日頃の見通し（ESPN推定）",
     "outlookEn": "No timetable to return; expected back around Dec. 23 (ESPN estimate)"
+   },
+   {
+    "name": "ウェンデル・カーターJr.",
+    "nameEn": "Wendell Carter Jr.",
+    "status": "Questionable",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-19"
    }
   ],
   "BKN": [
@@ -516,8 +524,8 @@
     "name": "GGジャクソン",
     "nameEn": "GG Jackson",
     "status": "Out",
-    "reason": "Left 5th Metatarsal",
-    "reasonJa": "左第5中足骨の負傷",
+    "reason": "Left 5th Metatarsal Fracture",
+    "reasonJa": "左第5中足骨の骨折",
     "lastSeen": "2026-12-19",
     "outlook": "左足の手術で、再評価は約3か月後の2月中旬頃の見通し",
     "outlookEn": "To be re-evaluated in mid-February, about three months after left foot surgery"
