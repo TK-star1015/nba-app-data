@@ -2,6 +2,311 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261216-pelicans-benson-keep-new-orleans",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ペリカンズのゲイル・ベンソンオーナー、ニューオーリンズ残留へ強い意欲　アリーナ改修交渉が決裂した場合に備えケンタッキー州知事とも接触",
+      "headlineEn": "Pelicans owner Gayle Benson reiterates desire to keep team in New Orleans, has also spoken with Kentucky governor",
+      "date": "2026-12-16",
+      "time": "14:17",
+      "ts": "2026-12-16T14:17:16+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/gayle-benson-reiterates-desire-to-keep-pelicans-in-new-orleans.html",
+      "category": "話題",
+      "top": false,
+      "summary": "ペリカンズのゲイル・ベンソンオーナーは地元Fox 8のインタビューで、チームをニューオーリンズに残す意欲を改めて示し、アリーナ改修を巡る州との交渉は近くまとまるとの見通しを語った。一方で交渉が決裂して移転に至る場合に備え、ルイビルへの誘致を進めるケンタッキー州のアンディ・ベシア知事とも連絡を取り合っていることを認めた。スムージー・キング・センターのリースは2029年までと報じられている。",
+      "summaryEn": "Pelicans owner Gayle Benson told Fox 8 she remains committed to keeping the team in New Orleans and expects arena-renovation talks with the state to be resolved soon. She also acknowledged communicating with Kentucky governor Andy Beshear, who is pushing for a franchise in Louisville, in case negotiations collapse and the team relocates. The Smoothie King Center lease reportedly runs through 2029.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288858/Gayle-Benson-Confirms-Pelicans-Talks-With-Kentucky-Governor"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261216-knicks-radar-jalen-smith-brook-lopez-begley",
+      "level": "rumor",
+      "teams": [
+        "NYK",
+        "CHI",
+        "LAC",
+        "NOP"
+      ],
+      "headline": "ニックス、センターとガード補強で複数チームと接触　ジェイレン・スミス、ブルック・ロペス、クリス・ダン、イヴ・ミッシが候補かとIan Begley記者",
+      "headlineEn": "Knicks in contact with multiple teams for center and guard upgrades; Jalen Smith, Brook Lopez, Kris Dunn and Yves Missi among targets, per Ian Begley",
+      "date": "2026-12-16",
+      "time": "12:38",
+      "ts": "2026-12-16T12:38:25+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+      "reporter": "Ian Begley",
+      "category": "トレード",
+      "top": false,
+      "summary": "SNYのIan Begley記者によると、ニックスはセンターとガードの補強を目指して複数チームと接触しており、ブルズ、クリッパーズ、ペリカンズもその相手だという。リーグ関係者の話として、ブルズのジェイレン・スミス、クリッパーズのブルック・ロペスとクリス・ダン、ペリカンズのイヴ・ミッシがニックスの候補に挙がっている。最近ニックスと話した少なくとも1チームは、その姿勢を「積極的」と評したという。スミス、ロペス、ダンはいずれも今季で契約満了となり、市場に出れば複数の関心を集める見込みとされる。",
+      "summaryEn": "According to SNY's Ian Begley, the Knicks have been in contact with multiple teams, including the Bulls, Clippers and Pelicans, as they look for upgrades at center and guard. League sources say Chicago's Jalen Smith, the Clippers' Brook Lopez and Kris Dunn, and New Orleans' Yves Missi are among the players on New York's radar. At least one team that recently talked to the Knicks described their approach as aggressive. Smith, Lopez and Dunn are all on expiring contracts and are expected to draw robust markets if made available.",
+      "roomHeads": {
+        "NYK": "ニックス、センターとガード補強で複数チームと接触　ジェイレン・スミス、ブルック・ロペス、クリス・ダン、イヴ・ミッシが候補か",
+        "CHI": "ジェイレン・スミス、ニックスの補強候補か",
+        "LAC": "ブルック・ロペスとクリス・ダン、ニックスの補強候補か",
+        "NOP": "イヴ・ミッシ、ニックスの補強候補か"
+      },
+      "roomHeadsEn": {
+        "NYK": "Knicks in contact with multiple teams for center and guard upgrades; Jalen Smith, Brook Lopez, Kris Dunn and Yves Missi among targets",
+        "CHI": "Jalen Smith among Knicks' trade targets",
+        "LAC": "Brook Lopez and Kris Dunn among Knicks' trade targets",
+        "NOP": "Yves Missi among Knicks' trade targets"
+      }
+    },
+    {
+      "id": "gh-20261216-lillard-out-camara-available-nuggets",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デイミアン・リラード、16日（水）ナゲッツ戦は欠場へ　右ふくらはぎ／トゥマニ・カマラは出場可能へ　体調不良",
+      "headlineEn": "Damian Lillard ruled out Tuesday vs. Nuggets with right calf injury management / Toumani Camara upgraded to available with illness",
+      "date": "2026-12-16",
+      "time": "12:30",
+      "ts": "2026-12-16T12:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_10_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ブレイザーズのデイミアン・リラードは、右ふくらはぎの負傷管理で出場困難（ダウトフル）とされていた米火曜（日本時間16日水曜）のナゲッツ戦について、欠場（アウト）へ格下げされた。一方、体調不良で出場微妙（クエスチョナブル）だったトゥマニ・カマラは、同戦の出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月15日午後10時30分版）による。",
+      "summaryEn": "Trail Blazers guard Damian Lillard has been downgraded from doubtful to out for Tuesday's game against Denver (Wednesday JST) due to right calf injury management. Toumani Camara, who had been questionable with an illness, was upgraded to available for the same game. The updates appeared in the NBA's official injury report (10:30 p.m. ET edition, Dec. 15).",
+      "roomHeads": {
+        "POR": "デイミアン・リラード、16日（水）ナゲッツ戦は欠場へ　右ふくらはぎ／トゥマニ・カマラは出場可能へ　体調不良"
+      },
+      "roomHeadsEn": {
+        "POR": "Damian Lillard ruled out Tuesday vs. Nuggets / Toumani Camara upgraded to available"
+      }
+    },
+    {
+      "id": "gh-20261216-damon-jones-sold-lue-info-gamblers",
+      "level": "reported",
+      "teams": [
+        "LAC",
+        "LAL"
+      ],
+      "headline": "デイモン・ジョーンズ、タイ・ルーHCから得た非公開情報を賭博者に販売　検察が量刑意見書で指摘、禁錮21か月を求刑",
+      "headlineEn": "Prosecutors: Damon Jones sold nonpublic info from Ty Lue to gamblers; 21-month sentence sought",
+      "date": "2026-12-16",
+      "time": "11:43",
+      "ts": "2026-12-16T11:43:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
+      "reporter": "David Purdum",
+      "category": "話題",
+      "top": false,
+      "summary": "連邦検察は量刑意見書で、元NBAアシスタントコーチのデイモン・ジョーンズが2022年12月から2024年3月にかけて複数回、クリッパーズのタイ・ルーHCからスター選手の医療情報を含む非公開情報を得て、ルーHCに知らせず賭博者に販売・販売を試みたと指摘した。ジョーンズはマリク・ビーズリーへの買収も試みたとされ、通信詐欺共謀で有罪を認めている。量刑言い渡しは1月6日予定で、検察は禁錮21か月を求めている。",
+      "summaryEn": "Federal prosecutors said in a sentencing memo that former NBA assistant coach Damon Jones repeatedly obtained nonpublic Clippers information from head coach Ty Lue between December 2022 and March 2024, including confidential medical information about a star player, and sold or tried to sell it to gamblers without Lue's knowledge. Jones also allegedly tried to bribe Malik Beasley and has pleaded guilty to wire fraud conspiracy. Sentencing is set for Jan. 6, with prosecutors recommending 21 months in prison."
+    },
+    {
+      "id": "gh-20261216-devin-booker-discusses-trade-speculation",
+      "level": "rumor",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デビン・ブッカー、トレード憶測に「見ている。自分には何も影響しない」　サンズは11勝14敗",
+      "headlineEn": "Devin Booker on trade speculation: 'I obviously see it. It doesn't do anything to me'",
+      "date": "2026-12-16",
+      "time": "09:47",
+      "ts": "2026-12-16T09:47:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/suns-devin-booker-discusses-trade-speculation.html",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "summary": "サンズのデビン・ブッカーは、自身を巡るトレード憶測が増えていることについて「もちろん見ている。率直に言って、自分には何も影響しない」と語った。The RingerのMichael Pina記者がブッカーをネッツへ送る仮定のトレード案を示し、Zach Lowe記者も11勝14敗のサンズについて、若手やドラフト資産の不足からブッカー放出を検討すると述べたことが背景にある。ブッカーはホークス戦で両チーム最多33得点を挙げ、サンズは3連敗を止めた。",
+      "summaryEn": "Suns guard Devin Booker acknowledged the uptick in trade speculation around him, saying, 'I obviously see it. It doesn't do anything to me to be completely honest.' The chatter followed a hypothetical trade floated by The Ringer's Michael Pina sending Booker to the Nets, and Zach Lowe saying he would entertain trading Booker given the 11-14 Suns' lack of young talent and draft assets. Booker scored a game-high 33 points in the win over Atlanta that snapped a three-game losing streak."
+    },
+    {
+      "id": "gh-20261216-evan-mobley-available-illness-spurs",
+      "level": "official",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "エバン・モーブリー、16日（水）スパーズ戦は出場可能へ　体調不良",
+      "headlineEn": "Evan Mobley upgraded to available Tuesday vs. Spurs due to illness",
+      "date": "2026-12-16",
+      "time": "09:45",
+      "ts": "2026-12-16T09:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "キャバリアーズのエバン・モーブリーは、体調不良で出場微妙（クエスチョナブル）とされていた米火曜（日本時間16日水曜）のスパーズ戦について、出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月15日午後7時45分版）によるもので、試合開始は日本時間16日午前10時予定となっている。",
+      "summaryEn": "The Cavaliers' Evan Mobley has been upgraded from questionable to available for Tuesday's game against San Antonio (Wednesday JST) due to an illness. The update appeared in the NBA's official injury report (7:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 8 p.m. ET Tuesday."
+    },
+    {
+      "id": "gh-20261216-jake-fischer-expansion-board-governors-east-move",
+      "level": "rumor",
+      "teams": [],
+      "headline": "NBA理事会、オンライン会合の議題に拡張時の西→東移動チームか　ラスベガス・シアトル参入見据えとJake Fischer記者",
+      "headlineEn": "Which West team moves East when Las Vegas and Seattle join expected among Board of Governors topics, per Jake Fischer",
+      "date": "2026-12-16",
+      "time": "09:40",
+      "ts": "2026-12-16T09:40:45+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n4qq5cjh3s22",
+      "reporter": "Jake Fischer",
+      "category": "話題",
+      "top": false,
+      "summary": "Jake Fischer記者は、NBA理事会のオンライン会合で議論が見込まれる議題の一つとして、ラスベガスとシアトルがNBAに参入した際に、ウェスタン・カンファレンスのどのチームがイーストへ移るべきかという問題を挙げた。詳細は同記者の拡張関連の最新情報で扱われている。",
+      "summaryEn": "Jake Fischer reported that among the expected topics of discussion during the NBA's virtual Board of Governors meeting is which Western Conference team ought to move East once Las Vegas and Seattle enter the NBA landscape. More detail is in his latest expansion intel."
+    },
+    {
+      "id": "gh-20261216-dayron-sharpe-probable-mavericks",
+      "level": "official",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "デイロン・シャープ、17日（木）マーベリックス戦は出場見込み　左膝の痛み",
+      "headlineEn": "Day'Ron Sharpe probable Wednesday vs. Mavericks with left knee soreness",
+      "date": "2026-12-16",
+      "time": "09:00",
+      "ts": "2026-12-16T09:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_07_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ネッツのデイロン・シャープは、左膝の痛みのため米水曜（日本時間17日木曜）のマーベリックス戦で出場見込み（プロバブル）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月15日午後7時版）に載ったもので、欠場は確定していない。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Nets' Day'Ron Sharpe was newly listed as probable for Wednesday's game against Dallas (Thursday JST) with left knee soreness. He appeared in the NBA's official injury report (7 p.m. ET edition, Dec. 15) and has not been ruled out. No absence timeline or return outlook was given."
+    },
+    {
+      "id": "gh-20261216-dylan-harper-out-cavaliers",
+      "level": "official",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディラン・ハーパー、16日（水）キャバリアーズ戦は欠場へ　右足首の痛み",
+      "headlineEn": "Dylan Harper out Tuesday at Cavaliers with right ankle soreness",
+      "date": "2026-12-16",
+      "time": "08:30",
+      "ts": "2026-12-16T08:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "スパーズのディラン・ハーパーは右足首の痛みのため、米火曜（日本時間16日水曜）のキャバリアーズ戦を欠場する。出場微妙（クエスチョナブル）から欠場（アウト）に格下げされたことが、NBA公式インジャリーレポート（米東部時間12月15日午後6時30分版）で示された。前戦のクリッパーズ戦も欠場しており、復帰は次戦以降に持ち越された。",
+      "summaryEn": "Spurs guard Dylan Harper will miss Tuesday's game at the Cavaliers (Wednesday JST) with right ankle soreness. He was downgraded from questionable to out in the NBA's official injury report (6:30 p.m. ET edition, Dec. 15). Harper also missed the previous game against the Clippers, so his return will wait until at least the next game."
+    },
+    {
+      "id": "gh-20261216-sengun-hartenstein-questionable-mathurin-matkovic-out",
+      "level": "official",
+      "teams": [
+        "HOU",
+        "OKC",
+        "NOP"
+      ],
+      "headline": "アルペレン・シェングン、17日（木）バックス戦は出場微妙　体調不良／アイザイア・ハーテンシュタイン、17日（木）キングス戦は出場微妙　腰のけいれん／ベネディクト・マサリン、17日（木）ニックス戦も欠場へ　左足底筋膜炎／カルロ・マトコビッチも欠場　左アキレス腱炎",
+      "headlineEn": "Alperen Şengün questionable Wednesday vs. Bucks due to illness / Isaiah Hartenstein questionable Wednesday vs. Kings with low back spasms / Bennedict Mathurin and Karlo Matkovic out Wednesday vs. Knicks",
+      "date": "2026-12-16",
+      "time": "08:00",
+      "ts": "2026-12-16T08:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_06_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ロケッツのアルペレン・シェングンは、体調不良で15日（火）ニックス戦を欠場したが、米水曜（日本時間17日木曜）のバックス戦は出場微妙（クエスチョナブル）として掲載された。サンダーのアイザイア・ハーテンシュタインも腰のけいれんで14日（月）ラプターズ戦を欠場した後、米水曜（日本時間17日木曜）のキングス戦は出場微妙とされた。\nペリカンズのベネディクト・マサリンは左足底筋膜炎、カルロ・マトコビッチは左アキレス腱炎のため、米水曜（日本時間17日木曜）のニックス戦も欠場（アウト）として掲載された。いずれもNBA公式インジャリーレポート（米東部時間12月15日午後6時版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Rockets' Alperen Şengün, who missed Tuesday's game against the Knicks (JST) due to illness, has been listed as questionable for Wednesday's game against Milwaukee (Thursday JST). The Thunder's Isaiah Hartenstein, who missed Sunday's game against Toronto (JST) with low back spasms, is also questionable for Wednesday's game against Sacramento (Thursday JST).\nThe Pelicans' Bennedict Mathurin (left plantar fasciitis) and Karlo Matkovic (left Achilles tendinitis) remain out for Wednesday's game against the Knicks (Thursday JST). The listings appeared in the NBA's official injury report (6 p.m. ET edition, Dec. 15), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "HOU": "アルペレン・シェングン、17日（木）バックス戦は出場微妙　体調不良",
+        "OKC": "アイザイア・ハーテンシュタイン、17日（木）キングス戦は出場微妙　腰のけいれん",
+        "NOP": "ベネディクト・マサリン、17日（木）ニックス戦も欠場へ　左足底筋膜炎／カルロ・マトコビッチも欠場　左アキレス腱炎"
+      },
+      "roomHeadsEn": {
+        "HOU": "Alperen Şengün questionable Wednesday vs. Bucks due to illness",
+        "OKC": "Isaiah Hartenstein questionable Wednesday vs. Kings with low back spasms",
+        "NOP": "Bennedict Mathurin and Karlo Matkovic out Wednesday vs. Knicks"
+      }
+    },
+    {
+      "id": "gh-20261216-tyrese-haliburton-questionable-warriors",
+      "level": "official",
+      "teams": [
+        "IND",
+        "PHX"
+      ],
+      "headline": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み／コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ",
+      "headlineEn": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness / Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out",
+      "date": "2026-12-16",
+      "time": "07:15",
+      "ts": "2026-12-16T07:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "右ふくらはぎの張りと痛みで14日（月）のピストンズ戦を欠場したペイサーズのタイリース・ハリバートンは、17日（木）のウォリアーズ戦（米16日）について出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）に掲載されたもので、欠場確定からは一歩前進した形となる。MRI検査では異常が見つかっておらず、復帰時期は未定となっている。\nサンズのコリン・ギレスピーは、17日（木）のピストンズ戦（米16日）を右足首捻挫で欠場することが確定した。15日（火）のホークス戦で右足首を痛めて途中退場しており、デビン・ブッカーは数試合の欠場を見込んでいた。頸部・胸部の捻挫でホークス戦を欠場したルーク・ケナードは出場困難（ダウトフル）に格上げされ、左足首の痛みで欠場したコア・ピートは左足首の骨浮腫で再び欠場となった。いずれもNBA公式インジャリーレポート（米東部時間12月15日午後5時15分版）によるもので、復帰見通しは示されていない。",
+      "summaryEn": "Pacers guard Tyrese Haliburton, who missed Sunday's game against Detroit with right calf tightness and soreness, is listed as questionable for Wednesday's game against Golden State (Thursday JST). He appears in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), a step forward from being ruled out. An MRI came back clean, and no return date has been set.\nSuns guard Collin Gillespie has been ruled out for Wednesday's game at Detroit (Thursday JST) with a right ankle sprain. He exited Monday's game against Atlanta with the injury, and Devin Booker had expected him to miss a few games. Luke Kennard, who missed the Atlanta game with a cervical thoracic sprain, was upgraded to doubtful, while Koa Peat is out again, now listed with left ankle bony edema. All three appear in the NBA's official injury report (5:15 p.m. ET edition, Dec. 15), with no return outlook given.",
+      "roomHeads": {
+        "IND": "タイリース・ハリバートン、17日（木）ウォリアーズ戦は出場微妙　右ふくらはぎの張りと痛み",
+        "PHX": "コリン・ギレスピー、17日（木）ピストンズ戦は欠場へ　右足首捻挫／ルーク・ケナードは出場困難、コア・ピートも欠場へ"
+      },
+      "roomHeadsEn": {
+        "IND": "Tyrese Haliburton questionable Wednesday vs. Warriors with right calf tightness and soreness",
+        "PHX": "Collin Gillespie out Wednesday at Pistons with right ankle sprain; Luke Kennard doubtful, Koa Peat out"
+      }
+    },
+    {
+      "id": "gh-20261216-alex-sarr-questionable-celtics",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アレックス・サール、17日（木）セルティックス戦は出場微妙　左足の炎症／痛み",
+      "headlineEn": "Alex Sarr questionable Wednesday vs. Celtics with left foot inflammation/soreness",
+      "date": "2026-12-16",
+      "time": "06:45",
+      "ts": "2026-12-16T06:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-15_04_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアレックス・サールは、17日（木）セルティックス戦（米16日）について左足の炎症／痛みで出場微妙（クエスチョナブル）とされた。NBA公式インジャリーレポート（米東部時間12月15日午後4時45分版）で新たに掲載されたもので、試合は日本時間17日午前9時開始予定となっている。",
+      "summaryEn": "Wizards center Alex Sarr has been listed as questionable for Wednesday's game at Boston (Thursday JST) due to left foot inflammation/soreness. He was newly added in the NBA's official injury report (4:45 p.m. ET edition, Dec. 15), with tip-off scheduled for 7 p.m. ET Wednesday."
+    },
+    {
+      "id": "gh-20261216-rss-espn-2027-draft-lottery-projections",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPN、2027年NBAドラフト・ロッタリーの全体1位指名権獲得確率を展望　新方式で16チームが対象",
+      "headlineEn": "ESPN projects 2027 NBA draft lottery odds for the No. 1 pick under new 16-team format",
+      "date": "2026-12-16",
+      "time": "05:28",
+      "ts": "2026-12-16T05:28:32+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+      "reporter": "ESPN staff",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNが、2027年NBAドラフト・ロッタリーで全体1位指名権を獲得しそうなチームを展望した。新しい「3-2-1」方式のロッタリーは5月に行われ、16チームが全体1位指名権の対象になるという。",
+      "summaryEn": "ESPN projected which teams are likely to land the No. 1 pick in the 2027 NBA draft lottery. The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick."
+    },
+    {
+      "id": "gh-20261216-nuggets-only-jokic-untouchable-shams",
+      "level": "rumor",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ナゲッツで不可侵はニコラ・ヨキッチだけ、ジャマール・マレーも例外ではないとShams Charania記者",
+      "headlineEn": "Nuggets have made clear only Nikola Jokic is untouchable, including Jamal Murray, per Shams Charania",
+      "date": "2026-12-16",
+      "time": "05:26",
+      "ts": "2026-12-16T05:26:32+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-jamal-murray-trade-stance-shams/",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "Shams Charania記者はESPNのNBA Todayで、ナゲッツがリーグ全体に、ロスターで不可侵なのはニコラ・ヨキッチだけだと明確に伝えていると述べた。ジャマール・マレーもその例外ではなく、他球団の間で名前が話題に上っているという。一方でCharania記者は、マレーの対価は非常に高額になるうえ、ナゲッツはマレーを放出したがらないだろうとも述べた。アーロン・ゴードンとキャメロン・ジョンソンも動向を注視すべき選手として挙げられた。",
+      "summaryEn": "Shams Charania said on ESPN's NBA Today that the Nuggets have made it clear around the league that Nikola Jokic is the only untouchable player on the roster. Jamal Murray is not an exception, and his name has potentially been talked about among other teams. Charania added, however, that the price for Murray would be sky-high and that Denver would not want to trade him. Aaron Gordon and Cameron Johnson were also identified as players to watch."
+    },
+    {
       "id": "gh-20261216-rss-espn-trade-eligible-players",
       "level": "rumor",
       "provisional": true,
