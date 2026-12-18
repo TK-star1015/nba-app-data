@@ -9890,10 +9890,16 @@ function render(){
       var text=(parts[round]||"").replace(/^(1st|2nd|1巡|2巡) /,"");
       /* ×はその巡目の指名権が全くない場合だけ（2026-12-18表記チェック2回目で
          高校生にも分かる平たい表記へ書き換え。文頭が0本/0 picksの件だけ×。
-         合計0〜1本など条件付きで0本になり得る件は×なし） */
+         合計0〜1本など条件付きで0本になり得る件は×なし。
+         2026-12-18 TK指示: ×の件は「0本/0 picks」の文字を消して赤×だけにし、
+         行き先の説明文は残す。範囲表記と条件文中の0本は消さない） */
       var ownHeld=isEn
         ? !/^0 picks\b/.test(text)
         : text.indexOf("0本")!==0;
+      if(!ownHeld){
+        text=isEn?text.replace(/^0 picks(?:, |: | )/,""):text.replace(/^0本/,"");
+        if(isEn&&/^[a-z]/.test(text))text=text.charAt(0).toUpperCase()+text.slice(1);
+      }
       var mark=ownHeld?"":'<span style="color:#D92D20;font-weight:800;margin-right:4px" aria-label="'+(isEn?"no pick":"指名権なし")+'">×</span>';
       return '<li><span class="trade-pick-year">'+r[0]+'</span><span class="trade-pick-text">'+mark+esc(text)+'</span></li>';
     }).join("");
@@ -9918,7 +9924,7 @@ function render(){
       '<section class="trade-sec"><h4>'+(isEn?"TRADE LIMITS":"トレード制限")+'</h4><ul class="trade-list">'+tradeItems+'</ul></section>'+
       '<section class="trade-sec"><h4>'+(isEn?"ITEM LIMITS":"アイテム使用制限")+'</h4><ul class="trade-list">'+itemItems+'</ul></section>'+
       '<section class="trade-sec"><h4>'+(isEn?"TRADE CONDITIONS":"トレード可能な条件")+'</h4><ul class="trade-list">'+conditionItems+'</ul></section>'+
-      '<section class="trade-sec trade-picks-sec"><h4>'+(isEn?"DRAFT PICKS":"指名権")+'</h4>'+picksHtml+'<p class="trade-picks-legend">'+(isEn?"× = 0 picks in this round / N picks total = how many picks in the end (a range depends on conditions) / own pick stays = own pick / gets ○○'s pick, gets N from the sharing = definitely comes (position decided later) / might get = only if the condition is met / earlier = closer to No. 1":"×＝この巡目は0本／合計○本＝結局もらえる本数（範囲は条件で変わる）／自分の指名権が残る＝自分の分／○○の指名権をもらう・分け合いで○本もらう＝必ず来る（順位は後で決まる）／もらえるかもしれない＝条件が合った時だけ／順位が早い＝1位に近い")+'</p></section>'+
+      '<section class="trade-sec trade-picks-sec"><h4>'+(isEn?"DRAFT PICKS":"指名権")+'</h4>'+picksHtml+'<p class="trade-picks-legend">'+(isEn?"× = no pick in this round / N picks total = how many picks in the end (a range depends on conditions) / own pick stays = own pick / gets ○○'s pick, gets N from the sharing = definitely comes (position decided later) / might get = only if the condition is met / earlier = closer to No. 1":"×＝この巡目は指名権なし／合計○本＝結局もらえる本数（範囲は条件で変わる）／自分の指名権が残る＝自分の分／○○の指名権をもらう・分け合いで○本もらう＝必ず来る（順位は後で決まる）／もらえるかもしれない＝条件が合った時だけ／順位が早い＝1位に近い")+'</p></section>'+
       '<section class="trade-sec"><h4>TPE</h4><ul class="trade-tpe">'+tpeHtml+'</ul><p class="trade-note" style="margin:4px 0 0">'+esc(isEn?"Each TPE can absorb up to its balance +$250,000 (no +$250k if landing above the 1st apron).":"各TPEは残額+$250,000まで取得可（1stエプロン超で着地する場合は+$250kなし）。")+'</p></section>'+
     '</div>'+
     '<p class="trade-note">'+(isEn?"Data as of 2026-12-09 (BKN/NOP reflect the 2026-12-11 trade). Amounts are remaining TPE balances.":"データ基準日：2026-12-09（BKN／NOPは2026-12-11トレード反映）。TPE金額は残額。")+'</p>';
