@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T07:45:00+09:00",
- "edition": "2026-12-18_05_45PM",
+ "updatedAt": "2026-12-19T08:00:00+09:00",
+ "edition": "2026-12-18_06_00PM",
  "teams": {
   "GSW": [
    {
@@ -131,6 +131,14 @@
   ],
   "WAS": [
    {
+    "name": "アンソニー・デイビス",
+    "nameEn": "Anthony Davis",
+    "status": "Out",
+    "reason": "Mid / Upper Back Spasm",
+    "reasonJa": "背中中部／上部のけいれん",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
@@ -156,14 +164,6 @@
     "status": "Out",
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "アンソニー・デイビス",
-    "nameEn": "Anthony Davis",
-    "status": "Questionable",
-    "reason": "Mid / Upper Back Spasm",
-    "reasonJa": "背中中部／上部のけいれん",
     "lastSeen": "2026-12-19"
    }
   ],
@@ -453,7 +453,7 @@
    {
     "name": "ノア・エッセング",
     "nameEn": "Noa Essengue",
-    "status": "Probable",
+    "status": "Questionable",
     "reason": "Left Neck Stiffness / Soreness",
     "reasonJa": "左首の張り・痛み",
     "lastSeen": "2026-12-19"
