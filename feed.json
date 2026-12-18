@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261219-jamison-battle-out-collin-murray-boyles-available-warriors",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ジェイミソン・バトル、19日（土）ウォリアーズ戦は欠場へ　腰の張り／コリン・マリー＝ボイルズは出場可能へ　左すね／脛骨の打撲",
+   "headlineEn": "Jamison Battle out Friday vs. Warriors with low back tightness / Collin Murray-Boyles available with left shin/tibia contusion",
+   "date": "2026-12-19",
+   "time": "07:30",
+   "ts": "2026-12-19T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ラプターズのジェイミソン・バトルは腰の張りのため、米金曜（日本時間19日土曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。一方、コリン・マリー＝ボイルズは左すね／脛骨の打撲ながら出場微妙から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月18日午後5時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Raptors forward Jamison Battle has been downgraded from questionable to out for Friday's game against Golden State (Saturday JST) due to low back tightness. Collin Murray-Boyles, meanwhile, was upgraded from questionable to available despite a left shin/tibia contusion. The updates appeared in the NBA's official injury report (5:30 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "TOR": "ジェイミソン・バトル、19日（土）ウォリアーズ戦は欠場へ　腰の張り／コリン・マリー＝ボイルズは出場可能へ　左すね／脛骨の打撲"
+   },
+   "roomHeadsEn": {
+    "TOR": "Jamison Battle out Friday vs. Warriors with low back tightness / Collin Murray-Boyles available with left shin/tibia contusion"
+   }
+  },
+  {
    "id": "gh-20261219-deanthony-melton-out-raptors",
    "level": "official",
    "teams": [
@@ -2802,6 +2827,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T07:24:44+09:00",
+ "updatedAt": "2026-12-19T07:34:34+09:00",
  "version": 1
 }
