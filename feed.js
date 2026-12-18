@@ -1,55 +1,43 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261218-gossip-coby-white-toy-drive",
-      "level": "gossip",
+      "id": "gh-20261218-rss-yahoo-mvp-rankings",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "CHA"
+        "LAL",
+        "SAS"
       ],
-      "headline": "コービー・ホワイト、子ども約1700人に玩具2万点　シャーロットでホリデー慈善イベント",
-      "headlineEn": "Coby White gives out 20,000 toys to about 1,700 kids in Charlotte holiday drive",
-      "summary": "コービー・ホワイトは自身の財団とTrina's Kids Foundationと連携し、スペクトラム・センターで玩具配布イベントを開催した。6〜12歳の地元の子ども約1700人が集まり、玩具2万点が配られた。",
-      "summaryEn": "Coby White and the Coby White Family Foundation partnered with Trina's Kids Foundation for a toy drive at the Spectrum Center. About 1,700 Charlotte-area kids ages six to 12 attended, and 20,000 toys were given out.",
+      "headline": "NBA MVPランキング、新たな選手がランクイン　ウェンバンヤマとドンチッチの順位をYahooが検証",
+      "headlineEn": "NBA MVP rankings: New player cracks list, but where do Wemby, Luka fall?",
       "date": "2026-12-18",
-      "sourceName": "Rookie Wire",
-      "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/18/hornets-point-guard-coby-white-puts-on-holiday-toy-drive-in-charlotte/93292070007/",
-      "genre": "ほのぼの",
-      "top": false
+      "time": "20:07",
+      "ts": "2026-12-18T20:07:18+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-mvp-rankings-player-cracks-110718462.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsが最新のMVPランキングを発表した。ルカ・ドンチッチはウルブズ戦で第1クォーターに球団記録の31得点を挙げており、その活躍が順位にどう反映されたかを検証している。新たな選手のランクインもあった。",
+      "summaryEn": "Yahoo Sports published its latest NBA MVP rankings, examining where Victor Wembanyama and Luka Doncic fall after Doncic scored a franchise-record 31 first-quarter points against the Timberwolves. A new player also cracked the list."
     },
     {
-      "id": "gh-20261218-gossip-lebron-hole-in-one-golf",
-      "level": "gossip",
+      "id": "gh-20261218-rss-yahoo-teams-pressure-deadline",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
         "PHI"
       ],
-      "headline": "レブロン・ジェームズ、人生初のホールインワンに「一生ゴルファーだ。完全にハマった」",
-      "headlineEn": "LeBron James on first hole-in-one: 'I'm in for life now. I'm toast'",
-      "summary": "レブロン・ジェームズはフロリダのゴルフ場で人生初のホールインワンを達成し、グラント・ヒルとアッシャーが祝福する映像が話題になった。試合後に「一生ゴルファーだ。完全にハマってしまった」と笑い、Instagramでは「LeAce James」と名乗った。",
-      "summaryEn": "LeBron James recorded his first hole-in-one at a Florida golf course, with Grant Hill and Usher celebrating behind him in the viral clip. He later said, 'I'm in for life now. I'm toast,' and introduced himself on Instagram as 'LeAce James.'",
+      "headline": "トレード期限2か月前、最もプレッシャーのかかるチームをYahooが分析　76ersは動くか",
+      "headlineEn": "NBA teams facing the most pressure two months before trade deadline",
       "date": "2026-12-18",
-      "ts": "2026-12-18T18:33:48+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-the-game-has-grabbed-me-by-the-throat-lebron-james-makes-feelings-clear-golfing-after-first-ever-hole-in-one",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-lendeborg-hated-durant-warriors",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "HOU"
-      ],
-      "headline": "ヤクセル・レンデボルグ「昔はウォリアーズが大嫌いだった。なぜケビン・デュラントまで必要なんだ」",
-      "headlineEn": "Yaxel Lendeborg: 'I hated the Warriors. Why the hell do you need Kevin Durant?'",
-      "summary": "ヤクセル・レンデボルグはポッドキャストで、子どもの頃はウォリアーズが大嫌いだったと明かした。「今はこのチームが大好きだ。でも当時は『もう十分強いのに、なぜケビン・デュラントまで必要なんだ』と思っていた」と語った。",
-      "summaryEn": "Yaxel Lendeborg said on a podcast that he hated the Warriors growing up. 'I'm on the team now. I love the Warriors, but back then it was like, you guys are already great, why the hell do you need Kevin Durant?' he said.",
-      "date": "2026-12-18",
-      "ts": "2026-12-18T10:57:55+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-hated-kevin-durant-warriors/",
-      "genre": "舞台裏",
-      "top": false
+      "time": "20:02",
+      "ts": "2026-12-18T20:02:50+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-teams-facing-most-pressure-110250006.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsが、2月11日のトレード期限を2か月後に控えて最もプレッシャーのかかるチームを分析した。76ersが期限前に動くかに加え、取引で順位を上げられる他の4チームを挙げている。",
+      "summaryEn": "Yahoo Sports analyzes the NBA teams facing the most pressure two months before the Feb. 11 trade deadline, asking whether the 76ers will make a move and naming four other teams that could improve their standings with deals."
     },
     {
       "id": "gh-20261218-embiid-not-getting-traded",
@@ -795,6 +783,57 @@ window.NBA_FEED = {
       "top": false,
       "summary": "NBAは、ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントに各2.5万ドルの罰金を科したと発表した。両者は16日（水）のポートランド戦第4クォーター残り2分45秒に小競り合いを起こし、ブレイザーズのベンチ付近までなだれ込んで退場となっていた。ヨキッチについては、その直前にモラントを蹴ったプレーにフレグラント・ファウル1が遡及して認定された。",
       "summaryEn": "The NBA fined Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant $25,000 each for their involvement in an on-court altercation during Tuesday's game in Portland. The two grabbed and shoved one another with 2:45 left in the fourth quarter, spilling into the Blazers' bench area before both were ejected. Jokic was also retroactively assessed a flagrant foul 1 for kicking Morant below the belt moments earlier."
+    },
+    {
+      "id": "gh-20261218-gossip-coby-white-toy-drive",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コービー・ホワイト、子ども約1700人に玩具2万点　シャーロットでホリデー慈善イベント",
+      "headlineEn": "Coby White gives out 20,000 toys to about 1,700 kids in Charlotte holiday drive",
+      "summary": "コービー・ホワイトは自身の財団とTrina's Kids Foundationと連携し、スペクトラム・センターで玩具配布イベントを開催した。6〜12歳の地元の子ども約1700人が集まり、玩具2万点が配られた。",
+      "summaryEn": "Coby White and the Coby White Family Foundation partnered with Trina's Kids Foundation for a toy drive at the Spectrum Center. About 1,700 Charlotte-area kids ages six to 12 attended, and 20,000 toys were given out.",
+      "date": "2026-12-18",
+      "sourceName": "Rookie Wire",
+      "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/18/hornets-point-guard-coby-white-puts-on-holiday-toy-drive-in-charlotte/93292070007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-lebron-hole-in-one-golf",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、人生初のホールインワンに「一生ゴルファーだ。完全にハマった」",
+      "headlineEn": "LeBron James on first hole-in-one: 'I'm in for life now. I'm toast'",
+      "summary": "レブロン・ジェームズはフロリダのゴルフ場で人生初のホールインワンを達成し、グラント・ヒルとアッシャーが祝福する映像が話題になった。試合後に「一生ゴルファーだ。完全にハマってしまった」と笑い、Instagramでは「LeAce James」と名乗った。",
+      "summaryEn": "LeBron James recorded his first hole-in-one at a Florida golf course, with Grant Hill and Usher celebrating behind him in the viral clip. He later said, 'I'm in for life now. I'm toast,' and introduced himself on Instagram as 'LeAce James.'",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T18:33:48+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-the-game-has-grabbed-me-by-the-throat-lebron-james-makes-feelings-clear-golfing-after-first-ever-hole-in-one",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-lendeborg-hated-durant-warriors",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "HOU"
+      ],
+      "headline": "ヤクセル・レンデボルグ「昔はウォリアーズが大嫌いだった。なぜケビン・デュラントまで必要なんだ」",
+      "headlineEn": "Yaxel Lendeborg: 'I hated the Warriors. Why the hell do you need Kevin Durant?'",
+      "summary": "ヤクセル・レンデボルグはポッドキャストで、子どもの頃はウォリアーズが大嫌いだったと明かした。「今はこのチームが大好きだ。でも当時は『もう十分強いのに、なぜケビン・デュラントまで必要なんだ』と思っていた」と語った。",
+      "summaryEn": "Yaxel Lendeborg said on a podcast that he hated the Warriors growing up. 'I'm on the team now. I love the Warriors, but back then it was like, you guys are already great, why the hell do you need Kevin Durant?' he said.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T10:57:55+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-hated-kevin-durant-warriors/",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
@@ -2265,90 +2304,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261217-gossip-wembanyama-miocic-flyweight",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、UFC元王者スティペ・ミオシッチを「フライ級に見せた」ツーショットが話題",
-      "headlineEn": "Victor Wembanyama makes ex-UFC champ Stipe Miocic 'look like a flyweight' in viral photo",
-      "summary": "スティペ・ミオシッチはビクター・ウェンバンヤマとの写真を公開し、「人生で初めてフライ級に見せられた」と投稿した。ウェンバンヤマは対面について「たくさんの刺激と知識をもらった。会えて素晴らしかった」と語った。",
-      "summaryEn": "Stipe Miocic shared a photo with Victor Wembanyama, writing it was the first time in his life somebody made him look like a flyweight. Wembanyama said he took away a lot of inspiration and knowledge from meeting Miocic.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T22:14:29+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/mma/articles/victor_wembanyama_opens_up_about_meeting_stipe_miocic_after_making_him_look_like_a_flyweight/s1_17651_44725262",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-villanueva-morant-fraud",
-      "level": "gossip",
-      "teams": [
-        "POR",
-        "DEN"
-      ],
-      "headline": "チャーリー・ヴィラヌエバ、ジャ・モラントの強がりを「最大の詐欺師、演技だ」と批判",
-      "headlineEn": "Charlie Villanueva calls Ja Morant's tough persona 'the biggest fraud'",
-      "summary": "元NBA選手チャーリー・ヴィラヌエバはポッドキャストで、ニコラ・ヨキッチとの小競り合い後のジャ・モラントの発言について「ジャは最大の詐欺師。見せようとしている人格は演技で、本当はいい子だ」と語った。",
-      "summaryEn": "Former NBA player Charlie Villanueva said on a podcast that Ja Morant's words after his altercation with Nikola Jokic were an act, calling him 'the biggest fraud' and saying the persona he portrays is not who he really is.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T19:34:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/charlie-villanueva-doesnt-buy-ja-morants-threats-after-nikola-jokic-altercation",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-embiid-kids-one-day",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
-      "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
-      "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
-      "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T12:31:59+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-sga-holiday-camp",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "シェイ・ギルジャス＝アレクサンダー、子ども50人にホリデーキャンプとプレゼント",
-      "headlineEn": "Shai Gilgeous-Alexander hosts holiday camp and gifts for 50 students",
-      "summary": "シェイ・ギルジャス＝アレクサンダーとSGA財団は、オクラホマシティの生徒50人を招いてバスケットボールキャンプを開催した。ドリルや質疑応答、食事のほか、コンバースのシューズやリュック、Tシャツがプレゼントされた。",
-      "summaryEn": "Shai Gilgeous-Alexander and the SGA Foundation hosted a basketball camp for 50 Oklahoma City students, with drills, a Q&A session and a meal. Each student also received Converse sneakers, a backpack and a T-shirt.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T09:20:26+09:00",
-      "sourceName": "News 9",
-      "url": "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-shaq-a-claus-25",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
-      "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
-      "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
-      "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T06:17:00+09:00",
-      "sourceName": "WCIA (PR Newswire)",
-      "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261216-feature-kawamura-yuki-sportiva-injury-return",
       "level": "feature",
       "teams": [
@@ -2769,45 +2724,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261218-rss-yahoo-mvp-rankings",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL",
-        "SAS"
-      ],
-      "headline": "NBA MVPランキング、新たな選手がランクイン　ウェンバンヤマとドンチッチの順位をYahooが検証",
-      "headlineEn": "NBA MVP rankings: New player cracks list, but where do Wemby, Luka fall?",
-      "date": "2026-12-18",
-      "time": "20:07",
-      "ts": "2026-12-18T20:07:18+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-mvp-rankings-player-cracks-110718462.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsが最新のMVPランキングを発表した。ルカ・ドンチッチはウルブズ戦で第1クォーターに球団記録の31得点を挙げており、その活躍が順位にどう反映されたかを検証している。新たな選手のランクインもあった。",
-      "summaryEn": "Yahoo Sports published its latest NBA MVP rankings, examining where Victor Wembanyama and Luka Doncic fall after Doncic scored a franchise-record 31 first-quarter points against the Timberwolves. A new player also cracked the list."
-    },
-    {
-      "id": "gh-20261218-rss-yahoo-teams-pressure-deadline",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHI"
-      ],
-      "headline": "トレード期限2か月前、最もプレッシャーのかかるチームをYahooが分析　76ersは動くか",
-      "headlineEn": "NBA teams facing the most pressure two months before trade deadline",
-      "date": "2026-12-18",
-      "time": "20:02",
-      "ts": "2026-12-18T20:02:50+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-teams-facing-most-pressure-110250006.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsが、2月11日のトレード期限を2か月後に控えて最もプレッシャーのかかるチームを分析した。76ersが期限前に動くかに加え、取引で順位を上げられる他の4チームを挙げている。",
-      "summaryEn": "Yahoo Sports analyzes the NBA teams facing the most pressure two months before the Feb. 11 trade deadline, asking whether the 76ers will make a move and naming four other teams that could improve their standings with deals."
     }
   ],
   "retracted": [
