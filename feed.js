@@ -1,59 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
-      "level": "gossip",
-      "teams": [
-        "POR",
-        "IND"
-      ],
-      "headline": "ジャ・モラント、ペイサーズファンの「インディアナは銃のオープンキャリーOK、来てくれ」に大笑い",
-      "headlineEn": "Ja Morant laughs at Pacers fan's 'open carry in Indiana' recruiting pitch",
-      "summary": "ペイサーズのファンがジャ・モラントに「インディアナは銃のオープンキャリーがOKだ。ペイサーズに来てくれ」と呼びかけ、過去の銃関連の出場停止に触れる冗談にモラントは笑顔で笑って応じた。その様子を収めた映像が拡散した。",
-      "summaryEn": "A Pacers fan yelled to Ja Morant, 'It's open carry in Indiana, Ja! Come to the Pacers,' joking about his past gun-related suspensions. Morant broke into a wide smile and laughed, and the courtside clip went viral.",
-      "date": "2026-12-18",
-      "ts": "2026-12-18T17:12:38+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/indiana-pacers/ja-morant-reacts-at-fan-pitch/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-maxey-edgecombe-fight-rumor",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "タイリース・マクシー、VJ・エッジコムとの喧嘩説を笑って否定「どっちが勝ったか本人に聞いて」",
-      "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'Ask him who won'",
-      "summary": "タイリース・マクシーは、VJ・エッジコムと喧嘩したという噂について「オーランドに負けた後、飛行機で2時間隣同士でずっと笑っていた。帰宅したら喧嘩したことになっていた」と語った。「次にVJに会ったら、どっちが勝ったか聞いてみて」と冗談も飛ばした。",
-      "summaryEn": "Tyrese Maxey dismissed rumors of a fight with VJ Edgecombe, saying the two sat next to each other on the plane after losing to Orlando and laughed the entire two hours. He joked, 'When y'all see VJ next, ask him who won our fight.'",
-      "date": "2026-12-18",
-      "ts": "2026-12-18T16:35:53+09:00",
-      "sourceName": "TalkBasket",
-      "url": "https://www.talkbasket.net/234878-tyrese-maxey-addresses-vj-edgecombe-fight-rumors",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-pierce-kobe-truth",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "LAL"
-      ],
-      "headline": "ポール・ピアース、コービー・ブライアント発言への批判に「真実は真実。なぜみんな黙ってる」",
-      "headlineEn": "Paul Pierce fires back at Kobe Bryant critics: 'Truth is truth'",
-      "summary": "ポール・ピアースは、コービー・ブライアントとの対戦で最初の10年は自分が上回っていたという発言への批判に対し、Xで「なぜみんな黙ってる。真実は真実だ」と反論した。ピアースはブライアントの40得点級の試合について「タフな40点だった。彼の怒りを感じたことはなかった」と語っている。",
-      "summaryEn": "Paul Pierce responded on X to criticism of his claim that he got the better of Kobe Bryant in his first 10 years, writing, 'Why everyone so quiet now truth is truth.' Pierce said Bryant's 40-point games against Boston were tough ones and he never felt his wrath.",
-      "date": "2026-12-18",
-      "ts": "2026-12-18T03:53:36+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/truth-is-truth-paul-pierce-fires-back-at-kobe-bryant-critics-12480270",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261218-embiid-not-getting-traded",
       "level": "reported",
       "teams": [
@@ -799,6 +746,107 @@ window.NBA_FEED = {
       "summaryEn": "The NBA fined Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant $25,000 each for their involvement in an on-court altercation during Tuesday's game in Portland. The two grabbed and shoved one another with 2:45 left in the fourth quarter, spilling into the Blazers' bench area before both were ejected. Jokic was also retroactively assessed a flagrant foul 1 for kicking Morant below the belt moments earlier."
     },
     {
+      "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "IND"
+      ],
+      "headline": "ジャ・モラント、ペイサーズファンの「インディアナは銃のオープンキャリーOK、来てくれ」に大笑い",
+      "headlineEn": "Ja Morant laughs at Pacers fan's 'open carry in Indiana' recruiting pitch",
+      "summary": "ペイサーズのファンがジャ・モラントに「インディアナは銃のオープンキャリーがOKだ。ペイサーズに来てくれ」と呼びかけ、過去の銃関連の出場停止に触れる冗談にモラントは笑顔で笑って応じた。その様子を収めた映像が拡散した。",
+      "summaryEn": "A Pacers fan yelled to Ja Morant, 'It's open carry in Indiana, Ja! Come to the Pacers,' joking about his past gun-related suspensions. Morant broke into a wide smile and laughed, and the courtside clip went viral.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T17:12:38+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/indiana-pacers/ja-morant-reacts-at-fan-pitch/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-maxey-edgecombe-fight-rumor",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "タイリース・マクシー、VJ・エッジコムとの喧嘩説を笑って否定「どっちが勝ったか本人に聞いて」",
+      "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'Ask him who won'",
+      "summary": "タイリース・マクシーは、VJ・エッジコムと喧嘩したという噂について「オーランドに負けた後、飛行機で2時間隣同士でずっと笑っていた。帰宅したら喧嘩したことになっていた」と語った。「次にVJに会ったら、どっちが勝ったか聞いてみて」と冗談も飛ばした。",
+      "summaryEn": "Tyrese Maxey dismissed rumors of a fight with VJ Edgecombe, saying the two sat next to each other on the plane after losing to Orlando and laughed the entire two hours. He joked, 'When y'all see VJ next, ask him who won our fight.'",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T16:35:53+09:00",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/234878-tyrese-maxey-addresses-vj-edgecombe-fight-rumors",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-pierce-kobe-truth",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "LAL"
+      ],
+      "headline": "ポール・ピアース、コービー・ブライアント発言への批判に「真実は真実。なぜみんな黙ってる」",
+      "headlineEn": "Paul Pierce fires back at Kobe Bryant critics: 'Truth is truth'",
+      "summary": "ポール・ピアースは、コービー・ブライアントとの対戦で最初の10年は自分が上回っていたという発言への批判に対し、Xで「なぜみんな黙ってる。真実は真実だ」と反論した。ピアースはブライアントの40得点級の試合について「タフな40点だった。彼の怒りを感じたことはなかった」と語っている。",
+      "summaryEn": "Paul Pierce responded on X to criticism of his claim that he got the better of Kobe Bryant in his first 10 years, writing, 'Why everyone so quiet now truth is truth.' Pierce said Bryant's 40-point games against Boston were tough ones and he never felt his wrath.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T03:53:36+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/truth-is-truth-paul-pierce-fires-back-at-kobe-bryant-critics-12480270",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-tatum-deuce-fry",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、息子デュース君のポテトを断って親子の一幕が拡散",
+      "headlineEn": "Jayson Tatum turns down son Deuce's french fry in viral pregame moment",
+      "summary": "ウィザーズ戦前、ジェイソン・テイタムはサイドラインで息子のデュース君と握手とハグを交わした。デュース君が差し出したフライドポテトをテイタムが断る一幕が、NBA公式アカウントでも紹介され話題になった。",
+      "summaryEn": "Before the Wizards game, Jayson Tatum greeted his son Deuce on the sideline with a handshake and a hug. Deuce offered him a french fry, Tatum turned it down, and the moment was shared by the NBA's official account.",
+      "date": "2026-12-18",
+      "sourceName": "NESN",
+      "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-jarrett-allen-community",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジャレット・アレン、地域貢献賞の11月受賞者に　子どもたちのSTEM学習を支援",
+      "headlineEn": "Jarrett Allen named November Community Assist Award winner for STEM work with kids",
+      "summary": "ジャレット・アレンがNBA Caresボブ・レイニア・コミュニティ・アシスト賞の11月受賞者に選ばれた。クリーブランドの子どもたちへのSTEM学習の機会づくりや家族支援が評価され、関連団体へそれぞれ1万ドルが寄付される。",
+      "summaryEn": "Jarrett Allen was named the November winner of the NBA Cares Bob Lanier Community Assist Award. He was recognized for expanding STEM learning opportunities for Cleveland students and supporting local families, with $10,000 donations to two organizations.",
+      "date": "2026-12-18",
+      "sourceName": "NBPA",
+      "url": "https://nbpa.com/news/cleveland-cavaliers-jarrett-allen-named-nba-cares-bob-lanier-community-assist-award-november-winner",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-metta-lebron-statue",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "メタ・ワールド・ピース「レブロン・ジェームズに銅像を」レイカーズでの功績を主張",
+      "headlineEn": "Metta World Peace says LeBron James deserves a Lakers statue",
+      "summary": "メタ・ワールド・ピースがポッドキャストで、レブロン・ジェームズはレイカーズで成し遂げたことから銅像に値すると語った。バブルでの優勝も含め、銅像を建てるべきだという主張だ。",
+      "summaryEn": "Metta World Peace said on a podcast that LeBron James deserves a statue for what he did with the Lakers, pointing to the championship won in the bubble.",
+      "date": "2026-12-18",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261217-brad-stevens-celtics-extension",
       "level": "reported",
       "teams": [
@@ -821,42 +869,6 @@ window.NBA_FEED = {
           "url": "https://www.thescore.com/nba/news/3686374/celtics-sign-stevens-to-multi-year-extension"
         }
       ]
-    },
-    {
-      "id": "gh-20261217-gossip-doncic-heckler",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "MIN"
-      ],
-      "headline": "ルカ・ドンチッチ、「泣き虫」野次に「面と向かって言えないだろ」と反撃",
-      "headlineEn": "Luka Doncic fires back at 'crybaby' heckler: 'You wouldn't say that to my face'",
-      "summary": "ウルブズ戦のコートサイドで「泣き虫」と野次られたルカ・ドンチッチが、ファンの方を向いて「面と向かってそんなことは言えないだろ」と言い返した様子がXで拡散した。ドンチッチは42得点でレイカーズの121-118の勝利に貢献した。",
-      "summaryEn": "A courtside Timberwolves fan who called Luka Doncic a crybaby got a blunt reply — 'You wouldn't say that to my face' — in a clip that spread on X. Doncic scored 42 points in the Lakers' 121-118 win.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T22:58:21+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-you-wouldn-t-say-that-sh-t-my-face-luka-doncic-confronts-timberwolves-fan-over-crybaby-remark",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-finch-reaves-sideline",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "LAL"
-      ],
-      "headline": "クリス・フィンチHC、オースティン・リーブスに「話しかけるな」　ベンチ前の一幕が拡散",
-      "headlineEn": "Chris Finch tells Austin Reaves 'I don't want you to talk to me' in viral sideline moment",
-      "summary": "第3クォーター、ファウルの判定後にクリス・フィンチHCがオースティン・リーブスに近づき、「話しかけるな」と言ったように見える場面が拡散した。リーブスは手を上げたまま驚いた表情で立ち尽くし、この試合35得点10リバウンドを記録した。",
-      "summaryEn": "In the third quarter, Chris Finch stepped toward Austin Reaves after a foul call and appeared to mouth 'I don't want you to talk to me' in a viral clip. Reaves stood stunned with his hand raised, then finished with 35 points and 10 rebounds.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T22:57:14+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-you-to-talk-timberwolves-hc-snaps-at-austin-reaves-as-lakers-star-stands-helpless/",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261217-mannix-celtics-davis-kings-nets-sabonis-randle",
@@ -899,23 +911,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261217-gossip-wembanyama-miocic-flyweight",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、UFC元王者スティペ・ミオシッチを「フライ級に見せた」ツーショットが話題",
-      "headlineEn": "Victor Wembanyama makes ex-UFC champ Stipe Miocic 'look like a flyweight' in viral photo",
-      "summary": "スティペ・ミオシッチはビクター・ウェンバンヤマとの写真を公開し、「人生で初めてフライ級に見せられた」と投稿した。ウェンバンヤマは対面について「たくさんの刺激と知識をもらった。会えて素晴らしかった」と語った。",
-      "summaryEn": "Stipe Miocic shared a photo with Victor Wembanyama, writing it was the first time in his life somebody made him look like a flyweight. Wembanyama said he took away a lot of inspiration and knowledge from meeting Miocic.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T22:14:29+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/mma/articles/victor_wembanyama_opens_up_about_meeting_stipe_miocic_after_making_him_look_like_a_flyweight/s1_17651_44725262",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261217-kawhi-leonard-punishment-nbpa-deal-espn",
       "level": "reported",
       "teams": [
@@ -934,24 +929,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ESPNのバクスター・ホームズ記者によると、カワイ・レナードのサラリーキャップ迂回問題で、選手会（NBPA）がNBAと交渉し、レナード本人の処分を最小化する合意を結んでいた。クリッパーズは1巡目指名権5本の剥奪と3000万ドルの罰金、スティーブ・バルマーオーナーは1年間の出場停止を受けた一方、レナード本人は2026-27季サラリーの約1.4％に当たる70万ドルの罰金のみで済んだ。レナードは9月2日に合意書へ署名し、リーグの認定を仲裁で争う権利を放棄したとされ、これによりクリッパーズへの処分が確定した。NBA広報とレナードの代理人はESPNの取材にコメントを避けた。",
       "summaryEn": "According to ESPN's Baxter Holmes, the NBPA negotiated an agreement with the NBA to minimize Kawhi Leonard's punishment in the salary-cap circumvention case. While the Clippers lost five first-round picks and were fined $30 million and owner Steve Ballmer received a one-year suspension, Leonard was fined only $700,000, about 1.4% of his 2026-27 salary. Leonard signed the agreement on Sept. 2, waiving the right to challenge the league's findings through arbitration and making the Clippers' penalties final. An NBA spokesperson and Leonard's agent declined to comment to ESPN."
-    },
-    {
-      "id": "gh-20261217-gossip-villanueva-morant-fraud",
-      "level": "gossip",
-      "teams": [
-        "POR",
-        "DEN"
-      ],
-      "headline": "チャーリー・ヴィラヌエバ、ジャ・モラントの強がりを「最大の詐欺師、演技だ」と批判",
-      "headlineEn": "Charlie Villanueva calls Ja Morant's tough persona 'the biggest fraud'",
-      "summary": "元NBA選手チャーリー・ヴィラヌエバはポッドキャストで、ニコラ・ヨキッチとの小競り合い後のジャ・モラントの発言について「ジャは最大の詐欺師。見せようとしている人格は演技で、本当はいい子だ」と語った。",
-      "summaryEn": "Former NBA player Charlie Villanueva said on a podcast that Ja Morant's words after his altercation with Nikola Jokic were an act, calling him 'the biggest fraud' and saying the persona he portrays is not who he really is.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T19:34:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/charlie-villanueva-doesnt-buy-ja-morants-threats-after-nikola-jokic-altercation",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261217-jordan-clarkson-plantar-fasciitis-reevaluated-week",
@@ -1055,23 +1032,6 @@ window.NBA_FEED = {
           "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4tob5xptc2c"
         }
       ]
-    },
-    {
-      "id": "gh-20261217-gossip-embiid-kids-one-day",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
-      "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
-      "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
-      "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T12:31:59+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
@@ -1402,23 +1362,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261217-gossip-sga-holiday-camp",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "シェイ・ギルジャス＝アレクサンダー、子ども50人にホリデーキャンプとプレゼント",
-      "headlineEn": "Shai Gilgeous-Alexander hosts holiday camp and gifts for 50 students",
-      "summary": "シェイ・ギルジャス＝アレクサンダーとSGA財団は、オクラホマシティの生徒50人を招いてバスケットボールキャンプを開催した。ドリルや質疑応答、食事のほか、コンバースのシューズやリュック、Tシャツがプレゼントされた。",
-      "summaryEn": "Shai Gilgeous-Alexander and the SGA Foundation hosted a basketball camp for 50 Oklahoma City students, with drills, a Q&A session and a meal. Each student also received Converse sneakers, a backpack and a T-shirt.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T09:20:26+09:00",
-      "sourceName": "News 9",
-      "url": "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261217-hartenstein-out-kings-cameron-carr-questionable",
       "level": "official",
       "teams": [
@@ -1734,21 +1677,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261217-gossip-shaq-a-claus-25",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
-      "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
-      "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
-      "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T06:17:00+09:00",
-      "sourceName": "WCIA (PR Newswire)",
-      "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261217-derrick-white-out-rest-pritchard-available-tomlin-out",
       "level": "official",
       "teams": [
@@ -1970,24 +1898,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "NBAは、バックスのライアン・ロリンズとマーベリックスのP.J.・ワシントンに各2.5万ドルの罰金を科した。両者は15日（火）の対戦第4クォーターに小競り合いを起こし、客席最前列までなだれ込んで退場となっていた。出場停止処分は発表されていない。",
       "summaryEn": "The NBA fined Bucks guard Ryan Rollins and Mavericks forward P.J. Washington $25,000 each. The two were ejected in the fourth quarter of Monday's game after their altercation spilled into the first row of the stands. No suspension was announced."
-    },
-    {
-      "id": "gh-20261217-gossip-morant-jokic-son",
-      "level": "gossip",
-      "teams": [
-        "POR",
-        "DEN"
-      ],
-      "headline": "ジャ・モラント、ニコラ・ヨキッチに「息子みたいに頭をつかんだ」「文句があるなら来い」",
-      "headlineEn": "Ja Morant on Nikola Jokic: 'Grabbed me like I'm his son' — 'pull up on me'",
-      "summary": "ジャ・モラントはニコラ・ヨキッチとの小競り合いで両者退場となった試合後、「息子みたいに後頭部をつかんできた」と不満をぶちまけ、「文句があるなら来い。俺は見つけやすい」と語った。ヨキッチは「なぜ退場なのか知りたい」と首をかしげた。",
-      "summaryEn": "After both were ejected for their scuffle, Ja Morant said Nikola Jokic grabbed him by the back of the head 'like I'm his son' and added, 'If somebody else got something, they can pull up on me.' Jokic said he just wanted to know why he was ejected.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T03:41:38+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/portland-trail-blazers/ja-morant-nikola-jokic-message-brawl/",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261217-wembanyama-questionable-fox-out-harper-questionable",
@@ -2215,23 +2125,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261217-gossip-hartenstein-bikes",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "アイザイア・ハーテンシュタイン、子どもたちに自転車100台をプレゼント　2年連続",
-      "headlineEn": "Isaiah Hartenstein gives away 100 bikes to kids for second straight year",
-      "summary": "アイザイア・ハーテンシュタインは12月15日、Raising Cane'sと協力してオクラホマ郡のBoys & Girls Clubsの子どもたちに自転車とヘルメット100台分を寄付した。2年間の合計は200台になった。",
-      "summaryEn": "Isaiah Hartenstein teamed up with Raising Cane's on Dec. 15 to donate 100 bicycles and helmets to children from the Boys & Girls Clubs of Oklahoma County. The two-year total reached 200 bikes.",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T01:58:51+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-isaiah-hartenstein-raising-canes-bike-giveaway/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261217-rss-knicks-notes-bridges-wiseman-drummond-kolek",
       "level": "rumor",
       "provisional": true,
@@ -2249,23 +2142,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ニックスの先発ウィング陣は昨季より生産性が落ちていたが、ミケル・ブリッジスは直近9試合で平均17.3得点、FG成功率52.8％と復調し、月曜のロケッツ戦ではチーム最多30得点を挙げた。OG・アヌノビーとジョシュ・ハートも直近で効果的になっており、14勝12敗のニックスが東部順位を上げる材料になっている。\nアンドレ・ドラモンドは月曜に今季初のDNP-CDとなり、代わりに起用されたジェームズ・ワイズマンが17分で6得点6リバウンドを記録した。ただしカール＝アンソニー・タウンズ不在時のニックスは100ポゼッション当たり8.6点のマイナスで、控えセンターは今季の弱点となっており、トレード市場での補強が見込まれる。\nニックスがタイラー・コレックの放出に消極的との報道を受け、コレックのローテーション復帰と好影響が注目されており、出場時のチームのネットレーティングは+8.9でチーム3位となっている。",
       "summaryEn": "The Knicks' starting wings had lagged behind last season's production, but Mikal Bridges has averaged 17.3 points on 52.8% shooting over his past nine games, including a team-high 30 points in Monday's win in Houston. OG Anunoby and Josh Hart have also been more effective lately for the 14-12 Knicks.\nAndre Drummond was a DNP-CD for the first time this season on Monday, with James Wiseman taking his rotation spot and contributing six points and six rebounds in 17 minutes. Still, New York has been outscored by 8.6 points per 100 possessions when Karl-Anthony Towns is off the court, making backup center an issue the club will likely try to address on the trade market.\nFollowing a report that the Knicks are reluctant to trade Tyler Kolek, his recent return to the rotation and positive impact have drawn attention, with New York posting a +8.9 net rating when Kolek is on the floor, the third-best mark on the team."
-    },
-    {
-      "id": "gh-20261217-gossip-wade-fall-bikes",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ディーン・ウェイドとタッコ・フォール、子どもたちに自転車200台をプレゼント",
-      "headlineEn": "Dean Wade and Tacko Fall give away 200 bikes to Philadelphia kids",
-      "summary": "ディーン・ウェイドとタッコ・フォールがフィラデルフィアのボーイズ＆ガールズクラブで子どもたちに自転車200台を配った。セネガルで自転車を買えなかったフォールは「子どもたちが幸せそうなのを見るのは大きな意味がある」と語った。",
-      "summaryEn": "Dean Wade and Tacko Fall distributed 200 bicycles to children at a Philadelphia Boys & Girls Club. Fall, whose family could not afford a bike growing up in Senegal, said seeing the kids happy 'means a lot.'",
-      "date": "2026-12-17",
-      "ts": "2026-12-17T01:30:04+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/sixers-dean-wade-tacko-fall-raising-canes-bike-giveaway/",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261217-rss-trade-rumors-irving-cisse-sixers-raptors-murray",
@@ -2302,152 +2178,124 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261216-rss-cavaliers-sinking-changes",
-      "level": "rumor",
-      "provisional": true,
+      "id": "gh-20261217-gossip-doncic-heckler",
+      "level": "gossip",
       "teams": [
-        "CLE"
+        "LAL",
+        "MIN"
       ],
-      "headline": "キャバリアーズ、東部で沈下続く　直近17試合で12敗、変化はあるか",
-      "headlineEn": "The Cavaliers continue to sink in the East. Are changes ahead in Cleveland?",
-      "date": "2026-12-16",
-      "time": "23:44",
-      "ts": "2026-12-16T23:44:21+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/the-cavaliers-continue-to-sink-in-the-east-are-changes-ahead-in-cleveland-144421389.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、スパーズに113対117で敗れたキャバリアーズが直近17試合で12敗と沈下を続けていると分析し、クリーブランドに変化が訪れるのかを問うている。",
-      "summaryEn": "Yahoo Sports notes Cleveland has lost 12 of its past 17 games following Tuesday's 117-113 home loss to the Spurs, and asks whether changes are ahead for the Cavaliers."
+      "headline": "ルカ・ドンチッチ、「泣き虫」野次に「面と向かって言えないだろ」と反撃",
+      "headlineEn": "Luka Doncic fires back at 'crybaby' heckler: 'You wouldn't say that to my face'",
+      "summary": "ウルブズ戦のコートサイドで「泣き虫」と野次られたルカ・ドンチッチが、ファンの方を向いて「面と向かってそんなことは言えないだろ」と言い返した様子がXで拡散した。ドンチッチは42得点でレイカーズの121-118の勝利に貢献した。",
+      "summaryEn": "A courtside Timberwolves fan who called Luka Doncic a crybaby got a blunt reply — 'You wouldn't say that to my face' — in a clip that spread on X. Doncic scored 42 points in the Lakers' 121-118 win.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:58:21+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-you-wouldn-t-say-that-sh-t-my-face-luka-doncic-confronts-timberwolves-fan-over-crybaby-remark",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
-      "id": "gh-20261216-rss-southwest-notes-udoka-lively",
-      "level": "rumor",
-      "provisional": true,
+      "id": "gh-20261217-gossip-finch-reaves-sideline",
+      "level": "gossip",
       "teams": [
-        "HOU",
-        "DAL"
+        "MIN",
+        "LAL"
       ],
-      "headline": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず／デレック・ライブリー2世、ダンク写真投稿で復帰接近か",
-      "headlineEn": "No league discipline announced for Ime Udoka after ejection / Dereck Lively II posts dunk photo as return nears",
-      "date": "2026-12-16",
-      "time": "23:13",
-      "ts": "2026-12-16T23:13:46+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-udoka-j-smith-washington-lively-harris.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ロケッツのイーメ・ウドカHCは15日（火）のニックス戦で、3秒ルールのノーコールに抗議して審判に暴言を吐き、2度のテクニカルファウルで退場となった。こうした行為には罰金が科されることもあるが、NBAは16日（水）時点で処分を発表していない。\n右足手術からの復帰を目指すマーベリックスのデレック・ライブリー2世は、2025年11月21日以来欠場が続いているが、16日（水）にダンクする自身の写真を「そのうちに」と添えてSNSに投稿し、復帰が近づいている様子が伝えられた。",
-      "summaryEn": "Rockets head coach Ime Udoka was ejected from Monday's game against New York after receiving two technical fouls for yelling at officials over a no-call on a three-second violation. Such outbursts can lead to fines, but the NBA had not announced any discipline as of Tuesday.\nMavericks center Dereck Lively II, sidelined since November 21, 2025, as he works back from right foot surgery, posted a photo of himself dunking on Tuesday captioned \"In due time,\" suggesting his return is getting closer.",
-      "roomHeads": {
-        "HOU": "イーメ・ウドカHC、退場騒動へのリーグ処分は発表されず",
-        "DAL": "デレック・ライブリー2世、ダンク写真投稿で復帰接近か"
-      },
-      "roomHeadsEn": {
-        "HOU": "No league discipline announced for Ime Udoka after ejection",
-        "DAL": "Dereck Lively II posts dunk photo as return nears"
-      }
+      "headline": "クリス・フィンチHC、オースティン・リーブスに「話しかけるな」　ベンチ前の一幕が拡散",
+      "headlineEn": "Chris Finch tells Austin Reaves 'I don't want you to talk to me' in viral sideline moment",
+      "summary": "第3クォーター、ファウルの判定後にクリス・フィンチHCがオースティン・リーブスに近づき、「話しかけるな」と言ったように見える場面が拡散した。リーブスは手を上げたまま驚いた表情で立ち尽くし、この試合35得点10リバウンドを記録した。",
+      "summaryEn": "In the third quarter, Chris Finch stepped toward Austin Reaves after a foul call and appeared to mouth 'I don't want you to talk to me' in a viral clip. Reaves stood stunned with his hand raised, then finished with 35 points and 10 rebounds.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:57:14+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-dont-want-you-to-talk-timberwolves-hc-snaps-at-austin-reaves-as-lakers-star-stands-helpless/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
-      "id": "gh-20261216-rss-yahoo-power-rankings-celtics",
-      "level": "rumor",
-      "provisional": true,
+      "id": "gh-20261217-gossip-wembanyama-miocic-flyweight",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、UFC元王者スティペ・ミオシッチを「フライ級に見せた」ツーショットが話題",
+      "headlineEn": "Victor Wembanyama makes ex-UFC champ Stipe Miocic 'look like a flyweight' in viral photo",
+      "summary": "スティペ・ミオシッチはビクター・ウェンバンヤマとの写真を公開し、「人生で初めてフライ級に見せられた」と投稿した。ウェンバンヤマは対面について「たくさんの刺激と知識をもらった。会えて素晴らしかった」と語った。",
+      "summaryEn": "Stipe Miocic shared a photo with Victor Wembanyama, writing it was the first time in his life somebody made him look like a flyweight. Wembanyama said he took away a lot of inspiration and knowledge from meeting Miocic.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:14:29+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/mma/articles/victor_wembanyama_opens_up_about_meeting_stipe_miocic_after_making_him_look_like_a_flyweight/s1_17651_44725262",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-villanueva-morant-fraud",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "DEN"
+      ],
+      "headline": "チャーリー・ヴィラヌエバ、ジャ・モラントの強がりを「最大の詐欺師、演技だ」と批判",
+      "headlineEn": "Charlie Villanueva calls Ja Morant's tough persona 'the biggest fraud'",
+      "summary": "元NBA選手チャーリー・ヴィラヌエバはポッドキャストで、ニコラ・ヨキッチとの小競り合い後のジャ・モラントの発言について「ジャは最大の詐欺師。見せようとしている人格は演技で、本当はいい子だ」と語った。",
+      "summaryEn": "Former NBA player Charlie Villanueva said on a podcast that Ja Morant's words after his altercation with Nikola Jokic were an act, calling him 'the biggest fraud' and saying the persona he portrays is not who he really is.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T19:34:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/charlie-villanueva-doesnt-buy-ja-morants-threats-after-nikola-jokic-altercation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-embiid-kids-one-day",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
+      "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
+      "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
+      "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T12:31:59+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-sga-holiday-camp",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "シェイ・ギルジャス＝アレクサンダー、子ども50人にホリデーキャンプとプレゼント",
+      "headlineEn": "Shai Gilgeous-Alexander hosts holiday camp and gifts for 50 students",
+      "summary": "シェイ・ギルジャス＝アレクサンダーとSGA財団は、オクラホマシティの生徒50人を招いてバスケットボールキャンプを開催した。ドリルや質疑応答、食事のほか、コンバースのシューズやリュック、Tシャツがプレゼントされた。",
+      "summaryEn": "Shai Gilgeous-Alexander and the SGA Foundation hosted a basketball camp for 50 Oklahoma City students, with drills, a Q&A session and a meal. Each student also received Converse sneakers, a backpack and a T-shirt.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T09:20:26+09:00",
+      "sourceName": "News 9",
+      "url": "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-shaq-a-claus-25",
+      "level": "gossip",
       "teams": [],
-      "headline": "Yahooパワーランキング、NBAカップ優勝のセルティックスはどこまで順位を上げるか",
-      "headlineEn": "NBA power rankings: How high do the Celtics jump with the NBA Cup title?",
-      "date": "2026-12-16",
-      "time": "22:19",
-      "ts": "2026-12-16T22:19:07+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-power-rankings-high-celtics-131907857.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsのパワーランキングは、不調な時期を乗り越え7連勝中のNBAカップ王者セルティックスが、順位をどこまで上げるかを焦点にしている。",
-      "summaryEn": "Yahoo Sports' power rankings ask how high the NBA Cup champion Boston Celtics jump after shaking off a rough spell to win seven consecutive games."
-    },
-    {
-      "id": "gh-20261216-rss-espn-power-rankings-bench",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "ESPNパワーランキング第8週、全30チームで最も影響力のあるベンチ選手を選出",
-      "headlineEn": "ESPN Power Rankings Week 8: the most impactful bench player on all 30 teams",
-      "date": "2026-12-16",
-      "time": "21:11",
-      "ts": "2026-12-16T21:11:38+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
-      "category": "分析",
-      "top": false,
-      "summary": "ESPNのパワーランキング第8週は、選手層の厚さが重要になるシーズンとして、全30チームそれぞれで最も重要な控え選手を選出した。ESPNのインサイダー陣が各チームのベンチの要を挙げている。",
-      "summaryEn": "ESPN's Week 8 Power Rankings crown the most important reserve on every one of the 30 rosters, in a season where depth is paramount. ESPN's insiders picked the key bench player for each team."
-    },
-    {
-      "id": "gh-20261216-futuresports-nba-team-index-futures",
-      "level": "reported",
-      "teams": [],
-      "headline": "NBA全30チームの成績連動先物、CMEで取引開始　リーグ承認の公式データ指数を使用",
-      "headlineEn": "NBA team index futures launch on CME with league approval, tracking all 30 teams",
-      "date": "2026-12-16",
-      "time": "21:11",
-      "ts": "2026-12-16T21:11:25+09:00",
-      "sourceName": "RealGM",
-      "url": "https://basketball.realgm.com/wiretap/288862/FutureSports-Launches-NBA-Team-Index-Futures-With-League-Approval",
-      "related": [
-        {
-          "label": "CME Group",
-          "url": "https://cmeg.mediaroom.com/2026-11-30-CME-Group-to-Launch-Worlds-First-Basketball-Futures-on-December-15"
-        }
-      ],
-      "category": "話題",
-      "top": false,
-      "summary": "FutureSportsが算出するNBA全30チームの指数に連動する先物が、リーグの承認を得てシカゴ・マーカンタイル取引所（CME）で取引を開始した。各指数はボックススコアと勝敗を組み合わせた公開式で決まり、シーズン開始時は7,500、0から15,000の範囲で動く。週間・月間の先物契約で取引できる。",
-      "summaryEn": "Futures tied to the performance of all 30 NBA teams have launched on the Chicago Mercantile Exchange with the league's approval. Each FutureSports index is set by a public formula combining box score stats with wins and losses, starting each season at 7,500 and ranging from 0 to 15,000, with weekly and monthly contracts available."
-    },
-    {
-      "id": "gh-20261216-rss-heat-hottest-team",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヒート、開幕4連敗から16試合で14勝　アデトクンボと噛み合いリーグ最熱のチームに",
-      "headlineEn": "Heat have won 14 of 16 after 0-4 start, gelling around Giannis Antetokounmpo as NBA's hottest team",
-      "date": "2026-12-16",
-      "time": "20:08",
-      "ts": "2026-12-16T20:08:43+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/miami-vibes-heat-found-form-110843796.html",
-      "category": "分析",
-      "top": false,
-      "summary": "開幕4連敗と出遅れたヒートは、スーパースターのヤニス・アデトクンボとチームが噛み合い、直近16試合で14勝を挙げた。Yahoo Sportsは、リーグで最も勢いのあるチームになった経緯を分析している。",
-      "summaryEn": "After dropping their first four games of the season, the Miami Heat have gelled around superstar Giannis Antetokounmpo and won 14 of their last 16 games. Yahoo Sports examines how Miami became the NBA's hottest team."
-    },
-    {
-      "id": "gh-20261216-jokic-morant-ejected-scuffle",
-      "level": "reported",
-      "teams": [
-        "DEN",
-        "POR"
-      ],
-      "headline": "ニコラ・ヨキッチとジャ・モラント、終盤の小競り合いで両者退場　ナゲッツがブレイザーズに勝利",
-      "headlineEn": "Nikola Jokic and Ja Morant both ejected after late-game scuffle in Nuggets' win over Trail Blazers",
-      "date": "2026-12-16",
-      "time": "16:30",
-      "ts": "2026-12-16T16:30:25+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50796402/nuggets-nikola-jokic-trail-blazers-ja-morant-ejected-late-game-scuffle",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nikola-joki-ja-morant-ejected-121858321.html"
-        }
-      ],
-      "category": "話題",
-      "top": false,
-      "summary": "ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントが、試合終盤の小競り合いがポートランドのベンチ付近までなだれ込んだ末に、両者とも退場処分となった。試合はナゲッツが勝利した。",
-      "summaryEn": "Denver's Nikola Jokic and Portland's Ja Morant were both ejected after a late-game scuffle spilled over into the Portland bench. The Nuggets went on to win the game."
+      "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
+      "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
+      "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
+      "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T06:17:00+09:00",
+      "sourceName": "WCIA (PR Newswire)",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261216-feature-kawamura-yuki-sportiva-injury-return",
@@ -2523,6 +2371,22 @@ window.NBA_FEED = {
       "top": false,
       "summary": "Andscapeのマーク・J・スピアーズ記者が、トレードで加入したマイケル・ポーターJr.とザイオン・ウィリアムソンの新コンビを特集した。ポーターJr.はペリカンズデビュー戦で球団記録の28得点を挙げ、「ザイオンのような選手とプレーしたことがない。お互いのゲームが補完し合う」と語った。ウィリアムソンも新生ペリカンズの構成を気に入っているとし、ジョー・デュマーズ氏への感謝を語った。今季26試合中23試合に出場し、平均23.1得点5.7リバウンド3.1アシストを記録している。",
       "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
+    },
+    {
+      "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
+      "level": "feature",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
+      "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
+      "date": "2026-12-15",
+      "sourceName": "USA TODAY",
+      "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
+      "category": "話題",
+      "top": false,
+      "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
+      "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
     },
     {
       "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
@@ -2805,105 +2669,6 @@ window.NBA_FEED = {
       "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
     },
     {
-      "date": "2026-11-17",
-      "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
-      "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
-      "id": "gh-20261117-feature-tatum-cover",
-      "level": "feature",
-      "sourceName": "Boardroom",
-      "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
-      "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
-      "teams": [
-        "BOS"
-      ],
-      "time": "01:02",
-      "top": false,
-      "ts": "2026-11-17T01:02:14+09:00",
-      "url": "https://boardroom.tv/jayson-tatum-cover-story/",
-      "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261218-gossip-tatum-deuce-fry",
-      "level": "gossip",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジェイソン・テイタム、息子デュース君のポテトを断って親子の一幕が拡散",
-      "headlineEn": "Jayson Tatum turns down son Deuce's french fry in viral pregame moment",
-      "summary": "ウィザーズ戦前、ジェイソン・テイタムはサイドラインで息子のデュース君と握手とハグを交わした。デュース君が差し出したフライドポテトをテイタムが断る一幕が、NBA公式アカウントでも紹介され話題になった。",
-      "summaryEn": "Before the Wizards game, Jayson Tatum greeted his son Deuce on the sideline with a handshake and a hug. Deuce offered him a french fry, Tatum turned it down, and the moment was shared by the NBA's official account.",
-      "date": "2026-12-18",
-      "sourceName": "NESN",
-      "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-jarrett-allen-community",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジャレット・アレン、地域貢献賞の11月受賞者に　子どもたちのSTEM学習を支援",
-      "headlineEn": "Jarrett Allen named November Community Assist Award winner for STEM work with kids",
-      "summary": "ジャレット・アレンがNBA Caresボブ・レイニア・コミュニティ・アシスト賞の11月受賞者に選ばれた。クリーブランドの子どもたちへのSTEM学習の機会づくりや家族支援が評価され、関連団体へそれぞれ1万ドルが寄付される。",
-      "summaryEn": "Jarrett Allen was named the November winner of the NBA Cares Bob Lanier Community Assist Award. He was recognized for expanding STEM learning opportunities for Cleveland students and supporting local families, with $10,000 donations to two organizations.",
-      "date": "2026-12-18",
-      "sourceName": "NBPA",
-      "url": "https://nbpa.com/news/cleveland-cavaliers-jarrett-allen-named-nba-cares-bob-lanier-community-assist-award-november-winner",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-metta-lebron-statue",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "メタ・ワールド・ピース「レブロン・ジェームズに銅像を」レイカーズでの功績を主張",
-      "headlineEn": "Metta World Peace says LeBron James deserves a Lakers statue",
-      "summary": "メタ・ワールド・ピースがポッドキャストで、レブロン・ジェームズはレイカーズで成し遂げたことから銅像に値すると語った。バブルでの優勝も含め、銅像を建てるべきだという主張だ。",
-      "summaryEn": "Metta World Peace said on a podcast that LeBron James deserves a statue for what he did with the Lakers, pointing to the championship won in the bubble.",
-      "date": "2026-12-18",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-gossip-booker-red-wings-shoes",
-      "level": "gossip",
-      "teams": [
-        "PHX",
-        "DET"
-      ],
-      "headline": "デビン・ブッカー、地元ミシガンでレッドウィングス仕様の赤いシューズを披露",
-      "headlineEn": "Devin Booker shows off red Red Wings-themed shoes in home-state Michigan",
-      "summary": "ミシガン州グランドラピッズ出身のデビン・ブッカーは、デトロイトでのピストンズ戦前に地元NHLレッドウィングスの配色をあしらった赤いナイキ「Book 2」を披露した。試合では40得点を挙げ、サンズが120-108で勝った。",
-      "summaryEn": "Grand Rapids native Devin Booker unveiled red Nike Book 2s in a Detroit Red Wings scheme before facing the Pistons in Detroit. He scored 40 points as the Suns won 120-108.",
-      "date": "2026-12-17",
-      "sourceName": "theScore (AP)",
-      "url": "https://cms.thescore.com/nba/news/3686141",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
-      "level": "feature",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
-      "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
-      "date": "2026-12-15",
-      "sourceName": "USA TODAY",
-      "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
-      "category": "話題",
-      "top": false,
-      "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
-      "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
-    },
-    {
       "date": "2026-11-25",
       "genre": "キラキラ",
       "headline": "八村塁、テレ朝「木梨憲武のスポーツKING！」に初出演　1月2日放送",
@@ -2935,6 +2700,24 @@ window.NBA_FEED = {
       ],
       "top": false,
       "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+    },
+    {
+      "date": "2026-11-17",
+      "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+      "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+      "id": "gh-20261117-feature-tatum-cover",
+      "level": "feature",
+      "sourceName": "Boardroom",
+      "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+      "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
+      "teams": [
+        "BOS"
+      ],
+      "time": "01:02",
+      "top": false,
+      "ts": "2026-11-17T01:02:14+09:00",
+      "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+      "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
     }
   ],
   "retracted": [
