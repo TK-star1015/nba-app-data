@@ -3047,13 +3047,13 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
       </div>
       <!-- 絞り込みパネル：種類・期間・お気に入り・検索は普段は畳み、見出し行の
            「絞り込み」チップで開閉する（初期状態は閉。開閉状態は保存しない） -->
-      <div id="feedFilterPanel" hidden>
-      <!-- 検索：見出し・選手名・チーム名で絞る（種類・分類・期間フィルターと併用可。空欄に戻すと通常表示に戻る） -->
+      <!-- 全記事検索：通常記事・オフコート・特集を横断し、見出し・本文・選手名・チーム名で絞る（常時表示。空欄に戻すと通常表示に戻る） -->
       <div class="toolbar" style="margin-top:0;margin-bottom:8px">
-        <label class="feed-search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" id="feedSearchInput" data-i18n-ph="feedSearchPh" placeholder="見出し・選手名・チーム名で検索" data-i18n-aria="ariaFeedSearch" aria-label="ニュース検索" autocomplete="off"></label>
+        <label class="feed-search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" id="feedSearchInput" data-i18n-ph="feedSearchPh" placeholder="全記事を検索（見出し・本文・選手名・チーム名）" data-i18n-aria="ariaFeedSearch" aria-label="ニュース検索" autocomplete="off"></label>
       </div>
       <!-- 検索サジェスト：入力途中の語に合う掲載中の名前を最大5件まで出す（中身は JS が入れる） -->
       <div class="feed-suggest" id="feedSuggest" hidden></div>
+      <div id="feedFilterPanel" hidden>
       <div class="toolbar" style="margin-top:0;margin-bottom:8px">
         <div class="seg" id="typeSeg">
           <button class="active" data-type="all" data-i18n="tAll">全種類</button>
@@ -3195,7 +3195,7 @@ var UI={
   tlM1T:"11月", tlM1B:"噂 — サンズがデジョンテ・マレーに関心（Haynes報道）",
   tlM2T:"11月", tlM2B:"噂のまま — ジェイレン・グリーン⇔デジョンテ・マレーの協議も取り沙汰（Amick）",
   tlM3T:"今後", tlM3B:"今後 — 速報があれば報道へ", tlM3P:"進展があればここに追加。",
-  feedH:"ニュースアーカイブと検索", filterToggle:"絞り込み", feedSearchPh:"見出し・選手名・チーム名で検索", feedTeamAll:"全チーム",
+  feedH:"ニュースアーカイブと検索", filterToggle:"絞り込み", feedSearchPh:"全記事を検索（見出し・本文・選手名・チーム名）", feedTeamAll:"全チーム",
   cAll:"すべて", cImportant:"公式", cRumor:"噂", cGossip:"ゴシップ", cTeamInfo:"チーム情報・記事",
   gossipCorner:"オフコート",
   gossipNote:"コート内外の話題。話半分でどうぞ。",
@@ -3275,7 +3275,7 @@ var UI={
   tlM1T:"Nov", tlM1B:"Rumor — Suns register interest in Murray (Haynes)",
   tlM2T:"Nov", tlM2B:"Still a rumor — Green-for-Murray talks also mentioned (Amick)",
   tlM3T:"Next", tlM3B:"Next — Reported if an insider breaks it as fact", tlM3P:"Updates will be added here.",
-  feedH:"News Archive & Search", filterToggle:"Filter", feedSearchPh:"Search headlines, players, teams", feedTeamAll:"All teams",
+  feedH:"News Archive & Search", filterToggle:"Filter", feedSearchPh:"Search all articles (headlines, text, players, teams)", feedTeamAll:"All teams",
   cAll:"All", cImportant:"Official", cRumor:"Rumors", cGossip:"Gossip", cTeamInfo:"Team News & Articles",
   gossipCorner:"OFF THE COURT",
   gossipNote:"On- and off-court chatter — take it lightly.",
@@ -7689,6 +7689,13 @@ function feedHaystack(title,body,src,teams){
 }
 function feedArticleHaystack(n){
   var h=feedHaystack(n.title,n.body,n.src,n.teams);
+  /* 全記事検索（2026-12-19 TK指示）：関連リンクの媒体名と、種類・分類・
+     コーナー名（オフコート／特集等）も照合対象に含める */
+  var extra=[n.cat||"",n.type||"",n.s||""];
+  if(n.cat==="gossip")extra.push("オフコート","off the court");
+  if(n.cat==="feature")extra.push("特集","feature","features");
+  (n.related||[]).forEach(function(r){if(r&&r.label)extra.push(r.label);});
+  h+=" "+feedNormText(extra.join(" "));
   var pair=FEED_ARTICLE_PAIR[n.id];
   if(pair){
     var other=state.lang==="en"?pair.ja:pair.en;
@@ -7784,15 +7791,18 @@ function renderFeed(){
      フィード混入で共用する）：組み込みゴシップ＋ GH ゴシップのマージ。
      ゾーン側の表示は従来どおりこの全件から作る */
   var gPool=[];
-  if(state.cat==="all"||state.cat==="gossip"){
-    gPool=mergedGossipArticles(all.filter(function(n){return n.cat==="gossip";}).sort(cmpArticleNewFirst));
+  if(state.cat==="all"||state.cat==="gossip"||fqToks.length){
+    /* 検索中は種類フィルターに関係なくオフコートも全記事検索の対象にする */
+    var gBase=fqToks.length?activeArticles():all;
+    gPool=mergedGossipArticles(gBase.filter(function(n){return n.cat==="gossip";}).sort(cmpArticleNewFirst));
   }
   /* 特集の母集団（特集ゾーンの表示と、検索／保存フィルターでのフィード
      混入で共用する）：組み込み特集＋ GH 特集のマージ。ゾーン側の表示は
      この全件から作る。分類が「すべて」の時だけ対象にする（ゴシップと同型） */
   var fPool=[];
-  if(state.cat==="all"){
-    fPool=mergedFeatureArticles(all.filter(function(n){return n.cat==="feature";}).sort(cmpArticleNewFirst));
+  if(state.cat==="all"||fqToks.length){
+    var fBase=fqToks.length?activeArticles():all;
+    fPool=mergedFeatureArticles(fBase.filter(function(n){return n.cat==="feature";}).sort(cmpArticleNewFirst));
   }
   /* 表示順どおりに「記事HTML＋記事id」をフラットな項目列へ組み立てる。
      RSSで取得できた新着は、仮分類チップ付きでフィード先頭へ「新着（仮分類）」として出す。
@@ -7819,7 +7829,7 @@ function renderFeed(){
     /* チームフィルターが掛かっている時は、そのチームに紐づいた新着だけを出す */
     if(feedTeam!=="all")visibleLive=visibleLive.filter(function(it){return it.teamAbbr===feedTeam;});
     /* 検索が掛かっている時は、見出し・記者名・チーム名が一致する新着だけを出す */
-    if(fqToks.length)visibleLive=visibleLive.filter(function(it){return feedMatchesTokens(feedHaystack(it.title,"",it.reporter||"",it.teamAbbr?[it.teamAbbr]:[]),fqToks);});
+    if(fqToks.length)visibleLive=visibleLive.filter(function(it){return feedMatchesTokens(feedHaystack(it.title,it.desc||"",it.reporter||"",it.teamAbbr?[it.teamAbbr]:[]),fqToks);});
     if(visibleLive.length){
       rssHeadSeg={key:"__rsshead",html:'<div class="feed-group"><span class="cat-chip cat-new">'+L().rssNewChip+'</span><span>'+L().rssNewSection+'</span></div>'};
       visibleLive.forEach(function(it){entries.push({key:"r:"+it.link,html:rssBubbleHTML(it),id:null});});
@@ -7846,7 +7856,7 @@ function renderFeed(){
      含めない（ゴシップは分類・種類のどれでもないため）。期間・お気に入りは
      従来どおりゴシップには効かせない。検索していない通常表示では混ぜない */
   var gossipHits=[];
-  if(state.level==="all"&&state.type==="all"&&(fqToks.length||feedSavedOnly||feedTeam!=="all")){
+  if(fqToks.length||(state.level==="all"&&state.type==="all"&&(feedSavedOnly||feedTeam!=="all"))){
     var feedIds={};
     feedList.forEach(function(n){feedIds[n.id]=1;});
     gossipHits=gPool.filter(function(n){
@@ -7862,7 +7872,7 @@ function renderFeed(){
   /* 特集もゴシップと同じ条件で検索／保存のヒットに含める（分類＝すべて・
      種類フィルターなしの時だけ。通常表示では混ぜない） */
   var featureHits=[];
-  if(state.level==="all"&&state.type==="all"&&(fqToks.length||feedSavedOnly||feedTeam!=="all")){
+  if(fqToks.length||(state.level==="all"&&state.type==="all"&&(feedSavedOnly||feedTeam!=="all"))){
     var feedIdsF={};
     feedList.forEach(function(n){feedIdsF[n.id]=1;});
     featureHits=fPool.filter(function(n){
@@ -7891,7 +7901,7 @@ function renderFeed(){
      独立フロー：組み込みゴシップ＋ feed.json 由来の GH ゴシップ（通常記事には
      入っていない専用保持先）をマージし、重複を除いて新しい順に並べる。
      組み込み分が無くても GH ゴシップだけでコーナーを出す */
-  var gList=gPool;
+  var gList=(state.cat==="all"||state.cat==="gossip")?gPool:[]; /* 検索用に広げた母集団をゾーン表示には使わない */
   var gz=document.getElementById("gossipZone");
   var gzChanged=false;
   /* 詳細シート用のオフコート項目はこの描画で積み直す（表示順＝gItems の
@@ -7948,7 +7958,7 @@ function renderFeed(){
      独立フロー：組み込み特集＋ feed.json 由来の GH 特集（通常記事には
      入っていない専用保持先）をマージし、重複を除いて新しい順に並べる。
      feature 記事が0件の時はセクション自体を出さない */
-  var fList=fPool;
+  var fList=state.cat==="all"?fPool:[];
   var fz=document.getElementById("featureZone");
   var fzChanged=false;
   /* 詳細シート用の特集項目はこの描画で積み直す（表示順＝fItems の並び
