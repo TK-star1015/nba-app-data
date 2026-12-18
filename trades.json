@@ -10,13 +10,13 @@
    "id": "trade-20261217-hachimura-gordon",
    "feedId": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
    "date": "2026-12-17",
-   "asOf": "2026-12-17",
+   "asOf": "2026-12-18",
    "title": "八村塁がナゲッツへ、アーロン・ゴードンがクリッパーズへ",
    "titleEn": "Rui Hachimura to Denver, Aaron Gordon to the Clippers",
    "summary": "ナゲッツがアーロン・ゴードン、ジーク・ナジと指名権2本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得。サラリーと指名権の内訳をまとめました。",
    "summaryEn": "Denver sends Aaron Gordon, Zeke Nnaji and two draft picks to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. Salary and pick breakdown inside.",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac（Capsheets系キャップシート含む）に基づく。エプロン総額は未達成見込みボーナス（ゴードン$1,680,000）を含む。ゴードンのトレードボーナス3%とジョーンズJr.の5%は発動見込みだが、金額・今季算入分は未確認のため総額計算には含めていない。税額はESPNボビー・マークス報道（$75.3M→$29M）。2巡目が2032年キングス分であることはJake Fischer報道（Hoops Rumors経由）。",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac figures (including Capsheets-derived cap sheets). Apron totals include unlikely bonuses (Gordon: $1,680,000). Gordon's 3% and Jones Jr.'s 5% trade bonuses are expected to trigger, but the amounts and this season's cap charge are unconfirmed and excluded from the totals. Tax figures per ESPN's Bobby Marks ($75.3M to $29M). The second-rounder being Sacramento's 2032 pick is per Jake Fischer via Hoops Rumors.",
+   "sourceNote": "選手サラリーとチーム総額はSpotrac／Third Apron（Capsheets）等で照合。トレードボーナスは未払い残額（オプション年除く、今季分は残日数で日割り）に対する率で、現金は放出側が払い、キャップ算入は受入側に上乗せされる。ゴードン3%は総額$1,681,162で保証残り2季へ各$840,581按分（今季算入$32,818,618、現金はDEN払い）。ジョーンズJr.5%は最終年のため全額今季算入$352,217（今季算入$10,828,407、現金はLAC払い）。ゴードンの未達成見込みボーナス$1,680,000はエプロン計算のみ算入。八村・ダン・ナジにボーナス条項なし。税額$75.3M→$29MはESPNボビー・マークス報道値で、ボーナス算入後の推定は約$30.5M。2巡目が2032年キングス分であることはJake Fischer報道（Hoops Rumors経由）。",
+   "sourceNoteEn": "Player salaries and team totals cross-checked via Spotrac and Third Apron (Capsheets). Trade bonuses are a percentage of remaining unpaid base salary (option years excluded; this season prorated by days remaining); cash is paid by the sending team and the cap charge lands on the receiving team. Gordon's 3% totals $1,681,162, split $840,581 over each of his two guaranteed seasons (2026-27 cap hit $32,818,618; cash paid by Denver). Jones Jr.'s 5% falls entirely this season as an expiring deal: $352,217 (cap hit $10,828,407; cash paid by the Clippers). Gordon's $1,680,000 in unlikely bonuses counts toward the apron only. Hachimura, Dunn and Nnaji have no bonus clauses. The $75.3M-to-$29M tax figures are ESPN Bobby Marks' reported values; including the bonus, the estimate is about $30.5M. The second-rounder being Sacramento's 2032 pick is per Jake Fischer via Hoops Rumors.",
    "teams": [
     {
      "team": "DEN",
@@ -34,12 +34,12 @@
       {
        "name": "デリック・ジョーンズJr.",
        "nameEn": "Derrick Jones Jr.",
-       "salary": 10476190,
+       "salary": 10828407,
        "pos": "SF",
        "age": 29,
        "yearsLeft": 0,
-       "note": "最終年・トレードボーナス5%",
-       "noteEn": "Expiring; 5% trade bonus"
+       "note": "最終年・基本$10,476,190＋トレードボーナス5%分$352,217（現金はLAC払い）",
+       "noteEn": "Expiring; $10,476,190 base + $352,217 trade-bonus charge (cash paid by LAC)"
       },
       {
        "name": "クリス・ダン",
@@ -60,8 +60,8 @@
        "pos": "PF",
        "age": 31,
        "yearsLeft": 2,
-       "note": "来季 $34.5M／2028-29 $37.1M PO・トレードボーナス3%・未達成見込みボーナス$1.68M（エプロン計算に算入）",
-       "noteEn": "2027-28 $34.5M / 2028-29 $37.1M PO; 3% trade bonus; $1.68M unlikely bonuses (count toward apron)"
+       "note": "来季 $34.5M／2028-29 $37.1M PO・トレードボーナス3%総額$1,681,162はDENが現金払い（算入はLAC）・未達成見込みボーナス$1.68M",
+       "noteEn": "2027-28 $34.5M / 2028-29 $37.1M PO; 3% trade bonus $1,681,162 paid in cash by DEN (cap charge to LAC); $1.68M unlikely bonuses"
       },
       {
        "name": "ジーク・ナジ",
@@ -86,11 +86,11 @@
       "2032 Second Round (via Kings)"
      ],
      "salaryBefore": 218127179,
-     "salaryAfter": 208843465,
+     "salaryAfter": 209195682,
      "apronBefore": 224836337,
-     "apronAfter": 213872623,
-     "capNote": "チームサラリーは$218,127,179から$208,843,465へ、$9,283,714減った（ゴードン$31,978,037とナジ$7,466,667を放出し、八村$14,000,000、ジョーンズJr.$10,476,190、ダン$5,684,800を獲得）。ゴードンの未達成見込みボーナス$1,680,000も抜けるため、エプロン総額は$224,836,337から$213,872,623へ$10,963,714減り、第2エプロンを$3,150,337超過していた状態から$7,813,377下回る。リーグ唯一の第2エプロン超過チームから脱出した。予想税額は$75.3Mから$29Mへ縮小（ESPNボビー・マークス報道）。ジョーンズJr.のトレードボーナス5%の今季算入分は未確認のため含めていない。現金の授受は報じられていない。",
-     "capNoteEn": "Team salary fell from $218,127,179 to $208,843,465, down $9,283,714 (Gordon $31,978,037 and Nnaji $7,466,667 out; Hachimura $14,000,000, Jones Jr. $10,476,190 and Dunn $5,684,800 in). With Gordon's $1,680,000 in unlikely bonuses also leaving, the apron total drops $10,963,714, from $224,836,337 to $213,872,623, moving Denver from $3,150,337 over the second apron to $7,813,377 under it. The Nuggets are no longer the league's only second-apron team. Their projected tax bill shrinks from $75.3M to $29M, per ESPN's Bobby Marks. Jones Jr.'s 5% trade bonus charge for this season is unconfirmed and excluded. No cash has been reported."
+     "apronAfter": 214224840,
+     "capNote": "チームサラリーは$218,127,179から$209,195,682へ、$8,931,497減った（ゴードン$31,978,037とナジ$7,466,667を放出し、八村$14,000,000、ジョーンズJr.$10,828,407、ダン$5,684,800を獲得）。ジョーンズJr.の算入額にはトレードボーナス5%分$352,217が含まれる（現金はクリッパーズ払い）。ゴードンの未達成見込みボーナス$1,680,000も抜けるため、エプロン総額は$224,836,337から$214,224,840へ$10,611,497減り、第2エプロンを$3,150,337超過していた状態から$7,461,160下回る。リーグ唯一の第2エプロン超過チームから脱出した。予想税額はESPNボビー・マークス報道で$75.3Mから$29Mへ縮小とされるが、ジョーンズJr.のボーナス算入後の推定は約$30.5M。ゴードンのトレードボーナス総額$1,681,162はナゲッツが現金で払うが、キャップ算入はクリッパーズ側。現金（トレード対価）の授受は報じられていない。",
+     "capNoteEn": "Team salary fell from $218,127,179 to $209,195,682, down $8,931,497 (Gordon $31,978,037 and Nnaji $7,466,667 out; Hachimura $14,000,000, Jones Jr. $10,828,407 and Dunn $5,684,800 in). Jones Jr.'s figure includes his $352,217 trade-bonus charge (cash paid by the Clippers). With Gordon's $1,680,000 in unlikely bonuses also leaving, the apron total drops $10,611,497, from $224,836,337 to $214,224,840, moving Denver from $3,150,337 over the second apron to $7,461,160 under it. The Nuggets are no longer the league's only second-apron team. ESPN's Bobby Marks reported the projected tax bill shrinking from $75.3M to $29M; including Jones Jr.'s bonus, the estimate is about $30.5M. Denver pays Gordon's $1,681,162 trade bonus in cash, but the cap charge goes to the Clippers. No cash considerations have been reported."
     },
     {
      "team": "LAC",
@@ -98,12 +98,12 @@
       {
        "name": "アーロン・ゴードン",
        "nameEn": "Aaron Gordon",
-       "salary": 31978037,
+       "salary": 32818618,
        "pos": "PF",
        "age": 31,
        "yearsLeft": 2,
-       "note": "来季 $34.5M／2028-29 $37.1M PO・トレードボーナス3%・未達成見込みボーナス$1.68M（エプロン計算に算入）",
-       "noteEn": "2027-28 $34.5M / 2028-29 $37.1M PO; 3% trade bonus; $1.68M unlikely bonuses (count toward apron)"
+       "note": "基本$31,978,037＋トレードボーナス3%按分$840,581（総額$1,681,162、現金はDEN払い）・来季 $35,376,861／2028-29 $37.1M PO・未達成見込みボーナス$1.68M（エプロン計算のみ）",
+       "noteEn": "$31,978,037 base + $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by DEN); 2027-28 $35,376,861 / 2028-29 $37.1M PO; $1.68M unlikely bonuses (apron only)"
       },
       {
        "name": "ジーク・ナジ",
@@ -135,8 +135,8 @@
        "pos": "SF",
        "age": 29,
        "yearsLeft": 0,
-       "note": "最終年・トレードボーナス5%",
-       "noteEn": "Expiring; 5% trade bonus"
+       "note": "最終年・トレードボーナス5%分$352,217はLACが現金払い（算入はDEN）",
+       "noteEn": "Expiring; $352,217 trade bonus paid in cash by LAC (cap charge to DEN)"
       },
       {
        "name": "クリス・ダン",
@@ -160,11 +160,11 @@
      "picksOut": [],
      "picksOutEn": [],
      "salaryBefore": 183298323,
-     "salaryAfter": 192582037,
+     "salaryAfter": 193422618,
      "apronBefore": 183467497,
-     "apronAfter": 194431211,
-     "capNote": "チームサラリーは$183,298,323から$192,582,037へ、$9,283,714増えた（八村$14,000,000、ジョーンズJr.$10,476,190、ダン$5,684,800を放出し、ゴードン$31,978,037とナジ$7,466,667を獲得）。ゴードンの未達成見込みボーナス$1,680,000がエプロン計算に算入されるため、エプロン総額は$183,467,497から$194,431,211へ$10,963,714増えるが、第1エプロン（ハードキャップ）まで$14,583,789の余裕がある。税ラインまでは$7,845,963の余裕。ゴードンのトレードボーナス3%の今季算入分は未確認のため含めていない。現金の授受は報じられていない。",
-     "capNoteEn": "Team salary rose from $183,298,323 to $192,582,037, up $9,283,714 (Hachimura $14,000,000, Jones Jr. $10,476,190 and Dunn $5,684,800 out; Gordon $31,978,037 and Nnaji $7,466,667 in). Gordon's $1,680,000 in unlikely bonuses counts toward the apron, so the apron total rises $10,963,714, from $183,467,497 to $194,431,211, still $14,583,789 below the first-apron hard cap. Room under the tax line is $7,845,963. Gordon's 3% trade bonus charge for this season is unconfirmed and excluded. No cash has been reported."
+     "apronAfter": 195102618,
+     "capNote": "チームサラリーは$183,298,323から$193,422,618へ、$10,124,295増えた（八村$14,000,000、ジョーンズJr.$10,476,190、ダン$5,684,800を放出し、ゴードン$32,818,618とナジ$7,466,667を獲得）。ゴードンの算入額にはトレードボーナス3%の今季按分$840,581が含まれる（総額$1,681,162、現金はナゲッツ払い、来季も同額按分）。未達成見込みボーナス$1,680,000がエプロン計算に算入されるため、エプロン総額は$183,467,497から$195,102,618へ$11,635,121増えるが、第1エプロン（ハードキャップ）まで$13,912,382の余裕がある。税ラインまでは$7,005,382の余裕。ジョーンズJr.のトレードボーナス$352,217はクリッパーズが現金で払うが、キャップ算入はナゲッツ側。現金（トレード対価）の授受は報じられていない。",
+     "capNoteEn": "Team salary rose from $183,298,323 to $193,422,618, up $10,124,295 (Hachimura $14,000,000, Jones Jr. $10,476,190 and Dunn $5,684,800 out; Gordon $32,818,618 and Nnaji $7,466,667 in). Gordon's figure includes this season's $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by Denver, same allocation next season). His $1,680,000 in unlikely bonuses counts toward the apron, so the apron total rises $11,635,121, from $183,467,497 to $195,102,618, still $13,912,382 below the first-apron hard cap. Room under the tax line is $7,005,382. The Clippers pay Jones Jr.'s $352,217 trade bonus in cash, but the cap charge goes to Denver. No cash considerations have been reported."
     }
    ]
   },
@@ -423,5 +423,5 @@
    "asOf": "2026-12-03"
   }
  ],
- "updatedAt": "2026-12-17T13:27:00+09:00"
+ "updatedAt": "2026-12-18"
 }
