@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-bryce-mcgowens-out-kings-flu",
+   "level": "official",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ブライス・マクゴーウェンズ、19日（土）キングス戦は欠場へ　インフルエンザ様症状",
+   "headlineEn": "Bryce McGowens out Friday vs. Kings with flu-like symptoms",
+   "date": "2026-12-19",
+   "time": "03:30",
+   "ts": "2026-12-19T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ペリカンズのブライス・マクゴーウェンズはインフルエンザ様症状のため、米金曜（日本時間19日土曜）のキングス戦を欠場（アウト）する。出場微妙（クエスチョナブル）から欠場へ変更されたもので、NBA公式インジャリーレポート（米東部時間12月18日午後1時30分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pelicans guard Bryce McGowens will miss Friday's game against the Kings (Saturday JST) with flu-like symptoms. He was downgraded from questionable to out in the NBA's official injury report (1:30 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "NOP": "ブライス・マクゴーウェンズ、19日（土）キングス戦は欠場へ　インフルエンザ様症状"
+   },
+   "roomHeadsEn": {
+    "NOP": "Bryce McGowens out Friday vs. Kings with flu-like symptoms"
+   }
+  },
+  {
    "id": "gh-20261219-wiggins-out-personal-mitchell-doubtful-clippers",
    "level": "official",
    "teams": [
@@ -2934,6 +2958,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T03:09:19+09:00",
+ "updatedAt": "2026-12-19T03:30:00+09:00",
  "version": 1
 };
