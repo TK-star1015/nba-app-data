@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-wiggins-out-personal-mitchell-doubtful-clippers",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "アンドリュー・ウィギンズ、19日（土）クリッパーズ戦は欠場へ　個人的な理由／デイビオン・ミッチェルは出場困難　両ハムストリングの痛み",
+   "headlineEn": "Andrew Wiggins out Friday vs. Clippers for personal reasons / Davion Mitchell doubtful with bilateral hamstring soreness",
+   "date": "2026-12-19",
+   "time": "03:00",
+   "ts": "2026-12-19T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ヒートのアンドリュー・ウィギンズは個人的な理由のため、米金曜（日本時間19日土曜）のクリッパーズ戦を欠場（アウト）する。デイビオン・ミッチェルは両ハムストリングの痛みで出場困難（ダウトフル）としてNBA公式インジャリーレポート（米東部時間12月18日午後1時版）に新規掲載され、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Heat forward Andrew Wiggins will miss Friday's game against the Clippers (Saturday JST) for personal reasons. Davion Mitchell has been newly listed as doubtful with bilateral hamstring soreness in the NBA's official injury report (1:00 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "MIA": "アンドリュー・ウィギンズ、19日（土）クリッパーズ戦は欠場へ　個人的な理由／デイビオン・ミッチェルは出場困難　両ハムストリングの痛み"
+   },
+   "roomHeadsEn": {
+    "MIA": "Andrew Wiggins out Friday vs. Clippers for personal reasons / Davion Mitchell doubtful with bilateral hamstring soreness"
+   }
+  },
+  {
    "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
    "level": "official",
    "teams": [
@@ -2910,6 +2934,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T02:54:47+09:00",
+ "updatedAt": "2026-12-19T03:09:19+09:00",
  "version": 1
 };
