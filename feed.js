@@ -1,6 +1,30 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261219-wendell-carter-jr-out-nets-left-ankle",
+      "level": "official",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ウェンデル・カーターJr.、19日（土）ネッツ戦は欠場へ　左足首捻挫",
+      "headlineEn": "Wendell Carter Jr. out Friday at Nets with left ankle sprain",
+      "date": "2026-12-19",
+      "time": "08:15",
+      "ts": "2026-12-19T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのウェンデル・カーターJr.は左足首捻挫のため、米金曜（日本時間19日土曜）のネッツ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時15分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Magic center Wendell Carter Jr. has been downgraded from questionable to out for Friday's game at the Nets (Saturday JST) due to a left ankle sprain. The NBA's official injury report (6:15 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "ORL": "ウェンデル・カーターJr.、19日（土）ネッツ戦は欠場へ　左足首捻挫"
+      },
+      "roomHeadsEn": {
+        "ORL": "Wendell Carter Jr. out Friday at Nets with left ankle sprain"
+      }
+    },
+    {
       "id": "gh-20261219-mohamed-diawara-calf-reevaluated-one-week",
       "level": "reported",
       "teams": [
@@ -3029,6 +3053,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T08:22:21+09:00",
+  "updatedAt": "2026-12-19T08:24:56+09:00",
   "version": 1
 };
