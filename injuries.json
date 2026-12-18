@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T08:15:00+09:00",
- "edition": "2026-12-18_06_15PM",
+ "updatedAt": "2026-12-19T08:30:00+09:00",
+ "edition": "2026-12-18_06_30PM",
  "teams": {
   "GSW": [
    {
@@ -39,14 +39,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "ステフィン・カリー",
-    "nameEn": "Stephen Curry",
-    "status": "Questionable",
-    "reason": "Right Elbow Inflammation / Soreness",
-    "reasonJa": "右肘の炎症・痛み",
-    "lastSeen": "2026-12-19"
    }
   ],
   "TOR": [
@@ -635,7 +627,7 @@
    {
     "name": "デイビオン・ミッチェル",
     "nameEn": "Davion Mitchell",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Bilateral Hamstring",
     "reasonJa": "両ハムストリングの負傷",
     "lastSeen": "2026-12-19"
