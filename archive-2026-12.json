@@ -71,6 +71,90 @@
       "top": false
     },
     {
+      "id": "gh-20261217-gossip-wembanyama-miocic-flyweight",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、UFC元王者スティペ・ミオシッチを「フライ級に見せた」ツーショットが話題",
+      "headlineEn": "Victor Wembanyama makes ex-UFC champ Stipe Miocic 'look like a flyweight' in viral photo",
+      "summary": "スティペ・ミオシッチはビクター・ウェンバンヤマとの写真を公開し、「人生で初めてフライ級に見せられた」と投稿した。ウェンバンヤマは対面について「たくさんの刺激と知識をもらった。会えて素晴らしかった」と語った。",
+      "summaryEn": "Stipe Miocic shared a photo with Victor Wembanyama, writing it was the first time in his life somebody made him look like a flyweight. Wembanyama said he took away a lot of inspiration and knowledge from meeting Miocic.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T22:14:29+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/mma/articles/victor_wembanyama_opens_up_about_meeting_stipe_miocic_after_making_him_look_like_a_flyweight/s1_17651_44725262",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-villanueva-morant-fraud",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "DEN"
+      ],
+      "headline": "チャーリー・ヴィラヌエバ、ジャ・モラントの強がりを「最大の詐欺師、演技だ」と批判",
+      "headlineEn": "Charlie Villanueva calls Ja Morant's tough persona 'the biggest fraud'",
+      "summary": "元NBA選手チャーリー・ヴィラヌエバはポッドキャストで、ニコラ・ヨキッチとの小競り合い後のジャ・モラントの発言について「ジャは最大の詐欺師。見せようとしている人格は演技で、本当はいい子だ」と語った。",
+      "summaryEn": "Former NBA player Charlie Villanueva said on a podcast that Ja Morant's words after his altercation with Nikola Jokic were an act, calling him 'the biggest fraud' and saying the persona he portrays is not who he really is.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T19:34:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/charlie-villanueva-doesnt-buy-ja-morants-threats-after-nikola-jokic-altercation",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-embiid-kids-one-day",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジョエル・エンビード、子どもたちをサプライズ訪問　1日契約とシューズをプレゼント",
+      "headlineEn": "Joel Embiid surprises kids signed to honorary one-day 76ers contracts",
+      "summary": "ジョエル・エンビードは、76ersと名誉1日契約を結んだ支援団体の子どもたちをサプライズで迎え、スケッチャーズのシューズとバックパックをプレゼントして一緒にバスケを楽しんだ。「自分の子どもたちに、こういうことが大事だと見せたい」と語った。",
+      "summaryEn": "Joel Embiid surprised children from the Methodist Services Hope Network who had signed honorary one-day contracts with the 76ers, giving them Skechers shoes and backpacks and playing hoops with them. He said he wants his own kids to see that helping others is what matters.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T12:31:59+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/it_means_everything_joel_embiid_sends_emotional_message_to_76ers_amid_anthony_davis_trade_rumors/s1_17730_44723749",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-sga-holiday-camp",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "シェイ・ギルジャス＝アレクサンダー、子ども50人にホリデーキャンプとプレゼント",
+      "headlineEn": "Shai Gilgeous-Alexander hosts holiday camp and gifts for 50 students",
+      "summary": "シェイ・ギルジャス＝アレクサンダーとSGA財団は、オクラホマシティの生徒50人を招いてバスケットボールキャンプを開催した。ドリルや質疑応答、食事のほか、コンバースのシューズやリュック、Tシャツがプレゼントされた。",
+      "summaryEn": "Shai Gilgeous-Alexander and the SGA Foundation hosted a basketball camp for 50 Oklahoma City students, with drills, a Q&A session and a meal. Each student also received Converse sneakers, a backpack and a T-shirt.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T09:20:26+09:00",
+      "sourceName": "News 9",
+      "url": "https://www.news9.com/thunder-page-community-stories/shai-gilgeous-alexander-basketball-camp-holiday-gifts-oklahoma-city-students",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261217-gossip-shaq-a-claus-25",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、慈善イベント「シャック・ア・クロース」25周年　子ども約600人にプレゼント",
+      "headlineEn": "Shaquille O'Neal marks 25 years of Shaq-a-Claus with gifts for nearly 600 kids",
+      "summary": "シャキール・オニールは12月16日、アトランタ近郊の小学校で慈善イベント「シャック・ア・クロース」の25周年を祝い、未就学児から小学5年生までの約600人に数千点のプレゼントを届けた。オニールは「母のアイデアとおもちゃを積んだトラックから始まった」と振り返った。",
+      "summaryEn": "Shaquille O'Neal celebrated 25 years of Shaq-a-Claus on Dec. 16 at an Atlanta-area elementary school, delivering thousands of gifts to nearly 600 pre-K through fifth-grade students. O'Neal said it started with his mother's idea and a U-Haul full of toys.",
+      "date": "2026-12-17",
+      "ts": "2026-12-17T06:17:00+09:00",
+      "sourceName": "WCIA (PR Newswire)",
+      "url": "https://www.wcia.com/business/press-releases/cision/20261216SF22562/a-slam-dunk-for-the-holidays-shaq-a-claus-scores-25-years-of-giving/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261216-rss-cavaliers-sinking-changes",
       "level": "rumor",
       "provisional": true,
