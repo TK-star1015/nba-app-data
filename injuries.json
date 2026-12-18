@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T02:45:00+09:00",
- "edition": "2026-12-18_12_45PM",
+ "updatedAt": "2026-12-19T03:00:00+09:00",
+ "edition": "2026-12-18_01_00PM",
  "teams": {
   "GSW": [
    {
@@ -631,6 +631,16 @@
     "lastSeen": "2026-12-17"
    }
   ],
+  "MIA": [
+   {
+    "name": "デイビオン・ミッチェル",
+    "nameEn": "Davion Mitchell",
+    "status": "Doubtful",
+    "reason": "Bilateral Hamstring Soreness",
+    "reasonJa": "両ハムストリングの痛み",
+    "lastSeen": "2026-12-19"
+   }
+  ],
   "LAL": [
    {
     "name": "ブロニー・ジェームズ",
@@ -672,8 +682,8 @@
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
     "lastSeen": "2026-12-19",
     "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
