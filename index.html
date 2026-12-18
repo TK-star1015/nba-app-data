@@ -2161,6 +2161,9 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-entry-title{display:block;font-size:15px;font-weight:700}
 .trade-entry-sub{display:block;font-size:12px;color:#707070;margin-top:1px}
 .trade-entry-chev{flex:none;font-size:18px;color:#707070}
+.trade-entry-latest{display:block;font-size:12px;line-height:1.45;color:var(--ink,#171717);margin-top:5px;padding-top:5px;border-top:1px solid var(--line,#E5E7EB)}
+.trade-entry-latest b{font-weight:700}
+.trade-entry-latest .d{color:#707070;font-variant-numeric:tabular-nums}
 </style>
 <style>
 /* ============================================================
@@ -2817,7 +2820,7 @@ html[data-fontsize="large"] .editor-take-body{font-size:16px}
   </button>
   <button type="button" class="trade-entry" id="tradeEntryBtn">
     <span class="trade-entry-chips"><span class="trade-entry-chip rumor" data-i18n="tradeEntryRumor">噂 26</span><span class="trade-entry-chip idea" data-i18n="tradeEntryIdea">案 6</span></span>
-    <span class="trade-entry-main"><span class="trade-entry-title" data-i18n="tradeEntryTitle">トレード噂・案</span><span class="trade-entry-sub" data-i18n="tradeEntrySub">各メディア別に主な32件。タップで開く</span></span>
+    <span class="trade-entry-main"><span class="trade-entry-title" data-i18n="tradeEntryTitle">トレード噂・案</span><span class="trade-entry-sub" data-i18n="tradeEntrySub">各メディア別に主な32件。タップで開く</span><span class="trade-entry-latest" id="tradeEntryLatest" hidden></span></span>
     <span class="trade-entry-chev" aria-hidden="true">›</span>
   </button>
 
@@ -5438,6 +5441,20 @@ function renderTradeEntry(){
   var r=document.querySelector(".trade-entry-chip.rumor"),i=document.querySelector(".trade-entry-chip.idea");
   if(r)r.textContent=(en?"Rumors ":"噂 ")+rc;
   if(i)i.textContent=(en?"Ideas ":"案 ")+ic;
+  var sub=document.querySelector(".trade-entry-sub");
+  if(sub)sub.textContent=en?("Top "+TRADE_ITEMS.length+" by media. Tap to open"):("各メディア別に主な"+TRADE_ITEMS.length+"件。タップで開く");
+  /* 入口窓に最新見出し（v207・サイト改善2/5）: 日付が最も新しい1件。
+     ENでは英見出しのあるものだけ（日本語fallback禁止） */
+  var lat=document.getElementById("tradeEntryLatest");
+  if(lat){
+    var sorted=TRADE_ITEMS.filter(function(it){return en?!!it[5]:!!it[4];}).slice().sort(function(a,b){return String(b[8]).localeCompare(String(a[8]));});
+    var t=sorted[0];
+    if(t){
+      var kind=t[3]==="idea"?(en?"Idea":"案"):(en?"Rumor":"噂");
+      lat.innerHTML="<b>"+(en?"Latest":"最新")+" ("+kind+")</b> <span class=\"d\">"+escapeHtml(t[2])+"</span> "+escapeHtml(en?t[5]:t[4]);
+      lat.hidden=false;
+    }else{lat.hidden=true;lat.innerHTML="";}
+  }
 }
 function renderTradePage(el){
   var en=(typeof state!=="undefined"&&state.lang==="en");
