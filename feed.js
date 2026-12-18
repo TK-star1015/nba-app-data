@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-deanthony-melton-out-raptors",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ディアンソニー・メルトン、19日（土）ラプターズ戦は欠場へ　左膝の痛み",
+   "headlineEn": "De'Anthony Melton out Friday at Raptors with left knee soreness",
+   "date": "2026-12-19",
+   "time": "07:15",
+   "ts": "2026-12-19T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウォリアーズのディアンソニー・メルトンは左膝の痛みのため、米金曜（日本時間19日土曜）のラプターズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。同じ試合でステフィン・カリー（右肘の炎症と痛み）は出場微妙のままとなっている（NBA公式インジャリーレポート米東部時間12月18日午後5時15分版）。離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors guard De'Anthony Melton has been downgraded from questionable to out for Friday's game at Toronto (Saturday JST) due to left knee soreness. Stephen Curry (right elbow inflammation and soreness) remains questionable for the same game in the NBA's official injury report (5:15 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+   "roomHeads": {
+    "GSW": "ディアンソニー・メルトン、19日（土）ラプターズ戦は欠場へ　左膝の痛み"
+   },
+   "roomHeadsEn": {
+    "GSW": "De'Anthony Melton out Friday at Raptors with left knee soreness"
+   }
+  },
+  {
    "id": "gh-20261219-devin-booker-committed-phoenix",
    "level": "reported",
    "teams": [
@@ -170,6 +194,23 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261219-gossip-angel-reese-carter-blue",
+   "level": "gossip",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.応援の全身ブルーコーデが話題",
+   "headlineEn": "Angel Reese's all-blue courtside look for Wendell Carter Jr. turns heads",
+   "summary": "エンジェル・リースはマジック戦で、恋人ウェンデル・カーターJr.の名前と背番号入りの全身ブルーの装いで観戦した。写真を投稿するとカーターJr.がコメントで称賛した。",
+   "summaryEn": "Angel Reese attended a Magic game in an all-blue outfit featuring boyfriend Wendell Carter Jr.'s name and jersey number. Carter Jr. praised the look in a comment on her post.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T03:03:41+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/us/wnba/news-wendell-carter-jr-can-t-hide-his-feelings-girlfriend-angel-reese-turns-heads-stunning-all-blue-courtside-look",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "id": "gh-20261219-wiggins-out-personal-mitchell-doubtful-clippers",
    "level": "official",
    "teams": [
@@ -289,6 +330,23 @@ window.NBA_FEED = {
    "summaryEn": "Heat forward Andrew Wiggins is averaging a career-low 8.5 points per game on 40.2% shooting, with head coach Erik Spoelstra citing both better usage and Wiggins' own assertiveness as keys. A local report examines the cap impact if Miami re-signs Davion Mitchell, on an expiring contract, at around $25 million per year. In Washington, Deandre Ayton and Tre Mann are outside the current rotation, but general manager Will Dawkins expressed confidence both will get chances to play. Atlanta is off to its best start in over a decade at 16-10, according to a local report."
   },
   {
+   "id": "gh-20261219-gossip-davion-mitchell-bikes",
+   "level": "gossip",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "デイビオン・ミッチェル、マイアミの子どもたちに自転車150台を贈る",
+   "headlineEn": "Davion Mitchell helps donate 150 bikes to Miami kids",
+   "summary": "デイビオン・ミッチェルはレストランチェーンと協力し、マイアミのボーイズ＆ガールズクラブへ自転車とヘルメット150セットを寄贈した。祖母が最初の自転車を買ってくれた思い出も明かした。",
+   "summaryEn": "Davion Mitchell teamed with a restaurant chain to donate 150 bicycles and helmets to the Boys & Girls Clubs of Miami-Dade. He also shared that his grandmother bought him his first bike.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T01:10:59+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/miami-heat/heat-davion-mitchell-raising-canes-bike-giveaway/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261218-moritz-wagner-probable-magic",
    "level": "official",
    "teams": [
@@ -333,40 +391,6 @@ window.NBA_FEED = {
    "summaryEn": "Nuggets head coach David Adelman called Aaron Gordon's departure a tough 24 hours, and Nikola Jokic said everybody was a little bit shocked. Jokic was optimistic about newcomers Rui Hachimura, Derrick Jones Jr. and Kris Dunn, saying Denver will be much more versatile defensively. Cameron Johnson, on an expiring $23.1 million contract, said he thought he would be the one traded rather than Gordon and remains a candidate to be moved before the February 11 deadline. Some rival executives also believe the Nuggets will try to continue cutting costs."
   },
   {
-   "id": "gh-20261219-gossip-davion-mitchell-bikes",
-   "level": "gossip",
-   "teams": [
-    "MIA"
-   ],
-   "headline": "デイビオン・ミッチェル、マイアミの子どもたちに自転車150台を贈る",
-   "headlineEn": "Davion Mitchell helps donate 150 bikes to Miami kids",
-   "summary": "デイビオン・ミッチェルはレストランチェーンと協力し、マイアミのボーイズ＆ガールズクラブへ自転車とヘルメット150セットを寄贈した。祖母が最初の自転車を買ってくれた思い出も明かした。",
-   "summaryEn": "Davion Mitchell teamed with a restaurant chain to donate 150 bicycles and helmets to the Boys & Girls Clubs of Miami-Dade. He also shared that his grandmother bought him his first bike.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T01:10:59+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/miami-heat/heat-davion-mitchell-raising-canes-bike-giveaway/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-angel-reese-carter-blue",
-   "level": "gossip",
-   "teams": [
-    "ORL"
-   ],
-   "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.応援の全身ブルーコーデが話題",
-   "headlineEn": "Angel Reese's all-blue courtside look for Wendell Carter Jr. turns heads",
-   "summary": "エンジェル・リースはマジック戦で、恋人ウェンデル・カーターJr.の名前と背番号入りの全身ブルーの装いで観戦した。写真を投稿するとカーターJr.がコメントで称賛した。",
-   "summaryEn": "Angel Reese attended a Magic game in an all-blue outfit featuring boyfriend Wendell Carter Jr.'s name and jersey number. Carter Jr. praised the look in a comment on her post.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T03:03:41+09:00",
-   "sourceName": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/us/wnba/news-wendell-carter-jr-can-t-hide-his-feelings-girlfriend-angel-reese-turns-heads-stunning-all-blue-courtside-look",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
    "id": "gh-20261218-rss-yahoo-mvp-rankings",
    "level": "rumor",
    "provisional": true,
@@ -404,6 +428,58 @@ window.NBA_FEED = {
    "top": false,
    "summary": "Yahoo Sportsが、2月11日のトレード期限を2か月後に控えて最もプレッシャーのかかるチームを分析した。76ersが期限前に動くかに加え、取引で順位を上げられる他の4チームを挙げている。",
    "summaryEn": "Yahoo Sports analyzes the NBA teams facing the most pressure two months before the Feb. 11 trade deadline, asking whether the 76ers will make a move and naming four other teams that could improve their standings with deals."
+  },
+  {
+   "id": "gh-20261218-gossip-lebron-hole-in-one-golf",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズ、人生初のホールインワンに「一生ゴルファーだ。完全にハマった」",
+   "headlineEn": "LeBron James on first hole-in-one: 'I'm in for life now. I'm toast'",
+   "summary": "レブロン・ジェームズはフロリダのゴルフ場で人生初のホールインワンを達成し、グラント・ヒルとアッシャーが祝福する映像が話題になった。試合後に「一生ゴルファーだ。完全にハマってしまった」と笑い、Instagramでは「LeAce James」と名乗った。",
+   "summaryEn": "LeBron James recorded his first hole-in-one at a Florida golf course, with Grant Hill and Usher celebrating behind him in the viral clip. He later said, 'I'm in for life now. I'm toast,' and introduced himself on Instagram as 'LeAce James.'",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T18:33:48+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/basketball/news-the-game-has-grabbed-me-by-the-throat-lebron-james-makes-feelings-clear-golfing-after-first-ever-hole-in-one",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
+   "level": "gossip",
+   "teams": [
+    "POR",
+    "IND"
+   ],
+   "headline": "ジャ・モラント、ペイサーズファンの「インディアナは銃のオープンキャリーOK、来てくれ」に大笑い",
+   "headlineEn": "Ja Morant laughs at Pacers fan's 'open carry in Indiana' recruiting pitch",
+   "summary": "ペイサーズのファンがジャ・モラントに「インディアナは銃のオープンキャリーがOKだ。ペイサーズに来てくれ」と呼びかけ、過去の銃関連の出場停止に触れる冗談にモラントは笑顔で笑って応じた。その様子を収めた映像が拡散した。",
+   "summaryEn": "A Pacers fan yelled to Ja Morant, 'It's open carry in Indiana, Ja! Come to the Pacers,' joking about his past gun-related suspensions. Morant broke into a wide smile and laughed, and the courtside clip went viral.",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T17:12:38+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/indiana-pacers/ja-morant-reacts-at-fan-pitch/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261218-gossip-maxey-edgecombe-fight-rumor",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "タイリース・マクシー、VJ・エッジコムとの喧嘩説を笑って否定「どっちが勝ったか本人に聞いて」",
+   "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'Ask him who won'",
+   "summary": "タイリース・マクシーは、VJ・エッジコムと喧嘩したという噂について「オーランドに負けた後、飛行機で2時間隣同士でずっと笑っていた。帰宅したら喧嘩したことになっていた」と語った。「次にVJに会ったら、どっちが勝ったか聞いてみて」と冗談も飛ばした。",
+   "summaryEn": "Tyrese Maxey dismissed rumors of a fight with VJ Edgecombe, saying the two sat next to each other on the plane after losing to Orlando and laughed the entire two hours. He joked, 'When y'all see VJ next, ask him who won our fight.'",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T16:35:53+09:00",
+   "sourceName": "TalkBasket",
+   "url": "https://www.talkbasket.net/234878-tyrese-maxey-addresses-vj-edgecombe-fight-rumors",
+   "genre": "舞台裏",
+   "top": false
   },
   {
    "id": "gh-20261218-embiid-not-getting-traded",
@@ -497,6 +573,25 @@ window.NBA_FEED = {
    ]
   },
   {
+   "id": "gh-20261218-gossip-draymond-jokic-morant-head",
+   "level": "gossip",
+   "teams": [
+    "GSW",
+    "DEN",
+    "POR"
+   ],
+   "headline": "ドレイモンド・グリーン、ニコラ・ヨキッチの頭つかみに「絶対にやってはいけないこと」",
+   "headlineEn": "Draymond Green calls Nikola Jokic's head grab of Ja Morant a major no-no",
+   "summary": "ドレイモンド・グリーンは自身の番組で、ニコラ・ヨキッチがジャ・モラントの後頭部をつかんだ場面について「絶対にやってはいけないこと」と指摘した。モラントが「息子のように扱われた」と感じたのも当然だという見方を示した。",
+   "summaryEn": "On his show, Draymond Green called Nikola Jokic grabbing the back of Ja Morant's head a major no-no. He said Morant was right to feel treated like a son in that moment.",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T12:36:31+09:00",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/nba/a-black-man-and-his-head-draymond-green-weighs-in-on-nikola-jokic-and-ja-morants-heated-altercation-12480986",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261218-pacers-blazers-preseason-china-2027",
    "level": "reported",
    "teams": [
@@ -559,6 +654,24 @@ window.NBA_FEED = {
      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/aaron-nesmith-scores-team-high-22-points-in-loss"
     }
    ]
+  },
+  {
+   "id": "gh-20261218-gossip-lendeborg-hated-durant-warriors",
+   "level": "gossip",
+   "teams": [
+    "GSW",
+    "HOU"
+   ],
+   "headline": "ヤクセル・レンデボルグ「昔はウォリアーズが大嫌いだった。なぜケビン・デュラントまで必要なんだ」",
+   "headlineEn": "Yaxel Lendeborg: 'I hated the Warriors. Why the hell do you need Kevin Durant?'",
+   "summary": "ヤクセル・レンデボルグはポッドキャストで、子どもの頃はウォリアーズが大嫌いだったと明かした。「今はこのチームが大好きだ。でも当時は『もう十分強いのに、なぜケビン・デュラントまで必要なんだ』と思っていた」と語った。",
+   "summaryEn": "Yaxel Lendeborg said on a podcast that he hated the Warriors growing up. 'I'm on the team now. I love the Warriors, but back then it was like, you guys are already great, why the hell do you need Kevin Durant?' he said.",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T10:57:55+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-hated-kevin-durant-warriors/",
+   "genre": "舞台裏",
+   "top": false
   },
   {
    "id": "gh-20261218-tyler-herro-questionable-suns-right-foot",
@@ -928,6 +1041,24 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261218-gossip-pierce-kobe-truth",
+   "level": "gossip",
+   "teams": [
+    "BOS",
+    "LAL"
+   ],
+   "headline": "ポール・ピアース、コービー・ブライアント発言への批判に「真実は真実。なぜみんな黙ってる」",
+   "headlineEn": "Paul Pierce fires back at Kobe Bryant critics: 'Truth is truth'",
+   "summary": "ポール・ピアースは、コービー・ブライアントとの対戦で最初の10年は自分が上回っていたという発言への批判に対し、Xで「なぜみんな黙ってる。真実は真実だ」と反論した。ピアースはブライアントの40得点級の試合について「タフな40点だった。彼の怒りを感じたことはなかった」と語っている。",
+   "summaryEn": "Paul Pierce responded on X to criticism of his claim that he got the better of Kobe Bryant in his first 10 years, writing, 'Why everyone so quiet now truth is truth.' Pierce said Bryant's 40-point games against Boston were tough ones and he never felt his wrath.",
+   "date": "2026-12-18",
+   "ts": "2026-12-18T03:53:36+09:00",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/nba/truth-is-truth-paul-pierce-fires-back-at-kobe-bryant-critics-12480270",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261218-feature-nba-qatar-preseason-fos",
    "level": "feature",
    "teams": [],
@@ -1075,177 +1206,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "NBAは、ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントに各2.5万ドルの罰金を科したと発表した。両者は16日（水）のポートランド戦第4クォーター残り2分45秒に小競り合いを起こし、ブレイザーズのベンチ付近までなだれ込んで退場となっていた。ヨキッチについては、その直前にモラントを蹴ったプレーにフレグラント・ファウル1が遡及して認定された。",
    "summaryEn": "The NBA fined Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant $25,000 each for their involvement in an on-court altercation during Tuesday's game in Portland. The two grabbed and shoved one another with 2:45 left in the fourth quarter, spilling into the Blazers' bench area before both were ejected. Jokic was also retroactively assessed a flagrant foul 1 for kicking Morant below the belt moments earlier."
-  },
-  {
-   "id": "gh-20261218-gossip-lebron-hole-in-one-golf",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "レブロン・ジェームズ、人生初のホールインワンに「一生ゴルファーだ。完全にハマった」",
-   "headlineEn": "LeBron James on first hole-in-one: 'I'm in for life now. I'm toast'",
-   "summary": "レブロン・ジェームズはフロリダのゴルフ場で人生初のホールインワンを達成し、グラント・ヒルとアッシャーが祝福する映像が話題になった。試合後に「一生ゴルファーだ。完全にハマってしまった」と笑い、Instagramでは「LeAce James」と名乗った。",
-   "summaryEn": "LeBron James recorded his first hole-in-one at a Florida golf course, with Grant Hill and Usher celebrating behind him in the viral clip. He later said, 'I'm in for life now. I'm toast,' and introduced himself on Instagram as 'LeAce James.'",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T18:33:48+09:00",
-   "sourceName": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/basketball/news-the-game-has-grabbed-me-by-the-throat-lebron-james-makes-feelings-clear-golfing-after-first-ever-hole-in-one",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
-   "level": "gossip",
-   "teams": [
-    "POR",
-    "IND"
-   ],
-   "headline": "ジャ・モラント、ペイサーズファンの「インディアナは銃のオープンキャリーOK、来てくれ」に大笑い",
-   "headlineEn": "Ja Morant laughs at Pacers fan's 'open carry in Indiana' recruiting pitch",
-   "summary": "ペイサーズのファンがジャ・モラントに「インディアナは銃のオープンキャリーがOKだ。ペイサーズに来てくれ」と呼びかけ、過去の銃関連の出場停止に触れる冗談にモラントは笑顔で笑って応じた。その様子を収めた映像が拡散した。",
-   "summaryEn": "A Pacers fan yelled to Ja Morant, 'It's open carry in Indiana, Ja! Come to the Pacers,' joking about his past gun-related suspensions. Morant broke into a wide smile and laughed, and the courtside clip went viral.",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T17:12:38+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/indiana-pacers/ja-morant-reacts-at-fan-pitch/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-maxey-edgecombe-fight-rumor",
-   "level": "gossip",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "タイリース・マクシー、VJ・エッジコムとの喧嘩説を笑って否定「どっちが勝ったか本人に聞いて」",
-   "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'Ask him who won'",
-   "summary": "タイリース・マクシーは、VJ・エッジコムと喧嘩したという噂について「オーランドに負けた後、飛行機で2時間隣同士でずっと笑っていた。帰宅したら喧嘩したことになっていた」と語った。「次にVJに会ったら、どっちが勝ったか聞いてみて」と冗談も飛ばした。",
-   "summaryEn": "Tyrese Maxey dismissed rumors of a fight with VJ Edgecombe, saying the two sat next to each other on the plane after losing to Orlando and laughed the entire two hours. He joked, 'When y'all see VJ next, ask him who won our fight.'",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T16:35:53+09:00",
-   "sourceName": "TalkBasket",
-   "url": "https://www.talkbasket.net/234878-tyrese-maxey-addresses-vj-edgecombe-fight-rumors",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-lendeborg-hated-durant-warriors",
-   "level": "gossip",
-   "teams": [
-    "GSW",
-    "HOU"
-   ],
-   "headline": "ヤクセル・レンデボルグ「昔はウォリアーズが大嫌いだった。なぜケビン・デュラントまで必要なんだ」",
-   "headlineEn": "Yaxel Lendeborg: 'I hated the Warriors. Why the hell do you need Kevin Durant?'",
-   "summary": "ヤクセル・レンデボルグはポッドキャストで、子どもの頃はウォリアーズが大嫌いだったと明かした。「今はこのチームが大好きだ。でも当時は『もう十分強いのに、なぜケビン・デュラントまで必要なんだ』と思っていた」と語った。",
-   "summaryEn": "Yaxel Lendeborg said on a podcast that he hated the Warriors growing up. 'I'm on the team now. I love the Warriors, but back then it was like, you guys are already great, why the hell do you need Kevin Durant?' he said.",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T10:57:55+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-hated-kevin-durant-warriors/",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-pierce-kobe-truth",
-   "level": "gossip",
-   "teams": [
-    "BOS",
-    "LAL"
-   ],
-   "headline": "ポール・ピアース、コービー・ブライアント発言への批判に「真実は真実。なぜみんな黙ってる」",
-   "headlineEn": "Paul Pierce fires back at Kobe Bryant critics: 'Truth is truth'",
-   "summary": "ポール・ピアースは、コービー・ブライアントとの対戦で最初の10年は自分が上回っていたという発言への批判に対し、Xで「なぜみんな黙ってる。真実は真実だ」と反論した。ピアースはブライアントの40得点級の試合について「タフな40点だった。彼の怒りを感じたことはなかった」と語っている。",
-   "summaryEn": "Paul Pierce responded on X to criticism of his claim that he got the better of Kobe Bryant in his first 10 years, writing, 'Why everyone so quiet now truth is truth.' Pierce said Bryant's 40-point games against Boston were tough ones and he never felt his wrath.",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T03:53:36+09:00",
-   "sourceName": "NDTV Sports",
-   "url": "https://sports.ndtv.com/us/nba/truth-is-truth-paul-pierce-fires-back-at-kobe-bryant-critics-12480270",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-coby-white-toy-drive",
-   "level": "gossip",
-   "teams": [
-    "CHA"
-   ],
-   "headline": "コービー・ホワイト、子ども約1700人に玩具2万点　シャーロットでホリデー慈善イベント",
-   "headlineEn": "Coby White gives out 20,000 toys to about 1,700 kids in Charlotte holiday drive",
-   "summary": "コービー・ホワイトは自身の財団とTrina's Kids Foundationと連携し、スペクトラム・センターで玩具配布イベントを開催した。6〜12歳の地元の子ども約1700人が集まり、玩具2万点が配られた。",
-   "summaryEn": "Coby White and the Coby White Family Foundation partnered with Trina's Kids Foundation for a toy drive at the Spectrum Center. About 1,700 Charlotte-area kids ages six to 12 attended, and 20,000 toys were given out.",
-   "date": "2026-12-18",
-   "sourceName": "Rookie Wire",
-   "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/18/hornets-point-guard-coby-white-puts-on-holiday-toy-drive-in-charlotte/93292070007/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-tatum-deuce-fry",
-   "level": "gossip",
-   "teams": [
-    "BOS"
-   ],
-   "headline": "ジェイソン・テイタム、息子デュース君のポテトを断って親子の一幕が拡散",
-   "headlineEn": "Jayson Tatum turns down son Deuce's french fry in viral pregame moment",
-   "summary": "ウィザーズ戦前、ジェイソン・テイタムはサイドラインで息子のデュース君と握手とハグを交わした。デュース君が差し出したフライドポテトをテイタムが断る一幕が、NBA公式アカウントでも紹介され話題になった。",
-   "summaryEn": "Before the Wizards game, Jayson Tatum greeted his son Deuce on the sideline with a handshake and a hug. Deuce offered him a french fry, Tatum turned it down, and the moment was shared by the NBA's official account.",
-   "date": "2026-12-18",
-   "sourceName": "NESN",
-   "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-jarrett-allen-community",
-   "level": "gossip",
-   "teams": [
-    "CLE"
-   ],
-   "headline": "ジャレット・アレン、地域貢献賞の11月受賞者に　子どもたちのSTEM学習を支援",
-   "headlineEn": "Jarrett Allen named November Community Assist Award winner for STEM work with kids",
-   "summary": "ジャレット・アレンがNBA Caresボブ・レイニア・コミュニティ・アシスト賞の11月受賞者に選ばれた。クリーブランドの子どもたちへのSTEM学習の機会づくりや家族支援が評価され、関連団体へそれぞれ1万ドルが寄付される。",
-   "summaryEn": "Jarrett Allen was named the November winner of the NBA Cares Bob Lanier Community Assist Award. He was recognized for expanding STEM learning opportunities for Cleveland students and supporting local families, with $10,000 donations to two organizations.",
-   "date": "2026-12-18",
-   "sourceName": "NBPA",
-   "url": "https://nbpa.com/news/cleveland-cavaliers-jarrett-allen-named-nba-cares-bob-lanier-community-assist-award-november-winner",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-metta-lebron-statue",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "メタ・ワールド・ピース「レブロン・ジェームズに銅像を」レイカーズでの功績を主張",
-   "headlineEn": "Metta World Peace says LeBron James deserves a Lakers statue",
-   "summary": "メタ・ワールド・ピースがポッドキャストで、レブロン・ジェームズはレイカーズで成し遂げたことから銅像に値すると語った。バブルでの優勝も含め、銅像を建てるべきだという主張だ。",
-   "summaryEn": "Metta World Peace said on a podcast that LeBron James deserves a statue for what he did with the Lakers, pointing to the championship won in the bubble.",
-   "date": "2026-12-18",
-   "sourceName": "New York Post",
-   "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261218-gossip-draymond-jokic-morant-head",
-   "level": "gossip",
-   "teams": [
-    "GSW",
-    "DEN",
-    "POR"
-   ],
-   "headline": "ドレイモンド・グリーン、ニコラ・ヨキッチの頭つかみに「絶対にやってはいけないこと」",
-   "headlineEn": "Draymond Green calls Nikola Jokic's head grab of Ja Morant a major no-no",
-   "summary": "ドレイモンド・グリーンは自身の番組で、ニコラ・ヨキッチがジャ・モラントの後頭部をつかんだ場面について「絶対にやってはいけないこと」と指摘した。モラントが「息子のように扱われた」と感じたのも当然だという見方を示した。",
-   "summaryEn": "On his show, Draymond Green called Nikola Jokic grabbing the back of Ja Morant's head a major no-no. He said Morant was right to feel treated like a son in that moment.",
-   "date": "2026-12-18",
-   "ts": "2026-12-18T12:36:31+09:00",
-   "sourceName": "NDTV Sports",
-   "url": "https://sports.ndtv.com/us/nba/a-black-man-and-his-head-draymond-green-weighs-in-on-nikola-jokic-and-ja-morants-heated-altercation-12480986",
-   "genre": "ドロドロ",
-   "top": false
   },
   {
    "id": "gh-20261217-brad-stevens-celtics-extension",
@@ -2376,22 +2336,6 @@ window.NBA_FEED = {
    "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
   },
   {
-   "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
-   "level": "feature",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
-   "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
-   "date": "2026-12-15",
-   "sourceName": "USA TODAY",
-   "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
-   "category": "話題",
-   "top": false,
-   "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
-   "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
-  },
-  {
    "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
    "level": "reported",
    "teams": [
@@ -2672,6 +2616,104 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
   },
   {
+   "date": "2026-11-17",
+   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+   "id": "gh-20261117-feature-tatum-cover",
+   "level": "feature",
+   "sourceName": "Boardroom",
+   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
+   "teams": [
+    "BOS"
+   ],
+   "time": "01:02",
+   "top": false,
+   "ts": "2026-11-17T01:02:14+09:00",
+   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261218-gossip-coby-white-toy-drive",
+   "level": "gossip",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "コービー・ホワイト、子ども約1700人に玩具2万点　シャーロットでホリデー慈善イベント",
+   "headlineEn": "Coby White gives out 20,000 toys to about 1,700 kids in Charlotte holiday drive",
+   "summary": "コービー・ホワイトは自身の財団とTrina's Kids Foundationと連携し、スペクトラム・センターで玩具配布イベントを開催した。6〜12歳の地元の子ども約1700人が集まり、玩具2万点が配られた。",
+   "summaryEn": "Coby White and the Coby White Family Foundation partnered with Trina's Kids Foundation for a toy drive at the Spectrum Center. About 1,700 Charlotte-area kids ages six to 12 attended, and 20,000 toys were given out.",
+   "date": "2026-12-18",
+   "sourceName": "Rookie Wire",
+   "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/18/hornets-point-guard-coby-white-puts-on-holiday-toy-drive-in-charlotte/93292070007/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261218-gossip-tatum-deuce-fry",
+   "level": "gossip",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "ジェイソン・テイタム、息子デュース君のポテトを断って親子の一幕が拡散",
+   "headlineEn": "Jayson Tatum turns down son Deuce's french fry in viral pregame moment",
+   "summary": "ウィザーズ戦前、ジェイソン・テイタムはサイドラインで息子のデュース君と握手とハグを交わした。デュース君が差し出したフライドポテトをテイタムが断る一幕が、NBA公式アカウントでも紹介され話題になった。",
+   "summaryEn": "Before the Wizards game, Jayson Tatum greeted his son Deuce on the sideline with a handshake and a hug. Deuce offered him a french fry, Tatum turned it down, and the moment was shared by the NBA's official account.",
+   "date": "2026-12-18",
+   "sourceName": "NESN",
+   "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261218-gossip-jarrett-allen-community",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ジャレット・アレン、地域貢献賞の11月受賞者に　子どもたちのSTEM学習を支援",
+   "headlineEn": "Jarrett Allen named November Community Assist Award winner for STEM work with kids",
+   "summary": "ジャレット・アレンがNBA Caresボブ・レイニア・コミュニティ・アシスト賞の11月受賞者に選ばれた。クリーブランドの子どもたちへのSTEM学習の機会づくりや家族支援が評価され、関連団体へそれぞれ1万ドルが寄付される。",
+   "summaryEn": "Jarrett Allen was named the November winner of the NBA Cares Bob Lanier Community Assist Award. He was recognized for expanding STEM learning opportunities for Cleveland students and supporting local families, with $10,000 donations to two organizations.",
+   "date": "2026-12-18",
+   "sourceName": "NBPA",
+   "url": "https://nbpa.com/news/cleveland-cavaliers-jarrett-allen-named-nba-cares-bob-lanier-community-assist-award-november-winner",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261218-gossip-metta-lebron-statue",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "メタ・ワールド・ピース「レブロン・ジェームズに銅像を」レイカーズでの功績を主張",
+   "headlineEn": "Metta World Peace says LeBron James deserves a Lakers statue",
+   "summary": "メタ・ワールド・ピースがポッドキャストで、レブロン・ジェームズはレイカーズで成し遂げたことから銅像に値すると語った。バブルでの優勝も含め、銅像を建てるべきだという主張だ。",
+   "summaryEn": "Metta World Peace said on a podcast that LeBron James deserves a statue for what he did with the Lakers, pointing to the championship won in the bubble.",
+   "date": "2026-12-18",
+   "sourceName": "New York Post",
+   "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
+   "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
+   "level": "feature",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
+   "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
+   "date": "2026-12-15",
+   "sourceName": "USA TODAY",
+   "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
+   "category": "話題",
+   "top": false,
+   "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
+   "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
+  },
+  {
    "date": "2026-11-25",
    "genre": "キラキラ",
    "headline": "八村塁、テレ朝「木梨憲武のスポーツKING！」に初出演　1月2日放送",
@@ -2703,24 +2745,6 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "date": "2026-11-17",
-   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
-   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
-   "id": "gh-20261117-feature-tatum-cover",
-   "level": "feature",
-   "sourceName": "Boardroom",
-   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
-   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
-   "teams": [
-    "BOS"
-   ],
-   "time": "01:02",
-   "top": false,
-   "ts": "2026-11-17T01:02:14+09:00",
-   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
-   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
   }
  ],
  "retracted": [
@@ -2778,6 +2802,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T06:07:57+09:00",
+ "updatedAt": "2026-12-19T07:24:44+09:00",
  "version": 1
 };
