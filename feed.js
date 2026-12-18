@@ -2901,6 +2901,25 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+  },
+  {
+   "id": "gh-20261219-rss-wolves-notes-ball-lyles-finch",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ラメロ・ボール、足首捻挫で7試合欠場から復帰後も好調　17アシストでキャリアハイ／トレイ・ライルズ、スモールボールセンターで今季最多21得点／クリス・フィンチHC、最優秀コーチ候補との地元紙の見方",
+   "headlineEn": "LaMelo Ball sharp since returning from seven-game ankle absence, career-high 17 assists / Trey Lyles scores season-high 21 as small-ball center / Chris Finch making Coach of the Year case, local columnist argues",
+   "date": "2026-12-19",
+   "time": "03:55",
+   "ts": "2026-12-19T03:55:47+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/wolves-notes-ball-hyland-shannon-lyles-finch.html",
+   "category": "分析",
+   "top": false,
+   "summary": "ティンバーウルブズのラメロ・ボールは足首の捻挫で7試合を欠場した後、復帰2試合で29得点7アシスト、キャリアハイの17アシストと好調を維持している。アンソニー・エドワーズが膝の手術からの回復で引き続き欠場する中でもチームは20勝8敗で、ボーンズ・ハイランドはフルメンバーでの戦いに期待を示した。ジョアン・ベリンガーの欠場でスモールボールセンターを務めたトレイ・ライルズは今季最多21得点を記録し、クリス・フィンチHCは最優秀コーチ候補に値すると地元紙が論じている。",
+   "summaryEn": "Timberwolves guard LaMelo Ball has looked sharp in two games back from a seven-game absence with a sprained ankle, posting 29 points and seven assists, then a career-high 17 assists. Minnesota is 20-8 despite Anthony Edwards still recovering from knee surgery, and Bones Hyland said he cannot wait to see the roster at full strength. Trey Lyles scored a season-high 21 points as a small-ball center with Joan Beringer sidelined, and a local columnist argues head coach Chris Finch is making a strong Coach of the Year case."
   }
  ],
  "retracted": [
@@ -2958,6 +2977,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T03:30:00+09:00",
+ "updatedAt": "2026-12-19T04:06:09+09:00",
  "version": 1
 };
