@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T07:15:00+09:00",
- "edition": "2026-12-18_05_15PM",
+ "updatedAt": "2026-12-19T07:30:00+09:00",
+ "edition": "2026-12-18_05_30PM",
  "teams": {
   "GSW": [
    {
@@ -51,6 +51,14 @@
   ],
   "TOR": [
    {
+    "name": "ジェイミソン・バトル",
+    "nameEn": "Jamison Battle",
+    "status": "Out",
+    "reason": "Low Back Tightness",
+    "reasonJa": "腰の張り",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "カワイ・レナード",
     "nameEn": "Kawhi Leonard",
     "status": "Out",
@@ -85,22 +93,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   },
-   {
-    "name": "コリン・マリー＝ボイルズ",
-    "nameEn": "Collin Murray-Boyles",
-    "status": "Questionable",
-    "reason": "Left Shin / Tibia Contusion",
-    "reasonJa": "左すね・脛骨の打撲",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ジェイミソン・バトル",
-    "nameEn": "Jamison Battle",
-    "status": "Questionable",
-    "reason": "Low Back Tightness",
-    "reasonJa": "腰の張り",
-    "lastSeen": "2026-12-19"
    }
   ],
   "NYK": [
