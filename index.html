@@ -2173,6 +2173,10 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-result-note{font-size:12px;color:#707070;margin:6px 0 0}
 .trade-team-row{display:flex;gap:6px;overflow-x:auto;padding:2px 0 6px;margin-top:4px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .trade-team-row .trade-team-chip{flex:none}
+.trade-done-head{font-size:12px;font-weight:700;letter-spacing:.04em;margin:22px 0 6px;color:var(--sub,#707070)}
+.trade-done-row{display:flex;gap:8px;align-items:baseline;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line,#E5E7EB);padding:7px 0;font:inherit;font-size:14px;line-height:1.45;color:inherit;cursor:pointer}
+.trade-done-kind{flex:0 0 auto;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:#171717;color:#fff}
+.trade-done-teams{color:#707070;font-size:12px}
 </style>
 <style>
 /* ============================================================
@@ -5494,6 +5498,27 @@ function renderTradePage(el){
       html+='<div class="trade-rumor-row"><span class="trade-rumor-date">'+escapeHtml(it[2])+'</span><span class="trade-rumor-kind'+(it[3]==="idea"?" idea":"")+'">'+(it[3]==="idea"?(en?"Idea":"案"):(en?"Rumor":"噂"))+'</span><a href="'+escapeHtml(it[6])+'" target="_blank" rel="noopener">'+escapeHtml(en?it[5]:it[4])+(it[1]?' <span style="color:#707070">('+escapeHtml(it[1])+')</span>':'')+'</a></div>';
     });
   });
+  /* 成立済みトレード自動表示（v210・サイト改善5/5）: trades.json（GH_TRADES）を
+     そのまま流用し、タップで既存の内訳シートを開く。全部タブの時だけ出し、
+     検索・チーム絞り込みは噂/案と同じ条件で効かせる */
+  if(TRADE_FILTER==="all"){
+    var _done=(typeof tradeListAll==="function"?tradeListAll():[]).map(function(tr,ix){return {tr:tr,ix:ix};}).filter(function(o){
+      var tr=o.tr,title=en?tr.titleEn:tr.title;
+      if(!title)return false;
+      if(TRADE_TEAM!=="all"&&!tr.teams.some(function(tm){return tm.team===TRADE_TEAM;}))return false;
+      var q=String(TRADE_QUERY||"").trim().toLowerCase().replace(/[\s・]/g,"");
+      if(q){var hay=((tr.title||"")+" "+(tr.titleEn||"")+" "+tr.teams.map(function(tm){return tm.team;}).join(" ")).toLowerCase().replace(/[\s・]/g,"");if(hay.indexOf(q)<0)return false;}
+      return true;
+    }).sort(function(a,b){return String(b.tr.date).localeCompare(String(a.tr.date));});
+    if(_done.length){
+      html+='<div class="trade-done-head">'+(en?"Completed trades":"成立済みトレード")+' ('+_done.length+')</div>';
+      _done.forEach(function(o){
+        var tr=o.tr,dm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(tr.date||"");
+        var disp=dm?(dm[2]+"/"+dm[3]):escapeHtml(tr.date||"");
+        html+='<button type="button" class="trade-done-row" data-done-idx="'+o.ix+'"><span class="trade-rumor-date">'+disp+'</span><span class="trade-done-kind">'+(en?"Done":"成立")+'</span><span>'+escapeHtml(en?tr.titleEn:tr.title)+' <span class="trade-done-teams">('+tr.teams.map(function(tm){return escapeHtml(tm.team);}).join(" / ")+')</span></span></button>';
+      });
+    }
+  }
   if(TRADE_QUERY||TRADE_TEAM!=="all"){
     var _n=TRADE_ITEMS.filter(function(it){return (TRADE_FILTER==="all"||it[3]===TRADE_FILTER)&&(en?!!it[5]:!!it[4])&&tradeQueryMatch(it)&&(TRADE_TEAM==="all"||(it[7]||[]).indexOf(TRADE_TEAM)>=0)}).length;
     var _cond=[];if(TRADE_TEAM!=="all")_cond.push(TRADE_TEAM);if(TRADE_QUERY)_cond.push(en?("\""+escapeHtml(TRADE_QUERY)+"\""):("「"+escapeHtml(TRADE_QUERY)+"」"));
@@ -5507,6 +5532,7 @@ function renderTradePage(el){
   if(_sc)_sc.onclick=function(){TRADE_QUERY="";renderTradePage(el);var n=el.querySelector("#tradeSearchInput");if(n)n.focus();};
   Array.prototype.forEach.call(el.querySelectorAll("[data-tf]"),function(b){b.onclick=function(){TRADE_FILTER=b.getAttribute("data-tf");renderTradePage(el)}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-tteam]"),function(b){b.onclick=function(){TRADE_TEAM=b.getAttribute("data-tteam");renderTradePage(el)}});
+  Array.prototype.forEach.call(el.querySelectorAll("[data-done-idx]"),function(b){b.onclick=function(){try{openTradeSheet(parseInt(b.getAttribute("data-done-idx"),10),b,0);}catch(e){}}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-media]"),function(b){b.onclick=function(){var m=b.getAttribute("data-media");TRADE_CLOSED[m]=!TRADE_CLOSED[m];renderTradePage(el)}});
   var _ta=el.querySelector("#tradeToggleAll");if(_ta)_ta.onclick=function(){var anyOpen=media.some(function(m){return !TRADE_CLOSED[m]});media.forEach(function(m){TRADE_CLOSED[m]=anyOpen});renderTradePage(el)};
 }
@@ -5751,6 +5777,7 @@ function refreshGithubTrades(){
     GH_TRADES=conv;
     saveTradeCache(conv);
     try{renderTrades();}catch(e){}
+    try{renderEditorColumn();}catch(e){}
   }).catch(function(){});
 }
 function fmtUSD(n){
