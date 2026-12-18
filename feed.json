@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261218-tyler-herro-questionable-suns-right-foot",
+   "level": "official",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "タイラー・ヒーロー、19日（土）サンズ戦は出場微妙へ　右足の痛み",
+   "headlineEn": "Tyler Herro questionable Friday vs. Suns with right foot soreness",
+   "date": "2026-12-18",
+   "time": "09:00",
+   "ts": "2026-12-18T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-17_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "バックスのタイラー・ヒーローは右足の痛みのため、米金曜（日本時間19日土曜）のサンズ戦は出場微妙（クエスチョナブル）としてNBA公式インジャリーレポート（米東部時間12月17日午後7時版）に新規掲載された。離脱期間や復帰見通しはレポートに示されていない。",
+   "summaryEn": "Bucks guard Tyler Herro has been newly listed as questionable for Friday's game against the Suns (Saturday JST) due to right foot soreness in the NBA's official injury report (7:00 p.m. ET edition, Dec. 17). The report does not give a timeline for his return.",
+   "roomHeads": {
+    "MIL": "タイラー・ヒーロー、19日（土）サンズ戦は出場微妙へ　右足の痛み"
+   },
+   "roomHeadsEn": {
+    "MIL": "Tyler Herro questionable Friday vs. Suns with right foot soreness"
+   }
+  },
+  {
    "id": "gh-20261218-jaylen-brown-dean-wade-available-mavericks",
    "level": "official",
    "teams": [
@@ -3103,6 +3127,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-18T08:34:42+09:00",
+ "updatedAt": "2026-12-18T09:04:16+09:00",
  "version": 1
 }
