@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-18T14:00:00+09:00",
- "edition": "2026-12-18_12_00AM",
+ "updatedAt": "2026-12-19T00:30:00+09:00",
+ "edition": "2026-12-18_10_30AM",
  "teams": {
   "GSW": [
    {
@@ -10,7 +10,7 @@
     "status": "Out",
     "reason": "Right ACL Repair / Surgery",
     "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Recovering from a torn right ACL; expected back around Jan. 15 (ESPN estimate)"
    },
@@ -20,7 +20,7 @@
     "status": "Out",
     "reason": "Left Patellar Tendon Repair / Surgery",
     "reasonJa": "左膝蓋腱の修復手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
    },
@@ -30,7 +30,7 @@
     "status": "Questionable",
     "reason": "Left Knee Soreness",
     "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ドレイモンド・グリーン",
@@ -38,7 +38,7 @@
     "status": "Questionable",
     "reason": "Left Abdominal Injury Management",
     "reasonJa": "左腹部の負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ステフィン・カリー",
@@ -46,7 +46,7 @@
     "status": "Questionable",
     "reason": "Right Elbow Inflammation / Soreness",
     "reasonJa": "右肘の炎症・痛み",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "TOR": [
@@ -56,7 +56,7 @@
     "status": "Out",
     "reason": "Left Knee Surgery",
     "reasonJa": "左膝の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
     "outlookEn": "Not expected to return before Dec. 26 at Orlando"
    },
@@ -74,7 +74,7 @@
     "status": "Out",
     "reason": "Right Knee Contusion / Bone Bruise",
     "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "トレイス・ジャクソン＝デイビス",
@@ -82,7 +82,7 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
    },
@@ -92,7 +92,7 @@
     "status": "Questionable",
     "reason": "Left Shin / Tibia Contusion",
     "reasonJa": "左すね・脛骨の打撲",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ジェイミソン・バトル",
@@ -100,7 +100,7 @@
     "status": "Questionable",
     "reason": "Low Back Tightness",
     "reasonJa": "腰の張り",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "NYK": [
@@ -110,7 +110,7 @@
     "status": "Out",
     "reason": "Right Plantar Fasciitis",
     "reasonJa": "右足底筋膜炎",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "マイルズ・マクブライド",
@@ -118,7 +118,7 @@
     "status": "Out",
     "reason": "Left Athletic Pubalgia",
     "reasonJa": "左運動性恥骨痛",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "モハメド・ディアワラ",
@@ -126,7 +126,7 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "WAS": [
@@ -136,7 +136,7 @@
     "status": "Out",
     "reason": "Left ACL Repair / Surgery",
     "reasonJa": "左前十字靭帯の修復手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after surgery to repair a torn left ACL"
    },
@@ -146,7 +146,7 @@
     "status": "Out",
     "reason": "Right Foot Surgery",
     "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "足の負傷で数か月の離脱、復帰は2月25日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
    },
@@ -156,7 +156,7 @@
     "status": "Out",
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "OKC": [
@@ -166,7 +166,7 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ケイソン・ウォレス",
@@ -174,7 +174,7 @@
     "status": "Out",
     "reason": "Left Shoulder Surgery",
     "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左肩の手術で、再評価はレギュラーシーズン終盤（2027年4月頃）の見通し",
     "outlookEn": "Had left shoulder surgery; to be re-evaluated near the end of the regular season (around April 2027)"
    },
@@ -184,7 +184,7 @@
     "status": "Out",
     "reason": "Right Knee/ Injury Recovery",
     "reasonJa": "右膝の負傷（回復中）",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "少なくとも8〜10週間の離脱で、復帰は1月2日頃以降の見通し",
     "outlookEn": "Out at least 8-10 weeks; expected back around Jan. 2 or later"
    },
@@ -202,7 +202,7 @@
     "status": "Out",
     "reason": "Left Ankle Surgery",
     "reasonJa": "左足首の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左腓骨の骨折の手術で、再評価はレギュラーシーズン終盤（2027年4月頃）の見通し",
     "outlookEn": "Had surgery to repair a fractured left fibula; to be re-evaluated before the end of the regular season (around April 2027)"
    },
@@ -220,7 +220,7 @@
     "status": "Out",
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
    }
@@ -232,7 +232,7 @@
     "status": "Out",
     "reason": "Left Calf Injury Management",
     "reasonJa": "左ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "コン・カニップル",
@@ -240,7 +240,7 @@
     "status": "Out",
     "reason": "Left Hamstring Strain",
     "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "個人練習に移行も復帰時期は未定、復帰は12月18日頃の見通し（ESPN推定）",
     "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 18 (ESPN estimate)"
    }
@@ -252,7 +252,7 @@
     "status": "Out",
     "reason": "Low Back Stress Reaction",
     "reasonJa": "腰の疲労反応",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
    }
@@ -264,7 +264,7 @@
     "status": "Out",
     "reason": "Right Knee Tendinopathy",
     "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
    },
@@ -274,7 +274,7 @@
     "status": "Out",
     "reason": "Right Knee Arthroscopy",
     "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝関節鏡手術（11月18日）後、12月16日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
    },
@@ -284,7 +284,7 @@
     "status": "Doubtful",
     "reason": "Left Adductor Strain",
     "reasonJa": "左内転筋の肉離れ",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ポール・リード",
@@ -292,7 +292,7 @@
     "status": "Doubtful",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "アイザイア・ジョー",
@@ -300,7 +300,7 @@
     "status": "Questionable",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "ORL": [
@@ -318,7 +318,7 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左足首捻挫で12月20〜23日頃に再評価、復帰は12月23日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around Dec. 20-23 with a left ankle sprain; expected back around Dec. 23 (ESPN estimate)"
    },
@@ -328,7 +328,7 @@
     "status": "Out",
     "reason": "Left Ankle injury recovery",
     "reasonJa": "左足首の負傷（回復中）",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
    },
@@ -338,7 +338,7 @@
     "status": "Out",
     "reason": "Left Knee Injury Management",
     "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ノア・ペンダ",
@@ -346,7 +346,7 @@
     "status": "Out",
     "reason": "Right Partially torn hamstring",
     "reasonJa": "右ハムストリングの部分断裂",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右ハムストリング部分断裂で、復帰は12月16日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 16 with a partially torn right hamstring (ESPN estimate)"
    },
@@ -356,7 +356,7 @@
     "status": "Out",
     "reason": "Right High Ankle Sprain",
     "reasonJa": "右足首の高位捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "復帰時期は未定、12月23日頃の見通し（ESPN推定）",
     "outlookEn": "No timetable to return; expected back around Dec. 23 (ESPN estimate)"
    }
@@ -376,7 +376,7 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "1月27日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Jan. 27"
    },
@@ -389,14 +389,12 @@
     "lastSeen": "2026-12-15"
    },
    {
-    "name": "モリッツ・ワグナー",
-    "nameEn": "Moritz Wagner",
-    "status": "Probable",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-18",
-    "outlook": "復帰は12月18日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected to return around Dec. 18 (ESPN estimate)"
+    "name": "エゴール・デミン",
+    "nameEn": "Egor Demin",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-19"
    }
   ],
   "UTA": [
@@ -406,7 +404,7 @@
     "status": "Out",
     "reason": "Right Adductor Strain",
     "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ジョシュ・グリーン",
@@ -414,7 +412,7 @@
     "status": "Out",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "CHI": [
@@ -424,7 +422,7 @@
     "status": "Out",
     "reason": "Right Metacarpal Fracture",
     "reasonJa": "右中手骨の骨折",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "管理下の接触練習は許可され、約2週間後（12月30日頃）に再評価の見通し（12月17日、ブルズ発表）",
     "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
    },
@@ -442,7 +440,7 @@
     "status": "Probable",
     "reason": "Left Neck Stiffness / Soreness",
     "reasonJa": "左首の張り・痛み",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "SAS": [
@@ -452,7 +450,7 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右ハムストリング肉離れで数週間の離脱、復帰は1月6日頃の見通し（ESPN推定）",
     "outlookEn": "Expected to miss several weeks with a right hamstring strain; expected back around Jan. 6 (ESPN estimate)"
    },
@@ -462,7 +460,7 @@
     "status": "Out",
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝の手術後、復帰時期は未定で週単位の離脱継続。復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Without a return timetable after right knee surgery and considered week-to-week; expected back around Jan. 1 (ESPN estimate)"
    },
@@ -472,7 +470,7 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右ハムストリング肉離れで少なくとも数週間の離脱、復帰は1月1日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least a few weeks with a right hamstring strain; expected back around Jan. 1 (ESPN estimate)"
    },
@@ -500,7 +498,7 @@
     "status": "Questionable",
     "reason": "Low Back Spasms",
     "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "MEM": [
@@ -510,7 +508,7 @@
     "status": "Out",
     "reason": "Right Medial Ankle Sprain",
     "reasonJa": "右足首内側の捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "12月21日頃に再評価",
     "outlookEn": "To be re-evaluated around Dec. 21"
    },
@@ -518,11 +516,11 @@
     "name": "GGジャクソン",
     "nameEn": "GG Jackson",
     "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture",
-    "reasonJa": "左第5中足骨の骨折",
-    "lastSeen": "2026-12-18",
-    "outlook": "左足の手術で、再評価は1月18日頃の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 18 after left foot surgery"
+    "reason": "Left 5th Metatarsal",
+    "reasonJa": "左第5中足骨の負傷",
+    "lastSeen": "2026-12-19",
+    "outlook": "左足の手術で、再評価は約3か月後の2月中旬頃の見通し",
+    "outlookEn": "To be re-evaluated in mid-February, about three months after left foot surgery"
    },
    {
     "name": "カリム・ロペス",
@@ -530,7 +528,7 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "リッチー・ソーンダース",
@@ -538,7 +536,7 @@
     "status": "Out",
     "reason": "Right Knee Surgery",
     "reasonJa": "右膝の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝の手術で、再評価は1月18日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated around Jan. 18 after right knee surgery (ESPN estimate)"
    },
@@ -548,7 +546,7 @@
     "status": "Out",
     "reason": "Right Hamstring Strain",
     "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 3 (ESPN estimate)"
    },
@@ -558,7 +556,7 @@
     "status": "Doubtful",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "セドリック・カワード",
@@ -594,7 +592,7 @@
     "status": "Out",
     "reason": "Right Knee Injury Management",
     "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
    },
@@ -604,7 +602,7 @@
     "status": "Out",
     "reason": "Left Rotator Cuff Surgery",
     "reasonJa": "左回旋筋腱板の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
     "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
    },
@@ -624,7 +622,7 @@
     "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "キャメロン・カー",
@@ -640,7 +638,7 @@
     "status": "Questionable",
     "reason": "Right Calf Contusion",
     "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "MIN": [
@@ -650,7 +648,7 @@
     "status": "Out",
     "reason": "Right Knee Arthroscopy",
     "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
    },
@@ -660,7 +658,7 @@
     "status": "Out",
     "reason": "Right Achilles Tendon Repair / Surgery",
     "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
    },
@@ -670,7 +668,7 @@
     "status": "Out",
     "reason": "Left Knee Sprain",
     "reasonJa": "左膝の捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左膝後方関節包捻挫で7〜10日後に再評価、少なくとも4試合欠場の見込み",
     "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
    },
@@ -680,7 +678,7 @@
     "status": "Questionable",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ジョナサン・クミンガ",
@@ -688,7 +686,7 @@
     "status": "Questionable",
     "reason": "Right Foot Inflammation / Soreness",
     "reasonJa": "右足の炎症・痛み",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "テレンス・シャノンJr.",
@@ -696,7 +694,7 @@
     "status": "Questionable",
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "PHX": [
@@ -706,7 +704,7 @@
     "status": "Out",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "コア・ピート",
@@ -714,7 +712,7 @@
     "status": "Out",
     "reason": "Left Ankle Boney Edema",
     "reasonJa": "左足首の骨浮腫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "マーク・ウィリアムズ",
@@ -722,7 +720,7 @@
     "status": "Out",
     "reason": "Left Shoulder Surgery",
     "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    },
@@ -732,7 +730,7 @@
     "status": "Questionable",
     "reason": "Cervical Thoracic Sprain",
     "reasonJa": "頸部・胸部の捻挫",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "MIL": [
@@ -742,7 +740,7 @@
     "status": "Out",
     "reason": "Left Ankle Inflammation",
     "reasonJa": "左足首の炎症",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "マイルズ・ターナー",
@@ -750,7 +748,7 @@
     "status": "Out",
     "reason": "Right MCL Sprain",
     "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
     "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
    },
@@ -760,7 +758,7 @@
     "status": "Doubtful",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "タイラー・ヒーロー",
@@ -768,7 +766,7 @@
     "status": "Questionable",
     "reason": "Right Foot Soreness",
     "reasonJa": "右足の痛み",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "カイル・クーズマ",
@@ -776,7 +774,7 @@
     "status": "Probable",
     "reason": "Right Adductor Injury Management",
     "reasonJa": "右内転筋の負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "SAC": [
@@ -786,7 +784,7 @@
     "status": "Out",
     "reason": "Right Achilles Tendon Repair / Surgery",
     "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2026-12-18",
+    "lastSeen": "2026-12-19",
     "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after right Achilles surgery"
    },
@@ -796,7 +794,7 @@
     "status": "Out",
     "reason": "Left Ankle Injury Management",
     "reasonJa": "左足首の負傷（経過観察）",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ザック・ラビーン",
@@ -816,7 +814,7 @@
     "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "カルロ・マトコビッチ",
@@ -824,7 +822,7 @@
     "status": "Out",
     "reason": "Left Achilles Tendinitis",
     "reasonJa": "左アキレス腱の腱炎",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    },
    {
     "name": "ブライス・マクゴーウェンズ",
@@ -832,7 +830,7 @@
     "status": "Questionable",
     "reason": "Flu-Like Symptoms",
     "reasonJa": "インフルエンザ様症状",
-    "lastSeen": "2026-12-18"
+    "lastSeen": "2026-12-19"
    }
   ],
   "DAL": [
