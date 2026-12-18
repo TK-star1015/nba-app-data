@@ -1,6 +1,36 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-essengue-adams-kennard-out",
+   "level": "official",
+   "teams": [
+    "CHI",
+    "HOU",
+    "PHX"
+   ],
+   "headline": "ノア・エッセング、19日（土）スパーズ戦は欠場へ　左首のこわばり／痛み／スティーブン・アダムズ、19日（土）グリズリーズ戦は欠場へ　腰の痙攣／ルーク・ケナード、19日（土）バックス戦は欠場へ　頸胸部捻挫",
+   "headlineEn": "Noa Essengue out Friday at Spurs with left neck stiffness/soreness / Steven Adams out Friday at Grizzlies with low back spasms / Luke Kennard out Friday at Bucks with cervical thoracic sprain",
+   "date": "2026-12-19",
+   "time": "08:45",
+   "ts": "2026-12-19T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブルズのノア・エッセングは左首のこわばり／痛みのため、米金曜（日本時間19日土曜）のスパーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。\nロケッツのスティーブン・アダムズは腰の痙攣のため、米金曜（日本時間19日土曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。\nサンズのルーク・ケナードは頸胸部の捻挫のため、米金曜（日本時間19日土曜）のバックス戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Bulls forward Noa Essengue has been downgraded from questionable to out for Friday's game at San Antonio (Saturday JST) due to left neck stiffness/soreness. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nRockets center Steven Adams has been downgraded from questionable to out for Friday's game at Memphis (Saturday JST) due to low back spasms. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nSuns guard Luke Kennard has been downgraded from questionable to out for Friday's game at Milwaukee (Saturday JST) due to a cervical thoracic sprain. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "CHI": "ノア・エッセング、19日（土）スパーズ戦は欠場へ　左首のこわばり／痛み",
+    "HOU": "スティーブン・アダムズ、19日（土）グリズリーズ戦は欠場へ　腰の痙攣",
+    "PHX": "ルーク・ケナード、19日（土）バックス戦は欠場へ　頸胸部捻挫"
+   },
+   "roomHeadsEn": {
+    "CHI": "Noa Essengue out Friday at Spurs with left neck stiffness/soreness",
+    "HOU": "Steven Adams out Friday at Grizzlies with low back spasms",
+    "PHX": "Luke Kennard out Friday at Bucks with cervical thoracic sprain"
+   }
+  },
+  {
    "id": "gh-20261219-stephen-curry-available-raptors-right-elbow",
    "level": "official",
    "teams": [
@@ -3098,6 +3128,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T08:34:34+09:00",
+ "updatedAt": "2026-12-19T08:54:15+09:00",
  "version": 1
 };
