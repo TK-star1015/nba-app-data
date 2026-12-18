@@ -3008,6 +3008,59 @@ window.NBA_FEED = {
       "top": false,
       "summary": "レイカーズのルカ・ドンチッチは平均36得点、7リバウンド、8アシストを記録し、ユーセージ率はNBA史上3番目に高い水準にある。ESPNは、このプレースタイルを持続できるかどうかだけでなく、レイカーズがそれを望むべきかどうかを検証している。",
       "summaryEn": "Lakers star Luka Doncic is averaging 36 points, seven rebounds and eight assists, with the third-highest usage rate in NBA history. ESPN examines whether he can sustain playing this way and whether the Lakers should even want him to."
+    },
+    {
+      "id": "gh-20261218-gossip-draymond-jokic-morant-head",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "DEN",
+        "POR"
+      ],
+      "headline": "ドレイモンド・グリーン、ニコラ・ヨキッチの頭つかみに「絶対にやってはいけないこと」",
+      "headlineEn": "Draymond Green calls Nikola Jokic's head grab of Ja Morant a major no-no",
+      "summary": "ドレイモンド・グリーンは自身の番組で、ニコラ・ヨキッチがジャ・モラントの後頭部をつかんだ場面について「絶対にやってはいけないこと」と指摘した。モラントが「息子のように扱われた」と感じたのも当然だという見方を示した。",
+      "summaryEn": "On his show, Draymond Green called Nikola Jokic grabbing the back of Ja Morant's head a major no-no. He said Morant was right to feel treated like a son in that moment.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T12:36:31+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/a-black-man-and-his-head-draymond-green-weighs-in-on-nikola-jokic-and-ja-morants-heated-altercation-12480986",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-davion-mitchell-bikes",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "デイビオン・ミッチェル、マイアミの子どもたちに自転車150台を贈る",
+      "headlineEn": "Davion Mitchell helps donate 150 bikes to Miami kids",
+      "summary": "デイビオン・ミッチェルはレストランチェーンと協力し、マイアミのボーイズ＆ガールズクラブへ自転車とヘルメット150セットを寄贈した。祖母が最初の自転車を買ってくれた思い出も明かした。",
+      "summaryEn": "Davion Mitchell teamed with a restaurant chain to donate 150 bicycles and helmets to the Boys & Girls Clubs of Miami-Dade. He also shared that his grandmother bought him his first bike.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T01:10:59+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/miami-heat/heat-davion-mitchell-raising-canes-bike-giveaway/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-angel-reese-carter-blue",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.応援の全身ブルーコーデが話題",
+      "headlineEn": "Angel Reese's all-blue courtside look for Wendell Carter Jr. turns heads",
+      "summary": "エンジェル・リースはマジック戦で、恋人ウェンデル・カーターJr.の名前と背番号入りの全身ブルーの装いで観戦した。写真を投稿するとカーターJr.がコメントで称賛した。",
+      "summaryEn": "Angel Reese attended a Magic game in an all-blue outfit featuring boyfriend Wendell Carter Jr.'s name and jersey number. Carter Jr. praised the look in a comment on her post.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T03:03:41+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-wendell-carter-jr-can-t-hide-his-feelings-girlfriend-angel-reese-turns-heads-stunning-all-blue-courtside-look",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
