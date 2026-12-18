@@ -6,8 +6,8 @@
    "date": "2026-12-18",
    "title": "トレード資産の指名権を全件見直しました",
    "titleEn": "Draft picks in trade assets fully rechecked",
-   "body": "「全チームのサラリー・資産・ルール」の指名権を、全30チーム・2027〜2033年の全420件、3サイトで照らし合わせて見直しました。保護条件や行き先の細部を修正し、自前の指名権が手元にない年には赤い×を付けるようにしました。表示が古いままのときは、アプリを一度閉じて開き直してください。",
-   "bodyEn": "Draft picks under every team's salary, assets and rules were rechecked across three sources — all 420 entries for 30 teams, 2027–2033. Protection terms and destinations were corrected, and years where a team does not hold its own pick now show a red ×. If things look out of date, close and reopen the app."
+   "body": "「全チームのサラリー・資産・ルール」の指名権を、全30チーム・2027〜2033年の全420件、3サイトで照らし合わせて見直しました。保護条件や行き先の細部を修正し、その年の指名権が全くない場合には赤い×を付けるようにしました。表示が古いままのときは、アプリを一度閉じて開き直してください。",
+   "bodyEn": "Draft picks under every team's salary, assets and rules were rechecked across three sources — all 420 entries for 30 teams, 2027–2033. Protection terms and destinations were corrected, and rounds where a team holds no pick at all now show a red ×. If things look out of date, close and reopen the app."
   },
   {
    "id": "n20261217-trade-page",
