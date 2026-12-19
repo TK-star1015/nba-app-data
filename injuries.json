@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T03:30:00+09:00",
- "edition": "2026-12-19_01_30PM",
+ "updatedAt": "2026-12-20T04:00:00+09:00",
+ "edition": "2026-12-19_02_00PM",
  "teams": {
   "POR": [
    {
@@ -203,6 +203,66 @@
     "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
    }
   ],
+  "CHI": [
+   {
+    "name": "ケイレブ・ウィルソン",
+    "nameEn": "Caleb Wilson",
+    "status": "Out",
+    "reason": "Right Metacarpal Fracture",
+    "reasonJa": "右中手骨の骨折",
+    "lastSeen": "2026-12-20",
+    "outlook": "管理下の接触練習は許可され、約2週間後（12月30日頃）に再評価の見通し（12月17日、ブルズ発表）",
+    "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
+   },
+   {
+    "name": "ジェイレン・スミス",
+    "nameEn": "Jalen Smith",
+    "status": "Doubtful",
+    "reason": "Left Calf Tightness / Soreness",
+    "reasonJa": "左ふくらはぎの張り・痛み",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ノア・エッセング",
+    "nameEn": "Noa Essengue",
+    "status": "Questionable",
+    "reason": "Left Pelvic Contusion",
+    "reasonJa": "左骨盤の打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ノーマン・パウエル",
+    "nameEn": "Norman Powell",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "トレ・ジョーンズ",
+    "nameEn": "Tre Jones",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ジョシュ・ギディ",
+    "nameEn": "Josh Giddey",
+    "status": "Probable",
+    "reason": "Left Shoulder Inflammation / Soreness",
+    "reasonJa": "左肩の炎症・痛み",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "パトリック・ウィリアムズ",
+    "nameEn": "Patrick Williams",
+    "status": "Probable",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-20"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -239,6 +299,14 @@
     "lastSeen": "2026-12-20"
    },
    {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Out",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-20"
+   },
+   {
     "name": "トビ・ラワル",
     "nameEn": "Tobi Lawal",
     "status": "Out",
@@ -247,17 +315,9 @@
     "lastSeen": "2026-12-18"
    },
    {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Doubtful",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-20"
-   },
-   {
     "name": "セルヒオ・デ・ラレア",
     "nameEn": "Sergio de Larrea",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-20"
@@ -613,34 +673,6 @@
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
     "lastSeen": "2026-12-19"
-   }
-  ],
-  "CHI": [
-   {
-    "name": "ケイレブ・ウィルソン",
-    "nameEn": "Caleb Wilson",
-    "status": "Out",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
-    "lastSeen": "2026-12-19",
-    "outlook": "管理下の接触練習は許可され、約2週間後（12月30日頃）に再評価の見通し（12月17日、ブルズ発表）",
-    "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
-   },
-   {
-    "name": "ノア・エッセング",
-    "nameEn": "Noa Essengue",
-    "status": "Out",
-    "reason": "Left Neck Stiffness / Soreness",
-    "reasonJa": "左首の張り・痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ノーマン・パウエル",
-    "nameEn": "Norman Powell",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-14"
    }
   ],
   "SAS": [
