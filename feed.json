@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261220-bulls-mavericks-injury-report-giddey-probable-biberovic-out",
+   "level": "official",
+   "teams": [
+    "CHI",
+    "DAL"
+   ],
+   "headline": "ブルズ、20日（日）マーベリックス戦はジョシュ・ギディとパトリック・ウィリアムズが出場見込み、トレ・ジョーンズとノーマン・パウエルは体調不良でクエスチョナブル／マーベリックスのタリク・ビベロビッチは欠場へ",
+   "headlineEn": "Bulls: Josh Giddey, Patrick Williams probable Sunday vs Mavericks; Tre Jones, Norman Powell questionable (illness) / Mavericks' Tarik Biberovic ruled out",
+   "date": "2026-12-20",
+   "time": "04:00",
+   "ts": "2026-12-20T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_02_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "米土曜（日本時間20日日曜）のブルズ対マーベリックス戦に向け、ブルズはジョシュ・ギディ（左肩の炎症・痛み）とパトリック・ウィリアムズ（右ハムストリング肉離れ）が出場見込み、トレ・ジョーンズとノーマン・パウエルは体調不良でクエスチョナブル、ジェイレン・スミス（左ふくらはぎの張り・痛み）は出場困難、ノア・エッセング（左骨盤打撲）はクエスチョナブル、ケイレブ・ウィルソン（右中手骨骨折）は欠場と掲載された。マーベリックスはタリク・ビベロビッチ（右かかとの滑液包炎）が欠場へ格下げされ、セルヒオ・デ・ラレア（右膝捻挫）は出場困難となった。NBA公式インジャリーレポート（米東部時間12月19日午後2時版）に基づく。",
+   "summaryEn": "For Saturday's Bulls-Mavericks game (Sunday JST), Chicago lists Josh Giddey (left shoulder inflammation/soreness) and Patrick Williams (right hamstring strain) as probable, Tre Jones and Norman Powell as questionable due to illness, Jalen Smith (left calf tightness/soreness) as doubtful, Noa Essengue (left pelvic contusion) as questionable, and Caleb Wilson (right metacarpal fracture) as out. Dallas ruled Tarik Biberovic (right heel bursitis) out and listed Sergio de Larrea (right knee sprain) as doubtful. The update comes from the NBA's official injury report (2:00 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "CHI": "ブルズ、20日（日）マーベリックス戦はジョシュ・ギディとパトリック・ウィリアムズが出場見込み、トレ・ジョーンズとノーマン・パウエルは体調不良でクエスチョナブル、ジェイレン・スミスは出場困難、ノア・エッセングもクエスチョナブル",
+    "DAL": "マーベリックス、20日（日）ブルズ戦はタリク・ビベロビッチが欠場へ、セルヒオ・デ・ラレアは出場困難に"
+   },
+   "roomHeadsEn": {
+    "CHI": "Bulls: Josh Giddey, Patrick Williams probable Sunday vs Mavericks; Tre Jones, Norman Powell questionable (illness), Jalen Smith doubtful, Noa Essengue questionable",
+    "DAL": "Mavericks: Tarik Biberovic ruled out Sunday vs Bulls, Sergio de Larrea doubtful"
+   }
+  },
+  {
    "id": "gh-20261220-brandon-miller-probable-blazers-concussion",
    "level": "official",
    "teams": [
@@ -2910,6 +2937,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T03:41:53+09:00",
+ "updatedAt": "2026-12-20T04:05:54+09:00",
  "version": 1
 }
