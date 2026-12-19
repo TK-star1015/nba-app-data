@@ -2880,6 +2880,26 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+  },
+  {
+   "id": "gh-20261220-pacers-blake-wesley-non-guaranteed",
+   "level": "reported",
+   "teams": [
+    "IND"
+   ],
+   "headline": "ペイサーズ、ブレイク・ウェスリーと非保証のベテラン最低給契約　ハリバートン離脱でバックコート補強",
+   "headlineEn": "Pacers sign Blake Wesley to non-guaranteed veteran minimum deal amid Haliburton absence",
+   "date": "2026-12-20",
+   "time": "03:52",
+   "ts": "2026-12-20T03:52:47+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html",
+   "reporter": "Tony East",
+   "category": "契約",
+   "top": false,
+   "minor": true,
+   "summary": "インディアナ・ペイサーズがフリーエージェントのガード、ブレイク・ウェスリーと契約したとリック・カーライルHCが記者団に明かし、契約は日割り計算のベテラン最低給で非保証だとTony East記者が伝えた。タイリース・ハリバートンが左ハムストリングの肉離れ再発で少なくとも3週間離脱するなか、ウェスリーが標準契約15人目の枠を埋める。",
+   "summaryEn": "The Indiana Pacers have signed free agent guard Blake Wesley, head coach Rick Carlisle told reporters, with Tony East reporting the deal is a prorated, non-guaranteed veteran minimum contract. Wesley fills Indiana's 15th standard roster spot while Tyrese Haliburton is set to miss at least three weeks after aggravating a left hamstring strain."
   }
  ],
  "retracted": [
@@ -2937,6 +2957,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T04:05:54+09:00",
+ "updatedAt": "2026-12-20T04:07:25+09:00",
  "version": 1
 };
