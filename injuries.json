@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T06:30:00+09:00",
- "edition": "2026-12-19_04_30PM",
+ "updatedAt": "2026-12-20T07:00:00+09:00",
+ "edition": "2026-12-19_05_00PM",
  "teams": {
   "POR": [
    {
@@ -441,6 +441,24 @@
     "lastSeen": "2026-12-15"
    }
   ],
+  "HOU": [
+   {
+    "name": "フレッド・バンブリート",
+    "nameEn": "Fred VanVleet",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "スティーブン・アダムズ",
+    "nameEn": "Steven Adams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-20"
+   }
+  ],
   "TOR": [
    {
     "name": "カワイ・レナード",
@@ -503,6 +521,36 @@
     "lastSeen": "2026-12-20"
    }
   ],
+  "SAC": [
+   {
+    "name": "ベン・シモンズ",
+    "nameEn": "Ben Simmons",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
+    "outlookEn": "Out for the season after right Achilles surgery"
+   },
+   {
+    "name": "キーガン・マレー",
+    "nameEn": "Keegan Murray",
+    "status": "Out",
+    "reason": "Left Ankle Injury Management",
+    "reasonJa": "左足首の負傷（経過観察）",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ザック・ラビーン",
+    "nameEn": "Zach LaVine",
+    "status": "Out",
+    "reason": "Right Patellofemoral Pain Syndrome",
+    "reasonJa": "右膝蓋大腿の痛み",
+    "lastSeen": "2026-12-11",
+    "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
+    "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
+   }
+  ],
   "MIA": [
    {
     "name": "デイビオン・ミッチェル",
@@ -510,6 +558,24 @@
     "status": "Probable",
     "reason": "Bilateral Hamstring Soreness",
     "reasonJa": "両ハムストリングの痛み",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "UTA": [
+   {
+    "name": "ダリン・ピーターソン",
+    "nameEn": "Darryn Peterson",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ジョシュ・グリーン",
+    "nameEn": "Josh Green",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
     "lastSeen": "2026-12-20"
    }
   ],
@@ -523,6 +589,40 @@
     "lastSeen": "2026-12-20",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "カルロ・マトコビッチ",
+    "nameEn": "Karlo Matkovic",
+    "status": "Out",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "トレンドン・ワトフォード",
+    "nameEn": "Trendon Watford",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ブライス・マクゴーウェンズ",
+    "nameEn": "Bryce McGowens",
+    "status": "Probable",
+    "reason": "Flu-Like Symptoms",
+    "reasonJa": "インフルエンザ様症状",
+    "lastSeen": "2026-12-20"
    }
   ],
   "BOS": [
@@ -727,24 +827,6 @@
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
    }
   ],
-  "UTA": [
-   {
-    "name": "ダリン・ピーターソン",
-    "nameEn": "Darryn Peterson",
-    "status": "Out",
-    "reason": "Right Adductor Strain",
-    "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ジョシュ・グリーン",
-    "nameEn": "Josh Green",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-19"
-   }
-  ],
   "SAS": [
    {
     "name": "ディアロン・フォックス",
@@ -783,24 +865,6 @@
     "reason": "Left Calf Injury Management",
     "reasonJa": "左ふくらはぎの負傷（経過観察）",
     "lastSeen": "2026-12-17"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "フレッド・バンブリート",
-    "nameEn": "Fred VanVleet",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "スティーブン・アダムズ",
-    "nameEn": "Steven Adams",
-    "status": "Out",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-19"
    }
   ],
   "MEM": [
@@ -1008,62 +1072,6 @@
     "status": "Out",
     "reason": "Right Foot Soreness",
     "reasonJa": "右足の痛み",
-    "lastSeen": "2026-12-19"
-   }
-  ],
-  "SAC": [
-   {
-    "name": "ベン・シモンズ",
-    "nameEn": "Ben Simmons",
-    "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
-    "outlookEn": "Out for the season after right Achilles surgery"
-   },
-   {
-    "name": "キーガン・マレー",
-    "nameEn": "Keegan Murray",
-    "status": "Out",
-    "reason": "Left Ankle Injury Management",
-    "reasonJa": "左足首の負傷（経過観察）",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ザック・ラビーン",
-    "nameEn": "Zach LaVine",
-    "status": "Out",
-    "reason": "Right Patellofemoral Pain Syndrome",
-    "reasonJa": "右膝蓋大腿の痛み",
-    "lastSeen": "2026-12-11",
-    "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
-    "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Out",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ブライス・マクゴーウェンズ",
-    "nameEn": "Bryce McGowens",
-    "status": "Out",
-    "reason": "Flu-Like Symptoms",
-    "reasonJa": "インフルエンザ様症状",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "カルロ・マトコビッチ",
-    "nameEn": "Karlo Matkovic",
-    "status": "Out",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2026-12-19"
    }
   ],
