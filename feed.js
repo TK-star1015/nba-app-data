@@ -1,59 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261219-gossip-kyshawn-george-fan-knicks-gear",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "NYK"
-      ],
-      "headline": "キーショーン・ジョージ、チケットを渡した相手がニックスグッズで来場「試合前から腹が立った」",
-      "headlineEn": "Kyshawn George: fan he gave a ticket to showed up in Knicks gear — 'got me pissed'",
-      "summary": "キーショーン・ジョージはニックス戦後、「チケットを渡した相手がニックスのグッズを着て来た。試合開始時点から腹が立った」と明かした。ジョージは18得点に加え、ブザーでジェイレン・ブランソンのシュートをブロックし、ウィザーズの108-105の勝利に貢献した。",
-      "summaryEn": "Kyshawn George said after the Knicks game: 'I gave a ticket to someone at the game, and he came with Knicks gear on. So, that kinda got me pissed at the start of the game.' George scored 18 points and blocked Jalen Brunson at the buzzer in Washington's 108-105 win.",
-      "date": "2026-12-19",
-      "ts": "2026-12-19T22:39:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/washington-wizards/kyshawn-george-reveals-fan-betrayal-after-game-saving-block-against-knicks",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261219-gossip-luka-doncic-wolves-crowd-love-hate",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "MIN"
-      ],
-      "headline": "ルカ・ドンチッチ、敵地ミネソタの観客に手を振ってお別れ「愛憎関係。野次が自分を奮い立たせる」",
-      "headlineEn": "Luka Doncic waves goodbye to Minnesota crowd: 'love/hate relationship... just keeps building me up'",
-      "summary": "ルカ・ドンチッチは42得点を挙げたティンバーウルブズ戦の終盤、3ポイントを決めた後にホーム観客へ手を振ってお別れした。試合後は「この観客とは愛憎関係。野次は多いけどリーグ最高の観客の一つで、自分を奮い立たせてくれる」と語った。",
-      "summaryEn": "After a late three in his 42-point game against the Timberwolves, Luka Doncic waved goodbye to the home crowd. He later said: 'I think we have a love/hate relationship in this crowd. There's a lot of trash talking in this crowd, but it's one of the best crowds in the league... just keeps building me up.'",
-      "date": "2026-12-19",
-      "ts": "2026-12-19T17:30:00+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/luka-don-i-opens-up-about-love-hate-relationship-with-hostile-timberwolves-fans-after-lakers-win-12486580",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261219-gossip-bones-hyland-ref-shove",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "LAL"
-      ],
-      "headline": "ボーンズ・ハイランド、仲裁に入った審判を突き飛ばす　顔を押さえて倒れる審判にSNSでツッコミ殺到",
-      "headlineEn": "Bones Hyland shoves referee trying to separate scuffle; fans mock official's reaction",
-      "summary": "ボーンズ・ハイランドはザイア・ウィリアムズとの小競り合いの最中、仲裁に入った審判インテ・ファンを両手で突き飛ばした。審判は顔を押さえて片膝をつき、SNSでは「顔には触れていない」など反応へのツッコミが相次いだ。両選手にはテクニカルファウルが宣告された。",
-      "summaryEn": "During a scuffle with Ziaire Williams, Bones Hyland shoved referee Intae Hwang, who had stepped in to separate them. Hwang grabbed his face and went down to one knee, drawing mockery on social media, including 'Why is the ref holding his face? Didn't even touch him there.' Both players received technical fouls.",
-      "date": "2026-12-19",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/bones-hyland-referee-shove-fans-react/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
       "level": "rumor",
       "provisional": true,
@@ -1148,6 +1095,59 @@ window.NBA_FEED = {
       "summaryEn": "Nuggets head coach David Adelman called Aaron Gordon's departure a tough 24 hours, and Nikola Jokic said everybody was a little bit shocked. Jokic was optimistic about newcomers Rui Hachimura, Derrick Jones Jr. and Kris Dunn, saying Denver will be much more versatile defensively. Cameron Johnson, on an expiring $23.1 million contract, said he thought he would be the one traded rather than Gordon and remains a candidate to be moved before the February 11 deadline. Some rival executives also believe the Nuggets will try to continue cutting costs."
     },
     {
+      "id": "gh-20261219-gossip-kyshawn-george-fan-knicks-gear",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "NYK"
+      ],
+      "headline": "キーショーン・ジョージ、チケットを渡した相手がニックスグッズで来場「試合前から腹が立った」",
+      "headlineEn": "Kyshawn George: fan he gave a ticket to showed up in Knicks gear — 'got me pissed'",
+      "summary": "キーショーン・ジョージはニックス戦後、「チケットを渡した相手がニックスのグッズを着て来た。試合開始時点から腹が立った」と明かした。ジョージは18得点に加え、ブザーでジェイレン・ブランソンのシュートをブロックし、ウィザーズの108-105の勝利に貢献した。",
+      "summaryEn": "Kyshawn George said after the Knicks game: 'I gave a ticket to someone at the game, and he came with Knicks gear on. So, that kinda got me pissed at the start of the game.' George scored 18 points and blocked Jalen Brunson at the buzzer in Washington's 108-105 win.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T22:39:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/washington-wizards/kyshawn-george-reveals-fan-betrayal-after-game-saving-block-against-knicks",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-luka-doncic-wolves-crowd-love-hate",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "MIN"
+      ],
+      "headline": "ルカ・ドンチッチ、敵地ミネソタの観客に手を振ってお別れ「愛憎関係。野次が自分を奮い立たせる」",
+      "headlineEn": "Luka Doncic waves goodbye to Minnesota crowd: 'love/hate relationship... just keeps building me up'",
+      "summary": "ルカ・ドンチッチは42得点を挙げたティンバーウルブズ戦の終盤、3ポイントを決めた後にホーム観客へ手を振ってお別れした。試合後は「この観客とは愛憎関係。野次は多いけどリーグ最高の観客の一つで、自分を奮い立たせてくれる」と語った。",
+      "summaryEn": "After a late three in his 42-point game against the Timberwolves, Luka Doncic waved goodbye to the home crowd. He later said: 'I think we have a love/hate relationship in this crowd. There's a lot of trash talking in this crowd, but it's one of the best crowds in the league... just keeps building me up.'",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T17:30:00+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/luka-don-i-opens-up-about-love-hate-relationship-with-hostile-timberwolves-fans-after-lakers-win-12486580",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-bones-hyland-ref-shove",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "ボーンズ・ハイランド、仲裁に入った審判を突き飛ばす　顔を押さえて倒れる審判にSNSでツッコミ殺到",
+      "headlineEn": "Bones Hyland shoves referee trying to separate scuffle; fans mock official's reaction",
+      "summary": "ボーンズ・ハイランドはザイア・ウィリアムズとの小競り合いの最中、仲裁に入った審判インテ・ファンを両手で突き飛ばした。審判は顔を押さえて片膝をつき、SNSでは「顔には触れていない」など反応へのツッコミが相次いだ。両選手にはテクニカルファウルが宣告された。",
+      "summaryEn": "During a scuffle with Ziaire Williams, Bones Hyland shoved referee Intae Hwang, who had stepped in to separate them. Hwang grabbed his face and went down to one knee, drawing mockery on social media, including 'Why is the ref holding his face? Didn't even touch him there.' Both players received technical fouls.",
+      "date": "2026-12-19",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/bones-hyland-referee-shove-fans-react/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261219-gossip-edwards-antmas-raven-johnson",
       "level": "gossip",
       "teams": [
@@ -2204,62 +2204,6 @@ window.NBA_FEED = {
       "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
       "genre": "ほのぼの",
       "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-jarrett-allen-community",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジャレット・アレン、地域貢献賞の11月受賞者に　子どもたちのSTEM学習を支援",
-      "headlineEn": "Jarrett Allen named November Community Assist Award winner for STEM work with kids",
-      "summary": "ジャレット・アレンがNBA Caresボブ・レイニア・コミュニティ・アシスト賞の11月受賞者に選ばれた。クリーブランドの子どもたちへのSTEM学習の機会づくりや家族支援が評価され、関連団体へそれぞれ1万ドルが寄付される。",
-      "summaryEn": "Jarrett Allen was named the November winner of the NBA Cares Bob Lanier Community Assist Award. He was recognized for expanding STEM learning opportunities for Cleveland students and supporting local families, with $10,000 donations to two organizations.",
-      "date": "2026-12-18",
-      "sourceName": "NBPA",
-      "url": "https://nbpa.com/news/cleveland-cavaliers-jarrett-allen-named-nba-cares-bob-lanier-community-assist-award-november-winner",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261218-gossip-metta-lebron-statue",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "メタ・ワールド・ピース「レブロン・ジェームズに銅像を」レイカーズでの功績を主張",
-      "headlineEn": "Metta World Peace says LeBron James deserves a Lakers statue",
-      "summary": "メタ・ワールド・ピースがポッドキャストで、レブロン・ジェームズはレイカーズで成し遂げたことから銅像に値すると語った。バブルでの優勝も含め、銅像を建てるべきだという主張だ。",
-      "summaryEn": "Metta World Peace said on a podcast that LeBron James deserves a statue for what he did with the Lakers, pointing to the championship won in the bubble.",
-      "date": "2026-12-18",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261217-brad-stevens-celtics-extension",
-      "level": "reported",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "セルティックス、ブラッド・スティーブンス球団社長と複数年契約延長",
-      "headlineEn": "Celtics sign president of basketball operations Brad Stevens to multi-year extension",
-      "date": "2026-12-17",
-      "time": "23:46",
-      "ts": "2026-12-17T23:46:49+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/brad-stevens-signs-multi-year-extension-with-cs",
-      "category": "契約",
-      "top": false,
-      "summary": "セルティックスのバスケットボール部門社長ブラッド・スティーブンスが、複数年の契約延長にサインした。2021年シーズン後にダニー・エインジの後任として就任し、今季が6年目となる。スティーブンスは2024年にNBA最優秀エグゼクティブに選ばれ、同年にセルティックスの2008年以来となる優勝を支えた。契約条件は球団の方針により公表されていない。",
-      "summaryEn": "Boston Celtics president of basketball operations Brad Stevens has signed a multi-year contract extension. Stevens is in his sixth year in the role after succeeding Danny Ainge following the 2021 season. He was named NBA Executive of the Year in 2024, when he helped the Celtics win their first championship since 2008. Terms of the deal were not disclosed, as is team policy.",
-      "related": [
-        {
-          "label": "theScore",
-          "url": "https://www.thescore.com/nba/news/3686374/celtics-sign-stevens-to-multi-year-extension"
-        }
-      ]
     },
     {
       "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
