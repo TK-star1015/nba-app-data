@@ -1336,7 +1336,7 @@ window.NBA_FEED = {
       "teams": [
         "DEN"
       ],
-      "headline": "トレボン・ブラジル、18日（金）ホークス戦終盤に右手を気にしてロッカーへ　球団の正式発表はまだなし",
+      "headline": "トレボン・ブラジール、18日（金）ホークス戦終盤に右手を気にしてロッカーへ　球団の正式発表はまだなし",
       "headlineEn": "Trevon Brazile checks out late vs. Hawks favoring right hand, no official update yet",
       "date": "2026-12-18",
       "time": "13:20",
@@ -1347,7 +1347,7 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ナゲッツのトレボン・ブラジルは18日（金）のホークス戦に先発し11得点9リバウンドを記録したが、残り2分26秒で右手を振るように気にする様子を見せ、トレーナーのチェックを受けてロッカーへ下がった。球団からの正式な状態発表はまだ出ていない（Vinny Benedetto記者）。",
+      "summary": "ナゲッツのトレボン・ブラジールは18日（金）のホークス戦に先発し11得点9リバウンドを記録したが、残り2分26秒で右手を振るように気にする様子を見せ、トレーナーのチェックを受けてロッカーへ下がった。球団からの正式な状態発表はまだ出ていない（Vinny Benedetto記者）。",
       "summaryEn": "Nuggets forward Trevon Brazile started against the Hawks and finished with 11 points and nine rebounds, but checked out with 2:26 left while flexing his right hand, was looked at by trainers and headed to the back. The team has not issued an official update yet (Vinny Benedetto).",
       "related": [
         {
@@ -3011,7 +3011,7 @@ window.NBA_FEED = {
       "teams": [
         "DEN"
       ],
-      "headline": "トレボン・ブラジル、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
+      "headline": "トレボン・ブラジール、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
       "headlineEn": "Trevon Brazile out Saturday vs Lakers with right thumb sprain",
       "date": "2026-12-19",
       "time": "12:48",
@@ -3021,7 +3021,7 @@ window.NBA_FEED = {
       "reporter": "Rory Maher",
       "category": "怪我",
       "top": false,
-      "summary": "ナゲッツのトレボン・ブラジルは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
+      "summary": "ナゲッツのトレボン・ブラジールは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
       "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
     },
     {
@@ -3140,4 +3140,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-19T17:21:17+09:00",
   "version": 1
-};
+}
+;
