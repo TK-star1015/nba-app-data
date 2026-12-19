@@ -457,8 +457,8 @@
    "teams": [
     "IND"
    ],
-   "headline": "タイリース・ハリバートン、左ハムストリングの肉離れ再発で長期離脱へ　復帰時期は精査中とShams Charania記者",
-   "headlineEn": "Tyrese Haliburton to miss extended time with re-aggravated left hamstring strain, timetable being evaluated, per Shams Charania",
+   "headline": "タイリース・ハリバートン、左ハムストリングの肉離れ再発で少なくとも3週間離脱へ　約3週間後に経過を再評価",
+   "headlineEn": "Tyrese Haliburton to miss at least three weeks with re-aggravated left hamstring strain, to be re-evaluated in about three weeks",
    "date": "2026-12-19",
    "time": "04:59",
    "ts": "2026-12-19T04:59:00+09:00",
@@ -467,12 +467,20 @@
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": true,
-   "summary": "ペイサーズのタイリース・ハリバートンは、左ハムストリングの肉離れを再発させ、長期離脱となる見通しだとESPNのShams Charania記者が伝えた。医師と本人は明確な復帰時期の見通しを立てるため、引き続き状態を精査している。ハリバートンは17日（木）のウォリアーズ戦の第3クォーターに途中退場していた。",
-   "summaryEn": "Pacers star Tyrese Haliburton will miss extended time with a re-aggravated strain of his left hamstring, sources told ESPN's Shams Charania. Doctors and Haliburton are continuing to evaluate the injury for a clear timetable. Haliburton left Wednesday's game against the Golden State Warriors in the third quarter.",
+   "summary": "ペイサーズのタイリース・ハリバートンは、左ハムストリングの肉離れを再発させ、長期離脱となる見通しだとESPNのShams Charania記者が伝えた。その後の地元報道では、少なくとも3週間は欠場し、約3週間後に経過の続報が出る見通しで、すでにハムストリング専門家の下でリハビリを開始しているという。ハリバートンは17日（木）のウォリアーズ戦の第3クォーターに途中退場していた。",
+   "summaryEn": "Pacers star Tyrese Haliburton will miss extended time with a re-aggravated strain of his left hamstring, sources told ESPN's Shams Charania. Subsequent local reporting says he will miss at least three weeks, with an update on his progress expected in approximately three weeks, and that he has already begun a rehabilitation program with a hamstring expert. Haliburton left Wednesday's game against the Golden State Warriors in the third quarter.",
    "related": [
     {
      "label": "Hoops Rumors",
      "url": "https://www.hoopsrumors.com/2026/12/tyrese-haliburton-hamstring-facing-another-extended-absence.html"
+    },
+    {
+     "label": "Indianapolis Star",
+     "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/18/tyrese-haliburton-injury-update-pacers-star-to-miss-more-time-due-to-hamstring/93299025007/"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/tyrese-haliburton-hamstring-out-indefinitely"
     }
    ]
   },
@@ -3210,6 +3218,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T09:19:47+09:00",
+ "updatedAt": "2026-12-19T09:36:54+09:00",
  "version": 1
 }
