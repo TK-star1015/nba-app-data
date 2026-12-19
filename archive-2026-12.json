@@ -2,6 +2,358 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261217-mannix-celtics-davis-kings-nets-sabonis-randle",
+      "level": "rumor",
+      "teams": [
+        "BOS",
+        "WAS",
+        "SAC",
+        "BKN"
+      ],
+      "headline": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か／キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
+      "headlineEn": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks / Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
+      "date": "2026-12-17",
+      "time": "22:54",
+      "ts": "2026-12-17T22:54:31+09:00",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+      "reporter": "Chris Mannix",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリス・マニックス記者によれば、セルティックスはアンソニー・デイビスについて周囲に問い合わせ、慎重に検討を進めている。デイビスは来季6200万ドルの選手オプションを持ち長期契約を希望しており、ウィザーズの要求対価には1巡目指名権2本が含まれるとされる。キングスとネッツは、ドマンタス・サボニスをブルックリンへ、ジュリアス・ランドルをサクラメントへ送る枠組みの複数案を協議し続けているが、合意が差し迫っているわけではないという。",
+      "summaryEn": "Chris Mannix reports the Celtics have been calling around on Anthony Davis and doing their due diligence. Davis holds a $62 million player option for next season and is seeking a long-term contract, and Washington's asking price is said to include two first-round picks. The Kings and Nets continue to discuss variations of a deal sending Domantas Sabonis to Brooklyn for Julius Randle, but nothing is imminent.",
+      "roomHeads": {
+        "BOS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
+        "WAS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
+        "SAC": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
+        "BKN": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない"
+      },
+      "roomHeadsEn": {
+        "BOS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
+        "WAS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
+        "SAC": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
+        "BKN": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent"
+      },
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261217-kawhi-leonard-punishment-nbpa-deal-espn",
+      "level": "reported",
+      "teams": [
+        "TOR",
+        "LAC"
+      ],
+      "headline": "カワイ・レナードの処分軽減、選手会がNBAと交渉して合意していたとESPN　罰金70万ドルで仲裁申し立てを放棄",
+      "headlineEn": "NBPA negotiated deal with NBA to minimize Kawhi Leonard's punishment, ESPN reports; $700K fine and no arbitration challenge",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "ts": "2026-12-17T21:00:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+      "reporter": "Baxter Holmes",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPNのバクスター・ホームズ記者によると、カワイ・レナードのサラリーキャップ迂回問題で、選手会（NBPA）がNBAと交渉し、レナード本人の処分を最小化する合意を結んでいた。クリッパーズは1巡目指名権5本の剥奪と3000万ドルの罰金、スティーブ・バルマーオーナーは1年間の出場停止を受けた一方、レナード本人は2026-27季サラリーの約1.4％に当たる70万ドルの罰金のみで済んだ。レナードは9月2日に合意書へ署名し、リーグの認定を仲裁で争う権利を放棄したとされ、これによりクリッパーズへの処分が確定した。NBA広報とレナードの代理人はESPNの取材にコメントを避けた。",
+      "summaryEn": "According to ESPN's Baxter Holmes, the NBPA negotiated an agreement with the NBA to minimize Kawhi Leonard's punishment in the salary-cap circumvention case. While the Clippers lost five first-round picks and were fined $30 million and owner Steve Ballmer received a one-year suspension, Leonard was fined only $700,000, about 1.4% of his 2026-27 salary. Leonard signed the agreement on Sept. 2, waiving the right to challenge the league's findings through arbitration and making the Clippers' penalties final. An NBA spokesperson and Leonard's agent declined to comment to ESPN."
+    },
+    {
+      "id": "gh-20261217-jordan-clarkson-plantar-fasciitis-reevaluated-week",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョーダン・クラークソン、足底筋膜炎でバスケット活動を再開できず　1週間後に再評価へ",
+      "headlineEn": "Jordan Clarkson still hasn't resumed basketball activities with plantar fasciitis, to be reevaluated in one week",
+      "date": "2026-12-17",
+      "time": "14:31",
+      "ts": "2026-12-17T14:31:01+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/jordan-clarkson-still-hasn-t-053101496.html",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ニックスのジョーダン・クラークソンは足底筋膜炎による離脱から約1か月が経ってもバスケット活動を再開できておらず、1週間後に再評価を受ける見通しだと球団が明かした。17日（木）のペリカンズ戦も欠場し、12試合連続の欠場となった。",
+      "summaryEn": "Knicks guard Jordan Clarkson still hasn't progressed to basketball activities about a month into his absence due to plantar fasciitis and will be reevaluated in one week, the team revealed. He missed Wednesday's game against the Pelicans, his 12th straight absence."
+    },
+    {
+      "id": "gh-20261217-rss-finch-doncic-mvp-case",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "クリス・フィンチHC、ルカ・ドンチッチのMVP候補論への見解を明言",
+      "headlineEn": "Chris Finch makes his feelings about Luka Doncic's MVP case clear",
+      "date": "2026-12-17",
+      "time": "12:52",
+      "ts": "2026-12-17T12:52:53+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/chris-finch-makes-feelings-luka-035253861.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ティンバーウルブズのクリス・フィンチHCが、ルカ・ドンチッチのMVP候補論について見解を明言した。フィンチHCは長年ドンチッチを間近で見てきており、2024年のウエスタン・カンファレンス・ファイナルではドンチッチ率いるマーベリックスに5試合で敗れている。",
+      "summaryEn": "Timberwolves coach Chris Finch made his feelings about Luka Doncic's MVP case clear. Finch has evaluated Doncic closely over the years, including the 2024 Western Conference finals, when Doncic led the Mavericks past Minnesota in five games."
+    },
+    {
+      "id": "gh-20261217-lakers-doncic-banner-crypto-arena",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レイカーズ、クリプト・ドットコム・アリーナ外にルカ・ドンチッチの巨大バナーを掲出　高さ48フィート",
+      "headlineEn": "Lakers unveil 48-foot Luka Doncic banner outside Crypto.com Arena",
+      "date": "2026-12-17",
+      "time": "12:51",
+      "ts": "2026-12-17T12:51:14+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-unveil-giant-banner-outside-035114052.html",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "レイカーズはクリプト・ドットコム・アリーナの外に、ルカ・ドンチッチを称える高さ48フィートの巨大バナーを掲出した。今季の歴史的なスタートを祝うものとYahoo Sportsが伝えた。",
+      "summaryEn": "The Lakers unveiled a 48-foot banner outside Crypto.com Arena honoring Luka Doncic, celebrating his historic start to the season, Yahoo Sports reported."
+    },
+    {
+      "id": "gh-20261217-rss-gordon-trade-grades-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DEN",
+        "LAC"
+      ],
+      "headline": "アーロン・ゴードンのトレード採点、ナゲッツとクリッパーズどちらが得をしたかYahooが検証",
+      "headlineEn": "Aaron Gordon trade grades: Who won the Nuggets-Clippers deal?",
+      "date": "2026-12-17",
+      "time": "12:41",
+      "ts": "2026-12-17T12:41:32+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-grades-won-034132201.html",
+      "category": "分析",
+      "top": false,
+      "summary": "アーロン・ゴードンがクリッパーズへ移籍する5選手のトレードについて、Yahoo Sportsが両チームの採点を行った。ナゲッツとクリッパーズのどちらが得をしたかを検証する分析記事。",
+      "summaryEn": "Yahoo Sports grades the five-player trade sending Aaron Gordon to the Clippers, examining whether the Nuggets or the Clippers came out ahead."
+    },
+    {
+      "id": "gh-20261217-steven-adams-back-tightness-will-not-return-bucks",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "スティーブン・アダムス、背中の張りでバックス戦に戻らず途中退場　重症度は不明",
+      "headlineEn": "Steven Adams will not return Wednesday vs. Bucks with back tightness, severity unknown",
+      "date": "2026-12-17",
+      "time": "12:37",
+      "ts": "2026-12-17T12:37:53+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/steven-adams-back-will-not-return-on-wednesday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ロケッツのスティーブン・アダムスは17日（木）のバックス戦、前半に背中が張り、後半は出場せず途中退場となった。イーメ・ウドカHCは重症度は分からないとし、大差がついていたため無理をさせなかったと説明した。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Rockets center Steven Adams will not return to Wednesday's game against the Bucks after his back tightened up in the first half. Coach Ime Udoka said he did not know the severity and that, up 30, the team wanted to be smart. No absence timeline or return outlook was given.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4tob5xptc2c"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261217-scottie-barnes-right-knee-contusion-spurs",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝打撲でスパーズ戦第3クオーターに途中退場　復帰可能とされベンチに戻るも再出場せず",
+      "headlineEn": "Scottie Barnes exits vs. Spurs with right knee contusion, available to return but does not re-enter",
+      "date": "2026-12-17",
+      "time": "11:54",
+      "ts": "2026-12-17T11:54:34+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/raptors-all-star-scottie-barnes-limps-back-to-locker-room-after-scary-right-knee-injury-vs-spurs-025456391.html",
+      "category": "怪我",
+      "top": false,
+      "summary": "スコッティ・バーンズはスパーズ戦第3クオーター終盤、シュートをブロックしに行って空中で接触し、右膝に体重がかかる形で着地して倒れた。トレーナーらに支えられてロッカールームへ下がったが、放送では右膝打撲と伝えられ、治療後に第4クオーター途中でベンチへ戻って復帰可能とされたものの、再出場はしなかった。退場までに27分で15得点、4リバウンド、3アシストを記録し、離脱期間は未発表。",
+      "summaryEn": "Scottie Barnes fell awkwardly on his right knee contesting a shot late in the third quarter against the Spurs and was helped to the locker room. The broadcast later reported a right knee contusion; he returned to the bench midway through the fourth and was available to return but did not re-enter. He had 15 points, four rebounds and three assists in 27 minutes, and no absence timeline has been announced.",
+      "related": [
+        {
+          "label": "Raptors Republic",
+          "url": "https://raptorsrepublic.com/2026/12/16/scottie-barnes-leaves-game-against-spurs-with-apparent-knee-injury/"
+        },
+        {
+          "label": "TSN",
+          "url": "https://www.tsn.ca/nba/article/raptors-star-f-barnes-helped-to-locker-room-after-apparent-leg-injury/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261217-jimmy-butler-joins-warriors-road-trip-indianapolis",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラー、ウォリアーズの遠征に合流　インディアナポリスで個人練習、チーム練習・コンタクト解禁が近づく",
+      "headlineEn": "Jimmy Butler joins Warriors on road trip in Indianapolis, does individual workout as practice clearance nears",
+      "date": "2026-12-17",
+      "time": "11:51",
+      "ts": "2026-12-17T11:51:09+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/jimmy-butler-nearing-return-rejoins-025109916.html",
+      "reporter": "Anthony Slater",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "右膝前十字靱帯断裂から回復中のウォリアーズのジミー・バトラーが、インディアナポリスでの遠征に合流し、17日（木）朝に個人練習を行った。ESPNのアンソニー・スレイター記者によると、バトラーは練習とコンタクトの解禁が近づくにつれてリハビリの強度を上げていく見通しで、モーゼス・ムーディの方が回復はやや先行している。バトラーは1月19日の負傷以来、今季まだ出場していない。",
+      "summaryEn": "Warriors star Jimmy Butler, recovering from a torn right ACL, has joined the team on its road trip in Indianapolis and completed an individual workout on Thursday morning. ESPN's Anthony Slater reported Butler will continue to increase his rehab intensity as he nears clearance for practice and contact, with Moses Moody slightly ahead of him in the rehab timeline. Butler has not played this season since injuring his knee on Jan. 19."
+    },
+    {
+      "id": "gh-20261217-kyrie-irving-left-knee-soreness-exits-nets",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "カイリー・アービング、左膝の痛みでネッツ戦に戻らず途中退場　左親指骨折からの復帰戦で20分出場",
+      "headlineEn": "Kyrie Irving exits return vs. Nets with left knee soreness, ruled out after 20 minutes",
+      "date": "2026-12-17",
+      "time": "11:32",
+      "ts": "2026-12-17T11:32:55+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
+      "category": "怪我",
+      "top": false,
+      "summary": "左親指骨折で1試合を欠場し、副木を着けて復帰したカイリー・アービングは、ネッツ戦で20分出場して5得点にとどまり、左膝の痛みで残り試合の欠場が決まった。左膝は2025年3月に前十字靱帯を断裂し、2025-26季を全休したのと同じ膝で、離脱期間は未発表。",
+      "summaryEn": "Kyrie Irving returned from a left thumb fracture wearing a splint but played only 20 minutes against the Nets before Dallas ruled him out with left knee soreness. It is the same knee in which he tore his ACL in March 2025, costing him the entire 2025-26 season, and no absence timeline has been announced.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/kyrie-irving-knee-will-not-return-against-nets"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261217-noa-essengue-back-will-not-return-jazz",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ノア・エッセング、腰の痛みでジャズ戦の後半に出場せず途中退場",
+      "headlineEn": "Noa Essengue will not return Wednesday vs. Jazz with low back pain",
+      "date": "2026-12-17",
+      "time": "11:29",
+      "ts": "2026-12-17T11:29:42+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/noa-essengue-back-will-not-return-wednesday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズのノア・エッセングは17日（木）のジャズ戦、腰の痛みで後半に出場せず途中退場した。前半に8分弱の出場で3得点、1リバウンドを記録した。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bulls forward Noa Essengue will not return to Wednesday's game against the Jazz due to low back pain. He played a little under eight minutes in the first half, finishing with three points and one rebound. No absence timeline or return outlook was given."
+    },
+    {
+      "id": "gh-20261217-alex-caruso-exits-kings-left-ankle",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アレックス・カルーソ、左足首を痛めた様子でキングス戦第3クオーターに途中退場",
+      "headlineEn": "Alex Caruso exits vs. Kings in third quarter with apparent left ankle injury",
+      "date": "2026-12-17",
+      "time": "10:57",
+      "ts": "2026-12-17T10:57:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/alex-caruso-injury-leaves-for-locker-room-544010",
+      "reporter": "Justin Martinez",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのアレックス・カルーソは17日（木）のキングス戦第3クオーター、左足首を捻挫してロッカールームへ下がり、この試合には戻らなかった。オクラホマンのJustin Martinez記者が伝えた。",
+      "summaryEn": "Thunder guard Alex Caruso did not return to Wednesday's win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports."
+    },
+    {
+      "id": "gh-20261217-bones-hyland-out-lakers-right-shin-tibia",
+      "level": "official",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ボーンズ・ハイランド、17日（木）レイカーズ戦は欠場へ　右すね・脛骨打撲",
+      "headlineEn": "Bones Hyland ruled out Wednesday vs. Lakers with right shin/tibia contusion",
+      "date": "2026-12-17",
+      "time": "10:45",
+      "ts": "2026-12-17T10:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズのボーンズ・ハイランドは、右すね・脛骨打撲のため出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のレイカーズ戦について、欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後8時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Timberwolves guard Bones Hyland has been downgraded from questionable to out for Wednesday's game against the Lakers (Thursday JST) with a right shin/tibia contusion. The update appeared in the NBA's official injury report (8:45 p.m. ET edition, Dec. 16), which gave no absence timeline or return outlook.",
+      "roomHeads": {
+        "MIN": "ボーンズ・ハイランド、17日（木）レイカーズ戦は欠場へ　右すね・脛骨打撲"
+      },
+      "roomHeadsEn": {
+        "MIN": "Bones Hyland ruled out Wednesday vs. Lakers with right shin/tibia contusion"
+      }
+    },
+    {
+      "id": "gh-20261217-tyrese-haliburton-left-leg-will-not-return-warriors",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートン、左脚の痛みでウォリアーズ戦に戻らず途中退場",
+      "headlineEn": "Tyrese Haliburton will not return Wednesday vs. Warriors with left leg soreness",
+      "date": "2026-12-17",
+      "time": "10:43",
+      "ts": "2026-12-17T10:43:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/tyrese-haliburton-leg-will-not-return-wednesday",
+      "reporter": "Raphielle Johnson",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズのタイリース・ハリバートンは17日（木）のウォリアーズ戦、第3クオーターに左ハムストリングを痛めて途中退場し、この試合には戻らなかった。右ふくらはぎの痛みで1試合欠場した後の復帰戦で、約19分の出場で13得点、6アシストを記録した。リック・カーライルHCによると19日（土）にMRI検査を受ける予定で、復帰時期は未定。",
+      "summaryEn": "Pacers guard Tyrese Haliburton left Wednesday's game against the Warriors in the third quarter with a left hamstring injury and did not return. Back after missing a game with a sore right calf, he played just under 19 minutes and finished with 13 points and six assists. Coach Rick Carlisle said Haliburton will undergo an MRI on Friday, with no timetable for his return.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-wont-return-to-wednesdays-game-544008"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288871/Tyrese-Haliburton-Suffers-Hamstring-Injury-Will-Undergo-MRI"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n4thobkxi22w"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261217-wendell-carter-jr-returns-cavaliers",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ウェンデル・カーターJr.、左下肢の負傷で途中退場もキャバリアーズ戦第3クオーターに復帰",
+      "headlineEn": "Wendell Carter Jr. returns Wednesday vs. Cavaliers after exiting with lower-leg injury",
+      "date": "2026-12-17",
+      "time": "10:38",
+      "ts": "2026-12-17T10:38:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/wendell-carter-4407",
+      "reporter": "Jason Beede",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マジックのウェンデル・カーターJr.は、左下肢の負傷でキャバリアーズ戦を途中退場した後、第3クオーター残り8分17秒で試合に復帰した。オーランド・センチネルのJason Beede記者が伝えた。",
+      "summaryEn": "Magic center Wendell Carter Jr. returned to Wednesday's game against the Cavaliers with 8:17 remaining in the third quarter after exiting with a lower-leg injury, Jason Beede of the Orlando Sentinel reports."
+    },
+    {
       "id": "gh-20261217-clippers-veterans-calls-nuggets-fischer-stein",
       "level": "rumor",
       "teams": [
