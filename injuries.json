@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T08:15:00+09:00",
- "edition": "2026-12-19_06_15PM",
+ "updatedAt": "2026-12-20T08:30:00+09:00",
+ "edition": "2026-12-19_06_30PM",
  "teams": {
   "POR": [
    {
@@ -185,7 +185,7 @@
    {
     "name": "ジェイレン・スミス",
     "nameEn": "Jalen Smith",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Calf Tightness / Soreness",
     "reasonJa": "左ふくらはぎの張り・痛み",
     "lastSeen": "2026-12-20"
@@ -193,7 +193,7 @@
    {
     "name": "ノア・エッセング",
     "nameEn": "Noa Essengue",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Pelvic Contusion",
     "reasonJa": "左骨盤の打撲",
     "lastSeen": "2026-12-20"
@@ -510,6 +510,50 @@
     "status": "Questionable",
     "reason": "Low Back Tightness",
     "reasonJa": "腰の張り",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "PHX": [
+   {
+    "name": "コリン・ギレスピー",
+    "nameEn": "Collin Gillespie",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "コア・ピート",
+    "nameEn": "Koa Peat",
+    "status": "Out",
+    "reason": "Left Ankle Boney",
+    "reasonJa": "左足首の骨浮腫",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
+    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   },
+   {
+    "name": "ディロン・ブルックス",
+    "nameEn": "Dillon Brooks",
+    "status": "Doubtful",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ルーク・ケナード",
+    "nameEn": "Luke Kennard",
+    "status": "Questionable",
+    "reason": "Cervical Thoracic Sprain",
+    "reasonJa": "頸部・胸部の捻挫",
     "lastSeen": "2026-12-20"
    }
   ],
@@ -1055,42 +1099,6 @@
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-19"
-   }
-  ],
-  "PHX": [
-   {
-    "name": "コリン・ギレスピー",
-    "nameEn": "Collin Gillespie",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "コア・ピート",
-    "nameEn": "Koa Peat",
-    "status": "Out",
-    "reason": "Left Ankle Boney Edema",
-    "reasonJa": "左足首の骨浮腫",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ルーク・ケナード",
-    "nameEn": "Luke Kennard",
-    "status": "Out",
-    "reason": "Cervical Thoracic Sprain",
-    "reasonJa": "頸部・胸部の捻挫",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "マーク・ウィリアムズ",
-    "nameEn": "Mark Williams",
-    "status": "Out",
-    "reason": "Left Shoulder Surgery",
-    "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
-    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    }
   ],
   "PHI": [
