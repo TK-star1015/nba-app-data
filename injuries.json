@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T04:15:00+09:00",
- "edition": "2026-12-19_02_15PM",
+ "updatedAt": "2026-12-20T05:00:00+09:00",
+ "edition": "2026-12-19_03_00PM",
  "teams": {
   "POR": [
    {
@@ -320,6 +320,48 @@
     "status": "Doubtful",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "ブロニー・ジェームズ",
+    "nameEn": "Bronny James",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Out",
+    "reason": "Right Calf Contusion",
+    "reasonJa": "右ふくらはぎの打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "アドゥ・ティエロ",
+    "nameEn": "Adou Thiero",
+    "status": "Questionable",
+    "reason": "Left Orbital Contusion",
+    "reasonJa": "左眼窩の打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "マティス・サイブル",
+    "nameEn": "Matisse Thybulle",
+    "status": "Questionable",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
     "lastSeen": "2026-12-20"
    }
   ],
@@ -829,24 +871,6 @@
     "reason": "Bilateral Hamstring Soreness",
     "reasonJa": "両ハムストリングの痛み",
     "lastSeen": "2026-12-19"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "ブロニー・ジェームズ",
-    "nameEn": "Bronny James",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
    }
   ],
   "MIN": [
