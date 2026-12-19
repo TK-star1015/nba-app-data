@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-brandon-miller-probable-blazers-concussion",
+   "level": "official",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ブランドン・ミラー、20日（日）ブレイザーズ戦は出場濃厚へ　脳震盪のような症状、前戦は後半欠場",
+   "headlineEn": "Brandon Miller probable Saturday vs Trail Blazers with concussion-like symptoms after missing second half of previous game",
+   "date": "2026-12-20",
+   "time": "03:30",
+   "ts": "2026-12-20T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ホーネッツのブランドン・ミラーは脳震盪のような症状のため、前戦の米金曜（日本時間19日土曜）サンダー戦では後半開始時にコートへ戻らず、そのまま欠場した。米土曜（日本時間20日日曜）のブレイザーズ戦については出場濃厚（プロバブル）と掲載された。NBA公式インジャリーレポート（米東部時間12月19日午後1時30分版）に基づく。",
+   "summaryEn": "Hornets forward Brandon Miller did not return for the second half of Friday's game against Oklahoma City (Saturday JST) due to concussion-like symptoms. He is listed as probable for Saturday's game against Portland (Sunday JST). The update comes from the NBA's official injury report (1:30 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "CHA": "ブランドン・ミラー、20日（日）ブレイザーズ戦は出場濃厚へ　脳震盪のような症状、前戦は後半欠場"
+   },
+   "roomHeadsEn": {
+    "CHA": "Brandon Miller probable Saturday vs Trail Blazers with concussion-like symptoms after missing second half of previous game"
+   }
+  },
+  {
    "id": "gh-20261220-wendell-carter-jr-questionable-hawks-left-ankle",
    "level": "official",
    "teams": [
@@ -2886,6 +2910,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T03:21:59+09:00",
+ "updatedAt": "2026-12-20T03:41:53+09:00",
  "version": 1
 };
