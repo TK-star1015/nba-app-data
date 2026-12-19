@@ -2765,6 +2765,26 @@
      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/19/knicks-looking-for-backup-big-backup-point-guard-and-scoring-wing/93308671007/"
     }
    ]
+  },
+  {
+   "id": "gh-20261220-miles-mcbride-sports-hernia-no-update",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "マイルズ・マクブライド、2季連続のスポーツヘルニアで4試合連続欠場　状態の続報なし",
+   "headlineEn": "Miles McBride has missed four straight games with a sports hernia for the second straight season, with no update on his status",
+   "date": "2026-12-20",
+   "time": "00:50",
+   "ts": "2026-12-20T00:50:49+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+   "reporter": "Jared Schwartz",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ニックスの控えガード、マイルズ・マクブライドは2季連続でスポーツヘルニアに悩まされ、4試合連続で欠場している。現地金曜の時点で状態に関する続報はなかったとニューヨーク・ポストが伝えた。今季序盤にも同じ症状で3試合を欠場しており、今季終了後に制限なしFAとなる。",
+   "summaryEn": "Knicks reserve guard Miles McBride is dealing with a sports hernia for the second straight season and has missed four straight games. There was no update on his status on Friday, the New York Post noted. He also missed three games earlier this season with the same issue and will be an unrestricted free agent after the season."
   }
  ],
  "retracted": [
@@ -2822,6 +2842,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T00:51:43+09:00",
+ "updatedAt": "2026-12-20T01:07:40+09:00",
  "version": 1
 }
