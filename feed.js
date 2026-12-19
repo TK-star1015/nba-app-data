@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261219-rss-cavs-notes-mitchell-mobley-atkinson",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ドノバン・ミッチェルとエバン・モーブリーは放出せずケニー・アトキンソンHCも解任しないと他球団へ発信か／ジャレット・アレンは放出すれば市場ありとの見方",
+      "headlineEn": "Cavaliers signaling they won't trade Donovan Mitchell or Evan Mobley or fire Kenny Atkinson / Jarrett Allen would draw market if made available",
+      "date": "2026-12-19",
+      "time": "14:44",
+      "ts": "2026-12-19T14:44:14+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavs-notes-harden-mitchell-mobley-atkinson-allen-watson.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのブライアン・ウィンドホーストによると、不調のキャバリアーズは他球団に対し、ケニー・アトキンソンHCを解任しないこと、ドノバン・ミッチェルを放出しないこと、エバン・モーブリーを放出しないことの3点を発信しているという。SIのクリス・マニックスもミッチェルとモーブリーは移籍しないと聞いているとし、ジャレット・アレンについては放出対象になれば市場はあるものの、見返りがどうなるかは不透明だとしている。",
+      "summaryEn": "According to ESPN's Brian Windhorst, the struggling Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, not trading Donovan Mitchell and not trading Evan Mobley. SI's Chris Mannix has also heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the return package is unclear."
+    },
+    {
       "id": "gh-20261219-feature-aj-dybantsa-boston-roots-andscape",
       "level": "feature",
       "teams": [
@@ -2973,6 +2992,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T12:55:00+09:00",
+  "updatedAt": "2026-12-19T14:49:00+09:00",
   "version": 1
 };
