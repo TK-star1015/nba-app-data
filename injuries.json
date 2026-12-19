@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T08:45:00+09:00",
- "edition": "2026-12-18_06_45PM",
+ "updatedAt": "2026-12-19T09:00:00+09:00",
+ "edition": "2026-12-18_07_00PM",
  "teams": {
   "GSW": [
    {
@@ -293,14 +293,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "右膝関節鏡手術（11月18日）後、12月16日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 16 after right knee arthroscopy on Nov. 18"
-   },
-   {
-    "name": "アイザイア・ジョー",
-    "nameEn": "Isaiah Joe",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-19"
    }
   ],
   "ORL": [
@@ -737,6 +729,14 @@
   ],
   "MIL": [
    {
+    "name": "カリス・ルバート",
+    "nameEn": "Caris LeVert",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "ハイメ・ハケスJr.",
     "nameEn": "Jaime Jaquez Jr.",
     "status": "Out",
@@ -763,17 +763,9 @@
     "lastSeen": "2026-12-19"
    },
    {
-    "name": "カリス・ルバート",
-    "nameEn": "Caris LeVert",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
     "name": "タイラー・ヒーロー",
     "nameEn": "Tyler Herro",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Foot Soreness",
     "reasonJa": "右足の痛み",
     "lastSeen": "2026-12-19"
@@ -1001,6 +993,24 @@
     "lastSeen": "2026-12-19"
    }
   ],
+  "DEN": [
+   {
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-18"
+   },
+   {
+    "name": "トレボン・ブラジール",
+    "nameEn": "Trevon Brazile",
+    "status": "Out",
+    "reason": "Right Thumb Sprain",
+    "reasonJa": "右親指の捻挫",
+    "lastSeen": "2026-12-19"
+   }
+  ],
   "PHI": [
    {
     "name": "アリエル・ハクポーティ",
@@ -1048,16 +1058,6 @@
     "status": "Out",
     "reason": "Left Hamstring Tightness / Soreness",
     "reasonJa": "左ハムストリングの張り・痛み",
-    "lastSeen": "2026-12-18"
-   }
-  ],
-  "DEN": [
-   {
-    "name": "スペンサー・ジョーンズ",
-    "nameEn": "Spencer Jones",
-    "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
     "lastSeen": "2026-12-18"
    }
   ],
