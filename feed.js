@@ -1,6 +1,54 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-scottie-barnes-out-rockets-right-knee-strain",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "スコッティ・バーンズ、21日（月）ロケッツ戦も欠場　右膝は過伸展から肉離れに表記変更",
+   "headlineEn": "Scottie Barnes remains out Sunday vs. Rockets; right knee now listed as a strain",
+   "date": "2026-12-20",
+   "time": "07:45",
+   "ts": "2026-12-20T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ラプターズのスコッティ・バーンズは、米日曜（日本時間21日月曜）のロケッツ戦も欠場する。公式レポートの理由表記は右膝の過伸展から右膝の肉離れに変わった。復帰時期の見通しはレポートに示されていない。NBA公式インジャリーレポート（米東部時間12月19日午後5時45分版）に基づく。",
+   "summaryEn": "Raptors forward Scottie Barnes will remain out for Sunday's game against the Rockets (Monday JST). The official report now lists his injury as a right knee strain, changed from a hyperextended right knee. No return timetable is given in the report, the NBA's official injury report (5:45 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "TOR": "スコッティ・バーンズ、21日（月）ロケッツ戦も欠場　右膝は過伸展から肉離れに表記変更"
+   },
+   "roomHeadsEn": {
+    "TOR": "Scottie Barnes remains out Sunday vs. Rockets; right knee now listed as a strain"
+   }
+  },
+  {
+   "id": "gh-20261220-curry-green-melton-santos-questionable-bucks-butler-moody-porzingis-out",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、21日（月）バックス戦は出場微妙　右肘の負傷管理／ドレイモンド・グリーン、ディアンソニー・メルトン、ギー・サントスも出場微妙／ジミー・バトラー、モーゼス・ムーディー、クリスタプス・ポルジンギスは欠場",
+   "headlineEn": "Stephen Curry questionable Sunday at Bucks with right elbow injury management / Draymond Green, De'Anthony Melton and Gui Santos also questionable / Jimmy Butler, Moses Moody and Kristaps Porzingis out",
+   "date": "2026-12-20",
+   "time": "07:45",
+   "ts": "2026-12-20T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_45PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）、ドレイモンド・グリーン（左腹部の負傷管理）、ディアンソニー・メルトン（左膝の負傷管理）、ギー・サントス（右骨盤打撲）は、米日曜（日本時間21日月曜）のバックス戦について出場微妙（クエスチョナブル）とされた。一方、ジミー・バトラー（右膝前十字靱帯の修復手術）、モーゼス・ムーディー（左膝蓋腱）、クリスタプス・ポルジンギス（チーム離脱中）は欠場する。NBA公式インジャリーレポート（米東部時間12月19日午後5時45分版）に基づく。",
+   "summaryEn": "Warriors players Stephen Curry (right elbow injury management), Draymond Green (left abdominal injury management), De'Anthony Melton (left knee injury management) and Gui Santos (right pelvic contusion) are questionable for Sunday's game at Milwaukee (Monday JST). Jimmy Butler (right ACL repair/surgery), Moses Moody (left patellar tendon) and Kristaps Porzingis (not with team) are out. The updates come from the NBA's official injury report (5:45 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "GSW": "ステフィン・カリー、21日（月）バックス戦は出場微妙　右肘の負傷管理／ドレイモンド・グリーン、ディアンソニー・メルトン、ギー・サントスも出場微妙／ジミー・バトラー、モーゼス・ムーディー、クリスタプス・ポルジンギスは欠場"
+   },
+   "roomHeadsEn": {
+    "GSW": "Stephen Curry questionable Sunday at Bucks with right elbow injury management / Draymond Green, De'Anthony Melton and Gui Santos also questionable / Jimmy Butler, Moses Moody and Kristaps Porzingis out"
+   }
+  },
+  {
    "id": "gh-20261220-rss-espn-trade-intel-nuggets-clippers-cavs",
    "level": "rumor",
    "provisional": true,
@@ -172,6 +220,35 @@ window.NBA_FEED = {
     "POR": "Jrue Holiday and Hansen Yang available Saturday vs. Hornets after upgrades from questionable with left shoulder strain and left ankle sprain",
     "CHA": "Brandon Miller available Saturday vs. Trail Blazers with concussion-like symptoms"
    }
+  },
+  {
+   "id": "gh-20261220-fischer-ryan-rollins-bucks-trade-interest",
+   "level": "rumor",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "ライアン・ロリンズ、バックスへかなりのトレード関心が継続　2027-28に400万ドルのプレーヤーオプションは破棄見込みとFischer記者",
+   "headlineEn": "Bucks continue to receive considerable trade interest in Ryan Rollins, per Fischer",
+   "date": "2026-12-20",
+   "time": "05:33",
+   "ts": "2026-12-20T05:33:07+09:00",
+   "sourceName": "Fastbreak Journal",
+   "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
+   "reporter": "Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "バックスはガードのライアン・ロリンズへのかなりのトレード関心を引き続き受けていると、The Stein LineのJake Fischer記者が報じた。ロリンズは2027-28に400万ドルのプレーヤーオプションを持ち、破棄する見込みが強いとされ、2月11日の期限前に長期保有を狙う複数球団が獲得を試みるとみられている。関心球団名や提示内容、バックスが放出を働きかけているかどうかは報じられていない。",
+   "summaryEn": "The Bucks continue to receive considerable trade interest in guard Ryan Rollins, Jake Fischer of The Stein Line reported. Rollins holds a $4 million player option for 2027-28 that he is expected to decline, and several teams are expected to try to acquire him before the Feb. 11 deadline with the goal of keeping him long term. No interested teams, offers, or indication that Milwaukee is shopping him were reported.",
+   "related": [
+    {
+     "label": "Yardbarker",
+     "url": "https://www.yardbarker.com/nba/articles/bucks_ryan_rollins_trade_rumors_take_new_turn_ahead_of_deadline/s1_17908_44735869"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288956/Bucks-Receiving-Considerable-Trade-Interest-In-Ryan-Rollins"
+    }
+   ]
   },
   {
    "id": "gh-20261220-fischer-anthony-davis-new-trade-calls-celtics-interest",
@@ -2979,35 +3056,6 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "id": "gh-20261220-fischer-ryan-rollins-bucks-trade-interest",
-   "level": "rumor",
-   "teams": [
-    "MIL"
-   ],
-   "headline": "ライアン・ロリンズ、バックスへかなりのトレード関心が継続　2027-28に400万ドルのプレーヤーオプションは破棄見込みとFischer記者",
-   "headlineEn": "Bucks continue to receive considerable trade interest in Ryan Rollins, per Fischer",
-   "date": "2026-12-20",
-   "time": "05:33",
-   "ts": "2026-12-20T05:33:07+09:00",
-   "sourceName": "Fastbreak Journal",
-   "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
-   "reporter": "Jake Fischer",
-   "category": "トレード",
-   "top": false,
-   "summary": "バックスはガードのライアン・ロリンズへのかなりのトレード関心を引き続き受けていると、The Stein LineのJake Fischer記者が報じた。ロリンズは2027-28に400万ドルのプレーヤーオプションを持ち、破棄する見込みが強いとされ、2月11日の期限前に長期保有を狙う複数球団が獲得を試みるとみられている。関心球団名や提示内容、バックスが放出を働きかけているかどうかは報じられていない。",
-   "summaryEn": "The Bucks continue to receive considerable trade interest in guard Ryan Rollins, Jake Fischer of The Stein Line reported. Rollins holds a $4 million player option for 2027-28 that he is expected to decline, and several teams are expected to try to acquire him before the Feb. 11 deadline with the goal of keeping him long term. No interested teams, offers, or indication that Milwaukee is shopping him were reported.",
-   "related": [
-    {
-     "label": "Yardbarker",
-     "url": "https://www.yardbarker.com/nba/articles/bucks_ryan_rollins_trade_rumors_take_new_turn_ahead_of_deadline/s1_17908_44735869"
-    },
-    {
-     "label": "RealGM",
-     "url": "https://basketball.realgm.com/wiretap/288956/Bucks-Receiving-Considerable-Trade-Interest-In-Ryan-Rollins"
-    }
-   ]
   }
  ],
  "retracted": [
@@ -3065,6 +3113,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T07:37:02+09:00",
+ "updatedAt": "2026-12-20T07:57:06+09:00",
  "version": 1
 };
