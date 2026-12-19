@@ -3179,6 +3179,65 @@
       "top": false,
       "summary": "ピストンズのジェイレン・デューレンは右ハムストリングのこわばり／痛みのため、米金曜（日本時間19日土曜）のキャバリアーズ戦について欠場（アウト）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月18日午後8時15分版）に離脱期間や復帰見通しは示されていない。",
       "summaryEn": "Pistons center Jalen Duren has been newly listed as out for Friday's game against Cleveland (Saturday JST) due to right hamstring tightness/soreness. The NBA's official injury report (8:15 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook."
+    },
+    {
+      "id": "gh-20261219-ajay-mitchell-left-knee-locker-room",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アジェイ・ミッチェル、ホーネッツ戦の第2Qに左膝を痛めてロッカールームへ",
+      "headlineEn": "Ajay Mitchell helped to locker room with apparent left knee injury vs. Hornets",
+      "date": "2026-12-19",
+      "time": "10:08",
+      "ts": "2026-12-19T10:08:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/ajay-mitchell-6289",
+      "reporter": "Clemente Almanza",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのアジェイ・ミッチェルはホーネッツ戦の第2クォーターに左膝を痛めたとみられ、支えられながらロッカールームへ下がった。USAトゥデイのクレメンテ・アルマンザ記者が伝えた。診断や離脱期間はまだ示されていない。",
+      "summaryEn": "Thunder guard Ajay Mitchell was helped to the locker room during the second quarter against Charlotte due to an apparent left knee injury, Clemente Almanza of USA Today reported. No diagnosis or absence timeline has been given yet."
+    },
+    {
+      "id": "gh-20261219-clippers-strus-lopez-dick-available-macmahon",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、マックス・ストルース／ブルック・ロペス／グレイディ・ディックが放出候補のまま　ロペスに強い関心とマクマホン記者",
+      "headlineEn": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest, per MacMahon",
+      "date": "2026-12-19",
+      "time": "10:07",
+      "ts": "2026-12-19T10:07:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+      "reporter": "Tim MacMahon",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのティム・マクマホン記者によると、マックス・ストルース、ブルック・ロペス、グレイディ・ディックはクリッパーズで引き続きトレード候補に残っており、ベテランセンターのロペスには強い関心が寄せられている。ライバル球団幹部は、クリッパーズが放出可能な選手全員に1巡目指名権を求めているとみている。",
+      "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain available in Clippers trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives believe the Clippers have told teams they want first-round picks for all of their available players."
+    },
+    {
+      "id": "gh-20261219-aaron-gordon-active-pacers-beal-knee",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "アーロン・ゴードン、21日（月）ペイサーズ戦に出場予定／ブラッドリー・ビールは膝の炎症が続く",
+      "headlineEn": "Aaron Gordon planned to be active Monday vs. Pacers; Bradley Beal still dealing with knee inflammation",
+      "date": "2026-12-19",
+      "time": "10:07",
+      "ts": "2026-12-19T10:07:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+      "reporter": "Ohm Youngmisuk",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズGMのトレント・レドゥン氏は、アーロン・ゴードンが21日（月）のペイサーズ戦に出場予定だと説明した。過去数年けがを抱えながらプレーしてきたため、メディカル／パフォーマンス部門が状態を詳しく確認する。ブラッドリー・ビールは膝の炎症が続いており、今季はまだ出場していない。",
+      "summaryEn": "Clippers GM Trent Redden said Aaron Gordon is planned to be active for Monday's game against Indiana, though the medical and performance staff will take a close look at his health after he played through injuries the past couple of years. Bradley Beal continues to be plagued by knee inflammation and has yet to play this season."
     }
   ],
   "retracted": [
@@ -3236,6 +3295,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T10:19:06+09:00",
+  "updatedAt": "2026-12-19T10:21:38+09:00",
   "version": 1
 }
