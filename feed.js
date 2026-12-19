@@ -2736,6 +2736,35 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261220-knicks-haynes-brunson-towns-available",
+   "level": "rumor",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックス、ジェイレン・ブランソンとカール＝アンソニー・タウンズ以外はトレード可能と他球団に伝達か　控えビッグ／控えPG／得点型ウイングを探す",
+   "headlineEn": "Knicks said to make everyone but Brunson and Towns available, seek backup big, backup PG and scoring wing",
+   "date": "2026-12-20",
+   "time": "00:01",
+   "ts": "2026-12-20T00:01:17+09:00",
+   "sourceName": "RealGM",
+   "url": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns",
+   "reporter": "Chris Haynes",
+   "category": "トレード",
+   "top": false,
+   "summary": "クリス・ヘインズ記者によると、ニックスはジェイレン・ブランソンとカール＝アンソニー・タウンズ以外の全選手がトレード可能だと他球団に伝えているという。補強対象は控えビッグ、控えポイントガード、得点型のウイングとされる。具体的に提示された選手や提案の内容は報じられておらず、ペリカンズのイヴ・ミッシへの関心も継続していると伝えられている。",
+   "summaryEn": "Chris Haynes reported that the Knicks have let other teams know everyone except Jalen Brunson and Karl-Anthony Towns is available in trade talks. New York is said to be looking for a backup big, a backup point guard and a scoring-type wing. No specific player offered or proposal was reported, and the Knicks are also said to remain interested in Pelicans big man Yves Missi.",
+   "related": [
+    {
+     "label": "Yardbarker",
+     "url": "https://www.yardbarker.com/nba/articles/knicks_reportedly_shield_only_brunson_and_towns_in_trade_talks/s1_17908_44734503"
+    },
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/19/knicks-looking-for-backup-big-backup-point-guard-and-scoring-wing/93308671007/"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2793,6 +2822,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T23:35:51+09:00",
+ "updatedAt": "2026-12-20T00:51:43+09:00",
  "version": 1
 };
