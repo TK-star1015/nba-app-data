@@ -1,6 +1,33 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261220-holiday-yang-miller-available-hornets-blazers",
+      "level": "official",
+      "teams": [
+        "POR",
+        "CHA"
+      ],
+      "headline": "ジュルー・ホリデーとヤン・ハンセン、20日（日）ホーネッツ戦は出場可能へ　左肩の肉離れ／左足首捻挫、クエスチョナブルから格上げ／ブランドン・ミラーも出場可能に　脳震盪のような症状",
+      "headlineEn": "Jrue Holiday and Hansen Yang available Saturday vs. Hornets after upgrades from questionable with left shoulder strain and left ankle sprain / Brandon Miller also available with concussion-like symptoms",
+      "date": "2026-12-20",
+      "time": "06:15",
+      "ts": "2026-12-20T06:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "トレイルブレイザーズのジュルー・ホリデー（左肩の肉離れ）とヤン・ハンセン（左足首捻挫）は、米土曜（日本時間20日日曜）のホーネッツ戦で出場可能（アベイラブル）に格上げされた。両選手とも直前までクエスチョナブルとして掲載されていた。NBA公式インジャリーレポート（米東部時間12月19日午後4時15分版）に基づく。\nホーネッツのブランドン・ミラー（脳震盪のような症状）も同試合で出場可能に格上げされた。ミラーは直前まで出場見込み（プロバブル）として掲載されていた。",
+      "summaryEn": "Trail Blazers guard Jrue Holiday (left shoulder strain) and center Hansen Yang (left ankle sprain) have been upgraded to available for Saturday's game against Charlotte (Sunday JST). Both had previously been listed as questionable. The update comes from the NBA's official injury report (4:15 p.m. ET edition, Dec. 19).\nHornets forward Brandon Miller (concussion-like symptoms) has also been upgraded to available for the same game. Miller had previously been listed as probable.",
+      "roomHeads": {
+        "POR": "ジュルー・ホリデーとヤン・ハンセン、20日（日）ホーネッツ戦は出場可能へ　左肩の肉離れ／左足首捻挫、クエスチョナブルから格上げ",
+        "CHA": "ブランドン・ミラー、20日（日）ブレイザーズ戦は出場可能へ　脳震盪のような症状"
+      },
+      "roomHeadsEn": {
+        "POR": "Jrue Holiday and Hansen Yang available Saturday vs. Hornets after upgrades from questionable with left shoulder strain and left ankle sprain",
+        "CHA": "Brandon Miller available Saturday vs. Trail Blazers with concussion-like symptoms"
+      }
+    },
+    {
       "id": "gh-20261220-luka-doncic-out-nuggets-right-calf-lakers-report",
       "level": "official",
       "teams": [
@@ -2837,6 +2864,7 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T05:23:12+09:00",
+  "updatedAt": "2026-12-20T06:21:08+09:00",
   "version": 1
-};
+}
+;
