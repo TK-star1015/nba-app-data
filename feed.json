@@ -1,6 +1,54 @@
 {
  "articles": [
   {
+   "id": "gh-20261220-essengue-jalen-smith-out-mavericks",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ノア・エッセングとジェイレン・スミス、20日（日）マーベリックス戦は欠場へ格下げ　左骨盤打撲／左ふくらはぎの張り・痛み",
+   "headlineEn": "Noa Essengue, Jalen Smith ruled out Saturday at Mavericks",
+   "date": "2026-12-20",
+   "time": "08:30",
+   "ts": "2026-12-20T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブルズのノア・エッセング（左骨盤打撲）はクエスチョナブルから、ジェイレン・スミス（左ふくらはぎの張り・痛み）は出場困難（ダウトフル）から、それぞれ米土曜（日本時間20日日曜）のマーベリックス戦の欠場へ格下げされた。NBA公式インジャリーレポート（米東部時間12月19日午後6時30分版）に基づく。",
+   "summaryEn": "Bulls players Noa Essengue (left pelvic contusion) and Jalen Smith (left calf tightness/soreness) have been downgraded from questionable and doubtful, respectively, to out for Saturday's game at the Mavericks (Sunday JST). The update comes from the NBA's official injury report (6:30 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "CHI": "ノア・エッセングとジェイレン・スミス、20日（日）マーベリックス戦は欠場へ格下げ　左骨盤打撲／左ふくらはぎの張り・痛み"
+   },
+   "roomHeadsEn": {
+    "CHI": "Noa Essengue, Jalen Smith ruled out Saturday at Mavericks"
+   }
+  },
+  {
+   "id": "gh-20261220-dillon-brooks-doubtful-grizzlies-suns-report",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ディロン・ブルックス、21日（月）グリズリーズ戦は出場困難　左膝の痛み／ルーク・ケナードはクエスチョナブル、コリン・ギレスピーら3人は欠場",
+   "headlineEn": "Dillon Brooks doubtful Sunday at Grizzlies with left knee soreness; Luke Kennard questionable, Collin Gillespie among three out",
+   "date": "2026-12-20",
+   "time": "08:30",
+   "ts": "2026-12-20T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンズのディロン・ブルックスは左膝の痛みのため、米日曜（日本時間21日月曜）のグリズリーズ戦は出場困難（ダウトフル）と掲載された。前日のバックス戦で左膝を痛めて途中退場していた。ルーク・ケナード（頸部・胸部の捻挫）はクエスチョナブル、コリン・ギレスピー（右足首捻挫）、コア・ピート（左足首の骨浮腫）、マーク・ウィリアムズ（左肩手術）は欠場で、NBA公式インジャリーレポート（米東部時間12月19日午後6時30分版）に基づく。",
+   "summaryEn": "Suns forward Dillon Brooks is listed as doubtful for Sunday's game at the Grizzlies (Monday JST) with left knee soreness after leaving the previous game against Milwaukee with a left knee injury. Luke Kennard (cervical/thoracic sprain) is questionable, while Collin Gillespie (right ankle sprain), Koa Peat (left ankle bone edema) and Mark Williams (left shoulder surgery) are out, per the NBA's official injury report (6:30 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "PHX": "ディロン・ブルックス、21日（月）グリズリーズ戦は出場困難　左膝の痛み／ルーク・ケナードはクエスチョナブル、コリン・ギレスピーら3人は欠場"
+   },
+   "roomHeadsEn": {
+    "PHX": "Dillon Brooks doubtful Sunday at Grizzlies with left knee soreness; Luke Kennard questionable, Collin Gillespie among three out"
+   }
+  },
+  {
    "id": "gh-20261220-tre-jones-norman-powell-probable-mavericks-illness",
    "level": "official",
    "teams": [
@@ -3161,6 +3209,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T08:21:00+09:00",
+ "updatedAt": "2026-12-20T08:36:32+09:00",
  "version": 1
 }
