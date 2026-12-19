@@ -1,6 +1,59 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261219-gossip-kyshawn-george-fan-knicks-gear",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "NYK"
+      ],
+      "headline": "キーショーン・ジョージ、チケットを渡した相手がニックスグッズで来場「試合前から腹が立った」",
+      "headlineEn": "Kyshawn George: fan he gave a ticket to showed up in Knicks gear — 'got me pissed'",
+      "summary": "キーショーン・ジョージはニックス戦後、「チケットを渡した相手がニックスのグッズを着て来た。試合開始時点から腹が立った」と明かした。ジョージは18得点に加え、ブザーでジェイレン・ブランソンのシュートをブロックし、ウィザーズの108-105の勝利に貢献した。",
+      "summaryEn": "Kyshawn George said after the Knicks game: 'I gave a ticket to someone at the game, and he came with Knicks gear on. So, that kinda got me pissed at the start of the game.' George scored 18 points and blocked Jalen Brunson at the buzzer in Washington's 108-105 win.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T22:39:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/washington-wizards/kyshawn-george-reveals-fan-betrayal-after-game-saving-block-against-knicks",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-luka-doncic-wolves-crowd-love-hate",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "MIN"
+      ],
+      "headline": "ルカ・ドンチッチ、敵地ミネソタの観客に手を振ってお別れ「愛憎関係。野次が自分を奮い立たせる」",
+      "headlineEn": "Luka Doncic waves goodbye to Minnesota crowd: 'love/hate relationship... just keeps building me up'",
+      "summary": "ルカ・ドンチッチは42得点を挙げたティンバーウルブズ戦の終盤、3ポイントを決めた後にホーム観客へ手を振ってお別れした。試合後は「この観客とは愛憎関係。野次は多いけどリーグ最高の観客の一つで、自分を奮い立たせてくれる」と語った。",
+      "summaryEn": "After a late three in his 42-point game against the Timberwolves, Luka Doncic waved goodbye to the home crowd. He later said: 'I think we have a love/hate relationship in this crowd. There's a lot of trash talking in this crowd, but it's one of the best crowds in the league... just keeps building me up.'",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T17:30:00+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/luka-don-i-opens-up-about-love-hate-relationship-with-hostile-timberwolves-fans-after-lakers-win-12486580",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-bones-hyland-ref-shove",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "ボーンズ・ハイランド、仲裁に入った審判を突き飛ばす　顔を押さえて倒れる審判にSNSでツッコミ殺到",
+      "headlineEn": "Bones Hyland shoves referee trying to separate scuffle; fans mock official's reaction",
+      "summary": "ボーンズ・ハイランドはザイア・ウィリアムズとの小競り合いの最中、仲裁に入った審判インテ・ファンを両手で突き飛ばした。審判は顔を押さえて片膝をつき、SNSでは「顔には触れていない」など反応へのツッコミが相次いだ。両選手にはテクニカルファウルが宣告された。",
+      "summaryEn": "During a scuffle with Ziaire Williams, Bones Hyland shoved referee Intae Hwang, who had stepped in to separate them. Hwang grabbed his face and went down to one knee, drawing mockery on social media, including 'Why is the ref holding his face? Didn't even touch him there.' Both players received technical fouls.",
+      "date": "2026-12-19",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/bones-hyland-referee-shove-fans-react/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
       "level": "rumor",
       "provisional": true,
@@ -2786,6 +2839,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T17:21:17+09:00",
+  "updatedAt": "2026-12-19T23:23:30+09:00",
   "version": 1
 };
