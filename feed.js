@@ -1,6 +1,85 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-rss-espn-trade-intel-nuggets-clippers-cavs",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "DEN",
+    "LAC",
+    "CLE"
+   ],
+   "headline": "ESPNトレード情報：ナゲッツとクリッパーズのトレードへの幹部らの見方、キャバリアーズの選択肢を分析",
+   "headlineEn": "ESPN trade intel: Executives on the Nuggets-Clippers deal and the Cavaliers' options",
+   "date": "2026-12-20",
+   "time": "07:26",
+   "ts": "2026-12-20T07:26:44+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNがトレード期限に向けた情報として、ナゲッツとクリッパーズのトレードに対するリーグ幹部らの見方と、キャバリアーズが取りうる選択肢を分析した。具体的な合意や協議の進展を伝えるものではないため、仮分類として掲載する。",
+   "summaryEn": "ESPN analyzed trade-deadline intel, including executives' views on the Nuggets-Clippers deal and the options available to the Cavaliers. It does not report a specific agreement or progress in talks, so it is listed as provisional."
+  },
+  {
+   "id": "gh-20261220-rss-espn-trade-deadline-next-steps-30-teams",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ESPN、トレード期限に向けたデンバーとLAクリッパーズ、全30チームの次の一手を分析",
+   "headlineEn": "ESPN analyzes next steps for Denver, the LA Clippers and every team ahead of the trade deadline",
+   "date": "2026-12-20",
+   "time": "07:26",
+   "ts": "2026-12-20T07:26:44+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNがトレード期限のプレビューとして、デンバーとLAクリッパーズを含む全30チームの優先事項と次の一手を分析した。具体的な合意や協議の進展を伝えるものではないため、仮分類として掲載する。",
+   "summaryEn": "ESPN previewed the trade deadline by analyzing the priorities and next steps for all 30 teams, including Denver and the LA Clippers. It does not report a specific agreement or progress in talks, so it is listed as provisional."
+  },
+  {
+   "id": "gh-20261220-fischer-warriors-star-big-dream-davis-jokic-towns",
+   "level": "rumor",
+   "teams": [
+    "GSW",
+    "WAS",
+    "DEN",
+    "NYK"
+   ],
+   "headline": "ウォリアーズ、来夏にアンソニー・デイビス／ニコラ・ヨキッチ／カール＝アンソニー・タウンズ級のスター・ビッグ獲得が理想像か　ポルジンギスの契約をサラリー合わせ用に保持する可能性も",
+   "headlineEn": "Warriors' dream scenario is adding a star big man like Anthony Davis, Nikola Jokic or Karl-Anthony Towns next summer, per Fischer",
+   "date": "2026-12-20",
+   "time": "07:22",
+   "ts": "2026-12-20T07:22:44+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+   "reporter": "Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "ウォリアーズは来夏、アンソニー・デイビス、ニコラ・ヨキッチ、カール＝アンソニー・タウンズのいずれかのようなスター級ビッグを加え、ジミー・バトラーとドレイモンド・グリーンを再契約するのが理想像だと、The Stein LineのJake Fischer記者が報じた。その道筋では、トレードのサラリー合わせに使うためクリスタプス・ポルジンギスをオフシーズンまで保持する必要が生じる可能性がある。デイビスを巡っては、ホークスが本人の陣営にとって強い魅力を持つ一方、ラプターズはカワイ・レナードの左膝手術を受けて獲得に動く可能性が低くなったとみられている。具体的な協議や提示は報じられていない。",
+   "summaryEn": "The Warriors' dream scenario would be to add a star big man such as Anthony Davis, Nikola Jokic or Karl-Anthony Towns next summer and then re-sign Jimmy Butler and Draymond Green, Jake Fischer of The Stein Line reported. Taking that path might require Golden State to retain Kristaps Porzingis until the offseason to use his contract for salary-matching purposes. The Hawks hold strong appeal to Davis' camp, while the Raptors are unlikely to pursue Davis after Kawhi Leonard's left knee surgery. No specific talks or offers were reported."
+  },
+  {
+   "id": "gh-20261220-shams-jokic-unlikely-traded-2027",
+   "level": "rumor",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "ニコラ・ヨキッチ、トレードも2027年FAでの移籍も可能性は非常に低いとシャムズ記者　ナゲッツの今季の大勝負は八村塁ら獲得で完了との見方",
+   "headlineEn": "Nikola Jokic very unlikely to be traded or sign elsewhere in 2027 free agency, per Shams Charania",
+   "date": "2026-12-20",
+   "time": "07:22",
+   "ts": "2026-12-20T07:22:44+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "他球団はニコラ・ヨキッチの状況を引き続き注視しているものの、トレードされる可能性も2027年のフリーエージェンシーで他球団と契約する可能性も非常に低いと、ESPNのShams Charania記者がNBA Todayで述べた。ナゲッツは八村塁、デリック・ジョーンズJr.、クリス・ダンの獲得でロスターが活性化し層も厚くなると確信しており、リーグ内ではこの動きが今季の大きな勝負と受け止められているという。次に動く場合でも、新加入選手を放出する形になる可能性があるとの見方も示された。",
+   "summaryEn": "While rival teams continue to monitor Nikola Jokic's situation, it is very unlikely that he will be traded or sign elsewhere in 2027 free agency, ESPN's Shams Charania said on NBA Today. The Nuggets are confident the trade for Rui Hachimura, Derrick Jones Jr. and Kris Dunn will reinvigorate their roster and improve their depth, and the move is viewed around the league as Denver's big in-season swing. If the Nuggets go the other way, the next move could potentially involve shipping off one of those newcomers."
+  },
+  {
    "id": "gh-20261220-duren-green-reed-questionable-celtics-cunningham-out",
    "level": "official",
    "teams": [
@@ -2986,6 +3065,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T07:21:32+09:00",
+ "updatedAt": "2026-12-20T07:37:02+09:00",
  "version": 1
 };
