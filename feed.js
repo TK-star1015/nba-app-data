@@ -3265,17 +3265,17 @@ window.NBA_FEED = {
    "teams": [
     "CHI"
    ],
-   "headline": "トレ・ジョーンズ、スパーズ戦の第1Qに顔を切ってロッカールームへ",
-   "headlineEn": "Tre Jones leaves for locker room with apparent facial laceration vs. Spurs",
+   "headline": "トレ・ジョーンズ、顔の裂傷で一時退場も第2Qにスパーズ戦へ復帰",
+   "headlineEn": "Tre Jones returns vs. Spurs after facial laceration exit",
    "date": "2026-12-19",
    "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/tre-jones-injury-leaves-for-locker-room-544357",
-   "reporter": "K.C. Johnson",
+   "url": "https://www.rotowire.com/basketball/headlines/tre-jones-news-back-in-action-friday-544363",
+   "reporter": "",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられ、ロッカールームへ下がった。シカゴ・スポーツ・ネットワークのK.C.ジョンソン記者が伝えた。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, K.C. Johnson of Chicago Sports Network reported. No diagnosis or absence timeline has been given yet."
+   "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられてロッカールームへ下がったが、第2クォーター残り8分30秒で試合に戻った。放送で伝えられた。",
+   "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, but returned with 8:30 remaining in the second quarter, per the broadcast."
   },
   {
    "id": "gh-20261219-dillon-brooks-left-leg-locker-room",
@@ -3303,17 +3303,75 @@ window.NBA_FEED = {
    "teams": [
     "LAC"
    ],
-   "headline": "アイザイア・ジャクソン、ヒート戦の第1Qに頭部を痛めてロッカールームへ",
-   "headlineEn": "Isaiah Jackson exits to locker room with apparent head injury vs. Heat",
+   "headline": "アイザイア・ジャクソン、頭部打撲でヒート戦に戻らず途中退場",
+   "headlineEn": "Isaiah Jackson won't return vs. Heat due to head contusion",
    "date": "2026-12-19",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/isaiah-jackson-injury-exits-to-locker-room-544355",
-   "reporter": "Justin Russo",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "reporter": "",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "クリッパーズのアイザイア・ジャクソンはヒート戦の第1クォーターに頭部を痛めたとみられ、ロッカールームへ下がった。ジャスティン・ルッソ記者が伝えた。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Clippers center Isaiah Jackson exited to the locker room in the first quarter against Miami due to an apparent head injury, NBA writer Justin Russo reported. No diagnosis or absence timeline has been given yet."
+   "summary": "クリッパーズのアイザイア・ジャクソンはヒート戦に先発出場したが、第1クォーターに頭部打撲で退場し、そのまま試合に戻らなかった。離脱期間はまだ示されていない。",
+   "summaryEn": "Clippers center Isaiah Jackson started against Miami but exited during the first quarter with a head contusion and will not return. No absence timeline has been given yet.",
+   "time": "10:54",
+   "ts": "2026-12-19T10:54:00+09:00"
+  },
+  {
+   "id": "gh-20261219-jaylin-williams-back-locker-room",
+   "level": "reported",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジェイリン・ウィリアムズ、ホーネッツ戦の第3Qに背中を痛めてロッカールームへ",
+   "headlineEn": "Jaylin Williams heads to locker room with apparent back issue vs. Hornets",
+   "date": "2026-12-19",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-heads-to-locker-room-544359",
+   "reporter": "Justin Martinez",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンダーのジェイリン・ウィリアムズはホーネッツ戦の第3クォーターに背中を痛めたとみられ、ロッカールームへ下がった。オクラホマンのジャスティン・マルティネス記者が伝えた。診断や離脱期間はまだ示されていない。",
+   "summaryEn": "Thunder center Jaylin Williams exited to the locker room in the third quarter against Charlotte due to an apparent back issue, Justin Martinez of The Oklahoman reported. No diagnosis or absence timeline has been given yet."
+  },
+  {
+   "id": "gh-20261219-brandon-miller-concussion-questionable-return-thunder",
+   "level": "reported",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ブランドン・ミラー、脳震盪のような症状でサンダー戦の後半開始時に不在　復帰は微妙",
+   "headlineEn": "Brandon Miller questionable to return vs. Thunder with concussion-like symptoms",
+   "date": "2026-12-19",
+   "time": "10:52",
+   "ts": "2026-12-19T10:52:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+   "reporter": "Raphielle Johnson",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ホーネッツのブランドン・ミラーは前半を終えたものの、脳震盪のような症状のため第3クォーター開始時にコートへ戻らず、サンダー戦への復帰は微妙とされた。グラント・ウィリアムズが後半開始時のラインアップで代わりに入った。",
+   "summaryEn": "Hornets forward Brandon Miller finished the first half but was not on the floor to begin the third quarter against Oklahoma City due to concussion-like symptoms and is questionable to return. Grant Williams replaced him in the lineup to start the second half."
+  },
+  {
+   "id": "gh-20261219-dylan-harper-left-hand-locker-room-bulls",
+   "level": "reported",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ディラン・ハーパー、ブルズ戦の第2Qに左手を痛めてロッカールームへ",
+   "headlineEn": "Dylan Harper heads to locker room with apparent left hand injury vs. Bulls",
+   "date": "2026-12-19",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-heads-to-locker-room-friday-544364",
+   "reporter": "Matthew Tynan",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられ、ロッカールームへ下がった。マシュー・タイナン記者が伝えた。診断や離脱期間はまだ示されていない。",
+   "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, NBA reporter Matthew Tynan reported. No diagnosis or absence timeline has been given yet."
   }
  ],
  "retracted": [
@@ -3371,6 +3429,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T10:52:20+09:00",
+ "updatedAt": "2026-12-19T11:07:32+09:00",
  "version": 1
 };
