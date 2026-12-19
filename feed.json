@@ -2900,6 +2900,35 @@
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+  },
+  {
+   "id": "gh-20261220-fischer-ryan-rollins-bucks-trade-interest",
+   "level": "rumor",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "ライアン・ロリンズ、バックスへかなりのトレード関心が継続　2027-28に400万ドルのプレーヤーオプションは破棄見込みとFischer記者",
+   "headlineEn": "Bucks continue to receive considerable trade interest in Ryan Rollins, per Fischer",
+   "date": "2026-12-20",
+   "time": "05:33",
+   "ts": "2026-12-20T05:33:07+09:00",
+   "sourceName": "Fastbreak Journal",
+   "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
+   "reporter": "Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "バックスはガードのライアン・ロリンズへのかなりのトレード関心を引き続き受けていると、The Stein LineのJake Fischer記者が報じた。ロリンズは2027-28に400万ドルのプレーヤーオプションを持ち、破棄する見込みが強いとされ、2月11日の期限前に長期保有を狙う複数球団が獲得を試みるとみられている。関心球団名や提示内容、バックスが放出を働きかけているかどうかは報じられていない。",
+   "summaryEn": "The Bucks continue to receive considerable trade interest in guard Ryan Rollins, Jake Fischer of The Stein Line reported. Rollins holds a $4 million player option for 2027-28 that he is expected to decline, and several teams are expected to try to acquire him before the Feb. 11 deadline with the goal of keeping him long term. No interested teams, offers, or indication that Milwaukee is shopping him were reported.",
+   "related": [
+    {
+     "label": "Yardbarker",
+     "url": "https://www.yardbarker.com/nba/articles/bucks_ryan_rollins_trade_rumors_take_new_turn_ahead_of_deadline/s1_17908_44735869"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288956/Bucks-Receiving-Considerable-Trade-Interest-In-Ryan-Rollins"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2957,6 +2986,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T07:21:24+09:00",
+ "updatedAt": "2026-12-20T07:21:32+09:00",
  "version": 1
 }
