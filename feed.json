@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20261220-aaron-wiggins-achilles-reevaluated-10-14-days",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "アーロン・ウィギンズ、左アキレス腱炎で10〜14日後に再評価へ",
+      "headlineEn": "Aaron Wiggins to be re-evaluated in 10-14 days with left Achilles tendinitis",
+      "date": "2026-12-20",
+      "time": "06:36",
+      "ts": "2026-12-20T06:36:17+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n52hp52u5c2f",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "summary": "ホークスのアーロン・ウィギンズは左アキレス腱炎のため、10〜14日後に再評価を受ける見通しとなった。マイケル・スコットが伝えた。",
+      "summaryEn": "Atlanta Hawks swingman Aaron Wiggins will be re-evaluated in 10-14 days for left Achilles tendinitis, Michael Scotto reported."
+    },
+    {
       "id": "gh-20261220-anthony-davis-tre-johnson-questionable-nets",
       "level": "official",
       "teams": [
@@ -2888,6 +2907,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T06:36:31+09:00",
+  "updatedAt": "2026-12-20T06:50:41+09:00",
   "version": 1
 }
