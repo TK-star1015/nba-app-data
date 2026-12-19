@@ -2924,6 +2924,35 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
+  },
+  {
+   "id": "gh-20261220-ajay-mitchell-torn-acl-mcl-season-ending",
+   "level": "reported",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "アジェイ・ミッチェル、左膝の前十字靱帯と内側側副靱帯を断裂し今季終了へ",
+   "headlineEn": "Ajay Mitchell tears ACL and MCL in left knee, out for rest of season",
+   "date": "2026-12-20",
+   "time": "04:15",
+   "ts": "2026-12-20T04:15:53+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンダーのアジェイ・ミッチェルは左膝の前十字靱帯（ACL）と内側側副靱帯（MCL）を断裂し、今季残りを欠場する見通しとなった。ESPNのシャムズ・シャラニア記者が伝えた。ミッチェルは日本時間19日（土）のホーネッツ戦前半に左膝を痛めて担がれてロッカールームへ下がり、診断待ちとなっていた。",
+   "summaryEn": "Thunder guard Ajay Mitchell has torn the ACL and MCL in his left knee and will miss the rest of the season, ESPN's Shams Charania reported. Mitchell was carried to the locker room after injuring his left knee in the first half of Friday's game against Charlotte (Saturday JST) and had been awaiting a diagnosis.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/shams-ajay-mitchell-tears-acl-and-mcl-in-left-knee"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n527lcb4rc2h"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -2981,6 +3010,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T04:21:10+09:00",
+ "updatedAt": "2026-12-20T04:21:27+09:00",
  "version": 1
 };
