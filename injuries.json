@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T03:15:00+09:00",
- "edition": "2026-12-19_01_15PM",
+ "updatedAt": "2026-12-20T03:30:00+09:00",
+ "edition": "2026-12-19_01_30PM",
  "teams": {
   "POR": [
    {
@@ -48,6 +48,34 @@
     "status": "Questionable",
     "reason": "Left Shoulder Strain",
     "reasonJa": "左肩の肉離れ",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "CHA": [
+   {
+    "name": "コービー・ホワイト",
+    "nameEn": "Coby White",
+    "status": "Out",
+    "reason": "Left Calf Injury Management",
+    "reasonJa": "左ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-19"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-20",
+    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月21日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 21 (ESPN estimate)"
+   },
+   {
+    "name": "ブランドン・ミラー",
+    "nameEn": "Brandon Miller",
+    "status": "Probable",
+    "reason": "Concussion-like symptoms",
+    "reasonJa": "脳震盪のような症状",
     "lastSeen": "2026-12-20"
    }
   ],
@@ -473,26 +501,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
-   }
-  ],
-  "CHA": [
-   {
-    "name": "コービー・ホワイト",
-    "nameEn": "Coby White",
-    "status": "Out",
-    "reason": "Left Calf Injury Management",
-    "reasonJa": "左ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "コン・カニップル",
-    "nameEn": "Kon Knueppel",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-19",
-    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月18日頃の見通し（ESPN推定）",
-    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 18 (ESPN estimate)"
    }
   ],
   "CLE": [
