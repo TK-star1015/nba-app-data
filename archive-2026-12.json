@@ -2,6 +2,119 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261218-scottie-barnes-knee-mri-missed-practice",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝のMRI検査へ　練習を欠席、動きは良好も朝に張り",
+      "headlineEn": "Scottie Barnes to have MRI on right knee, misses practice; moving well but stiff in the morning",
+      "date": "2026-12-18",
+      "time": "03:16",
+      "ts": "2026-12-18T03:16:44+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/scottie-barnes-knee-misses-practice-to-have-mri",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "スコッティ・バーンズは右膝打撲で途中退場したスパーズ戦の翌日、練習を欠席し、念のため右膝のMRI検査を受けることになった。ダルコ・ラヤコビッチHCによれば動き自体は良好だが、朝に膝の張りがあったという。19日（土）のウォリアーズ戦と21日（月）の試合への出場可否は未定で、離脱期間は発表されていない。その後、TSNのジョシュ・ルウェンバーグ記者によると、バーンズの膝の状態は18日（金）になって好転しているという。その後の会見でバーンズは歩き回れる状態で、スパーズ戦でも再出場を望んだがチームが止めたと明かし、膝は想定より良い状態だと述べた。MRIは念のための検査とされている。",
+      "summaryEn": "Scottie Barnes missed practice the day after exiting against the Spurs with a right knee contusion and will have an MRI on the knee as a precaution. Coach Darko Rajakovic said Barnes is moving well but his knee was stiff in the morning. His availability for Friday against Golden State and Sunday is unclear, and no absence timeline has been announced. Josh Lewenberg of TSN later reported that Barnes was feeling better on Thursday. Barnes later said he was up and walking around, had wanted to check back into the Spurs game before the team held him out, and felt his knee was doing better than he anticipated; the MRI is described as precautionary.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/17/darko-rajakovic-says-that-scottie-barnes-is-getting-an-mri-on-his-knee-today/93280601007/"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/scottie-barnes-5390"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/raptors-notes-barnes-roster-battle-murray.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261218-kawhi-leonard-missed-practice-knee-update-expected",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "カワイ・レナード、練習を欠席　左膝の状態はラプターズがこの後更新予定、復帰は数週間以内の見通し",
+      "headlineEn": "Kawhi Leonard misses practice with knee issue; Raptors to provide update later, return expected within next few weeks",
+      "date": "2026-12-18",
+      "time": "03:13",
+      "ts": "2026-12-18T03:13:10+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/kawhi-leonard-knee-doesnt-practice-thursday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのカワイ・レナードは、左膝の問題で米木曜（日本時間18日金曜）の練習を欠席した。ESPNのシャムズ・シャラニア記者が先週伝えたところでは、レナードは数週間以内の復帰へ向けて調整を進めている。ラプターズはこの後、レナードの状態について更新を出す予定とされている。",
+      "summaryEn": "Raptors forward Kawhi Leonard did not practice Thursday (Friday JST) due to his knee issue. Leonard is ramping up toward a return in the next few weeks, according to a report from ESPN's Shams Charania last week. Toronto is expected to provide an update on his health later in the day.",
+      "related": [
+        {
+          "label": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nba/article/barnes-set-for-mri-due-to-stiff-knee-after-injury-scare-against-spurs/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261218-haywood-highsmith-g-league-contract",
+      "level": "reported",
+      "teams": [],
+      "headline": "ヘイウッド・ハイスミス、Gリーグと契約　シクサーズ傘下ブルーコーツ行き見込み",
+      "headlineEn": "Haywood Highsmith signs G League contract, expected to join Delaware Blue Coats",
+      "date": "2026-12-18",
+      "time": "01:55",
+      "ts": "2026-12-18T01:55:23+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/haywood-highsmith-signs-g-league-contract.html",
+      "reporter": "Jake Fischer",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "ベテランウィングのヘイウッド・ハイスミスがGリーグと契約したとジェイク・フィッシャー記者が報じた。シクサーズ傘下のデラウェア・ブルーコーツへトレードされ、今週末オーランドで開かれるウィンター・ショーケースに出場する見込みだが、キャバリアーズ傘下クリーブランド・チャージも獲得候補に挙がる。ハイスミスは半月板手術で2025-26季の大半を欠場し、今秋サンズのキャンプに参加したものの開幕ロスターには残らなかった。",
+      "summaryEn": "Veteran wing Haywood Highsmith has signed a G League contract, according to Jake Fischer. He is expected to be traded to the Sixers' affiliate, the Delaware Blue Coats, and suit up at this weekend's Winter Showcase in Orlando, though the Cavaliers' affiliate, the Cleveland Charge, is also a potential candidate. Highsmith missed most of 2025/26 following meniscus surgery and was in camp with Phoenix this fall but did not make the opening roster."
+    },
+    {
+      "id": "gh-20261218-monte-morris-g-league-contract",
+      "level": "reported",
+      "teams": [],
+      "headline": "モンテ・モリス、Gリーグと契約　ウィンター・ショーケース前に所属先を探す",
+      "headlineEn": "Monte Morris signs G League contract ahead of Winter Showcase",
+      "date": "2026-12-18",
+      "time": "01:35",
+      "ts": "2026-12-18T01:35:19+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/monte-morris-signs-g-league-contract.html",
+      "reporter": "Jake Fischer",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "ベテランPGのモンテ・モリスが、Gリーグのウィンター・ショーケースを前にGリーグと契約したとジェイク・フィッシャー記者が報じた。モリスは2025年11月にペイサーズを解雇されて以降NBAを離れ、ギリシャのオリンピアコスでプレーしていた。契約は特定チームではなくGリーグ自体とのもので、各チームがウェーバーで獲得でき、獲得がなければ利用可能選手プールに入る。ショーケースは12月20〜23日（日本時間）にオーランドで開催される。",
+      "summaryEn": "Veteran point guard Monte Morris has signed a G League contract ahead of the Winter Showcase, according to Jake Fischer. Morris has been out of the NBA since being waived by Indiana in November 2025 and subsequently joined Olympiacos in Greece. Because the contract is with the G League itself rather than a specific team, NBAGL teams can claim him off waivers; if he goes unclaimed, he will enter the available player pool. The Showcase runs December 19-22 in Orlando."
+    },
+    {
+      "id": "gh-20261218-jokic-morant-fined-25k",
+      "level": "reported",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "headline": "ニコラ・ヨキッチとジャ・モラント、小競り合いで各2.5万ドルの罰金　ヨキッチにはフレグラント1も遡及認定",
+      "headlineEn": "Nikola Jokic and Ja Morant fined $25,000 each for altercation; Jokic also assessed retroactive flagrant 1",
+      "date": "2026-12-18",
+      "time": "01:04",
+      "ts": "2026-12-18T01:04:20+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nikola-jokic-ja-morant-fined-25k-by-nba.html",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは、ナゲッツのニコラ・ヨキッチとブレイザーズのジャ・モラントに各2.5万ドルの罰金を科したと発表した。両者は16日（水）のポートランド戦第4クォーター残り2分45秒に小競り合いを起こし、ブレイザーズのベンチ付近までなだれ込んで退場となっていた。ヨキッチについては、その直前にモラントを蹴ったプレーにフレグラント・ファウル1が遡及して認定された。",
+      "summaryEn": "The NBA fined Nuggets center Nikola Jokic and Trail Blazers guard Ja Morant $25,000 each for their involvement in an on-court altercation during Tuesday's game in Portland. The two grabbed and shoved one another with 2:45 left in the fourth quarter, spilling into the Blazers' bench area before both were ejected. Jokic was also retroactively assessed a flagrant foul 1 for kicking Morant below the belt moments earlier."
+    },
+    {
       "id": "gh-20261218-gossip-jarrett-allen-community",
       "level": "gossip",
       "teams": [
@@ -31,6 +144,145 @@
       "sourceName": "New York Post",
       "url": "https://nypost.com/2026/12/17/sports/lakers-nba-finals-hero-controversial-stance-lebron-james-statue-debate/",
       "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-lebron-hole-in-one-golf",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、人生初のホールインワンに「一生ゴルファーだ。完全にハマった」",
+      "headlineEn": "LeBron James on first hole-in-one: 'I'm in for life now. I'm toast'",
+      "summary": "レブロン・ジェームズはフロリダのゴルフ場で人生初のホールインワンを達成し、グラント・ヒルとアッシャーが祝福する映像が話題になった。試合後に「一生ゴルファーだ。完全にハマってしまった」と笑い、Instagramでは「LeAce James」と名乗った。",
+      "summaryEn": "LeBron James recorded his first hole-in-one at a Florida golf course, with Grant Hill and Usher celebrating behind him in the viral clip. He later said, 'I'm in for life now. I'm toast,' and introduced himself on Instagram as 'LeAce James.'",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T18:33:48+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-the-game-has-grabbed-me-by-the-throat-lebron-james-makes-feelings-clear-golfing-after-first-ever-hole-in-one",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-morant-pacers-fan-open-carry",
+      "level": "gossip",
+      "teams": [
+        "POR",
+        "IND"
+      ],
+      "headline": "ジャ・モラント、ペイサーズファンの「インディアナは銃のオープンキャリーOK、来てくれ」に大笑い",
+      "headlineEn": "Ja Morant laughs at Pacers fan's 'open carry in Indiana' recruiting pitch",
+      "summary": "ペイサーズのファンがジャ・モラントに「インディアナは銃のオープンキャリーがOKだ。ペイサーズに来てくれ」と呼びかけ、過去の銃関連の出場停止に触れる冗談にモラントは笑顔で笑って応じた。その様子を収めた映像が拡散した。",
+      "summaryEn": "A Pacers fan yelled to Ja Morant, 'It's open carry in Indiana, Ja! Come to the Pacers,' joking about his past gun-related suspensions. Morant broke into a wide smile and laughed, and the courtside clip went viral.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T17:12:38+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/indiana-pacers/ja-morant-reacts-at-fan-pitch/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-maxey-edgecombe-fight-rumor",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "タイリース・マクシー、VJ・エッジコムとの喧嘩説を笑って否定「どっちが勝ったか本人に聞いて」",
+      "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'Ask him who won'",
+      "summary": "タイリース・マクシーは、VJ・エッジコムと喧嘩したという噂について「オーランドに負けた後、飛行機で2時間隣同士でずっと笑っていた。帰宅したら喧嘩したことになっていた」と語った。「次にVJに会ったら、どっちが勝ったか聞いてみて」と冗談も飛ばした。",
+      "summaryEn": "Tyrese Maxey dismissed rumors of a fight with VJ Edgecombe, saying the two sat next to each other on the plane after losing to Orlando and laughed the entire two hours. He joked, 'When y'all see VJ next, ask him who won our fight.'",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T16:35:53+09:00",
+      "sourceName": "TalkBasket",
+      "url": "https://www.talkbasket.net/234878-tyrese-maxey-addresses-vj-edgecombe-fight-rumors",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-draymond-jokic-morant-head",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "DEN",
+        "POR"
+      ],
+      "headline": "ドレイモンド・グリーン、ニコラ・ヨキッチの頭つかみに「絶対にやってはいけないこと」",
+      "headlineEn": "Draymond Green calls Nikola Jokic's head grab of Ja Morant a major no-no",
+      "summary": "ドレイモンド・グリーンは自身の番組で、ニコラ・ヨキッチがジャ・モラントの後頭部をつかんだ場面について「絶対にやってはいけないこと」と指摘した。モラントが「息子のように扱われた」と感じたのも当然だという見方を示した。",
+      "summaryEn": "On his show, Draymond Green called Nikola Jokic grabbing the back of Ja Morant's head a major no-no. He said Morant was right to feel treated like a son in that moment.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T12:36:31+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/a-black-man-and-his-head-draymond-green-weighs-in-on-nikola-jokic-and-ja-morants-heated-altercation-12480986",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-lendeborg-hated-durant-warriors",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "HOU"
+      ],
+      "headline": "ヤクセル・レンデボルグ「昔はウォリアーズが大嫌いだった。なぜケビン・デュラントまで必要なんだ」",
+      "headlineEn": "Yaxel Lendeborg: 'I hated the Warriors. Why the hell do you need Kevin Durant?'",
+      "summary": "ヤクセル・レンデボルグはポッドキャストで、子どもの頃はウォリアーズが大嫌いだったと明かした。「今はこのチームが大好きだ。でも当時は『もう十分強いのに、なぜケビン・デュラントまで必要なんだ』と思っていた」と語った。",
+      "summaryEn": "Yaxel Lendeborg said on a podcast that he hated the Warriors growing up. 'I'm on the team now. I love the Warriors, but back then it was like, you guys are already great, why the hell do you need Kevin Durant?' he said.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T10:57:55+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/yaxel-lendeborg-hated-kevin-durant-warriors/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-pierce-kobe-truth",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "LAL"
+      ],
+      "headline": "ポール・ピアース、コービー・ブライアント発言への批判に「真実は真実。なぜみんな黙ってる」",
+      "headlineEn": "Paul Pierce fires back at Kobe Bryant critics: 'Truth is truth'",
+      "summary": "ポール・ピアースは、コービー・ブライアントとの対戦で最初の10年は自分が上回っていたという発言への批判に対し、Xで「なぜみんな黙ってる。真実は真実だ」と反論した。ピアースはブライアントの40得点級の試合について「タフな40点だった。彼の怒りを感じたことはなかった」と語っている。",
+      "summaryEn": "Paul Pierce responded on X to criticism of his claim that he got the better of Kobe Bryant in his first 10 years, writing, 'Why everyone so quiet now truth is truth.' Pierce said Bryant's 40-point games against Boston were tough ones and he never felt his wrath.",
+      "date": "2026-12-18",
+      "ts": "2026-12-18T03:53:36+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/truth-is-truth-paul-pierce-fires-back-at-kobe-bryant-critics-12480270",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-coby-white-toy-drive",
+      "level": "gossip",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コービー・ホワイト、子ども約1700人に玩具2万点　シャーロットでホリデー慈善イベント",
+      "headlineEn": "Coby White gives out 20,000 toys to about 1,700 kids in Charlotte holiday drive",
+      "summary": "コービー・ホワイトは自身の財団とTrina's Kids Foundationと連携し、スペクトラム・センターで玩具配布イベントを開催した。6〜12歳の地元の子ども約1700人が集まり、玩具2万点が配られた。",
+      "summaryEn": "Coby White and the Coby White Family Foundation partnered with Trina's Kids Foundation for a toy drive at the Spectrum Center. About 1,700 Charlotte-area kids ages six to 12 attended, and 20,000 toys were given out.",
+      "date": "2026-12-18",
+      "sourceName": "Rookie Wire",
+      "url": "https://therookiewire.usatoday.com/story/sports/nba/rookie/2026/12/18/hornets-point-guard-coby-white-puts-on-holiday-toy-drive-in-charlotte/93292070007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261218-gossip-tatum-deuce-fry",
+      "level": "gossip",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジェイソン・テイタム、息子デュース君のポテトを断って親子の一幕が拡散",
+      "headlineEn": "Jayson Tatum turns down son Deuce's french fry in viral pregame moment",
+      "summary": "ウィザーズ戦前、ジェイソン・テイタムはサイドラインで息子のデュース君と握手とハグを交わした。デュース君が差し出したフライドポテトをテイタムが断る一幕が、NBA公式アカウントでも紹介され話題になった。",
+      "summaryEn": "Before the Wizards game, Jayson Tatum greeted his son Deuce on the sideline with a handshake and a hug. Deuce offered him a french fry, Tatum turned it down, and the moment was shared by the NBA's official account.",
+      "date": "2026-12-18",
+      "sourceName": "NESN",
+      "url": "https://nesn.com/boston-celtics/news/jayson-tatum-son-deuce-hilarious-pregame-french-fry-moment/5f4c4dc1784a5a9a34ca675f",
+      "genre": "ほのぼの",
       "top": false
     },
     {
