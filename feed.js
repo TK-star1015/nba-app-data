@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-tre-jones-norman-powell-probable-mavericks-illness",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "トレ・ジョーンズとノーマン・パウエル、20日（日）マーベリックス戦は出場見込みへ格上げ　体調不良、出場微妙から前進",
+   "headlineEn": "Tre Jones, Norman Powell upgraded to probable Saturday at Mavericks with illness",
+   "date": "2026-12-20",
+   "time": "08:15",
+   "ts": "2026-12-20T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブルズのトレ・ジョーンズとノーマン・パウエルは体調不良のため、米土曜（日本時間20日日曜）のマーベリックス戦について出場微妙（クエスチョナブル）から出場見込み（プロバブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月19日午後6時15分版）に基づく。",
+   "summaryEn": "Bulls players Tre Jones and Norman Powell have been upgraded from questionable to probable for Saturday's game at the Mavericks (Sunday JST) despite illness. The update comes from the NBA's official injury report (6:15 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "CHI": "トレ・ジョーンズとノーマン・パウエル、20日（日）マーベリックス戦は出場見込みへ格上げ　体調不良、出場微妙から前進"
+   },
+   "roomHeadsEn": {
+    "CHI": "Tre Jones, Norman Powell upgraded to probable Saturday at Mavericks with illness"
+   }
+  },
+  {
    "id": "gh-20261220-wendell-carter-jr-available-hawks-left-ankle",
    "level": "official",
    "teams": [
@@ -3137,6 +3161,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T08:05:41+09:00",
+ "updatedAt": "2026-12-20T08:21:00+09:00",
  "version": 1
 };
