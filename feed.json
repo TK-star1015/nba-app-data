@@ -36,6 +36,26 @@
    ]
   },
   {
+   "id": "gh-20261219-matisse-thybulle-right-knee-contusion-wont-return",
+   "level": "reported",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "マティス・サイブル、右膝打撲でウルブズ戦に戻らず途中退場",
+   "headlineEn": "Matisse Thybulle will not return vs. Timberwolves with right knee contusion",
+   "date": "2026-12-19",
+   "time": "11:22",
+   "ts": "2026-12-19T11:22:55+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/matisse-thybulle-knee-will-not-return-friday",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "レイカーズのマティス・サイブルはウルブズ戦の第2クォーター序盤に退き、右膝打撲のためこの試合に戻らないとレイカーズが発表した。後半はクエンティン・グライムズが代わって先発した。離脱期間は示されていない。",
+   "summaryEn": "Lakers wing Matisse Thybulle left early in the second quarter against Minnesota and will not return due to a right knee contusion, the Lakers said. Quentin Grimes started the second half in his place. No absence timeline was given."
+  },
+  {
    "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
    "level": "gossip",
    "teams": [
@@ -1046,17 +1066,17 @@
    "teams": [
     "SAS"
    ],
-   "headline": "ディラン・ハーパー、ブルズ戦の第2Qに左手を痛めてロッカールームへ",
-   "headlineEn": "Dylan Harper heads to locker room with apparent left hand injury vs. Bulls",
+   "headline": "ディラン・ハーパー、左手を痛めて一時退場もブルズ戦の後半開始時に復帰",
+   "headlineEn": "Dylan Harper returns to start second half vs. Bulls after apparent left hand injury",
    "date": "2026-12-19",
    "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-injury-heads-to-locker-room-friday-544364",
-   "reporter": "Matthew Tynan",
+   "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-news-starts-second-half-friday-544372",
+   "reporter": "",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられ、ロッカールームへ下がった。マシュー・タイナン記者が伝えた。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, NBA reporter Matthew Tynan reported. No diagnosis or absence timeline has been given yet."
+   "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられてロッカールームへ下がったが、後半開始時に先発としてコートに戻った。放送で伝えられた。診断や離脱期間は示されていない。",
+   "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, but returned to start the second half, per the broadcast. No diagnosis or absence timeline was given."
   },
   {
    "id": "gh-20261218-rss-yahoo-mvp-rankings",
@@ -2893,6 +2913,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T11:37:35+09:00",
+ "updatedAt": "2026-12-19T11:51:54+09:00",
  "version": 1
 }
