@@ -233,8 +233,18 @@ window.NBA_FEED = {
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "サンダーのアジェイ・ミッチェルはホーネッツ戦の第2クォーターに左膝を痛めたとみられ、支えられながらロッカールームへ下がり、そのまま戻らなかった。15分で12得点、4アシスト、2リバウンド、1スティールを記録した。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Thunder guard Ajay Mitchell was helped to the locker room during the second quarter against Charlotte due to an apparent left knee injury and did not return. He finished with 12 points, four assists, two rebounds and one steal in 15 minutes. No diagnosis or absence timeline has been given yet."
+   "summary": "サンダーのアジェイ・ミッチェルはホーネッツ戦の第2クォーター残り1分14秒、接触のない場面で左膝を痛めて倒れ、スタッフに支えられてロッカールームへ下がり、そのまま戻らなかった。15分で12得点、4アシスト、2リバウンド、1スティールを記録した。マーク・デイグノートHCは試合後「続報はまだない。分かり次第伝える」と述べ、診断や離脱期間はまだ示されていない。",
+   "summaryEn": "Thunder guard Ajay Mitchell went down with a non-contact left knee injury with 1:14 left in the second quarter against Charlotte, was helped to the locker room and did not return. He finished with 12 points, four assists, two rebounds and one steal in 15 minutes. Head coach Mark Daigneault said postgame there was no update yet, and no diagnosis or absence timeline has been given.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/thunders-ajay-mitchell-suffers-apparent-left-knee-injury.html"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/288945/Ajay-Mitchell-Suffers-Non-Contact-Left-Knee-Injury"
+    }
+   ]
   },
   {
    "id": "gh-20261219-clippers-strus-lopez-dick-available-macmahon",
@@ -2932,6 +2942,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T12:07:46+09:00",
+ "updatedAt": "2026-12-19T12:22:15+09:00",
  "version": 1
 };
