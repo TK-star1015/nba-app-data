@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-duren-green-reed-questionable-celtics-cunningham-out",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ジェイレン・デューレン、ジャボンテ・グリーン、ポール・リード、21日（月）セルティックス戦は出場微妙へ格上げ　欠場から前進／ケイド・カニングハムとトーリアン・プリンスは欠場",
+   "headlineEn": "Jalen Duren, Javonte Green and Paul Reed upgraded to questionable for Monday vs. Celtics / Cade Cunningham and Taurean Prince out",
+   "date": "2026-12-20",
+   "time": "07:15",
+   "ts": "2026-12-20T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ピストンズのジェイレン・デューレン（右ハムストリングのこわばり／痛み）、ジャボンテ・グリーン（左内転筋の肉離れ）、ポール・リード（右足首捻挫）は、米日曜（日本時間21日月曜）のセルティックス戦について出場微妙（クエスチョナブル）とされ、前試合の欠場（アウト）から格上げとなった。一方、ケイド・カニングハムは右膝腱障害、トーリアン・プリンスは右膝関節鏡手術のため欠場する。NBA公式インジャリーレポート（米東部時間12月19日午後5時15分版）に基づく。",
+   "summaryEn": "Pistons players Jalen Duren (right hamstring tightness/soreness), Javonte Green (left adductor strain) and Paul Reed (right ankle sprain) are questionable for Sunday's game at Boston (Monday JST), upgraded from out for the previous game. Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) are out. The updates come from the NBA's official injury report (5:15 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "DET": "ジェイレン・デューレン、ジャボンテ・グリーン、ポール・リード、21日（月）セルティックス戦は出場微妙へ格上げ　欠場から前進／ケイド・カニングハムとトーリアン・プリンスは欠場"
+   },
+   "roomHeadsEn": {
+    "DET": "Jalen Duren, Javonte Green and Paul Reed upgraded to questionable for Monday vs. Celtics / Cade Cunningham and Taurean Prince out"
+   }
+  },
+  {
    "id": "gh-20261220-aaron-wiggins-achilles-reevaluated-10-14-days",
    "level": "reported",
    "teams": [
@@ -293,6 +317,23 @@ window.NBA_FEED = {
    "summaryEn": "The Toronto Raptors have signed Tyreke Key to a two-way contract and waived Kevin McCullar Jr., according to Michael Scotto. The move swaps one two-way player for another."
   },
   {
+   "id": "gh-20261220-gossip-jarrett-allen-community-award",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ジャレット・アレン、地域貢献で11月のコミュニティアシスト賞　プログラム10年で学校に1万ドル寄付",
+   "headlineEn": "Jarrett Allen wins November Community Assist Award; $10,000 school grant marks program's 10th year",
+   "summary": "ジャレット・アレンは、自身の「Meals + Math」プログラム10周年を記念し、クリーブランドのマリオン・スターリング校へiPad購入のための1万ドルを寄付した。11月の地域活動が評価され、NBAケアーズのボブ・レイニア・コミュニティアシスト賞（11月）を受賞した。",
+   "summaryEn": "Jarrett Allen marked the 10th anniversary of his Meals + Math program with a $10,000 contribution to Cleveland's Marion-Sterling School to help expand its technology resources. His November community work earned him the NBA Cares Bob Lanier Community Assist Award for November 2026.",
+   "date": "2026-12-20",
+   "ts": "2026-12-20T01:17:00+09:00",
+   "sourceName": "Athlon Sports",
+   "url": "https://athlonsports.com/nba/jarrett-allen-cleveland-cavaliers-meals-math-10-year-anniversary-school-donation",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261220-miles-mcbride-sports-hernia-no-update",
    "level": "reported",
    "teams": [
@@ -342,20 +383,73 @@ window.NBA_FEED = {
    ]
   },
   {
-   "id": "gh-20261220-gossip-jarrett-allen-community-award",
+   "id": "gh-20261219-gossip-rudy-gobert-bench-decision",
    "level": "gossip",
    "teams": [
-    "CLE"
+    "MIN"
    ],
-   "headline": "ジャレット・アレン、地域貢献で11月のコミュニティアシスト賞　プログラム10年で学校に1万ドル寄付",
-   "headlineEn": "Jarrett Allen wins November Community Assist Award; $10,000 school grant marks program's 10th year",
-   "summary": "ジャレット・アレンは、自身の「Meals + Math」プログラム10周年を記念し、クリーブランドのマリオン・スターリング校へiPad購入のための1万ドルを寄付した。11月の地域活動が評価され、NBAケアーズのボブ・レイニア・コミュニティアシスト賞（11月）を受賞した。",
-   "summaryEn": "Jarrett Allen marked the 10th anniversary of his Meals + Math program with a $10,000 contribution to Cleveland's Marion-Sterling School to help expand its technology resources. His November community work earned him the NBA Cares Bob Lanier Community Assist Award for November 2026.",
-   "date": "2026-12-20",
-   "ts": "2026-12-20T01:17:00+09:00",
+   "headline": "ルディ・ゴベール、第4Qベンチ待機に本音「若い頃なら壁を殴っていたかも」",
+   "headlineEn": "Rudy Gobert on fourth-quarter benching: 'Younger me maybe would have punched a wall'",
+   "summary": "ルディ・ゴベールは、16日のレイカーズ戦で第4クォーターを通してベンチに置かれたことについて「若い頃の自分なら壁を殴っていたかもしれない。競争心があるから今もきついが、長いシーズンなので全体像を見なければならない」と語った。18日の再戦では40分出場し、終盤もコートに立った。",
+   "summaryEn": "Rudy Gobert said of sitting out the entire fourth quarter against the Lakers on Dec. 16: 'Younger me maybe would have punched a wall or something... it was still hard because as a competitor... you got to see the bigger picture.' In the Dec. 18 rematch he played 40 minutes and closed the game.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T23:30:00+09:00",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/nba/rudy-gobert-opens-up-about-timberwolves-bench-decision-admits-younger-self-would-have-reacted-differently-12487723",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
+   "id": "gh-20261219-gossip-kyshawn-george-fan-knicks-gear",
+   "level": "gossip",
+   "teams": [
+    "WAS",
+    "NYK"
+   ],
+   "headline": "キーショーン・ジョージ、チケットを渡した相手がニックスグッズで来場「試合前から腹が立った」",
+   "headlineEn": "Kyshawn George: fan he gave a ticket to showed up in Knicks gear — 'got me pissed'",
+   "summary": "キーショーン・ジョージはニックス戦後、「チケットを渡した相手がニックスのグッズを着て来た。試合開始時点から腹が立った」と明かした。ジョージは18得点に加え、ブザーでジェイレン・ブランソンのシュートをブロックし、ウィザーズの108-105の勝利に貢献した。",
+   "summaryEn": "Kyshawn George said after the Knicks game: 'I gave a ticket to someone at the game, and he came with Knicks gear on. So, that kinda got me pissed at the start of the game.' George scored 18 points and blocked Jalen Brunson at the buzzer in Washington's 108-105 win.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T22:39:00+09:00",
    "sourceName": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/jarrett-allen-cleveland-cavaliers-meals-math-10-year-anniversary-school-donation",
+   "url": "https://athlonsports.com/nba/washington-wizards/kyshawn-george-reveals-fan-betrayal-after-game-saving-block-against-knicks",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
+   "id": "gh-20261219-gossip-devin-vassell-facetime-school",
+   "level": "gossip",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "デビン・バッセル、移動トラブルで小学校イベントにFaceTime参加　母が現地で自転車と玩具を届ける",
+   "headlineEn": "Devin Vassell joins elementary school event via FaceTime as his mother delivers bikes and toys",
+   "summary": "デビン・バッセルは、遠征からの帰還遅れと高速道路の通行止めでサンアントニオのモラ小学校のホリデーイベントに来場できず、FaceTimeで児童たちと話した。バッセル・ファミリー財団が自転車と玩具を贈り、母シンシアさんが現地で対応した。",
+   "summaryEn": "Travel delays and a highway closure kept Devin Vassell from a holiday event at Mora Elementary in San Antonio, so he spoke with students via FaceTime. The Vassell Family Foundation gifted bicycles and toys, and his mother Cynthia attended in person.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T21:00:00+09:00",
+   "sourceName": "Pounding The Rock",
+   "url": "https://www.poundingtherock.com/spurs-discussion-threads/112262/open-thread-devin-vassell-spreads-holiday-cheer-at-local-elementary-school",
    "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261219-gossip-luka-doncic-wolves-crowd-love-hate",
+   "level": "gossip",
+   "teams": [
+    "LAL",
+    "MIN"
+   ],
+   "headline": "ルカ・ドンチッチ、敵地ミネソタの観客に手を振ってお別れ「愛憎関係。野次が自分を奮い立たせる」",
+   "headlineEn": "Luka Doncic waves goodbye to Minnesota crowd: 'love/hate relationship... just keeps building me up'",
+   "summary": "ルカ・ドンチッチは42得点を挙げたティンバーウルブズ戦の終盤、3ポイントを決めた後にホーム観客へ手を振ってお別れした。試合後は「この観客とは愛憎関係。野次は多いけどリーグ最高の観客の一つで、自分を奮い立たせてくれる」と語った。",
+   "summaryEn": "After a late three in his 42-point game against the Timberwolves, Luka Doncic waved goodbye to the home crowd. He later said: 'I think we have a love/hate relationship in this crowd. There's a lot of trash talking in this crowd, but it's one of the best crowds in the league... just keeps building me up.'",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T17:30:00+09:00",
+   "sourceName": "NDTV Sports",
+   "url": "https://sports.ndtv.com/us/nba/luka-don-i-opens-up-about-love-hate-relationship-with-hostile-timberwolves-fans-after-lakers-win-12486580",
+   "genre": "ドロドロ",
    "top": false
   },
   {
@@ -455,6 +549,40 @@ window.NBA_FEED = {
    "summaryEn": "According to ESPN's Brian Windhorst, the struggling Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, not trading Donovan Mitchell and not trading Evan Mobley. SI's Chris Mannix has also heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the return package is unclear."
   },
   {
+   "id": "gh-20261219-gossip-mike-brown-knicks-starters",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "マイク・ブラウンHC、ニックス先発陣に苦言「第1Q35失点は受け入れられない」",
+   "headlineEn": "Mike Brown calls out Knicks starters: '35 first-quarter points is unacceptable'",
+   "summary": "ニューヨーク・ニックスのマイク・ブラウンHCはウィザーズ戦敗戦後、第1クォーターの35失点を「受け入れられない」と批判した。先発5人には相手を押さえ続ける姿勢がもっと必要だと語った。",
+   "summaryEn": "New York Knicks coach Mike Brown called the 35 first-quarter points allowed against Washington 'unacceptable' after the loss. He said the starting five must do a better job of maintaining pressure.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T13:14:06+09:00",
+   "sourceName": "theScore",
+   "url": "https://cms.thescore.com/nba/news/3687766",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261219-gossip-edwards-antmas-raven-johnson",
+   "level": "gossip",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "アンソニー・エドワーズの慈善企画「Antmas」初日、レイブン・ジョンソンが家族100世帯へ生活キット",
+   "headlineEn": "Raven Johnson provides 100 home kits on Day 1 of Anthony Edwards' Antmas",
+   "summary": "インディアナ・フィーバーのレイブン・ジョンソンが、アンソニー・エドワーズの5日間のホリデー慈善企画「Antmas」初日に参加した。故郷アトランタで、ターゲットや地元NPOと連携して家族へ生活準備キット100個を提供した。",
+   "summaryEn": "Indiana Fever guard Raven Johnson joined Day 1 of Anthony Edwards' five-day Antmas holiday initiative. In her hometown of Atlanta, she partnered with Target and a local nonprofit to provide 100 home readiness kits to families.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T12:51:00+09:00",
+   "sourceName": "Athlon Sports",
+   "url": "https://athlonsports.com/wnba/indiana-fever/raven-johnson-holiday-move-wnba-offseason",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261219-trevon-brazile-right-thumb-sprain-out-lakers",
    "level": "reported",
    "teams": [
@@ -527,6 +655,24 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "レイカーズのマティス・サイブルはウルブズ戦の第2クォーター序盤に退き、右膝打撲のためこの試合に戻らないとレイカーズが発表した。後半はクエンティン・グライムズが代わって先発した。離脱期間は示されていない。",
    "summaryEn": "Lakers wing Matisse Thybulle left early in the second quarter against Minnesota and will not return due to a right knee contusion, the Lakers said. Quentin Grimes started the second half in his place. No absence timeline was given."
+  },
+  {
+   "id": "gh-20261219-gossip-curry-passes-father-toronto",
+   "level": "gossip",
+   "teams": [
+    "GSW",
+    "TOR"
+   ],
+   "headline": "ステフィン・カリー、幼少期を過ごしたトロントで父デル・カリーの出場試合数を抜く",
+   "headlineEn": "Stephen Curry passes father Dell Curry in games played in Toronto, where he grew up",
+   "summary": "ステフィン・カリーはラプターズ戦で通算1084試合目に出場し、父デル・カリーの1083試合を上回った。トロントは父がラプターズでプレーした幼少期に過ごした街で、カリーはこの記録を最も誇らしい達成の一つと捉えているという。",
+   "summaryEn": "Stephen Curry played his 1,084th regular-season game against the Raptors, passing his father Dell Curry's 1,083. Toronto is where Curry spent part of his childhood while Dell played for the Raptors, and he considers the milestone among his proudest accomplishments.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T11:10:45+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-dell-curry-hakeem-olajuwon-nba-history-toronto/",
+   "genre": "ほのぼの",
+   "top": false
   },
   {
    "id": "gh-20261219-brandon-ingram-facial-injury-locker-room-heat",
@@ -787,6 +933,23 @@ window.NBA_FEED = {
     "HOU": "Steven Adams out Friday at Grizzlies with low back spasms",
     "PHX": "Luke Kennard out Friday at Bucks with cervical thoracic sprain"
    }
+  },
+  {
+   "id": "gh-20261219-gossip-danny-green-heat-trash-wrong",
+   "level": "gossip",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "ダニー・グリーン、ヒートを「ゴミ」と酷評した過去を撤回「間違っていた」",
+   "headlineEn": "Danny Green admits he was wrong after calling the Heat 'trash'",
+   "summary": "ダニー・グリーンは今夏、ヤニス・アデトクンボを獲得したヒートについて「ゴミになる」と予測していた。ESPNの会見でその発言を振り返り、「間違っていた」「予想よりずっといいチームだ」と認めた。",
+   "summaryEn": "Danny Green had predicted the Heat would be 'trash' after acquiring Giannis Antetokounmpo last summer. Revisiting the comment on an ESPN call, he said: 'I was wrong' and 'They're a way better team than I expected.'",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T08:30:50+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/miami-heat/heat-danny-green-trash-comments-giannis-admission/",
+   "genre": "ドロドロ",
+   "top": false
   },
   {
    "id": "gh-20261219-stephen-curry-available-raptors-right-elbow",
@@ -1093,6 +1256,23 @@ window.NBA_FEED = {
    "summaryEn": "Yahoo Sports examined Cooper Flagg and nine other players who could become first-time All-Stars in 2027. The piece looks at five candidates from each conference making strong cases for their first appearance."
   },
   {
+   "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ジェームズ・ハーデン、ロッカールーム不和説を笑い飛ばす「次回ドラゴンボールZで何が起きるかお楽しみに」",
+   "headlineEn": "James Harden jokes about locker room rumors: 'Stay tuned next week to see what happens on Dragon Ball Z'",
+   "summary": "ジェームズ・ハーデンはInstagramで「ロッカールームの癌という噂と、毎年恒例のダンクの季節がやってきた。来週、ドラゴンボールZで何が起きるかお楽しみに」と投稿した。キャバリアーズの不振を巡り、チームの空気やハーデンへの批判が取り沙汰されていた。",
+   "summaryEn": "James Harden wrote on Instagram: 'Tis the season for locker room cancer rumors and my annual dunk, stay tuned next week to see what happens on Dragon Ball Z.' The post came amid discussion of the Cavaliers' disappointing start and reports of locker room friction.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T05:09:27+09:00",
+   "sourceName": "Hoops Wire",
+   "url": "https://hoopswire.com/cavs-james-harden-pokes-fun-at-rumors-of-locker-room-drama/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261219-rss-luka-doncic-usage-espn",
    "level": "rumor",
    "provisional": true,
@@ -1271,6 +1451,23 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261219-gossip-angel-reese-carter-blue",
+   "level": "gossip",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.応援の全身ブルーコーデが話題",
+   "headlineEn": "Angel Reese's all-blue courtside look for Wendell Carter Jr. turns heads",
+   "summary": "エンジェル・リースはマジック戦で、恋人ウェンデル・カーターJr.の名前と背番号入りの全身ブルーの装いで観戦した。写真を投稿するとカーターJr.がコメントで称賛した。",
+   "summaryEn": "Angel Reese attended a Magic game in an all-blue outfit featuring boyfriend Wendell Carter Jr.'s name and jersey number. Carter Jr. praised the look in a comment on her post.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T03:03:41+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/us/wnba/news-wendell-carter-jr-can-t-hide-his-feelings-girlfriend-angel-reese-turns-heads-stunning-all-blue-courtside-look",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
    "id": "gh-20261219-wiggins-out-personal-mitchell-doubtful-clippers",
    "level": "official",
    "teams": [
@@ -1409,6 +1606,23 @@ window.NBA_FEED = {
    "summaryEn": "Heat forward Andrew Wiggins is averaging a career-low 8.5 points per game on 40.2% shooting, with head coach Erik Spoelstra citing both better usage and Wiggins' own assertiveness as keys. A local report examines the cap impact if Miami re-signs Davion Mitchell, on an expiring contract, at around $25 million per year. In Washington, Deandre Ayton and Tre Mann are outside the current rotation, but general manager Will Dawkins expressed confidence both will get chances to play. Atlanta is off to its best start in over a decade at 16-10, according to a local report."
   },
   {
+   "id": "gh-20261219-gossip-davion-mitchell-bikes",
+   "level": "gossip",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "デイビオン・ミッチェル、マイアミの子どもたちに自転車150台を贈る",
+   "headlineEn": "Davion Mitchell helps donate 150 bikes to Miami kids",
+   "summary": "デイビオン・ミッチェルはレストランチェーンと協力し、マイアミのボーイズ＆ガールズクラブへ自転車とヘルメット150セットを寄贈した。祖母が最初の自転車を買ってくれた思い出も明かした。",
+   "summaryEn": "Davion Mitchell teamed with a restaurant chain to donate 150 bicycles and helmets to the Boys & Girls Clubs of Miami-Dade. He also shared that his grandmother bought him his first bike.",
+   "date": "2026-12-19",
+   "ts": "2026-12-19T01:10:59+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/miami-heat/heat-davion-mitchell-raising-canes-bike-giveaway/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261218-moritz-wagner-probable-magic",
    "level": "official",
    "teams": [
@@ -1451,312 +1665,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ナゲッツのデビッド・アデルマンHCはアーロン・ゴードンの放出について「つらい24時間だった」と語り、ニコラ・ヨキッチも「みんな少し驚いた」と明かした。一方でヨキッチは八村塁、デリック・ジョーンズJr.、クリス・ダンの新加入3人について、守備でより多様な対応ができると期待を示した。今季満了の2310万ドル契約のキャメロン・ジョンソンは、移籍するのはゴードンではなく自分だと思っていたと語り、2月11日の期限前のトレード候補に残っている。ライバル球団の幹部らには、ナゲッツがさらにコスト削減を続けるとの見方もあると報じられている。",
    "summaryEn": "Nuggets head coach David Adelman called Aaron Gordon's departure a tough 24 hours, and Nikola Jokic said everybody was a little bit shocked. Jokic was optimistic about newcomers Rui Hachimura, Derrick Jones Jr. and Kris Dunn, saying Denver will be much more versatile defensively. Cameron Johnson, on an expiring $23.1 million contract, said he thought he would be the one traded rather than Gordon and remains a candidate to be moved before the February 11 deadline. Some rival executives also believe the Nuggets will try to continue cutting costs."
-  },
-  {
-   "id": "gh-20261219-gossip-rudy-gobert-bench-decision",
-   "level": "gossip",
-   "teams": [
-    "MIN"
-   ],
-   "headline": "ルディ・ゴベール、第4Qベンチ待機に本音「若い頃なら壁を殴っていたかも」",
-   "headlineEn": "Rudy Gobert on fourth-quarter benching: 'Younger me maybe would have punched a wall'",
-   "summary": "ルディ・ゴベールは、16日のレイカーズ戦で第4クォーターを通してベンチに置かれたことについて「若い頃の自分なら壁を殴っていたかもしれない。競争心があるから今もきついが、長いシーズンなので全体像を見なければならない」と語った。18日の再戦では40分出場し、終盤もコートに立った。",
-   "summaryEn": "Rudy Gobert said of sitting out the entire fourth quarter against the Lakers on Dec. 16: 'Younger me maybe would have punched a wall or something... it was still hard because as a competitor... you got to see the bigger picture.' In the Dec. 18 rematch he played 40 minutes and closed the game.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T23:30:00+09:00",
-   "sourceName": "NDTV Sports",
-   "url": "https://sports.ndtv.com/us/nba/rudy-gobert-opens-up-about-timberwolves-bench-decision-admits-younger-self-would-have-reacted-differently-12487723",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-devin-vassell-facetime-school",
-   "level": "gossip",
-   "teams": [
-    "SAS"
-   ],
-   "headline": "デビン・バッセル、移動トラブルで小学校イベントにFaceTime参加　母が現地で自転車と玩具を届ける",
-   "headlineEn": "Devin Vassell joins elementary school event via FaceTime as his mother delivers bikes and toys",
-   "summary": "デビン・バッセルは、遠征からの帰還遅れと高速道路の通行止めでサンアントニオのモラ小学校のホリデーイベントに来場できず、FaceTimeで児童たちと話した。バッセル・ファミリー財団が自転車と玩具を贈り、母シンシアさんが現地で対応した。",
-   "summaryEn": "Travel delays and a highway closure kept Devin Vassell from a holiday event at Mora Elementary in San Antonio, so he spoke with students via FaceTime. The Vassell Family Foundation gifted bicycles and toys, and his mother Cynthia attended in person.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T21:00:00+09:00",
-   "sourceName": "Pounding The Rock",
-   "url": "https://www.poundingtherock.com/spurs-discussion-threads/112262/open-thread-devin-vassell-spreads-holiday-cheer-at-local-elementary-school",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-kyshawn-george-fan-knicks-gear",
-   "level": "gossip",
-   "teams": [
-    "WAS",
-    "NYK"
-   ],
-   "headline": "キーショーン・ジョージ、チケットを渡した相手がニックスグッズで来場「試合前から腹が立った」",
-   "headlineEn": "Kyshawn George: fan he gave a ticket to showed up in Knicks gear — 'got me pissed'",
-   "summary": "キーショーン・ジョージはニックス戦後、「チケットを渡した相手がニックスのグッズを着て来た。試合開始時点から腹が立った」と明かした。ジョージは18得点に加え、ブザーでジェイレン・ブランソンのシュートをブロックし、ウィザーズの108-105の勝利に貢献した。",
-   "summaryEn": "Kyshawn George said after the Knicks game: 'I gave a ticket to someone at the game, and he came with Knicks gear on. So, that kinda got me pissed at the start of the game.' George scored 18 points and blocked Jalen Brunson at the buzzer in Washington's 108-105 win.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T22:39:00+09:00",
-   "sourceName": "Athlon Sports",
-   "url": "https://athlonsports.com/nba/washington-wizards/kyshawn-george-reveals-fan-betrayal-after-game-saving-block-against-knicks",
-   "genre": "舞台裏",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-luka-doncic-wolves-crowd-love-hate",
-   "level": "gossip",
-   "teams": [
-    "LAL",
-    "MIN"
-   ],
-   "headline": "ルカ・ドンチッチ、敵地ミネソタの観客に手を振ってお別れ「愛憎関係。野次が自分を奮い立たせる」",
-   "headlineEn": "Luka Doncic waves goodbye to Minnesota crowd: 'love/hate relationship... just keeps building me up'",
-   "summary": "ルカ・ドンチッチは42得点を挙げたティンバーウルブズ戦の終盤、3ポイントを決めた後にホーム観客へ手を振ってお別れした。試合後は「この観客とは愛憎関係。野次は多いけどリーグ最高の観客の一つで、自分を奮い立たせてくれる」と語った。",
-   "summaryEn": "After a late three in his 42-point game against the Timberwolves, Luka Doncic waved goodbye to the home crowd. He later said: 'I think we have a love/hate relationship in this crowd. There's a lot of trash talking in this crowd, but it's one of the best crowds in the league... just keeps building me up.'",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T17:30:00+09:00",
-   "sourceName": "NDTV Sports",
-   "url": "https://sports.ndtv.com/us/nba/luka-don-i-opens-up-about-love-hate-relationship-with-hostile-timberwolves-fans-after-lakers-win-12486580",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-mike-brown-knicks-starters",
-   "level": "gossip",
-   "teams": [
-    "NYK"
-   ],
-   "headline": "マイク・ブラウンHC、ニックス先発陣に苦言「第1Q35失点は受け入れられない」",
-   "headlineEn": "Mike Brown calls out Knicks starters: '35 first-quarter points is unacceptable'",
-   "summary": "ニューヨーク・ニックスのマイク・ブラウンHCはウィザーズ戦敗戦後、第1クォーターの35失点を「受け入れられない」と批判した。先発5人には相手を押さえ続ける姿勢がもっと必要だと語った。",
-   "summaryEn": "New York Knicks coach Mike Brown called the 35 first-quarter points allowed against Washington 'unacceptable' after the loss. He said the starting five must do a better job of maintaining pressure.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T13:14:06+09:00",
-   "sourceName": "theScore",
-   "url": "https://cms.thescore.com/nba/news/3687766",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-edwards-antmas-raven-johnson",
-   "level": "gossip",
-   "teams": [
-    "MIN"
-   ],
-   "headline": "アンソニー・エドワーズの慈善企画「Antmas」初日、レイブン・ジョンソンが家族100世帯へ生活キット",
-   "headlineEn": "Raven Johnson provides 100 home kits on Day 1 of Anthony Edwards' Antmas",
-   "summary": "インディアナ・フィーバーのレイブン・ジョンソンが、アンソニー・エドワーズの5日間のホリデー慈善企画「Antmas」初日に参加した。故郷アトランタで、ターゲットや地元NPOと連携して家族へ生活準備キット100個を提供した。",
-   "summaryEn": "Indiana Fever guard Raven Johnson joined Day 1 of Anthony Edwards' five-day Antmas holiday initiative. In her hometown of Atlanta, she partnered with Target and a local nonprofit to provide 100 home readiness kits to families.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T12:51:00+09:00",
-   "sourceName": "Athlon Sports",
-   "url": "https://athlonsports.com/wnba/indiana-fever/raven-johnson-holiday-move-wnba-offseason",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-curry-passes-father-toronto",
-   "level": "gossip",
-   "teams": [
-    "GSW",
-    "TOR"
-   ],
-   "headline": "ステフィン・カリー、幼少期を過ごしたトロントで父デル・カリーの出場試合数を抜く",
-   "headlineEn": "Stephen Curry passes father Dell Curry in games played in Toronto, where he grew up",
-   "summary": "ステフィン・カリーはラプターズ戦で通算1084試合目に出場し、父デル・カリーの1083試合を上回った。トロントは父がラプターズでプレーした幼少期に過ごした街で、カリーはこの記録を最も誇らしい達成の一つと捉えているという。",
-   "summaryEn": "Stephen Curry played his 1,084th regular-season game against the Raptors, passing his father Dell Curry's 1,083. Toronto is where Curry spent part of his childhood while Dell played for the Raptors, and he considers the milestone among his proudest accomplishments.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T11:10:45+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-dell-curry-hakeem-olajuwon-nba-history-toronto/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-danny-green-heat-trash-wrong",
-   "level": "gossip",
-   "teams": [
-    "MIA"
-   ],
-   "headline": "ダニー・グリーン、ヒートを「ゴミ」と酷評した過去を撤回「間違っていた」",
-   "headlineEn": "Danny Green admits he was wrong after calling the Heat 'trash'",
-   "summary": "ダニー・グリーンは今夏、ヤニス・アデトクンボを獲得したヒートについて「ゴミになる」と予測していた。ESPNの会見でその発言を振り返り、「間違っていた」「予想よりずっといいチームだ」と認めた。",
-   "summaryEn": "Danny Green had predicted the Heat would be 'trash' after acquiring Giannis Antetokounmpo last summer. Revisiting the comment on an ESPN call, he said: 'I was wrong' and 'They're a way better team than I expected.'",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T08:30:50+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/miami-heat/heat-danny-green-trash-comments-giannis-admission/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
-   "level": "gossip",
-   "teams": [
-    "CLE"
-   ],
-   "headline": "ジェームズ・ハーデン、ロッカールーム不和説を笑い飛ばす「次回ドラゴンボールZで何が起きるかお楽しみに」",
-   "headlineEn": "James Harden jokes about locker room rumors: 'Stay tuned next week to see what happens on Dragon Ball Z'",
-   "summary": "ジェームズ・ハーデンはInstagramで「ロッカールームの癌という噂と、毎年恒例のダンクの季節がやってきた。来週、ドラゴンボールZで何が起きるかお楽しみに」と投稿した。キャバリアーズの不振を巡り、チームの空気やハーデンへの批判が取り沙汰されていた。",
-   "summaryEn": "James Harden wrote on Instagram: 'Tis the season for locker room cancer rumors and my annual dunk, stay tuned next week to see what happens on Dragon Ball Z.' The post came amid discussion of the Cavaliers' disappointing start and reports of locker room friction.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T05:09:27+09:00",
-   "sourceName": "Hoops Wire",
-   "url": "https://hoopswire.com/cavs-james-harden-pokes-fun-at-rumors-of-locker-room-drama/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-angel-reese-carter-blue",
-   "level": "gossip",
-   "teams": [
-    "ORL"
-   ],
-   "headline": "エンジェル・リース、恋人ウェンデル・カーターJr.応援の全身ブルーコーデが話題",
-   "headlineEn": "Angel Reese's all-blue courtside look for Wendell Carter Jr. turns heads",
-   "summary": "エンジェル・リースはマジック戦で、恋人ウェンデル・カーターJr.の名前と背番号入りの全身ブルーの装いで観戦した。写真を投稿するとカーターJr.がコメントで称賛した。",
-   "summaryEn": "Angel Reese attended a Magic game in an all-blue outfit featuring boyfriend Wendell Carter Jr.'s name and jersey number. Carter Jr. praised the look in a comment on her post.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T03:03:41+09:00",
-   "sourceName": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/us/wnba/news-wendell-carter-jr-can-t-hide-his-feelings-girlfriend-angel-reese-turns-heads-stunning-all-blue-courtside-look",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-davion-mitchell-bikes",
-   "level": "gossip",
-   "teams": [
-    "MIA"
-   ],
-   "headline": "デイビオン・ミッチェル、マイアミの子どもたちに自転車150台を贈る",
-   "headlineEn": "Davion Mitchell helps donate 150 bikes to Miami kids",
-   "summary": "デイビオン・ミッチェルはレストランチェーンと協力し、マイアミのボーイズ＆ガールズクラブへ自転車とヘルメット150セットを寄贈した。祖母が最初の自転車を買ってくれた思い出も明かした。",
-   "summaryEn": "Davion Mitchell teamed with a restaurant chain to donate 150 bicycles and helmets to the Boys & Girls Clubs of Miami-Dade. He also shared that his grandmother bought him his first bike.",
-   "date": "2026-12-19",
-   "ts": "2026-12-19T01:10:59+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/miami-heat/heat-davion-mitchell-raising-canes-bike-giveaway/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-gossip-bones-hyland-ref-shove",
-   "level": "gossip",
-   "teams": [
-    "MIN",
-    "LAL"
-   ],
-   "headline": "ボーンズ・ハイランド、仲裁に入った審判を突き飛ばす　顔を押さえて倒れる審判にSNSでツッコミ殺到",
-   "headlineEn": "Bones Hyland shoves referee trying to separate scuffle; fans mock official's reaction",
-   "summary": "ボーンズ・ハイランドはザイア・ウィリアムズとの小競り合いの最中、仲裁に入った審判インテ・ファンを両手で突き飛ばした。審判は顔を押さえて片膝をつき、SNSでは「顔には触れていない」など反応へのツッコミが相次いだ。両選手にはテクニカルファウルが宣告された。",
-   "summaryEn": "During a scuffle with Ziaire Williams, Bones Hyland shoved referee Intae Hwang, who had stepped in to separate them. Hwang grabbed his face and went down to one knee, drawing mockery on social media, including 'Why is the ref holding his face? Didn't even touch him there.' Both players received technical fouls.",
-   "date": "2026-12-19",
-   "sourceName": "Pro Football Network",
-   "url": "https://www.profootballnetwork.com/nba/bones-hyland-referee-shove-fans-react/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261219-naz-reid-wants-to-stay-hornets",
-   "level": "reported",
-   "teams": [
-    "CHA"
-   ],
-   "headline": "ナズ・リード、トレード噂に「ここにいたい」　ホーネッツ残留を明言",
-   "headlineEn": "Naz Reid on trade rumors: 'Definitely want to be here' with Hornets",
-   "date": "2026-12-19",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/naz-reid-on-trade-rumors-i-definitely-want-to-be-here/93304844007/",
-   "reporter": "Rod Boone",
-   "category": "トレード",
-   "top": false,
-   "summary": "ホーネッツのナズ・リードはサンダー戦後の取材で、トレード噂について「ここにいたい」と明言した。チームは4連勝中で「正しい方向に進んでいる」とも話した。キングスやナゲッツなど複数球団の関心が報じられる中での本人の反応となる。",
-   "summaryEn": "Hornets big man Naz Reid said after the win over Oklahoma City that he definitely wants to be in Charlotte amid trade rumors. He pointed to the team's four-game winning streak and said it is headed in the right direction. Several teams, including Sacramento and Denver, have been reported to have interest.",
-   "related": [
-    {
-     "label": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/naz-reid-definitely-wants-to-stay-in-charlotte.html"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets"
-    }
-   ]
-  },
-  {
-   "id": "gh-20261219-hachimura-joins-nuggets",
-   "level": "reported",
-   "teams": [
-    "DEN"
-   ],
-   "headline": "八村塁、ナゲッツに合流　背番号8、20日（日）レイカーズ戦の出場は未定",
-   "headlineEn": "Rui Hachimura joins Nuggets, will wear No. 8; status for Sunday vs. Lakers undecided",
-   "date": "2026-12-19",
-   "sourceName": "スポーツ報知",
-   "url": "https://hochi.news/articles/20261219-OHT1T51021.html?page=1",
-   "reporter": "",
-   "category": "トレード",
-   "top": false,
-   "minor": true,
-   "summary": "クリッパーズからナゲッツへ移籍した八村塁がチームに合流し、球団公式SNSが「デンバーへようこそ！」と歓迎した。自身4球団目で背番号は8。日本時間20日（日）の古巣レイカーズ戦に出場するかは未定とされている。",
-   "summaryEn": "Rui Hachimura has joined the Nuggets after his trade from the Clippers, with the team welcoming him on its official social media. He will wear No. 8 for his fourth NBA team. His status for Sunday's game against his former team, the Lakers, remains undecided."
-  },
-  {
-   "id": "gh-20261219-tre-jones-facial-laceration-locker-room",
-   "level": "reported",
-   "teams": [
-    "CHI"
-   ],
-   "headline": "トレ・ジョーンズ、顔の裂傷で一時退場も第2Qにスパーズ戦へ復帰",
-   "headlineEn": "Tre Jones returns vs. Spurs after facial laceration exit",
-   "date": "2026-12-19",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/tre-jones-news-back-in-action-friday-544363",
-   "reporter": "",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられてロッカールームへ下がったが、第2クォーター残り8分30秒で試合に戻った。放送で伝えられた。",
-   "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, but returned with 8:30 remaining in the second quarter, per the broadcast."
-  },
-  {
-   "id": "gh-20261219-jaylin-williams-back-locker-room",
-   "level": "reported",
-   "teams": [
-    "OKC"
-   ],
-   "headline": "ジェイリン・ウィリアムズ、ホーネッツ戦の第3Qに背中を痛めてロッカールームへ",
-   "headlineEn": "Jaylin Williams heads to locker room with apparent back issue vs. Hornets",
-   "date": "2026-12-19",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-heads-to-locker-room-544359",
-   "reporter": "Justin Martinez",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "サンダーのジェイリン・ウィリアムズはホーネッツ戦の第3クォーターに背中を痛めたとみられ、ロッカールームへ下がった。オクラホマンのジャスティン・マルティネス記者が伝えた。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Thunder center Jaylin Williams exited to the locker room in the third quarter against Charlotte due to an apparent back issue, Justin Martinez of The Oklahoman reported. No diagnosis or absence timeline has been given yet."
-  },
-  {
-   "id": "gh-20261219-dylan-harper-left-hand-locker-room-bulls",
-   "level": "reported",
-   "teams": [
-    "SAS"
-   ],
-   "headline": "ディラン・ハーパー、左手を痛めて一時退場もブルズ戦の後半開始時に復帰",
-   "headlineEn": "Dylan Harper returns to start second half vs. Bulls after apparent left hand injury",
-   "date": "2026-12-19",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-news-starts-second-half-friday-544372",
-   "reporter": "",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられてロッカールームへ下がったが、後半開始時に先発としてコートに戻った。放送で伝えられた。診断や離脱期間は示されていない。",
-   "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, but returned to start the second half, per the broadcast. No diagnosis or absence timeline was given."
   },
   {
    "id": "gh-20261218-rss-yahoo-mvp-rankings",
@@ -2531,22 +2439,6 @@ window.NBA_FEED = {
    "summaryEn": "Andscape's Marc J. Spears profiles the new Pelicans pairing of Michael Porter Jr. and Zion Williamson after the trade. Porter scored a franchise-record 28 points in his New Orleans debut and said he has never played with a player like Zion, noting how their games complement each other. Williamson said he likes the makeup of the new-look Pelicans and expressed gratitude to Joe Dumars, averaging 23.1 points, 5.7 rebounds and 3.1 assists in 23 of 26 games this season."
   },
   {
-   "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
-   "level": "feature",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
-   "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
-   "date": "2026-12-15",
-   "sourceName": "USA TODAY",
-   "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
-   "category": "話題",
-   "top": false,
-   "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
-   "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
-  },
-  {
    "id": "gh-20261213-kyrie-irving-left-thumb-fracture",
    "level": "reported",
    "teams": [
@@ -2827,6 +2719,156 @@ window.NBA_FEED = {
    "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/zach-lavine-denies-reports-he-wants-out-of-sacramento/92998489007/"
   },
   {
+   "date": "2026-11-17",
+   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
+   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
+   "id": "gh-20261117-feature-tatum-cover",
+   "level": "feature",
+   "sourceName": "Boardroom",
+   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
+   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
+   "teams": [
+    "BOS"
+   ],
+   "time": "01:02",
+   "top": false,
+   "ts": "2026-11-17T01:02:14+09:00",
+   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
+   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261219-gossip-bones-hyland-ref-shove",
+   "level": "gossip",
+   "teams": [
+    "MIN",
+    "LAL"
+   ],
+   "headline": "ボーンズ・ハイランド、仲裁に入った審判を突き飛ばす　顔を押さえて倒れる審判にSNSでツッコミ殺到",
+   "headlineEn": "Bones Hyland shoves referee trying to separate scuffle; fans mock official's reaction",
+   "summary": "ボーンズ・ハイランドはザイア・ウィリアムズとの小競り合いの最中、仲裁に入った審判インテ・ファンを両手で突き飛ばした。審判は顔を押さえて片膝をつき、SNSでは「顔には触れていない」など反応へのツッコミが相次いだ。両選手にはテクニカルファウルが宣告された。",
+   "summaryEn": "During a scuffle with Ziaire Williams, Bones Hyland shoved referee Intae Hwang, who had stepped in to separate them. Hwang grabbed his face and went down to one knee, drawing mockery on social media, including 'Why is the ref holding his face? Didn't even touch him there.' Both players received technical fouls.",
+   "date": "2026-12-19",
+   "sourceName": "Pro Football Network",
+   "url": "https://www.profootballnetwork.com/nba/bones-hyland-referee-shove-fans-react/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261219-naz-reid-wants-to-stay-hornets",
+   "level": "reported",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ナズ・リード、トレード噂に「ここにいたい」　ホーネッツ残留を明言",
+   "headlineEn": "Naz Reid on trade rumors: 'Definitely want to be here' with Hornets",
+   "date": "2026-12-19",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/naz-reid-on-trade-rumors-i-definitely-want-to-be-here/93304844007/",
+   "reporter": "Rod Boone",
+   "category": "トレード",
+   "top": false,
+   "summary": "ホーネッツのナズ・リードはサンダー戦後の取材で、トレード噂について「ここにいたい」と明言した。チームは4連勝中で「正しい方向に進んでいる」とも話した。キングスやナゲッツなど複数球団の関心が報じられる中での本人の反応となる。",
+   "summaryEn": "Hornets big man Naz Reid said after the win over Oklahoma City that he definitely wants to be in Charlotte amid trade rumors. He pointed to the team's four-game winning streak and said it is headed in the right direction. Several teams, including Sacramento and Denver, have been reported to have interest.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/naz-reid-definitely-wants-to-stay-in-charlotte.html"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261219-hachimura-joins-nuggets",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁、ナゲッツに合流　背番号8、20日（日）レイカーズ戦の出場は未定",
+   "headlineEn": "Rui Hachimura joins Nuggets, will wear No. 8; status for Sunday vs. Lakers undecided",
+   "date": "2026-12-19",
+   "sourceName": "スポーツ報知",
+   "url": "https://hochi.news/articles/20261219-OHT1T51021.html?page=1",
+   "reporter": "",
+   "category": "トレード",
+   "top": false,
+   "minor": true,
+   "summary": "クリッパーズからナゲッツへ移籍した八村塁がチームに合流し、球団公式SNSが「デンバーへようこそ！」と歓迎した。自身4球団目で背番号は8。日本時間20日（日）の古巣レイカーズ戦に出場するかは未定とされている。",
+   "summaryEn": "Rui Hachimura has joined the Nuggets after his trade from the Clippers, with the team welcoming him on its official social media. He will wear No. 8 for his fourth NBA team. His status for Sunday's game against his former team, the Lakers, remains undecided."
+  },
+  {
+   "id": "gh-20261219-tre-jones-facial-laceration-locker-room",
+   "level": "reported",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "トレ・ジョーンズ、顔の裂傷で一時退場も第2Qにスパーズ戦へ復帰",
+   "headlineEn": "Tre Jones returns vs. Spurs after facial laceration exit",
+   "date": "2026-12-19",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/tre-jones-news-back-in-action-friday-544363",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられてロッカールームへ下がったが、第2クォーター残り8分30秒で試合に戻った。放送で伝えられた。",
+   "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, but returned with 8:30 remaining in the second quarter, per the broadcast."
+  },
+  {
+   "id": "gh-20261219-jaylin-williams-back-locker-room",
+   "level": "reported",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジェイリン・ウィリアムズ、ホーネッツ戦の第3Qに背中を痛めてロッカールームへ",
+   "headlineEn": "Jaylin Williams heads to locker room with apparent back issue vs. Hornets",
+   "date": "2026-12-19",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-heads-to-locker-room-544359",
+   "reporter": "Justin Martinez",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンダーのジェイリン・ウィリアムズはホーネッツ戦の第3クォーターに背中を痛めたとみられ、ロッカールームへ下がった。オクラホマンのジャスティン・マルティネス記者が伝えた。診断や離脱期間はまだ示されていない。",
+   "summaryEn": "Thunder center Jaylin Williams exited to the locker room in the third quarter against Charlotte due to an apparent back issue, Justin Martinez of The Oklahoman reported. No diagnosis or absence timeline has been given yet."
+  },
+  {
+   "id": "gh-20261219-dylan-harper-left-hand-locker-room-bulls",
+   "level": "reported",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ディラン・ハーパー、左手を痛めて一時退場もブルズ戦の後半開始時に復帰",
+   "headlineEn": "Dylan Harper returns to start second half vs. Bulls after apparent left hand injury",
+   "date": "2026-12-19",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-news-starts-second-half-friday-544372",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられてロッカールームへ下がったが、後半開始時に先発としてコートに戻った。放送で伝えられた。診断や離脱期間は示されていない。",
+   "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, but returned to start the second half, per the broadcast. No diagnosis or absence timeline was given."
+  },
+  {
+   "id": "gh-20261215-feature-lakers-spectrum-sportsnet-tv-change",
+   "level": "feature",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "レイカーズの地元放映が大転換へ　Spectrum SportsNet閉鎖で年2億ドル契約が危機　USA TODAY特集",
+   "headlineEn": "Lakers face major local TV change as Spectrum SportsNet shuts down",
+   "date": "2026-12-15",
+   "sourceName": "USA TODAY",
+   "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/14/lakers-tv-broadcasts-could-undergo-change-in-near-future/93239311007/",
+   "category": "話題",
+   "top": false,
+   "summary": "USA TODAYが、Spectrum SportsNetの閉鎖通告でレイカーズの地元放映がどう変わるかを整理した。年2億ドルの放映権料契約は2031-32季までのはずだったが、今季終了までの放送継続を前提に、球団は新たな放映パートナーを探すことになる。全国放送には影響しない一方、地元ファンの視聴方法は変わり、単独配信や地元テレビ局との提携で見やすくなる可能性もある。NBAが来季にも始める地元放映権の集約構想に、ロサンゼルス市場が加わるかどうかも焦点になる。",
+   "summaryEn": "USA TODAY examines how Spectrum SportsNet's planned shutdown will change Lakers local broadcasts. The $200 million annual rights deal was set to run through 2031-32, but with broadcasts expected to continue only through this season, the team must find a new media partner. National telecasts are unaffected, while local access could shift toward standalone streaming or a local TV partnership. Whether Los Angeles joins the NBA's planned centralized local-rights hub is another key question."
+  },
+  {
    "date": "2026-11-25",
    "genre": "キラキラ",
    "headline": "八村塁、テレ朝「木梨憲武のスポーツKING！」に初出演　1月2日放送",
@@ -2858,24 +2900,6 @@ window.NBA_FEED = {
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "date": "2026-11-17",
-   "headline": "テイタム、アキレス腱断裂を語る　「昨日より少し良く」で乗り越えた日々",
-   "headlineEn": "Tatum on his Achilles tear: getting through it one day at a time",
-   "id": "gh-20261117-feature-tatum-cover",
-   "level": "feature",
-   "sourceName": "Boardroom",
-   "summary": "セルティックスのジェイソン・テイタムが、Boardroomのカバーストーリーでロングインタビューに応じた。2025年のプレーオフで負ったアキレス腱断裂を受け入れるまで3週間かかり、復帰へ向けては「昨日より少し良くなる」ことだけを考えて過ごしたという。優勝で気づいたこと、パリ五輪で出場機会がなかった悔しさ、マイケル・ジョーダンと5〜6時間語り合った昼食、母と築いた金銭哲学まで幅広く語っている。",
-   "summaryEn": "Celtics star Jayson Tatum sat down for a long Boardroom cover-story interview. He says it took him three weeks to accept the Achilles tear he suffered in the 2025 playoffs, and that he got through rehab by aiming only to feel a little better than the day before. He also talks about what the championship taught him, his frustration at the Olympics, a five-to-six-hour lunch with Michael Jordan, and the financial philosophy he built with his mother.",
-   "teams": [
-    "BOS"
-   ],
-   "time": "01:02",
-   "top": false,
-   "ts": "2026-11-17T01:02:14+09:00",
-   "url": "https://boardroom.tv/jayson-tatum-cover-story/",
-   "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
   }
  ],
  "retracted": [
@@ -2933,6 +2957,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T07:08:21+09:00",
+ "updatedAt": "2026-12-20T07:21:24+09:00",
  "version": 1
 };
