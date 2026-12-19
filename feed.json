@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261219-isaiah-joe-available-herro-levert-out",
+   "level": "official",
+   "teams": [
+    "DET",
+    "MIL"
+   ],
+   "headline": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場可能へ　体調不良／タイラー・ヒーロー、19日（土）サンズ戦は欠場へ　右足の痛み／カリス・ルバートも欠場へ　左膝の痛み",
+   "headlineEn": "Isaiah Joe available Saturday vs Cavaliers after illness / Tyler Herro out Saturday vs Suns with right foot soreness / Caris LeVert also out with left knee soreness",
+   "date": "2026-12-19",
+   "time": "09:00",
+   "ts": "2026-12-19T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ピストンズのアイザイア・ジョーは体調不良のため出場微妙（クエスチョナブル）とされていたが、米金曜（日本時間19日土曜）のキャバリアーズ戦について出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に基づく。\nバックスのタイラー・ヒーローは右足の痛みのため、米金曜（日本時間19日土曜）のサンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に離脱期間や復帰見通しは示されていない。\nバックスのカリス・ルバートは左膝の痛みのため、同サンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pistons guard Isaiah Joe has been upgraded from questionable to available for Friday's game against Cleveland (Saturday JST) after an illness. The update comes from the NBA's official injury report (7:00 p.m. ET edition, Dec. 18).\nBucks guard Tyler Herro has been downgraded from questionable to out for Friday's game against Phoenix (Saturday JST) due to right foot soreness. The NBA's official injury report (7:00 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nBucks forward Caris LeVert has also been downgraded from questionable to out for the Phoenix game due to left knee soreness. The NBA's official injury report (7:00 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "DET": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場可能へ　体調不良",
+    "MIL": "タイラー・ヒーロー、19日（土）サンズ戦は欠場へ　右足の痛み／カリス・ルバートも欠場へ　左膝の痛み"
+   },
+   "roomHeadsEn": {
+    "DET": "Isaiah Joe available Saturday vs Cavaliers after illness",
+    "MIL": "Tyler Herro out Saturday vs Suns with right foot soreness / Caris LeVert also out with left knee soreness"
+   }
+  },
+  {
    "id": "gh-20261219-essengue-adams-kennard-out",
    "level": "official",
    "teams": [
@@ -3128,6 +3155,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T08:54:15+09:00",
+ "updatedAt": "2026-12-19T09:03:53+09:00",
  "version": 1
 }
