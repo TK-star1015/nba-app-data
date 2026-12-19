@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-wendell-carter-jr-available-hawks-left-ankle",
+   "level": "official",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ウェンデル・カーターJr.、20日（日）ホークス戦は出場可能に　左足首捻挫、出場微妙から格上げ",
+   "headlineEn": "Wendell Carter Jr. available Saturday at Hawks with left ankle sprain, upgraded from questionable",
+   "date": "2026-12-20",
+   "time": "08:00",
+   "ts": "2026-12-20T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "マジックのウェンデル・カーターJr.は左足首捻挫のため、米土曜（日本時間20日日曜）のホークス戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。前戦のネッツ戦は欠場していた。NBA公式インジャリーレポート（米東部時間12月19日午後6時版）に基づく。",
+   "summaryEn": "Magic center Wendell Carter Jr. has been upgraded from questionable to available for Saturday's game at the Hawks (Sunday JST) despite a left ankle sprain. He missed the previous game at the Nets. The update comes from the NBA's official injury report (6 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "ORL": "ウェンデル・カーターJr.、20日（日）ホークス戦は出場可能に　左足首捻挫、出場微妙から格上げ"
+   },
+   "roomHeadsEn": {
+    "ORL": "Wendell Carter Jr. available Saturday at Hawks with left ankle sprain, upgraded from questionable"
+   }
+  },
+  {
    "id": "gh-20261220-scottie-barnes-out-rockets-right-knee-strain",
    "level": "official",
    "teams": [
@@ -3113,6 +3137,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T07:57:06+09:00",
+ "updatedAt": "2026-12-20T08:05:41+09:00",
  "version": 1
 };
