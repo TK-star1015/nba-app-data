@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "id": "gh-20261220-anthony-davis-tre-johnson-questionable-nets",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、21日（月）ネッツ戦は出場微妙へ　背中中部／上部のけいれん、ニックス戦欠場から復帰の可能性／トレ・ジョンソンも出場微妙　右膝打撲／骨挫傷",
+      "headlineEn": "Anthony Davis questionable Sunday at Nets with mid/upper back spasm after missing Knicks game / Tre Johnson also questionable with right knee contusion and bone bruise",
+      "date": "2026-12-20",
+      "time": "06:30",
+      "ts": "2026-12-20T06:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_04_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアンソニー・デイビスは背中中部／上部のけいれんのため、米日曜（日本時間21日月曜）のネッツ戦について出場微妙（クエスチョナブル）として掲載された。デイビスはニックス戦を欠場しており、復帰できるかどうかは試合当日の判断になる。NBA公式インジャリーレポート（米東部時間12月19日午後4時30分版）に離脱期間や復帰見通しは示されていない。\nトレ・ジョンソンも右膝打撲／骨挫傷のため同試合は出場微妙として掲載された。",
+      "summaryEn": "Wizards forward Anthony Davis is listed as questionable for Sunday's game at Brooklyn (Monday JST) due to a mid/upper back spasm. Davis missed the Knicks game, and his availability will be decided on game day. The NBA's official injury report (4:30 p.m. ET edition, Dec. 19) does not give an absence timeline or return outlook.\nTre Johnson is also listed as questionable for the same game with a right knee contusion and bone bruise.",
+      "roomHeads": {
+        "WAS": "アンソニー・デイビス、21日（月）ネッツ戦は出場微妙へ　背中中部／上部のけいれん／トレ・ジョンソンも出場微妙　右膝打撲／骨挫傷"
+      },
+      "roomHeadsEn": {
+        "WAS": "Anthony Davis questionable Sunday at Nets with mid/upper back spasm / Tre Johnson also questionable with right knee contusion and bone bruise"
+      }
+    },
+    {
       "id": "gh-20261220-holiday-yang-miller-available-hornets-blazers",
       "level": "official",
       "teams": [
@@ -2864,6 +2888,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T06:21:08+09:00",
+  "updatedAt": "2026-12-20T06:36:31+09:00",
   "version": 1
 }
