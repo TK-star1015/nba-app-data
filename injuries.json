@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T06:00:00+09:00",
- "edition": "2026-12-19_04_00PM",
+ "updatedAt": "2026-12-20T06:15:00+09:00",
+ "edition": "2026-12-19_04_15PM",
  "teams": {
   "POR": [
    {
@@ -33,22 +33,6 @@
     "lastSeen": "2026-12-20",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   },
-   {
-    "name": "ヤン・ハンセン",
-    "nameEn": "Hansen Yang",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "ジュルー・ホリデー",
-    "nameEn": "Jrue Holiday",
-    "status": "Questionable",
-    "reason": "Left Shoulder Strain",
-    "reasonJa": "左肩の肉離れ",
-    "lastSeen": "2026-12-20"
    }
   ],
   "CHA": [
@@ -69,14 +53,6 @@
     "lastSeen": "2026-12-20",
     "outlook": "個人練習に移行も復帰時期は未定、復帰は12月21日頃の見通し（ESPN推定）",
     "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 21 (ESPN estimate)"
-   },
-   {
-    "name": "ブランドン・ミラー",
-    "nameEn": "Brandon Miller",
-    "status": "Probable",
-    "reason": "Concussion-like symptoms",
-    "reasonJa": "脳震盪のような症状",
-    "lastSeen": "2026-12-20"
    }
   ],
   "ORL": [
@@ -419,6 +395,78 @@
     "lastSeen": "2026-12-15"
    }
   ],
+  "TOR": [
+   {
+    "name": "カワイ・レナード",
+    "nameEn": "Kawhi Leonard",
+    "status": "Out",
+    "reason": "Left Knee Surgery",
+    "reasonJa": "左膝の手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
+    "outlookEn": "Not expected to return before Dec. 26 at Orlando"
+   },
+   {
+    "name": "RJ・バレット",
+    "nameEn": "RJ Barrett",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-15"
+   },
+   {
+    "name": "スコッティ・バーンズ",
+    "nameEn": "Scottie Barnes",
+    "status": "Out",
+    "reason": "Right Knee Hyperextension",
+    "reasonJa": "右膝の過伸展",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "トレイス・ジャクソン＝デイビス",
+    "nameEn": "Trayce Jackson-Davis",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-20",
+    "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
+    "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
+   },
+   {
+    "name": "ヤコブ・ポエルトル",
+    "nameEn": "Jakob Poeltl",
+    "status": "Questionable",
+    "reason": "Right Oblique Strain",
+    "reasonJa": "右腹斜筋の肉離れ",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ジャマール・シェッド",
+    "nameEn": "Jamal Shead",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ジェイミソン・バトル",
+    "nameEn": "Jamison Battle",
+    "status": "Questionable",
+    "reason": "Low Back Tightness",
+    "reasonJa": "腰の張り",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "MIA": [
+   {
+    "name": "デイビオン・ミッチェル",
+    "nameEn": "Davion Mitchell",
+    "status": "Probable",
+    "reason": "Bilateral Hamstring Soreness",
+    "reasonJa": "両ハムストリングの痛み",
+    "lastSeen": "2026-12-20"
+   }
+  ],
   "CLE": [
    {
     "name": "ネイクワン・トムリン",
@@ -429,6 +477,24 @@
     "lastSeen": "2026-12-20",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
+   }
+  ],
+  "BOS": [
+   {
+    "name": "ポール・ジョージ",
+    "nameEn": "Paul George",
+    "status": "Out",
+    "reason": "Left Knee Stiffness",
+    "reasonJa": "左膝の張り",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ニーミアス・クエタ",
+    "nameEn": "Neemias Queta",
+    "status": "Questionable",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2026-12-20"
    }
   ],
   "GSW": [
@@ -467,52 +533,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   }
-  ],
-  "TOR": [
-   {
-    "name": "ジェイミソン・バトル",
-    "nameEn": "Jamison Battle",
-    "status": "Out",
-    "reason": "Low Back Tightness",
-    "reasonJa": "腰の張り",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "カワイ・レナード",
-    "nameEn": "Kawhi Leonard",
-    "status": "Out",
-    "reason": "Left Knee Surgery",
-    "reasonJa": "左膝の手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "復帰は日本時間12月27日のマジック戦以降の見通し",
-    "outlookEn": "Not expected to return before Dec. 26 at Orlando"
-   },
-   {
-    "name": "RJ・バレット",
-    "nameEn": "RJ Barrett",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-15"
-   },
-   {
-    "name": "スコッティ・バーンズ",
-    "nameEn": "Scottie Barnes",
-    "status": "Out",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "トレイス・ジャクソン＝デイビス",
-    "nameEn": "Trayce Jackson-Davis",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-19",
-    "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
-    "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
    }
   ],
   "NYK": [
@@ -863,16 +883,6 @@
     "lastSeen": "2026-12-17"
    }
   ],
-  "MIA": [
-   {
-    "name": "デイビオン・ミッチェル",
-    "nameEn": "Davion Mitchell",
-    "status": "Out",
-    "reason": "Bilateral Hamstring Soreness",
-    "reasonJa": "両ハムストリングの痛み",
-    "lastSeen": "2026-12-19"
-   }
-  ],
   "MIN": [
    {
     "name": "アンソニー・エドワーズ",
@@ -1097,16 +1107,6 @@
     "reason": "Left Hamstring Tightness / Soreness",
     "reasonJa": "左ハムストリングの張り・痛み",
     "lastSeen": "2026-12-18"
-   }
-  ],
-  "BOS": [
-   {
-    "name": "ポール・ジョージ",
-    "nameEn": "Paul George",
-    "status": "Out",
-    "reason": "Left Knee Stiffness",
-    "reasonJa": "左膝の張り",
-    "lastSeen": "2026-12-17"
    }
   ]
  }
