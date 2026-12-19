@@ -2989,6 +2989,64 @@ window.NBA_FEED = {
    "top": false,
    "summary": "ナゲッツのトレボン・ブラジルは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
    "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
+  },
+  {
+   "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチとオースティン・リーブス、好調の裏にあった関係の変化　Yahooが検証",
+   "headlineEn": "Luka Doncic and Austin Reaves are rolling, but it wasn't always that way, Yahoo examines",
+   "date": "2026-12-19",
+   "time": "15:19",
+   "ts": "2026-12-19T15:19:50+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
+   "category": "話題",
+   "top": false,
+   "summary": "Yahooは、好調を続けるルカ・ドンチッチとオースティン・リーブスの関係について、当初から順調だったわけではない経緯を検証している。2人はティンバーウルブズ戦でもそろって高得点を記録し、レイカーズの攻撃を牽引した。",
+   "summaryEn": "Yahoo examines how Luka Doncic and Austin Reaves built their on-court chemistry, noting it was not always smooth. The pair again powered the Lakers' offense with big scoring nights against the Timberwolves."
+  },
+  {
+   "id": "gh-20261219-rss-nets-magic-trade-season-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "BKN",
+    "ORL"
+   ],
+   "headline": "トレードシーズン到来、ネッツはマジックに補強の手がかりを求める可能性　Yahooが検証",
+   "headlineEn": "Trade season is upon the NBA, and the Nets could look to the Magic for more help, Yahoo examines",
+   "date": "2026-12-19",
+   "time": "15:14",
+   "ts": "2026-12-19T15:14:14+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
+   "category": "トレード",
+   "top": false,
+   "summary": "Yahooは、非公式のトレードシーズンが始まった今週、ネッツがマジックを迎えた試合を機に、オーランドのスター選手を巡る噂とブルックリンの補強の可能性を検証している。具体的な協議が報じられたわけではなく、見方・分析の記事である。",
+   "summaryEn": "Yahoo examines trade-season speculation around the Nets and Magic after Brooklyn hosted Orlando, noting rumors involving two Magic stars. No specific talks have been reported; the piece is analysis rather than a report of negotiations."
+  },
+  {
+   "id": "gh-20261219-rss-adou-thiero-rotation-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAL"
+   ],
+   "headline": "アドゥ・ティエロ、自己最多11得点でローテーション定着へ　Yahooが注目",
+   "headlineEn": "Adou Thiero solidifying spot in Lakers rotation after frustrating start, Yahoo notes",
+   "date": "2026-12-19",
+   "time": "15:08",
+   "ts": "2026-12-19T15:08:30+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
+   "category": "話題",
+   "top": false,
+   "summary": "Yahooによると、アドゥ・ティエロは19分の出場で自己最多の11得点を記録し、苦しい序盤を経てレイカーズのローテーションでの立場を固めつつある。",
+   "summaryEn": "According to Yahoo, Adou Thiero scored a career-high 11 points in 19 minutes and is solidifying his spot in the Lakers' rotation after a frustrating start."
   }
  ],
  "retracted": [
@@ -3046,6 +3104,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T15:24:00+09:00",
+ "updatedAt": "2026-12-19T15:53:17+09:00",
  "version": 1
 };
