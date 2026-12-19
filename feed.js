@@ -1,38 +1,62 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261219-gossip-edwards-antmas-raven-johnson",
-      "level": "gossip",
+      "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "MIN"
+        "LAL"
       ],
-      "headline": "アンソニー・エドワーズの慈善企画「Antmas」初日、レイブン・ジョンソンが家族100世帯へ生活キット",
-      "headlineEn": "Raven Johnson provides 100 home kits on Day 1 of Anthony Edwards' Antmas",
-      "summary": "インディアナ・フィーバーのレイブン・ジョンソンが、アンソニー・エドワーズの5日間のホリデー慈善企画「Antmas」初日に参加した。故郷アトランタで、ターゲットや地元NPOと連携して家族へ生活準備キット100個を提供した。",
-      "summaryEn": "Indiana Fever guard Raven Johnson joined Day 1 of Anthony Edwards' five-day Antmas holiday initiative. In her hometown of Atlanta, she partnered with Target and a local nonprofit to provide 100 home readiness kits to families.",
+      "headline": "ルカ・ドンチッチとオースティン・リーブス、好調の裏にあった関係の変化　Yahooが検証",
+      "headlineEn": "Luka Doncic and Austin Reaves are rolling, but it wasn't always that way, Yahoo examines",
       "date": "2026-12-19",
-      "ts": "2026-12-19T12:51:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/wnba/indiana-fever/raven-johnson-holiday-move-wnba-offseason",
-      "genre": "ほのぼの",
-      "top": false
+      "time": "15:19",
+      "ts": "2026-12-19T15:19:50+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
+      "category": "話題",
+      "top": false,
+      "summary": "Yahooは、好調を続けるルカ・ドンチッチとオースティン・リーブスの関係について、当初から順調だったわけではない経緯を検証している。2人はティンバーウルブズ戦でもそろって高得点を記録し、レイカーズの攻撃を牽引した。",
+      "summaryEn": "Yahoo examines how Luka Doncic and Austin Reaves built their on-court chemistry, noting it was not always smooth. The pair again powered the Lakers' offense with big scoring nights against the Timberwolves."
     },
     {
-      "id": "gh-20261219-gossip-mike-brown-knicks-starters",
-      "level": "gossip",
+      "id": "gh-20261219-rss-nets-magic-trade-season-yahoo",
+      "level": "rumor",
+      "provisional": true,
       "teams": [
-        "NYK"
+        "BKN",
+        "ORL"
       ],
-      "headline": "マイク・ブラウンHC、ニックス先発陣に苦言「第1Q35失点は受け入れられない」",
-      "headlineEn": "Mike Brown calls out Knicks starters: '35 first-quarter points is unacceptable'",
-      "summary": "ニューヨーク・ニックスのマイク・ブラウンHCはウィザーズ戦敗戦後、第1クォーターの35失点を「受け入れられない」と批判した。先発5人には相手を押さえ続ける姿勢がもっと必要だと語った。",
-      "summaryEn": "New York Knicks coach Mike Brown called the 35 first-quarter points allowed against Washington 'unacceptable' after the loss. He said the starting five must do a better job of maintaining pressure.",
+      "headline": "トレードシーズン到来、ネッツはマジックに補強の手がかりを求める可能性　Yahooが検証",
+      "headlineEn": "Trade season is upon the NBA, and the Nets could look to the Magic for more help, Yahoo examines",
       "date": "2026-12-19",
-      "ts": "2026-12-19T13:14:06+09:00",
-      "sourceName": "theScore",
-      "url": "https://cms.thescore.com/nba/news/3687766",
-      "genre": "ドロドロ",
-      "top": false
+      "time": "15:14",
+      "ts": "2026-12-19T15:14:14+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "Yahooは、非公式のトレードシーズンが始まった今週、ネッツがマジックを迎えた試合を機に、オーランドのスター選手を巡る噂とブルックリンの補強の可能性を検証している。具体的な協議が報じられたわけではなく、見方・分析の記事である。",
+      "summaryEn": "Yahoo examines trade-season speculation around the Nets and Magic after Brooklyn hosted Orlando, noting rumors involving two Magic stars. No specific talks have been reported; the piece is analysis rather than a report of negotiations."
+    },
+    {
+      "id": "gh-20261219-rss-adou-thiero-rotation-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "アドゥ・ティエロ、自己最多11得点でローテーション定着へ　Yahooが注目",
+      "headlineEn": "Adou Thiero solidifying spot in Lakers rotation after frustrating start, Yahoo notes",
+      "date": "2026-12-19",
+      "time": "15:08",
+      "ts": "2026-12-19T15:08:30+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
+      "category": "話題",
+      "top": false,
+      "summary": "Yahooによると、アドゥ・ティエロは19分の出場で自己最多の11得点を記録し、苦しい序盤を経てレイカーズのローテーションでの立場を固めつつある。",
+      "summaryEn": "According to Yahoo, Adou Thiero scored a career-high 11 points in 19 minutes and is solidifying his spot in the Lakers' rotation after a frustrating start."
     },
     {
       "id": "gh-20261219-doncic-reaves-back-to-back-35",
@@ -54,41 +78,6 @@ window.NBA_FEED = {
       "summaryEn": "Luka Doncic scored 42 points and Austin Reaves 35 for the Lakers, giving both at least 35 points for the second straight game. They are the first pair of teammates in five decades to each score at least 35 in consecutive regular-season games, combining for 77 points in both."
     },
     {
-      "id": "gh-20261219-naz-reid-wants-to-stay-hornets",
-      "level": "reported",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "ナズ・リード、トレード噂に「ここにいたい」　ホーネッツ残留を明言",
-      "headlineEn": "Naz Reid on trade rumors: 'Definitely want to be here' with Hornets",
-      "date": "2026-12-19",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/naz-reid-on-trade-rumors-i-definitely-want-to-be-here/93304844007/",
-      "reporter": "Rod Boone",
-      "category": "トレード",
-      "top": false,
-      "summary": "ホーネッツのナズ・リードはサンダー戦後の取材で、トレード噂について「ここにいたい」と明言した。チームは4連勝中で「正しい方向に進んでいる」とも話した。キングスやナゲッツなど複数球団の関心が報じられる中での本人の反応となる。",
-      "summaryEn": "Hornets big man Naz Reid said after the win over Oklahoma City that he definitely wants to be in Charlotte amid trade rumors. He pointed to the team's four-game winning streak and said it is headed in the right direction. Several teams, including Sacramento and Denver, have been reported to have interest."
-    },
-    {
-      "id": "gh-20261219-hachimura-joins-nuggets",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、ナゲッツに合流　背番号8、20日（日）レイカーズ戦の出場は未定",
-      "headlineEn": "Rui Hachimura joins Nuggets, will wear No. 8; status for Sunday vs. Lakers undecided",
-      "date": "2026-12-19",
-      "sourceName": "スポーツ報知",
-      "url": "https://hochi.news/articles/20261219-OHT1T51021.html?page=1",
-      "reporter": "",
-      "category": "トレード",
-      "top": false,
-      "minor": true,
-      "summary": "クリッパーズからナゲッツへ移籍した八村塁がチームに合流し、球団公式SNSが「デンバーへようこそ！」と歓迎した。自身4球団目で背番号は8。日本時間20日（日）の古巣レイカーズ戦に出場するかは未定とされている。",
-      "summaryEn": "Rui Hachimura has joined the Nuggets after his trade from the Clippers, with the team welcoming him on its official social media. He will wear No. 8 for his fourth NBA team. His status for Sunday's game against his former team, the Lakers, remains undecided."
-    },
-    {
       "id": "gh-20261219-rss-cavs-notes-mitchell-mobley-atkinson",
       "level": "rumor",
       "provisional": true,
@@ -108,23 +97,23 @@ window.NBA_FEED = {
       "summaryEn": "According to ESPN's Brian Windhorst, the struggling Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, not trading Donovan Mitchell and not trading Evan Mobley. SI's Chris Mannix has also heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the return package is unclear."
     },
     {
-      "id": "gh-20261219-feature-aj-dybantsa-boston-roots-andscape",
-      "level": "feature",
+      "id": "gh-20261219-trevon-brazile-right-thumb-sprain-out-lakers",
+      "level": "reported",
       "teams": [
-        "WAS"
+        "DEN"
       ],
-      "headline": "AJ・ディバンサ、地元ボストンへの凱旋を語る「ホームはホーム」　Andscape特集",
-      "headlineEn": "AJ Dybantsa on his Boston homecoming: 'Home is home'",
+      "headline": "トレボン・ブラジール、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
+      "headlineEn": "Trevon Brazile out Saturday vs Lakers with right thumb sprain",
       "date": "2026-12-19",
-      "time": "01:47",
-      "ts": "2026-12-19T01:47:38+09:00",
-      "sourceName": "Andscape",
-      "url": "https://andscape.com/features/aj-dybantsa-wizards-celtics-boston-childhood-homecoming/",
-      "reporter": "Marc J. Spears",
-      "category": "話題",
+      "time": "12:48",
+      "ts": "2026-12-19T12:48:50+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
       "top": false,
-      "summary": "Andscapeのマーク・J・スピアーズ記者が、ボストン生まれで近郊ブロックトン育ちのウィザーズ新人AJ・ディバンサの地元凱旋を特集した。5歳からセルティックス戦に通い、2024年NBAファイナル第1戦も観戦したディバンサは、プロとして初めてTDガーデンに立った月曜の試合を「非現実的だった」と振り返り、「ホームはホーム。育ったチームを相手にこのコートに立つのは特別」と語った。地元の子どもたち450人を2試合に招待し、平均17.1得点7.4リバウンド3.0アシストを記録する一方、9勝18敗と負けが込むチーム状況については「負けるのはきつい」と率直に語った。",
-      "summaryEn": "Andscape's Marc J. Spears profiles Wizards rookie AJ Dybantsa's homecoming to Boston, where he was born and raised in nearby Brockton. Dybantsa, who attended Celtics games from age 5 and was at Game 1 of the 2024 NBA Finals, called his first game at TD Garden as a pro 'surreal' and said, 'Home is home,' adding that playing on that floor against the team he grew up watching felt special. He bought 450 tickets for local kids across the two games and is averaging 17.1 points, 7.4 rebounds and 3.0 assists, while candidly calling the Wizards' 9-18 start tough."
+      "summary": "ナゲッツのトレボン・ブラジールは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
+      "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
     },
     {
       "id": "gh-20261219-neemias-queta-jaylin-williams-wont-return",
@@ -180,58 +169,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "レイカーズのマティス・サイブルはウルブズ戦の第2クォーター序盤に退き、右膝打撲のためこの試合に戻らないとレイカーズが発表した。後半はクエンティン・グライムズが代わって先発した。離脱期間は示されていない。",
       "summaryEn": "Lakers wing Matisse Thybulle left early in the second quarter against Minnesota and will not return due to a right knee contusion, the Lakers said. Quentin Grimes started the second half in his place. No absence timeline was given."
-    },
-    {
-      "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジェームズ・ハーデン、ロッカールーム不和説を笑い飛ばす「次回ドラゴンボールZで何が起きるかお楽しみに」",
-      "headlineEn": "James Harden jokes about locker room rumors: 'Stay tuned next week to see what happens on Dragon Ball Z'",
-      "summary": "ジェームズ・ハーデンはInstagramで「ロッカールームの癌という噂と、毎年恒例のダンクの季節がやってきた。来週、ドラゴンボールZで何が起きるかお楽しみに」と投稿した。キャバリアーズの不振を巡り、チームの空気やハーデンへの批判が取り沙汰されていた。",
-      "summaryEn": "James Harden wrote on Instagram: 'Tis the season for locker room cancer rumors and my annual dunk, stay tuned next week to see what happens on Dragon Ball Z.' The post came amid discussion of the Cavaliers' disappointing start and reports of locker room friction.",
-      "date": "2026-12-19",
-      "ts": "2026-12-19T05:09:27+09:00",
-      "sourceName": "Hoops Wire",
-      "url": "https://hoopswire.com/cavs-james-harden-pokes-fun-at-rumors-of-locker-room-drama/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261219-gossip-danny-green-heat-trash-wrong",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ダニー・グリーン、ヒートを「ゴミ」と酷評した過去を撤回「間違っていた」",
-      "headlineEn": "Danny Green admits he was wrong after calling the Heat 'trash'",
-      "summary": "ダニー・グリーンは今夏、ヤニス・アデトクンボを獲得したヒートについて「ゴミになる」と予測していた。ESPNの会見でその発言を振り返り、「間違っていた」「予想よりずっといいチームだ」と認めた。",
-      "summaryEn": "Danny Green had predicted the Heat would be 'trash' after acquiring Giannis Antetokounmpo last summer. Revisiting the comment on an ESPN call, he said: 'I was wrong' and 'They're a way better team than I expected.'",
-      "date": "2026-12-19",
-      "ts": "2026-12-19T08:30:50+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/miami-heat/heat-danny-green-trash-comments-giannis-admission/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261219-gossip-curry-passes-father-toronto",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "TOR"
-      ],
-      "headline": "ステフィン・カリー、幼少期を過ごしたトロントで父デル・カリーの出場試合数を抜く",
-      "headlineEn": "Stephen Curry passes father Dell Curry in games played in Toronto, where he grew up",
-      "summary": "ステフィン・カリーはラプターズ戦で通算1084試合目に出場し、父デル・カリーの1083試合を上回った。トロントは父がラプターズでプレーした幼少期に過ごした街で、カリーはこの記録を最も誇らしい達成の一つと捉えているという。",
-      "summaryEn": "Stephen Curry played his 1,084th regular-season game against the Raptors, passing his father Dell Curry's 1,083. Toronto is where Curry spent part of his childhood while Dell played for the Raptors, and he considers the milestone among his proudest accomplishments.",
-      "date": "2026-12-19",
-      "ts": "2026-12-19T11:10:45+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-dell-curry-hakeem-olajuwon-nba-history-toronto/",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261219-brandon-ingram-facial-injury-locker-room-heat",
@@ -1074,6 +1011,25 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20261219-feature-aj-dybantsa-boston-roots-andscape",
+      "level": "feature",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "AJ・ディバンサ、地元ボストンへの凱旋を語る「ホームはホーム」　Andscape特集",
+      "headlineEn": "AJ Dybantsa on his Boston homecoming: 'Home is home'",
+      "date": "2026-12-19",
+      "time": "01:47",
+      "ts": "2026-12-19T01:47:38+09:00",
+      "sourceName": "Andscape",
+      "url": "https://andscape.com/features/aj-dybantsa-wizards-celtics-boston-childhood-homecoming/",
+      "reporter": "Marc J. Spears",
+      "category": "話題",
+      "top": false,
+      "summary": "Andscapeのマーク・J・スピアーズ記者が、ボストン生まれで近郊ブロックトン育ちのウィザーズ新人AJ・ディバンサの地元凱旋を特集した。5歳からセルティックス戦に通い、2024年NBAファイナル第1戦も観戦したディバンサは、プロとして初めてTDガーデンに立った月曜の試合を「非現実的だった」と振り返り、「ホームはホーム。育ったチームを相手にこのコートに立つのは特別」と語った。地元の子どもたち450人を2試合に招待し、平均17.1得点7.4リバウンド3.0アシストを記録する一方、9勝18敗と負けが込むチーム状況については「負けるのはきつい」と率直に語った。",
+      "summaryEn": "Andscape's Marc J. Spears profiles Wizards rookie AJ Dybantsa's homecoming to Boston, where he was born and raised in nearby Brockton. Dybantsa, who attended Celtics games from age 5 and was at Game 1 of the 2024 NBA Finals, called his first game at TD Garden as a pro 'surreal' and said, 'Home is home,' adding that playing on that floor against the team he grew up watching felt special. He bought 450 tickets for local kids across the two games and is averaging 17.1 points, 7.4 rebounds and 3.0 assists, while candidly calling the Wizards' 9-18 start tough."
+    },
+    {
       "id": "gh-20261219-rss-southeast-notes-wiggins-mitchell-ayton-mann",
       "level": "rumor",
       "provisional": true,
@@ -1137,6 +1093,127 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ナゲッツのデビッド・アデルマンHCはアーロン・ゴードンの放出について「つらい24時間だった」と語り、ニコラ・ヨキッチも「みんな少し驚いた」と明かした。一方でヨキッチは八村塁、デリック・ジョーンズJr.、クリス・ダンの新加入3人について、守備でより多様な対応ができると期待を示した。今季満了の2310万ドル契約のキャメロン・ジョンソンは、移籍するのはゴードンではなく自分だと思っていたと語り、2月11日の期限前のトレード候補に残っている。ライバル球団の幹部らには、ナゲッツがさらにコスト削減を続けるとの見方もあると報じられている。",
       "summaryEn": "Nuggets head coach David Adelman called Aaron Gordon's departure a tough 24 hours, and Nikola Jokic said everybody was a little bit shocked. Jokic was optimistic about newcomers Rui Hachimura, Derrick Jones Jr. and Kris Dunn, saying Denver will be much more versatile defensively. Cameron Johnson, on an expiring $23.1 million contract, said he thought he would be the one traded rather than Gordon and remains a candidate to be moved before the February 11 deadline. Some rival executives also believe the Nuggets will try to continue cutting costs."
+    },
+    {
+      "id": "gh-20261219-gossip-edwards-antmas-raven-johnson",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズの慈善企画「Antmas」初日、レイブン・ジョンソンが家族100世帯へ生活キット",
+      "headlineEn": "Raven Johnson provides 100 home kits on Day 1 of Anthony Edwards' Antmas",
+      "summary": "インディアナ・フィーバーのレイブン・ジョンソンが、アンソニー・エドワーズの5日間のホリデー慈善企画「Antmas」初日に参加した。故郷アトランタで、ターゲットや地元NPOと連携して家族へ生活準備キット100個を提供した。",
+      "summaryEn": "Indiana Fever guard Raven Johnson joined Day 1 of Anthony Edwards' five-day Antmas holiday initiative. In her hometown of Atlanta, she partnered with Target and a local nonprofit to provide 100 home readiness kits to families.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T12:51:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/wnba/indiana-fever/raven-johnson-holiday-move-wnba-offseason",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-mike-brown-knicks-starters",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイク・ブラウンHC、ニックス先発陣に苦言「第1Q35失点は受け入れられない」",
+      "headlineEn": "Mike Brown calls out Knicks starters: '35 first-quarter points is unacceptable'",
+      "summary": "ニューヨーク・ニックスのマイク・ブラウンHCはウィザーズ戦敗戦後、第1クォーターの35失点を「受け入れられない」と批判した。先発5人には相手を押さえ続ける姿勢がもっと必要だと語った。",
+      "summaryEn": "New York Knicks coach Mike Brown called the 35 first-quarter points allowed against Washington 'unacceptable' after the loss. He said the starting five must do a better job of maintaining pressure.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T13:14:06+09:00",
+      "sourceName": "theScore",
+      "url": "https://cms.thescore.com/nba/news/3687766",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-naz-reid-wants-to-stay-hornets",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ナズ・リード、トレード噂に「ここにいたい」　ホーネッツ残留を明言",
+      "headlineEn": "Naz Reid on trade rumors: 'Definitely want to be here' with Hornets",
+      "date": "2026-12-19",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/naz-reid-on-trade-rumors-i-definitely-want-to-be-here/93304844007/",
+      "reporter": "Rod Boone",
+      "category": "トレード",
+      "top": false,
+      "summary": "ホーネッツのナズ・リードはサンダー戦後の取材で、トレード噂について「ここにいたい」と明言した。チームは4連勝中で「正しい方向に進んでいる」とも話した。キングスやナゲッツなど複数球団の関心が報じられる中での本人の反応となる。",
+      "summaryEn": "Hornets big man Naz Reid said after the win over Oklahoma City that he definitely wants to be in Charlotte amid trade rumors. He pointed to the team's four-game winning streak and said it is headed in the right direction. Several teams, including Sacramento and Denver, have been reported to have interest."
+    },
+    {
+      "id": "gh-20261219-hachimura-joins-nuggets",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、ナゲッツに合流　背番号8、20日（日）レイカーズ戦の出場は未定",
+      "headlineEn": "Rui Hachimura joins Nuggets, will wear No. 8; status for Sunday vs. Lakers undecided",
+      "date": "2026-12-19",
+      "sourceName": "スポーツ報知",
+      "url": "https://hochi.news/articles/20261219-OHT1T51021.html?page=1",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズからナゲッツへ移籍した八村塁がチームに合流し、球団公式SNSが「デンバーへようこそ！」と歓迎した。自身4球団目で背番号は8。日本時間20日（日）の古巣レイカーズ戦に出場するかは未定とされている。",
+      "summaryEn": "Rui Hachimura has joined the Nuggets after his trade from the Clippers, with the team welcoming him on its official social media. He will wear No. 8 for his fourth NBA team. His status for Sunday's game against his former team, the Lakers, remains undecided."
+    },
+    {
+      "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジェームズ・ハーデン、ロッカールーム不和説を笑い飛ばす「次回ドラゴンボールZで何が起きるかお楽しみに」",
+      "headlineEn": "James Harden jokes about locker room rumors: 'Stay tuned next week to see what happens on Dragon Ball Z'",
+      "summary": "ジェームズ・ハーデンはInstagramで「ロッカールームの癌という噂と、毎年恒例のダンクの季節がやってきた。来週、ドラゴンボールZで何が起きるかお楽しみに」と投稿した。キャバリアーズの不振を巡り、チームの空気やハーデンへの批判が取り沙汰されていた。",
+      "summaryEn": "James Harden wrote on Instagram: 'Tis the season for locker room cancer rumors and my annual dunk, stay tuned next week to see what happens on Dragon Ball Z.' The post came amid discussion of the Cavaliers' disappointing start and reports of locker room friction.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T05:09:27+09:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/cavs-james-harden-pokes-fun-at-rumors-of-locker-room-drama/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-danny-green-heat-trash-wrong",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ダニー・グリーン、ヒートを「ゴミ」と酷評した過去を撤回「間違っていた」",
+      "headlineEn": "Danny Green admits he was wrong after calling the Heat 'trash'",
+      "summary": "ダニー・グリーンは今夏、ヤニス・アデトクンボを獲得したヒートについて「ゴミになる」と予測していた。ESPNの会見でその発言を振り返り、「間違っていた」「予想よりずっといいチームだ」と認めた。",
+      "summaryEn": "Danny Green had predicted the Heat would be 'trash' after acquiring Giannis Antetokounmpo last summer. Revisiting the comment on an ESPN call, he said: 'I was wrong' and 'They're a way better team than I expected.'",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T08:30:50+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/miami-heat/heat-danny-green-trash-comments-giannis-admission/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-curry-passes-father-toronto",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "TOR"
+      ],
+      "headline": "ステフィン・カリー、幼少期を過ごしたトロントで父デル・カリーの出場試合数を抜く",
+      "headlineEn": "Stephen Curry passes father Dell Curry in games played in Toronto, where he grew up",
+      "summary": "ステフィン・カリーはラプターズ戦で通算1084試合目に出場し、父デル・カリーの1083試合を上回った。トロントは父がラプターズでプレーした幼少期に過ごした街で、カリーはこの記録を最も誇らしい達成の一つと捉えているという。",
+      "summaryEn": "Stephen Curry played his 1,084th regular-season game against the Raptors, passing his father Dell Curry's 1,083. Toronto is where Curry spent part of his childhood while Dell played for the Raptors, and he considers the milestone among his proudest accomplishments.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T11:10:45+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-dell-curry-hakeem-olajuwon-nba-history-toronto/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261219-gossip-angel-reese-carter-blue",
@@ -2132,169 +2209,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261217-mannix-celtics-davis-kings-nets-sabonis-randle",
-      "level": "rumor",
-      "teams": [
-        "BOS",
-        "WAS",
-        "SAC",
-        "BKN"
-      ],
-      "headline": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か／キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
-      "headlineEn": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks / Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
-      "date": "2026-12-17",
-      "time": "22:54",
-      "ts": "2026-12-17T22:54:31+09:00",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
-      "reporter": "Chris Mannix",
-      "category": "トレード",
-      "top": false,
-      "summary": "クリス・マニックス記者によれば、セルティックスはアンソニー・デイビスについて周囲に問い合わせ、慎重に検討を進めている。デイビスは来季6200万ドルの選手オプションを持ち長期契約を希望しており、ウィザーズの要求対価には1巡目指名権2本が含まれるとされる。キングスとネッツは、ドマンタス・サボニスをブルックリンへ、ジュリアス・ランドルをサクラメントへ送る枠組みの複数案を協議し続けているが、合意が差し迫っているわけではないという。",
-      "summaryEn": "Chris Mannix reports the Celtics have been calling around on Anthony Davis and doing their due diligence. Davis holds a $62 million player option for next season and is seeking a long-term contract, and Washington's asking price is said to include two first-round picks. The Kings and Nets continue to discuss variations of a deal sending Domantas Sabonis to Brooklyn for Julius Randle, but nothing is imminent.",
-      "roomHeads": {
-        "BOS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
-        "WAS": "セルティックス、アンソニー・デイビスについて周囲に問い合わせ　ウィザーズの要求は1巡目指名権2本か",
-        "SAC": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない",
-        "BKN": "キングスとネッツ、ドマンタス・サボニス⇔ジュリアス・ランドルの枠組み協議を継続　合意は差し迫っていない"
-      },
-      "roomHeadsEn": {
-        "BOS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
-        "WAS": "Celtics calling around on Anthony Davis, Wizards' asking price includes two first-round picks",
-        "SAC": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent",
-        "BKN": "Kings and Nets continue discussing Sabonis-for-Randle variations, nothing imminent"
-      },
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261217-kawhi-leonard-punishment-nbpa-deal-espn",
-      "level": "reported",
-      "teams": [
-        "TOR",
-        "LAC"
-      ],
-      "headline": "カワイ・レナードの処分軽減、選手会がNBAと交渉して合意していたとESPN　罰金70万ドルで仲裁申し立てを放棄",
-      "headlineEn": "NBPA negotiated deal with NBA to minimize Kawhi Leonard's punishment, ESPN reports; $700K fine and no arbitration challenge",
-      "date": "2026-12-17",
-      "time": "21:00",
-      "ts": "2026-12-17T21:00:00+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
-      "reporter": "Baxter Holmes",
-      "category": "話題",
-      "top": false,
-      "summary": "ESPNのバクスター・ホームズ記者によると、カワイ・レナードのサラリーキャップ迂回問題で、選手会（NBPA）がNBAと交渉し、レナード本人の処分を最小化する合意を結んでいた。クリッパーズは1巡目指名権5本の剥奪と3000万ドルの罰金、スティーブ・バルマーオーナーは1年間の出場停止を受けた一方、レナード本人は2026-27季サラリーの約1.4％に当たる70万ドルの罰金のみで済んだ。レナードは9月2日に合意書へ署名し、リーグの認定を仲裁で争う権利を放棄したとされ、これによりクリッパーズへの処分が確定した。NBA広報とレナードの代理人はESPNの取材にコメントを避けた。",
-      "summaryEn": "According to ESPN's Baxter Holmes, the NBPA negotiated an agreement with the NBA to minimize Kawhi Leonard's punishment in the salary-cap circumvention case. While the Clippers lost five first-round picks and were fined $30 million and owner Steve Ballmer received a one-year suspension, Leonard was fined only $700,000, about 1.4% of his 2026-27 salary. Leonard signed the agreement on Sept. 2, waiving the right to challenge the league's findings through arbitration and making the Clippers' penalties final. An NBA spokesperson and Leonard's agent declined to comment to ESPN."
-    },
-    {
-      "id": "gh-20261217-jordan-clarkson-plantar-fasciitis-reevaluated-week",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョーダン・クラークソン、足底筋膜炎でバスケット活動を再開できず　1週間後に再評価へ",
-      "headlineEn": "Jordan Clarkson still hasn't resumed basketball activities with plantar fasciitis, to be reevaluated in one week",
-      "date": "2026-12-17",
-      "time": "14:31",
-      "ts": "2026-12-17T14:31:01+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/jordan-clarkson-still-hasn-t-053101496.html",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ニックスのジョーダン・クラークソンは足底筋膜炎による離脱から約1か月が経ってもバスケット活動を再開できておらず、1週間後に再評価を受ける見通しだと球団が明かした。17日（木）のペリカンズ戦も欠場し、12試合連続の欠場となった。",
-      "summaryEn": "Knicks guard Jordan Clarkson still hasn't progressed to basketball activities about a month into his absence due to plantar fasciitis and will be reevaluated in one week, the team revealed. He missed Wednesday's game against the Pelicans, his 12th straight absence."
-    },
-    {
-      "id": "gh-20261217-rss-finch-doncic-mvp-case",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "MIN",
-        "LAL"
-      ],
-      "headline": "クリス・フィンチHC、ルカ・ドンチッチのMVP候補論への見解を明言",
-      "headlineEn": "Chris Finch makes his feelings about Luka Doncic's MVP case clear",
-      "date": "2026-12-17",
-      "time": "12:52",
-      "ts": "2026-12-17T12:52:53+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/chris-finch-makes-feelings-luka-035253861.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ティンバーウルブズのクリス・フィンチHCが、ルカ・ドンチッチのMVP候補論について見解を明言した。フィンチHCは長年ドンチッチを間近で見てきており、2024年のウエスタン・カンファレンス・ファイナルではドンチッチ率いるマーベリックスに5試合で敗れている。",
-      "summaryEn": "Timberwolves coach Chris Finch made his feelings about Luka Doncic's MVP case clear. Finch has evaluated Doncic closely over the years, including the 2024 Western Conference finals, when Doncic led the Mavericks past Minnesota in five games."
-    },
-    {
-      "id": "gh-20261217-lakers-doncic-banner-crypto-arena",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "レイカーズ、クリプト・ドットコム・アリーナ外にルカ・ドンチッチの巨大バナーを掲出　高さ48フィート",
-      "headlineEn": "Lakers unveil 48-foot Luka Doncic banner outside Crypto.com Arena",
-      "date": "2026-12-17",
-      "time": "12:51",
-      "ts": "2026-12-17T12:51:14+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-unveil-giant-banner-outside-035114052.html",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "レイカーズはクリプト・ドットコム・アリーナの外に、ルカ・ドンチッチを称える高さ48フィートの巨大バナーを掲出した。今季の歴史的なスタートを祝うものとYahoo Sportsが伝えた。",
-      "summaryEn": "The Lakers unveiled a 48-foot banner outside Crypto.com Arena honoring Luka Doncic, celebrating his historic start to the season, Yahoo Sports reported."
-    },
-    {
-      "id": "gh-20261217-rss-gordon-trade-grades-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "DEN",
-        "LAC"
-      ],
-      "headline": "アーロン・ゴードンのトレード採点、ナゲッツとクリッパーズどちらが得をしたかYahooが検証",
-      "headlineEn": "Aaron Gordon trade grades: Who won the Nuggets-Clippers deal?",
-      "date": "2026-12-17",
-      "time": "12:41",
-      "ts": "2026-12-17T12:41:32+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/aaron-gordon-trade-grades-won-034132201.html",
-      "category": "分析",
-      "top": false,
-      "summary": "アーロン・ゴードンがクリッパーズへ移籍する5選手のトレードについて、Yahoo Sportsが両チームの採点を行った。ナゲッツとクリッパーズのどちらが得をしたかを検証する分析記事。",
-      "summaryEn": "Yahoo Sports grades the five-player trade sending Aaron Gordon to the Clippers, examining whether the Nuggets or the Clippers came out ahead."
-    },
-    {
-      "id": "gh-20261217-steven-adams-back-tightness-will-not-return-bucks",
-      "level": "reported",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "スティーブン・アダムス、背中の張りでバックス戦に戻らず途中退場　重症度は不明",
-      "headlineEn": "Steven Adams will not return Wednesday vs. Bucks with back tightness, severity unknown",
-      "date": "2026-12-17",
-      "time": "12:37",
-      "ts": "2026-12-17T12:37:53+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/steven-adams-back-will-not-return-on-wednesday",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ロケッツのスティーブン・アダムスは17日（木）のバックス戦、前半に背中が張り、後半は出場せず途中退場となった。イーメ・ウドカHCは重症度は分からないとし、大差がついていたため無理をさせなかったと説明した。離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Rockets center Steven Adams will not return to Wednesday's game against the Bucks after his back tightened up in the first half. Coach Ime Udoka said he did not know the severity and that, up 30, the team wanted to be smart. No absence timeline or return outlook was given.",
-      "related": [
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4tob5xptc2c"
-        }
-      ]
-    },
-    {
       "id": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
       "level": "official",
       "teams": [
@@ -2334,195 +2248,6 @@ window.NBA_FEED = {
           "url": "https://hochi.news/articles/20261217-OHT1T51123.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261217-scottie-barnes-right-knee-contusion-spurs",
-      "level": "reported",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "スコッティ・バーンズ、右膝打撲でスパーズ戦第3クオーターに途中退場　復帰可能とされベンチに戻るも再出場せず",
-      "headlineEn": "Scottie Barnes exits vs. Spurs with right knee contusion, available to return but does not re-enter",
-      "date": "2026-12-17",
-      "time": "11:54",
-      "ts": "2026-12-17T11:54:34+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/raptors-all-star-scottie-barnes-limps-back-to-locker-room-after-scary-right-knee-injury-vs-spurs-025456391.html",
-      "category": "怪我",
-      "top": false,
-      "summary": "スコッティ・バーンズはスパーズ戦第3クオーター終盤、シュートをブロックしに行って空中で接触し、右膝に体重がかかる形で着地して倒れた。トレーナーらに支えられてロッカールームへ下がったが、放送では右膝打撲と伝えられ、治療後に第4クオーター途中でベンチへ戻って復帰可能とされたものの、再出場はしなかった。退場までに27分で15得点、4リバウンド、3アシストを記録し、離脱期間は未発表。",
-      "summaryEn": "Scottie Barnes fell awkwardly on his right knee contesting a shot late in the third quarter against the Spurs and was helped to the locker room. The broadcast later reported a right knee contusion; he returned to the bench midway through the fourth and was available to return but did not re-enter. He had 15 points, four rebounds and three assists in 27 minutes, and no absence timeline has been announced.",
-      "related": [
-        {
-          "label": "Raptors Republic",
-          "url": "https://raptorsrepublic.com/2026/12/16/scottie-barnes-leaves-game-against-spurs-with-apparent-knee-injury/"
-        },
-        {
-          "label": "TSN",
-          "url": "https://www.tsn.ca/nba/article/raptors-star-f-barnes-helped-to-locker-room-after-apparent-leg-injury/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261217-jimmy-butler-joins-warriors-road-trip-indianapolis",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジミー・バトラー、ウォリアーズの遠征に合流　インディアナポリスで個人練習、チーム練習・コンタクト解禁が近づく",
-      "headlineEn": "Jimmy Butler joins Warriors on road trip in Indianapolis, does individual workout as practice clearance nears",
-      "date": "2026-12-17",
-      "time": "11:51",
-      "ts": "2026-12-17T11:51:09+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/jimmy-butler-nearing-return-rejoins-025109916.html",
-      "reporter": "Anthony Slater",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "右膝前十字靱帯断裂から回復中のウォリアーズのジミー・バトラーが、インディアナポリスでの遠征に合流し、17日（木）朝に個人練習を行った。ESPNのアンソニー・スレイター記者によると、バトラーは練習とコンタクトの解禁が近づくにつれてリハビリの強度を上げていく見通しで、モーゼス・ムーディの方が回復はやや先行している。バトラーは1月19日の負傷以来、今季まだ出場していない。",
-      "summaryEn": "Warriors star Jimmy Butler, recovering from a torn right ACL, has joined the team on its road trip in Indianapolis and completed an individual workout on Thursday morning. ESPN's Anthony Slater reported Butler will continue to increase his rehab intensity as he nears clearance for practice and contact, with Moses Moody slightly ahead of him in the rehab timeline. Butler has not played this season since injuring his knee on Jan. 19."
-    },
-    {
-      "id": "gh-20261217-kyrie-irving-left-knee-soreness-exits-nets",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "カイリー・アービング、左膝の痛みでネッツ戦に戻らず途中退場　左親指骨折からの復帰戦で20分出場",
-      "headlineEn": "Kyrie Irving exits return vs. Nets with left knee soreness, ruled out after 20 minutes",
-      "date": "2026-12-17",
-      "time": "11:32",
-      "ts": "2026-12-17T11:32:55+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50805050/mavericks-kyrie-irving-exits-return-left-knee-soreness",
-      "category": "怪我",
-      "top": false,
-      "summary": "左親指骨折で1試合を欠場し、副木を着けて復帰したカイリー・アービングは、ネッツ戦で20分出場して5得点にとどまり、左膝の痛みで残り試合の欠場が決まった。左膝は2025年3月に前十字靱帯を断裂し、2025-26季を全休したのと同じ膝で、離脱期間は未発表。",
-      "summaryEn": "Kyrie Irving returned from a left thumb fracture wearing a splint but played only 20 minutes against the Nets before Dallas ruled him out with left knee soreness. It is the same knee in which he tore his ACL in March 2025, costing him the entire 2025-26 season, and no absence timeline has been announced.",
-      "related": [
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/kyrie-irving-knee-will-not-return-against-nets"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261217-noa-essengue-back-will-not-return-jazz",
-      "level": "reported",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ノア・エッセング、腰の痛みでジャズ戦の後半に出場せず途中退場",
-      "headlineEn": "Noa Essengue will not return Wednesday vs. Jazz with low back pain",
-      "date": "2026-12-17",
-      "time": "11:29",
-      "ts": "2026-12-17T11:29:42+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/noa-essengue-back-will-not-return-wednesday",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ブルズのノア・エッセングは17日（木）のジャズ戦、腰の痛みで後半に出場せず途中退場した。前半に8分弱の出場で3得点、1リバウンドを記録した。離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Bulls forward Noa Essengue will not return to Wednesday's game against the Jazz due to low back pain. He played a little under eight minutes in the first half, finishing with three points and one rebound. No absence timeline or return outlook was given."
-    },
-    {
-      "id": "gh-20261217-alex-caruso-exits-kings-left-ankle",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "アレックス・カルーソ、左足首を痛めた様子でキングス戦第3クオーターに途中退場",
-      "headlineEn": "Alex Caruso exits vs. Kings in third quarter with apparent left ankle injury",
-      "date": "2026-12-17",
-      "time": "10:57",
-      "ts": "2026-12-17T10:57:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/alex-caruso-injury-leaves-for-locker-room-544010",
-      "reporter": "Justin Martinez",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンダーのアレックス・カルーソは17日（木）のキングス戦第3クオーター、左足首を捻挫してロッカールームへ下がり、この試合には戻らなかった。オクラホマンのJustin Martinez記者が伝えた。",
-      "summaryEn": "Thunder guard Alex Caruso did not return to Wednesday's win over the Kings after exiting in the third quarter due to a sprained left ankle, Justin Martinez of The Oklahoman reports."
-    },
-    {
-      "id": "gh-20261217-bones-hyland-out-lakers-right-shin-tibia",
-      "level": "official",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ボーンズ・ハイランド、17日（木）レイカーズ戦は欠場へ　右すね・脛骨打撲",
-      "headlineEn": "Bones Hyland ruled out Wednesday vs. Lakers with right shin/tibia contusion",
-      "date": "2026-12-17",
-      "time": "10:45",
-      "ts": "2026-12-17T10:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-16_08_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ティンバーウルブズのボーンズ・ハイランドは、右すね・脛骨打撲のため出場微妙（クエスチョナブル）とされていた米水曜（日本時間17日木曜）のレイカーズ戦について、欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月16日午後8時45分版）によるもので、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Timberwolves guard Bones Hyland has been downgraded from questionable to out for Wednesday's game against the Lakers (Thursday JST) with a right shin/tibia contusion. The update appeared in the NBA's official injury report (8:45 p.m. ET edition, Dec. 16), which gave no absence timeline or return outlook.",
-      "roomHeads": {
-        "MIN": "ボーンズ・ハイランド、17日（木）レイカーズ戦は欠場へ　右すね・脛骨打撲"
-      },
-      "roomHeadsEn": {
-        "MIN": "Bones Hyland ruled out Wednesday vs. Lakers with right shin/tibia contusion"
-      }
-    },
-    {
-      "id": "gh-20261217-tyrese-haliburton-left-leg-will-not-return-warriors",
-      "level": "reported",
-      "teams": [
-        "IND"
-      ],
-      "headline": "タイリース・ハリバートン、左脚の痛みでウォリアーズ戦に戻らず途中退場",
-      "headlineEn": "Tyrese Haliburton will not return Wednesday vs. Warriors with left leg soreness",
-      "date": "2026-12-17",
-      "time": "10:43",
-      "ts": "2026-12-17T10:43:00+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/tyrese-haliburton-leg-will-not-return-wednesday",
-      "reporter": "Raphielle Johnson",
-      "category": "怪我",
-      "top": false,
-      "summary": "ペイサーズのタイリース・ハリバートンは17日（木）のウォリアーズ戦、第3クオーターに左ハムストリングを痛めて途中退場し、この試合には戻らなかった。右ふくらはぎの痛みで1試合欠場した後の復帰戦で、約19分の出場で13得点、6アシストを記録した。リック・カーライルHCによると19日（土）にMRI検査を受ける予定で、復帰時期は未定。",
-      "summaryEn": "Pacers guard Tyrese Haliburton left Wednesday's game against the Warriors in the third quarter with a left hamstring injury and did not return. Back after missing a game with a sore right calf, he played just under 19 minutes and finished with 13 points and six assists. Coach Rick Carlisle said Haliburton will undergo an MRI on Friday, with no timetable for his return.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/tyrese-haliburton-injury-wont-return-to-wednesdays-game-544008"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288871/Tyrese-Haliburton-Suffers-Hamstring-Injury-Will-Undergo-MRI"
-        },
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/scottagness.bsky.social/post/3n4thobkxi22w"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261217-wendell-carter-jr-returns-cavaliers",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ウェンデル・カーターJr.、左下肢の負傷で途中退場もキャバリアーズ戦第3クオーターに復帰",
-      "headlineEn": "Wendell Carter Jr. returns Wednesday vs. Cavaliers after exiting with lower-leg injury",
-      "date": "2026-12-17",
-      "time": "10:38",
-      "ts": "2026-12-17T10:38:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/wendell-carter-4407",
-      "reporter": "Jason Beede",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マジックのウェンデル・カーターJr.は、左下肢の負傷でキャバリアーズ戦を途中退場した後、第3クオーター残り8分17秒で試合に復帰した。オーランド・センチネルのJason Beede記者が伝えた。",
-      "summaryEn": "Magic center Wendell Carter Jr. returned to Wednesday's game against the Cavaliers with 8:17 remaining in the third quarter after exiting with a lower-leg injury, Jason Beede of the Orlando Sentinel reports."
     },
     {
       "id": "gh-20261217-feature-las-vegas-expansion-fos",
@@ -3004,83 +2729,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261219-trevon-brazile-right-thumb-sprain-out-lakers",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "トレボン・ブラジール、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
-      "headlineEn": "Trevon Brazile out Saturday vs Lakers with right thumb sprain",
-      "date": "2026-12-19",
-      "time": "12:48",
-      "ts": "2026-12-19T12:48:50+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html",
-      "reporter": "Rory Maher",
-      "category": "怪我",
-      "top": false,
-      "summary": "ナゲッツのトレボン・ブラジールは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
-      "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
-    },
-    {
-      "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチとオースティン・リーブス、好調の裏にあった関係の変化　Yahooが検証",
-      "headlineEn": "Luka Doncic and Austin Reaves are rolling, but it wasn't always that way, Yahoo examines",
-      "date": "2026-12-19",
-      "time": "15:19",
-      "ts": "2026-12-19T15:19:50+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
-      "category": "話題",
-      "top": false,
-      "summary": "Yahooは、好調を続けるルカ・ドンチッチとオースティン・リーブスの関係について、当初から順調だったわけではない経緯を検証している。2人はティンバーウルブズ戦でもそろって高得点を記録し、レイカーズの攻撃を牽引した。",
-      "summaryEn": "Yahoo examines how Luka Doncic and Austin Reaves built their on-court chemistry, noting it was not always smooth. The pair again powered the Lakers' offense with big scoring nights against the Timberwolves."
-    },
-    {
-      "id": "gh-20261219-rss-nets-magic-trade-season-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BKN",
-        "ORL"
-      ],
-      "headline": "トレードシーズン到来、ネッツはマジックに補強の手がかりを求める可能性　Yahooが検証",
-      "headlineEn": "Trade season is upon the NBA, and the Nets could look to the Magic for more help, Yahoo examines",
-      "date": "2026-12-19",
-      "time": "15:14",
-      "ts": "2026-12-19T15:14:14+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
-      "category": "トレード",
-      "top": false,
-      "summary": "Yahooは、非公式のトレードシーズンが始まった今週、ネッツがマジックを迎えた試合を機に、オーランドのスター選手を巡る噂とブルックリンの補強の可能性を検証している。具体的な協議が報じられたわけではなく、見方・分析の記事である。",
-      "summaryEn": "Yahoo examines trade-season speculation around the Nets and Magic after Brooklyn hosted Orlando, noting rumors involving two Magic stars. No specific talks have been reported; the piece is analysis rather than a report of negotiations."
-    },
-    {
-      "id": "gh-20261219-rss-adou-thiero-rotation-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL"
-      ],
-      "headline": "アドゥ・ティエロ、自己最多11得点でローテーション定着へ　Yahooが注目",
-      "headlineEn": "Adou Thiero solidifying spot in Lakers rotation after frustrating start, Yahoo notes",
-      "date": "2026-12-19",
-      "time": "15:08",
-      "ts": "2026-12-19T15:08:30+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
-      "category": "話題",
-      "top": false,
-      "summary": "Yahooによると、アドゥ・ティエロは19分の出場で自己最多の11得点を記録し、苦しい序盤を経てレイカーズのローテーションでの立場を固めつつある。",
-      "summaryEn": "According to Yahoo, Adou Thiero scored a career-high 11 points in 19 minutes and is solidifying his spot in the Lakers' rotation after a frustrating start."
     }
   ],
   "retracted": [
@@ -3140,5 +2788,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-19T17:21:17+09:00",
   "version": 1
-}
-;
+};
