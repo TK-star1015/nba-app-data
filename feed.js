@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261219-feature-aj-dybantsa-boston-roots-andscape",
+   "level": "feature",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "AJ・ディバンサ、地元ボストンへの凱旋を語る「ホームはホーム」　Andscape特集",
+   "headlineEn": "AJ Dybantsa on his Boston homecoming: 'Home is home'",
+   "date": "2026-12-19",
+   "time": "01:47",
+   "ts": "2026-12-19T01:47:38+09:00",
+   "sourceName": "Andscape",
+   "url": "https://andscape.com/features/aj-dybantsa-wizards-celtics-boston-childhood-homecoming/",
+   "reporter": "Marc J. Spears",
+   "category": "話題",
+   "top": false,
+   "summary": "Andscapeのマーク・J・スピアーズ記者が、ボストン生まれで近郊ブロックトン育ちのウィザーズ新人AJ・ディバンサの地元凱旋を特集した。5歳からセルティックス戦に通い、2024年NBAファイナル第1戦も観戦したディバンサは、プロとして初めてTDガーデンに立った月曜の試合を「非現実的だった」と振り返り、「ホームはホーム。育ったチームを相手にこのコートに立つのは特別」と語った。地元の子どもたち450人を2試合に招待し、平均17.1得点7.4リバウンド3.0アシストを記録する一方、9勝18敗と負けが込むチーム状況については「負けるのはきつい」と率直に語った。",
+   "summaryEn": "Andscape's Marc J. Spears profiles Wizards rookie AJ Dybantsa's homecoming to Boston, where he was born and raised in nearby Brockton. Dybantsa, who attended Celtics games from age 5 and was at Game 1 of the 2024 NBA Finals, called his first game at TD Garden as a pro 'surreal' and said, 'Home is home,' adding that playing on that floor against the team he grew up watching felt special. He bought 450 tickets for local kids across the two games and is averaging 17.1 points, 7.4 rebounds and 3.0 assists, while candidly calling the Wizards' 9-18 start tough."
+  },
+  {
    "id": "gh-20261219-neemias-queta-jaylin-williams-wont-return",
    "level": "reported",
    "teams": [
@@ -2913,6 +2932,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T11:51:54+09:00",
+ "updatedAt": "2026-12-19T12:07:46+09:00",
  "version": 1
 };
