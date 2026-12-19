@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T07:30:00+09:00",
- "edition": "2026-12-19_05_30PM",
+ "updatedAt": "2026-12-20T07:45:00+09:00",
+ "edition": "2026-12-19_05_45PM",
  "teams": {
   "POR": [
    {
@@ -482,8 +482,8 @@
     "name": "スコッティ・バーンズ",
     "nameEn": "Scottie Barnes",
     "status": "Out",
-    "reason": "Right Knee Hyperextension",
-    "reasonJa": "右膝の過伸展",
+    "reason": "Right Knee Strain",
+    "reasonJa": "右膝の肉離れ",
     "lastSeen": "2026-12-20"
    },
    {
@@ -765,6 +765,60 @@
     "lastSeen": "2026-12-20"
    }
   ],
+  "GSW": [
+   {
+    "name": "ジミー・バトラー",
+    "nameEn": "Jimmy Butler III",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Recovering from a torn right ACL; expected back around Jan. 15 (ESPN estimate)"
+   },
+   {
+    "name": "モーゼス・ムーディー",
+    "nameEn": "Moses Moody",
+    "status": "Out",
+    "reason": "Left Patellar Tendon",
+    "reasonJa": "左膝蓋腱の負傷",
+    "lastSeen": "2026-12-20",
+    "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
+   },
+   {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Questionable",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ドレイモンド・グリーン",
+    "nameEn": "Draymond Green",
+    "status": "Questionable",
+    "reason": "Left Abdominal Injury Management",
+    "reasonJa": "左腹部の負傷（経過観察）",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ギー・サントス",
+    "nameEn": "Gui Santos",
+    "status": "Questionable",
+    "reason": "Right Pelvic Contusion",
+    "reasonJa": "右骨盤の打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ステフィン・カリー",
+    "nameEn": "Stephen Curry",
+    "status": "Questionable",
+    "reason": "Right Elbow Injury Management",
+    "reasonJa": "右肘の負傷（経過観察）",
+    "lastSeen": "2026-12-20"
+   }
+  ],
   "MIL": [
    {
     "name": "ハイメ・ハケスJr.",
@@ -807,44 +861,6 @@
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
     "lastSeen": "2026-12-20"
-   }
-  ],
-  "GSW": [
-   {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Out",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Out",
-    "reason": "Left Abdominal Injury Management",
-    "reasonJa": "左腹部の負傷（経過観察）",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ジミー・バトラー",
-    "nameEn": "Jimmy Butler III",
-    "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
-    "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
-    "outlookEn": "Recovering from a torn right ACL; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "モーゼス・ムーディー",
-    "nameEn": "Moses Moody",
-    "status": "Out",
-    "reason": "Left Patellar Tendon Repair / Surgery",
-    "reasonJa": "左膝蓋腱の修復手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
-    "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
    }
   ],
   "NYK": [
