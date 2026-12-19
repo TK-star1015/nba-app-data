@@ -1,6 +1,58 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261219-gossip-harden-locker-room-cancer-joke",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジェームズ・ハーデン、ロッカールーム不和説を笑い飛ばす「次回ドラゴンボールZで何が起きるかお楽しみに」",
+      "headlineEn": "James Harden jokes about locker room rumors: 'Stay tuned next week to see what happens on Dragon Ball Z'",
+      "summary": "ジェームズ・ハーデンはInstagramで「ロッカールームの癌という噂と、毎年恒例のダンクの季節がやってきた。来週、ドラゴンボールZで何が起きるかお楽しみに」と投稿した。キャバリアーズの不振を巡り、チームの空気やハーデンへの批判が取り沙汰されていた。",
+      "summaryEn": "James Harden wrote on Instagram: 'Tis the season for locker room cancer rumors and my annual dunk, stay tuned next week to see what happens on Dragon Ball Z.' The post came amid discussion of the Cavaliers' disappointing start and reports of locker room friction.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T05:09:27+09:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/cavs-james-harden-pokes-fun-at-rumors-of-locker-room-drama/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-danny-green-heat-trash-wrong",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ダニー・グリーン、ヒートを「ゴミ」と酷評した過去を撤回「間違っていた」",
+      "headlineEn": "Danny Green admits he was wrong after calling the Heat 'trash'",
+      "summary": "ダニー・グリーンは今夏、ヤニス・アデトクンボを獲得したヒートについて「ゴミになる」と予測していた。ESPNの会見でその発言を振り返り、「間違っていた」「予想よりずっといいチームだ」と認めた。",
+      "summaryEn": "Danny Green had predicted the Heat would be 'trash' after acquiring Giannis Antetokounmpo last summer. Revisiting the comment on an ESPN call, he said: 'I was wrong' and 'They're a way better team than I expected.'",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T08:30:50+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/miami-heat/heat-danny-green-trash-comments-giannis-admission/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-gossip-curry-passes-father-toronto",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "TOR"
+      ],
+      "headline": "ステフィン・カリー、幼少期を過ごしたトロントで父デル・カリーの出場試合数を抜く",
+      "headlineEn": "Stephen Curry passes father Dell Curry in games played in Toronto, where he grew up",
+      "summary": "ステフィン・カリーはラプターズ戦で通算1084試合目に出場し、父デル・カリーの1083試合を上回った。トロントは父がラプターズでプレーした幼少期に過ごした街で、カリーはこの記録を最も誇らしい達成の一つと捉えているという。",
+      "summaryEn": "Stephen Curry played his 1,084th regular-season game against the Raptors, passing his father Dell Curry's 1,083. Toronto is where Curry spent part of his childhood while Dell played for the Raptors, and he considers the milestone among his proudest accomplishments.",
+      "date": "2026-12-19",
+      "ts": "2026-12-19T11:10:45+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/golden-state-warriors/stephen-curry-dell-curry-hakeem-olajuwon-nba-history-toronto/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261219-luka-doncic-available-wolves-right-calf",
       "level": "official",
       "teams": [
@@ -3383,7 +3435,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T11:22:21+09:00",
+  "updatedAt": "2026-12-19T11:25:47+09:00",
   "version": 1
-}
-;
+};
