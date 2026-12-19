@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-19T09:00:00+09:00",
- "edition": "2026-12-18_07_00PM",
+ "updatedAt": "2026-12-19T09:15:00+09:00",
+ "edition": "2026-12-18_07_15PM",
  "teams": {
   "GSW": [
    {
@@ -531,6 +531,14 @@
     "lastSeen": "2026-12-19"
    },
    {
+    "name": "クインテン・ポスト",
+    "nameEn": "Quinten Post",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-19"
+   },
+   {
     "name": "リッチー・ソーンダース",
     "nameEn": "Richie Saunders",
     "status": "Out",
@@ -549,14 +557,6 @@
     "lastSeen": "2026-12-19",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 3 (ESPN estimate)"
-   },
-   {
-    "name": "クインテン・ポスト",
-    "nameEn": "Quinten Post",
-    "status": "Doubtful",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-19"
    },
    {
     "name": "セドリック・カワード",
@@ -641,14 +641,6 @@
     "reason": "Illness",
     "reasonJa": "体調不良",
     "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Questionable",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-19"
    }
   ],
   "MIN": [
