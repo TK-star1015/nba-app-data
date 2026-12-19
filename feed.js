@@ -3372,6 +3372,26 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられ、ロッカールームへ下がった。マシュー・タイナン記者が伝えた。診断や離脱期間はまだ示されていない。",
    "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, NBA reporter Matthew Tynan reported. No diagnosis or absence timeline has been given yet."
+  },
+  {
+   "id": "gh-20261219-brandon-ingram-facial-injury-locker-room-heat",
+   "level": "reported",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ブランドン・イングラム、ヒート戦の前半に顔を痛めてロッカールームへ",
+   "headlineEn": "Brandon Ingram heads to locker room with apparent facial injury vs. Heat",
+   "date": "2026-12-19",
+   "time": "11:10",
+   "ts": "2026-12-19T11:10:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines",
+   "reporter": "Justin Russo",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "クリッパーズのブランドン・イングラムはヒート戦の前半に顔を痛めたとみられ、ロッカールームへ下がった。ジャスティン・ルッソ記者が伝えた。診断や復帰可否はまだ示されていない。",
+   "summaryEn": "Clippers forward Brandon Ingram exited to the locker room in the first half against Miami due to an apparent facial injury, NBA writer Justin Russo reported. No diagnosis or return status has been given yet."
   }
  ],
  "retracted": [
@@ -3429,6 +3449,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-19T11:07:32+09:00",
+ "updatedAt": "2026-12-19T11:22:21+09:00",
  "version": 1
 };
