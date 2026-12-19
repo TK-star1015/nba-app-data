@@ -219,8 +219,14 @@ window.NBA_FEED = {
       "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
       "category": "怪我",
       "top": false,
-      "summary": "ピストンズのジェイレン・デューレンは右ハムストリングのこわばり／痛みのため、米金曜（日本時間19日土曜）のキャバリアーズ戦について欠場（アウト）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月18日午後8時15分版）に離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Pistons center Jalen Duren has been newly listed as out for Friday's game against Cleveland (Saturday JST) due to right hamstring tightness/soreness. The NBA's official injury report (8:15 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook."
+      "summary": "ピストンズのジェイレン・デューレンは右ハムストリングのこわばり／痛みのため、米金曜（日本時間19日土曜）のキャバリアーズ戦について欠場（アウト）として新たに掲載された。Hoops Rumorsによると、試合前ウォームアップをこなして先発発表までされていたが、両ハムストリングの張りのため直前で欠場となり、J.B.ビッカースタッフHCは試合後に「まだ医療スタッフと話せていない」と続報はないと述べた。",
+      "summaryEn": "Pistons center Jalen Duren has been newly listed as out for Friday's game against Cleveland (Saturday JST) due to right hamstring tightness/soreness. Hoops Rumors reports he went through pregame warmups and was announced as a starter before becoming a last-minute scratch with bilateral hamstring tightness, and head coach J.B. Bickerstaff said after the game he had not yet spoken with the medical staff for an update.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html"
+        }
+      ]
     },
     {
       "id": "gh-20261219-ajay-mitchell-left-knee-locker-room",
@@ -2891,6 +2897,25 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261219-trevon-brazile-right-thumb-sprain-out-lakers",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "トレボン・ブラジル、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
+      "headlineEn": "Trevon Brazile out Saturday vs Lakers with right thumb sprain",
+      "date": "2026-12-19",
+      "time": "12:48",
+      "ts": "2026-12-19T12:48:50+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
+      "top": false,
+      "summary": "ナゲッツのトレボン・ブラジルは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
+      "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
     }
   ],
   "retracted": [
@@ -2948,6 +2973,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-19T12:40:00+09:00",
+  "updatedAt": "2026-12-19T12:55:00+09:00",
   "version": 1
 };
