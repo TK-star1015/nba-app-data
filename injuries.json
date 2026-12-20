@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T09:45:00+09:00",
- "edition": "2026-12-19_07_45PM",
+ "updatedAt": "2026-12-20T10:15:00+09:00",
+ "edition": "2026-12-19_08_15PM",
  "teams": {
   "POR": [
    {
@@ -965,6 +965,90 @@
     "lastSeen": "2026-12-20"
    }
   ],
+  "IND": [
+   {
+    "name": "ベン・シェパード",
+    "nameEn": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Surgery",
+    "reasonJa": "左半月板の手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "クエントン・ジャクソン",
+    "nameEn": "Quenton Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
+    "lastSeen": "2026-12-20",
+    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
+   },
+   {
+    "name": "タイリース・ハリバートン",
+    "nameEn": "Tyrese Haliburton",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ブレイデン・スミス",
+    "nameEn": "Braden Smith",
+    "status": "Questionable",
+    "reason": "Right Shoulder Strain",
+    "reasonJa": "右肩の肉離れ",
+    "lastSeen": "2026-12-20"
+   }
+  ],
+  "LAC": [
+   {
+    "name": "ブラッドリー・ビール",
+    "nameEn": "Bradley Beal",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-20",
+    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
+   },
+   {
+    "name": "ジョーダン・ミラー",
+    "nameEn": "Jordan Miller",
+    "status": "Out",
+    "reason": "Left Rotator Cuff Surgery",
+    "reasonJa": "左回旋筋腱板の手術",
+    "lastSeen": "2026-12-20",
+    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
+    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
+   },
+   {
+    "name": "ブランドン・イングラム",
+    "nameEn": "Brandon Ingram",
+    "status": "Questionable",
+    "reason": "Head Contusion",
+    "reasonJa": "頭部の打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "アイザイア・ジャクソン",
+    "nameEn": "Isaiah Jackson",
+    "status": "Questionable",
+    "reason": "Head Contusion",
+    "reasonJa": "頭部の打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "ヤニック・コナン・ニーダーハウザー",
+    "nameEn": "Yanic Konan Niederhauser",
+    "status": "Questionable",
+    "reason": "Right Toe Injury",
+    "reasonJa": "右つま先の負傷",
+    "lastSeen": "2026-12-20"
+   }
+  ],
   "NYK": [
    {
     "name": "ジョーダン・クラークソン",
@@ -997,36 +1081,6 @@
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-19"
-   }
-  ],
-  "LAC": [
-   {
-    "name": "ブラッドリー・ビール",
-    "nameEn": "Bradley Beal",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-19",
-    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
-   },
-   {
-    "name": "ジョーダン・ミラー",
-    "nameEn": "Jordan Miller",
-    "status": "Out",
-    "reason": "Left Rotator Cuff Surgery",
-    "reasonJa": "左回旋筋腱板の手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
-    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
-   },
-   {
-    "name": "ヤニック・コナン・ニーダーハウザー",
-    "nameEn": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "reason": "Right Toe Injury Management",
-    "reasonJa": "右つま先の負傷（経過観察）",
-    "lastSeen": "2026-12-17"
    }
   ],
   "MIN": [
@@ -1086,36 +1140,6 @@
     "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2026-12-18"
-   }
-  ],
-  "IND": [
-   {
-    "name": "ベン・シェパード",
-    "nameEn": "Ben Sheppard",
-    "status": "Out",
-    "reason": "Left Meniscus Surgery",
-    "reasonJa": "左半月板の手術",
-    "lastSeen": "2026-12-18",
-    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "クエントン・ジャクソン",
-    "nameEn": "Quenton Jackson",
-    "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
-    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
-    "lastSeen": "2026-12-18",
-    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
-   },
-   {
-    "name": "タイリース・ハリバートン",
-    "nameEn": "Tyrese Haliburton",
-    "status": "Out",
-    "reason": "Left Hamstring Tightness / Soreness",
-    "reasonJa": "左ハムストリングの張り・痛み",
     "lastSeen": "2026-12-18"
    }
   ]
