@@ -2986,6 +2986,25 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261221-boozer-day-to-day-return-verge",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、右足首捻挫から復帰間近　イーサロHC「今はデイ・トゥ・デイ」",
+      "headlineEn": "Cameron Boozer on verge of return from ankle sprain, coach Iisalo says he is day-to-day",
+      "date": "2026-12-21",
+      "time": "05:54",
+      "ts": "2026-12-21T05:54:31+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのキャメロン・ブーザーは、右足首の捻挫で11月21日から欠場が続く中、復帰が近づいている。トゥオマス・イーサロHCは21日（月）のサンズ戦前に「今はデイ・トゥ・デイ」と説明し、チームとの実戦形式の負荷への反応を確認していると語った。ブーザーは同戦は欠場で、次戦は日本時間22日（火）のペリカンズ戦。",
+      "summaryEn": "Grizzlies rookie Cameron Boozer is on the verge of returning from a right ankle sprain that has kept him out since Nov. 21. Coach Tuomas Iisalo said before Sunday's game against the Suns that Boozer is day-to-day now, with the team checking how he reacts to live exposures. Boozer missed that game, and Memphis next plays the Pelicans on Monday."
     }
   ],
   "retracted": [
@@ -3043,6 +3062,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T06:05:26+09:00",
+  "updatedAt": "2026-12-21T06:20:46+09:00",
   "version": 1
 };
