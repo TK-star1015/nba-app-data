@@ -1,24 +1,28 @@
 {
  "articles": [
   {
-   "id": "gh-20261221-divincenzo-full-practice",
-   "level": "reported",
+   "id": "gh-20261221-green-out-santos-probable-bucks",
+   "level": "official",
    "teams": [
-    "MIN"
+    "GSW"
    ],
-   "headline": "ドンテ・ディビンチェンゾ、右アキレス腱断裂からの復帰へ練習にフル参加　クリス・フィンチHCが明かす、復帰は年末年始前後の見込み",
-   "headlineEn": "Donte DiVincenzo full participant in practice in return from right Achilles tear, per Chris Finch",
+   "headline": "ドレイモンド・グリーン、21日（月）バックス戦は欠場へ格下げ　左腹部の負傷管理／ギー・サントスは出場濃厚へ格上げ　右骨盤打撲",
+   "headlineEn": "Draymond Green downgraded to out Monday at Bucks with left abdominal injury management; Gui Santos upgraded to probable with right pelvic contusion",
    "date": "2026-12-21",
-   "time": "03:22",
-   "ts": "2026-12-21T03:22:11+09:00",
-   "sourceName": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/donte-divincenzo-achilles-practiced-sunday",
-   "reporter": "",
+   "time": "03:45",
+   "ts": "2026-12-21T03:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_45PM.pdf",
    "category": "怪我",
    "top": false,
-   "minor": true,
-   "summary": "ティンバーウルブズのクリス・フィンチHCは、右アキレス腱断裂から復帰を目指すドンテ・ディビンチェンゾが、米日曜朝（日本時間21日月曜未明）の練習に制限なくフル参加したと明かした。復帰は年末年始の前後が見込まれており、実戦復帰には調整期間が必要とみられる。",
-   "summaryEn": "Timberwolves head coach Chris Finch said Donte DiVincenzo, working back from a ruptured right Achilles tendon, was a full participant without restrictions in Sunday morning's practice. DiVincenzo has hoped to return shortly before or after the New Year, though he will still need time to ramp up."
+   "summary": "ウォリアーズのドレイモンド・グリーンは、米日曜（日本時間21日月曜）のバックス戦について欠場（アウト）と掲載された。左腹部の負傷管理で、NBA公式インジャリーレポート（米東部時間12月20日午後1時45分版）でクエスチョナブルから格下げとなった。一方、ギー・サントスは右骨盤打撲でクエスチョナブルから出場濃厚（プロバブル）へ格上げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors forward Draymond Green is listed as out for Sunday's game at Milwaukee (Monday JST). Green, dealing with left abdominal injury management, was downgraded from questionable in the NBA's official injury report (1:45 p.m. ET edition, Dec. 20). Gui Santos was upgraded from questionable to probable with a right pelvic contusion. The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "GSW": "ドレイモンド・グリーン、21日（月）バックス戦は欠場へ格下げ　左腹部の負傷管理／ギー・サントスは出場濃厚へ格上げ　右骨盤打撲"
+   },
+   "roomHeadsEn": {
+    "GSW": "Draymond Green downgraded to out Monday at Bucks with left abdominal injury management; Gui Santos upgraded to probable with right pelvic contusion"
+   }
   },
   {
    "id": "gh-20261221-duren-out-celtics-right-hamstring",
@@ -43,6 +47,26 @@
    "roomHeadsEn": {
     "DET": "Jalen Duren downgraded to out Monday vs. Celtics with right hamstring tightness/soreness"
    }
+  },
+  {
+   "id": "gh-20261221-divincenzo-full-practice",
+   "level": "reported",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、右アキレス腱断裂からの復帰へ練習にフル参加　クリス・フィンチHCが明かす、復帰は年末年始前後の見込み",
+   "headlineEn": "Donte DiVincenzo full participant in practice in return from right Achilles tear, per Chris Finch",
+   "date": "2026-12-21",
+   "time": "03:22",
+   "ts": "2026-12-21T03:22:11+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/donte-divincenzo-achilles-practiced-sunday",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ティンバーウルブズのクリス・フィンチHCは、右アキレス腱断裂から復帰を目指すドンテ・ディビンチェンゾが、米日曜朝（日本時間21日月曜未明）の練習に制限なくフル参加したと明かした。復帰は年末年始の前後が見込まれており、実戦復帰には調整期間が必要とみられる。",
+   "summaryEn": "Timberwolves head coach Chris Finch said Donte DiVincenzo, working back from a ruptured right Achilles tendon, was a full participant without restrictions in Sunday morning's practice. DiVincenzo has hoped to return shortly before or after the New Year, though he will still need time to ramp up."
   },
   {
    "id": "gh-20261221-ament-levert-out-warriors",
@@ -3071,6 +3095,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T03:37:05+09:00",
+ "updatedAt": "2026-12-21T03:51:10+09:00",
  "version": 1
 }
