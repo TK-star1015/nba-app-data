@@ -1,58 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261220-gossip-hachimura-ex-lakers-ignore",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "LAL"
-      ],
-      "headline": "八村塁、ナゲッツ初戦前に元同僚オースティン・リーブスらから“無視”の洗礼　最後は笑って談笑",
-      "headlineEn": "Rui Hachimura gets the playful silent treatment from ex-Lakers teammates before Nuggets debut",
-      "summary": "ナゲッツ移籍後初戦の相手は古巣レイカーズ。試合前、八村塁がジェイク・ララビアやオースティン・リーブスにボールを渡すよう声をかけると、2人は目も合わせず無視する素振りを見せたが、最後はリーブスが追いかけてきて笑い合いながら談笑した。",
-      "summaryEn": "Hachimura's Nuggets debut came against his former Lakers. Before tip-off, Jake LaRavia and Austin Reaves playfully ignored his calls for the ball, but Reaves then chased him down and the two laughed and chatted.",
-      "date": "2026-12-20",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-ex-lakers-teammates-unfriendly-reaction-to-rui-hachimura-during-nuggets-debut/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261220-gossip-edwards-dog-shades-doncic",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "LAL"
-      ],
-      "headline": "アンソニー・エドワーズ、愛犬アカウントでルカ・ドンチッチを「泣き虫」とからかう投稿",
-      "headlineEn": "Anthony Edwards shades Luka Doncic as a 'crybaby' via his dog's Instagram",
-      "summary": "レイカーズに2連敗したウルブズのアンソニー・エドワーズが、愛犬Ant Jr.のInstagramにクリスマスの写真を投稿。「泣き虫でラインマンの背番号の男には負けない」という文面で、背番号77のルカ・ドンチッチをからかったと話題になった。",
-      "summaryEn": "After two losses to the Lakers, Anthony Edwards posted Christmas photos on his dog Ant Jr.'s Instagram with a caption about not letting a 'crybaby with a lineman jersey number' get them down, widely read as a jab at No. 77 Luka Doncic.",
-      "date": "2026-12-20",
-      "ts": "2026-12-20T11:22:10+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-crybaby-anthony-edwards-seemingly-uses-his-dog-to-shade-luka-doncic-after-losing-to-lakers/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261220-gossip-hawks-magic-scuffles",
-      "level": "gossip",
-      "teams": [
-        "ATL",
-        "ORL"
-      ],
-      "headline": "ホークス×マジック、第4Qに小競り合い3度　ウェンデル・カーターJr.退場でテクニカル6つ",
-      "headlineEn": "Hawks and Magic scuffle three times in fourth quarter; Wendell Carter Jr. ejected",
-      "summary": "ホークス対マジック戦は第4クォーターに小競り合いが3度起き、テクニカルファウルは合計6つ。ニキール・アレクサンダー＝ウォーカーがデズモンド・ベインの前で3ポイントを決めて言い合う場面もあり、ウェンデル・カーターJr.は2つ目のテクニカルで退場した。",
-      "summaryEn": "The Hawks-Magic game saw three fourth-quarter scuffles and six technical fouls in total. Nickeil Alexander-Walker jawed with Desmond Bane after hitting a three in his face, and Wendell Carter Jr. was ejected on his second technical.",
-      "date": "2026-12-20",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/hawks/onsi/key-takeaways-from-the-shorthanded-hawks-win-against-the-orlando-magic-01ma8my38fch",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261220-hachimura-nuggets-debut-9pts-lakers-loss",
       "level": "reported",
       "teams": [
@@ -860,6 +808,58 @@ window.NBA_FEED = {
           "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/19/knicks-looking-for-backup-big-backup-point-guard-and-scoring-wing/93308671007/"
         }
       ]
+    },
+    {
+      "id": "gh-20261220-gossip-hachimura-ex-lakers-ignore",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "headline": "八村塁、ナゲッツ初戦前に元同僚オースティン・リーブスらから“無視”の洗礼　最後は笑って談笑",
+      "headlineEn": "Rui Hachimura gets the playful silent treatment from ex-Lakers teammates before Nuggets debut",
+      "summary": "ナゲッツ移籍後初戦の相手は古巣レイカーズ。試合前、八村塁がジェイク・ララビアやオースティン・リーブスにボールを渡すよう声をかけると、2人は目も合わせず無視する素振りを見せたが、最後はリーブスが追いかけてきて笑い合いながら談笑した。",
+      "summaryEn": "Hachimura's Nuggets debut came against his former Lakers. Before tip-off, Jake LaRavia and Austin Reaves playfully ignored his calls for the ball, but Reaves then chased him down and the two laughed and chatted.",
+      "date": "2026-12-20",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-ex-lakers-teammates-unfriendly-reaction-to-rui-hachimura-during-nuggets-debut/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-edwards-dog-shades-doncic",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "アンソニー・エドワーズ、愛犬アカウントでルカ・ドンチッチを「泣き虫」とからかう投稿",
+      "headlineEn": "Anthony Edwards shades Luka Doncic as a 'crybaby' via his dog's Instagram",
+      "summary": "レイカーズに2連敗したウルブズのアンソニー・エドワーズが、愛犬Ant Jr.のInstagramにクリスマスの写真を投稿。「泣き虫でラインマンの背番号の男には負けない」という文面で、背番号77のルカ・ドンチッチをからかったと話題になった。",
+      "summaryEn": "After two losses to the Lakers, Anthony Edwards posted Christmas photos on his dog Ant Jr.'s Instagram with a caption about not letting a 'crybaby with a lineman jersey number' get them down, widely read as a jab at No. 77 Luka Doncic.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T11:22:10+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-crybaby-anthony-edwards-seemingly-uses-his-dog-to-shade-luka-doncic-after-losing-to-lakers/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-hawks-magic-scuffles",
+      "level": "gossip",
+      "teams": [
+        "ATL",
+        "ORL"
+      ],
+      "headline": "ホークス×マジック、第4Qに小競り合い3度　ウェンデル・カーターJr.退場でテクニカル6つ",
+      "headlineEn": "Hawks and Magic scuffle three times in fourth quarter; Wendell Carter Jr. ejected",
+      "summary": "ホークス対マジック戦は第4クォーターに小競り合いが3度起き、テクニカルファウルは合計6つ。ニキール・アレクサンダー＝ウォーカーがデズモンド・ベインの前で3ポイントを決めて言い合う場面もあり、ウェンデル・カーターJr.は2つ目のテクニカルで退場した。",
+      "summaryEn": "The Hawks-Magic game saw three fourth-quarter scuffles and six technical fouls in total. Nickeil Alexander-Walker jawed with Desmond Bane after hitting a three in his face, and Wendell Carter Jr. was ejected on his second technical.",
+      "date": "2026-12-20",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/hawks/onsi/key-takeaways-from-the-shorthanded-hawks-win-against-the-orlando-magic-01ma8my38fch",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261220-gossip-lamelo-ball-gobert-locker-room",
@@ -2275,146 +2275,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられてロッカールームへ下がったが、第2クォーター残り8分30秒で試合に戻った。放送で伝えられた。",
       "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, but returned with 8:30 remaining in the second quarter, per the broadcast."
-    },
-    {
-      "id": "gh-20261219-jaylin-williams-back-locker-room",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイリン・ウィリアムズ、ホーネッツ戦の第3Qに背中を痛めてロッカールームへ",
-      "headlineEn": "Jaylin Williams heads to locker room with apparent back issue vs. Hornets",
-      "date": "2026-12-19",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-heads-to-locker-room-544359",
-      "reporter": "Justin Martinez",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンダーのジェイリン・ウィリアムズはホーネッツ戦の第3クォーターに背中を痛めたとみられ、ロッカールームへ下がった。オクラホマンのジャスティン・マルティネス記者が伝えた。診断や離脱期間はまだ示されていない。",
-      "summaryEn": "Thunder center Jaylin Williams exited to the locker room in the third quarter against Charlotte due to an apparent back issue, Justin Martinez of The Oklahoman reported. No diagnosis or absence timeline has been given yet."
-    },
-    {
-      "id": "gh-20261219-dylan-harper-left-hand-locker-room-bulls",
-      "level": "reported",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ディラン・ハーパー、左手を痛めて一時退場もブルズ戦の後半開始時に復帰",
-      "headlineEn": "Dylan Harper returns to start second half vs. Bulls after apparent left hand injury",
-      "date": "2026-12-19",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dylan-harper-news-starts-second-half-friday-544372",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "スパーズのディラン・ハーパーはブルズ戦の第2クォーターに左手を痛めたとみられてロッカールームへ下がったが、後半開始時に先発としてコートに戻った。放送で伝えられた。診断や離脱期間は示されていない。",
-      "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, but returned to start the second half, per the broadcast. No diagnosis or absence timeline was given."
-    },
-    {
-      "id": "gh-20261218-rss-yahoo-mvp-rankings",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL",
-        "SAS"
-      ],
-      "headline": "NBA MVPランキング、新たな選手がランクイン　ウェンバンヤマとドンチッチの順位をYahooが検証",
-      "headlineEn": "NBA MVP rankings: New player cracks list, but where do Wemby, Luka fall?",
-      "date": "2026-12-18",
-      "time": "20:07",
-      "ts": "2026-12-18T20:07:18+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-mvp-rankings-player-cracks-110718462.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsが最新のMVPランキングを発表した。ルカ・ドンチッチはウルブズ戦で第1クォーターに球団記録の31得点を挙げており、その活躍が順位にどう反映されたかを検証している。新たな選手のランクインもあった。",
-      "summaryEn": "Yahoo Sports published its latest NBA MVP rankings, examining where Victor Wembanyama and Luka Doncic fall after Doncic scored a franchise-record 31 first-quarter points against the Timberwolves. A new player also cracked the list."
-    },
-    {
-      "id": "gh-20261218-rss-yahoo-teams-pressure-deadline",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHI"
-      ],
-      "headline": "トレード期限2か月前、最もプレッシャーのかかるチームをYahooが分析　76ersは動くか",
-      "headlineEn": "NBA teams facing the most pressure two months before trade deadline",
-      "date": "2026-12-18",
-      "time": "20:02",
-      "ts": "2026-12-18T20:02:50+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/nba-teams-facing-most-pressure-110250006.html",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsが、2月11日のトレード期限を2か月後に控えて最もプレッシャーのかかるチームを分析した。76ersが期限前に動くかに加え、取引で順位を上げられる他の4チームを挙げている。",
-      "summaryEn": "Yahoo Sports analyzes the NBA teams facing the most pressure two months before the Feb. 11 trade deadline, asking whether the 76ers will make a move and naming four other teams that could improve their standings with deals."
-    },
-    {
-      "id": "gh-20261218-embiid-not-getting-traded",
-      "level": "reported",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジョエル・エンビード、トレード説を否定　「トレードされることはない。フィラデルフィアで優勝するのが目標」",
-      "headlineEn": "Joel Embiid dismisses trade speculation: 'I'm not getting traded'",
-      "date": "2026-12-18",
-      "time": "13:48",
-      "ts": "2026-12-18T13:48:52+09:00",
-      "sourceName": "theScore",
-      "url": "https://www.thescore.com/nba/news/3686955",
-      "reporter": "Associated Press",
-      "category": "トレード",
-      "top": false,
-      "summary": "シクサーズのジョエル・エンビードは18日（金）のマーベリックス戦で30得点を挙げ111-108で勝利した後、トレード説について「なぜトレードのことを聞くんだ。トレードされることはない」と否定した。アンソニー・デイビス獲得の噂に名前が挙がっていたが、「目標はずっとフィラデルフィアで優勝すること。外で何が起きていようと気にしない」と述べた（AP通信）。",
-      "summaryEn": "Joel Embiid scored 30 points in the 76ers' 111-108 win over the Mavericks and dismissed trade speculation afterward, saying, 'Why are you asking me about me getting traded? I'm not getting traded.' His name had surfaced in Anthony Davis rumors, but Embiid said his goal has always been to win a championship in Philadelphia (Associated Press).",
-      "related": [
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261218-paul-reed-javonte-green-progress-return",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ポール・リードとジャボンテ・グリーン、復帰へ前進　ビッカースタッフHC「近いうちに戻れる見込み」、日程は未定",
-      "headlineEn": "Paul Reed and Javonte Green progressing toward return, Bickerstaff expects them back soon with no set date",
-      "date": "2026-12-18",
-      "time": "13:45",
-      "ts": "2026-12-18T13:45:58+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-clarkson-reed-green-gillespie-kennard-caruso-murray.html",
-      "reporter": "Coty Davis",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ピストンズのポール・リード（右足首捻挫、5日に負傷）とジャボンテ・グリーン（左内転筋肉離れ）は復帰へ向けて前進している。J.B.ビッカースタッフHCはリードについて「良くなっている。正しい方向へ進んでおり、日程は約束できないが近いうちに戻れると見ている」と述べ、グリーンも同じ軌道にあるとした（Detroit NewsのCoty Davis記者）。",
-      "summaryEn": "Pistons reserves Paul Reed (right ankle sprain suffered Dec. 5) and Javonte Green (left adductor strain) are showing progress toward a return. Coach J.B. Bickerstaff said Reed is getting better and taking steps in the right direction, adding that while he cannot promise a date, the team expects him back pretty soon, with Green on the same trajectory (Coty Davis of the Detroit News)."
-    },
-    {
-      "id": "gh-20261218-cooper-flagg-first-triple-double",
-      "level": "reported",
-      "teams": [
-        "DAL",
-        "PHI"
-      ],
-      "headline": "クーパー・フラッグ、キャリア初のトリプルダブル　19得点13リバウンド13アシスト、10代では史上6人目",
-      "headlineEn": "Cooper Flagg records first career triple-double, sixth teenager in NBA history",
-      "date": "2026-12-18",
-      "time": "13:31",
-      "ts": "2026-12-18T13:31:06+09:00",
-      "sourceName": "Sportsnet",
-      "url": "https://www.sportsnet.ca/article/maxey-embiid-shine-as-76ers-top-mavericks-to-spoil-flaggs-1st-triple-double",
-      "reporter": "Associated Press",
-      "category": "話題",
-      "top": false,
-      "summary": "マーベリックスのクーパー・フラッグは18日（金）のシクサーズ戦で19得点13リバウンド13アシストを記録し、キャリア初のトリプルダブルを達成した。10代での達成はNBA史上6人目で、レブロン・ジェームズ相手に10代で達成したのは初めて。ただしターンオーバー10回で、試合は108-111で敗れた。タイリース・マクシーが31得点、ジョエル・エンビードが30得点（AP通信）。",
-      "summaryEn": "Cooper Flagg had 19 points, 13 rebounds and 13 assists against the 76ers for his first career triple-double, becoming the sixth teenager in NBA history to record one and the first to do it against LeBron James. He also had 10 turnovers in the 111-108 loss, as Tyrese Maxey scored 31 and Joel Embiid 30 (Associated Press)."
     },
     {
       "id": "gh-20261218-kawhi-leonard-arthroscopic-knee-surgery",
