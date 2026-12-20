@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-dillon-brooks-out-grizzlies-left-knee-soreness",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ディロン・ブルックス、21日（月）グリズリーズ戦は欠場へ格下げ　左膝の痛み",
+   "headlineEn": "Dillon Brooks downgraded to out Monday at Grizzlies with left knee soreness",
+   "date": "2026-12-21",
+   "time": "05:00",
+   "ts": "2026-12-21T05:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンズのディロン・ブルックスは、左膝の痛みのため米日曜（日本時間21日月曜）のグリズリーズ戦を欠場することが決まった。出場困難（ダウトフル）から欠場へ格下げされたもので、NBA公式インジャリーレポート（米東部時間12月20日午後3時版）に基づく。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Suns forward Dillon Brooks will miss Sunday's game at Memphis (Monday JST) with left knee soreness. Brooks was downgraded from doubtful to out in the NBA's official injury report (3:00 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "PHX": "ディロン・ブルックス、21日（月）グリズリーズ戦は欠場へ格下げ　左膝の痛み"
+   },
+   "roomHeadsEn": {
+    "PHX": "Dillon Brooks downgraded to out Monday at Grizzlies with left knee soreness"
+   }
+  },
+  {
    "id": "gh-20261221-olivier-maxence-prosper-questionable-suns-head-injury",
    "level": "official",
    "teams": [
@@ -3192,6 +3216,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T04:21:29+09:00",
+ "updatedAt": "2026-12-21T05:06:00+09:00",
  "version": 1
 }
