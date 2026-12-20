@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T05:15:00+09:00",
- "edition": "2026-12-20_03_15PM",
+ "updatedAt": "2026-12-21T05:30:00+09:00",
+ "edition": "2026-12-20_03_30PM",
  "teams": {
   "WAS": [
    {
@@ -233,14 +233,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 3 (ESPN estimate)"
-   },
-   {
-    "name": "オリビエ・マクセンス・プロスパー",
-    "nameEn": "Olivier-Maxence Prosper",
-    "status": "Questionable",
-    "reason": "Head Injury",
-    "reasonJa": "頭部の負傷",
-    "lastSeen": "2026-12-21"
    }
   ],
   "SAC": [
@@ -737,9 +729,17 @@
     "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
    },
    {
+    "name": "ヤニック・コナン・ニーダーハウザー",
+    "nameEn": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "reason": "Right Toe Injury Management",
+    "reasonJa": "右つま先の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "ブランドン・イングラム",
     "nameEn": "Brandon Ingram",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Head Contusion",
     "reasonJa": "頭部の打撲",
     "lastSeen": "2026-12-21"
@@ -747,17 +747,9 @@
    {
     "name": "アイザイア・ジャクソン",
     "nameEn": "Isaiah Jackson",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Head Contusion",
     "reasonJa": "頭部の打撲",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ヤニック・コナン・ニーダーハウザー",
-    "nameEn": "Yanic Konan Niederhauser",
-    "status": "Questionable",
-    "reason": "Right Toe Injury Management",
-    "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-21"
    }
   ],
