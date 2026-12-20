@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T07:45:00+09:00",
- "edition": "2026-12-20_05_45PM",
+ "updatedAt": "2026-12-21T08:15:00+09:00",
+ "edition": "2026-12-20_06_15PM",
  "teams": {
   "WAS": [
    {
@@ -557,20 +557,20 @@
   ],
   "BOS": [
    {
+    "name": "ニーミアス・クエタ",
+    "nameEn": "Neemias Queta",
+    "status": "Out",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "ポール・ジョージ",
     "nameEn": "Paul George",
     "status": "Out",
     "reason": "Left Knee Stiffness",
     "reasonJa": "左膝の張り",
     "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ニーミアス・クエタ",
-    "nameEn": "Neemias Queta",
-    "status": "Questionable",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-21"
    }
   ],
   "GSW": [
@@ -665,10 +665,10 @@
    {
     "name": "タイラー・ヒーロー",
     "nameEn": "Tyler Herro",
-    "status": "Out",
-    "reason": "Right Foot Soreness",
-    "reasonJa": "右足の痛み",
-    "lastSeen": "2026-12-19"
+    "status": "Questionable",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-21"
    }
   ],
   "IND": [
@@ -926,8 +926,8 @@
     "name": "ケイレブ・ウィルソン",
     "nameEn": "Caleb Wilson",
     "status": "Out",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
+    "reason": "Right Metacarpal",
+    "reasonJa": "右中手骨の負傷",
     "lastSeen": "2026-12-21",
     "outlook": "管理下の接触練習は許可され、約2週間後（12月30日頃）に再評価の見通し（12月17日、ブルズ発表）",
     "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
@@ -987,6 +987,54 @@
     "lastSeen": "2026-12-21",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   }
+  ],
+  "MIN": [
+   {
+    "name": "アンソニー・エドワーズ",
+    "nameEn": "Anthony Edwards",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-21",
+    "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
+    "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
+   },
+   {
+    "name": "ドンテ・ディビンチェンゾ",
+    "nameEn": "Donte DiVincenzo",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
+    "lastSeen": "2026-12-21",
+    "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
+    "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
+   },
+   {
+    "name": "ジョアン・ベリンガー",
+    "nameEn": "Joan Beringer",
+    "status": "Out",
+    "reason": "Left Knee Sprain",
+    "reasonJa": "左膝の捻挫",
+    "lastSeen": "2026-12-21",
+    "outlook": "左膝後方関節包捻挫で7〜10日後に再評価、少なくとも4試合欠場の見込み",
+    "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
+   },
+   {
+    "name": "ボーンズ・ハイランド",
+    "nameEn": "Bones Hyland",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "テレンス・シャノンJr.",
+    "nameEn": "Terrence Shannon Jr",
+    "status": "Questionable",
+    "reason": "Left Wrist Contusion",
+    "reasonJa": "左手首の打撲",
+    "lastSeen": "2026-12-21"
    }
   ],
   "DAL": [
@@ -1107,46 +1155,6 @@
     "reason": "Right Thumb Sprain",
     "reasonJa": "右親指の捻挫",
     "lastSeen": "2026-12-20"
-   }
-  ],
-  "MIN": [
-   {
-    "name": "アンソニー・エドワーズ",
-    "nameEn": "Anthony Edwards",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
-    "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
-   },
-   {
-    "name": "ドンテ・ディビンチェンゾ",
-    "nameEn": "Donte DiVincenzo",
-    "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2026-12-19",
-    "outlook": "右アキレス腱の負傷から12月末までの復帰見込み（12月17日、Shams Charania記者）",
-    "outlookEn": "Expected back by the end of December from a right Achilles injury (Shams Charania, Dec. 17)"
-   },
-   {
-    "name": "ジョアン・ベリンガー",
-    "nameEn": "Joan Beringer",
-    "status": "Out",
-    "reason": "Left Knee Sprain",
-    "reasonJa": "左膝の捻挫",
-    "lastSeen": "2026-12-19",
-    "outlook": "左膝後方関節包捻挫で7〜10日後に再評価、少なくとも4試合欠場の見込み",
-    "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
-   },
-   {
-    "name": "テレンス・シャノンJr.",
-    "nameEn": "Terrence Shannon Jr",
-    "status": "Out",
-    "reason": "Left Wrist Contusion",
-    "reasonJa": "左手首の打撲",
-    "lastSeen": "2026-12-19"
    }
   ]
  }
