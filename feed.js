@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-divincenzo-full-practice",
+   "level": "reported",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、右アキレス腱断裂からの復帰へ練習にフル参加　クリス・フィンチHCが明かす、復帰は年末年始前後の見込み",
+   "headlineEn": "Donte DiVincenzo full participant in practice in return from right Achilles tear, per Chris Finch",
+   "date": "2026-12-21",
+   "time": "03:22",
+   "ts": "2026-12-21T03:22:11+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/donte-divincenzo-achilles-practiced-sunday",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ティンバーウルブズのクリス・フィンチHCは、右アキレス腱断裂から復帰を目指すドンテ・ディビンチェンゾが、米日曜朝（日本時間21日月曜未明）の練習に制限なくフル参加したと明かした。復帰は年末年始の前後が見込まれており、実戦復帰には調整期間が必要とみられる。",
+   "summaryEn": "Timberwolves head coach Chris Finch said Donte DiVincenzo, working back from a ruptured right Achilles tendon, was a full participant without restrictions in Sunday morning's practice. DiVincenzo has hoped to return shortly before or after the New Year, though he will still need time to ramp up."
+  },
+  {
    "id": "gh-20261221-duren-out-celtics-right-hamstring",
    "level": "official",
    "teams": [
@@ -3051,6 +3071,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T03:35:43+09:00",
+ "updatedAt": "2026-12-21T03:37:05+09:00",
  "version": 1
 };
