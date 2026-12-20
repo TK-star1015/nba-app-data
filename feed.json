@@ -3083,6 +3083,31 @@
    "minor": true,
    "summary": "グリズリーズのキャメロン・ブーザーは、右足首の捻挫で11月21日から欠場が続く中、復帰が近づいている。トゥオマス・イーサロHCは21日（月）のサンズ戦前に「今はデイ・トゥ・デイ」と説明し、チームとの実戦形式の負荷への反応を確認していると語った。ブーザーは同戦は欠場で、次戦は日本時間22日（火）のペリカンズ戦。",
    "summaryEn": "Grizzlies rookie Cameron Boozer is on the verge of returning from a right ankle sprain that has kept him out since Nov. 21. Coach Tuomas Iisalo said before Sunday's game against the Suns that Boozer is day-to-day now, with the team checking how he reacts to live exposures. Boozer missed that game, and Memphis next plays the Pelicans on Monday."
+  },
+  {
+   "id": "gh-20261221-joel-embiid-ankle-sprain-bone-bruise-one-week",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビード、左足首の捻挫と骨挫傷で少なくとも1週間離脱へ　1週間後に再評価",
+   "headlineEn": "Joel Embiid to miss at least one week with left ankle sprain and bone bruise, re-evaluated in one week",
+   "date": "2026-12-21",
+   "time": "07:14",
+   "ts": "2026-12-21T07:14:14+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+   "reporter": "Kris Rihm",
+   "category": "怪我",
+   "top": true,
+   "summary": "76ersのジョエル・エンビードは左足首の捻挫と骨挫傷のため、少なくとも1週間離脱し、1週間後に再評価される見通しだとESPNが伝えた。22日（火）のホーネッツ戦、24日（木）のロケッツ戦、26日（土）のレイカーズ戦を少なくとも欠場する見込み。負傷はマーベリックス戦でダニエル・ギャフォードの足の上に着地して左足首をひねったもの。",
+   "summaryEn": "76ers center Joel Embiid has a sprain and a bone bruise in his left ankle and will miss at least one week, with a re-evaluation in one week, ESPN reported. He is expected to miss at least Monday's game at Charlotte, Wednesday's game against Houston and the Christmas game against the Lakers. Embiid rolled his left ankle landing on Daniel Gafford's foot in the win over Dallas.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-c-joel-embiid-reportedly-out-at-least-1-week-with-ankle-injury-wont-play-vs-lakers-on-christmas-221414480.html"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -3140,6 +3165,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T07:21:01+09:00",
+ "updatedAt": "2026-12-21T07:21:26+09:00",
  "version": 1
 }
