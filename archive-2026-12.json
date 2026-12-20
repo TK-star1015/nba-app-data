@@ -38,6 +38,69 @@
       "summaryEn": "Spurs guard Dylan Harper exited to the locker room in the second quarter against Chicago due to an apparent left hand injury, but returned to start the second half, per the broadcast. No diagnosis or absence timeline was given."
     },
     {
+      "id": "gh-20261219-naz-reid-wants-to-stay-hornets",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ナズ・リード、トレード噂に「ここにいたい」　ホーネッツ残留を明言",
+      "headlineEn": "Naz Reid on trade rumors: 'Definitely want to be here' with Hornets",
+      "date": "2026-12-19",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/18/naz-reid-on-trade-rumors-i-definitely-want-to-be-here/93304844007/",
+      "reporter": "Rod Boone",
+      "category": "トレード",
+      "top": false,
+      "summary": "ホーネッツのナズ・リードはサンダー戦後の取材で、トレード噂について「ここにいたい」と明言した。チームは4連勝中で「正しい方向に進んでいる」とも話した。キングスやナゲッツなど複数球団の関心が報じられる中での本人の反応となる。",
+      "summaryEn": "Hornets big man Naz Reid said after the win over Oklahoma City that he definitely wants to be in Charlotte amid trade rumors. He pointed to the team's four-game winning streak and said it is headed in the right direction. Several teams, including Sacramento and Denver, have been reported to have interest.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/naz-reid-definitely-wants-to-stay-in-charlotte.html"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-hachimura-joins-nuggets",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、ナゲッツに合流　背番号8、20日（日）レイカーズ戦の出場は未定",
+      "headlineEn": "Rui Hachimura joins Nuggets, will wear No. 8; status for Sunday vs. Lakers undecided",
+      "date": "2026-12-19",
+      "sourceName": "スポーツ報知",
+      "url": "https://hochi.news/articles/20261219-OHT1T51021.html?page=1",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズからナゲッツへ移籍した八村塁がチームに合流し、球団公式SNSが「デンバーへようこそ！」と歓迎した。自身4球団目で背番号は8。日本時間20日（日）の古巣レイカーズ戦に出場するかは未定とされている。",
+      "summaryEn": "Rui Hachimura has joined the Nuggets after his trade from the Clippers, with the team welcoming him on its official social media. He will wear No. 8 for his fourth NBA team. His status for Sunday's game against his former team, the Lakers, remains undecided."
+    },
+    {
+      "id": "gh-20261219-tre-jones-facial-laceration-locker-room",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "トレ・ジョーンズ、顔の裂傷で一時退場も第2Qにスパーズ戦へ復帰",
+      "headlineEn": "Tre Jones returns vs. Spurs after facial laceration exit",
+      "date": "2026-12-19",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/tre-jones-news-back-in-action-friday-544363",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ブルズのトレ・ジョーンズはスパーズ戦の第1クォーターに顔を切ったとみられてロッカールームへ下がったが、第2クォーター残り8分30秒で試合に戻った。放送で伝えられた。",
+      "summaryEn": "Bulls guard Tre Jones exited to the locker room in the first quarter against San Antonio due to an apparent facial laceration, but returned with 8:30 remaining in the second quarter, per the broadcast."
+    },
+    {
       "id": "gh-20261218-rss-yahoo-mvp-rankings",
       "level": "rumor",
       "provisional": true,
