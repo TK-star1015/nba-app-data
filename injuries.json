@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T07:30:00+09:00",
- "edition": "2026-12-20_05_30PM",
+ "updatedAt": "2026-12-21T07:45:00+09:00",
+ "edition": "2026-12-20_05_45PM",
  "teams": {
   "WAS": [
    {
@@ -756,6 +756,14 @@
    }
   ],
   "NYK": [
+   {
+    "name": "ジェイレン・ブランソン",
+    "nameEn": "Jalen Brunson",
+    "status": "Out",
+    "reason": "Left Wrist Soreness",
+    "reasonJa": "左手首の痛み",
+    "lastSeen": "2026-12-21"
+   },
    {
     "name": "ジョーダン・クラークソン",
     "nameEn": "Jordan Clarkson",
