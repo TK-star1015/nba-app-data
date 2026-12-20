@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261220-bucks-evaluating-horst-future-interim-gm",
+      "level": "reported",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "バックス、ジョン・ホーストGMの去就を含めバスケットボール部門の体制を評価中　暫定GMは来週中にも決まる見通しとShams Charania記者ら",
+      "headlineEn": "Bucks evaluating basketball leadership structure, including GM Jon Horst's job status, with interim GM expected within next week, per Shams Charania and Marc Stein",
+      "date": "2026-12-20",
+      "time": "12:40",
+      "ts": "2026-12-20T12:40:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
+      "reporter": "Shams Charania",
+      "category": "話題",
+      "top": false,
+      "summary": "サラリーキャップ回避の処分で8.5か月の職務停止を受けたジョン・ホーストGMについて、バックスは本人の去就を含めバスケットボール部門の体制を評価し、暫定GMの選定を進めているとShams Charania記者が報じた。Marc Stein記者によると、オーナー側は来週中にも暫定GMを置く見通しで、バスケットボール部門責任者の新設にも強い意向があるという。戦略・アナリティクス担当のSamer Jassar氏は役割拡大が見込まれ、アドバイザーのロッド・ソーン氏が限定的な暫定役を担う可能性も伝えられている。",
+      "summaryEn": "The Bucks are evaluating their basketball leadership structure, including the job status of GM Jon Horst, who received an 8.5-month suspension in the salary-cap circumvention case, as they prepare to appoint an interim GM, Shams Charania reported. Marc Stein reported ownership is expected to have an interim GM in place within the next week and strongly believes in creating a head of basketball operations role. Director of basketball strategy and analytics Samer Jassar is considered likely to have an elevated role, while advisor Rod Thorn could assume a limited caretaker role."
+    },
+    {
       "id": "gh-20261220-goga-bitadze-left-shoulder-strain-hawks",
       "level": "reported",
       "teams": [
@@ -2925,6 +2944,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T11:37:14+09:00",
+  "updatedAt": "2026-12-20T12:52:00+09:00",
   "version": 1
 };
