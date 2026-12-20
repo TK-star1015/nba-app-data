@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-luke-kennard-available-grizzlies-cervical-thoracic-sprain",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ルーク・ケナード、21日（月）グリズリーズ戦は出場可能へ格上げ　頸胸部捻挫",
+   "headlineEn": "Luke Kennard upgraded to available Monday at Grizzlies with cervical thoracic sprain",
+   "date": "2026-12-21",
+   "time": "05:15",
+   "ts": "2026-12-21T05:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンズのルーク・ケナードは、頸胸部捻挫のため出場が危ぶまれていた米日曜（日本時間21日月曜）のグリズリーズ戦で、出場可能へ格上げされた。クエスチョナブルからの変更で、NBA公式インジャリーレポート（米東部時間12月20日午後3時15分版）に基づく。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Suns guard Luke Kennard has been upgraded to available for Sunday's game at Memphis (Monday JST) despite a cervical thoracic sprain. Kennard was previously listed as questionable in the NBA's official injury report (3:15 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "PHX": "ルーク・ケナード、21日（月）グリズリーズ戦は出場可能へ格上げ　頸胸部捻挫"
+   },
+   "roomHeadsEn": {
+    "PHX": "Luke Kennard upgraded to available Monday at Grizzlies with cervical thoracic sprain"
+   }
+  },
+  {
    "id": "gh-20261221-goga-bitadze-ruptured-left-pectoral-tendon-season-ending-scotto",
    "level": "reported",
    "teams": [
@@ -3235,6 +3259,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T05:06:37+09:00",
+ "updatedAt": "2026-12-21T05:20:52+09:00",
  "version": 1
 };
