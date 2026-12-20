@@ -1,6 +1,50 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-wiggins-mitchell-available-kings",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "アンドリュー・ウィギンズとデイビオン・ミッチェル、21日（月）キングス戦は出場可能へ　ウィギンズは個人的な理由、ミッチェルは両ハムストリングの痛み",
+   "headlineEn": "Andrew Wiggins and Davion Mitchell available Monday vs. Kings",
+   "date": "2026-12-21",
+   "time": "02:45",
+   "ts": "2026-12-21T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ヒートのアンドリュー・ウィギンズとデイビオン・ミッチェルは、米日曜（日本時間21日月曜）のキングス戦について出場可能（アベイラブル）と掲載された。ウィギンズは個人的な理由でクエスチョナブル、ミッチェルは両ハムストリングの痛みで出場見込み（プロバブル）から、それぞれNBA公式インジャリーレポート（米東部時間12月20日午後0時45分版）で格上げとなった。公式レポートにミッチェルの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Heat players Andrew Wiggins and Davion Mitchell are listed as available for Sunday's game against the Kings (Monday JST). Wiggins was upgraded from questionable for personal reasons and Mitchell from probable with bilateral hamstring soreness in the NBA's official injury report (12:45 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook for Mitchell.",
+   "roomHeads": {
+    "MIA": "アンドリュー・ウィギンズとデイビオン・ミッチェル、21日（月）キングス戦は出場可能へ　ウィギンズは個人的な理由、ミッチェルは両ハムストリングの痛み"
+   },
+   "roomHeadsEn": {
+    "MIA": "Andrew Wiggins and Davion Mitchell available Monday vs. Kings"
+   }
+  },
+  {
+   "id": "gh-20261221-embiid-barlow-miss-practice-ankle-illness",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビード、左足首の負傷で練習不参加／ドミニク・バーローは体調不良で練習不参加",
+   "headlineEn": "Joel Embiid misses practice with left ankle injury; Dominick Barlow sits out with illness",
+   "date": "2026-12-21",
+   "time": "02:14",
+   "ts": "2026-12-21T02:14:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
+   "reporter": "Adam Aaronson",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "76ersのジョエル・エンビードは左足首の負傷のため米日曜の練習に参加しなかったと、PhillyVoiceのアダム・アーロンソン記者が伝えた。ドミニク・バーローも体調不良のため同じ練習を欠席した。離脱期間や次戦の出場可否は報じられていない。",
+   "summaryEn": "76ers center Joel Embiid did not practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reported. Dominick Barlow also missed the practice because of an illness. No absence timeline or game availability was reported."
+  },
+  {
    "id": "gh-20261221-herb-jones-lowe-available-pelicans",
    "level": "rumor",
    "teams": [
@@ -2898,26 +2942,6 @@
    ],
    "top": false,
    "url": "https://www.nytimes.com/athletic/7798817/2026/11/23/lamelo-ball-names-timberwolves/?unlocked_article_code=1.SlE.nqGH.joS6-zQqjR3L&source=emp_shared_article&smid=url-share-ta"
-  },
-  {
-   "id": "gh-20261221-embiid-barlow-miss-practice-ankle-illness",
-   "level": "reported",
-   "teams": [
-    "PHI"
-   ],
-   "headline": "ジョエル・エンビード、左足首の負傷で練習不参加／ドミニク・バーローは体調不良で練習不参加",
-   "headlineEn": "Joel Embiid misses practice with left ankle injury; Dominick Barlow sits out with illness",
-   "date": "2026-12-21",
-   "time": "02:14",
-   "ts": "2026-12-21T02:14:00+09:00",
-   "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
-   "reporter": "Adam Aaronson",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "summary": "76ersのジョエル・エンビードは左足首の負傷のため米日曜の練習に参加しなかったと、PhillyVoiceのアダム・アーロンソン記者が伝えた。ドミニク・バーローも体調不良のため同じ練習を欠席した。離脱期間や次戦の出場可否は報じられていない。",
-   "summaryEn": "76ers center Joel Embiid did not practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reported. Dominick Barlow also missed the practice because of an illness. No absence timeline or game availability was reported."
   }
  ],
  "retracted": [
@@ -2975,6 +2999,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T02:22:49+09:00",
+ "updatedAt": "2026-12-21T02:56:33+09:00",
  "version": 1
 }
