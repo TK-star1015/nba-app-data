@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-jaylin-williams-out-hawks-mcgowens-available-watford-out-spurs",
+   "level": "official",
+   "teams": [
+    "OKC",
+    "NOP"
+   ],
+   "headline": "ジェイリン・ウィリアムズ、21日（月）ホークス戦は欠場へ格下げ　腰のけいれん／ブライス・マクゴーウェンズは出場可能へ、トレンドン・ワトフォードは欠場へ格下げ　スパーズ戦",
+   "headlineEn": "Jaylin Williams downgraded to out Monday vs. Hawks with low back spasms; Bryce McGowens available, Trendon Watford out vs. Spurs",
+   "date": "2026-12-21",
+   "time": "07:30",
+   "ts": "2026-12-21T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンダーのジェイリン・ウィリアムズは、腰のけいれんのため米日曜（日本時間21日月曜）のホークス戦を欠場することが決まった。クエスチョナブルからNBA公式インジャリーレポート（米東部時間12月20日午後5時30分版）で欠場へ格下げされた。同じ版でペリカンズは、インフルエンザ様症状のブライス・マクゴーウェンズが出場見込みから出場可能へ格上げされ、右足首捻挫のトレンドン・ワトフォードはクエスチョナブルからスパーズ戦欠場へ格下げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Thunder forward Jaylin Williams will miss Sunday's game against the Hawks (Monday JST) with low back spasms after being downgraded from questionable to out in the NBA's official injury report (5:30 p.m. ET edition, Dec. 20). In the same edition, Pelicans guard Bryce McGowens was upgraded from probable to available against the Spurs despite flu-like symptoms, while Trendon Watford was downgraded from questionable to out with a right ankle sprain. The official report does not give absence timelines or return outlooks.",
+   "roomHeads": {
+    "OKC": "ジェイリン・ウィリアムズ、21日（月）ホークス戦は欠場へ格下げ　腰のけいれん",
+    "NOP": "ブライス・マクゴーウェンズ、21日（月）スパーズ戦は出場可能へ／トレンドン・ワトフォードは欠場へ格下げ　右足首捻挫"
+   },
+   "roomHeadsEn": {
+    "OKC": "Jaylin Williams downgraded to out Monday vs. Hawks with low back spasms",
+    "NOP": "Bryce McGowens available Monday vs. Spurs; Trendon Watford downgraded to out with right ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261221-andrew-wiggins-out-kings-bilateral-back-spasms",
    "level": "official",
    "teams": [
