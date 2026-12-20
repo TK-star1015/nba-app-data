@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T03:45:00+09:00",
- "edition": "2026-12-20_01_45PM",
+ "updatedAt": "2026-12-21T04:00:00+09:00",
+ "edition": "2026-12-20_02_00PM",
  "teams": {
   "WAS": [
    {
@@ -25,27 +25,19 @@
     "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
    },
    {
+    "name": "トレ・ジョンソン",
+    "nameEn": "Tre Johnson",
+    "status": "Out",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "トリスタン・ブクチェビッチ",
     "nameEn": "Tristan Vukcevic",
     "status": "Out",
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "アンソニー・デイビス",
-    "nameEn": "Anthony Davis",
-    "status": "Questionable",
-    "reason": "Mid / Upper Back Spasm",
-    "reasonJa": "背中中部／上部のけいれん",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "トレ・ジョンソン",
-    "nameEn": "Tre Johnson",
-    "status": "Questionable",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
     "lastSeen": "2026-12-21"
    }
   ],
@@ -105,6 +97,14 @@
   ],
   "TOR": [
    {
+    "name": "ヤコブ・ポエルトル",
+    "nameEn": "Jakob Poeltl",
+    "status": "Out",
+    "reason": "Right Oblique Strain",
+    "reasonJa": "右腹斜筋の肉離れ",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "カワイ・レナード",
     "nameEn": "Kawhi Leonard",
     "status": "Out",
@@ -139,30 +139,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   },
-   {
-    "name": "ヤコブ・ポエルトル",
-    "nameEn": "Jakob Poeltl",
-    "status": "Questionable",
-    "reason": "Right Oblique Strain",
-    "reasonJa": "右腹斜筋の肉離れ",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ジャマール・シェッド",
-    "nameEn": "Jamal Shead",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ジェイミソン・バトル",
-    "nameEn": "Jamison Battle",
-    "status": "Questionable",
-    "reason": "Low Back Tightness",
-    "reasonJa": "腰の張り",
-    "lastSeen": "2026-12-21"
    }
   ],
   "PHX": [
