@@ -1,6 +1,33 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-neemias-queta-out-pistons-tyler-herro-questionable-warriors",
+   "level": "official",
+   "teams": [
+    "BOS",
+    "MIL"
+   ],
+   "headline": "ニーミアス・クエタ、21日（月）ピストンズ戦は欠場へ　右膝の打撲・骨挫傷／タイラー・ヒーロー、21日（月）ウォリアーズ戦は腰椎のけいれんで出場微妙",
+   "headlineEn": "Neemias Queta out Monday vs. Pistons with right knee contusion/bone bruise / Tyler Herro questionable Monday vs. Warriors with lumbar spine spasm",
+   "date": "2026-12-21",
+   "time": "08:15",
+   "ts": "2026-12-21T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "セルティックスのニーミアス・クエタは、右膝の打撲・骨挫傷のため米日曜（日本時間21日月曜）のピストンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。バックスのタイラー・ヒーローは腰椎のけいれんのため、同ウォリアーズ戦について新たに出場微妙（クエスチョナブル）として掲載された。NBA公式インジャリーレポート（米東部時間12月20日午後6時15分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Celtics center Neemias Queta has been downgraded from questionable to out for Sunday's game against Detroit (Monday JST) with a right knee contusion/bone bruise. Bucks guard Tyler Herro has been newly listed as questionable for the Warriors game with a lumbar spine spasm. The NBA's official injury report (6:15 p.m. ET edition, Dec. 20) does not give an absence timeline or return outlook for either player.",
+   "roomHeads": {
+    "BOS": "ニーミアス・クエタ、21日（月）ピストンズ戦は欠場へ　右膝の打撲・骨挫傷",
+    "MIL": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は腰椎のけいれんで出場微妙"
+   },
+   "roomHeadsEn": {
+    "BOS": "Neemias Queta out Monday vs. Pistons with right knee contusion/bone bruise",
+    "MIL": "Tyler Herro questionable Monday vs. Warriors with lumbar spine spasm"
+   }
+  },
+  {
    "id": "gh-20261221-jalen-brunson-out-cavaliers-left-wrist-soreness",
    "level": "official",
    "teams": [
@@ -3220,6 +3247,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T07:50:59+09:00",
+ "updatedAt": "2026-12-21T08:21:25+09:00",
  "version": 1
 };
