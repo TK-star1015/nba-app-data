@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T07:15:00+09:00",
- "edition": "2026-12-20_05_15PM",
+ "updatedAt": "2026-12-21T07:30:00+09:00",
+ "edition": "2026-12-20_05_30PM",
  "teams": {
   "WAS": [
    {
@@ -363,6 +363,14 @@
     "outlookEn": "Had surgery to repair a fractured left fibula; to be re-evaluated before the end of the regular season (around April 2027)"
    },
    {
+    "name": "ジェイリン・ウィリアムズ",
+    "nameEn": "Jaylin Williams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "トーマス・ソーバー",
     "nameEn": "Thomas Sorber",
     "status": "Out",
@@ -371,14 +379,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイリン・ウィリアムズ",
-    "nameEn": "Jaylin Williams",
-    "status": "Questionable",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-21"
    }
   ],
   "ATL": [
@@ -503,17 +503,9 @@
    {
     "name": "トレンドン・ワトフォード",
     "nameEn": "Trendon Watford",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ブライス・マクゴーウェンズ",
-    "nameEn": "Bryce McGowens",
-    "status": "Probable",
-    "reason": "Flu-Like Symptoms",
-    "reasonJa": "インフルエンザ様症状",
     "lastSeen": "2026-12-21"
    }
   ],
@@ -763,6 +755,40 @@
     "lastSeen": "2026-12-21"
    }
   ],
+  "NYK": [
+   {
+    "name": "ジョーダン・クラークソン",
+    "nameEn": "Jordan Clarkson",
+    "status": "Out",
+    "reason": "Right Plantar Fasciitis",
+    "reasonJa": "右足底筋膜炎",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "ランドリー・シャメット",
+    "nameEn": "Landry Shamet",
+    "status": "Out",
+    "reason": "Right Calf Strain",
+    "reasonJa": "右ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "マイルズ・マクブライド",
+    "nameEn": "Miles McBride",
+    "status": "Out",
+    "reason": "Left Athletic Pubalgia",
+    "reasonJa": "左運動性恥骨痛",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "モハメド・ディアワラ",
+    "nameEn": "Mohamed Diawara",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-21"
+   }
+  ],
   "PHI": [
    {
     "name": "アリエル・ハクポーティ",
@@ -842,8 +868,8 @@
     "name": "ゴガ・ビターゼ",
     "nameEn": "Goga Bitadze",
     "status": "Out",
-    "reason": "Left Ruptured pectoral",
-    "reasonJa": "左大胸筋断裂",
+    "reason": "Left Ruptured pectoral tendon",
+    "reasonJa": "左大胸筋腱断裂",
     "lastSeen": "2026-12-21",
     "outlook": "左大胸筋腱断裂で今季残りは欠場の見通し（12月21日、マイケル・スコット記者）",
     "outlookEn": "Expected to miss the rest of the season with a ruptured left pectoral tendon (Michael Scotto, Dec. 21)"
@@ -938,8 +964,8 @@
     "name": "シェイドン・シャープ",
     "nameEn": "Shaedon Sharpe",
     "status": "Out",
-    "reason": "Right Meniscus",
-    "reasonJa": "右半月板の負傷",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
     "lastSeen": "2026-12-21",
     "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
     "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
@@ -1073,40 +1099,6 @@
     "reason": "Right Thumb Sprain",
     "reasonJa": "右親指の捻挫",
     "lastSeen": "2026-12-20"
-   }
-  ],
-  "NYK": [
-   {
-    "name": "ジョーダン・クラークソン",
-    "nameEn": "Jordan Clarkson",
-    "status": "Out",
-    "reason": "Right Plantar Fasciitis",
-    "reasonJa": "右足底筋膜炎",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "ランドリー・シャメット",
-    "nameEn": "Landry Shamet",
-    "status": "Out",
-    "reason": "Right Calf",
-    "reasonJa": "右ふくらはぎの負傷",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "マイルズ・マクブライド",
-    "nameEn": "Miles McBride",
-    "status": "Out",
-    "reason": "Left Athletic Pubalgia",
-    "reasonJa": "左運動性恥骨痛",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "モハメド・ディアワラ",
-    "nameEn": "Mohamed Diawara",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-19"
    }
   ],
   "MIN": [
