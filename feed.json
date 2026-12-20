@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-goga-bitadze-ruptured-left-pectoral-tendon-season-ending-scotto",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ゴガ・ビターゼ、左大胸筋腱断裂で今季絶望へ",
+   "headlineEn": "Goga Bitadze to miss remainder of season with ruptured left pectoral tendon",
+   "date": "2026-12-21",
+   "time": "05:03",
+   "ts": "2026-12-21T05:03:36+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n54syd5wn22i",
+   "reporter": "Michael Scotto",
+   "category": "怪我",
+   "top": false,
+   "summary": "マジックのセンター、ゴガ・ビターゼは左大胸筋腱の断裂により2026-27シーズンの残りを欠場する見通しとなったと、マイケル・スコット記者が報じた。ビターゼは20日（日）のホークス戦で左肩を痛めて途中退場し、オーランド帰還後に再評価を受ける予定だった。",
+   "summaryEn": "Orlando Magic center Goga Bitadze will miss the remainder of the 2026-27 season after suffering a ruptured left pectoral tendon, Michael Scotto reported. Bitadze left Sunday's game against the Hawks with a left shoulder injury and was set to be re-evaluated after returning to Orlando."
+  },
+  {
    "id": "gh-20261221-dillon-brooks-out-grizzlies-left-knee-soreness",
    "level": "official",
    "teams": [
@@ -3216,6 +3235,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T05:06:00+09:00",
+ "updatedAt": "2026-12-21T05:06:37+09:00",
  "version": 1
 }
