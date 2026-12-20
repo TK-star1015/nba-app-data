@@ -1110,7 +1110,7 @@ window.NBA_FEED = {
     },
     {
       "id": "gh-20261220-pacers-blake-wesley-non-guaranteed",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "IND"
       ],
@@ -1119,14 +1119,19 @@ window.NBA_FEED = {
       "date": "2026-12-20",
       "time": "03:52",
       "ts": "2026-12-20T03:52:47+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html",
-      "reporter": "Tony East",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
       "summary": "インディアナ・ペイサーズがフリーエージェントのガード、ブレイク・ウェスリーと契約したとリック・カーライルHCが記者団に明かし、契約は日割り計算のベテラン最低給で非保証だとTony East記者が伝えた。タイリース・ハリバートンが左ハムストリングの肉離れ再発で少なくとも3週間離脱するなか、ウェスリーが標準契約15人目の枠を埋める。",
-      "summaryEn": "The Indiana Pacers have signed free agent guard Blake Wesley, head coach Rick Carlisle told reporters, with Tony East reporting the deal is a prorated, non-guaranteed veteran minimum contract. Wesley fills Indiana's 15th standard roster spot while Tyrese Haliburton is set to miss at least three weeks after aggravating a left hamstring strain."
+      "summaryEn": "The Indiana Pacers have signed free agent guard Blake Wesley, head coach Rick Carlisle told reporters, with Tony East reporting the deal is a prorated, non-guaranteed veteran minimum contract. Wesley fills Indiana's 15th standard roster spot while Tyrese Haliburton is set to miss at least three weeks after aggravating a left hamstring strain.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-sign-blake-wesley-to-non-guaranteed-contract.html"
+        }
+      ]
     },
     {
       "id": "gh-20261220-brandon-miller-probable-blazers-concussion",
@@ -3062,6 +3067,7 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T06:20:46+09:00",
+  "updatedAt": "2026-12-21T06:22:12+09:00",
   "version": 1
-};
+}
+;
