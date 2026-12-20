@@ -1,6 +1,32 @@
 {
   "articles": [
     {
+      "id": "gh-20261220-goga-bitadze-left-shoulder-strain-hawks",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ゴガ・ビターゼ、20日（日）ホークス戦で左肩肉離れにより途中退場　オーランド帰還後に再評価へ",
+      "headlineEn": "Goga Bitadze exits vs. Hawks with left shoulder strain, to be re-evaluated in Orlando",
+      "date": "2026-12-20",
+      "time": "11:18",
+      "ts": "2026-12-20T11:18:25+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/goga-bitadze-shoulder-will-not-return-vs-hawks",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マジックのゴガ・ビターゼは20日（日）のホークス戦、第4クォーター残り10分29秒に左肩を肉離れし、そのまま戻らなかった。チームPRが発表し、オーランドへ帰還した後に再評価を受ける予定。先発出場し、退場までに12リバウンドを記録していた。",
+      "summaryEn": "Magic center Goga Bitadze suffered a left shoulder strain with 10:29 left in the fourth quarter against the Hawks on Sunday (JST) and did not return. The team announced he will be re-evaluated when Orlando returns home. He had grabbed 12 rebounds as a starter before exiting.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/19/goga-bitadze-has-suffered-a-left-shoulder-strain-tonight-at-atlanta/93316019007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261220-bucks-salary-cap-circumvention-trent-picks-horst",
       "level": "reported",
       "teams": [
@@ -2899,6 +2925,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T11:23:03+09:00",
+  "updatedAt": "2026-12-20T11:37:14+09:00",
   "version": 1
 }
