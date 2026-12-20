@@ -1,6 +1,40 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261220-gossip-lamelo-ball-gobert-locker-room",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ロッカールームでルディ・ゴベールに熱い激励「頭を上げろ」",
+      "headlineEn": "LaMelo Ball shouts encouragement to Rudy Gobert in locker room: 'Keep your head up'",
+      "summary": "レイカーズ戦の敗戦後、ルディ・ゴベールが取材に応じるロッカールームで、画面外からラメロ・ボールが「頭を上げろ」と声をかけた。以前のタイムアウトでの叱責映像とは対照的に、味方を励ます一幕として話題になった。",
+      "summaryEn": "After the loss to the Lakers, LaMelo Ball shouted encouragement to Rudy Gobert from off camera while Gobert spoke to reporters in the locker room. The moment stood in contrast to an earlier viral clip of Ball yelling at Gobert during a timeout.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T02:30:04+09:00",
+      "sourceName": "BasketballNews",
+      "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-lamelo-ball-pays-no-attention-to-locker-room-reporters-during-his-unfiltered-message-to-rudy-gobert/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-anthony-edwards-young-fan-surprise",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズのサプライズ、後方席の少年親子がコートサイドで対面　サイン入りグッズも",
+      "headlineEn": "Anthony Edwards surprise: young fan and mother move courtside, receive signed memorabilia",
+      "summary": "後方の席にいた少年と母親がコートサイドへ移り、憧れのアンソニー・エドワーズと対面してサイン入りグッズを受け取った。心温まるサプライズに、SNSでは称賛の声が集まった。",
+      "summaryEn": "A young fan and his mother moved from seats at the back of the arena to courtside, met Anthony Edwards and received signed memorabilia. The heartwarming surprise drew praise on social media.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T10:15:35+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/minnesota-timberwolves/nba-fans-react-to-anthony-edwards-heartwarming-surprise-for-young-kid",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261220-gordon-out-ingram-jackson-niederhauser-questionable-pacers",
       "level": "official",
       "teams": [
@@ -3358,6 +3392,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T10:52:16+09:00",
+  "updatedAt": "2026-12-20T11:23:03+09:00",
   "version": 1
 };
