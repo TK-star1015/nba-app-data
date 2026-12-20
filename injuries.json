@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T03:00:00+09:00",
- "edition": "2026-12-20_01_00PM",
+ "updatedAt": "2026-12-21T03:30:00+09:00",
+ "edition": "2026-12-20_01_30PM",
  "teams": {
   "WAS": [
    {
@@ -551,6 +551,14 @@
     "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
    },
    {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "トーリアン・プリンス",
     "nameEn": "Taurean Prince",
     "status": "Out",
@@ -559,14 +567,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Questionable",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
-    "lastSeen": "2026-12-21"
    },
    {
     "name": "ジャボンテ・グリーン",
