@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-thiero-thybulle-out-nuggets",
+   "level": "official",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "アドゥ・ティエロとマティス・サイブル、20日（日）ナゲッツ戦は欠場へ格下げ　左眼窩打撲／右膝打撲・骨挫傷",
+   "headlineEn": "Adou Thiero and Matisse Thybulle downgraded to out Sunday vs. Nuggets with left orbital contusion / right knee contusion and bone bruise",
+   "date": "2026-12-20",
+   "time": "09:45",
+   "ts": "2026-12-20T09:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "レイカーズのアドゥ・ティエロは左眼窩打撲のため、米土曜（日本時間20日日曜）のナゲッツ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月19日午後7時45分版）に離脱期間や復帰見通しは示されていない。\nマティス・サイブルも右膝打撲／骨挫傷のため、同ナゲッツ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月19日午後7時45分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Lakers forward Adou Thiero has been downgraded from questionable to out for Saturday's game at Denver (Sunday JST) due to a left orbital contusion. The NBA's official injury report (7:45 p.m. ET edition, Dec. 19) does not give an absence timeline or return outlook.\nMatisse Thybulle has also been downgraded from questionable to out for the Denver game due to a right knee contusion / bone bruise. The NBA's official injury report (7:45 p.m. ET edition, Dec. 19) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "LAL": "アドゥ・ティエロとマティス・サイブル、20日（日）ナゲッツ戦は欠場へ格下げ　左眼窩打撲／右膝打撲・骨挫傷"
+   },
+   "roomHeadsEn": {
+    "LAL": "Adou Thiero and Matisse Thybulle downgraded to out Sunday vs. Nuggets with left orbital contusion / right knee contusion and bone bruise"
+   }
+  },
+  {
    "id": "gh-20261220-giddey-tre-jones-norman-powell-patrick-williams-available-mavericks",
    "level": "official",
    "teams": [
@@ -3281,6 +3305,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T09:25:49+09:00",
+ "updatedAt": "2026-12-20T09:50:00+09:00",
  "version": 1
 };
