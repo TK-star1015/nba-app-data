@@ -723,7 +723,7 @@
     },
     {
       "id": "gh-20261220-raptors-tyreke-key-two-way",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "TOR"
       ],
@@ -732,14 +732,13 @@
       "date": "2026-12-20",
       "time": "02:19",
       "ts": "2026-12-20T02:19:29+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n4zzdwivoc2a",
-      "reporter": "Michael Scotto",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "トロント・ラプターズがタイリーク・キーとツーウェイ契約を結び、ケビン・マッカラーJr.をウェイブしたと、Michael Scotto記者が伝えた。ツーウェイ枠の入れ替えとなる。",
-      "summaryEn": "The Toronto Raptors have signed Tyreke Key to a two-way contract and waived Kevin McCullar Jr., according to Michael Scotto. The move swaps one two-way player for another."
+      "summary": "トロント・ラプターズがタイリーク・キーとツーウェイ契約を結び、ケビン・マッカラーJr.をウェイブしたことが、NBA公式のトランザクション記録で確認された。ツーウェイ枠の入れ替えとなる。",
+      "summaryEn": "The Toronto Raptors have signed Tyreke Key to a two-way contract and waived Kevin McCullar Jr., as confirmed in the NBA's official transactions record. The move swaps one two-way player for another."
     },
     {
       "id": "gh-20261220-miles-mcbride-sports-hernia-no-update",
@@ -2972,6 +2971,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T14:08:03+09:00",
+  "updatedAt": "2026-12-20T14:22:32+09:00",
   "version": 1
 }
