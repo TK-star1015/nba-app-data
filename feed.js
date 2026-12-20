@@ -254,8 +254,8 @@ window.NBA_FEED = {
    "reporter": "Shams Charania",
    "category": "契約",
    "top": true,
-   "summary": "NBAは、バックスがゲイリー・トレントJr.との不適切な契約でサラリーキャップを回避したと認定し、2031年と2032年の1巡目指名権を剥奪、ジョン・ホーストGMを8.5か月の職務停止とし、球団に1500万ドルの罰金を科したとシャムズ記者が報じた。トレントJr.の4年6400万ドルの契約は1年1520万ドルに修正され今季終了後にFAとなるが、元の契約額は2029-30シーズンまでキャップに計上され続ける。代理人のルーカス・ニュートンは6か月の職務停止、クラッチ・スポーツは選手会から75万ドルの罰金を科された。",
-   "summaryEn": "The NBA ruled the Bucks circumvented the salary cap with an improper contract for Gary Trent Jr., stripping Milwaukee of its 2031 and 2032 first-round picks, suspending GM Jon Horst for 8.5 months and fining the team $15 million, Shams Charania reported. Trent's four-year, $64 million deal will be amended to one year and $15.2 million, making him a free agent after the season, while the original contract remains on the Bucks' cap through 2029-30. His representative Lucas Newton was suspended six months and Klutch Sports was fined $750,000 by the players' union.",
+   "summary": "NBAは、バックスがゲイリー・トレントJr.との不適切な契約でサラリーキャップを回避したと認定し、2031年と2032年の1巡目指名権を剥奪、ジョン・ホーストGMを8.5か月の職務停止とし、球団に1500万ドルの罰金を科したとシャムズ記者が報じた。トレントJr.の4年6400万ドルの契約は1年1520万ドルに修正され今季終了後にFAとなるが、元の契約額は2029-30シーズンまでキャップに計上され続ける。代理人のルーカス・ニュートンは6か月の職務停止、クラッチ・スポーツは選手会から75万ドルの罰金を科された。バックスは修正後の1年契約をトレードできず、トレントJr.を将来再契約・再獲得することもできない。元の契約額のキャップ計上分は今後3シーズン、最低サラリー（サラリーキャップの90％）の算定には含まれないとTim MacMahon記者が伝えた。",
+   "summaryEn": "The NBA ruled the Bucks circumvented the salary cap with an improper contract for Gary Trent Jr., stripping Milwaukee of its 2031 and 2032 first-round picks, suspending GM Jon Horst for 8.5 months and fining the team $15 million, Shams Charania reported. Trent's four-year, $64 million deal will be amended to one year and $15.2 million, making him a free agent after the season, while the original contract remains on the Bucks' cap through 2029-30. His representative Lucas Newton was suspended six months and Klutch Sports was fined $750,000 by the players' union. Milwaukee cannot trade the amended one-year contract or re-sign or re-acquire Trent in the future. The original contract charges will not count toward the minimum salary floor (90% of the cap) over the next three seasons, Tim MacMahon reported.",
    "related": [
     {
      "label": "Yahoo Sports",
@@ -264,6 +264,10 @@ window.NBA_FEED = {
     {
      "label": "TSN",
      "url": "https://www.tsn.ca/nba/article/report-nba-finds-bucks-guilty-of-circumventing-cap-with-trents-deal-n1-50832043/"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-bucks-circumventing-salary-cap-to-sign-trent.html"
     }
    ]
   },
@@ -2999,6 +3003,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T02:56:33+09:00",
+ "updatedAt": "2026-12-21T03:10:00+09:00",
  "version": 1
 };
