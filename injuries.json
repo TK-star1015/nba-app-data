@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T07:00:00+09:00",
- "edition": "2026-12-20_05_00PM",
+ "updatedAt": "2026-12-21T07:15:00+09:00",
+ "edition": "2026-12-20_05_15PM",
  "teams": {
   "WAS": [
    {
@@ -263,6 +263,16 @@
     "lastSeen": "2026-12-11",
     "outlook": "少なくとも12月16日頃まで離脱し、その後再評価",
     "outlookEn": "Out until at least around Dec. 16, then re-evaluated"
+   }
+  ],
+  "MIA": [
+   {
+    "name": "アンドリュー・ウィギンズ",
+    "nameEn": "Andrew Wiggins",
+    "status": "Out",
+    "reason": "Bilateral Back Spasms",
+    "reasonJa": "背中両側のけいれん",
+    "lastSeen": "2026-12-21"
    }
   ],
   "UTA": [
@@ -920,7 +930,7 @@
     "status": "Out",
     "reason": "Right Calf Injury Management",
     "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
     "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
    },
@@ -928,9 +938,9 @@
     "name": "シェイドン・シャープ",
     "nameEn": "Shaedon Sharpe",
     "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-20",
+    "reason": "Right Meniscus",
+    "reasonJa": "右半月板の負傷",
+    "lastSeen": "2026-12-21",
     "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
     "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
    },
@@ -940,7 +950,7 @@
     "status": "Out",
     "reason": "Left Ankle Fracture",
     "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    }
