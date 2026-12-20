@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261220-giddey-tre-jones-norman-powell-patrick-williams-available-mavericks",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ジョシュ・ギディ、トレ・ジョーンズ、ノーマン・パウエル、パトリック・ウィリアムズ、20日（日）マーベリックス戦は出場可能へ",
+   "headlineEn": "Josh Giddey, Tre Jones, Norman Powell, Patrick Williams available Saturday at Mavericks",
+   "date": "2026-12-20",
+   "time": "09:15",
+   "ts": "2026-12-20T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_07_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブルズのジョシュ・ギディ、トレ・ジョーンズ、ノーマン・パウエル、パトリック・ウィリアムズの4人は、米土曜（日本時間20日日曜）のマーベリックス戦について出場見込み（プロバブル）から出場可能（アベイラブル）に格上げされた。ギディは左肩の炎症・痛み、ウィリアムズは右ハムストリング肉離れ、ジョーンズとパウエルは体調不良で掲載されていた。NBA公式インジャリーレポート（米東部時間12月19日午後7時15分版）に基づく。",
+   "summaryEn": "Bulls players Josh Giddey, Tre Jones, Norman Powell and Patrick Williams have been upgraded from probable to available for Saturday's game at the Mavericks (Sunday JST). Giddey had been listed with left shoulder inflammation/soreness, Williams with a right hamstring strain, and Jones and Powell with illness, per the NBA's official injury report (7:15 p.m. ET edition, Dec. 19).",
+   "roomHeads": {
+    "CHI": "ジョシュ・ギディ、トレ・ジョーンズ、ノーマン・パウエル、パトリック・ウィリアムズ、20日（日）マーベリックス戦は出場可能へ"
+   },
+   "roomHeadsEn": {
+    "CHI": "Josh Giddey, Tre Jones, Norman Powell, Patrick Williams available Saturday at Mavericks"
+   }
+  },
+  {
    "id": "gh-20261220-deaaron-fox-keldon-johnson-tobias-harris-quaintance-out-pelicans",
    "level": "official",
    "teams": [
@@ -3257,6 +3281,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T09:06:06+09:00",
+ "updatedAt": "2026-12-20T09:25:49+09:00",
  "version": 1
 }
