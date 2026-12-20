@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261220-gordon-out-ingram-jackson-niederhauser-questionable-pacers",
+   "level": "official",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "アーロン・ゴードン、21日（月）ペイサーズ戦は欠場　復帰に向けた調整のため出場予定から転換／ブランドン・イングラムとアイザイア・ジャクソンは頭部打撲でクエスチョナブル／ヤニック・ニーダーハウザーも右つま先負傷でクエスチョナブル",
+   "headlineEn": "Aaron Gordon out Monday vs. Pacers for return-to-competition reconditioning, reversing expected debut / Brandon Ingram and Isaiah Jackson questionable with head contusions / Yanic Konan Niederhauser questionable with right toe injury",
+   "date": "2026-12-20",
+   "time": "10:15",
+   "ts": "2026-12-20T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "クリッパーズのアーロン・ゴードンは、米日曜（日本時間21日月曜）のペイサーズ戦について、復帰に向けた調整（リコンディショニング）のため欠場（アウト）と掲載された。21日ペイサーズ戦に出場予定と報じられていたが、NBA公式インジャリーレポート（米東部時間12月19日午後8時15分版）では欠場に転じ、復帰時期は示されていない。\nブランドン・イングラムとアイザイア・ジャクソンは、いずれも頭部打撲のため同ペイサーズ戦は出場微妙（クエスチョナブル）と掲載された。両選手は19日（土）のヒート戦で頭部を痛めて途中退場していた。\nヤニック・ニーダーハウザーは右つま先の負傷のため同ペイサーズ戦は出場微妙（クエスチョナブル）と掲載された。前回掲載時は欠場（アウト）で、出場可否は格上げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Clippers forward Aaron Gordon is listed as out for Sunday's game against the Pacers (Monday JST) for return-to-competition reconditioning. Gordon had been reported as expected to play against Indiana, but the NBA's official injury report (8:15 p.m. ET edition, Dec. 19) lists him as out, with no return timeline given.\nBrandon Ingram and Isaiah Jackson are both listed as questionable for the Pacers game with head contusions. Both left Saturday's game against the Heat (JST) after head injuries.\nYanic Konan Niederhauser is listed as questionable for the Pacers game with a right toe injury, an upgrade from his previous out listing. The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "LAC": "アーロン・ゴードン、21日（月）ペイサーズ戦は欠場　復帰に向けた調整のため出場予定から転換／ブランドン・イングラムとアイザイア・ジャクソンは頭部打撲でクエスチョナブル／ヤニック・ニーダーハウザーも右つま先負傷でクエスチョナブル"
+   },
+   "roomHeadsEn": {
+    "LAC": "Aaron Gordon out Monday vs. Pacers for return-to-competition reconditioning, reversing expected debut / Brandon Ingram and Isaiah Jackson questionable with head contusions / Yanic Konan Niederhauser questionable with right toe injury"
+   }
+  },
+  {
    "id": "gh-20261220-thiero-thybulle-out-nuggets",
    "level": "official",
    "teams": [
@@ -3305,6 +3329,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-20T09:50:00+09:00",
+ "updatedAt": "2026-12-20T10:21:23+09:00",
  "version": 1
 };
