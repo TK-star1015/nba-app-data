@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-ament-levert-out-warriors",
+   "level": "official",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "ネイト・エイメントとカリス・ルバート、21日（月）ウォリアーズ戦は欠場へ　エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害",
+   "headlineEn": "Nate Ament and Caris LeVert out Monday vs. Warriors",
+   "date": "2026-12-21",
+   "time": "03:00",
+   "ts": "2026-12-21T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "バックスのネイト・エイメントとカリス・ルバートは、米日曜（日本時間21日月曜）のウォリアーズ戦について欠場（アウト）と掲載された。エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害で、ともにNBA公式インジャリーレポート（米東部時間12月20日午後1時版）でクエスチョナブルから格下げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Bucks players Nate Ament and Caris LeVert are listed as out for Sunday's game against the Warriors (Monday JST). Ament (lumbar spine spasm) and LeVert (left patellar tendinopathy) were both downgraded from questionable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MIL": "ネイト・エイメントとカリス・ルバート、21日（月）ウォリアーズ戦は欠場へ　エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害"
+   },
+   "roomHeadsEn": {
+    "MIL": "Nate Ament and Caris LeVert out Monday vs. Warriors"
+   }
+  },
+  {
    "id": "gh-20261221-wiggins-mitchell-available-kings",
    "level": "official",
    "teams": [
@@ -3003,6 +3027,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T03:10:00+09:00",
+ "updatedAt": "2026-12-21T03:07:15+09:00",
  "version": 1
 }
