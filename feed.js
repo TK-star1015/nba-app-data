@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-duren-out-celtics-right-hamstring",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ジェイレン・デューレン、21日（月）セルティックス戦は欠場へ格下げ　右ハムストリングのこわばり／痛み",
+   "headlineEn": "Jalen Duren downgraded to out Monday vs. Celtics with right hamstring tightness/soreness",
+   "date": "2026-12-21",
+   "time": "03:30",
+   "ts": "2026-12-21T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ピストンズのジェイレン・デューレンは、米日曜（日本時間21日月曜）のセルティックス戦について欠場（アウト）と掲載された。右ハムストリングのこわばり／痛みで、NBA公式インジャリーレポート（米東部時間12月20日午後1時30分版）でクエスチョナブルから格下げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pistons center Jalen Duren is listed as out for Sunday's game against the Celtics (Monday JST). Duren, dealing with right hamstring tightness/soreness, was downgraded from questionable in the NBA's official injury report (1:30 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "DET": "ジェイレン・デューレン、21日（月）セルティックス戦は欠場へ格下げ　右ハムストリングのこわばり／痛み"
+   },
+   "roomHeadsEn": {
+    "DET": "Jalen Duren downgraded to out Monday vs. Celtics with right hamstring tightness/soreness"
+   }
+  },
+  {
    "id": "gh-20261221-ament-levert-out-warriors",
    "level": "official",
    "teams": [
@@ -3027,7 +3051,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T03:07:15+09:00",
+ "updatedAt": "2026-12-21T03:35:43+09:00",
  "version": 1
-}
-;
+};
