@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "id": "gh-20261220-hachimura-nuggets-debut-starter-holiday-return",
+      "level": "reported",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "headline": "八村塁、ナゲッツデビュー戦で先発出場　アーロン・ゴードンの位置に入る／ジュルー・ホリデー、左肩の肉離れから5試合ぶりに復帰",
+      "headlineEn": "Rui Hachimura starts in Nuggets debut, taking Aaron Gordon's spot / Jrue Holiday returns after missing five games with left shoulder strain",
+      "date": "2026-12-20",
+      "time": "14:00",
+      "ts": "2026-12-20T14:00:14+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-hachimura-kuminga-hardy-holiday.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "八村塁はクリッパーズとのトレードで加入した3選手が初めて揃ったレイカーズ戦で、アーロン・ゴードンの位置に入って先発出場した。八村は今季レイカーズで出場した22試合すべてで先発していた。ジュルー・ホリデーは左肩の肉離れで5試合を欠場した後、ホーネッツ戦で復帰し、ベンチから34分出場して9得点・9リバウンド・6アシストを記録した。",
+      "summaryEn": "Rui Hachimura took over Aaron Gordon's spot in the starting lineup as Denver played its first game with the three new additions from the Clippers trade. Hachimura had started all 22 games he played for the Lakers this season. Jrue Holiday returned against Charlotte after missing five games with a strained left shoulder, posting nine points, nine rebounds and six assists in 34 minutes off the bench.",
+      "roomHeads": {
+        "DEN": "八村塁、ナゲッツデビュー戦で先発出場　アーロン・ゴードンの位置に入る",
+        "POR": "ジュルー・ホリデー、左肩の肉離れから5試合ぶりに復帰"
+      },
+      "roomHeadsEn": {
+        "DEN": "Rui Hachimura starts in Nuggets debut, taking Aaron Gordon's spot",
+        "POR": "Jrue Holiday returns after missing five games with left shoulder strain"
+      }
+    },
+    {
       "id": "gh-20261220-bucks-evaluating-horst-future-interim-gm",
       "level": "reported",
       "teams": [
@@ -2944,6 +2972,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-20T12:52:00+09:00",
+  "updatedAt": "2026-12-20T14:08:03+09:00",
   "version": 1
 }
