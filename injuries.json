@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T03:30:00+09:00",
- "edition": "2026-12-20_01_30PM",
+ "updatedAt": "2026-12-21T03:45:00+09:00",
+ "edition": "2026-12-20_01_45PM",
  "teams": {
   "WAS": [
    {
@@ -605,6 +605,14 @@
   ],
   "GSW": [
    {
+    "name": "ドレイモンド・グリーン",
+    "nameEn": "Draymond Green",
+    "status": "Out",
+    "reason": "Left Abdominal Injury Management",
+    "reasonJa": "左腹部の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
     "status": "Out",
@@ -633,27 +641,19 @@
     "lastSeen": "2026-12-21"
    },
    {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Questionable",
-    "reason": "Left Abdominal Injury Management",
-    "reasonJa": "左腹部の負傷（経過観察）",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ギー・サントス",
-    "nameEn": "Gui Santos",
-    "status": "Questionable",
-    "reason": "Right Pelvic Contusion",
-    "reasonJa": "右骨盤の打撲",
-    "lastSeen": "2026-12-21"
-   },
-   {
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Questionable",
     "reason": "Right Elbow Injury Management",
     "reasonJa": "右肘の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "ギー・サントス",
+    "nameEn": "Gui Santos",
+    "status": "Probable",
+    "reason": "Right Pelvic Contusion",
+    "reasonJa": "右骨盤の打撲",
     "lastSeen": "2026-12-21"
    }
   ],
