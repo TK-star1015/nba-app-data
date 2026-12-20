@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T05:00:00+09:00",
- "edition": "2026-12-20_03_00PM",
+ "updatedAt": "2026-12-21T05:15:00+09:00",
+ "edition": "2026-12-20_03_15PM",
  "teams": {
   "WAS": [
    {
@@ -175,14 +175,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   },
-   {
-    "name": "ルーク・ケナード",
-    "nameEn": "Luke Kennard",
-    "status": "Questionable",
-    "reason": "Cervical Thoracic Sprain",
-    "reasonJa": "頸部・胸部の捻挫",
-    "lastSeen": "2026-12-21"
    }
   ],
   "MEM": [
@@ -392,8 +384,8 @@
     "name": "アーロン・ウィギンズ",
     "nameEn": "Aaron Wiggins",
     "status": "Out",
-    "reason": "Left Achilles Tendinitis / Tendinopathy",
-    "reasonJa": "左アキレス腱の腱炎・腱障害",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2026-12-21",
     "outlook": "左アキレス腱炎で、12月29日〜1月2日頃に再評価の見通し",
     "outlookEn": "To be re-evaluated around Dec. 29-Jan. 2 for left Achilles tendinitis"
@@ -764,8 +756,8 @@
     "name": "ヤニック・コナン・ニーダーハウザー",
     "nameEn": "Yanic Konan Niederhauser",
     "status": "Questionable",
-    "reason": "Right Toe Injury",
-    "reasonJa": "右つま先の負傷",
+    "reason": "Right Toe Injury Management",
+    "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-21"
    }
   ],
