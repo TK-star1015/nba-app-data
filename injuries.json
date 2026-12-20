@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20T09:00:00+09:00",
- "edition": "2026-12-19_07_00PM",
+ "updatedAt": "2026-12-20T09:15:00+09:00",
+ "edition": "2026-12-19_07_15PM",
  "teams": {
   "POR": [
    {
@@ -196,38 +196,6 @@
     "status": "Out",
     "reason": "Left Pelvic Contusion",
     "reasonJa": "左骨盤の打撲",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "ジョシュ・ギディ",
-    "nameEn": "Josh Giddey",
-    "status": "Probable",
-    "reason": "Left Shoulder Inflammation / Soreness",
-    "reasonJa": "左肩の炎症・痛み",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "ノーマン・パウエル",
-    "nameEn": "Norman Powell",
-    "status": "Probable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "パトリック・ウィリアムズ",
-    "nameEn": "Patrick Williams",
-    "status": "Probable",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "トレ・ジョーンズ",
-    "nameEn": "Tre Jones",
-    "status": "Probable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-20"
    }
   ],
