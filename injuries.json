@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T04:15:00+09:00",
- "edition": "2026-12-20_02_15PM",
+ "updatedAt": "2026-12-21T05:00:00+09:00",
+ "edition": "2026-12-20_03_00PM",
  "teams": {
   "WAS": [
    {
@@ -151,6 +151,14 @@
     "lastSeen": "2026-12-21"
    },
    {
+    "name": "ディロン・ブルックス",
+    "nameEn": "Dillon Brooks",
+    "status": "Out",
+    "reason": "Left Knee Soreness",
+    "reasonJa": "左膝の痛み",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "コア・ピート",
     "nameEn": "Koa Peat",
     "status": "Out",
@@ -167,14 +175,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   },
-   {
-    "name": "ディロン・ブルックス",
-    "nameEn": "Dillon Brooks",
-    "status": "Doubtful",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-21"
    },
    {
     "name": "ルーク・ケナード",
