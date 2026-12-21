@@ -1,6 +1,24 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-peyton-watson-questionable-knicks-low-back-soreness",
+   "level": "official",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ペイトン・ワトソン、22日（火）ニックス戦は出場微妙　腰の痛み",
+   "headlineEn": "Peyton Watson questionable Monday vs. Knicks with low back soreness",
+   "date": "2026-12-22",
+   "time": "02:30",
+   "ts": "2026-12-22T02:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "キャバリアーズのペイトン・ワトソンは、腰の痛みのため米月曜（日本時間22日火曜）のニックス戦について出場微妙（クエスチョナブル）として公式インジャリーレポートに新規掲載された。NBA公式インジャリーレポート（米東部時間12月21日午後0時30分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Cavaliers forward Peyton Watson has been newly listed as questionable for Monday's game against the Knicks (Tuesday JST) with low back soreness. The NBA's official injury report (12:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook."
+  },
+  {
    "id": "gh-20261222-dereck-lively-full-contact-january-return",
    "level": "reported",
    "teams": [
@@ -3082,6 +3100,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T02:25:00+09:00",
+ "updatedAt": "2026-12-22T02:36:56+09:00",
  "version": 1
 };
