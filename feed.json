@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "gh-20261222-rss-cooper-flagg-turns-20-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグが20歳に、NBA史上最も実績を残したティーンエイジャーかをYahooが検証",
+      "headlineEn": "Cooper Flagg turns 20: Is he the most accomplished teenager in NBA history? Yahoo examines",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:36+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/cooper-flagg-turns-20-is-he-the-most-accomplished-teenager-in-nba-history-150036153.html",
+      "category": "分析",
+      "top": false,
+      "summary": "クーパー・フラッグは21日に20歳の誕生日を迎えた。Yahoo Sportsは、ティーンエイジャー時代に残した実績がNBA史上最高と言えるかを検証している。フラッグは10代最後の試合で48得点・7リバウンド・8アシストを記録していた。",
+      "summaryEn": "Cooper Flagg turned 20 on Dec. 21. Yahoo Sports examines whether he is the most accomplished teenager in NBA history. Flagg recorded 48 points, seven rebounds and eight assists in his final game as a teenager."
+    },
+    {
+      "id": "gh-20261221-rss-bucks-whats-next-punishment-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIL"
+      ],
+      "headline": "バックス処分は「思ったより厳しかった」と他球団幹部、処分後の立て直しをYahooが検証",
+      "headlineEn": "'It was harsher than I thought it would be': What's next for Bucks after Gary Trent Jr. punishment, Yahoo examines",
+      "date": "2026-12-21",
+      "time": "23:55",
+      "ts": "2026-12-21T23:55:37+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/it-was-harsher-than-i-thought-it-would-be-whats-next-for-bucks-after-punishment-for-gary-trent-jr-deal-145537727.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ゲイリー・トレントJr.の契約を巡るサラリーキャップ違反で、バックスは2031年と2032年の1巡目指名権剥奪、1500万ドルの罰金、ジョン・ホーストGMの停止処分を受けた。他球団幹部は「思ったより厳しかった」と語り、Yahoo Sportsはオフェンス27位・ディフェンス30位と低迷するチームの今後の立て直しを検証している。",
+      "summaryEn": "The Bucks lost their 2031 and 2032 first-round picks, were fined $15 million and saw GM Jon Horst suspended over Gary Trent Jr.'s contract. One league executive called the punishment harsher than expected, and Yahoo Sports examines what comes next for a team ranked 27th on offense and 30th on defense."
+    },
+    {
       "id": "gh-20261222-karlo-matkovic-trade-interest-stein",
       "level": "rumor",
       "teams": [
@@ -3018,6 +3056,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-22T00:06:46+09:00",
+  "updatedAt": "2026-12-22T00:08:20+09:00",
   "version": 1
 }
