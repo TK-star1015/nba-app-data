@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T03:00:00+09:00",
- "edition": "2026-12-21_01_00PM",
+ "updatedAt": "2026-12-22T03:15:00+09:00",
+ "edition": "2026-12-21_01_15PM",
  "teams": {
   "NYK": [
    {
@@ -295,6 +295,92 @@
     "lastSeen": "2026-12-22"
    }
   ],
+  "BKN": [
+   {
+    "name": "グラント・ネルソン",
+    "nameEn": "Grant Nelson",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-14"
+   },
+   {
+    "name": "ミケル・ブラウンJr.",
+    "nameEn": "Mikel Brown Jr.",
+    "status": "Out",
+    "reason": "Back, Injury Management",
+    "reasonJa": "背中の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-22",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "トレイ・マーフィー",
+    "nameEn": "Trey Murphy III",
+    "status": "Out",
+    "reason": "Bilateral Patellar Tendinopathy",
+    "reasonJa": "両膝蓋腱の腱障害",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "デイロン・シャープ",
+    "nameEn": "Day'Ron Sharpe",
+    "status": "Doubtful",
+    "reason": "Right Hip Impingement",
+    "reasonJa": "右股関節のインピンジメント",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "エゴール・デミン",
+    "nameEn": "Egor Demin",
+    "status": "Probable",
+    "reason": "Right Hip Contusion",
+    "reasonJa": "右股関節の打撲",
+    "lastSeen": "2026-12-22"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "カルロ・マトコビッチ",
+    "nameEn": "Karlo Matkovic",
+    "status": "Out",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "マイケル・ポーターJr.",
+    "nameEn": "Michael Porter Jr.",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "トレンドン・ワトフォード",
+    "nameEn": "Trendon Watford",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "SAS": [
    {
     "name": "ディアロン・フォックス",
@@ -487,42 +573,6 @@
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
     "lastSeen": "2026-12-21"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "エゴール・デミン",
-    "nameEn": "Egor Demin",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "グラント・ネルソン",
-    "nameEn": "Grant Nelson",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-14"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-21",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   },
-   {
-    "name": "トレイ・マーフィー",
-    "nameEn": "Trey Murphy III",
-    "status": "Out",
-    "reason": "Bilateral Patellar Tendinopathy Injury Management",
-    "reasonJa": "両膝蓋腱の腱障害（経過観察）",
-    "lastSeen": "2026-12-15"
    }
   ],
   "HOU": [
@@ -837,32 +887,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Out",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "カルロ・マトコビッチ",
-    "nameEn": "Karlo Matkovic",
-    "status": "Out",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "トレンドン・ワトフォード",
-    "nameEn": "Trendon Watford",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-21"
    }
   ],
   "DET": [
