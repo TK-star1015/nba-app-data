@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T07:00:00+09:00",
- "edition": "2026-12-21_05_00PM",
+ "updatedAt": "2026-12-22T07:30:00+09:00",
+ "edition": "2026-12-21_05_30PM",
  "teams": {
   "NYK": [
    {
@@ -245,16 +245,6 @@
     "lastSeen": "2026-12-22"
    }
   ],
-  "MIA": [
-   {
-    "name": "アンドリュー・ウィギンズ",
-    "nameEn": "Andrew Wiggins",
-    "status": "Questionable",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-22"
-   }
-  ],
   "POR": [
    {
     "name": "デイミアン・リラード",
@@ -285,14 +275,6 @@
     "lastSeen": "2026-12-22",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   },
-   {
-    "name": "ジュルー・ホリデー",
-    "nameEn": "Jrue Holiday",
-    "status": "Questionable",
-    "reason": "Left Shoulder Inflammation / Soreness",
-    "reasonJa": "左肩の炎症・痛み",
-    "lastSeen": "2026-12-22"
    }
   ],
   "BKN": [
