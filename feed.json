@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-wizards-tre-johnson-riley-questionable-raptors-champagnie-vukcevic-watkins-out",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "トレ・ジョンソンとウィル・ライリー、23日（水）ラプターズ戦は出場微妙　右膝打撲／骨挫傷、右足指の痛み／ジャスティン・シャンパニーら3人は欠場",
+   "headlineEn": "Tre Johnson and Will Riley questionable Tuesday vs. Raptors; Justin Champagnie among three Wizards out",
+   "date": "2026-12-22",
+   "time": "07:00",
+   "ts": "2026-12-22T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウィザーズは米火曜（日本時間23日水曜）のラプターズ戦について、トレ・ジョンソン（右膝打撲／骨挫傷）とウィル・ライリー（右足指の痛み）が出場微妙（クエスチョナブル）として公式インジャリーレポートに掲載された。ジョンソンは前戦のネッツ戦を欠場しており、復帰の可能性がある。ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靭帯の修復手術）の3人は欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後5時版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Wizards have listed Tre Johnson (right knee contusion/bone bruise) and Will Riley (right toe soreness) as questionable for Tuesday's game against the Raptors (Wednesday JST) on the official injury report. Johnson missed the previous game against the Nets and could return. Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are listed as out. The NBA's official injury report (5:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+   "roomHeads": {
+    "WAS": "トレ・ジョンソンとウィル・ライリー、23日（水）ラプターズ戦は出場微妙　右膝打撲／骨挫傷、右足指の痛み／ジャスティン・シャンパニーら3人は欠場"
+   },
+   "roomHeadsEn": {
+    "WAS": "Tre Johnson and Will Riley questionable Tuesday vs. Raptors; Justin Champagnie among three Wizards out"
+   }
+  },
+  {
    "id": "gh-20261222-nike-terminates-kevin-durant-partnership",
    "level": "reported",
    "teams": [
@@ -3140,6 +3164,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T06:57:16+09:00",
+ "updatedAt": "2026-12-22T07:06:35+09:00",
  "version": 1
 }
