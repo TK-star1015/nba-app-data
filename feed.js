@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-rss-bulls-notes-trade-assets-wilson-collins",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ブルズ、トレード資産はジェイレン・スミス／トレ・ジョーンズ／ノーマン・パウエル／バディ・ヒールドの4人との地元紙の見立て／ケイレブ・ウィルソンは手の骨折から復帰間近",
+   "headlineEn": "Bulls' clear trade assets are Jalen Smith, Tre Jones, Norman Powell and Buddy Hield, local paper says / Caleb Wilson nearing return from hand fracture",
+   "date": "2026-12-21",
+   "time": "09:01",
+   "ts": "2026-12-21T09:01:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-trade-rumors-wilson-splitter-collins.html",
+   "category": "トレード",
+   "top": false,
+   "summary": "シカゴ・トリビューンのジュリア・ポー記者によると、再建中のブルズがトレードシーズンに持つ明確な資産はジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエル、バディ・ヒールドの4人で、球団は悪い契約を引き受ける代わりに価値ある指名権を得る形の取引を狙っているという。スミスとジョーンズは他球団に需要がある一方、急いで放出する必要はなく、パウエルとヒールドは期待する見返りが得られない可能性があるとしている。また、手を骨折している新人ケイレブ・ウィルソンは復帰が近づいており、段階的に練習量を増やす計画が組まれているという。",
+   "summaryEn": "According to Julia Poe of the Chicago Tribune, the rebuilding Bulls' four clear trade assets are Jalen Smith, Tre Jones, Norman Powell and Buddy Hield, and the team is hoping for a deal in which it takes on bad money to land a valuable draft pick. Smith and Jones would draw interest but Chicago need not rush to move them, while Powell and Hield may not bring back the desired value. Rookie Caleb Wilson is also close to returning from his hand fracture, with a mapped-out plan to gradually ramp up his practice work."
+  },
+  {
    "id": "gh-20261221-tyler-herro-out-warriors-javonte-green-paul-reed-available-celtics",
    "level": "official",
    "teams": [
@@ -3274,6 +3293,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T09:05:36+09:00",
+ "updatedAt": "2026-12-21T09:07:06+09:00",
  "version": 1
 };
