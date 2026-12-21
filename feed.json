@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-andrew-wiggins-questionable-bulls-low-back-spasms",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "アンドリュー・ウィギンズ、22日（火）ブルズ戦は出場微妙　腰のけいれん",
+   "headlineEn": "Andrew Wiggins questionable Monday vs. Bulls with low back spasms",
+   "date": "2026-12-22",
+   "time": "03:00",
+   "ts": "2026-12-22T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ヒートのアンドリュー・ウィギンズは、腰のけいれんのため米月曜（日本時間22日火曜）のブルズ戦について出場微妙（クエスチョナブル）として公式インジャリーレポートに新規掲載された。前日のキングス戦は背中両側のけいれんで欠場しており、NBA公式インジャリーレポート（米東部時間12月21日午後1時版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Heat forward Andrew Wiggins has been newly listed as questionable for Monday's game against the Bulls (Tuesday JST) with low back spasms. Wiggins missed the previous game against the Kings with bilateral back spasms, and the NBA's official injury report (1:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MIA": "アンドリュー・ウィギンズ、22日（火）ブルズ戦は出場微妙　腰のけいれん"
+   },
+   "roomHeadsEn": {
+    "MIA": "Andrew Wiggins questionable Monday vs. Bulls with low back spasms"
+   }
+  },
+  {
    "id": "gh-20261222-peyton-watson-questionable-knicks-low-back-soreness",
    "level": "official",
    "teams": [
@@ -3124,6 +3148,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T02:51:32+09:00",
+ "updatedAt": "2026-12-22T03:06:02+09:00",
  "version": 1
 }
