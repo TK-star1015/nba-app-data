@@ -1,6 +1,45 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-rss-yahoo-stock-up-down-dec21",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAL",
+    "NYK",
+    "DAL",
+    "ORL"
+   ],
+   "headline": "Yahooの週間評価、レイカーズ・マーベリックス・マジックが上昇しニックスが下降",
+   "headlineEn": "Yahoo stock report: Lakers, Mavericks and Magic up, Knicks down",
+   "date": "2026-12-22",
+   "time": "03:20",
+   "ts": "2026-12-22T03:20:23+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-182023108.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは12月21日時点の週間評価で、レイカーズを上昇組とし、ニックスを下降組とした。好調なマーベリックスとマジックも今週の上昇組に挙げられている。",
+   "summaryEn": "Yahoo Sports' Dec. 21 stock report put the Lakers on the rise and the Knicks on the decline. Dallas and Orlando, both surging of late, were also listed as stock-up teams this week."
+  },
+  {
+   "id": "gh-20261222-rss-hoops-rumors-and-ones-early-trades",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "シーズン序盤のトレード4件の背景にエプロン制度と新抽選方式があると球団幹部、ESPNが伝える",
+   "headlineEn": "Team executives cite aprons and new lottery format behind four early-season trades, ESPN reports",
+   "date": "2026-12-22",
+   "time": "03:25",
+   "ts": "2026-12-22T03:25:20+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Hoops Rumorsは、ESPNのブライアン・ウィンドホースト記者とティム・マクマホン記者の報道として、球団幹部がタックス・エプロンと新しいドラフト抽選方式をシーズン序盤のトレード4件の要因と見ていると伝えた。12月には既に3件のトレードが成立している。",
+   "summaryEn": "Hoops Rumors, citing ESPN's Brian Windhorst and Tim MacMahon, reported that team executives view the tax aprons and the new draft lottery format as factors behind four early-season trades. Three trades have already been completed in December."
+  },
+  {
    "id": "gh-20261222-bones-hyland-out-suns-right-ankle-sprain",
    "level": "official",
    "teams": [
@@ -3196,6 +3235,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T03:35:51.272376+09:00",
+ "updatedAt": "2026-12-22T03:37:20.024011+09:00",
  "version": 1
 }
