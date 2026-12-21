@@ -2,6 +2,140 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261219-isaiah-joe-available-herro-levert-out",
+      "level": "official",
+      "teams": [
+        "DET",
+        "MIL"
+      ],
+      "headline": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場可能へ　体調不良／タイラー・ヒーロー、19日（土）サンズ戦は欠場へ　右足の痛み／カリス・ルバートも欠場へ　左膝の痛み",
+      "headlineEn": "Isaiah Joe available Saturday vs Cavaliers after illness / Tyler Herro out Saturday vs Suns with right foot soreness / Caris LeVert also out with left knee soreness",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "ts": "2026-12-19T09:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ピストンズのアイザイア・ジョーは体調不良のため出場微妙（クエスチョナブル）とされていたが、米金曜（日本時間19日土曜）のキャバリアーズ戦について出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に基づく。\nバックスのタイラー・ヒーローは右足の痛みのため、米金曜（日本時間19日土曜）のサンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に離脱期間や復帰見通しは示されていない。\nバックスのカリス・ルバートは左膝の痛みのため、同サンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後7時版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Pistons guard Isaiah Joe has been upgraded from questionable to available for Friday's game against Cleveland (Saturday JST) after an illness. The update comes from the NBA's official injury report (7:00 p.m. ET edition, Dec. 18).\nBucks guard Tyler Herro has been downgraded from questionable to out for Friday's game against Phoenix (Saturday JST) due to right foot soreness. The NBA's official injury report (7:00 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nBucks forward Caris LeVert has also been downgraded from questionable to out for the Phoenix game due to left knee soreness. The NBA's official injury report (7:00 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "DET": "アイザイア・ジョー、19日（土）キャバリアーズ戦は出場可能へ　体調不良",
+        "MIL": "タイラー・ヒーロー、19日（土）サンズ戦は欠場へ　右足の痛み／カリス・ルバートも欠場へ　左膝の痛み"
+      },
+      "roomHeadsEn": {
+        "DET": "Isaiah Joe available Saturday vs Cavaliers after illness",
+        "MIL": "Tyler Herro out Saturday vs Suns with right foot soreness / Caris LeVert also out with left knee soreness"
+      }
+    },
+    {
+      "id": "gh-20261219-essengue-adams-kennard-out",
+      "level": "official",
+      "teams": [
+        "CHI",
+        "HOU",
+        "PHX"
+      ],
+      "headline": "ノア・エッセング、19日（土）スパーズ戦は欠場へ　左首のこわばり／痛み／スティーブン・アダムズ、19日（土）グリズリーズ戦は欠場へ　腰の痙攣／ルーク・ケナード、19日（土）バックス戦は欠場へ　頸胸部捻挫",
+      "headlineEn": "Noa Essengue out Friday at Spurs with left neck stiffness/soreness / Steven Adams out Friday at Grizzlies with low back spasms / Luke Kennard out Friday at Bucks with cervical thoracic sprain",
+      "date": "2026-12-19",
+      "time": "08:45",
+      "ts": "2026-12-19T08:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ブルズのノア・エッセングは左首のこわばり／痛みのため、米金曜（日本時間19日土曜）のスパーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。\nロケッツのスティーブン・アダムズは腰の痙攣のため、米金曜（日本時間19日土曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。\nサンズのルーク・ケナードは頸胸部の捻挫のため、米金曜（日本時間19日土曜）のバックス戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時45分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bulls forward Noa Essengue has been downgraded from questionable to out for Friday's game at San Antonio (Saturday JST) due to left neck stiffness/soreness. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nRockets center Steven Adams has been downgraded from questionable to out for Friday's game at Memphis (Saturday JST) due to low back spasms. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nSuns guard Luke Kennard has been downgraded from questionable to out for Friday's game at Milwaukee (Saturday JST) due to a cervical thoracic sprain. The NBA's official injury report (6:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "CHI": "ノア・エッセング、19日（土）スパーズ戦は欠場へ　左首のこわばり／痛み",
+        "HOU": "スティーブン・アダムズ、19日（土）グリズリーズ戦は欠場へ　腰の痙攣",
+        "PHX": "ルーク・ケナード、19日（土）バックス戦は欠場へ　頸胸部捻挫"
+      },
+      "roomHeadsEn": {
+        "CHI": "Noa Essengue out Friday at Spurs with left neck stiffness/soreness",
+        "HOU": "Steven Adams out Friday at Grizzlies with low back spasms",
+        "PHX": "Luke Kennard out Friday at Bucks with cervical thoracic sprain"
+      }
+    },
+    {
+      "id": "gh-20261219-wendell-carter-jr-out-nets-left-ankle",
+      "level": "official",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ウェンデル・カーターJr.、19日（土）ネッツ戦は欠場へ　左足首捻挫",
+      "headlineEn": "Wendell Carter Jr. out Friday at Nets with left ankle sprain",
+      "date": "2026-12-19",
+      "time": "08:15",
+      "ts": "2026-12-19T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのウェンデル・カーターJr.は左足首捻挫のため、米金曜（日本時間19日土曜）のネッツ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時15分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Magic center Wendell Carter Jr. has been downgraded from questionable to out for Friday's game at the Nets (Saturday JST) due to a left ankle sprain. The NBA's official injury report (6:15 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "ORL": "ウェンデル・カーターJr.、19日（土）ネッツ戦は欠場へ　左足首捻挫"
+      },
+      "roomHeadsEn": {
+        "ORL": "Wendell Carter Jr. out Friday at Nets with left ankle sprain"
+      }
+    },
+    {
+      "id": "gh-20261219-anthony-davis-out-knicks-noa-essengue-questionable-spurs",
+      "level": "official",
+      "teams": [
+        "WAS",
+        "CHI"
+      ],
+      "headline": "アンソニー・デイビス、19日（土）ニックス戦は欠場へ　背中中部／上部のけいれん／ノア・エッセング、19日（土）スパーズ戦は出場微妙へ　左首の張り／痛み",
+      "headlineEn": "Anthony Davis out Friday vs. Knicks with mid/upper back spasm / Noa Essengue questionable Friday at Spurs with left neck stiffness/soreness",
+      "date": "2026-12-19",
+      "time": "08:00",
+      "ts": "2026-12-19T08:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアンソニー・デイビスは背中中部／上部のけいれんのため、米金曜（日本時間19日土曜）のニックス戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時版）に離脱期間や復帰見通しは示されていない。\nブルズのノア・エッセングは左首の張り／痛みのため、米金曜（日本時間19日土曜）のスパーズ戦について出場有力（プロバブル）から出場微妙（クエスチョナブル）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後6時版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Wizards forward Anthony Davis has been downgraded from questionable to out for Friday's game against New York (Saturday JST) due to a mid/upper back spasm. The NBA's official injury report (6 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nBulls forward Noa Essengue has been downgraded from probable to questionable for Friday's game at San Antonio (Saturday JST) due to left neck stiffness/soreness. The NBA's official injury report (6 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "WAS": "アンソニー・デイビス、19日（土）ニックス戦は欠場へ　背中中部／上部のけいれん",
+        "CHI": "ノア・エッセング、19日（土）スパーズ戦は出場微妙へ　左首の張り／痛み"
+      },
+      "roomHeadsEn": {
+        "WAS": "Anthony Davis out Friday vs. Knicks with mid/upper back spasm",
+        "CHI": "Noa Essengue questionable Friday at Spurs with left neck stiffness/soreness"
+      }
+    },
+    {
+      "id": "gh-20261219-mohamed-diawara-calf-reevaluated-one-week",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "モハメド・ディアワラ、左ふくらはぎ肉離れで1週間後に再評価　少なくとも1週間離脱へ",
+      "headlineEn": "Mohamed Diawara to be re-evaluated in one week with left calf strain, out at least one week",
+      "date": "2026-12-19",
+      "time": "07:56",
+      "ts": "2026-12-19T07:56:08+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/mohamed-diawara-calf-out-at-least-one-week",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ニックスのモハメド・ディアワラは左ふくらはぎの肉離れで、1週間後に再評価を受ける見通しとなった。少なくとも1週間の離脱が見込まれる。ディアワラは日本時間15日（火）のロケッツ戦で左ふくらはぎを痛め、17日（木）のペリカンズ戦を欠場していた。",
+      "summaryEn": "Knicks forward Mohamed Diawara will be re-evaluated in one week for a strained left calf and is expected to miss at least one week. Diawara strained his left calf during Monday's win over the Rockets and missed Wednesday's game against the Pelicans.",
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/627726/mohamed-diawara-calf-to-miss-least-one-week.php"
+        }
+      ]
+    },
+    {
       "id": "gh-20261219-aaron-gordon-clippers-number-32-murray",
       "level": "reported",
       "teams": [
