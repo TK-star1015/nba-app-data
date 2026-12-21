@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261221-anthony-davis-decline-option-haynes",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、期限までにトレードされなければ6270万ドルのプレーヤーオプションを破棄しFAへとヘインズ記者／ウィザーズへの初期の話し合いは物足りない内容か",
+      "headlineEn": "Anthony Davis expected to decline $62.7M player option and enter free agency if Wizards don't trade him by deadline, Haynes reports / Initial Davis talks underwhelming",
+      "date": "2026-12-21",
+      "time": "14:13",
+      "ts": "2026-12-21T14:13:45+09:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/anthony-davis-expected-to-opt-out-of-contract-if-wizards-dont-trade-him/",
+      "reporter": "Chris Haynes / Sean Deveney",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリス・ヘインズ記者はNBA on Prime Videoで、アンソニー・デイビスが2月11日のトレード期限までに移籍しなければ、6270万ドルのプレーヤーオプションを破棄して今夏フリーエージェントになると関係者から聞いたと語った。その場合ウィザーズは対価なしで失う可能性があるという。一方、Heavyのショーン・デベニー記者によると、デイビスを巡る初期の話し合いは物足りない内容で、ウィザーズは期限後も残留させる可能性を残して交渉の主導権を保とうとしていると他球団幹部らはみている。具体的な提示内容は報じられていない。",
+      "summaryEn": "Chris Haynes said on NBA on Prime Video that sources told him Anthony Davis will decline his $62.7 million player option and become a free agent this offseason if he is not traded by the Feb. 11 deadline, potentially leaving the Wizards with nothing in return. Separately, Sean Deveney of Heavy reported that initial talks around Davis have been underwhelming, with rival executives believing Washington is keeping alive the possibility of retaining Davis past the deadline to maintain negotiating leverage. No specific offers were reported.",
+      "related": [
+        {
+          "label": "Hoops Wire",
+          "url": "https://hoopswire.com/wizards-not-particularly-impressed-with-early-anthony-davis-trade-offers/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261221-johnny-furphy-season-debut",
       "level": "reported",
       "teams": [
@@ -3024,6 +3049,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T13:21:34+09:00",
+  "updatedAt": "2026-12-21T14:53:05+09:00",
   "version": 1
 }
