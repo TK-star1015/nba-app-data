@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-rss-wembanyama-crunch-time-free-throws-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ビクター・ウェンバンヤマは勝負どころのフリースローで崩れているのか、Yahooが数字で検証",
+   "headlineEn": "Is Victor Wembanyama choking at the free-throw line in crunch time? Yahoo checks the facts",
+   "date": "2026-12-22",
+   "time": "08:22",
+   "ts": "2026-12-22T08:22:06+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/article/is-victor-wembanyama-choking-at-the-free-throw-line-in-crunch-time-here-are-the-facts-232206818.html",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは、スパーズのビクター・ウェンバンヤマが勝負どころのフリースローで崩れているという評判がつき始めているとして、実際の数字を検証した分析記事を掲載した。",
+   "summaryEn": "Yahoo Sports published an analysis examining whether Spurs star Victor Wembanyama is developing a reputation for choking at the free-throw line in crunch time, checking the actual numbers."
+  },
+  {
    "id": "gh-20261222-terrence-shannon-jr-available-suns-left-wrist-contusion",
    "level": "official",
    "teams": [
@@ -3412,6 +3431,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:36:00+09:00",
+ "updatedAt": "2026-12-22T08:36:05+09:00",
  "version": 1
 };
