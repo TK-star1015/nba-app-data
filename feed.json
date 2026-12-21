@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "gh-20261222-karlo-matkovic-trade-interest-stein",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "カルロ・マトコビッチに複数球団がトレード関心とスタイン記者　左アキレス腱炎を抱えながらも",
+      "headlineEn": "Several teams showing trade interest in Karlo Matkovic despite left Achilles tendinitis, Marc Stein reports",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "リーグ関係者によると、ペリカンズのカルロ・マトコビッチは左アキレス腱炎を抱えながらも複数球団のトレード関心を集めていると、The Stein Lineのマーク・スタイン記者が伝えた。25歳のマトコビッチは年俸230万ドルの満期契約で、制限付きフリーエージェントになる見通し。ペリカンズで期限前に動く可能性のある選手の1人とされている。具体的な協議先は報じられていないため噂とする。",
+      "summaryEn": "League sources tell Marc Stein of The Stein Line that Pelicans power forward Karlo Matkovic is generating trade interest among several teams, even though he has been dealing with left Achilles tendinitis. Matkovic, 25, has a $2.3 million expiring contract and is headed toward restricted free agency. He is among several New Orleans players who might be moved before the deadline. No specific suitors were reported."
+    },
+    {
+      "id": "gh-20261222-bulls-reluctant-smith-powell-stein",
+      "level": "rumor",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、プレーイン争いで期限前の動きは抑制か　ジェイレン・スミス／ノーマン・パウエルの保持に傾くとスタイン記者",
+      "headlineEn": "Bulls may be less active at deadline amid play-in push, inclined to hold Jalen Smith and Norman Powell, Marc Stein reports",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "12勝16敗で東地区8位タイにつけ、プレーイン圏内を争うブルズは、トレード期限前に積極的に動く可能性が低くなっているとThe Stein Lineのマーク・スタイン記者が伝えた。契約状況から放出候補と見られてきたジェイレン・スミス（年俸940万ドルの満期契約、延長対象、平均12.8得点・7.5リバウンド）とノーマン・パウエル（2年4410万ドル、来季2260万ドルのチームオプション、平均20.7得点）の保持に傾いているという。具体的な協議は報じられていないため噂とする。",
+      "summaryEn": "The Bulls' unexpected status as a play-in contender at 12-16, tied for eighth in the East, may make them less likely to be active ahead of the trade deadline, according to Marc Stein of The Stein Line. Chicago may be more inclined to hold onto Jalen Smith, who is extension-eligible on a $9.4 million expiring deal and averaging 12.8 points and 7.5 rebounds, and Norman Powell, who signed a two-year, $44.1 million contract with a $22.6 million team option for next season and is averaging 20.7 points. No specific talks were reported."
+    },
+    {
       "id": "gh-20261221-bucks-active-deadline-turner-kuzma-levert-stein",
       "level": "rumor",
       "teams": [
@@ -2980,6 +3018,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T23:22:48+09:00",
+  "updatedAt": "2026-12-22T00:06:46+09:00",
   "version": 1
 }
