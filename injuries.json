@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T11:00:00+09:00",
- "edition": "2026-12-20_09_00PM",
+ "updatedAt": "2026-12-21T11:15:00+09:00",
+ "edition": "2026-12-20_09_15PM",
  "teams": {
   "WAS": [
    {
@@ -704,22 +704,6 @@
     "status": "Out",
     "reason": "Right Toe Injury Management",
     "reasonJa": "右つま先の負傷（経過観察）",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ブランドン・イングラム",
-    "nameEn": "Brandon Ingram",
-    "status": "Probable",
-    "reason": "Head Contusion",
-    "reasonJa": "頭部の打撲",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "アイザイア・ジャクソン",
-    "nameEn": "Isaiah Jackson",
-    "status": "Probable",
-    "reason": "Head Contusion",
-    "reasonJa": "頭部の打撲",
     "lastSeen": "2026-12-21"
    }
   ],
