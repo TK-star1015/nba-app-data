@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261221-curry-available-melton-out-santos-available-bucks",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、21日（月）バックス戦は出場可能へ　右肘の負傷管理／ディアンソニー・メルトンは欠場へ　左膝の負傷管理／ギー・サントスは出場可能へ　右骨盤打撲",
+   "headlineEn": "Stephen Curry available Monday at Bucks with right elbow injury management; De'Anthony Melton out with left knee injury management; Gui Santos available with right pelvic contusion",
+   "date": "2026-12-21",
+   "time": "09:15",
+   "ts": "2026-12-21T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "ウォリアーズのステフィン・カリーは、右肘の負傷管理で出場微妙とされていた米日曜（日本時間21日月曜）のバックス戦に出場可能となった。一方、ディアンソニー・メルトンは左膝の負傷管理で欠場が決まり、ギー・サントスは右骨盤打撲から出場可能へ格上げされた。NBA公式インジャリーレポート（米東部時間12月20日午後7時15分版）に基づくもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors star Stephen Curry is available for Sunday's game at Milwaukee (Monday JST) after being questionable with right elbow injury management. De'Anthony Melton is out with left knee injury management, while Gui Santos was upgraded to available with a right pelvic contusion. The update is based on the NBA's official injury report (7:15 p.m. ET edition, Dec. 20), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "GSW": "ステフィン・カリー、21日（月）バックス戦は出場可能へ　右肘の負傷管理／ディアンソニー・メルトンは欠場へ　左膝の負傷管理／ギー・サントスは出場可能へ　右骨盤打撲"
+   },
+   "roomHeadsEn": {
+    "GSW": "Stephen Curry available Monday at Bucks with right elbow injury management; De'Anthony Melton out with left knee injury management; Gui Santos available with right pelvic contusion"
+   }
+  },
+  {
    "id": "gh-20261221-rss-bulls-notes-trade-assets-wilson-collins",
    "level": "rumor",
    "provisional": true,
@@ -3293,6 +3317,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T09:07:06+09:00",
+ "updatedAt": "2026-12-21T09:21:11+09:00",
  "version": 1
 };
