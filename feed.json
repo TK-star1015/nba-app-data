@@ -52,6 +52,26 @@
       ]
     },
     {
+      "id": "gh-20261221-hachimura-nuggets-debut-comments-basketballking",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、ナゲッツデビュー戦後にヨキッチとの共闘へ手応え　「常に準備しておかないといけない」",
+      "headlineEn": "Rui Hachimura feels positive about playing with Jokic after Nuggets debut: 'You always have to be ready'",
+      "date": "2026-12-21",
+      "time": "10:46",
+      "ts": "2026-12-21T10:46:22+09:00",
+      "sourceName": "バスケットボールキング",
+      "url": "https://news.yahoo.co.jp/articles/189005e03de6441bdb9e1d547762c6750a901db8",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁はナゲッツ移籍後初戦となった20日（月）のレイカーズ戦に先発し、9得点・6リバウンドを記録したが、チームは106-114で敗れた。試合後、ニコラ・ヨキッチやジャマール・マレーとプレーすることについて、相手の守備の注意が2人に集まる状況には慣れているとし、コーナーで待つプレーは自分の得意分野だと語った。いつパスが来るか分からないため常に準備しておく必要があるとも述べ、連携には時間が必要としながら初戦で手応えを感じていることを明かした。",
+      "summaryEn": "Rui Hachimura started his Nuggets debut against the Lakers on Monday and finished with nine points and six rebounds in a 114-106 loss. Afterward, he said he is used to defenses focusing on Nikola Jokic and Jamal Murray and that waiting in the corner is one of his strengths. Hachimura added that he always has to be ready because he never knows when a pass will come, and said he felt positive after the first game even though building chemistry will take time."
+    },
+    {
       "id": "gh-20261221-jrue-holiday-questionable-nets-left-shoulder",
       "level": "official",
       "teams": [
@@ -3049,6 +3069,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T14:53:05+09:00",
+  "updatedAt": "2026-12-21T15:21:49+09:00",
   "version": 1
 }
