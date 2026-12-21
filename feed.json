@@ -301,14 +301,20 @@
    ],
    "headline": "ブランドン・イングラムとアイザイア・ジャクソン、21日（月）ペイサーズ戦はプロバブルへ格上げ　頭部打撲／ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理で欠場へ",
    "headlineEn": "Brandon Ingram, Isaiah Jackson upgraded to probable Monday vs. Pacers with head contusions; Yanic Konan Niederhauser downgraded to out (right toe)",
-   "summary": "クリッパーズのブランドン・イングラムとアイザイア・ジャクソンは、いずれも頭部打撲のため出場が危ぶまれていた米日曜（日本時間21日月曜）のペイサーズ戦で、出場見込みのプロバブルへ格上げされた。一方、ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理のため、クエスチョナブルから欠場へ格下げされた。いずれもNBA公式インジャリーレポート（米東部時間12月20日午後3時30分版）に基づき、離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Clippers forward Brandon Ingram and center Isaiah Jackson have both been upgraded to probable for Sunday's game against Indiana (Monday JST) after head contusions. Yanic Konan Niederhauser, meanwhile, has been downgraded from questionable to out for right toe injury management. All three changes come from the NBA's official injury report (3:30 p.m. ET edition, Dec. 20), which gives no absence timeline or return outlook.",
+   "summary": "クリッパーズのブランドン・イングラムとアイザイア・ジャクソンは、いずれも頭部打撲のため出場が危ぶまれていた米日曜（日本時間21日月曜）のペイサーズ戦で、出場見込みのプロバブルへ格上げされた。一方、ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理のため、クエスチョナブルから欠場へ格下げされた。いずれもNBA公式インジャリーレポート（米東部時間12月20日午後3時30分版）に基づき、離脱期間や復帰見通しは示されていない。その後のNBA公式インジャリーレポート（米東部時間12月20日午後9時15分版）で、ブランドン・イングラムとアイザイア・ジャクソンはいずれもプロバブルから出場可能へ格上げされた。",
+   "summaryEn": "Clippers forward Brandon Ingram and center Isaiah Jackson have both been upgraded to probable for Sunday's game against Indiana (Monday JST) after head contusions. Yanic Konan Niederhauser, meanwhile, has been downgraded from questionable to out for right toe injury management. All three changes come from the NBA's official injury report (3:30 p.m. ET edition, Dec. 20), which gives no absence timeline or return outlook. In the later official injury report (9:15 p.m. ET edition, Dec. 20), both Brandon Ingram and Isaiah Jackson were upgraded from probable to available.",
    "roomHeads": {
     "LAC": "ブランドン・イングラムとアイザイア・ジャクソン、21日（月）ペイサーズ戦はプロバブルへ格上げ　頭部打撲／ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理で欠場へ"
    },
    "roomHeadsEn": {
     "LAC": "Brandon Ingram, Isaiah Jackson upgraded to probable Monday vs. Pacers with head contusions; Yanic Konan Niederhauser downgraded to out (right toe)"
-   }
+   },
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_15PM.pdf"
+    }
+   ]
   },
   {
    "id": "gh-20261221-luke-kennard-available-grizzlies-cervical-thoracic-sprain",
@@ -3367,6 +3373,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T11:06:39+09:00",
+ "updatedAt": "2026-12-21T11:20:48+09:00",
  "version": 1
 }
