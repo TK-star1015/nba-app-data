@@ -923,6 +923,56 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261221-gossip-wembanyama-dunk-castle-olympics",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、味方ステフォン・キャッスルの頭上からダンク　「五輪でもダンクする」",
+      "headlineEn": "Victor Wembanyama dunks over teammate Stephon Castle, vows Olympic repeat",
+      "summary": "ビクター・ウェンバンヤマは試合中、味方のステフォン・キャッスルの頭上からフォローダンクを決め、試合後には「今ダンクできて楽しかった。いつか五輪でも彼にダンクするのを楽しみにしている」と冗談交じりに語った。",
+      "summaryEn": "Victor Wembanyama threw down a follow dunk over teammate Stephon Castle, then joked afterward: \"I enjoyed dunking on him now. I'll enjoy dunking on him in the Olympics one day.\"",
+      "date": "2026-12-21",
+      "sourceName": "Jeff McDonald（Bluesky）",
+      "url": "https://bsky.app/profile/jmcdonaldsa.bsky.social/post/3n55n5mto6c2q",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-isaiah-stewart-grizzlies-christmas-families",
+      "level": "gossip",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワートらグリズリーズ勢、24家族のクリスマスの願いをかなえる",
+      "headlineEn": "Isaiah Stewart and Grizzlies teammates fill Christmas wish lists for 24 families",
+      "summary": "子どもの頃はクリスマスに靴1足が精いっぱいだったというアイザイア・スチュワートが、チームメートとともにメンフィスの24家族へプレゼントや生活必需品、試合観戦のスイート席を用意した。",
+      "summaryEn": "Isaiah Stewart, who as a kid got little more than a pair of shoes for Christmas, joined Grizzlies teammates to buy gifts, household staples and a game-night suite for 24 Memphis families.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T19:00:00+09:00",
+      "sourceName": "Daily Memphian",
+      "url": "https://thememphianprod.azurewebsites.net/subscriber/section/metrospirit-of-memphis/article/69458/memphis-grizzlies-christmas-my-town-miracles-boys-girls-club",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-barkley-apologizes-lamelo-ball",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "チャールズ・バークリー、ラメロ・ボールに「個人的に謝らなきゃ」　長年の酷評を撤回",
+      "headlineEn": "Charles Barkley apologizes to LaMelo Ball, walks back years of criticism",
+      "summary": "チャールズ・バークリーは番組で、高校時代から批判してきたラメロ・ボールについて「個人的に謝らなきゃいけない。こんなにすごい選手だとは知らなかった」と語り、守備とリーダーシップを称えた。",
+      "summaryEn": "Charles Barkley said on air he had to personally apologize to LaMelo Ball, admitting he did not know Ball was this good a defender and leader.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T11:27:41+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-got-to-personally-apologize-charles-barkley-admits-he-was-wrong-about-lamelo-ball-in-candid-confession/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261220-hachimura-nuggets-debut-9pts-lakers-loss",
       "level": "reported",
       "teams": [
@@ -2195,105 +2245,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261219-dillon-brooks-left-leg-locker-room",
-      "level": "reported",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ディロン・ブルックス、左膝を痛めてバックス戦に戻らず途中退場",
-      "headlineEn": "Dillon Brooks will not return vs. Bucks with left knee injury",
-      "date": "2026-12-19",
-      "time": "10:32",
-      "ts": "2026-12-19T10:32:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/dillon-brooks-injury-wont-return-friday-544367",
-      "reporter": "Duane Rankin",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンズのディロン・ブルックスはバックス戦で左膝を痛めてロッカールームへ下がり、残りの試合には戻らないことが決まった。アリゾナ・リパブリックのデュアン・ランキン記者が伝えた。診断や離脱期間はまだ示されていない。",
-      "summaryEn": "Suns forward Dillon Brooks went back to the locker room with a left knee injury during Friday's game against Milwaukee and was ruled out for the remainder, Duane Rankin of The Arizona Republic reported. No diagnosis or absence timeline has been given yet."
-    },
-    {
-      "id": "gh-20261219-jalen-duren-out-cavaliers-right-hamstring",
-      "level": "official",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ジェイレン・デューレン、19日（土）キャバリアーズ戦は欠場へ　右ハムストリングのこわばり／痛み",
-      "headlineEn": "Jalen Duren out Friday vs Cavaliers with right hamstring tightness/soreness",
-      "date": "2026-12-19",
-      "time": "10:15",
-      "ts": "2026-12-19T10:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ピストンズのジェイレン・デューレンは右ハムストリングのこわばり／痛みのため、米金曜（日本時間19日土曜）のキャバリアーズ戦について欠場（アウト）として新たに掲載された。Hoops Rumorsによると、試合前ウォームアップをこなして先発発表までされていたが、両ハムストリングの張りのため直前で欠場となり、J.B.ビッカースタッフHCは試合後に「まだ医療スタッフと話せていない」と続報はないと述べた。",
-      "summaryEn": "Pistons center Jalen Duren has been newly listed as out for Friday's game against Cleveland (Saturday JST) due to right hamstring tightness/soreness. Hoops Rumors reports he went through pregame warmups and was announced as a starter before becoming a last-minute scratch with bilateral hamstring tightness, and head coach J.B. Bickerstaff said after the game he had not yet spoken with the medical staff for an update.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261219-ajay-mitchell-left-knee-locker-room",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "アジェイ・ミッチェル、左膝を痛めてホーネッツ戦に戻らず途中退場",
-      "headlineEn": "Ajay Mitchell does not return vs. Hornets with apparent left knee injury",
-      "date": "2026-12-19",
-      "time": "10:08",
-      "ts": "2026-12-19T10:08:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/ajay-mitchell-injury-doesnt-return-friday-544369",
-      "reporter": "Clemente Almanza",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンダーのアジェイ・ミッチェルはホーネッツ戦の第2クォーター残り1分14秒、接触のない場面で左膝を痛めて倒れ、スタッフに支えられてロッカールームへ下がり、そのまま戻らなかった。15分で12得点、4アシスト、2リバウンド、1スティールを記録した。マーク・デイグノートHCは試合後「続報はまだない。分かり次第伝える」と述べ、診断や離脱期間はまだ示されていない。",
-      "summaryEn": "Thunder guard Ajay Mitchell went down with a non-contact left knee injury with 1:14 left in the second quarter against Charlotte, was helped to the locker room and did not return. He finished with 12 points, four assists, two rebounds and one steal in 15 minutes. Head coach Mark Daigneault said postgame there was no update yet, and no diagnosis or absence timeline has been given.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/thunders-ajay-mitchell-suffers-apparent-left-knee-injury.html"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/288945/Ajay-Mitchell-Suffers-Non-Contact-Left-Knee-Injury"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261219-clippers-strus-lopez-dick-available-macmahon",
-      "level": "rumor",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズ、マックス・ストルース／ブルック・ロペス／グレイディ・ディックが放出候補のまま　ロペスに強い関心とマクマホン記者／アーロン・ゴードン、21日（月）ペイサーズ戦に出場予定／ブラッドリー・ビールは膝の炎症が続く",
-      "headlineEn": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest, per MacMahon / Aaron Gordon planned to be active Monday vs. Pacers; Bradley Beal still dealing with knee inflammation",
-      "date": "2026-12-19",
-      "time": "10:07",
-      "ts": "2026-12-19T10:07:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
-      "reporter": "Tim MacMahon",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのティム・マクマホン記者によると、マックス・ストルース、ブルック・ロペス、グレイディ・ディックはクリッパーズで引き続きトレード候補に残っており、ベテランセンターのロペスには強い関心が寄せられている。ライバル球団幹部は、クリッパーズが放出可能な選手全員に1巡目指名権を求めているとみている。\nクリッパーズGMのトレント・レドゥン氏は、アーロン・ゴードンが21日（月）のペイサーズ戦に出場予定だと説明した。過去数年けがを抱えながらプレーしてきたため、メディカル／パフォーマンス部門が状態を詳しく確認する。ブラッドリー・ビールは膝の炎症が続いており、今季はまだ出場していない。",
-      "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain available in Clippers trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives believe the Clippers have told teams they want first-round picks for all of their available players.\nClippers GM Trent Redden said Aaron Gordon is planned to be active for Monday's game against Indiana, though the medical and performance staff will take a close look at his health after he played through injuries the past couple of years. Bradley Beal continues to be plagued by knee inflammation and has yet to play this season.",
-      "roomHeads": {
-        "LAC": "クリッパーズ、マックス・ストルース／ブルック・ロペス／グレイディ・ディックが放出候補のまま　ロペスに強い関心とマクマホン記者／アーロン・ゴードン、21日（月）ペイサーズ戦に出場予定／ブラッドリー・ビールは膝の炎症が続く"
-      },
-      "roomHeadsEn": {
-        "LAC": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest, per MacMahon / Aaron Gordon planned to be active Monday vs. Pacers; Bradley Beal still dealing with knee inflammation"
-      }
-    },
-    {
       "id": "gh-20261219-luka-doncic-available-wolves-right-calf",
       "level": "official",
       "teams": [
@@ -2319,25 +2270,6 @@ window.NBA_FEED = {
         "LAL": "Luka Doncic available Friday at Timberwolves with right calf contusion",
         "MEM": "Quinten Post out Friday vs Rockets with left ankle sprain"
       }
-    },
-    {
-      "id": "gh-20261219-rss-knicks-notes-drummond-wiseman-defense",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK"
-      ],
-      "headline": "アンドレ・ドラモンド、直近2試合はジェームズ・ワイズマンに控えセンターの座を譲るも「出場機会を争い続ける」／マイク・ブラウンHC、ニックスのペリメーター守備に苦言",
-      "headlineEn": "Andre Drummond gives way to James Wiseman as backup center over last two games but says he is still fighting for playing time / Mike Brown criticizes Knicks' perimeter defense",
-      "date": "2026-12-19",
-      "time": "09:03",
-      "ts": "2026-12-19T09:03:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-diawara-shamet-drummond-wiseman-defense.html",
-      "category": "分析",
-      "top": false,
-      "summary": "ニックスのマイク・ブラウンHCは直近2試合、控えセンターにアンドレ・ドラモンドではなくジェームズ・ワイズマンを起用した。ドラモンドはワイズマンの指南役を受け入れつつ出場機会を争い続けており、ブラウンHCが起用の方針を率直に伝えてくれる点を評価している。ブラウンHCはペリカンズ戦の第3クォーターで44失点を許したペリメーター守備について、ドリブル突破を止められなかったと苦言を呈した。",
-      "summaryEn": "Knicks head coach Mike Brown has used James Wiseman instead of Andre Drummond as the backup center over the last two games. Drummond has embraced mentoring Wiseman while still fighting for playing time, and praised Brown for being upfront about his role. Brown also criticized New York's perimeter defense after the Knicks allowed 44 points in the third quarter against New Orleans, saying they could not contain dribble drives."
     },
     {
       "id": "gh-20261219-stephen-curry-available-raptors-right-elbow",
@@ -2991,56 +2923,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261221-gossip-wembanyama-dunk-castle-olympics",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、味方ステフォン・キャッスルの頭上からダンク　「五輪でもダンクする」",
-      "headlineEn": "Victor Wembanyama dunks over teammate Stephon Castle, vows Olympic repeat",
-      "summary": "ビクター・ウェンバンヤマは試合中、味方のステフォン・キャッスルの頭上からフォローダンクを決め、試合後には「今ダンクできて楽しかった。いつか五輪でも彼にダンクするのを楽しみにしている」と冗談交じりに語った。",
-      "summaryEn": "Victor Wembanyama threw down a follow dunk over teammate Stephon Castle, then joked afterward: \"I enjoyed dunking on him now. I'll enjoy dunking on him in the Olympics one day.\"",
-      "date": "2026-12-21",
-      "sourceName": "Jeff McDonald（Bluesky）",
-      "url": "https://bsky.app/profile/jmcdonaldsa.bsky.social/post/3n55n5mto6c2q",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261221-gossip-isaiah-stewart-grizzlies-christmas-families",
-      "level": "gossip",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "アイザイア・スチュワートらグリズリーズ勢、24家族のクリスマスの願いをかなえる",
-      "headlineEn": "Isaiah Stewart and Grizzlies teammates fill Christmas wish lists for 24 families",
-      "summary": "子どもの頃はクリスマスに靴1足が精いっぱいだったというアイザイア・スチュワートが、チームメートとともにメンフィスの24家族へプレゼントや生活必需品、試合観戦のスイート席を用意した。",
-      "summaryEn": "Isaiah Stewart, who as a kid got little more than a pair of shoes for Christmas, joined Grizzlies teammates to buy gifts, household staples and a game-night suite for 24 Memphis families.",
-      "date": "2026-12-21",
-      "ts": "2026-12-21T19:00:00+09:00",
-      "sourceName": "Daily Memphian",
-      "url": "https://thememphianprod.azurewebsites.net/subscriber/section/metrospirit-of-memphis/article/69458/memphis-grizzlies-christmas-my-town-miracles-boys-girls-club",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261221-gossip-barkley-apologizes-lamelo-ball",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "チャールズ・バークリー、ラメロ・ボールに「個人的に謝らなきゃ」　長年の酷評を撤回",
-      "headlineEn": "Charles Barkley apologizes to LaMelo Ball, walks back years of criticism",
-      "summary": "チャールズ・バークリーは番組で、高校時代から批判してきたラメロ・ボールについて「個人的に謝らなきゃいけない。こんなにすごい選手だとは知らなかった」と語り、守備とリーダーシップを称えた。",
-      "summaryEn": "Charles Barkley said on air he had to personally apologize to LaMelo Ball, admitting he did not know Ball was this good a defender and leader.",
-      "date": "2026-12-21",
-      "ts": "2026-12-21T11:27:41+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-got-to-personally-apologize-charles-barkley-admits-he-was-wrong-about-lamelo-ball-in-candid-confession/",
-      "genre": "舞台裏",
-      "top": false
     }
   ],
   "retracted": [
