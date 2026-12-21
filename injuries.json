@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T06:45:00+09:00",
- "edition": "2026-12-21_04_45PM",
+ "updatedAt": "2026-12-22T07:00:00+09:00",
+ "edition": "2026-12-21_05_00PM",
  "teams": {
   "NYK": [
    {
@@ -838,7 +838,7 @@
     "status": "Out",
     "reason": "Left ACL Repair / Surgery",
     "reasonJa": "左前十字靭帯の修復手術",
-    "lastSeen": "2026-12-21",
+    "lastSeen": "2026-12-22",
     "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after surgery to repair a torn left ACL"
    },
@@ -848,17 +848,9 @@
     "status": "Out",
     "reason": "Right Foot Surgery",
     "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-21",
+    "lastSeen": "2026-12-22",
     "outlook": "足の負傷で数か月の離脱、復帰は2月25日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
-   },
-   {
-    "name": "トレ・ジョンソン",
-    "nameEn": "Tre Johnson",
-    "status": "Out",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-21"
    },
    {
     "name": "トリスタン・ブクチェビッチ",
@@ -866,7 +858,23 @@
     "status": "Out",
     "reason": "Left Hip Impingement",
     "reasonJa": "左股関節のインピンジメント",
-    "lastSeen": "2026-12-21"
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "トレ・ジョンソン",
+    "nameEn": "Tre Johnson",
+    "status": "Questionable",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ウィル・ライリー",
+    "nameEn": "Will Riley",
+    "status": "Questionable",
+    "reason": "Right Toe Soreness",
+    "reasonJa": "右つま先の痛み",
+    "lastSeen": "2026-12-22"
    }
   ],
   "HOU": [
