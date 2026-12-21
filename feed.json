@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-nike-terminates-kevin-durant-partnership",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ナイキ、ケビン・デュラントとの提携を即時終了　同社がESPNに伝えたとShams Charania記者",
+   "headlineEn": "Nike terminates partnership with Kevin Durant effective immediately, company tells ESPN, per Shams Charania",
+   "date": "2026-12-22",
+   "time": "06:53",
+   "ts": "2026-12-22T06:53:00+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/nike-terminates-partnership-with-kevin-durant/93338594007/",
+   "reporter": "Shams Charania",
+   "category": "契約",
+   "top": false,
+   "summary": "ナイキはヒューストン・ロケッツのケビン・デュラントとの提携を即時終了したと、同社がESPNに伝えたとShams Charania記者が報じた。デュラントは2007年のNBA入り以来ナイキと契約し、2023年には生涯契約を結んでいた。",
+   "summaryEn": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company told ESPN, Shams Charania reported. Durant had been with Nike since entering the NBA in 2007 and signed a lifetime deal with the brand in 2023."
+  },
+  {
    "id": "gh-20261222-dayron-sharpe-out-blazers-right-hip-impingement",
    "level": "official",
    "teams": [
@@ -3121,6 +3140,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T06:51:08+09:00",
+ "updatedAt": "2026-12-22T06:57:16+09:00",
  "version": 1
 }
