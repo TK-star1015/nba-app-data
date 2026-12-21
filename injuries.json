@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T03:15:00+09:00",
- "edition": "2026-12-21_01_15PM",
+ "updatedAt": "2026-12-22T03:30:00+09:00",
+ "edition": "2026-12-21_01_30PM",
  "teams": {
   "NYK": [
    {
@@ -441,6 +441,14 @@
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
    },
    {
+    "name": "ボーンズ・ハイランド",
+    "nameEn": "Bones Hyland",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-22"
+   },
+   {
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
@@ -459,14 +467,6 @@
     "lastSeen": "2026-12-22",
     "outlook": "左膝後方関節包捻挫で7〜10日後に再評価、少なくとも4試合欠場の見込み",
     "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
-   },
-   {
-    "name": "ボーンズ・ハイランド",
-    "nameEn": "Bones Hyland",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-22"
    },
    {
     "name": "テレンス・シャノンJr.",
