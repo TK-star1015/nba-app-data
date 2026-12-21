@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-terrence-shannon-jr-available-suns-left-wrist-contusion",
+   "level": "official",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "テレンス・シャノンJr.、22日（火）サンズ戦は出場可能へ　左手首打撲",
+   "headlineEn": "Terrence Shannon Jr. upgraded to available Monday vs. Suns with left wrist contusion",
+   "date": "2026-12-22",
+   "time": "08:30",
+   "ts": "2026-12-22T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ティンバーウルブズのテレンス・シャノンJr.は、左手首打撲のため米月曜（日本時間22日火曜）のサンズ戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月21日午後6時30分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Timberwolves guard Terrence Shannon Jr., previously questionable with a left wrist contusion, has been upgraded to available for Monday's game against the Suns (Tuesday JST). The update is based on the NBA's official injury report (6:30 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MIN": "テレンス・シャノンJr.、22日（火）サンズ戦は出場可能へ　左手首打撲"
+   },
+   "roomHeadsEn": {
+    "MIN": "Terrence Shannon Jr. upgraded to available Monday vs. Suns with left wrist contusion"
+   }
+  },
+  {
    "id": "gh-20261222-kyrie-irving-landing-spots-goodwill",
    "level": "rumor",
    "teams": [
@@ -3388,6 +3412,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:22:31+09:00",
+ "updatedAt": "2026-12-22T08:36:00+09:00",
  "version": 1
 };
