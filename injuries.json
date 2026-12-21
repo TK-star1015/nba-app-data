@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T08:15:00+09:00",
- "edition": "2026-12-20_06_15PM",
+ "updatedAt": "2026-12-21T09:00:00+09:00",
+ "edition": "2026-12-20_07_00PM",
  "teams": {
   "WAS": [
    {
@@ -537,22 +537,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
-   },
-   {
-    "name": "ジャボンテ・グリーン",
-    "nameEn": "Javonte Green",
-    "status": "Questionable",
-    "reason": "Left Adductor Strain",
-    "reasonJa": "左内転筋の肉離れ",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ポール・リード",
-    "nameEn": "Paul Reed",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-21"
    }
   ],
   "BOS": [
@@ -665,7 +649,7 @@
    {
     "name": "タイラー・ヒーロー",
     "nameEn": "Tyler Herro",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
     "lastSeen": "2026-12-21"
