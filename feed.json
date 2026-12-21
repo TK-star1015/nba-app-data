@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "id": "gh-20261221-gossip-jr-smith-asleep-msg",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "J.R.スミス、古巣MSGのコートサイドで居眠り姿を目撃されファンの笑いの的に",
+      "headlineEn": "J.R. Smith spotted apparently asleep courtside at MSG, fans poke fun",
+      "summary": "元ニックスのJ.R.スミスが日曜日にマディソン・スクエア・ガーデンで行われたUConn対バージニアの大学バスケをコートサイドで観戦中、目を閉じて眠っているように見える姿を目撃された。SNSでは「ドーランからもう無料チケットはもらえない」とからかう声も上がった。",
+      "summaryEn": "Former Knicks guard J.R. Smith was spotted courtside at Madison Square Garden during Sunday's UConn-Virginia college game with his eyes closed, seemingly asleep. Fans joked on social media that he would get no more free tickets from owner James Dolan.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T15:06:26+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-no-more-free-tickets-from-dolan-nba-fans-hilariously-react-jr-smith-passing-out-uconn-virginia-msg",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-savannah-james-pixie-cut-ayesha-curry",
+      "level": "gossip",
+      "teams": [],
+      "headline": "サバンナ・ジェームズがピクシーカットを披露　アイーシャ・カリーも「LOVE」と反応",
+      "headlineEn": "Savannah James debuts pixie cut, Ayesha Curry reacts with 'LOVE'",
+      "summary": "レブロン・ジェームズの妻サバンナが日曜日にInstagramで新しいピクシーカットと2つのファッションルックを披露した。ステフィン・カリーの妻アイーシャ・カリーは「LOVE」とコメントし、女優ラ・ラ・アンソニーらも反応した。",
+      "summaryEn": "Savannah James, wife of LeBron James, shared her new pixie cut and two fashion looks on Instagram on Sunday. Ayesha Curry, wife of Stephen Curry, commented 'LOVE,' and actress La La Anthony also reacted.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T14:18:00+09:00",
+      "sourceName": "Parade",
+      "url": "https://parade.com/news/ayesha-curry-reacts-savannah-james-pixie-cut-photos",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-dyson-daniels-eddie-johnson-old-school",
+      "level": "gossip",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ダイソン・ダニエルズの「今のチームは昔のチームに30点差」発言にエディ・ジョンソンが反論",
+      "headlineEn": "Eddie Johnson fires back at Dyson Daniels' claim today's teams would rout old-school squads by 30",
+      "summary": "ホークスのダイソン・ダニエルズが先月末の番組で「今のNBAのどのチームも20〜30年前のチームに30点差で勝つ」と語り話題に。元選手エディ・ジョンソンは自身のポッドキャストで「歴史の授業が必要だ。その30点のうち何点取るつもりだ」と反論した。",
+      "summaryEn": "Hawks guard Dyson Daniels said on a show late last month that any current NBA team would beat teams from 20 or 30 years ago by 30 points. Former player Eddie Johnson responded on his podcast that Daniels needs a history lesson and asked how many of those 30 points he would contribute.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T23:35:34+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/atlanta-hawks/dyson-daniels-eddie-johnson-old-school/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261221-anthony-davis-decline-option-haynes",
       "level": "rumor",
       "teams": [
@@ -3069,6 +3118,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T15:21:49+09:00",
+  "updatedAt": "2026-12-21T17:21:17+09:00",
   "version": 1
 }
