@@ -2,6 +2,405 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261219-aaron-gordon-clippers-number-32-murray",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "アーロン・ゴードン、クリッパーズで背番号32に　ブレイク・グリフィンの旧番号",
+      "headlineEn": "Aaron Gordon to wear No. 32 with Clippers, Blake Griffin's old number",
+      "date": "2026-12-19",
+      "time": "07:51",
+      "ts": "2026-12-19T07:51:30.596000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n4y3gpbh7s2s",
+      "reporter": "Law Murray",
+      "category": "話題",
+      "top": false,
+      "summary": "トレードでクリッパーズに加入したアーロン・ゴードンの背番号は32になる。トレント・レドゥン氏によると、ブレイク・グリフィンが着けていた番号で、亡くなったドリュー・ゴードンの番号でもある。レドゥン氏が着用を認める判断をし、グリフィンも了承しているという。",
+      "summaryEn": "Aaron Gordon will wear No. 32 with the Clippers after arriving in the trade. According to Trent Redden, it is Blake Griffin's old number and also the late Drew Gordon's number; Redden made the decision to allow it and Griffin is aware.",
+      "minor": true
+    },
+    {
+      "id": "gh-20261219-rss-southwest-notes-rockets-cisse-nunez-alvarado",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "HOU",
+        "DAL",
+        "SAS",
+        "NYK"
+      ],
+      "headline": "クリント・カペラ、ロケッツが動くなら放出最有力との地元記者の見立て／ムーサ・シセ、76ers戦で19分出場し9リバウンド／フアン・ヌニェス、スパーズが来夏のサマーリーグ参加を検討へ／ホセ・アルバラード、ニューオーリンズでトリビュート映像",
+      "headlineEn": "Clint Capela viewed as most likely Rocket to be dealt if Houston makes a move / Moussa Cisse grabs nine rebounds in 19 minutes against 76ers / Spurs to discuss Juan Nunez playing in Summer League next summer / Jose Alvarado receives tribute video in New Orleans",
+      "date": "2026-12-19",
+      "time": "07:45",
+      "ts": "2026-12-19T07:45:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-rockets-cisse-nunez-alvarado.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "ロケッツについて地元記者は、今季中にトレードをしない可能性もあるとしつつ、動く場合に最も放出されやすい選手としてクリント・カペラを挙げ、ケビン・デュラント、アルペレン・シェングン、アメン・トンプソンは不可侵と見ている。マーベリックスのムーサ・シセは18日（金）の76ers戦で19分出場し2得点9リバウンドを記録し、ダスティ・メイHCが称賛した。スパーズは海外でプレーするフアン・ヌニェスについて、来夏のサマーリーグ参加の可能性を話し合う意向を示し、ニックスのホセ・アルバラードは古巣ニューオーリンズでトリビュート映像を受けた。",
+      "summaryEn": "A local writer would not be surprised if the Rockets make no in-season trades, but views Clint Capela as the player most likely to be dealt if Houston does move, with Kevin Durant, Alperen Sengun and Amen Thompson seen as untouchable. Mavericks center Moussa Cisse had two points and nine rebounds in 19 minutes against Philadelphia on Thursday and drew praise from head coach Dusty May. The Spurs plan to discuss Juan Nunez possibly playing for their Summer League squad next summer, and Knicks guard Jose Alvarado received a tribute video in New Orleans.",
+      "roomHeads": {
+        "HOU": "クリント・カペラ、ロケッツが動くなら放出最有力との地元記者の見立て",
+        "DAL": "ムーサ・シセ、76ers戦で19分出場し9リバウンド",
+        "SAS": "フアン・ヌニェス、スパーズが来夏のサマーリーグ参加を検討へ",
+        "NYK": "ホセ・アルバラード、ニューオーリンズでトリビュート映像"
+      },
+      "roomHeadsEn": {
+        "HOU": "Clint Capela viewed as most likely Rocket to be dealt if Houston makes a move",
+        "DAL": "Moussa Cisse grabs nine rebounds in 19 minutes against 76ers",
+        "SAS": "Spurs to discuss Juan Nunez playing in Summer League next summer",
+        "NYK": "Jose Alvarado receives tribute video in New Orleans"
+      }
+    },
+    {
+      "id": "gh-20261219-anthony-davis-questionable-alex-sarr-available-landry-shamet-egor-demin-out",
+      "level": "official",
+      "teams": [
+        "WAS",
+        "NYK",
+        "BKN"
+      ],
+      "headline": "アンソニー・デイビス、19日（土）ニックス戦は出場微妙へ　背中中部／上部のけいれん／アレックス・サールは出場可能へ　体調不良／ランドリー・シャメット、19日（土）ウィザーズ戦は欠場へ　右ふくらはぎ／エゴール・デミン、19日（土）マジック戦は欠場へ　体調不良",
+      "headlineEn": "Anthony Davis questionable Friday vs. Knicks with mid/upper back spasm / Alex Sarr available with illness / Landry Shamet out Friday at Wizards with right calf injury / Egor Demin out Friday vs. Magic with illness",
+      "date": "2026-12-19",
+      "time": "07:45",
+      "ts": "2026-12-19T07:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアンソニー・デイビスは背中中部／上部のけいれんのため、米金曜（日本時間19日土曜）のニックス戦について出場微妙（クエスチョナブル）としてNBA公式インジャリーレポート（米東部時間12月18日午後5時45分版）に新規掲載された。一方、体調不良で出場微妙だったアレックス・サールは出場可能（アベイラブル）に格上げされた。離脱期間や復帰見通しは示されていない。\nニックスのランドリー・シャメットは右ふくらはぎの負傷のため、米金曜（日本時間19日土曜）のウィザーズ戦について欠場（アウト）として新規掲載された。NBA公式インジャリーレポート（米東部時間12月18日午後5時45分版）に離脱期間や復帰見通しは示されていない。\nネッツのエゴール・デミンは体調不良のため、米金曜（日本時間19日土曜）のマジック戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月18日午後5時45分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Wizards forward Anthony Davis has been newly listed as questionable for Friday's game against New York (Saturday JST) due to a mid/upper back spasm in the NBA's official injury report (5:45 p.m. ET edition, Dec. 18). Alex Sarr, who had been questionable with illness, was upgraded to available, with no absence timeline or return outlook given.\nKnicks guard Landry Shamet has been newly listed as out for Friday's game at Washington (Saturday JST) due to a right calf injury. The NBA's official injury report (5:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.\nNets guard Egor Demin has been downgraded from questionable to out for Friday's game against Orlando (Saturday JST) due to illness. The NBA's official injury report (5:45 p.m. ET edition, Dec. 18) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "WAS": "アンソニー・デイビス、19日（土）ニックス戦は出場微妙へ　背中中部／上部のけいれん／アレックス・サールは出場可能へ　体調不良",
+        "NYK": "ランドリー・シャメット、19日（土）ウィザーズ戦は欠場へ　右ふくらはぎ",
+        "BKN": "エゴール・デミン、19日（土）マジック戦は欠場へ　体調不良"
+      },
+      "roomHeadsEn": {
+        "WAS": "Anthony Davis questionable Friday vs. Knicks with mid/upper back spasm / Alex Sarr available with illness",
+        "NYK": "Landry Shamet out Friday at Wizards with right calf injury",
+        "BKN": "Egor Demin out Friday vs. Magic with illness"
+      }
+    },
+    {
+      "id": "gh-20261219-jamison-battle-out-collin-murray-boyles-available-warriors",
+      "level": "official",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ジェイミソン・バトル、19日（土）ウォリアーズ戦は欠場へ　腰の張り／コリン・マリー＝ボイルズは出場可能へ　左すね／脛骨の打撲",
+      "headlineEn": "Jamison Battle out Friday vs. Warriors with low back tightness / Collin Murray-Boyles available with left shin/tibia contusion",
+      "date": "2026-12-19",
+      "time": "07:30",
+      "ts": "2026-12-19T07:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのジェイミソン・バトルは腰の張りのため、米金曜（日本時間19日土曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。一方、コリン・マリー＝ボイルズは左すね／脛骨の打撲ながら出場微妙から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月18日午後5時30分版）によるもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Raptors forward Jamison Battle has been downgraded from questionable to out for Friday's game against Golden State (Saturday JST) due to low back tightness. Collin Murray-Boyles, meanwhile, was upgraded from questionable to available despite a left shin/tibia contusion. The updates appeared in the NBA's official injury report (5:30 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "TOR": "ジェイミソン・バトル、19日（土）ウォリアーズ戦は欠場へ　腰の張り／コリン・マリー＝ボイルズは出場可能へ　左すね／脛骨の打撲"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jamison Battle out Friday vs. Warriors with low back tightness / Collin Murray-Boyles available with left shin/tibia contusion"
+      }
+    },
+    {
+      "id": "gh-20261219-scottie-barnes-knee-further-examination-lewenberg",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝の過伸展で追加検査へ　ラプターズは20日（日）に続報予定",
+      "headlineEn": "Scottie Barnes undergoing further examination on hyperextended right knee; Raptors update expected Saturday",
+      "date": "2026-12-19",
+      "time": "07:19",
+      "ts": "2026-12-19T07:19:06.966000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/jlewenberg.bsky.social/post/3n4xzmromys2w",
+      "reporter": "Josh Lewenberg",
+      "category": "怪我",
+      "top": false,
+      "summary": "ダルコ・ラヤコビッチHCは、スコッティ・バーンズが右膝の「過伸展」について追加検査を受けていると説明した。ラプターズは20日（日）に続報を出す見通しで、離脱期間はまだ発表されていない。バーンズはスパーズ戦で右膝を痛めて途中退場し、その後はMRI検査を受けることになっていた。",
+      "summaryEn": "Coach Darko Rajakovic said Scottie Barnes is undergoing further examination on his hyperextended right knee. The Raptors expect to provide an update on Saturday, and no absence timeline has been announced. Barnes exited against the Spurs with the knee injury and was set for an MRI.",
+      "minor": true,
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/smithraptorsbeat.bsky.social/post/3n4xzsuey3s2q"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-deanthony-melton-out-raptors",
+      "level": "official",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ディアンソニー・メルトン、19日（土）ラプターズ戦は欠場へ　左膝の痛み",
+      "headlineEn": "De'Anthony Melton out Friday at Raptors with left knee soreness",
+      "date": "2026-12-19",
+      "time": "07:15",
+      "ts": "2026-12-19T07:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのディアンソニー・メルトンは左膝の痛みのため、米金曜（日本時間19日土曜）のラプターズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。同じ試合でステフィン・カリー（右肘の炎症と痛み）は出場微妙のままとなっている（NBA公式インジャリーレポート米東部時間12月18日午後5時15分版）。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Warriors guard De'Anthony Melton has been downgraded from questionable to out for Friday's game at Toronto (Saturday JST) due to left knee soreness. Stephen Curry (right elbow inflammation and soreness) remains questionable for the same game in the NBA's official injury report (5:15 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "GSW": "ディアンソニー・メルトン、19日（土）ラプターズ戦は欠場へ　左膝の痛み"
+      },
+      "roomHeadsEn": {
+        "GSW": "De'Anthony Melton out Friday at Raptors with left knee soreness"
+      }
+    },
+    {
+      "id": "gh-20261219-devin-booker-committed-phoenix",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デビン・ブッカー、サンズへの忠誠を改めて明言　移籍希望は「考えたこともない」",
+      "headlineEn": "Devin Booker reiterates commitment to Suns, says seeking a move has never crossed his mind",
+      "date": "2026-12-19",
+      "time": "06:01",
+      "ts": "2026-12-19T06:01:10+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-booker-clippers-green-butler.html",
+      "reporter": "Luke Adams",
+      "category": "トレード",
+      "top": false,
+      "summary": "サンズのデビン・ブッカーは、今週前半の発言でフェニックスに触れなかったのは誤解を招いただけだと説明し、この街と球団のために成し遂げたいことがあると改めて語った。優勝を目指して環境を変えることを考えたことは「夢でも悪夢でも一度もない」と否定した。サンズは今季12勝14敗と苦戦している。",
+      "summaryEn": "Suns star Devin Booker clarified that not mentioning Phoenix in his comments earlier this week was a miscommunication, reiterating what he wants to do for the city and franchise. He said seeking a change of scenery to chase a championship has never crossed his mind, not even in a dream or nightmare. Phoenix is off to a 12-14 start this season."
+    },
+    {
+      "id": "gh-20261219-rss-all-star-2027-first-time-candidates",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL"
+      ],
+      "headline": "NBAオールスター2027、クーパー・フラッグら初選出候補10人をYahooが検証",
+      "headlineEn": "NBA All-Star 2027: Cooper Flagg and nine others who could become first-time All-Stars",
+      "date": "2026-12-19",
+      "time": "05:57",
+      "ts": "2026-12-19T05:57:33+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/nba-all-star-2027-cooper-flagg-and-9-other-players-who-could-become-first-time-all-stars-205733534.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、2027年のNBAオールスターで初選出の可能性がある候補として、クーパー・フラッグら10人を検証した。各カンファレンスから5人ずつ、初出場へ強い主張ができる選手を取り上げている。",
+      "summaryEn": "Yahoo Sports examined Cooper Flagg and nine other players who could become first-time All-Stars in 2027. The piece looks at five candidates from each conference making strong cases for their first appearance."
+    },
+    {
+      "id": "gh-20261219-rss-luka-doncic-usage-espn",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチの歴史的な支配は持続可能か、レイカーズはそれを望むべきか　ESPNが検証",
+      "headlineEn": "Is Luka Doncic's historic dominance sustainable, and should the Lakers want it to be?",
+      "date": "2026-12-19",
+      "time": "05:06",
+      "ts": "2026-12-19T05:06:38+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
+      "reporter": "Dave McMenamin",
+      "category": "分析",
+      "top": false,
+      "summary": "レイカーズのルカ・ドンチッチは平均36得点、7リバウンド、8アシストを記録し、ユーセージ率はNBA史上3番目に高い水準にある。ESPNは、このプレースタイルを持続できるかどうかだけでなく、レイカーズがそれを望むべきかどうかを検証している。",
+      "summaryEn": "Lakers star Luka Doncic is averaging 36 points, seven rebounds and eight assists, with the third-highest usage rate in NBA history. ESPN examines whether he can sustain playing this way and whether the Lakers should even want him to."
+    },
+    {
+      "id": "gh-20261219-rss-norm-nixon-buss-era-lakers",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ノーム・ニクソン、バス家時代の終わりを振り返り新オーナー陣へメッセージ　ショウタイム時代のレジェンドが語る",
+      "headlineEn": "Norm Nixon reflects on end of Buss era with message for new Lakers owners",
+      "date": "2026-12-19",
+      "time": "04:51",
+      "ts": "2026-12-19T04:51:41+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/showtime-lakers-legend-reflects-end-195141345.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ショウタイム時代のレイカーズのレジェンド、ノーム・ニクソンが、バス家時代の終わりを振り返り、新オーナー陣へのメッセージを語った。ニクソンはカリフォルニア・ポストに対し、球団に関するさまざまな話題について自身の見方を示した。",
+      "summaryEn": "Showtime Lakers legend Norm Nixon reflected on the end of the Buss era and offered a message for the franchise's new owners. Nixon shared his perspective on a variety of topics about the team with the California Post."
+    },
+    {
+      "id": "gh-20261219-kuzma-available-levert-questionable-ament-out-suns",
+      "level": "official",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "カイル・クーズマ、19日（土）サンズ戦は出場可能へ　右内転筋の負傷管理／カリス・ルバートは出場微妙　左膝の痛み／ネイト・エイメントは欠場へ　腰椎のけいれん",
+      "headlineEn": "Kyle Kuzma available Saturday vs. Suns (right adductor injury management) / Caris LeVert questionable with left knee soreness / Nate Ament out with lumbar spine spasm",
+      "date": "2026-12-19",
+      "time": "04:00",
+      "ts": "2026-12-19T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスのカイル・クーズマは右内転筋の負傷管理で出場可能（アベイラブル）に格上げされ、米金曜（日本時間19日土曜）のサンズ戦に出場できる見通しとなった。カリス・ルバートは左膝の痛みで出場微妙（クエスチョナブル）として新規掲載され、ネイト・エイメントは腰椎のけいれんで欠場（アウト）が確定した（NBA公式インジャリーレポート米東部時間12月18日午後2時版）。離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bucks forward Kyle Kuzma has been upgraded to available for Friday's game against the Suns (Saturday JST) after right adductor injury management. Caris LeVert has been newly listed as questionable with left knee soreness, and Nate Ament has been ruled out with a lumbar spine spasm in the NBA's official injury report (2:00 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "MIL": "カイル・クーズマ、19日（土）サンズ戦は出場可能へ　右内転筋の負傷管理／カリス・ルバートは出場微妙　左膝の痛み／ネイト・エイメントは欠場へ　腰椎のけいれん"
+      },
+      "roomHeadsEn": {
+        "MIL": "Kyle Kuzma available Saturday vs. Suns (right adductor injury management) / Caris LeVert questionable with left knee soreness / Nate Ament out with lumbar spine spasm"
+      }
+    },
+    {
+      "id": "gh-20261219-rss-wolves-notes-ball-lyles-finch",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、足首捻挫で7試合欠場から復帰後も好調　17アシストでキャリアハイ／トレイ・ライルズ、スモールボールセンターで今季最多21得点／クリス・フィンチHC、最優秀コーチ候補との地元紙の見方",
+      "headlineEn": "LaMelo Ball sharp since returning from seven-game ankle absence, career-high 17 assists / Trey Lyles scores season-high 21 as small-ball center / Chris Finch making Coach of the Year case, local columnist argues",
+      "date": "2026-12-19",
+      "time": "03:55",
+      "ts": "2026-12-19T03:55:47+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/wolves-notes-ball-hyland-shannon-lyles-finch.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ティンバーウルブズのラメロ・ボールは足首の捻挫で7試合を欠場した後、復帰2試合で29得点7アシスト、キャリアハイの17アシストと好調を維持している。アンソニー・エドワーズが膝の手術からの回復で引き続き欠場する中でもチームは20勝8敗で、ボーンズ・ハイランドはフルメンバーでの戦いに期待を示した。ジョアン・ベリンガーの欠場でスモールボールセンターを務めたトレイ・ライルズは今季最多21得点を記録し、クリス・フィンチHCは最優秀コーチ候補に値すると地元紙が論じている。",
+      "summaryEn": "Timberwolves guard LaMelo Ball has looked sharp in two games back from a seven-game absence with a sprained ankle, posting 29 points and seven assists, then a career-high 17 assists. Minnesota is 20-8 despite Anthony Edwards still recovering from knee surgery, and Bones Hyland said he cannot wait to see the roster at full strength. Trey Lyles scored a season-high 21 points as a small-ball center with Joan Beringer sidelined, and a local columnist argues head coach Chris Finch is making a strong Coach of the Year case."
+    },
+    {
+      "id": "gh-20261219-bruce-thornton-g-league-assignment-shankar",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ブルース・ソーントン、Gリーグへ派遣",
+      "headlineEn": "Bruce Thornton sent to G League",
+      "date": "2026-12-19",
+      "time": "03:53",
+      "ts": "2026-12-19T03:53:54.034000+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n4xo5t5qek2k",
+      "reporter": "Varun Shankar",
+      "category": "契約",
+      "top": false,
+      "summary": "ロケッツのブルース・ソーントンがGリーグへ派遣された。地元紙ヒューストン・クロニクルのバルン・シャンカル記者が伝えた。派遣期間は報じられていない。",
+      "summaryEn": "Rockets guard Bruce Thornton has been sent to the G League, according to Varun Shankar of the Houston Chronicle. The length of the assignment was not reported.",
+      "minor": true
+    },
+    {
+      "id": "gh-20261219-stephen-curry-li-ning-decision-poole",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、Li-Ningとの10年4億ドル超契約を選んだ理由を語る「性能と快適さで勝った」",
+      "headlineEn": "Stephen Curry explains choosing Li-Ning in 10-year, $400M-plus deal: 'It won on performance and comfort'",
+      "date": "2026-12-19",
+      "time": "03:37",
+      "ts": "2026-12-19T03:37:57+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-chose-li-ning/1988659/",
+      "reporter": "Monte Poole",
+      "category": "話題",
+      "top": false,
+      "summary": "ステフィン・カリーはNBCスポーツ・ベイエリアのモンテ・プール記者の取材で、夏にLi-Ningとの契約を選んだ経緯を語った。6月に報じられた契約は10年で4億ドル超とされ、カリーは昨季終盤に着用したウェイ・オブ・ウェイドのシューズが性能と快適さで勝ったと説明した。カリー・ブランドとLi-Ningの提携で「数か月後に驚きを用意している」とも話している。",
+      "summaryEn": "Stephen Curry told Monte Poole of NBC Sports Bay Area what went into his summer decision to sign with Li-Ning. The deal reported in June is for 10 years and worth over $400 million, and Curry said the Way of Wade shoe he wore late last season won on performance and comfort. He also said he has surprises coming in a couple of months through the Curry Brand and Li-Ning partnership."
+    },
+    {
+      "id": "gh-20261219-bryce-mcgowens-out-kings-flu",
+      "level": "official",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ブライス・マクゴーウェンズ、19日（土）キングス戦は欠場へ　インフルエンザ様症状",
+      "headlineEn": "Bryce McGowens out Friday vs. Kings with flu-like symptoms",
+      "date": "2026-12-19",
+      "time": "03:30",
+      "ts": "2026-12-19T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペリカンズのブライス・マクゴーウェンズはインフルエンザ様症状のため、米金曜（日本時間19日土曜）のキングス戦を欠場（アウト）する。出場微妙（クエスチョナブル）から欠場へ変更されたもので、NBA公式インジャリーレポート（米東部時間12月18日午後1時30分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Pelicans guard Bryce McGowens will miss Friday's game against the Kings (Saturday JST) with flu-like symptoms. He was downgraded from questionable to out in the NBA's official injury report (1:30 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "NOP": "ブライス・マクゴーウェンズ、19日（土）キングス戦は欠場へ　インフルエンザ様症状"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bryce McGowens out Friday vs. Kings with flu-like symptoms"
+      }
+    },
+    {
+      "id": "gh-20261219-wiggins-out-personal-mitchell-doubtful-clippers",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "アンドリュー・ウィギンズ、19日（土）クリッパーズ戦は欠場へ　個人的な理由／デイビオン・ミッチェルは出場困難　両ハムストリングの痛み",
+      "headlineEn": "Andrew Wiggins out Friday vs. Clippers for personal reasons / Davion Mitchell doubtful with bilateral hamstring soreness",
+      "date": "2026-12-19",
+      "time": "03:00",
+      "ts": "2026-12-19T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのアンドリュー・ウィギンズは個人的な理由のため、米金曜（日本時間19日土曜）のクリッパーズ戦を欠場（アウト）する。デイビオン・ミッチェルは両ハムストリングの痛みで出場困難（ダウトフル）としてNBA公式インジャリーレポート（米東部時間12月18日午後1時版）に新規掲載され、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Heat forward Andrew Wiggins will miss Friday's game against the Clippers (Saturday JST) for personal reasons. Davion Mitchell has been newly listed as doubtful with bilateral hamstring soreness in the NBA's official injury report (1:00 p.m. ET edition, Dec. 18), with no absence timeline or return outlook given.",
+      "roomHeads": {
+        "MIA": "アンドリュー・ウィギンズ、19日（土）クリッパーズ戦は欠場へ　個人的な理由／デイビオン・ミッチェルは出場困難　両ハムストリングの痛み"
+      },
+      "roomHeadsEn": {
+        "MIA": "Andrew Wiggins out Friday vs. Clippers for personal reasons / Davion Mitchell doubtful with bilateral hamstring soreness"
+      }
+    },
+    {
+      "id": "gh-20261218-isaiah-joe-questionable-javonte-green-paul-reed-doubtful-cavaliers",
+      "level": "official",
+      "teams": [
+        "DET",
+        "GSW",
+        "WAS",
+        "MIN"
+      ],
+      "headline": "ジャボンテ・グリーンとポール・リード、19日（土）キャバリアーズ戦は欠場へ　左内転筋の肉離れと右足首捻挫／アイザイア・ジョーは出場微妙のまま　体調不良／ドレイモンド・グリーン、19日（土）ラプターズ戦は欠場へ　左腹部の負傷管理／ステフィン・カリーとディアンソニー・メルトンは出場微妙のまま／アレックス・サール、19日（土）ニックス戦は出場微妙へ　体調不良／ジョナサン・クミンガとボーンズ・ハイランド、19日（土）レイカーズ戦は出場可能へ　右足の炎症・痛みと右足首捻挫／テレンス・シャノンJr.は欠場へ　左手首打撲",
+      "headlineEn": "Javonte Green and Paul Reed out Friday vs. Cavaliers with left adductor strain and right ankle sprain / Isaiah Joe remains questionable with illness / Draymond Green out Friday at Raptors with left abdominal injury management / Stephen Curry and De'Anthony Melton remain questionable / Alex Sarr questionable Friday vs. Knicks with illness / Jonathan Kuminga and Bones Hyland available Friday vs. Lakers / Terrence Shannon Jr. out with left wrist contusion",
+      "date": "2026-12-19",
+      "time": "02:45",
+      "ts": "2026-12-19T02:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ピストンズのジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は、米金曜（日本時間19日土曜）のキャバリアーズ戦について出場困難（ダウトフル）から欠場（アウト）に格下げされた。アイザイア・ジョーは体調不良で出場微妙（クエスチョナブル）のままで、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。\nウォリアーズのドレイモンド・グリーンは左腹部の負傷管理のため、米金曜（日本時間19日土曜）のラプターズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。ステフィン・カリー（右肘の炎症と痛み）とディアンソニー・メルトン（左膝の痛み）は出場微妙のままで、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。\nウィザーズのアレックス・サールは体調不良のため、米金曜（日本時間19日土曜）のニックス戦は出場微妙（クエスチョナブル）としてNBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に新規掲載された。離脱期間や復帰見通しはレポートに示されていない。\nティンバーウルブズのジョナサン・クミンガ（右足の炎症・痛み）とボーンズ・ハイランド（右足首捻挫）は、米金曜（日本時間19日土曜）のレイカーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）に格上げされた。一方、テレンス・シャノンJr.は左手首打撲で出場微妙から欠場（アウト）に格下げされ、NBA公式インジャリーレポート（米東部時間12月18日午後0時45分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Pistons forward Javonte Green (left adductor strain) and center Paul Reed (right ankle sprain) have been downgraded from doubtful to out for Friday's game against Cleveland (Saturday JST). Isaiah Joe remains questionable due to illness, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).\nWarriors forward Draymond Green has been downgraded from questionable to out for Friday's game at Toronto (Saturday JST) due to left abdominal injury management. Stephen Curry (right elbow inflammation and soreness) and De'Anthony Melton (left knee soreness) remain questionable, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).\nWizards center Alex Sarr has been newly listed as questionable for Friday's game against New York (Saturday JST) due to illness in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18). The report does not give a timeline for his return.\nTimberwolves forward Jonathan Kuminga (right foot inflammation and soreness) and guard Bones Hyland (right ankle sprain) have been upgraded from questionable to available for Friday's game against the Lakers (Saturday JST). Terrence Shannon Jr. has been downgraded from questionable to out with a left wrist contusion, with no absence timeline or return outlook given in the NBA's official injury report (12:45 p.m. ET edition, Dec. 18).",
+      "roomHeads": {
+        "DET": "ジャボンテ・グリーンとポール・リード、19日（土）キャバリアーズ戦は欠場へ　左内転筋の肉離れと右足首捻挫／アイザイア・ジョーは出場微妙のまま　体調不良",
+        "GSW": "ドレイモンド・グリーン、19日（土）ラプターズ戦は欠場へ　左腹部の負傷管理／ステフィン・カリーとディアンソニー・メルトンは出場微妙のまま",
+        "WAS": "アレックス・サール、19日（土）ニックス戦は出場微妙へ　体調不良",
+        "MIN": "ジョナサン・クミンガとボーンズ・ハイランド、19日（土）レイカーズ戦は出場可能へ　右足の炎症・痛みと右足首捻挫／テレンス・シャノンJr.は欠場へ　左手首打撲"
+      },
+      "roomHeadsEn": {
+        "DET": "Javonte Green and Paul Reed out Friday vs. Cavaliers with left adductor strain and right ankle sprain / Isaiah Joe remains questionable with illness",
+        "GSW": "Draymond Green out Friday at Raptors with left abdominal injury management / Stephen Curry and De'Anthony Melton remain questionable",
+        "WAS": "Alex Sarr questionable Friday vs. Knicks with illness",
+        "MIN": "Jonathan Kuminga and Bones Hyland available Friday vs. Lakers / Terrence Shannon Jr. out with left wrist contusion"
+      }
+    },
+    {
       "id": "gh-20261219-rss-players-cant-be-traded",
       "level": "rumor",
       "provisional": true,
