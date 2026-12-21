@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-nets-murphy-out-demin-probable-sharpe-doubtful-blazers",
+   "level": "official",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "トレイ・マーフィー、22日（火）ブレイザーズ戦は欠場　両膝蓋腱の腱障害／エゴール・デミンは出場見込み　右股関節打撲／デイロン・シャープは出場困難　右股関節インピンジメント／ミケル・ブラウンJr.とノーラン・トラオレも欠場",
+   "headlineEn": "Trey Murphy III out Monday vs. Trail Blazers with bilateral patellar tendinopathy; Egor Demin probable (right hip contusion), Day'Ron Sharpe doubtful (right hip impingement), Mikel Brown Jr. and Nolan Traore out",
+   "date": "2026-12-22",
+   "time": "03:15",
+   "ts": "2026-12-22T03:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ネッツは米月曜（日本時間22日火曜）のブレイザーズ戦について、トレイ・マーフィーが両膝蓋腱の腱障害、ミケル・ブラウンJr.が背中の負傷管理、ノーラン・トラオレが右ハムストリングの肉離れでいずれも欠場として公式インジャリーレポートに掲載された。デイロン・シャープは右股関節インピンジメントで出場困難（ダウトフル）、エゴール・デミンは右股関節打撲で出場見込み（プロバブル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後1時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Nets have listed Trey Murphy III (bilateral patellar tendinopathy), Mikel Brown Jr. (back injury management) and Nolan Traore (right hamstring strain) as out for Monday's game against the Trail Blazers (Tuesday JST) on the official injury report. Day'Ron Sharpe is doubtful with right hip impingement, while Egor Demin is probable with a right hip contusion. The NBA's official injury report (1:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+   "roomHeads": {
+    "BKN": "トレイ・マーフィー、22日（火）ブレイザーズ戦は欠場　両膝蓋腱の腱障害／エゴール・デミンは出場見込み　右股関節打撲／デイロン・シャープは出場困難　右股関節インピンジメント／ミケル・ブラウンJr.とノーラン・トラオレも欠場"
+   },
+   "roomHeadsEn": {
+    "BKN": "Trey Murphy III out Monday vs. Trail Blazers with bilateral patellar tendinopathy; Egor Demin probable (right hip contusion), Day'Ron Sharpe doubtful (right hip impingement), Mikel Brown Jr. and Nolan Traore out"
+   }
+  },
+  {
    "id": "gh-20261222-andrew-wiggins-questionable-bulls-low-back-spasms",
    "level": "official",
    "teams": [
@@ -3148,6 +3172,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T03:06:02+09:00",
+ "updatedAt": "2026-12-22T03:21:52+09:00",
  "version": 1
 }
