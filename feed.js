@@ -2950,6 +2950,23 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261221-gleague-showcase-orlando-houston-stein",
+      "level": "rumor",
+      "teams": [],
+      "headline": "Gリーグ・ショーケース、オーランドからヒューストンへ移転の可能性とスタイン記者",
+      "headlineEn": "G League Showcase could move from Orlando to Houston, per Marc Stein",
+      "date": "2026-12-21",
+      "time": "13:17",
+      "ts": "2026-12-21T13:17:19+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n55ol5swj22f",
+      "reporter": "Marc Stein",
+      "category": "話題",
+      "top": false,
+      "summary": "スタイン記者は、オーランドで開催中のGリーグ・ショーケースについて、ヒューストンへ移転する可能性が取り沙汰されていると伝えた。正式な決定ではなく、現時点では噂の段階にとどまる。",
+      "summaryEn": "Marc Stein reports there is a rumble that the G League Showcase, currently held in Orlando, is poised for a move to Houston. No formal decision has been announced."
     }
   ],
   "retracted": [
@@ -3007,6 +3024,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-21T11:21:17+09:00",
+  "updatedAt": "2026-12-21T13:21:34+09:00",
   "version": 1
 };
