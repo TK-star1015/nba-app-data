@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
@@ -577,6 +577,30 @@
       "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-moving-forward-with-my-career.html",
       "teams": [
         "MIL"
+      ]
+    },
+    {
+      "media": "The Stein Line",
+      "reporter": "Marc Stein",
+      "date": "2026-12-22",
+      "kind": "rumor",
+      "titleJa": "カルロ・マトコビッチに複数球団がトレード関心、左アキレス腱炎を抱えながらも",
+      "titleEn": "Several teams showing trade interest in Karlo Matkovic despite left Achilles tendinitis",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "teams": [
+        "NOP"
+      ]
+    },
+    {
+      "media": "The Stein Line",
+      "reporter": "Marc Stein",
+      "date": "2026-12-22",
+      "kind": "rumor",
+      "titleJa": "ブルズはプレーイン争いで期限前の動き抑制か、ジェイレン・スミス／ノーマン・パウエル保持に傾く",
+      "titleEn": "Bulls may be less active at deadline amid play-in push, inclined to hold Jalen Smith and Norman Powell",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "teams": [
+        "CHI"
       ]
     }
   ]
