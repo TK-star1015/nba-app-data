@@ -3234,6 +3234,51 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261222-jalen-brunson-cortisone-shot-day-to-day",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジェイレン・ブランソン、左手首にコルチゾン注射　状態はデイ・トゥ・デイ、今季初欠場へ",
+   "headlineEn": "Jalen Brunson gets cortisone shot in left wrist, considered day-to-day ahead of first absence of season",
+   "date": "2026-12-22",
+   "time": "07:46",
+   "ts": "2026-12-22T07:46:00+09:00",
+   "sourceName": "New York Post",
+   "url": "https://nypost.com/2026/12/21/sports/jalen-brunson-gets-shot-in-wrist-ahead-of-first-dnp-of-season/",
+   "reporter": "Stefan Bondy",
+   "category": "怪我",
+   "top": false,
+   "summary": "ニックスのジェイレン・ブランソンは、手術を受けた左手首の不快感を和らげるためコルチゾン注射を受けたとNew York Postが報じた。状態はデイ・トゥ・デイで、日本時間22日（火）のキャバリアーズ戦が今季初の欠場となる。",
+   "summaryEn": "Knicks guard Jalen Brunson received a cortisone shot to relieve discomfort in his surgically repaired left wrist, the New York Post reported. He is considered day-to-day and will miss Tuesday's game against the Cavaliers (JST), his first absence of the season.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261222-steven-adams-back-spasms-hoped-return-76ers",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "スティーブン・アダムス、腰のけいれんで2試合連続欠場　25日（金）76ers戦での復帰をウドカHCが希望",
+   "headlineEn": "Steven Adams misses second straight game with back spasms; Udoka hopes for return Friday vs. 76ers (JST)",
+   "date": "2026-12-22",
+   "time": "03:12",
+   "ts": "2026-12-22T03:12:38+09:00",
+   "sourceName": "Houston Chronicle",
+   "url": "https://www.houstonchronicle.com/sports/rockets/article/amen-thompson-steven-adams-rockets-22590868.php",
+   "reporter": "Varun Shankar",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツのスティーブン・アダムスは腰のけいれんで2試合連続の欠場となった。イーメ・ウドカHCは、数日の休養を経て日本時間25日（金）の76ers戦で復帰できることを希望していると地元紙が伝えた。",
+   "summaryEn": "Rockets center Steven Adams missed his second straight game with lower back spasms. Head coach Ime Udoka said he hoped Adams would return for Friday's game in Philadelphia (JST) after a few days off, the Houston Chronicle reported."
   }
  ],
  "retracted": [
@@ -3291,6 +3336,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:06:27+09:00",
+ "updatedAt": "2026-12-22T08:08:59+09:00",
  "version": 1
 }
