@@ -1,6 +1,78 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-grizzlies-boozer-questionable-pelicans-stewart-questionable",
+   "level": "official",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "キャメロン・ブーザー、22日（火）ペリカンズ戦は出場微妙　右足首内側捻挫／アイザイア・スチュワートも出場微妙、GGジャクソンら5人は欠場",
+   "headlineEn": "Cameron Boozer questionable Monday vs. Pelicans with right medial ankle sprain; Isaiah Stewart questionable, GG Jackson among five out",
+   "date": "2026-12-22",
+   "time": "04:15",
+   "ts": "2026-12-22T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "グリズリーズは米月曜（日本時間22日火曜）のペリカンズ戦について、キャメロン・ブーザーが右足首内側捻挫、アイザイア・スチュワートが右膝の痛みでいずれも出場微妙（クエスチョナブル）として公式インジャリーレポートに掲載された。GGジャクソン（左第5中足骨骨折）、タイ・ジェロームとカリム・ロペス（いずれも右ハムストリングの肉離れ）、クインテン・ポスト（左足首捻挫）、リッチー・ソーンダース（右膝の手術）の5人は欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Grizzlies have listed Cameron Boozer (right medial ankle sprain) and Isaiah Stewart (right knee soreness) as questionable for Monday's game against the Pelicans (Tuesday JST) on the official injury report. GG Jackson (left fifth metatarsal fracture), Ty Jerome and Karim Lopez (both right hamstring strain), Quinten Post (left ankle sprain) and Richie Saunders (right knee surgery) are out. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+   "roomHeads": {
+    "MEM": "キャメロン・ブーザー、22日（火）ペリカンズ戦は出場微妙　右足首内側捻挫／アイザイア・スチュワートも出場微妙、GGジャクソンら5人は欠場"
+   },
+   "roomHeadsEn": {
+    "MEM": "Cameron Boozer questionable Monday vs. Pelicans with right medial ankle sprain; Isaiah Stewart questionable, GG Jackson among five out"
+   }
+  },
+  {
+   "id": "gh-20261222-bucks-herro-turner-out-spurs-kuzma-levert-jaquez",
+   "level": "official",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "タイラー・ヒーローとマイルズ・ターナー、22日（火）スパーズ戦は欠場　腰椎のけいれん／右膝MCL捻挫、カイル・クーズマら3人も欠場",
+   "headlineEn": "Tyler Herro and Myles Turner out Monday vs. Spurs (lumbar spine spasm / right MCL sprain); Kyle Kuzma, Caris LeVert and Jaime Jaquez Jr. also out",
+   "date": "2026-12-22",
+   "time": "04:15",
+   "ts": "2026-12-22T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "バックスは米月曜（日本時間22日火曜）のスパーズ戦について、タイラー・ヒーローが腰椎のけいれん、マイルズ・ターナーが右膝内側側副靱帯（MCL）捻挫で欠場として公式インジャリーレポートに掲載された。カイル・クーズマ（右内転筋の負傷管理）、カリス・ルバート（左膝蓋腱の腱障害）、ハイメ・ハケスJr.（左足首の滑膜炎）も欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Bucks have listed Tyler Herro (lumbar spine spasm) and Myles Turner (right MCL sprain) as out for Monday's game against the Spurs (Tuesday JST) on the official injury report. Kyle Kuzma (right adductor injury management), Caris LeVert (left patellar tendinopathy) and Jaime Jaquez Jr. (left ankle synovitis) are also out. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+   "roomHeads": {
+    "MIL": "タイラー・ヒーローとマイルズ・ターナー、22日（火）スパーズ戦は欠場　腰椎のけいれん／右膝MCL捻挫、カイル・クーズマら3人も欠場"
+   },
+   "roomHeadsEn": {
+    "MIL": "Tyler Herro and Myles Turner out Monday vs. Spurs (lumbar spine spasm / right MCL sprain); Kyle Kuzma, Caris LeVert and Jaime Jaquez Jr. also out"
+   }
+  },
+  {
+   "id": "gh-20261222-suns-brooks-out-timberwolves-gillespie-doubtful",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ディロン・ブルックス、22日（火）ティンバーウルブズ戦は欠場　左膝腱の張り／コリン・ギレスピーは出場困難、コア・ピートとマーク・ウィリアムズも欠場",
+   "headlineEn": "Dillon Brooks out Monday vs. Timberwolves with left knee tendon strain; Collin Gillespie doubtful, Koa Peat and Mark Williams out",
+   "date": "2026-12-22",
+   "time": "04:15",
+   "ts": "2026-12-22T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンズは米月曜（日本時間22日火曜）のティンバーウルブズ戦について、ディロン・ブルックスが左膝腱の張り、コア・ピートが左足首の骨浮腫、マーク・ウィリアムズが左肩の手術でいずれも欠場として公式インジャリーレポートに掲載された。コリン・ギレスピーは右足首捻挫で出場困難（ダウトフル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Suns have listed Dillon Brooks (left knee tendon strain), Koa Peat (left ankle boney edema) and Mark Williams (left shoulder surgery) as out for Monday's game against the Timberwolves (Tuesday JST) on the official injury report. Collin Gillespie is doubtful with a right ankle sprain. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+   "roomHeads": {
+    "PHX": "ディロン・ブルックス、22日（火）ティンバーウルブズ戦は欠場　左膝腱の張り／コリン・ギレスピーは出場困難、コア・ピートとマーク・ウィリアムズも欠場"
+   },
+   "roomHeadsEn": {
+    "PHX": "Dillon Brooks out Monday vs. Timberwolves with left knee tendon strain; Collin Gillespie doubtful, Koa Peat and Mark Williams out"
+   }
+  },
+  {
    "id": "gh-20261222-rss-yahoo-stock-up-down-dec21",
    "level": "rumor",
    "provisional": true,
@@ -3235,6 +3307,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T03:37:20.024011+09:00",
+ "updatedAt": "2026-12-22T04:22:10+09:00",
  "version": 1
 }
