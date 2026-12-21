@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T05:30:00+09:00",
- "edition": "2026-12-21_03_30PM",
+ "updatedAt": "2026-12-22T06:00:00+09:00",
+ "edition": "2026-12-21_04_00PM",
  "teams": {
   "NYK": [
    {
@@ -631,7 +631,71 @@
     "lastSeen": "2026-12-22"
    }
   ],
+  "IND": [
+   {
+    "name": "ベン・シェパード",
+    "nameEn": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Surgery",
+    "reasonJa": "左半月板の手術",
+    "lastSeen": "2026-12-22",
+    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "ブレイデン・スミス",
+    "nameEn": "Braden Smith",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "クエントン・ジャクソン",
+    "nameEn": "Quenton Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
+    "lastSeen": "2026-12-22",
+    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
+   },
+   {
+    "name": "タイリース・ハリバートン",
+    "nameEn": "Tyrese Haliburton",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-22",
+    "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価の見通し",
+    "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January"
+   },
+   {
+    "name": "ジョニー・ファーフィー",
+    "nameEn": "Johnny Furphy",
+    "status": "Questionable",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "T.J.・マコネル",
+    "nameEn": "T.J. McConnell",
+    "status": "Questionable",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "LAL": [
+   {
+    "name": "アドゥ・ティエロ",
+    "nameEn": "Adou Thiero",
+    "status": "Out",
+    "reason": "Left Orbital Contusion",
+    "reasonJa": "左眼窩の打撲",
+    "lastSeen": "2026-12-22"
+   },
    {
     "name": "ブロニー・ジェームズ",
     "nameEn": "Bronny James",
@@ -655,14 +719,6 @@
     "reason": "Right Calf Contusion",
     "reasonJa": "右ふくらはぎの打撲",
     "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "アドゥ・ティエロ",
-    "nameEn": "Adou Thiero",
-    "status": "Questionable",
-    "reason": "Left Orbital Contusion",
-    "reasonJa": "左眼窩の打撲",
-    "lastSeen": "2026-12-22"
    },
    {
     "name": "マティス・サイブル",
@@ -1071,44 +1127,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   }
-  ],
-  "IND": [
-   {
-    "name": "ベン・シェパード",
-    "nameEn": "Ben Sheppard",
-    "status": "Out",
-    "reason": "Left Meniscus Surgery",
-    "reasonJa": "左半月板の手術",
-    "lastSeen": "2026-12-21",
-    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "クエントン・ジャクソン",
-    "nameEn": "Quenton Jackson",
-    "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
-    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
-    "lastSeen": "2026-12-21",
-    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
-   },
-   {
-    "name": "タイリース・ハリバートン",
-    "nameEn": "Tyrese Haliburton",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ブレイデン・スミス",
-    "nameEn": "Braden Smith",
-    "status": "Questionable",
-    "reason": "Right Shoulder Strain",
-    "reasonJa": "右肩の肉離れ",
-    "lastSeen": "2026-12-21"
    }
   ],
   "DAL": [
