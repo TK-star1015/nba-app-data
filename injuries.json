@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T04:15:00+09:00",
- "edition": "2026-12-21_02_15PM",
+ "updatedAt": "2026-12-22T05:30:00+09:00",
+ "edition": "2026-12-21_03_30PM",
  "teams": {
   "NYK": [
    {
@@ -691,6 +691,44 @@
     "lastSeen": "2026-12-22"
    }
   ],
+  "LAC": [
+   {
+    "name": "ブラッドリー・ビール",
+    "nameEn": "Bradley Beal",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-22",
+    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
+   },
+   {
+    "name": "アイザイア・ジャクソン",
+    "nameEn": "Isaiah Jackson",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ジョーダン・ミラー",
+    "nameEn": "Jordan Miller",
+    "status": "Out",
+    "reason": "Left Rotator Cuff Surgery",
+    "reasonJa": "左回旋筋腱板の手術",
+    "lastSeen": "2026-12-22",
+    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
+    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
+   },
+   {
+    "name": "ヤニック・コナン・ニーダーハウザー",
+    "nameEn": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "reason": "Right Toe Injury Management",
+    "reasonJa": "右つま先の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   }
+  ],
   "WAS": [
    {
     "name": "ジャミール・ワトキンス",
@@ -1070,36 +1108,6 @@
     "status": "Questionable",
     "reason": "Right Shoulder Strain",
     "reasonJa": "右肩の肉離れ",
-    "lastSeen": "2026-12-21"
-   }
-  ],
-  "LAC": [
-   {
-    "name": "ブラッドリー・ビール",
-    "nameEn": "Bradley Beal",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-21",
-    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
-   },
-   {
-    "name": "ジョーダン・ミラー",
-    "nameEn": "Jordan Miller",
-    "status": "Out",
-    "reason": "Left Rotator Cuff Surgery",
-    "reasonJa": "左回旋筋腱板の手術",
-    "lastSeen": "2026-12-21",
-    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
-    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
-   },
-   {
-    "name": "ヤニック・コナン・ニーダーハウザー",
-    "nameEn": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "reason": "Right Toe Injury Management",
-    "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-21"
    }
   ],
