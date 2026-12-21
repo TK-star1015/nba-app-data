@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T09:15:00+09:00",
- "edition": "2026-12-20_07_15PM",
+ "updatedAt": "2026-12-21T10:15:00+09:00",
+ "edition": "2026-12-20_08_15PM",
  "teams": {
   "WAS": [
    {
@@ -955,6 +955,14 @@
     "lastSeen": "2026-12-21",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   },
+   {
+    "name": "ジュルー・ホリデー",
+    "nameEn": "Jrue Holiday",
+    "status": "Questionable",
+    "reason": "Left Shoulder Inflammation / Soreness",
+    "reasonJa": "左肩の炎症・痛み",
+    "lastSeen": "2026-12-21"
    }
   ],
   "MIN": [
@@ -962,8 +970,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
+    "reason": "Right Knee",
+    "reasonJa": "右膝の負傷",
     "lastSeen": "2026-12-21",
     "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）",
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17)"
@@ -1002,6 +1010,66 @@
     "status": "Questionable",
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
+    "lastSeen": "2026-12-21"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "ブロニー・ジェームズ",
+    "nameEn": "Bronny James",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Out",
+    "reason": "Right Calf Contusion",
+    "reasonJa": "右ふくらはぎの打撲",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "アドゥ・ティエロ",
+    "nameEn": "Adou Thiero",
+    "status": "Questionable",
+    "reason": "Left Orbital Contusion",
+    "reasonJa": "左眼窩の打撲",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "マティス・サイブル",
+    "nameEn": "Matisse Thybulle",
+    "status": "Questionable",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2026-12-21"
+   }
+  ],
+  "DEN": [
+   {
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-18"
+   },
+   {
+    "name": "トレボン・ブラジール",
+    "nameEn": "Trevon Brazile",
+    "status": "Out",
+    "reason": "Right Thumb Sprain",
+    "reasonJa": "右親指の捻挫",
     "lastSeen": "2026-12-21"
    }
   ],
@@ -1063,66 +1131,6 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-18"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "アドゥ・ティエロ",
-    "nameEn": "Adou Thiero",
-    "status": "Out",
-    "reason": "Left Orbital Contusion",
-    "reasonJa": "左眼窩の打撲",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "ブロニー・ジェームズ",
-    "nameEn": "Bronny James",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Out",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "マティス・サイブル",
-    "nameEn": "Matisse Thybulle",
-    "status": "Out",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-20"
-   }
-  ],
-  "DEN": [
-   {
-    "name": "スペンサー・ジョーンズ",
-    "nameEn": "Spencer Jones",
-    "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "トレボン・ブラジール",
-    "nameEn": "Trevon Brazile",
-    "status": "Out",
-    "reason": "Right Thumb Sprain",
-    "reasonJa": "右親指の捻挫",
-    "lastSeen": "2026-12-20"
    }
   ]
  }
