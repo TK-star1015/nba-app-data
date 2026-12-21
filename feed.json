@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-collin-gillespie-out-timberwolves-right-ankle-sprain",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "コリン・ギレスピー、22日（火）ティンバーウルブズ戦は欠場へ格下げ　右足首捻挫",
+   "headlineEn": "Collin Gillespie downgraded to out Monday vs. Timberwolves with right ankle sprain",
+   "date": "2026-12-22",
+   "time": "08:45",
+   "ts": "2026-12-22T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンズのコリン・ギレスピーは、右足首捻挫のため米月曜（日本時間22日火曜）のティンバーウルブズ戦について出場困難（ダウトフル）とされていたが、欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後6時45分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Suns guard Collin Gillespie, previously doubtful with a right ankle sprain, has been downgraded to out for Monday's game against the Timberwolves (Tuesday JST). The update is based on the NBA's official injury report (6:45 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "PHX": "コリン・ギレスピー、22日（火）ティンバーウルブズ戦は欠場へ格下げ　右足首捻挫"
+   },
+   "roomHeadsEn": {
+    "PHX": "Collin Gillespie downgraded to out Monday vs. Timberwolves with right ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261222-rss-wembanyama-crunch-time-free-throws-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -3431,6 +3455,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:36:05+09:00",
+ "updatedAt": "2026-12-22T08:51:03+09:00",
  "version": 1
 }
