@@ -3284,6 +3284,26 @@ window.NBA_FEED = {
      "url": "https://sports.yahoo.com/nba/breaking-news/article/76ers-c-joel-embiid-reportedly-out-at-least-1-week-with-ankle-injury-wont-play-vs-lakers-on-christmas-221414480.html"
     }
    ]
+  },
+  {
+   "id": "gh-20261221-johnny-furphy-season-debut",
+   "level": "reported",
+   "teams": [
+    "IND"
+   ],
+   "headline": "ジョニー・ファーフィー、右膝前十字靱帯断裂から復帰し21日（月）クリッパーズ戦で今季初出場へ",
+   "headlineEn": "Johnny Furphy to make season debut Sunday vs. Clippers after torn right ACL",
+   "date": "2026-12-21",
+   "time": "11:01",
+   "ts": "2026-12-21T11:01:16+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/johnny-furphy-to-make-season-debut-sunday.html",
+   "reporter": "Dustin Dopirak",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ペイサーズのジョニー・ファーフィーは、右膝前十字靱帯断裂で2月8日から離脱していたが、21日（月）のクリッパーズ戦で今季初出場する見通しとなった。12月上旬からGリーグのノーブルズビル・ブルームで3試合に出場し、平均18.7分で12.0得点・5.7リバウンドを記録して復帰過程を進めてきた。リック・カーライルHCによれば、復帰直後は出場時間制限がかかる。",
+   "summaryEn": "Pacers wing Johnny Furphy is set to make his season debut Sunday against the Clippers after being out since Feb. 8 with a torn right ACL. Furphy played three games for the Noblesville Bloom in the G League in early December, averaging 12.0 points and 5.7 rebounds in 18.7 minutes as part of his recovery. Head coach Rick Carlisle said Furphy will start his season on a minutes restriction."
   }
  ],
  "retracted": [
@@ -3341,6 +3361,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T10:21:02+09:00",
+ "updatedAt": "2026-12-21T11:05:34+09:00",
  "version": 1
 };
