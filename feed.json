@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-jrue-holiday-questionable-nets-left-shoulder",
+   "level": "official",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジュルー・ホリデー、22日（火）ネッツ戦はクエスチョナブル　左肩の炎症／痛み",
+   "headlineEn": "Jrue Holiday questionable Monday at Nets with left shoulder inflammation/soreness",
+   "date": "2026-12-21",
+   "time": "10:15",
+   "ts": "2026-12-21T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "トレイルブレイザーズのジュルー・ホリデーは、米月曜（日本時間22日火曜）のネッツ戦に向け、左肩の炎症／痛みでクエスチョナブルとして新たに掲載された。ホリデーは左肩の肉離れから、米土曜（日本時間20日日曜）のホーネッツ戦で出場可能へ格上げされ、復帰したばかりだった。NBA公式インジャリーレポート（米東部時間12月20日午後8時15分版）に基づくもので、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Trail Blazers guard Jrue Holiday is newly listed as questionable for Monday's game at Brooklyn (Tuesday JST) with left shoulder inflammation/soreness. Holiday had just been upgraded to available for Saturday's game against Charlotte (Sunday JST) and returned from a left shoulder strain. The update is based on the NBA's official injury report (8:15 p.m. ET edition, Dec. 20), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "POR": "ジュルー・ホリデー、22日（火）ネッツ戦はクエスチョナブル　左肩の炎症／痛み"
+   },
+   "roomHeadsEn": {
+    "POR": "Jrue Holiday questionable Monday at Nets with left shoulder inflammation/soreness"
+   }
+  },
+  {
    "id": "gh-20261221-curry-available-melton-out-santos-available-bucks",
    "level": "official",
    "teams": [
@@ -3317,6 +3341,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T09:21:11+09:00",
+ "updatedAt": "2026-12-21T10:21:02+09:00",
  "version": 1
 }
