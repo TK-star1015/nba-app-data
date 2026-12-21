@@ -2,6 +2,386 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261220-gossip-cooper-flagg-asks-out-48",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、48得点で50点目前に自ら交代希望　ブーイングの観客に“戻るふり”で応酬",
+      "headlineEn": "Cooper Flagg asks out on 48 points, then fake-checks back in to booing fans",
+      "summary": "クーパー・フラッグはブルズ戦で残り5分5秒、48得点の時点で自ら交代を申し出た。50点を見たかった観客のブーイングに、コートへ戻るふりをして笑いを取ったと明かした。",
+      "summaryEn": "Cooper Flagg asked to come out with 48 points and 5:05 left against Chicago, passing on a shot at 50. He said he jokingly pretended to check back in after fans booed the decision.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T13:35:00+09:00",
+      "sourceName": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/cooper-flagg-asked-out-48-points-mavericks-bulls/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-edwards-dog-shades-doncic",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "アンソニー・エドワーズ、愛犬アカウントでルカ・ドンチッチを「泣き虫」とからかう投稿",
+      "headlineEn": "Anthony Edwards shades Luka Doncic as a 'crybaby' via his dog's Instagram",
+      "summary": "レイカーズに2連敗したウルブズのアンソニー・エドワーズが、愛犬Ant Jr.のInstagramにクリスマスの写真を投稿。「泣き虫でラインマンの背番号の男には負けない」という文面で、背番号77のルカ・ドンチッチをからかったと話題になった。",
+      "summaryEn": "After two losses to the Lakers, Anthony Edwards posted Christmas photos on his dog Ant Jr.'s Instagram with a caption about not letting a 'crybaby with a lineman jersey number' get them down, widely read as a jab at No. 77 Luka Doncic.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T11:22:10+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-crybaby-anthony-edwards-seemingly-uses-his-dog-to-shade-luka-doncic-after-losing-to-lakers/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-anthony-edwards-young-fan-surprise",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズのサプライズ、後方席の少年親子がコートサイドで対面　サイン入りグッズも",
+      "headlineEn": "Anthony Edwards surprise: young fan and mother move courtside, receive signed memorabilia",
+      "summary": "後方の席にいた少年と母親がコートサイドへ移り、憧れのアンソニー・エドワーズと対面してサイン入りグッズを受け取った。心温まるサプライズに、SNSでは称賛の声が集まった。",
+      "summaryEn": "A young fan and his mother moved from seats at the back of the arena to courtside, met Anthony Edwards and received signed memorabilia. The heartwarming surprise drew praise on social media.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T10:15:35+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/minnesota-timberwolves/nba-fans-react-to-anthony-edwards-heartwarming-surprise-for-young-kid",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-lamelo-ball-gobert-locker-room",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、ロッカールームでルディ・ゴベールに熱い激励「頭を上げろ」",
+      "headlineEn": "LaMelo Ball shouts encouragement to Rudy Gobert in locker room: 'Keep your head up'",
+      "summary": "レイカーズ戦の敗戦後、ルディ・ゴベールが取材に応じるロッカールームで、画面外からラメロ・ボールが「頭を上げろ」と声をかけた。以前のタイムアウトでの叱責映像とは対照的に、味方を励ます一幕として話題になった。",
+      "summaryEn": "After the loss to the Lakers, LaMelo Ball shouted encouragement to Rudy Gobert from off camera while Gobert spoke to reporters in the locker room. The moment stood in contrast to an earlier viral clip of Ball yelling at Gobert during a timeout.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T02:30:04+09:00",
+      "sourceName": "BasketballNews",
+      "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-lamelo-ball-pays-no-attention-to-locker-room-reporters-during-his-unfiltered-message-to-rudy-gobert/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-jarrett-allen-community-award",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジャレット・アレン、地域貢献で11月のコミュニティアシスト賞　プログラム10年で学校に1万ドル寄付",
+      "headlineEn": "Jarrett Allen wins November Community Assist Award; $10,000 school grant marks program's 10th year",
+      "summary": "ジャレット・アレンは、自身の「Meals + Math」プログラム10周年を記念し、クリーブランドのマリオン・スターリング校へiPad購入のための1万ドルを寄付した。11月の地域活動が評価され、NBAケアーズのボブ・レイニア・コミュニティアシスト賞（11月）を受賞した。",
+      "summaryEn": "Jarrett Allen marked the 10th anniversary of his Meals + Math program with a $10,000 contribution to Cleveland's Marion-Sterling School to help expand its technology resources. His November community work earned him the NBA Cares Bob Lanier Community Assist Award for November 2026.",
+      "date": "2026-12-20",
+      "ts": "2026-12-20T01:17:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/jarrett-allen-cleveland-cavaliers-meals-math-10-year-anniversary-school-donation",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-chalamet-fey-snl-knicks",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ティモシー・シャラメ、SNLでティナ・フェイに謝罪　ニックス観戦の“脚広げ”騒動を再びネタに",
+      "headlineEn": "Timothee Chalamet apologizes to Tina Fey on SNL over Knicks courtside moment",
+      "summary": "俳優ティモシー・シャラメが「サタデー・ナイト・ライブ」の冒頭で、ニックス戦のコートサイドで隣のティナ・フェイの場所を取ってしまったと謝罪した。客席のフェイは「大丈夫、今夜の方がずっとひどい」と返し、隣のジェイソン・モモアを指して笑いを取った。",
+      "summaryEn": "Timothee Chalamet used his Saturday Night Live monologue to apologize to Tina Fey for crowding her space at a Knicks game. Fey, seated in the audience beside Jason Momoa, replied that tonight was much worse.",
+      "date": "2026-12-20",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/tina-fey-timothee-chalamets-knicks-apology-snl/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-darryn-peterson-canton-homecoming",
+      "level": "gossip",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ダリン・ピーターソン、地元オハイオ凱旋で家族・友人と再会へ　財団が教室の子どもたちにクリスマスギフト",
+      "headlineEn": "Darryn Peterson's Ohio homecoming includes Christmas gifts for a classroom",
+      "summary": "ユタ・ジャズのダリン・ピーターソンは20日のキャバリアーズ戦で地元オハイオに凱旋する。自身の財団は家族や友人を招くほか、支援する教室の子どもたちを招待してクリスマスギフトを贈る予定で、負傷で欠場でも交流イベントは実施される。",
+      "summaryEn": "Utah Jazz rookie Darryn Peterson returns to Ohio for the Dec. 20 game at Cleveland, with his foundation hosting family and friends. The foundation also adopted a classroom to join the event and receive Christmas gifts, and the meet-and-greet will go ahead despite his injury absence.",
+      "date": "2026-12-20",
+      "sourceName": "Canton Repository",
+      "url": "https://www.cantonrep.com/story/sports/nba/2026/12/20/darryn-peterson-family-friends-nba-journey/93147563007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-hachimura-ex-lakers-ignore",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "headline": "八村塁、ナゲッツ初戦前に元同僚オースティン・リーブスらから“無視”の洗礼　最後は笑って談笑",
+      "headlineEn": "Rui Hachimura gets the playful silent treatment from ex-Lakers teammates before Nuggets debut",
+      "summary": "ナゲッツ移籍後初戦の相手は古巣レイカーズ。試合前、八村塁がジェイク・ララビアやオースティン・リーブスにボールを渡すよう声をかけると、2人は目も合わせず無視する素振りを見せたが、最後はリーブスが追いかけてきて笑い合いながら談笑した。",
+      "summaryEn": "Hachimura's Nuggets debut came against his former Lakers. Before tip-off, Jake LaRavia and Austin Reaves playfully ignored his calls for the ball, but Reaves then chased him down and the two laughed and chatted.",
+      "date": "2026-12-20",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-ex-lakers-teammates-unfriendly-reaction-to-rui-hachimura-during-nuggets-debut/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261220-gossip-hawks-magic-scuffles",
+      "level": "gossip",
+      "teams": [
+        "ATL",
+        "ORL"
+      ],
+      "headline": "ホークス×マジック、第4Qに小競り合い3度　ウェンデル・カーターJr.退場でテクニカル6つ",
+      "headlineEn": "Hawks and Magic scuffle three times in fourth quarter; Wendell Carter Jr. ejected",
+      "summary": "ホークス対マジック戦は第4クォーターに小競り合いが3度起き、テクニカルファウルは合計6つ。ニキール・アレクサンダー＝ウォーカーがデズモンド・ベインの前で3ポイントを決めて言い合う場面もあり、ウェンデル・カーターJr.は2つ目のテクニカルで退場した。",
+      "summaryEn": "The Hawks-Magic game saw three fourth-quarter scuffles and six technical fouls in total. Nickeil Alexander-Walker jawed with Desmond Bane after hitting a three in his face, and Wendell Carter Jr. was ejected on his second technical.",
+      "date": "2026-12-20",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/hawks/onsi/key-takeaways-from-the-shorthanded-hawks-win-against-the-orlando-magic-01ma8my38fch",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261219-rss-doncic-reaves-rolling-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチとオースティン・リーブス、好調の裏にあった関係の変化　Yahooが検証",
+      "headlineEn": "Luka Doncic and Austin Reaves are rolling, but it wasn't always that way, Yahoo examines",
+      "date": "2026-12-19",
+      "time": "15:19",
+      "ts": "2026-12-19T15:19:50+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-austin-reaves-rolling-061950579.html",
+      "category": "話題",
+      "top": false,
+      "summary": "Yahooは、好調を続けるルカ・ドンチッチとオースティン・リーブスの関係について、当初から順調だったわけではない経緯を検証している。2人はティンバーウルブズ戦でもそろって高得点を記録し、レイカーズの攻撃を牽引した。",
+      "summaryEn": "Yahoo examines how Luka Doncic and Austin Reaves built their on-court chemistry, noting it was not always smooth. The pair again powered the Lakers' offense with big scoring nights against the Timberwolves."
+    },
+    {
+      "id": "gh-20261219-rss-nets-magic-trade-season-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BKN",
+        "ORL"
+      ],
+      "headline": "トレードシーズン到来、ネッツはマジックに補強の手がかりを求める可能性　Yahooが検証",
+      "headlineEn": "Trade season is upon the NBA, and the Nets could look to the Magic for more help, Yahoo examines",
+      "date": "2026-12-19",
+      "time": "15:14",
+      "ts": "2026-12-19T15:14:14+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/trade-season-upon-nba-nets-061414573.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "Yahooは、非公式のトレードシーズンが始まった今週、ネッツがマジックを迎えた試合を機に、オーランドのスター選手を巡る噂とブルックリンの補強の可能性を検証している。具体的な協議が報じられたわけではなく、見方・分析の記事である。",
+      "summaryEn": "Yahoo examines trade-season speculation around the Nets and Magic after Brooklyn hosted Orlando, noting rumors involving two Magic stars. No specific talks have been reported; the piece is analysis rather than a report of negotiations."
+    },
+    {
+      "id": "gh-20261219-rss-adou-thiero-rotation-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "アドゥ・ティエロ、自己最多11得点でローテーション定着へ　Yahooが注目",
+      "headlineEn": "Adou Thiero solidifying spot in Lakers rotation after frustrating start, Yahoo notes",
+      "date": "2026-12-19",
+      "time": "15:08",
+      "ts": "2026-12-19T15:08:30+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lakers-comer-solidifying-spot-rotation-060830554.html",
+      "category": "話題",
+      "top": false,
+      "summary": "Yahooによると、アドゥ・ティエロは19分の出場で自己最多の11得点を記録し、苦しい序盤を経てレイカーズのローテーションでの立場を固めつつある。",
+      "summaryEn": "According to Yahoo, Adou Thiero scored a career-high 11 points in 19 minutes and is solidifying his spot in the Lakers' rotation after a frustrating start."
+    },
+    {
+      "id": "gh-20261219-doncic-reaves-back-to-back-35",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチとオースティン・リーブス、2試合連続でともに35得点以上　チームメートでは約50年ぶり",
+      "headlineEn": "Luka Doncic and Austin Reaves post back-to-back 35-point games, first teammates in five decades",
+      "date": "2026-12-19",
+      "time": "15:01",
+      "ts": "2026-12-19T15:01:25+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-and-austin-reaves-become-first-teammates-in-5-decades-to-post-back-to-back-35-point-games-060125257.html",
+      "reporter": "Jack Baer",
+      "category": "話題",
+      "top": false,
+      "summary": "レイカーズのルカ・ドンチッチが42得点、オースティン・リーブスが35得点を挙げ、2人は前戦に続いてともに35得点以上を記録した。レギュラーシーズンでチームメート2人が2試合連続で35得点以上を挙げるのは約50年ぶりで、2試合とも合計77得点だった。",
+      "summaryEn": "Luka Doncic scored 42 points and Austin Reaves 35 for the Lakers, giving both at least 35 points for the second straight game. They are the first pair of teammates in five decades to each score at least 35 in consecutive regular-season games, combining for 77 points in both."
+    },
+    {
+      "id": "gh-20261219-rss-cavs-notes-mitchell-mobley-atkinson",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャバリアーズ、ドノバン・ミッチェルとエバン・モーブリーは放出せずケニー・アトキンソンHCも解任しないと他球団へ発信か／ジャレット・アレンは放出すれば市場ありとの見方",
+      "headlineEn": "Cavaliers signaling they won't trade Donovan Mitchell or Evan Mobley or fire Kenny Atkinson / Jarrett Allen would draw market if made available",
+      "date": "2026-12-19",
+      "time": "14:44",
+      "ts": "2026-12-19T14:44:14+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/cavs-notes-harden-mitchell-mobley-atkinson-allen-watson.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのブライアン・ウィンドホーストによると、不調のキャバリアーズは他球団に対し、ケニー・アトキンソンHCを解任しないこと、ドノバン・ミッチェルを放出しないこと、エバン・モーブリーを放出しないことの3点を発信しているという。SIのクリス・マニックスもミッチェルとモーブリーは移籍しないと聞いているとし、ジャレット・アレンについては放出対象になれば市場はあるものの、見返りがどうなるかは不透明だとしている。",
+      "summaryEn": "According to ESPN's Brian Windhorst, the struggling Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, not trading Donovan Mitchell and not trading Evan Mobley. SI's Chris Mannix has also heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the return package is unclear."
+    },
+    {
+      "id": "gh-20261219-trevon-brazile-right-thumb-sprain-out-lakers",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "トレボン・ブラジール、20日（日）レイカーズ戦は欠場へ　右親指捻挫",
+      "headlineEn": "Trevon Brazile out Saturday vs Lakers with right thumb sprain",
+      "date": "2026-12-19",
+      "time": "12:48",
+      "ts": "2026-12-19T12:48:50+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
+      "top": false,
+      "summary": "ナゲッツのトレボン・ブラジールは右親指捻挫のため、米土曜（日本時間20日日曜）のレイカーズ戦を欠場すると球団が発表した。18日（金）のホークス戦終盤に右手を気にしてロッカーへ下がっていた。今季は25試合に出場し平均6.1得点・4.6リバウンドを記録している。",
+      "summaryEn": "Nuggets forward Trevon Brazile will miss Saturday's game against the Lakers (Sunday JST) with a right thumb sprain, the team announced. He had checked out late against the Hawks on Thursday (Friday JST) favoring his right hand. He is averaging 6.1 points and 4.6 rebounds in 25 appearances this season."
+    },
+    {
+      "id": "gh-20261219-neemias-queta-jaylin-williams-wont-return",
+      "level": "reported",
+      "teams": [
+        "BOS",
+        "OKC"
+      ],
+      "headline": "ニーミアス・クエタ、膝を痛めてジャズ戦に戻らず途中退場／ジェイリン・ウィリアムズ、背中を痛めてホーネッツ戦に戻らず途中退場",
+      "headlineEn": "Neemias Queta will not return vs. Jazz with knee injury / Jaylin Williams does not return vs. Hornets with apparent back injury",
+      "date": "2026-12-19",
+      "time": "11:35",
+      "ts": "2026-12-19T11:35:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/neemias-queta-injury-exits-early-friday-544371",
+      "reporter": "Bobby Manning",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "セルティックスのニーミアス・クエタは膝を痛め、ジャズ戦の残りの試合には戻らないことが決まった。CLNSメディアのボビー・マニング記者が伝えた。サンダーのジェイリン・ウィリアムズもホーネッツ戦の第3クォーターに背中を痛めたとみられ、そのまま戻らなかった。いずれも診断や離脱期間はまだ示されていない。",
+      "summaryEn": "Celtics center Neemias Queta was ruled out for the remainder of Friday's game against Utah with a knee injury, Bobby Manning of CLNS Media Network reported. Thunder center Jaylin Williams also exited in the third quarter against Charlotte with an apparent back injury and did not return. No diagnosis or absence timeline has been given yet for either player.",
+      "roomHeads": {
+        "BOS": "ニーミアス・クエタ、膝を痛めてジャズ戦に戻らず途中退場",
+        "OKC": "ジェイリン・ウィリアムズ、背中を痛めてホーネッツ戦に戻らず途中退場"
+      },
+      "roomHeadsEn": {
+        "BOS": "Neemias Queta will not return vs. Jazz with knee injury",
+        "OKC": "Jaylin Williams does not return vs. Hornets with apparent back injury"
+      },
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/jaylin-williams-injury-doesnt-return-friday-544370"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-matisse-thybulle-right-knee-contusion-wont-return",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "マティス・サイブル、右膝打撲でウルブズ戦に戻らず途中退場",
+      "headlineEn": "Matisse Thybulle will not return vs. Timberwolves with right knee contusion",
+      "date": "2026-12-19",
+      "time": "11:22",
+      "ts": "2026-12-19T11:22:55+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/matisse-thybulle-knee-will-not-return-friday",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "レイカーズのマティス・サイブルはウルブズ戦の第2クォーター序盤に退き、右膝打撲のためこの試合に戻らないとレイカーズが発表した。後半はクエンティン・グライムズが代わって先発した。離脱期間は示されていない。",
+      "summaryEn": "Lakers wing Matisse Thybulle left early in the second quarter against Minnesota and will not return due to a right knee contusion, the Lakers said. Quentin Grimes started the second half in his place. No absence timeline was given."
+    },
+    {
+      "id": "gh-20261219-brandon-ingram-facial-injury-locker-room-heat",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ブランドン・イングラム、ヒート戦の前半に顔を痛めてロッカールームへ",
+      "headlineEn": "Brandon Ingram heads to locker room with apparent facial injury vs. Heat",
+      "date": "2026-12-19",
+      "time": "11:10",
+      "ts": "2026-12-19T11:10:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines",
+      "reporter": "Justin Russo",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズのブランドン・イングラムはヒート戦の前半、顔にボールを受けてロッカールームへ下がり、頭部打撲のため同試合には戻らなかった。後半開始時もコートにおらず、マックス・ストルースが第3クォーター開始から出場した。",
+      "summaryEn": "Clippers forward Brandon Ingram exited to the locker room in the first half against Miami after taking a ball to the face and did not return due to a head contusion. He was not on the floor to begin the second half, with Max Strus entering to start the third quarter.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-18/brandon-ingram-head-will-not-return-friday"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-jakob-poeltl-oblique-wont-return-warriors",
+      "level": "reported",
+      "teams": [
+        "TOR",
+        "LAC",
+        "CHA"
+      ],
+      "headline": "ヤコブ・ポエルトル、腹斜筋を痛めてウォリアーズ戦に戻らず途中退場／アイザイア・ジャクソン、頭部打撲でヒート戦に戻らず途中退場／ブランドン・ミラー、脳震盪のような症状でサンダー戦の後半開始時に不在　復帰は微妙",
+      "headlineEn": "Jakob Poeltl will not return vs. Warriors with strained oblique / Isaiah Jackson won't return vs. Heat due to head contusion / Brandon Miller questionable to return vs. Thunder with concussion-like symptoms",
+      "date": "2026-12-19",
+      "time": "10:37",
+      "ts": "2026-12-19T10:37:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news",
+      "reporter": "Michael Grange",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ラプターズのヤコブ・ポエルトルはウォリアーズ戦の前半に腹斜筋を痛め、後半に戻らないことが決まった。NBCスポーツがマイケル・グレーン記者の情報を引いて伝えた。離脱期間や復帰見通しはまだ示されていない。\nクリッパーズのアイザイア・ジャクソンはヒート戦に先発出場したが、第1クォーターに頭部打撲で退場し、そのまま試合に戻らなかった。離脱期間はまだ示されていない。\nホーネッツのブランドン・ミラーは前半を終えたものの、脳震盪のような症状のため第3クォーター開始時にコートへ戻らず、サンダー戦への復帰は微妙とされた。グラント・ウィリアムズが後半開始時のラインアップで代わりに入った。",
+      "summaryEn": "Raptors center Jakob Poeltl strained his oblique in the first half against Golden State and will not return, NBC Sports reported, citing Michael Grange. No absence timeline or return outlook has been given yet.\nClippers center Isaiah Jackson started against Miami but exited during the first quarter with a head contusion and will not return. No absence timeline has been given yet.\nHornets forward Brandon Miller finished the first half but was not on the floor to begin the third quarter against Oklahoma City due to concussion-like symptoms and is questionable to return. Grant Williams replaced him in the lineup to start the second half.",
+      "roomHeads": {
+        "TOR": "ヤコブ・ポエルトル、腹斜筋を痛めてウォリアーズ戦に戻らず途中退場",
+        "LAC": "アイザイア・ジャクソン、頭部打撲でヒート戦に戻らず途中退場",
+        "CHA": "ブランドン・ミラー、脳震盪のような症状でサンダー戦の後半開始時に不在　復帰は微妙"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jakob Poeltl will not return vs. Warriors with strained oblique",
+        "LAC": "Isaiah Jackson won't return vs. Heat due to head contusion",
+        "CHA": "Brandon Miller questionable to return vs. Thunder with concussion-like symptoms"
+      }
+    },
+    {
       "id": "gh-20261219-dillon-brooks-left-leg-locker-room",
       "level": "reported",
       "teams": [
