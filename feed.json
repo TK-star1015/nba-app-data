@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-dominick-barlow-available-hornets-illness",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ドミニク・バーロー、22日（火）ホーネッツ戦は出場可能へ　体調不良",
+   "headlineEn": "Dominick Barlow upgraded to available Monday at Hornets",
+   "date": "2026-12-22",
+   "time": "08:00",
+   "ts": "2026-12-22T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "76ersのドミニク・バーローは体調不良で出場見込み（プロバブル）とされていたが、米月曜（日本時間22日火曜）のホーネッツ戦について出場可能（アベイラブル）へ格上げされた。バーローは体調不良のため米日曜の練習を欠席していた。NBA公式インジャリーレポート（米東部時間12月21日午後6時版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "76ers forward Dominick Barlow, previously probable with an illness, has been upgraded to available for Monday's game at Charlotte (Tuesday JST). Barlow missed Sunday's practice because of the illness. The NBA's official injury report (6:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "PHI": "ドミニク・バーロー、22日（火）ホーネッツ戦は出場可能へ　体調不良"
+   },
+   "roomHeadsEn": {
+    "PHI": "Dominick Barlow upgraded to available Monday at Hornets"
+   }
+  },
+  {
    "id": "gh-20261222-claxton-essengue-available-heat",
    "level": "official",
    "teams": [
@@ -3267,6 +3291,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T07:51:57+09:00",
+ "updatedAt": "2026-12-22T08:06:27+09:00",
  "version": 1
 }
