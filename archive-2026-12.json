@@ -2,6 +2,124 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261219-dillon-brooks-left-leg-locker-room",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ディロン・ブルックス、左膝を痛めてバックス戦に戻らず途中退場",
+      "headlineEn": "Dillon Brooks will not return vs. Bucks with left knee injury",
+      "date": "2026-12-19",
+      "time": "10:32",
+      "ts": "2026-12-19T10:32:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/dillon-brooks-injury-wont-return-friday-544367",
+      "reporter": "Duane Rankin",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのディロン・ブルックスはバックス戦で左膝を痛めてロッカールームへ下がり、残りの試合には戻らないことが決まった。アリゾナ・リパブリックのデュアン・ランキン記者が伝えた。診断や離脱期間はまだ示されていない。",
+      "summaryEn": "Suns forward Dillon Brooks went back to the locker room with a left knee injury during Friday's game against Milwaukee and was ruled out for the remainder, Duane Rankin of The Arizona Republic reported. No diagnosis or absence timeline has been given yet."
+    },
+    {
+      "id": "gh-20261219-jalen-duren-out-cavaliers-right-hamstring",
+      "level": "official",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジェイレン・デューレン、19日（土）キャバリアーズ戦は欠場へ　右ハムストリングのこわばり／痛み",
+      "headlineEn": "Jalen Duren out Friday vs Cavaliers with right hamstring tightness/soreness",
+      "date": "2026-12-19",
+      "time": "10:15",
+      "ts": "2026-12-19T10:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_08_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ピストンズのジェイレン・デューレンは右ハムストリングのこわばり／痛みのため、米金曜（日本時間19日土曜）のキャバリアーズ戦について欠場（アウト）として新たに掲載された。Hoops Rumorsによると、試合前ウォームアップをこなして先発発表までされていたが、両ハムストリングの張りのため直前で欠場となり、J.B.ビッカースタッフHCは試合後に「まだ医療スタッフと話せていない」と続報はないと述べた。",
+      "summaryEn": "Pistons center Jalen Duren has been newly listed as out for Friday's game against Cleveland (Saturday JST) due to right hamstring tightness/soreness. Hoops Rumors reports he went through pregame warmups and was announced as a starter before becoming a last-minute scratch with bilateral hamstring tightness, and head coach J.B. Bickerstaff said after the game he had not yet spoken with the medical staff for an update.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-duren-heat-carter-brazile-brooks-more.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-ajay-mitchell-left-knee-locker-room",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アジェイ・ミッチェル、左膝を痛めてホーネッツ戦に戻らず途中退場",
+      "headlineEn": "Ajay Mitchell does not return vs. Hornets with apparent left knee injury",
+      "date": "2026-12-19",
+      "time": "10:08",
+      "ts": "2026-12-19T10:08:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/ajay-mitchell-injury-doesnt-return-friday-544369",
+      "reporter": "Clemente Almanza",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのアジェイ・ミッチェルはホーネッツ戦の第2クォーター残り1分14秒、接触のない場面で左膝を痛めて倒れ、スタッフに支えられてロッカールームへ下がり、そのまま戻らなかった。15分で12得点、4アシスト、2リバウンド、1スティールを記録した。マーク・デイグノートHCは試合後「続報はまだない。分かり次第伝える」と述べ、診断や離脱期間はまだ示されていない。",
+      "summaryEn": "Thunder guard Ajay Mitchell went down with a non-contact left knee injury with 1:14 left in the second quarter against Charlotte, was helped to the locker room and did not return. He finished with 12 points, four assists, two rebounds and one steal in 15 minutes. Head coach Mark Daigneault said postgame there was no update yet, and no diagnosis or absence timeline has been given.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/thunders-ajay-mitchell-suffers-apparent-left-knee-injury.html"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/288945/Ajay-Mitchell-Suffers-Non-Contact-Left-Knee-Injury"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261219-clippers-strus-lopez-dick-available-macmahon",
+      "level": "rumor",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズ、マックス・ストルース／ブルック・ロペス／グレイディ・ディックが放出候補のまま　ロペスに強い関心とマクマホン記者／アーロン・ゴードン、21日（月）ペイサーズ戦に出場予定／ブラッドリー・ビールは膝の炎症が続く",
+      "headlineEn": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest, per MacMahon / Aaron Gordon planned to be active Monday vs. Pacers; Bradley Beal still dealing with knee inflammation",
+      "date": "2026-12-19",
+      "time": "10:07",
+      "ts": "2026-12-19T10:07:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+      "reporter": "Tim MacMahon",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNのティム・マクマホン記者によると、マックス・ストルース、ブルック・ロペス、グレイディ・ディックはクリッパーズで引き続きトレード候補に残っており、ベテランセンターのロペスには強い関心が寄せられている。ライバル球団幹部は、クリッパーズが放出可能な選手全員に1巡目指名権を求めているとみている。\nクリッパーズGMのトレント・レドゥン氏は、アーロン・ゴードンが21日（月）のペイサーズ戦に出場予定だと説明した。過去数年けがを抱えながらプレーしてきたため、メディカル／パフォーマンス部門が状態を詳しく確認する。ブラッドリー・ビールは膝の炎症が続いており、今季はまだ出場していない。",
+      "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain available in Clippers trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives believe the Clippers have told teams they want first-round picks for all of their available players.\nClippers GM Trent Redden said Aaron Gordon is planned to be active for Monday's game against Indiana, though the medical and performance staff will take a close look at his health after he played through injuries the past couple of years. Bradley Beal continues to be plagued by knee inflammation and has yet to play this season.",
+      "roomHeads": {
+        "LAC": "クリッパーズ、マックス・ストルース／ブルック・ロペス／グレイディ・ディックが放出候補のまま　ロペスに強い関心とマクマホン記者／アーロン・ゴードン、21日（月）ペイサーズ戦に出場予定／ブラッドリー・ビールは膝の炎症が続く"
+      },
+      "roomHeadsEn": {
+        "LAC": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest, per MacMahon / Aaron Gordon planned to be active Monday vs. Pacers; Bradley Beal still dealing with knee inflammation"
+      }
+    },
+    {
+      "id": "gh-20261219-rss-knicks-notes-drummond-wiseman-defense",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "アンドレ・ドラモンド、直近2試合はジェームズ・ワイズマンに控えセンターの座を譲るも「出場機会を争い続ける」／マイク・ブラウンHC、ニックスのペリメーター守備に苦言",
+      "headlineEn": "Andre Drummond gives way to James Wiseman as backup center over last two games but says he is still fighting for playing time / Mike Brown criticizes Knicks' perimeter defense",
+      "date": "2026-12-19",
+      "time": "09:03",
+      "ts": "2026-12-19T09:03:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-diawara-shamet-drummond-wiseman-defense.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスのマイク・ブラウンHCは直近2試合、控えセンターにアンドレ・ドラモンドではなくジェームズ・ワイズマンを起用した。ドラモンドはワイズマンの指南役を受け入れつつ出場機会を争い続けており、ブラウンHCが起用の方針を率直に伝えてくれる点を評価している。ブラウンHCはペリカンズ戦の第3クォーターで44失点を許したペリメーター守備について、ドリブル突破を止められなかったと苦言を呈した。",
+      "summaryEn": "Knicks head coach Mike Brown has used James Wiseman instead of Andre Drummond as the backup center over the last two games. Drummond has embraced mentoring Wiseman while still fighting for playing time, and praised Brown for being upfront about his role. Brown also criticized New York's perimeter defense after the Knicks allowed 44 points in the third quarter against New Orleans, saying they could not contain dribble drives."
+    },
+    {
       "id": "gh-20261219-isaiah-joe-available-herro-levert-out",
       "level": "official",
       "teams": [
