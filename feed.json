@@ -1,6 +1,34 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-kyrie-irving-landing-spots-goodwill",
+   "level": "rumor",
+   "teams": [
+    "DAL",
+    "MIA",
+    "DET",
+    "TOR"
+   ],
+   "headline": "カイリー・アービング、放出を検討するならヒート／ピストンズ／ラプターズが移籍先候補と他球団幹部ら　大半はマーベリックスが動かすとはみず",
+   "headlineEn": "Rival executives view Heat, Pistons and Raptors as potential Kyrie Irving landing spots if Mavericks entertain offers; most don't think Dallas wants to move him",
+   "date": "2026-12-22",
+   "time": "08:11",
+   "ts": "2026-12-22T08:11:02+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
+   "reporter": "Vincent Goodwill",
+   "category": "トレード",
+   "top": false,
+   "summary": "ESPNのヴィンセント・グッドウィル記者によると、他球団の幹部らは、マーベリックスがカイリー・アービングへのトレード提示を受け付けるなら、ヒート、ピストンズ、ラプターズが移籍先候補になるとみている。ただし話を聞いた幹部の大半はダラスがアービングを動かしたいとは考えておらず、本人もマーベリックス残留を希望していると伝えた。2027-28の4240万ドルのプレーヤーオプション、3月に35歳になる年齢、負傷歴が将来を不透明にしているという。具体的な関心や協議は報じられていない。",
+   "summaryEn": "Rival executives view the Heat, Pistons and Raptors as potential landing spots for Kyrie Irving if the Mavericks were to entertain trade offers, Vincent Goodwill of ESPN reported. Most of the executives who spoke to Goodwill don't think Dallas wants to move Irving, and he has said he wants to stay with the Mavericks. His $42.4 million player option for 2027-28, age (he turns 35 in March) and injury history make his future murky. No specific interest or talks were reported.",
+   "related": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving"
+    }
+   ]
+  },
+  {
    "id": "gh-20261222-peyton-watson-out-knicks-low-back-soreness",
    "level": "official",
    "teams": [
@@ -3360,6 +3388,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:21:38+09:00",
+ "updatedAt": "2026-12-22T08:22:31+09:00",
  "version": 1
 }
