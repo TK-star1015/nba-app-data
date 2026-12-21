@@ -1,6 +1,54 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-pacers-haliburton-out-lakers-furphy-mcconnell-questionable",
+   "level": "official",
+   "teams": [
+    "IND"
+   ],
+   "headline": "タイリース・ハリバートンら4人、22日（火）レイカーズ戦は欠場　左ハムストリング肉離れほか／ジョニー・ファーフィーとT.J.・マコネルは出場微妙",
+   "headlineEn": "Tyrese Haliburton and three others out Monday vs. Lakers; Johnny Furphy and T.J. McConnell questionable",
+   "date": "2026-12-22",
+   "time": "06:00",
+   "ts": "2026-12-22T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ペイサーズは米月曜（日本時間22日火曜）のレイカーズ戦について、タイリース・ハリバートン（左ハムストリング肉離れ）、クエントン・ジャクソン（左第5中足骨骨折＝ジョーンズ骨折）、ベン・シェパード（左半月板手術）、ブレイデン・スミス（体調不良）が欠場として公式インジャリーレポートに掲載された。ジョニー・ファーフィー（左膝負傷の管理）とT.J.・マコネル（左ハムストリング負傷の管理）は出場微妙（クエスチョナブル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後4時版）に各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "The Pacers have listed Tyrese Haliburton (left hamstring strain), Quenton Jackson (left fifth metatarsal Jones fracture), Ben Sheppard (left meniscus surgery) and Braden Smith (illness) as out for Monday's game against the Lakers (Tuesday JST) on the official injury report. Johnny Furphy (left knee injury management) and T.J. McConnell (left hamstring injury management) are listed as questionable. The NBA's official injury report (4:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "IND": "タイリース・ハリバートンら4人、22日（火）レイカーズ戦は欠場　左ハムストリング肉離れほか／ジョニー・ファーフィーとT.J.・マコネルは出場微妙"
+   },
+   "roomHeadsEn": {
+    "IND": "Tyrese Haliburton and three others out Monday vs. Lakers; Johnny Furphy and T.J. McConnell questionable"
+   }
+  },
+  {
+   "id": "gh-20261222-adou-thiero-out-pacers-left-orbital-contusion",
+   "level": "official",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "アドゥ・ティエロ、22日（火）ペイサーズ戦は欠場へ格下げ　左眼窩打撲",
+   "headlineEn": "Adou Thiero downgraded to out Monday vs. Pacers with left orbital contusion",
+   "date": "2026-12-22",
+   "time": "06:00",
+   "ts": "2026-12-22T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "レイカーズのアドゥ・ティエロは左眼窩打撲のため、米月曜（日本時間22日火曜）のペイサーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後4時版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Lakers forward Adou Thiero has been downgraded from questionable to out for Monday's game against the Pacers (Tuesday JST) because of a left orbital contusion. The NBA's official injury report (4:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "LAL": "アドゥ・ティエロ、22日（火）ペイサーズ戦は欠場へ格下げ　左眼窩打撲"
+   },
+   "roomHeadsEn": {
+    "LAL": "Adou Thiero downgraded to out Monday vs. Pacers with left orbital contusion"
+   }
+  },
+  {
    "id": "gh-20261222-reaves-tatum-players-of-the-week",
    "level": "reported",
    "teams": [
@@ -3049,6 +3097,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T05:51:13+09:00",
+ "updatedAt": "2026-12-22T06:07:02+09:00",
  "version": 1
 }
