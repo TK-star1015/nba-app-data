@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-bones-hyland-out-suns-right-ankle-sprain",
+   "level": "official",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ボーンズ・ハイランド、22日（火）サンズ戦は欠場確定　右足首の捻挫",
+   "headlineEn": "Bones Hyland out Monday vs. Suns with right ankle sprain",
+   "date": "2026-12-22",
+   "time": "03:30",
+   "ts": "2026-12-22T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ティンバーウルブズのボーンズ・ハイランドは、右足首の捻挫のため米月曜（日本時間22日火曜）のサンズ戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ変更された。NBA公式インジャリーレポート（米東部時間12月21日午後1時30分版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Timberwolves guard Bones Hyland has been downgraded from questionable to out for Monday's game against the Suns (Tuesday JST) with a right ankle sprain. The NBA's official injury report (1:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MIN": "ボーンズ・ハイランド、22日（火）サンズ戦は欠場確定　右足首の捻挫"
+   },
+   "roomHeadsEn": {
+    "MIN": "Bones Hyland out Monday vs. Suns with right ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261222-nets-murphy-out-demin-probable-sharpe-doubtful-blazers",
    "level": "official",
    "teams": [
@@ -3172,6 +3196,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T03:21:52+09:00",
+ "updatedAt": "2026-12-22T03:35:51.272376+09:00",
  "version": 1
 };
