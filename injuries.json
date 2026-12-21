@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-21T09:00:00+09:00",
- "edition": "2026-12-20_07_00PM",
+ "updatedAt": "2026-12-21T09:15:00+09:00",
+ "edition": "2026-12-20_07_15PM",
  "teams": {
   "WAS": [
    {
@@ -559,6 +559,14 @@
   ],
   "GSW": [
    {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   },
+   {
     "name": "ドレイモンド・グリーン",
     "nameEn": "Draymond Green",
     "status": "Out",
@@ -585,30 +593,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ステフィン・カリー",
-    "nameEn": "Stephen Curry",
-    "status": "Questionable",
-    "reason": "Right Elbow Injury Management",
-    "reasonJa": "右肘の負傷（経過観察）",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ギー・サントス",
-    "nameEn": "Gui Santos",
-    "status": "Probable",
-    "reason": "Right Pelvic Contusion",
-    "reasonJa": "右骨盤の打撲",
-    "lastSeen": "2026-12-21"
    }
   ],
   "MIL": [
