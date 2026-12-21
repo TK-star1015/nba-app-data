@@ -3043,6 +3043,30 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261222-keegan-murray-out-magic-left-ankle",
+   "level": "official",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "キーガン・マレー、22日（火）マジック戦は欠場へ　左足首の負傷管理",
+   "headlineEn": "Keegan Murray out Tuesday at Magic with left ankle injury management",
+   "date": "2026-12-22",
+   "time": "02:45",
+   "ts": "2026-12-22T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "キングスのキーガン・マレーは、左足首の負傷管理のため米月曜（日本時間22日火曜）のマジック戦を欠場する。16日のサンダー戦で復帰した後、ペリカンズ戦とヒート戦に続く3試合連続の欠場となる。NBA公式インジャリーレポート（米東部時間12月21日午後12時45分版）に基づくもので、復帰見通しは示されていない。",
+   "summaryEn": "Kings forward Keegan Murray will miss Monday's game at Orlando (Tuesday JST) with left ankle injury management. It will be his third straight absence after the Pelicans and Heat games, following a brief return against Oklahoma City on Dec. 16. The update is based on the NBA's official injury report (12:45 p.m. ET edition, Dec. 21), which does not give a return outlook.",
+   "roomHeads": {
+    "SAC": "キーガン・マレー、22日（火）マジック戦は欠場へ　左足首の負傷管理"
+   },
+   "roomHeadsEn": {
+    "SAC": "Keegan Murray out Tuesday at Magic with left ankle injury management"
+   }
   }
  ],
  "retracted": [
@@ -3100,6 +3124,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T02:36:56+09:00",
+ "updatedAt": "2026-12-22T02:51:32+09:00",
  "version": 1
 };
