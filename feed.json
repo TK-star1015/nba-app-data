@@ -1,6 +1,33 @@
 {
  "articles": [
   {
+   "id": "gh-20261221-tyler-herro-out-warriors-javonte-green-paul-reed-available-celtics",
+   "level": "official",
+   "teams": [
+    "MIL",
+    "DET"
+   ],
+   "headline": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は欠場へ　腰椎のけいれん／ジャボンテ・グリーンとポール・リード、21日（月）セルティックス戦は出場可能へ",
+   "headlineEn": "Tyler Herro out Monday vs. Warriors with lumbar spine spasm / Javonte Green and Paul Reed available Monday vs. Celtics",
+   "date": "2026-12-21",
+   "time": "09:00",
+   "ts": "2026-12-21T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "バックスのタイラー・ヒーローは、腰椎のけいれんのため米日曜（日本時間21日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。ピストンズのジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は、同セルティックス戦について出場微妙から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月20日午後7時版）に離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Bucks guard Tyler Herro has been downgraded from questionable to out for Sunday's game against Golden State (Monday JST) with a lumbar spine spasm. Pistons forward Javonte Green (left adductor strain) and center Paul Reed (right ankle sprain) have been upgraded from questionable to available for the Celtics game. The NBA's official injury report (7:00 p.m. ET edition, Dec. 20) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MIL": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は欠場へ　腰椎のけいれん",
+    "DET": "ジャボンテ・グリーンとポール・リード、21日（月）セルティックス戦は出場可能へ"
+   },
+   "roomHeadsEn": {
+    "MIL": "Tyler Herro out Monday vs. Warriors with lumbar spine spasm",
+    "DET": "Javonte Green and Paul Reed available Monday vs. Celtics"
+   }
+  },
+  {
    "id": "gh-20261221-neemias-queta-out-pistons-tyler-herro-questionable-warriors",
    "level": "official",
    "teams": [
@@ -3247,6 +3274,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T08:21:25+09:00",
+ "updatedAt": "2026-12-21T09:05:36+09:00",
  "version": 1
 }
