@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261222-dereck-lively-full-contact-january-return",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、フルコンタクト練習を許可され1月復帰見込み／カイリー・アービングは左膝の違和感でデイ・トゥ・デイ",
+      "headlineEn": "Dereck Lively II cleared for full-contact practice, expected back in January; Kyrie Irving day-to-day with left knee discomfort",
+      "date": "2026-12-22",
+      "time": "01:59",
+      "ts": "2026-12-22T01:59:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-risacher-lively-irving-flagg-may.html",
+      "reporter": "Arthur Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスは、デレック・ライブリー2世がフルコンタクト練習とスクリメージを許可されたと発表した。復帰に向けたプロトコルを続け、1月の復帰が見込まれている。ライブリーは昨年12月に右足のシーズン終了手術を受けていた。またダスティ・メイHCは、カイリー・アービングが左膝の違和感でデイ・トゥ・デイだと明かした。",
+      "summaryEn": "The Mavericks announced Dereck Lively II has been cleared for full-contact practices and scrimmages. He will continue through the return-to-play protocol with an expected return in January, after undergoing season-ending surgery on his right foot last December. Head coach Dusty May also said Kyrie Irving is day-to-day with discomfort in his left knee."
+    },
+    {
       "id": "gh-20261222-rss-cooper-flagg-turns-20-yahoo",
       "level": "rumor",
       "provisional": true,
@@ -3056,6 +3076,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-22T00:08:20+09:00",
+  "updatedAt": "2026-12-22T02:07:26+09:00",
   "version": 1
 };
