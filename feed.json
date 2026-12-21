@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-peyton-watson-out-knicks-low-back-soreness",
+   "level": "official",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ペイトン・ワトソン、22日（火）ニックス戦は欠場へ格下げ　腰の痛み",
+   "headlineEn": "Peyton Watson downgraded to out Monday vs. Knicks with low back soreness",
+   "date": "2026-12-22",
+   "time": "08:15",
+   "ts": "2026-12-22T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "キャバリアーズのペイトン・ワトソンは、腰の痛みのため米月曜（日本時間22日火曜）のニックス戦について出場微妙（クエスチョナブル）とされていたが、欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後6時15分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Cavaliers forward Peyton Watson, previously questionable with low back soreness, has been downgraded to out for Monday's game against the Knicks (Tuesday JST). The update is based on the NBA's official injury report (6:15 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "CLE": "ペイトン・ワトソン、22日（火）ニックス戦は欠場へ格下げ　腰の痛み"
+   },
+   "roomHeadsEn": {
+    "CLE": "Peyton Watson downgraded to out Monday vs. Knicks with low back soreness"
+   }
+  },
+  {
    "id": "gh-20261222-dominick-barlow-available-hornets-illness",
    "level": "official",
    "teams": [
@@ -3336,6 +3360,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:08:59+09:00",
+ "updatedAt": "2026-12-22T08:21:38+09:00",
  "version": 1
 }
