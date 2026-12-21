@@ -3302,8 +3302,14 @@
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "ペイサーズのジョニー・ファーフィーは、右膝前十字靱帯断裂で2月8日から離脱していたが、21日（月）のクリッパーズ戦で今季初出場する見通しとなった。12月上旬からGリーグのノーブルズビル・ブルームで3試合に出場し、平均18.7分で12.0得点・5.7リバウンドを記録して復帰過程を進めてきた。リック・カーライルHCによれば、復帰直後は出場時間制限がかかる。",
-   "summaryEn": "Pacers wing Johnny Furphy is set to make his season debut Sunday against the Clippers after being out since Feb. 8 with a torn right ACL. Furphy played three games for the Noblesville Bloom in the G League in early December, averaging 12.0 points and 5.7 rebounds in 18.7 minutes as part of his recovery. Head coach Rick Carlisle said Furphy will start his season on a minutes restriction."
+   "summary": "ペイサーズのジョニー・ファーフィーは、右膝前十字靱帯断裂で2月8日から離脱していたが、21日（月）のクリッパーズ戦で今季初出場する見通しとなった。12月上旬からGリーグのノーブルズビル・ブルームで3試合に出場し、平均18.7分で12.0得点・5.7リバウンドを記録して復帰過程を進めてきた。リック・カーライルHCによれば、復帰直後は出場時間制限がかかる。NBA公式インジャリーレポート（米東部時間12月20日午後9時版）でも、復帰調整を理由にクエスチョナブルから出場可能へ格上げされた。",
+   "summaryEn": "Pacers wing Johnny Furphy is set to make his season debut Sunday against the Clippers after being out since Feb. 8 with a torn right ACL. Furphy played three games for the Noblesville Bloom in the G League in early December, averaging 12.0 points and 5.7 rebounds in 18.7 minutes as part of his recovery. Head coach Rick Carlisle said Furphy will start his season on a minutes restriction. The NBA's official injury report (9 p.m. ET edition, Dec. 20) also upgraded Furphy from questionable to available, listed under return-to-competition reconditioning.",
+   "related": [
+    {
+     "label": "NBA公式レポート",
+     "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_00PM.pdf"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -3361,6 +3367,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-21T11:05:34+09:00",
+ "updatedAt": "2026-12-21T11:06:39+09:00",
  "version": 1
 }
