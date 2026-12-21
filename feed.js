@@ -1,6 +1,30 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261222-clippers-beal-garland-out-nuggets-jackson-miller",
+      "level": "official",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ブラッドリー・ビールとダリアス・ガーランド、22日（火）ナゲッツ戦は欠場　右膝負傷の管理／休養、アイザイア・ジャクソンとジョーダン・ミラーも欠場",
+      "headlineEn": "Bradley Beal and Darius Garland out Monday vs. Nuggets (right knee injury management / rest); Isaiah Jackson and Jordan Miller also out",
+      "date": "2026-12-22",
+      "time": "05:30",
+      "ts": "2026-12-22T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "クリッパーズは米月曜（日本時間22日火曜）のナゲッツ戦について、ブラッドリー・ビールが右膝負傷の管理、ダリアス・ガーランドが休養でいずれも欠場として公式インジャリーレポートに掲載された。アイザイア・ジャクソン（体調不良）とジョーダン・ミラー（左肩回旋筋腱板の手術）も欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後3時30分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Clippers have listed Bradley Beal (right knee injury management) and Darius Garland (rest) as out for Monday's game against the Nuggets (Tuesday JST) on the official injury report. Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery) are also listed as out. The NBA's official injury report (3:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "LAC": "ブラッドリー・ビールとダリアス・ガーランド、22日（火）ナゲッツ戦は欠場　右膝負傷の管理／休養、アイザイア・ジャクソンとジョーダン・ミラーも欠場"
+      },
+      "roomHeadsEn": {
+        "LAC": "Bradley Beal and Darius Garland out Monday vs. Nuggets (right knee injury management / rest); Isaiah Jackson and Jordan Miller also out"
+      }
+    },
+    {
       "id": "gh-20261222-magic-bitadze-probably-surgery-isaac-progressing",
       "level": "reported",
       "teams": [
@@ -2999,4 +3023,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-22T05:24:44+09:00",
   "version": 1
-};
+}
+;
