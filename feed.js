@@ -1,6 +1,54 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-23",
+   "time": "08:00",
+   "ts": "2026-12-23T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261223-tre-johnson-available-raptors-right-knee-contusion",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "トレ・ジョンソン、23日（水）ラプターズ戦は出場可能へ格上げ　右膝打撲／骨挫傷",
+   "headlineEn": "Tre Johnson upgraded to available Tuesday vs. Raptors with right knee contusion/bone bruise",
+   "summary": "ウィザーズのトレ・ジョンソンは、右膝打撲／骨挫傷のため米火曜（日本時間23日水曜）のラプターズ戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月22日午後6時版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Wizards guard Tre Johnson, previously questionable with a right knee contusion/bone bruise, has been upgraded to available for Tuesday's game against the Raptors (Wednesday JST). The update is based on the NBA's official injury report (6 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "WAS": "トレ・ジョンソン、23日（水）ラプターズ戦は出場可能へ格上げ　右膝打撲／骨挫傷"
+   },
+   "roomHeadsEn": {
+    "WAS": "Tre Johnson upgraded to available Tuesday vs. Raptors with right knee contusion/bone bruise"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-23",
+   "time": "08:00",
+   "ts": "2026-12-23T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261223-hyland-shannon-questionable-bucks-edwards-divincenzo-beringer-out",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ボーンズ・ハイランドとテレンス・シャノンJr.、24日（木）バックス戦は出場微妙　右足首の捻挫／左手首打撲、アンソニー・エドワーズら3人は欠場継続",
+   "headlineEn": "Bones Hyland and Terrence Shannon Jr. questionable Wednesday at Bucks; Anthony Edwards and two others remain out",
+   "summary": "ティンバーウルブズのボーンズ・ハイランド（右足首の捻挫）は前戦の欠場から、米水曜（日本時間24日木曜）のバックス戦について出場微妙（クエスチョナブル）へ格上げされた。前戦は出場可能だったテレンス・シャノンJr.（左手首打撲）も出場微妙となり、アンソニー・エドワーズ（右膝の関節鏡手術後、1月中旬〜下旬の復帰見込み）、ドンテ・ディビンチェンゾ（右アキレス腱の修復手術後、12月末までの復帰見込み）、ジョアン・ベリンガー（左膝の捻挫）の3人は欠場が続く。NBA公式インジャリーレポート（米東部時間12月22日午後6時版）に、新たな離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Timberwolves guard Bones Hyland (right ankle sprain), out for the previous game, has been upgraded to questionable for Wednesday's game at Milwaukee (Thursday JST). Terrence Shannon Jr. (left wrist contusion), available for the previous game, is also questionable, while Anthony Edwards (right knee arthroscopy; expected back in mid-to-late January), Donte DiVincenzo (right Achilles tendon repair; expected back by the end of December) and Joan Beringer (left knee sprain) remain out. The NBA's official injury report (6 p.m. ET edition, Dec. 22) gives no new absence timeline or return outlook.",
+   "roomHeads": {
+    "MIN": "ボーンズ・ハイランドとテレンス・シャノンJr.、24日（木）バックス戦は出場微妙　右足首の捻挫／左手首打撲、アンソニー・エドワーズら3人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "MIN": "Bones Hyland and Terrence Shannon Jr. questionable Wednesday at Bucks; Anthony Edwards and two others remain out"
+   }
+  },
+  {
    "id": "gh-20261223-bucks-fire-gm-jon-horst-shams",
    "level": "reported",
    "teams": [
@@ -3372,6 +3420,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T07:53:05+09:00",
+ "updatedAt": "2026-12-23T08:07:19+09:00",
  "version": 1
 };
