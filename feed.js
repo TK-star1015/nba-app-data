@@ -1,6 +1,103 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-lebron-embiid-hukporti-out-rockets-rupert-doubtful",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズ、24日（木）ロケッツ戦は欠場へ　腰・坐骨神経痛／ジョエル・エンビード、アリエル・ハクポーティも欠場／ライアン・ルパートは出場困難",
+   "headlineEn": "LeBron James out Wednesday vs. Rockets with low back/sciatica / Joel Embiid and Ariel Hukporti also out / Rayan Rupert doubtful",
+   "date": "2026-12-23",
+   "time": "07:00",
+   "ts": "2026-12-23T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "76ersのレブロン・ジェームズは腰・坐骨神経痛のため、米水曜（日本時間24日木曜）のロケッツ戦を欠場することになった。ジョエル・エンビード（左足首の捻挫と骨挫傷、少なくとも1週間離脱して再評価の見通し）とアリエル・ハクポーティ（右アキレス腱断裂、今季絶望）も欠場し、ライアン・ルパート（私事）は出場困難（ダウトフル）とされている。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、レブロン・ジェームズの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "76ers forward LeBron James will miss Wednesday's game against the Rockets (Thursday JST) with low back/sciatica. Joel Embiid (left ankle sprain and bone bruise, out at least one week before a re-evaluation) and Ariel Hukporti (ruptured right Achilles, out for the season) are also out, while Rayan Rupert (personal reasons) is doubtful. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for James.",
+   "roomHeads": {
+    "PHI": "レブロン・ジェームズ、24日（木）ロケッツ戦は欠場へ　腰・坐骨神経痛／ジョエル・エンビード、アリエル・ハクポーティも欠場／ライアン・ルパートは出場困難"
+   },
+   "roomHeadsEn": {
+    "PHI": "LeBron James out Wednesday vs. Rockets with low back/sciatica / Joel Embiid and Ariel Hukporti also out / Rayan Rupert doubtful"
+   }
+  },
+  {
+   "id": "gh-20261223-morant-doubtful-nasal-fracture-celtics-williams-questionable-lillard-sharpe-krejci-out",
+   "level": "official",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジャ・モラント、24日（木）セルティックス戦は出場困難　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場",
+   "headlineEn": "Ja Morant doubtful Wednesday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out",
+   "date": "2026-12-23",
+   "time": "07:00",
+   "ts": "2026-12-23T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "前戦ネッツ戦で鼻の打撲により途中退場したブレイザーズのジャ・モラントは、鼻骨骨折とされ、米水曜（日本時間24日木曜）のセルティックス戦は出場困難（ダウトフル）とされている。同戦で左膝を負傷して途中退場したロバート・ウィリアムズ3世（左膝の痛み）は出場微妙（クエスチョナブル）で、デイミアン・リラード（右ふくらはぎの負傷管理）、シェイドン・シャープ（右半月板の手術）、ビト・クレイチ（左足首の骨折）は欠場する。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、モラントとウィリアムズ3世の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Trail Blazers guard Ja Morant, who left the previous game against the Nets with a nasal contusion, is listed with a nasal fracture and is doubtful for Wednesday's game at Boston (Thursday JST). Robert Williams III (left knee soreness), who also left that game with a left knee injury, is questionable, while Damian Lillard (right calf injury management), Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) are out. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for Morant or Williams.",
+   "roomHeads": {
+    "POR": "ジャ・モラント、24日（木）セルティックス戦は出場困難　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場"
+   },
+   "roomHeadsEn": {
+    "POR": "Ja Morant doubtful Wednesday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out"
+   }
+  },
+  {
+   "id": "gh-20261223-diabate-knueppel-out-magic-concussion-hamstring",
+   "level": "official",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ムサ・ディアバテ、24日（木）マジック戦は欠場へ　脳震盪のような症状／コン・カニップルも欠場　左ハムストリングの肉離れ",
+   "headlineEn": "Moussa Diabate out Wednesday at Magic with concussion-like symptoms / Kon Knueppel also out with left hamstring strain",
+   "date": "2026-12-23",
+   "time": "07:00",
+   "ts": "2026-12-23T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ホーネッツのムサ・ディアバテは脳震盪のような症状のため、米水曜（日本時間24日木曜）のマジック戦を欠場することになった。左ハムストリングの肉離れで離脱中のコン・カニップルも同戦を欠場する。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、両選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Hornets center Moussa Diabate will miss Wednesday's game at Orlando (Thursday JST) with concussion-like symptoms. Kon Knueppel, sidelined with a left hamstring strain, will also miss the game. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for either player.",
+   "roomHeads": {
+    "CHA": "ムサ・ディアバテ、24日（木）マジック戦は欠場へ　脳震盪のような症状／コン・カニップルも欠場　左ハムストリングの肉離れ"
+   },
+   "roomHeadsEn": {
+    "CHA": "Moussa Diabate out Wednesday at Magic with concussion-like symptoms / Kon Knueppel also out with left hamstring strain"
+   }
+  },
+  {
+   "id": "gh-20261223-andrew-wiggins-available-bulls-low-back-spasms",
+   "level": "official",
+   "teams": [
+    "MIA"
+   ],
+   "headline": "アンドリュー・ウィギンズ、24日（木）ブルズ戦は出場可能　腰のけいれん",
+   "headlineEn": "Andrew Wiggins available Wednesday vs. Bulls with low back spasms",
+   "date": "2026-12-23",
+   "time": "07:00",
+   "ts": "2026-12-23T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ヒートのアンドリュー・ウィギンズ（腰のけいれん）は、米水曜（日本時間24日木曜）のブルズ戦に出場可能とされた。前日のブルズ戦でも出場微妙（クエスチョナブル）から出場可能へ格上げされていた。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、それ以上の詳細は示されていない。",
+   "summaryEn": "Heat forward Andrew Wiggins (low back spasms) is available for Wednesday's game against the Bulls (Thursday JST). He had also been upgraded from questionable to available for the previous night's game against Chicago. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) gives no further detail.",
+   "roomHeads": {
+    "MIA": "アンドリュー・ウィギンズ、24日（木）ブルズ戦は出場可能　腰のけいれん"
+   },
+   "roomHeadsEn": {
+    "MIA": "Andrew Wiggins available Wednesday vs. Bulls with low back spasms"
+   },
+   "minor": true
+  },
+  {
    "id": "gh-20261223-naismith-hof-2027-candidates-rose-taurasi",
    "level": "reported",
    "teams": [],
@@ -3170,6 +3267,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T07:08:39+09:00",
+ "updatedAt": "2026-12-23T07:09:17+09:00",
  "version": 1
 };
