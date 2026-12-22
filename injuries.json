@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T03:45:00+09:00",
- "edition": "2026-12-22_01_45PM",
+ "updatedAt": "2026-12-23T04:30:00+09:00",
+ "edition": "2026-12-22_02_30PM",
  "teams": {
   "TOR": [
    {
@@ -84,14 +84,6 @@
     "status": "Questionable",
     "reason": "Right Knee Contusion / Bone Bruise",
     "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-23"
-   },
-   {
-    "name": "ウィル・ライリー",
-    "nameEn": "Will Riley",
-    "status": "Questionable",
-    "reason": "Right Toe Soreness",
-    "reasonJa": "右つま先の痛み",
     "lastSeen": "2026-12-23"
    }
   ],
