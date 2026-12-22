@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T08:45:00+09:00",
- "edition": "2026-12-21_06_45PM",
+ "updatedAt": "2026-12-22T09:00:00+09:00",
+ "edition": "2026-12-21_07_00PM",
  "teams": {
   "NYK": [
    {
@@ -294,14 +294,6 @@
     "status": "Out",
     "reason": "Bilateral Patellar Tendinopathy",
     "reasonJa": "両膝蓋腱の腱障害",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "エゴール・デミン",
-    "nameEn": "Egor Demin",
-    "status": "Probable",
-    "reason": "Right Hip Contusion",
-    "reasonJa": "右股関節の打撲",
     "lastSeen": "2026-12-22"
    }
   ],
@@ -933,6 +925,74 @@
     "lastSeen": "2026-12-22"
    }
   ],
+  "DAL": [
+   {
+    "name": "デレック・ライブリー2世",
+    "nameEn": "Dereck Lively II",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-22",
+    "outlook": "12月21日にフルコンタクト練習・スクリメージへの参加が許可されたが、復帰日は未定（マーベリックス発表）",
+    "outlookEn": "Cleared for full-contact practices and scrimmages on Dec. 21; no return date announced (Mavericks)"
+   },
+   {
+    "name": "ジェット・ハワード",
+    "nameEn": "Jett Howard",
+    "status": "Out",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "カイリー・アービング",
+    "nameEn": "Kyrie Irving",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "P.J.・ワシントン",
+    "nameEn": "P.J. Washington",
+    "status": "Out",
+    "reason": "Left Fourth Finger Sprain",
+    "reasonJa": "左薬指の捻挫",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-18"
+   },
+   {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Doubtful",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ナジ・マーシャル",
+    "nameEn": "Naji Marshall",
+    "status": "Questionable",
+    "reason": "Right Shoulder Stinger",
+    "reasonJa": "右肩のスティンガー（神経の痛み）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "セルヒオ・デ・ラレア",
+    "nameEn": "Sergio de Larrea",
+    "status": "Probable",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "HOU": [
    {
     "name": "フレッド・バンブリート",
@@ -1085,66 +1145,6 @@
     "lastSeen": "2026-12-21",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   }
-  ],
-  "DAL": [
-   {
-    "name": "デレック・ライブリー2世",
-    "nameEn": "Dereck Lively II",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-20",
-    "outlook": "12月21日にフルコンタクト練習・スクリメージへの参加が許可されたが、復帰日は未定（マーベリックス発表）",
-    "outlookEn": "Cleared for full-contact practices and scrimmages on Dec. 21; no return date announced (Mavericks)"
-   },
-   {
-    "name": "ジェット・ハワード",
-    "nameEn": "Jett Howard",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "カイリー・アービング",
-    "nameEn": "Kyrie Irving",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "P.J.・ワシントン",
-    "nameEn": "P.J. Washington",
-    "status": "Out",
-    "reason": "Left Fourth Finger Sprain",
-    "reasonJa": "左薬指の捻挫",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "セルヒオ・デ・ラレア",
-    "nameEn": "Sergio de Larrea",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Out",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "トビ・ラワル",
-    "nameEn": "Tobi Lawal",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-18"
    }
   ]
  }
