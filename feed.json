@@ -74,24 +74,6 @@
    "summaryEn": "The Bucks have decided to fire general manager Jon Horst, according to ESPN's Shams Charania. The move comes on the heels of Horst being suspended for eight-and-a-half months after Milwaukee was found guilty of circumventing the salary cap through an illegal contract agreement with Gary Trent Jr. The Bucks will launch a search for a new head of basketball operations immediately."
   },
   {
-   "id": "gh-20261223-rss-yahoo-expansion-draft-explainer",
-   "level": "rumor",
-   "provisional": true,
-   "teams": [],
-   "headline": "NBAの拡張ドラフトの仕組みをYahooが解説　プロテクト選手や提案中のルール、ラスベガスとシアトルの編成方法",
-   "headlineEn": "Yahoo explains how the NBA expansion draft works, including protected players, proposed rules and how Las Vegas and Seattle could build rosters",
-   "date": "2026-12-23",
-   "time": "07:37",
-   "ts": "2026-12-23T07:37:17+09:00",
-   "sourceName": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-draft-rules-223717112.html",
-   "reporter": "",
-   "category": "分析",
-   "top": false,
-   "summary": "Yahoo Sportsは、NBAの拡張ドラフトがどのように行われるかを解説する記事を掲載した。プロテクト選手や提案中のルールに加え、ラスベガスとシアトルがどのようにロスターを編成できるかについても触れている。",
-   "summaryEn": "Yahoo Sports published an explainer on how the NBA expansion draft works. It covers protected players and proposed rules, as well as how Las Vegas and Seattle could build their rosters."
-  },
-  {
    "id": "gh-20261223-jakob-poeltl-out-wizards-oblique",
    "level": "official",
    "teams": [
@@ -116,6 +98,24 @@
    }
   },
   {
+   "id": "gh-20261223-rss-yahoo-expansion-draft-explainer",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "NBAの拡張ドラフトの仕組みをYahooが解説　プロテクト選手や提案中のルール、ラスベガスとシアトルの編成方法",
+   "headlineEn": "Yahoo explains how the NBA expansion draft works, including protected players, proposed rules and how Las Vegas and Seattle could build rosters",
+   "date": "2026-12-23",
+   "time": "07:37",
+   "ts": "2026-12-23T07:37:17+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-draft-rules-223717112.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは、NBAの拡張ドラフトがどのように行われるかを解説する記事を掲載した。プロテクト選手や提案中のルールに加え、ラスベガスとシアトルがどのようにロスターを編成できるかについても触れている。",
+   "summaryEn": "Yahoo Sports published an explainer on how the NBA expansion draft works. It covers protected players and proposed rules, as well as how Las Vegas and Seattle could build their rosters."
+  },
+  {
    "id": "gh-20261223-dayron-sharpe-questionable-spurs-traore-out-hamstring",
    "level": "official",
    "teams": [
@@ -138,6 +138,37 @@
    "roomHeadsEn": {
     "BKN": "Day'Ron Sharpe upgraded to questionable Wednesday vs. Spurs with right hip impingement / Nolan Traore remains out with right hamstring strain, to be re-evaluated around Jan. 27"
    }
+  },
+  {
+   "id": "gh-20261223-las-vegas-expansion-formally-approved",
+   "level": "official",
+   "teams": [],
+   "headline": "NBA理事会、ラスベガス拡張を正式に全会一致で承認　ナンシー・ウォルトン・ローリー夫妻へ総額130億ドル、2029-30開始",
+   "headlineEn": "NBA Board of Governors formally and unanimously approves Las Vegas expansion franchise for Nancy Walton Laurie and Bill Laurie at $13 billion, starting in 2029-30",
+   "date": "2026-12-23",
+   "time": "07:02",
+   "ts": "2026-12-23T07:02:58+09:00",
+   "sourceName": "NBA.com",
+   "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie",
+   "reporter": "Shams Charania",
+   "category": "話題",
+   "top": true,
+   "summary": "NBA理事会は、ラスベガスの拡張フランチャイズをナンシー・ウォルトン・ローリー氏と夫のビル・ローリー氏へ正式に全会一致で承認したと、NBAが発表した。総額は拡張料105億ドルと新アリーナ25億ドルを合わせて130億ドルで、チームは2029-30シーズンに開始する。24年ぶりの拡張となる。",
+   "summaryEn": "The NBA Board of Governors has formally and unanimously approved the Las Vegas expansion franchise for Nancy Walton Laurie and her husband Bill Laurie, the NBA announced. The total cost is $13 billion — a $10.5 billion expansion fee plus $2.5 billion for a new arena — and the team will begin play in 2029-30. It is the league's first expansion in 24 years.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/nbas-board-of-governors-unanimously-approves-las-vegas-expansion-team.html"
+    },
+    {
+     "label": "Sportico",
+     "url": "https://www.sportico.com/leagues/basketball/2026/nba-las-vegas-expansion-walton-laurie-billion-1234952948/"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.ph/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
+    }
+   ]
   },
   {
    "id": "gh-20261223-lebron-embiid-hukporti-out-rockets-rupert-doubtful",
@@ -263,80 +294,6 @@
    ]
   },
   {
-   "id": "gh-20261223-knicks-active-search-mode-windhorst",
-   "level": "rumor",
-   "teams": [
-    "NYK"
-   ],
-   "headline": "ニックス、ここ数週間は選手の市場価値を積極的に探る「積極探索モード」とウィンドホースト記者",
-   "headlineEn": "Knicks have been in 'active search mode' gauging players' trade value for weeks, per Windhorst",
-   "date": "2026-12-23",
-   "sourceName": "TalkBasket",
-   "url": "https://www.talkbasket.net/235708-knicks-step-up-trade-search-after-recent-struggles",
-   "reporter": "Brian Windhorst",
-   "category": "トレード",
-   "top": false,
-   "summary": "15勝14敗と苦しむニックスは、ここ数週間、選手のトレード市場での価値を積極的に探っているとESPNのブライアン・ウィンドホースト記者が番組「First Take」で伝えた。選手を売り込んでいるわけではないが「積極探索モード」にあるとし、フロントが変化の必要性を感じている表れだとみている。具体的な協議相手や対象選手は報じられていないため噂として扱う。",
-   "summaryEn": "The struggling Knicks (15-14) have spent recent weeks actively gauging the trade value of their players, ESPN's Brian Windhorst said on First Take. He stressed New York is not shopping its players but is in 'active search mode,' suggesting the front office sees potential changes as necessary. No specific trade partners or target players were reported.",
-   "related": [
-    {
-     "label": "BasketballNews",
-     "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-brian-windhorst-gives-new-york-knicks-trade-update-after-josh-hart-warns-teammates-of-impending-moves/"
-    }
-   ]
-  },
-  {
-   "id": "gh-20261223-las-vegas-expansion-formally-approved",
-   "level": "official",
-   "teams": [],
-   "headline": "NBA理事会、ラスベガス拡張を正式に全会一致で承認　ナンシー・ウォルトン・ローリー夫妻へ総額130億ドル、2029-30開始",
-   "headlineEn": "NBA Board of Governors formally and unanimously approves Las Vegas expansion franchise for Nancy Walton Laurie and Bill Laurie at $13 billion, starting in 2029-30",
-   "date": "2026-12-23",
-   "time": "07:02",
-   "ts": "2026-12-23T07:02:58+09:00",
-   "sourceName": "NBA.com",
-   "url": "https://www.nba.com/news/nba-board-of-governors-awards-las-vegas-expansion-team-to-nancy-and-bill-laurie",
-   "reporter": "Shams Charania",
-   "category": "話題",
-   "top": true,
-   "summary": "NBA理事会は、ラスベガスの拡張フランチャイズをナンシー・ウォルトン・ローリー氏と夫のビル・ローリー氏へ正式に全会一致で承認したと、NBAが発表した。総額は拡張料105億ドルと新アリーナ25億ドルを合わせて130億ドルで、チームは2029-30シーズンに開始する。24年ぶりの拡張となる。",
-   "summaryEn": "The NBA Board of Governors has formally and unanimously approved the Las Vegas expansion franchise for Nancy Walton Laurie and her husband Bill Laurie, the NBA announced. The total cost is $13 billion — a $10.5 billion expansion fee plus $2.5 billion for a new arena — and the team will begin play in 2029-30. It is the league's first expansion in 24 years.",
-   "related": [
-    {
-     "label": "Hoops Rumors",
-     "url": "https://www.hoopsrumors.com/2026/12/nbas-board-of-governors-unanimously-approves-las-vegas-expansion-team.html"
-    },
-    {
-     "label": "Sportico",
-     "url": "https://www.sportico.com/leagues/basketball/2026/nba-las-vegas-expansion-walton-laurie-billion-1234952948/"
-    },
-    {
-     "label": "ESPN",
-     "url": "https://www.espn.ph/nba/story/_/id/50801981/nba-award-vegas-seattle-franchises-walmart-heiress-kraken-owner"
-    }
-   ]
-  },
-  {
-   "id": "gh-20261223-feature-nike-futures-league-talks-fos",
-   "level": "feature",
-   "teams": [
-    "HOU",
-    "LAL"
-   ],
-   "headline": "ナイキ、デュラントとの決裂前にFutures Leagueと1年以上協議　50対50の合弁案もあったとFront Office Sports",
-   "headlineEn": "Nike held talks with rival Futures League for over a year before Durant breakup, including 50-50 joint venture proposal, FOS reports",
-   "date": "2026-12-23",
-   "time": "05:57",
-   "ts": "2026-12-23T05:57:54+09:00",
-   "sourceName": "Front Office Sports",
-   "url": "https://frontofficesports.com/article/nike-lebron-kevin-durant-breakup/",
-   "reporter": "Ben Horney",
-   "category": "話題",
-   "top": false,
-   "summary": "Front Office Sportsによると、ナイキとユースリーグFutures Basketball Leagueは、ケビン・デュラントとの提携終了の前に1年以上にわたり提携を協議していた。リーグ側はナイキが50％を保有する合弁案や、理事会の議席、独占的なアパレルスポンサー権を含む提案を出していたという。協議はナイキ社内の部門間の意見の相違などでまとまらず、デュラントは同リーグへの関与を続ける意向とされる。",
-   "summaryEn": "According to Front Office Sports, Nike and the Futures Basketball League held talks about a potential deal for more than a year before Nike ended its partnership with Kevin Durant. The league made proposals including a 50-50 joint venture, a board seat for Nike and exclusive apparel sponsorship rights. The talks never came to terms amid disagreement between Nike divisions, and Durant intends to stick with the league."
-  },
-  {
    "id": "gh-20261223-rss-central-notes-merrill-essengue",
    "level": "rumor",
    "provisional": true,
@@ -364,6 +321,26 @@
     "CLE": "Sam Merrill may be answer to Cavaliers' starting lineup problems, local paper says",
     "CHI": "Noa Essengue back but still day-to-day"
    }
+  },
+  {
+   "id": "gh-20261223-feature-nike-futures-league-talks-fos",
+   "level": "feature",
+   "teams": [
+    "HOU",
+    "LAL"
+   ],
+   "headline": "ナイキ、デュラントとの決裂前にFutures Leagueと1年以上協議　50対50の合弁案もあったとFront Office Sports",
+   "headlineEn": "Nike held talks with rival Futures League for over a year before Durant breakup, including 50-50 joint venture proposal, FOS reports",
+   "date": "2026-12-23",
+   "time": "05:57",
+   "ts": "2026-12-23T05:57:54+09:00",
+   "sourceName": "Front Office Sports",
+   "url": "https://frontofficesports.com/article/nike-lebron-kevin-durant-breakup/",
+   "reporter": "Ben Horney",
+   "category": "話題",
+   "top": false,
+   "summary": "Front Office Sportsによると、ナイキとユースリーグFutures Basketball Leagueは、ケビン・デュラントとの提携終了の前に1年以上にわたり提携を協議していた。リーグ側はナイキが50％を保有する合弁案や、理事会の議席、独占的なアパレルスポンサー権を含む提案を出していたという。協議はナイキ社内の部門間の意見の相違などでまとまらず、デュラントは同リーグへの関与を続ける意向とされる。",
+   "summaryEn": "According to Front Office Sports, Nike and the Futures Basketball League held talks about a potential deal for more than a year before Nike ended its partnership with Kevin Durant. The league made proposals including a 50-50 joint venture, a board seat for Nike and exclusive apparel sponsorship rights. The talks never came to terms amid disagreement between Nike divisions, and Durant intends to stick with the league."
   },
   {
    "id": "gh-20261223-curry-green-horford-out-mavericks-melton-payton-questionable-bassey-probable",
@@ -567,6 +544,26 @@
    "summaryEn": "Michael Scotto reported that despite the Sacramento Kings' interest in trading for Julius Randle, the Brooklyn Nets have been reluctant to absorb Domantas Sabonis' larger contract. He noted it on SiriusXM NBA Radio's \"Deals and Dunks\" show, with no concrete progress in talks reported."
   },
   {
+   "id": "gh-20261223-jabari-smith-jr-out-not-long-udoka",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ジャバリ・スミスJr.、24日（木）76ers戦は欠場も長期離脱の見込みなしとウドカHC",
+   "headlineEn": "Jabari Smith Jr. out vs. 76ers but not expected to be sidelined long, per Ime Udoka",
+   "date": "2026-12-23",
+   "time": "02:18",
+   "ts": "2026-12-23T02:18:10+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/byvarunshankar.bsky.social/post/3n5bkodtv7i2b",
+   "reporter": "Varun Shankar",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツのジャバリ・スミスJr.は24日（木）の76ers戦を欠場するが、長期離脱は見込まれていないとイメ・ウドカHCが明かした。スティーブン・アダムスは同戦に出場する見通し。スミスJr.は21日（月）のラプターズ戦で足首を痛めて途中退場していた。",
+   "summaryEn": "Rockets forward Jabari Smith Jr. will miss Thursday's game against Philadelphia but is not expected to be sidelined long, head coach Ime Udoka said. Steven Adams will play in that game. Smith Jr. exited Monday's game against Toronto with an ankle injury."
+  },
+  {
    "id": "gh-20261223-lebron-banchero-expected-remove-futures-league-backing",
    "level": "rumor",
    "teams": [
@@ -585,6 +582,135 @@
    "top": false,
    "summary": "レブロン・ジェームズは、ナイキのユースプログラムと競合するFutures Leagueへの支援を解消し、ナイキとの関係を継続する見込みだと、関係者の話としてShams Charania記者が報じた。マジックのパオロ・バンケロも同リーグへの支援を取りやめ、ジョーダンブランドを擁するナイキとの関係を継続する見込みという。ナイキは先に、同じく同リーグへ投資していたケビン・デュラントとの提携を終了していた。",
    "summaryEn": "LeBron James is expected to remove his backing of the Futures League, which competes with Nike's youth programs, and continue his relationship with Nike, sources told Shams Charania. Orlando Magic forward Paolo Banchero is also expected to remove his backing of the league and continue with Nike, which includes his Jordan Brand deal. Nike had earlier terminated its partnership with Kevin Durant over his investment in the same league."
+  },
+  {
+   "id": "gh-20261223-knicks-active-search-mode-windhorst",
+   "level": "rumor",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックス、ここ数週間は選手の市場価値を積極的に探る「積極探索モード」とウィンドホースト記者",
+   "headlineEn": "Knicks have been in 'active search mode' gauging players' trade value for weeks, per Windhorst",
+   "date": "2026-12-23",
+   "sourceName": "TalkBasket",
+   "url": "https://www.talkbasket.net/235708-knicks-step-up-trade-search-after-recent-struggles",
+   "reporter": "Brian Windhorst",
+   "category": "トレード",
+   "top": false,
+   "summary": "15勝14敗と苦しむニックスは、ここ数週間、選手のトレード市場での価値を積極的に探っているとESPNのブライアン・ウィンドホースト記者が番組「First Take」で伝えた。選手を売り込んでいるわけではないが「積極探索モード」にあるとし、フロントが変化の必要性を感じている表れだとみている。具体的な協議相手や対象選手は報じられていないため噂として扱う。",
+   "summaryEn": "The struggling Knicks (15-14) have spent recent weeks actively gauging the trade value of their players, ESPN's Brian Windhorst said on First Take. He stressed New York is not shopping its players but is in 'active search mode,' suggesting the front office sees potential changes as necessary. No specific trade partners or target players were reported.",
+   "related": [
+    {
+     "label": "BasketballNews",
+     "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-brian-windhorst-gives-new-york-knicks-trade-update-after-josh-hart-warns-teammates-of-impending-moves/"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261222-gossip-cousins-george-karl-feud",
+   "level": "gossip",
+   "teams": [
+    "SAC",
+    "DEN"
+   ],
+   "headline": "デマーカス・カズンズと元指揮官ジョージ・カール、SNSで再び舌戦",
+   "headlineEn": "DeMarcus Cousins and ex-coach George Karl reignite feud on social media",
+   "summary": "ジョージ・カールのアカウントが「デマーカス・カズンズに同意するなんて奇妙な日だ」と投稿すると、カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カール側も「部屋の空気を吸い取ることしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
+   "summaryEn": "After George Karl's account posted that it was 'a strange day' to agree with DeMarcus Cousins, Cousins fired back: 'Even a trash can gets a steak every once in a while.' Karl's account replied that he thought Cousins only knew how to 'suck the blood out of a room,' reviving their Kings-era feud.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:58:47+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_gets_a_steak_demarcus_cousins_fires_back_at_ex_coach_george_karl_after_rare_agreement_on_nuggets/s1_17730_44747182",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-magic-johnson-christmas-tears",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "マジック・ジョンソン、子ども150人のクリスマス企画で涙「これが自分の使命」",
+   "headlineEn": "Magic Johnson tears up at Christmas event for 150 children: 'This is my purpose'",
+   "summary": "低所得地域の子ども150人を招く恒例の無料クリスマス買い物企画で、参加した少年から「地域のために良いことをし、良い人間になろうと思わせてくれる」と伝えられたマジック・ジョンソンが感極まった。財団のホリデー支援は28年で4万人超の子どもに30万点超のおもちゃや自転車を届けてきたという。",
+   "summaryEn": "At his annual free holiday shopping event for 150 children from low-income neighborhoods, Magic Johnson became emotional after a young participant said Johnson inspires him to do good for the community and be a good person. His foundation's holiday initiatives have distributed over 300,000 toys and bikes to more than 40,000 children over 28 years.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:52:40+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-magic-johnson-breaks-down-on-live-tv-during-his-massive-christmas-donation-for-families-in-need/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-siakam-reaves-flopping",
+   "level": "gossip",
+   "teams": [
+    "IND",
+    "LAL"
+   ],
+   "headline": "パスカル・シアカム、オースティン・リーブスのファウル誘いに怒り「バスケのプレーじゃない」",
+   "headlineEn": "Pascal Siakam calls out Austin Reaves' foul-baiting: 'That's not a basketball play'",
+   "summary": "レイカーズ戦の第3クォーター、オースティン・リーブスがシュートモーションで接触を誘ってファウルを得ると、パスカル・シアカムが「それはバスケのプレーじゃない」と2度叫んで抗議した。リーブスは3本のフリースローこそ得なかったが、シアカムの不満があらわになった場面だった。",
+   "summaryEn": "Early in the third quarter against the Lakers, Austin Reaves drew contact with a shooting motion and earned a foul call, prompting Pascal Siakam to bellow twice, 'That's not a basketball play.' Reaves did not get three free throws, but Siakam's frustration was plain to see.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:22:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/pascal-siakam-calls-out-austin-reaves-and-the-lakers-for-flopping",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-edwards-dog-trolls-doncic",
+   "level": "gossip",
+   "teams": [
+    "MIN",
+    "LAL"
+   ],
+   "headline": "アンソニー・エドワーズ、愛犬のアカウントでルカ・ドンチッチをからかう「泣き虫に負けない」",
+   "headlineEn": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic: 'We not gon let a crybaby get us down'",
+   "summary": "アンソニー・エドワーズが愛犬のInstagramアカウントから「アメフトのラインマンみたいな背番号の泣き虫に気分を落とされない。クリスマスの喜びを届けに来たよ」と投稿し、ルカ・ドンチッチをからかった。イマン・シャンパートはポッドキャストで「ルカも犬を飼って言い返してほしい」と煽っている。",
+   "summaryEn": "Anthony Edwards used his dog's Instagram account to troll Luka Doncic, posting: 'We not gon let a crybaby with a lineman jersey number get us down! So here to bring you some Christmas joy!' Iman Shumpert urged Doncic on his podcast to get a dog of his own and talk back.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:06:00+09:00",
+   "sourceName": "BasketballNews",
+   "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-iman-shumpert-wants-luka-doncic-to-fire-back-after-anthony-edwards-uses-his-dog-to-troll-lakers-star/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-doncic-stepback-pun",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
+   "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
+   "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
+   "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:03:50+09:00",
+   "sourceName": "Eurohoops",
+   "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
+   "level": "gossip",
+   "teams": [
+    "PHX",
+    "MIN"
+   ],
+   "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
+   "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
+   "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
+   "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T16:57:00+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
+   "genre": "キラキラ",
+   "top": false
   },
   {
    "id": "gh-20261222-hachimura-23pts-clippers-win-basketballking",
@@ -903,6 +1029,24 @@
    "roomHeadsEn": {
     "BKN": "Egor Demin upgraded to available Monday vs. Trail Blazers with right hip contusion"
    }
+  },
+  {
+   "id": "gh-20261222-gossip-hachimura-oomisoka-all-star-taikusai",
+   "level": "gossip",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁、TBS「大晦日オールスター体育祭」に2年連続参戦　12月31日放送、フリースロー新競技に挑戦",
+   "headlineEn": "Rui Hachimura to appear on TBS New Year's Eve sports festival for second straight year",
+   "summary": "八村塁が、12月31日午後5時から約7時間放送されるTBS系「大晦日オールスター体育祭」へ2年連続で参戦する。今回はフリースローの新競技に挑戦し、出演者は総勢59人と発表された。",
+   "summaryEn": "Rui Hachimura will appear on TBS's New Year's Eve All-Star Sports Festival, airing for about seven hours from 5 p.m. on December 31, for the second straight year. He will take on a new free-throw event, with 59 athletes set to appear.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00:00+09:00",
+   "sourceName": "スポーツ報知",
+   "url": "https://hochi.news/articles/20261221-OHT1T51234.html",
+   "genre": "キラキラ",
+   "top": false,
+   "pin": true
   },
   {
    "id": "gh-20261222-collin-gillespie-out-timberwolves-right-ankle-sprain",
@@ -1638,6 +1782,40 @@
    ]
   },
   {
+   "id": "gh-20261222-gossip-bronny-james-fan-photo",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ブロニー・ジェームズ、ビバリーヒルズでファンと急ぎの記念撮影　「行かなきゃ」の一言が話題に",
+   "headlineEn": "Bronny James takes quick fan photo in Beverly Hills, 'I gotta go' clip goes viral",
+   "summary": "ビバリーヒルズでファンに声をかけられたブロニー・ジェームズが、成功へのアドバイスを求められつつ「急げば」と記念撮影に応じた。すぐに「行かなきゃ」と去る様子も映ったが、ファンは親切で謙虚だったと好印象を投稿した。",
+   "summaryEn": "Bronny James, approached by a fan in Beverly Hills who asked for advice on becoming successful, agreed to a quick photo before saying 'I gotta go' and hurrying off. The fan still praised him as kind and humble in the post.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T01:55:30+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/i_gotta_go_bronny_james_seen_hurriedly_leaving_scene_after_avoiding_fan_interaction/s1_17730_44743557",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-damian-lillard-blazers-tickets",
+   "level": "gossip",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、ブレイザーズのチケット2100枚を購入し地元団体へ",
+   "headlineEn": "Damian Lillard to buy 2,100 Blazers tickets for Portland-area charities",
+   "summary": "デイミアン・リラードが、12月29日から4月7日までのブレイザーズのホーム21試合について各100枚、計2100枚のチケットを購入し、ポートランド近郊の慈善・非営利団体に提供すると発表した。「ポートランドはプレーする場所を超えた自分のコミュニティ」と語った。",
+   "summaryEn": "Damian Lillard announced he will buy 100 tickets for each of 21 Trail Blazers home games between Dec. 29 and April 7, 2,100 in all, for charitable and nonprofit organizations around Portland. 'Portland has always been more than just a place where I play basketball. It's my community,' he said.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T01:39:52+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/portland-trail-blazers/damian-lillard-blazers-ticket-announcement/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261222-rss-cooper-flagg-turns-20-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -1695,24 +1873,6 @@
    "summaryEn": "The Bulls' unexpected status as a play-in contender at 12-16, tied for eighth in the East, may make them less likely to be active ahead of the trade deadline, according to Marc Stein of The Stein Line. Chicago may be more inclined to hold onto Jalen Smith, who is extension-eligible on a $9.4 million expiring deal and averaging 12.8 points and 7.5 rebounds, and Norman Powell, who signed a two-year, $44.1 million contract with a $22.6 million team option for next season and is averaging 20.7 points. No specific talks were reported."
   },
   {
-   "id": "gh-20261222-gossip-edwards-dog-trolls-doncic",
-   "level": "gossip",
-   "teams": [
-    "MIN",
-    "LAL"
-   ],
-   "headline": "アンソニー・エドワーズ、愛犬のアカウントでルカ・ドンチッチをからかう「泣き虫に負けない」",
-   "headlineEn": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic: 'We not gon let a crybaby get us down'",
-   "summary": "アンソニー・エドワーズが愛犬のInstagramアカウントから「アメフトのラインマンみたいな背番号の泣き虫に気分を落とされない。クリスマスの喜びを届けに来たよ」と投稿し、ルカ・ドンチッチをからかった。イマン・シャンパートはポッドキャストで「ルカも犬を飼って言い返してほしい」と煽っている。",
-   "summaryEn": "Anthony Edwards used his dog's Instagram account to troll Luka Doncic, posting: 'We not gon let a crybaby with a lineman jersey number get us down! So here to bring you some Christmas joy!' Iman Shumpert urged Doncic on his podcast to get a dog of his own and talk back.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T18:06:00+09:00",
-   "sourceName": "BasketballNews",
-   "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-iman-shumpert-wants-luka-doncic-to-fire-back-after-anthony-edwards-uses-his-dog-to-troll-lakers-star/",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
    "id": "gh-20261222-gossip-aaron-gordon-no32-brother-tribute",
    "level": "gossip",
    "teams": [
@@ -1743,146 +1903,6 @@
    "sourceName": "Pro Football Network",
    "url": "https://www.profootballnetwork.com/nba/lebron-james-76ers-hornets/",
    "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-cousins-george-karl-feud",
-   "level": "gossip",
-   "teams": [
-    "SAC",
-    "DEN"
-   ],
-   "headline": "デマーカス・カズンズと元指揮官ジョージ・カール、SNSで再び舌戦",
-   "headlineEn": "DeMarcus Cousins and ex-coach George Karl reignite feud on social media",
-   "summary": "ジョージ・カールのアカウントが「デマーカス・カズンズに同意するなんて奇妙な日だ」と投稿すると、カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カール側も「部屋の空気を吸い取ることしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
-   "summaryEn": "After George Karl's account posted that it was 'a strange day' to agree with DeMarcus Cousins, Cousins fired back: 'Even a trash can gets a steak every once in a while.' Karl's account replied that he thought Cousins only knew how to 'suck the blood out of a room,' reviving their Kings-era feud.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T20:58:47+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_gets_a_steak_demarcus_cousins_fires_back_at_ex_coach_george_karl_after_rare_agreement_on_nuggets/s1_17730_44747182",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-magic-johnson-christmas-tears",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "マジック・ジョンソン、子ども150人のクリスマス企画で涙「これが自分の使命」",
-   "headlineEn": "Magic Johnson tears up at Christmas event for 150 children: 'This is my purpose'",
-   "summary": "低所得地域の子ども150人を招く恒例の無料クリスマス買い物企画で、参加した少年から「地域のために良いことをし、良い人間になろうと思わせてくれる」と伝えられたマジック・ジョンソンが感極まった。財団のホリデー支援は28年で4万人超の子どもに30万点超のおもちゃや自転車を届けてきたという。",
-   "summaryEn": "At his annual free holiday shopping event for 150 children from low-income neighborhoods, Magic Johnson became emotional after a young participant said Johnson inspires him to do good for the community and be a good person. His foundation's holiday initiatives have distributed over 300,000 toys and bikes to more than 40,000 children over 28 years.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T20:52:40+09:00",
-   "sourceName": "EssentiallySports",
-   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-magic-johnson-breaks-down-on-live-tv-during-his-massive-christmas-donation-for-families-in-need/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-siakam-reaves-flopping",
-   "level": "gossip",
-   "teams": [
-    "IND",
-    "LAL"
-   ],
-   "headline": "パスカル・シアカム、オースティン・リーブスのファウル誘いに怒り「バスケのプレーじゃない」",
-   "headlineEn": "Pascal Siakam calls out Austin Reaves' foul-baiting: 'That's not a basketball play'",
-   "summary": "レイカーズ戦の第3クォーター、オースティン・リーブスがシュートモーションで接触を誘ってファウルを得ると、パスカル・シアカムが「それはバスケのプレーじゃない」と2度叫んで抗議した。リーブスは3本のフリースローこそ得なかったが、シアカムの不満があらわになった場面だった。",
-   "summaryEn": "Early in the third quarter against the Lakers, Austin Reaves drew contact with a shooting motion and earned a foul call, prompting Pascal Siakam to bellow twice, 'That's not a basketball play.' Reaves did not get three free throws, but Siakam's frustration was plain to see.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T18:22:00+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/pascal-siakam-calls-out-austin-reaves-and-the-lakers-for-flopping",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-doncic-stepback-pun",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
-   "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
-   "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
-   "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T17:03:50+09:00",
-   "sourceName": "Eurohoops",
-   "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
-   "level": "gossip",
-   "teams": [
-    "PHX",
-    "MIN"
-   ],
-   "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
-   "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
-   "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
-   "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T16:57:00+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-hachimura-oomisoka-all-star-taikusai",
-   "level": "gossip",
-   "teams": [
-    "DEN"
-   ],
-   "headline": "八村塁、TBS「大晦日オールスター体育祭」に2年連続参戦　12月31日放送、フリースロー新競技に挑戦",
-   "headlineEn": "Rui Hachimura to appear on TBS New Year's Eve sports festival for second straight year",
-   "summary": "八村塁が、12月31日午後5時から約7時間放送されるTBS系「大晦日オールスター体育祭」へ2年連続で参戦する。今回はフリースローの新競技に挑戦し、出演者は総勢59人と発表された。",
-   "summaryEn": "Rui Hachimura will appear on TBS's New Year's Eve All-Star Sports Festival, airing for about seven hours from 5 p.m. on December 31, for the second straight year. He will take on a new free-throw event, with 59 athletes set to appear.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T09:00:00+09:00",
-   "sourceName": "スポーツ報知",
-   "url": "https://hochi.news/articles/20261221-OHT1T51234.html",
-   "genre": "キラキラ",
-   "top": false,
-   "pin": true
-  },
-  {
-   "id": "gh-20261222-gossip-bronny-james-fan-photo",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "ブロニー・ジェームズ、ビバリーヒルズでファンと急ぎの記念撮影　「行かなきゃ」の一言が話題に",
-   "headlineEn": "Bronny James takes quick fan photo in Beverly Hills, 'I gotta go' clip goes viral",
-   "summary": "ビバリーヒルズでファンに声をかけられたブロニー・ジェームズが、成功へのアドバイスを求められつつ「急げば」と記念撮影に応じた。すぐに「行かなきゃ」と去る様子も映ったが、ファンは親切で謙虚だったと好印象を投稿した。",
-   "summaryEn": "Bronny James, approached by a fan in Beverly Hills who asked for advice on becoming successful, agreed to a quick photo before saying 'I gotta go' and hurrying off. The fan still praised him as kind and humble in the post.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T01:55:30+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/i_gotta_go_bronny_james_seen_hurriedly_leaving_scene_after_avoiding_fan_interaction/s1_17730_44743557",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-damian-lillard-blazers-tickets",
-   "level": "gossip",
-   "teams": [
-    "POR"
-   ],
-   "headline": "デイミアン・リラード、ブレイザーズのチケット2100枚を購入し地元団体へ",
-   "headlineEn": "Damian Lillard to buy 2,100 Blazers tickets for Portland-area charities",
-   "summary": "デイミアン・リラードが、12月29日から4月7日までのブレイザーズのホーム21試合について各100枚、計2100枚のチケットを購入し、ポートランド近郊の慈善・非営利団体に提供すると発表した。「ポートランドはプレーする場所を超えた自分のコミュニティ」と語った。",
-   "summaryEn": "Damian Lillard announced he will buy 100 tickets for each of 21 Trail Blazers home games between Dec. 29 and April 7, 2,100 in all, for charitable and nonprofit organizations around Portland. 'Portland has always been more than just a place where I play basketball. It's my community,' he said.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T01:39:52+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/portland-trail-blazers/damian-lillard-blazers-ticket-announcement/",
-   "genre": "ほのぼの",
    "top": false
   },
   {
@@ -3420,6 +3440,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T08:07:19+09:00",
+ "updatedAt": "2026-12-23T08:07:49+09:00",
  "version": 1
 }
