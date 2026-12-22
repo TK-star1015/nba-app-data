@@ -1,6 +1,55 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-naismith-hof-2027-candidates-rose-taurasi",
+   "level": "reported",
+   "teams": [],
+   "headline": "デリック・ローズとダイアナ・タウラジ、2027年バスケットボール殿堂候補に初ノミネート　リック・カーライルHC、ダニー・エインジらも",
+   "headlineEn": "Derrick Rose and Diana Taurasi headline first-time nominees for Basketball Hall of Fame Class of 2027",
+   "date": "2026-12-23",
+   "time": "06:56",
+   "ts": "2026-12-23T06:56:33+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/naismith-basketball-hall-of-fame-announces-candidates-for-2027.html",
+   "category": "話題",
+   "top": false,
+   "summary": "ネイスミス・バスケットボール殿堂は2027年クラスの候補者リストを発表し、元MVPのデリック・ローズとWNBA元MVPのダイアナ・タウラジが初めて候補入りした。ペイサーズのリック・カーライルHC、ジャズCEOのダニー・エインジ、ショーン・ケンプ、デトレフ・シュレンプ、メッタ・サンディフォード＝アーテストらも初候補で、ブレイク・グリフィンら前回ファイナリストも名を連ねる。ファイナリストは2月に発表され、殿堂入りは2027年4月3日に発表、式典は同年8月21日にマサチューセッツ州スプリングフィールドで行われる予定。",
+   "summaryEn": "The Naismith Basketball Hall of Fame announced its eligible candidates for the Class of 2027, with former NBA MVP Derrick Rose and former WNBA MVP Diana Taurasi among the first-time nominees. Pacers head coach Rick Carlisle, Jazz CEO Danny Ainge, Shawn Kemp, Detlef Schrempf and Metta Sandiford-Artest are also first-time candidates, joining previous finalists such as Blake Griffin. Finalists will be revealed in February, inductees announced on April 3, 2027, and the enshrinement ceremony held Aug. 21, 2027, in Springfield, Massachusetts.",
+   "related": [
+    {
+     "label": "Basketball Hall of Fame",
+     "url": "https://www.hoophall.com/news/naismith-basketball-hall-of-fame-announces-eligible-candidates-for-the-class-of-2027"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261223-knicks-active-search-mode-windhorst",
+   "level": "rumor",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックス、ここ数週間は選手の市場価値を積極的に探る「積極探索モード」とウィンドホースト記者",
+   "headlineEn": "Knicks have been in 'active search mode' gauging players' trade value for weeks, per Windhorst",
+   "date": "2026-12-23",
+   "sourceName": "TalkBasket",
+   "url": "https://www.talkbasket.net/235708-knicks-step-up-trade-search-after-recent-struggles",
+   "reporter": "Brian Windhorst",
+   "category": "トレード",
+   "top": false,
+   "summary": "15勝14敗と苦しむニックスは、ここ数週間、選手のトレード市場での価値を積極的に探っているとESPNのブライアン・ウィンドホースト記者が番組「First Take」で伝えた。選手を売り込んでいるわけではないが「積極探索モード」にあるとし、フロントが変化の必要性を感じている表れだとみている。具体的な協議相手や対象選手は報じられていないため噂として扱う。",
+   "summaryEn": "The struggling Knicks (15-14) have spent recent weeks actively gauging the trade value of their players, ESPN's Brian Windhorst said on First Take. He stressed New York is not shopping its players but is in 'active search mode,' suggesting the front office sees potential changes as necessary. No specific trade partners or target players were reported.",
+   "related": [
+    {
+     "label": "BasketballNews",
+     "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-brian-windhorst-gives-new-york-knicks-trade-update-after-josh-hart-warns-teammates-of-impending-moves/"
+    }
+   ]
+  },
+  {
    "id": "gh-20261223-las-vegas-expansion-formally-approved",
    "level": "rumor",
    "teams": [],
@@ -3121,6 +3170,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T06:06:29+09:00",
+ "updatedAt": "2026-12-23T07:08:39+09:00",
  "version": 1
 };
