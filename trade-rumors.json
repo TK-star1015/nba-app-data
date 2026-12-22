@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
@@ -640,6 +640,20 @@
       "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
       "teams": [
         "NYK"
+      ]
+    },
+    {
+      "media": "HoopsHype",
+      "reporter": "Michael Scotto",
+      "date": "2026-12-23",
+      "kind": "rumor",
+      "titleJa": "キングスはランドルに関心も、ネッツはサボニスの高額契約引き受けに消極的",
+      "titleEn": "Kings interested in Randle, but Nets reluctant to absorb Sabonis' larger contract",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
+      "teams": [
+        "SAC",
+        "MIN",
+        "BKN"
       ]
     }
   ]
