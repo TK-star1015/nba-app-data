@@ -1,41 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261222-gossip-doncic-stepback-pun",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
-      "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
-      "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
-      "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
-      "date": "2026-12-22",
-      "ts": "2026-12-22T17:03:50+09:00",
-      "sourceName": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
-      "level": "gossip",
-      "teams": [
-        "PHX",
-        "MIN"
-      ],
-      "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
-      "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
-      "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
-      "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
-      "date": "2026-12-22",
-      "ts": "2026-12-22T16:57:00+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261222-hachimura-23pts-clippers-win-basketballking",
       "level": "reported",
       "teams": [
@@ -121,30 +86,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261222-johnny-furphy-available-tj-mcconnell-out-lakers",
-      "level": "official",
-      "teams": [
-        "IND"
-      ],
-      "headline": "ジョニー・ファーフィー、22日（火）レイカーズ戦は出場可能へ　左膝負傷の管理／T.J.・マコネルは左ハムストリング負傷で欠場へ格下げ",
-      "headlineEn": "Johnny Furphy upgraded to available Monday vs. Lakers; T.J. McConnell downgraded to out with left hamstring injury",
-      "date": "2026-12-22",
-      "time": "11:15",
-      "ts": "2026-12-22T11:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_09_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ペイサーズのジョニー・ファーフィーは、左膝負傷の管理のため米月曜（日本時間22日火曜）のレイカーズ戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。一方、T.J.・マコネルは左ハムストリング負傷のため出場微妙から欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後9時15分版）に、両選手の離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Pacers wing Johnny Furphy, previously questionable with left knee injury management, has been upgraded to available for Monday's game against the Lakers (Tuesday JST). T.J. McConnell, however, has been downgraded from questionable to out with a left hamstring injury. The NBA's official injury report (9:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for either player.",
-      "roomHeads": {
-        "IND": "ジョニー・ファーフィー、22日（火）レイカーズ戦は出場可能へ　左膝負傷の管理／T.J.・マコネルは左ハムストリング負傷で欠場へ格下げ"
-      },
-      "roomHeadsEn": {
-        "IND": "Johnny Furphy upgraded to available Monday vs. Lakers; T.J. McConnell downgraded to out with left hamstring injury"
-      }
-    },
-    {
       "id": "gh-20261222-ja-morant-nasal-contusion-questionable-return-nets",
       "level": "reported",
       "teams": [
@@ -168,6 +109,30 @@ window.NBA_FEED = {
           "url": "https://www.rotowire.com/basketball/headlines/ja-morant-injury-wont-return-monday-544939"
         }
       ]
+    },
+    {
+      "id": "gh-20261222-johnny-furphy-available-tj-mcconnell-out-lakers",
+      "level": "official",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ジョニー・ファーフィー、22日（火）レイカーズ戦は出場可能へ　左膝負傷の管理／T.J.・マコネルは左ハムストリング負傷で欠場へ格下げ",
+      "headlineEn": "Johnny Furphy upgraded to available Monday vs. Lakers; T.J. McConnell downgraded to out with left hamstring injury",
+      "date": "2026-12-22",
+      "time": "11:15",
+      "ts": "2026-12-22T11:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_09_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズのジョニー・ファーフィーは、左膝負傷の管理のため米月曜（日本時間22日火曜）のレイカーズ戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。一方、T.J.・マコネルは左ハムストリング負傷のため出場微妙から欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後9時15分版）に、両選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Pacers wing Johnny Furphy, previously questionable with left knee injury management, has been upgraded to available for Monday's game against the Lakers (Tuesday JST). T.J. McConnell, however, has been downgraded from questionable to out with a left hamstring injury. The NBA's official injury report (9:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for either player.",
+      "roomHeads": {
+        "IND": "ジョニー・ファーフィー、22日（火）レイカーズ戦は出場可能へ　左膝負傷の管理／T.J.・マコネルは左ハムストリング負傷で欠場へ格下げ"
+      },
+      "roomHeadsEn": {
+        "IND": "Johnny Furphy upgraded to available Monday vs. Lakers; T.J. McConnell downgraded to out with left hamstring injury"
+      }
     },
     {
       "id": "gh-20261222-tobias-harris-back-to-back-restriction-not-long",
@@ -1142,6 +1107,41 @@ window.NBA_FEED = {
       "top": false,
       "summary": "12勝16敗で東地区8位タイにつけ、プレーイン圏内を争うブルズは、トレード期限前に積極的に動く可能性が低くなっているとThe Stein Lineのマーク・スタイン記者が伝えた。契約状況から放出候補と見られてきたジェイレン・スミス（年俸940万ドルの満期契約、延長対象、平均12.8得点・7.5リバウンド）とノーマン・パウエル（2年4410万ドル、来季2260万ドルのチームオプション、平均20.7得点）の保持に傾いているという。具体的な協議は報じられていないため噂とする。",
       "summaryEn": "The Bulls' unexpected status as a play-in contender at 12-16, tied for eighth in the East, may make them less likely to be active ahead of the trade deadline, according to Marc Stein of The Stein Line. Chicago may be more inclined to hold onto Jalen Smith, who is extension-eligible on a $9.4 million expiring deal and averaging 12.8 points and 7.5 rebounds, and Norman Powell, who signed a two-year, $44.1 million contract with a $22.6 million team option for next season and is averaging 20.7 points. No specific talks were reported."
+    },
+    {
+      "id": "gh-20261222-gossip-doncic-stepback-pun",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
+      "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
+      "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
+      "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
+      "date": "2026-12-22",
+      "ts": "2026-12-22T17:03:50+09:00",
+      "sourceName": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
+      "level": "gossip",
+      "teams": [
+        "PHX",
+        "MIN"
+      ],
+      "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
+      "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
+      "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
+      "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
+      "date": "2026-12-22",
+      "ts": "2026-12-22T16:57:00+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261222-gossip-bronny-james-fan-photo",
@@ -2221,103 +2221,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261220-hachimura-nuggets-debut-9pts-lakers-loss",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、ナゲッツデビュー戦は先発で9得点・6リバウンド　古巣レイカーズに106-114で敗れる",
-      "headlineEn": "Rui Hachimura posts 9 points and 6 rebounds in Nuggets debut start, Denver falls 114-106 to Lakers",
-      "date": "2026-12-20",
-      "time": "14:09",
-      "ts": "2026-12-20T14:09:11+09:00",
-      "sourceName": "日刊スポーツ",
-      "url": "https://www.nikkansports.com/sports/news/202612200000562.html",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "クリッパーズからナゲッツへ移籍した八村塁は、20日（日）の古巣レイカーズ戦に先発出場して新天地デビューを果たし、9得点・6リバウンドを記録した。フィールドゴールは10本中4本、3ポイントは4本中1本で、ナゲッツは106-114で敗れた。八村は加入後初めての取材で、シューティングやリバウンド、ニコラ・ヨキッチとの連係が期待されていると語った。",
-      "summaryEn": "Rui Hachimura started in his Nuggets debut against his former team, the Lakers, on Sunday and finished with 9 points and 6 rebounds on 4-of-10 shooting, including 1-of-4 from three, as Denver lost 114-106. In his first media availability since the trade, Hachimura said the Nuggets expect shooting, rebounding and chemistry with Nikola Jokic from him."
-    },
-    {
-      "id": "gh-20261220-hachimura-nuggets-debut-starter-holiday-return",
-      "level": "reported",
-      "teams": [
-        "DEN",
-        "POR"
-      ],
-      "headline": "八村塁、ナゲッツデビュー戦で先発出場　アーロン・ゴードンの位置に入る／ジュルー・ホリデー、左肩の肉離れから5試合ぶりに復帰",
-      "headlineEn": "Rui Hachimura starts in Nuggets debut, taking Aaron Gordon's spot / Jrue Holiday returns after missing five games with left shoulder strain",
-      "date": "2026-12-20",
-      "time": "14:00",
-      "ts": "2026-12-20T14:00:14+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-hachimura-kuminga-hardy-holiday.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "八村塁はクリッパーズとのトレードで加入した3選手が初めて揃ったレイカーズ戦で、アーロン・ゴードンの位置に入って先発出場した。八村は今季レイカーズで出場した22試合すべてで先発していた。ジュルー・ホリデーは左肩の肉離れで5試合を欠場した後、ホーネッツ戦で復帰し、ベンチから34分出場して9得点・9リバウンド・6アシストを記録した。",
-      "summaryEn": "Rui Hachimura took over Aaron Gordon's spot in the starting lineup as Denver played its first game with the three new additions from the Clippers trade. Hachimura had started all 22 games he played for the Lakers this season. Jrue Holiday returned against Charlotte after missing five games with a strained left shoulder, posting nine points, nine rebounds and six assists in 34 minutes off the bench.",
-      "roomHeads": {
-        "DEN": "八村塁、ナゲッツデビュー戦で先発出場　アーロン・ゴードンの位置に入る",
-        "POR": "ジュルー・ホリデー、左肩の肉離れから5試合ぶりに復帰"
-      },
-      "roomHeadsEn": {
-        "DEN": "Rui Hachimura starts in Nuggets debut, taking Aaron Gordon's spot",
-        "POR": "Jrue Holiday returns after missing five games with left shoulder strain"
-      }
-    },
-    {
-      "id": "gh-20261220-bucks-evaluating-horst-future-interim-gm",
-      "level": "reported",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "バックス、ジョン・ホーストGMの去就を含めバスケットボール部門の体制を評価中　暫定GMは来週中にも決まる見通しとShams Charania記者ら",
-      "headlineEn": "Bucks evaluating basketball leadership structure, including GM Jon Horst's job status, with interim GM expected within next week, per Shams Charania and Marc Stein",
-      "date": "2026-12-20",
-      "time": "12:40",
-      "ts": "2026-12-20T12:40:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/bucks-evaluating-future-of-general-manager-jon-horst.html",
-      "reporter": "Shams Charania",
-      "category": "話題",
-      "top": false,
-      "summary": "サラリーキャップ回避の処分で8.5か月の職務停止を受けたジョン・ホーストGMについて、バックスは本人の去就を含めバスケットボール部門の体制を評価し、暫定GMの選定を進めているとShams Charania記者が報じた。Marc Stein記者によると、オーナー側は来週中にも暫定GMを置く見通しで、バスケットボール部門責任者の新設にも強い意向があるという。戦略・アナリティクス担当のSamer Jassar氏は役割拡大が見込まれ、アドバイザーのロッド・ソーン氏が限定的な暫定役を担う可能性も伝えられている。",
-      "summaryEn": "The Bucks are evaluating their basketball leadership structure, including the job status of GM Jon Horst, who received an 8.5-month suspension in the salary-cap circumvention case, as they prepare to appoint an interim GM, Shams Charania reported. Marc Stein reported ownership is expected to have an interim GM in place within the next week and strongly believes in creating a head of basketball operations role. Director of basketball strategy and analytics Samer Jassar is considered likely to have an elevated role, while advisor Rod Thorn could assume a limited caretaker role."
-    },
-    {
-      "id": "gh-20261220-goga-bitadze-left-shoulder-strain-hawks",
-      "level": "reported",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ゴガ・ビターゼ、20日（日）ホークス戦で左肩肉離れにより途中退場　オーランド帰還後に再評価へ",
-      "headlineEn": "Goga Bitadze exits vs. Hawks with left shoulder strain, to be re-evaluated in Orlando",
-      "date": "2026-12-20",
-      "time": "11:18",
-      "ts": "2026-12-20T11:18:25+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/goga-bitadze-shoulder-will-not-return-vs-hawks",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マジックのゴガ・ビターゼは20日（日）のホークス戦、第4クォーター残り10分29秒に左肩を肉離れし、そのまま戻らなかった。チームPRが発表し、オーランドへ帰還した後に再評価を受ける予定。先発出場し、退場までに12リバウンドを記録していた。現地20日（日）に左肩のMRI検査を受ける予定で、本人は試合直後、重症度は分からないと話した（Hoops Rumors、オーランド・センチネルのジェイソン・ビード記者発）。",
-      "summaryEn": "Magic center Goga Bitadze suffered a left shoulder strain with 10:29 left in the fourth quarter against the Hawks on Sunday (JST) and did not return. The team announced he will be re-evaluated when Orlando returns home. He had grabbed 12 rebounds as a starter before exiting. He is scheduled for an MRI on his left shoulder on Sunday local time and said immediately after the game that he did not know how serious it was, per Jason Beede of The Orlando Sentinel via Hoops Rumors.",
-      "related": [
-        {
-          "label": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/19/goga-bitadze-has-suffered-a-left-shoulder-strain-tonight-at-atlanta/93316019007/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/magics-goga-bitadze-to-undergo-mri-for-shoulder-injury.html"
-        }
-      ]
-    },
-    {
       "id": "gh-20261220-bucks-salary-cap-circumvention-trent-picks-horst",
       "level": "official",
       "teams": [
@@ -2353,30 +2256,6 @@ window.NBA_FEED = {
           "url": "https://www.hoopsrumors.com/2026/12/more-notes-on-bucks-circumventing-salary-cap-to-sign-trent.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261220-gordon-out-ingram-jackson-niederhauser-questionable-pacers",
-      "level": "official",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "アーロン・ゴードン、21日（月）ペイサーズ戦は欠場　復帰に向けた調整のため出場予定から転換／ブランドン・イングラムとアイザイア・ジャクソンは頭部打撲でクエスチョナブル／ヤニック・ニーダーハウザーも右つま先負傷でクエスチョナブル",
-      "headlineEn": "Aaron Gordon out Monday vs. Pacers for return-to-competition reconditioning, reversing expected debut / Brandon Ingram and Isaiah Jackson questionable with head contusions / Yanic Konan Niederhauser questionable with right toe injury",
-      "date": "2026-12-20",
-      "time": "10:15",
-      "ts": "2026-12-20T10:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_08_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "クリッパーズのアーロン・ゴードンは、米日曜（日本時間21日月曜）のペイサーズ戦について、復帰に向けた調整（リコンディショニング）のため欠場（アウト）と掲載された。21日ペイサーズ戦に出場予定と報じられていたが、NBA公式インジャリーレポート（米東部時間12月19日午後8時15分版）では欠場に転じ、復帰時期は示されていない。\nブランドン・イングラムとアイザイア・ジャクソンは、いずれも頭部打撲のため同ペイサーズ戦は出場微妙（クエスチョナブル）と掲載された。両選手は19日（土）のヒート戦で頭部を痛めて途中退場していた。\nヤニック・ニーダーハウザーは右つま先の負傷のため同ペイサーズ戦は出場微妙（クエスチョナブル）と掲載された。前回掲載時は欠場（アウト）で、出場可否は格上げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Clippers forward Aaron Gordon is listed as out for Sunday's game against the Pacers (Monday JST) for return-to-competition reconditioning. Gordon had been reported as expected to play against Indiana, but the NBA's official injury report (8:15 p.m. ET edition, Dec. 19) lists him as out, with no return timeline given.\nBrandon Ingram and Isaiah Jackson are both listed as questionable for the Pacers game with head contusions. Both left Saturday's game against the Heat (JST) after head injuries.\nYanic Konan Niederhauser is listed as questionable for the Pacers game with a right toe injury, an upgrade from his previous out listing. The official report does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "LAC": "アーロン・ゴードン、21日（月）ペイサーズ戦は欠場　復帰に向けた調整のため出場予定から転換／ブランドン・イングラムとアイザイア・ジャクソンは頭部打撲でクエスチョナブル／ヤニック・ニーダーハウザーも右つま先負傷でクエスチョナブル"
-      },
-      "roomHeadsEn": {
-        "LAC": "Aaron Gordon out Monday vs. Pacers for return-to-competition reconditioning, reversing expected debut / Brandon Ingram and Isaiah Jackson questionable with head contusions / Yanic Konan Niederhauser questionable with right toe injury"
-      }
     },
     {
       "id": "gh-20261220-curry-green-melton-santos-questionable-bucks-butler-moody-porzingis-out",
