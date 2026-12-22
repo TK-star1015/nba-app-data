@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-hachimura-23pts-clippers-win-basketballking",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁、古巣クリッパーズ戦でチーム最多23得点　ナゲッツ移籍後初勝利に貢献",
+   "headlineEn": "Rui Hachimura scores team-high 23 against former team Clippers as Nuggets get first win since trade",
+   "date": "2026-12-22",
+   "time": "15:11",
+   "ts": "2026-12-22T15:11:00+09:00",
+   "sourceName": "バスケットボールキング",
+   "url": "https://article.auone.jp/908f2700-1d8c-4d76-8cb5-588f64837154",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "八村塁は22日（火）の古巣クリッパーズ戦に先発し、22分21秒の出場で3ポイント4本を含むチーム最多23得点・4リバウンド・2アシストを記録した。ナゲッツは126-88で快勝し、八村らの加入後3戦目で初白星を挙げた。第1クォーターだけで13得点を挙げ、チームの12-0の好発進をけん引した。",
+   "summaryEn": "Rui Hachimura started against his former team, the Clippers, on Tuesday and posted a team-high 23 points with four three-pointers, four rebounds and two assists in 22 minutes. Denver won 126-88 for its first victory in three games since Hachimura arrived. He scored 13 points in the first quarter alone to fuel a 12-0 opening run."
+  },
+  {
    "id": "gh-20261222-josh-hart-knicks-trades-will-be-made",
    "level": "reported",
    "teams": [
@@ -3110,6 +3130,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T14:21:41+09:00",
+ "updatedAt": "2026-12-22T15:34:27+09:00",
  "version": 1
 }
