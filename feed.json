@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-will-riley-available-raptors-right-toe-tre-johnson-questionable",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "ウィル・ライリー、23日（水）ラプターズ戦は出場可能　右足指の痛みから格上げ／トレ・ジョンソンは出場微妙のまま",
+   "headlineEn": "Will Riley available Wednesday vs. Raptors after right toe soreness; Tre Johnson remains questionable",
+   "date": "2026-12-23",
+   "time": "04:30",
+   "ts": "2026-12-23T04:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウィザーズのウィル・ライリーは、右足指の痛みで出場微妙（クエスチョナブル）とされていた米火曜（日本時間23日水曜）のラプターズ戦について、出場可能（アベイラブル）に格上げされた。トレ・ジョンソン（右膝打撲／骨挫傷）は出場微妙のままで、ジャスティン・シャンパニーら3人の欠場も変わっていない。NBA公式インジャリーレポート（米東部時間12月22日午後2時30分版）に、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Wizards forward Will Riley has been upgraded from questionable to available for Tuesday's game against the Raptors (Wednesday JST) after being listed with right toe soreness. Tre Johnson (right knee contusion/bone bruise) remains questionable, and Justin Champagnie is among three Wizards still listed as out. The NBA's official injury report (2:30 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "WAS": "ウィル・ライリー、23日（水）ラプターズ戦は出場可能　右足指の痛みから格上げ／トレ・ジョンソンは出場微妙のまま"
+   },
+   "roomHeadsEn": {
+    "WAS": "Will Riley available Wednesday vs. Raptors after right toe soreness; Tre Johnson remains questionable"
+   }
+  },
+  {
    "id": "gh-20261223-nets-recall-saraf-powell-gleague",
    "level": "reported",
    "teams": [
@@ -3130,6 +3154,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T04:06:40+09:00",
+ "updatedAt": "2026-12-23T04:36:26+09:00",
  "version": 1
 }
