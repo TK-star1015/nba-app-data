@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22T10:00:00+09:00",
- "edition": "2026-12-21_08_00PM",
+ "updatedAt": "2026-12-22T11:00:00+09:00",
+ "edition": "2026-12-21_09_00PM",
  "teams": {
   "NYK": [
    {
@@ -627,14 +627,6 @@
     "reason": "Right Calf Contusion",
     "reasonJa": "右ふくらはぎの打撲",
     "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "マティス・サイブル",
-    "nameEn": "Matisse Thybulle",
-    "status": "Questionable",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-22"
    }
   ],
   "DEN": [
