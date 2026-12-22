@@ -1,6 +1,57 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-gossip-edwards-dog-trolls-doncic",
+   "level": "gossip",
+   "teams": [
+    "MIN",
+    "LAL"
+   ],
+   "headline": "アンソニー・エドワーズ、愛犬のアカウントでルカ・ドンチッチをからかう「泣き虫に負けない」",
+   "headlineEn": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic: 'We not gon let a crybaby get us down'",
+   "summary": "アンソニー・エドワーズが愛犬のInstagramアカウントから「アメフトのラインマンみたいな背番号の泣き虫に気分を落とされない。クリスマスの喜びを届けに来たよ」と投稿し、ルカ・ドンチッチをからかった。イマン・シャンパートはポッドキャストで「ルカも犬を飼って言い返してほしい」と煽っている。",
+   "summaryEn": "Anthony Edwards used his dog's Instagram account to troll Luka Doncic, posting: 'We not gon let a crybaby with a lineman jersey number get us down! So here to bring you some Christmas joy!' Iman Shumpert urged Doncic on his podcast to get a dog of his own and talk back.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:06:00+09:00",
+   "sourceName": "BasketballNews",
+   "url": "https://www.basketballnews.com/news/basketballnews-nba-active-news-iman-shumpert-wants-luka-doncic-to-fire-back-after-anthony-edwards-uses-his-dog-to-troll-lakers-star/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-aaron-gordon-no32-brother-tribute",
+   "level": "gossip",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "アーロン・ゴードン、クリッパーズで背番号32を継続　亡き兄ドリューへの追悼が理由",
+   "headlineEn": "Aaron Gordon keeps No. 32 with Clippers as tribute to late brother Drew",
+   "summary": "クリッパーズに移籍したアーロン・ゴードンが、ブレイク・グリフィンが長年着けた背番号32を着けることにファンから批判が出た。だが32は2024年に交通事故で亡くなった兄ドリューが現役を通して着けた番号で、父と姉も着けた家族の番号。球団側はグリフィンも事情を知っていると説明した。",
+   "summaryEn": "Fans initially criticized Aaron Gordon for wearing No. 32 with the Clippers, the number Blake Griffin wore for nearly a decade. But 32 was worn throughout his career by Gordon's brother Drew, who died in a 2024 crash, as well as by their father and sister. The Clippers said Griffin was aware of the reason.",
+   "date": "2026-12-22",
+   "sourceName": "USA TODAY",
+   "url": "https://www.usatoday.com/story/sports/nba/clippers/2026/12/21/aaron-gordon-blake-griffin-clippers/93341001007/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-lebron-early-exit-hornets",
+   "level": "gossip",
+   "teams": [
+    "PHI",
+    "CHA"
+   ],
+   "headline": "レブロン・ジェームズ、ホーネッツ戦の終了前にロッカーへ　取材も断りファンから批判",
+   "headlineEn": "LeBron James heads to locker room before final buzzer vs. Hornets, declines to speak to reporters",
+   "summary": "76ersがホーネッツに107-96で敗れた試合で、レブロン・ジェームズは試合終了の数秒前にコートを離れてロッカールームへ向かい、試合後の取材も断った。直近6試合で5敗と苦しむチーム状況もあり、ファンからは「見栄えが悪い」と批判が集まった。",
+   "summaryEn": "LeBron James left the court and headed to the locker room seconds before the final buzzer of the 76ers' 107-96 loss to the Hornets, then declined to speak to reporters. With Philadelphia having lost five of its last six games, fans called the early exit a bad look.",
+   "date": "2026-12-22",
+   "sourceName": "Pro Football Network",
+   "url": "https://www.profootballnetwork.com/nba/lebron-james-76ers-hornets/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
    "id": "gh-20261223-curry-green-horford-out-mavericks-melton-payton-questionable-bassey-probable",
    "level": "official",
    "teams": [
@@ -3266,6 +3317,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T05:21:50+09:00",
+ "updatedAt": "2026-12-23T05:23:21+09:00",
  "version": 1
 };
