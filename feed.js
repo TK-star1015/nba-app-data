@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261222-klay-thompson-3000th-three-pointer",
+   "level": "reported",
+   "teams": [
+    "MIA",
+    "CHI"
+   ],
+   "headline": "クレイ・トンプソン、通算3,000本目の3P到達　カリー／ハーデンに次ぐ史上3人目",
+   "headlineEn": "Klay Thompson hits 3,000th career 3-pointer, joining Curry and Harden",
+   "date": "2026-12-22",
+   "time": "12:15",
+   "ts": "2026-12-22T12:15:00+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-hits-3000th-career-3-pointer-while-powering-heat-past-bulls-joining-only-stephen-curry-and-james-harden-031500340.html",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "ヒートのクレイ・トンプソンがブルズ戦で通算3,000本目の3ポイントシュートを決め、ステフィン・カリーとジェームズ・ハーデンに次ぐ史上3人目の到達者となった。トンプソンは今季すでにレイ・アレンを抜いて通算3P成功数で歴代3位に立っていた。",
+   "summaryEn": "Heat guard Klay Thompson hit the 3,000th 3-pointer of his career against the Bulls, joining Stephen Curry and James Harden as the only players to reach the mark. Thompson had already passed Ray Allen earlier this season to move into third place on the NBA's all-time 3-pointers list."
+  },
+  {
    "id": "gh-20261222-jaylen-wells-neck-doubtful-return-pelicans",
    "level": "reported",
    "teams": [
@@ -3067,6 +3087,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T11:36:49+09:00",
+ "updatedAt": "2026-12-22T12:21:27+09:00",
  "version": 1
 };
