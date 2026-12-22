@@ -2,6 +2,204 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261221-green-out-santos-probable-bucks",
+      "level": "official",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、21日（月）バックス戦は欠場へ格下げ　左腹部の負傷管理／ギー・サントスは出場濃厚へ格上げ　右骨盤打撲",
+      "headlineEn": "Draymond Green downgraded to out Monday at Bucks with left abdominal injury management; Gui Santos upgraded to probable with right pelvic contusion",
+      "date": "2026-12-21",
+      "time": "03:45",
+      "ts": "2026-12-21T03:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのドレイモンド・グリーンは、米日曜（日本時間21日月曜）のバックス戦について欠場（アウト）と掲載された。左腹部の負傷管理で、NBA公式インジャリーレポート（米東部時間12月20日午後1時45分版）でクエスチョナブルから格下げとなった。一方、ギー・サントスは右骨盤打撲でクエスチョナブルから出場濃厚（プロバブル）へ格上げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Warriors forward Draymond Green is listed as out for Sunday's game at Milwaukee (Monday JST). Green, dealing with left abdominal injury management, was downgraded from questionable in the NBA's official injury report (1:45 p.m. ET edition, Dec. 20). Gui Santos was upgraded from questionable to probable with a right pelvic contusion. The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "GSW": "ドレイモンド・グリーン、21日（月）バックス戦は欠場へ格下げ　左腹部の負傷管理／ギー・サントスは出場濃厚へ格上げ　右骨盤打撲"
+      },
+      "roomHeadsEn": {
+        "GSW": "Draymond Green downgraded to out Monday at Bucks with left abdominal injury management; Gui Santos upgraded to probable with right pelvic contusion"
+      }
+    },
+    {
+      "id": "gh-20261221-duren-out-celtics-right-hamstring",
+      "level": "official",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジェイレン・デューレン、21日（月）セルティックス戦は欠場へ格下げ　右ハムストリングのこわばり／痛み",
+      "headlineEn": "Jalen Duren downgraded to out Monday vs. Celtics with right hamstring tightness/soreness",
+      "date": "2026-12-21",
+      "time": "03:30",
+      "ts": "2026-12-21T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ピストンズのジェイレン・デューレンは、米日曜（日本時間21日月曜）のセルティックス戦について欠場（アウト）と掲載された。右ハムストリングのこわばり／痛みで、NBA公式インジャリーレポート（米東部時間12月20日午後1時30分版）でクエスチョナブルから格下げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Pistons center Jalen Duren is listed as out for Sunday's game against the Celtics (Monday JST). Duren, dealing with right hamstring tightness/soreness, was downgraded from questionable in the NBA's official injury report (1:30 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "DET": "ジェイレン・デューレン、21日（月）セルティックス戦は欠場へ格下げ　右ハムストリングのこわばり／痛み"
+      },
+      "roomHeadsEn": {
+        "DET": "Jalen Duren downgraded to out Monday vs. Celtics with right hamstring tightness/soreness"
+      }
+    },
+    {
+      "id": "gh-20261221-divincenzo-full-practice",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ドンテ・ディビンチェンゾ、右アキレス腱断裂からの復帰へ練習にフル参加　クリス・フィンチHCが明かす、復帰は年末年始前後の見込み",
+      "headlineEn": "Donte DiVincenzo full participant in practice in return from right Achilles tear, per Chris Finch",
+      "date": "2026-12-21",
+      "time": "03:22",
+      "ts": "2026-12-21T03:22:11+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/donte-divincenzo-achilles-practiced-sunday",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズのクリス・フィンチHCは、右アキレス腱断裂から復帰を目指すドンテ・ディビンチェンゾが、米日曜朝（日本時間21日月曜未明）の練習に制限なくフル参加したと明かした。復帰は年末年始の前後が見込まれており、実戦復帰には調整期間が必要とみられる。",
+      "summaryEn": "Timberwolves head coach Chris Finch said Donte DiVincenzo, working back from a ruptured right Achilles tendon, was a full participant without restrictions in Sunday morning's practice. DiVincenzo has hoped to return shortly before or after the New Year, though he will still need time to ramp up."
+    },
+    {
+      "id": "gh-20261221-ament-levert-out-warriors",
+      "level": "official",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "ネイト・エイメントとカリス・ルバート、21日（月）ウォリアーズ戦は欠場へ　エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害",
+      "headlineEn": "Nate Ament and Caris LeVert out Monday vs. Warriors",
+      "date": "2026-12-21",
+      "time": "03:00",
+      "ts": "2026-12-21T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスのネイト・エイメントとカリス・ルバートは、米日曜（日本時間21日月曜）のウォリアーズ戦について欠場（アウト）と掲載された。エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害で、ともにNBA公式インジャリーレポート（米東部時間12月20日午後1時版）でクエスチョナブルから格下げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bucks players Nate Ament and Caris LeVert are listed as out for Sunday's game against the Warriors (Monday JST). Ament (lumbar spine spasm) and LeVert (left patellar tendinopathy) were both downgraded from questionable in the NBA's official injury report (1:00 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MIL": "ネイト・エイメントとカリス・ルバート、21日（月）ウォリアーズ戦は欠場へ　エイメントは腰椎のけいれん、ルバートは左膝蓋腱の腱障害"
+      },
+      "roomHeadsEn": {
+        "MIL": "Nate Ament and Caris LeVert out Monday vs. Warriors"
+      }
+    },
+    {
+      "id": "gh-20261221-wiggins-mitchell-available-kings",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "アンドリュー・ウィギンズとデイビオン・ミッチェル、21日（月）キングス戦は出場可能へ　ウィギンズは個人的な理由、ミッチェルは両ハムストリングの痛み",
+      "headlineEn": "Andrew Wiggins and Davion Mitchell available Monday vs. Kings",
+      "date": "2026-12-21",
+      "time": "02:45",
+      "ts": "2026-12-21T02:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_12_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのアンドリュー・ウィギンズとデイビオン・ミッチェルは、米日曜（日本時間21日月曜）のキングス戦について出場可能（アベイラブル）と掲載された。ウィギンズは個人的な理由でクエスチョナブル、ミッチェルは両ハムストリングの痛みで出場見込み（プロバブル）から、それぞれNBA公式インジャリーレポート（米東部時間12月20日午後0時45分版）で格上げとなった。公式レポートにミッチェルの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Heat players Andrew Wiggins and Davion Mitchell are listed as available for Sunday's game against the Kings (Monday JST). Wiggins was upgraded from questionable for personal reasons and Mitchell from probable with bilateral hamstring soreness in the NBA's official injury report (12:45 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook for Mitchell.",
+      "roomHeads": {
+        "MIA": "アンドリュー・ウィギンズとデイビオン・ミッチェル、21日（月）キングス戦は出場可能へ　ウィギンズは個人的な理由、ミッチェルは両ハムストリングの痛み"
+      },
+      "roomHeadsEn": {
+        "MIA": "Andrew Wiggins and Davion Mitchell available Monday vs. Kings"
+      }
+    },
+    {
+      "id": "gh-20261221-embiid-barlow-miss-practice-ankle-illness",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジョエル・エンビード、左足首の負傷で練習不参加／ドミニク・バーローは体調不良で練習不参加",
+      "headlineEn": "Joel Embiid misses practice with left ankle injury; Dominick Barlow sits out with illness",
+      "date": "2026-12-21",
+      "time": "02:14",
+      "ts": "2026-12-21T02:14:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/joel-embiid-3572",
+      "reporter": "Adam Aaronson",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "76ersのジョエル・エンビードは左足首の負傷のため米日曜の練習に参加しなかったと、PhillyVoiceのアダム・アーロンソン記者が伝えた。ドミニク・バーローも体調不良のため同じ練習を欠席した。離脱期間や次戦の出場可否は報じられていない。",
+      "summaryEn": "76ers center Joel Embiid did not practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reported. Dominick Barlow also missed the practice because of an illness. No absence timeline or game availability was reported."
+    },
+    {
+      "id": "gh-20261221-herb-jones-lowe-available-pelicans",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ハーブ・ジョーンズ、2月11日の期限前に放出される見通しとザック・ロウ記者　「ニューオーリンズでの時代は終わった」",
+      "headlineEn": "Herb Jones expected to be moved before Feb. 11 deadline, Zach Lowe says Pelicans era is over",
+      "date": "2026-12-21",
+      "time": "01:04",
+      "ts": "2026-12-21T01:04:17+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+      "reporter": "Zach Lowe",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Ringerのザック・ロウ記者は自身の番組で、ペリカンズのハーブ・ジョーンズについて「間違いなく放出可能で、かなり早い時期にトレードされても驚かない」「ニューオーリンズでのハーブ・ジョーンズの時代は終わった」と述べ、2月11日のトレード期限前の移籍を見込んだ。ジョーンズは2029-30まで契約があり最終年はプレーヤーオプション、今季の年俸は1490万ドルで、来季から3年6760万ドルの延長契約が始まる。関心球団や具体的な協議は報じられていないため噂とする。",
+      "summaryEn": "Zach Lowe of The Ringer said on his show that Pelicans forward Herb Jones will definitely be available and it would not surprise him if Jones is traded pretty soon, adding that the Herb Jones era in New Orleans is over. Jones is under contract through 2029-30 with a player option in the final season, earns $14.9 million this season, and begins a three-year, $67.6 million extension next season. No suitors or specific talks were reported."
+    },
+    {
+      "id": "gh-20261221-jalen-smith-lowe-bulls-retain",
+      "level": "rumor",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジェイレン・スミス、ブルズが残留・延長させる可能性　他球団は「本当に放出されるか悲観的」とザック・ロウ記者",
+      "headlineEn": "Bulls may hang on to Jalen Smith and even extend him, rival teams pessimistic he is truly available, Zach Lowe says",
+      "date": "2026-12-21",
+      "time": "01:04",
+      "ts": "2026-12-21T01:04:17+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+      "reporter": "Zach Lowe",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Ringerのザック・ロウ記者は、ブルズのジェイレン・スミスについて、ここ数日で他球団関係者から「本当に放出対象になるか、ますます悲観的になっている。ブルズは手放さず、延長するかもしれない」と聞いたと語った。スミスは今季平均12.8得点・7.5リバウンド・2.4アシストとキャリア最高の数字を残し、年俸940万ドルで2027年にフリーエージェントとなる。チアゴ・スプリッターHCも「ジェイレンが大好きだ」と評価している。具体的な協議は報じられていないため噂とする。",
+      "summaryEn": "Zach Lowe of The Ringer said people around the league have told him in the last couple of days they are increasingly pessimistic that Bulls big man Jalen Smith will truly be available, and that Chicago may hang on to him and may even extend him. Smith is posting career-best averages of 12.8 points, 7.5 rebounds and 2.4 assists, earns $9.4 million this season and is headed for 2027 free agency. Head coach Tiago Splitter also said the organization loves Jalen. No specific talks were reported."
+    },
+    {
+      "id": "gh-20261221-boozer-out-suns-right-medial-ankle-sprain",
+      "level": "official",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、21日（月）サンズ戦は欠場へ格下げ　右足首内側捻挫、出場困難から",
+      "headlineEn": "Cameron Boozer downgraded to out Monday vs. Suns with right medial ankle sprain",
+      "date": "2026-12-21",
+      "time": "01:00",
+      "ts": "2026-12-21T01:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_11_00AM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "グリズリーズのキャメロン・ブーザーは、米日曜（日本時間21日月曜）のサンズ戦について、右足首内側の捻挫のため欠場（アウト）と掲載された。前回掲載時は出場困難（ダウトフル）で、NBA公式インジャリーレポート（米東部時間12月20日午前11時版）で欠場へ格下げとなった。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Grizzlies forward Cameron Boozer is listed as out for Sunday's game against the Suns (Monday JST) with a right medial ankle sprain. Boozer had previously been listed as doubtful, and the NBA's official injury report (11:00 a.m. ET edition, Dec. 20) downgraded him to out. The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MEM": "キャメロン・ブーザー、21日（月）サンズ戦は欠場へ格下げ　右足首内側捻挫、出場困難から"
+      },
+      "roomHeadsEn": {
+        "MEM": "Cameron Boozer downgraded to out Monday vs. Suns with right medial ankle sprain"
+      }
+    },
+    {
       "id": "gh-20261221-gossip-isaiah-stewart-grizzlies-christmas-families",
       "level": "gossip",
       "teams": [
@@ -50,6 +248,70 @@
       "ts": "2026-12-21T08:00:00+09:00",
       "sourceName": "ESPN",
       "url": "https://www.espn.ph/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-jr-smith-asleep-msg",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "J.R.スミス、古巣MSGのコートサイドで居眠り姿を目撃されファンの笑いの的に",
+      "headlineEn": "J.R. Smith spotted apparently asleep courtside at MSG, fans poke fun",
+      "summary": "元ニックスのJ.R.スミスが日曜日にマディソン・スクエア・ガーデンで行われたUConn対バージニアの大学バスケをコートサイドで観戦中、目を閉じて眠っているように見える姿を目撃された。SNSでは「ドーランからもう無料チケットはもらえない」とからかう声も上がった。",
+      "summaryEn": "Former Knicks guard J.R. Smith was spotted courtside at Madison Square Garden during Sunday's UConn-Virginia college game with his eyes closed, seemingly asleep. Fans joked on social media that he would get no more free tickets from owner James Dolan.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T15:06:26+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-no-more-free-tickets-from-dolan-nba-fans-hilariously-react-jr-smith-passing-out-uconn-virginia-msg",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-savannah-james-pixie-cut-ayesha-curry",
+      "level": "gossip",
+      "teams": [],
+      "headline": "サバンナ・ジェームズがピクシーカットを披露　アイーシャ・カリーも「LOVE」と反応",
+      "headlineEn": "Savannah James debuts pixie cut, Ayesha Curry reacts with 'LOVE'",
+      "summary": "レブロン・ジェームズの妻サバンナが日曜日にInstagramで新しいピクシーカットと2つのファッションルックを披露した。ステフィン・カリーの妻アイーシャ・カリーは「LOVE」とコメントし、女優ラ・ラ・アンソニーらも反応した。",
+      "summaryEn": "Savannah James, wife of LeBron James, shared her new pixie cut and two fashion looks on Instagram on Sunday. Ayesha Curry, wife of Stephen Curry, commented 'LOVE,' and actress La La Anthony also reacted.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T14:18:00+09:00",
+      "sourceName": "Parade",
+      "url": "https://parade.com/news/ayesha-curry-reacts-savannah-james-pixie-cut-photos",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-doncic-roasted-nfl-game",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、NFL観戦でも審判への抗議癖を放送席からからかわれる",
+      "headlineEn": "Luka Doncic roasted by CBS announcers over foul-arguing reputation at Rams-Cowboys game",
+      "summary": "ルカ・ドンチッチがSoFiスタジアムでラムズ対カウボーイズ戦を観戦中、カメラに抜かれた姿を見たCBSの実況陣が「ドンチッチが『今のファウル？』と言っている」「少なくとも抗議はするだろう」と、審判への抗議癖をネタにからかった。",
+      "summaryEn": "Spotted at SoFi Stadium for Rams-Cowboys, Luka Doncic was teased by CBS announcers Ian Eagle and Ross Tucker, who joked he was asking 'is that a foul?' and would at least argue about it.",
+      "date": "2026-12-21",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/20/sports/luka-doncic-roasted-by-cbs-announcers-at-rams-cowboys-game/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-wembanyama-dunk-castle-olympics",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、味方ステフォン・キャッスルの頭上からダンク　「五輪でもダンクする」",
+      "headlineEn": "Victor Wembanyama dunks over teammate Stephon Castle, vows Olympic repeat",
+      "summary": "ビクター・ウェンバンヤマは試合中、味方のステフォン・キャッスルの頭上からフォローダンクを決め、試合後には「今ダンクできて楽しかった。いつか五輪でも彼にダンクするのを楽しみにしている」と冗談交じりに語った。",
+      "summaryEn": "Victor Wembanyama threw down a follow dunk over teammate Stephon Castle, then joked afterward: \"I enjoyed dunking on him now. I'll enjoy dunking on him in the Olympics one day.\"",
+      "date": "2026-12-21",
+      "sourceName": "Jeff McDonald（Bluesky）",
+      "url": "https://bsky.app/profile/jmcdonaldsa.bsky.social/post/3n55n5mto6c2q",
       "genre": "ドロドロ",
       "top": false
     },
