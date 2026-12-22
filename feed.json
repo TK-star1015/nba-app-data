@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-nets-recall-saraf-powell-gleague",
+   "level": "reported",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "ベン・サラフとドレイク・パウエル、Gリーグからネッツへリコール",
+   "headlineEn": "Nets recall Ben Saraf and Drake Powell from G League",
+   "date": "2026-12-23",
+   "time": "04:01",
+   "ts": "2026-12-23T04:01:07+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/nets-notes-brown-jefferson-randle-sabonis-saraf.html",
+   "reporter": "Brian Lewis",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "ネッツは、長めのGリーグ派遣を受けていたベン・サラフとドレイク・パウエルをリコールしたと、ニューヨーク・ポストのブライアン・ルイス記者が伝えた。サラフは2025年の1巡目指名選手で、Gリーグではターンオーバーを減らし、攻める場面の判断を学んでいるとされる。",
+   "summaryEn": "The Nets have recalled Ben Saraf and Drake Powell after extended G League assignments, Brian Lewis of the New York Post reports. Saraf, a 2025 first-round pick, has been cutting down his turnovers and learning when to be aggressive in the G League."
+  },
+  {
    "id": "gh-20261223-john-collins-questionable-thunder-right-hamstring-tightness",
    "level": "official",
    "teams": [
@@ -3110,6 +3130,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T03:51:40+09:00",
+ "updatedAt": "2026-12-23T04:06:40+09:00",
  "version": 1
 }
