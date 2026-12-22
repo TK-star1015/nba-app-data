@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-michael-porter-jr-trendon-watford-available-grizzlies",
+   "level": "official",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "マイケル・ポーターJr.とトレンドン・ワトフォード、22日（火）グリズリーズ戦は出場可能へ　体調不良／右足首捻挫",
+   "headlineEn": "Michael Porter Jr. and Trendon Watford upgraded to available Monday vs. Grizzlies",
+   "date": "2026-12-22",
+   "time": "09:15",
+   "ts": "2026-12-22T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_07_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ペリカンズのマイケル・ポーターJr.（体調不良）とトレンドン・ワトフォード（右足首捻挫）は、米月曜（日本時間22日火曜）のグリズリーズ戦について出場微妙（クエスチョナブル）とされていたが、いずれも出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月21日午後7時15分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pelicans forward Michael Porter Jr. (illness) and forward Trendon Watford (right ankle sprain), both previously questionable, have been upgraded to available for Monday's game against the Grizzlies (Tuesday JST). The update is based on the NBA's official injury report (7:15 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "NOP": "マイケル・ポーターJr.とトレンドン・ワトフォード、22日（火）グリズリーズ戦は出場可能へ　体調不良／右足首捻挫"
+   },
+   "roomHeadsEn": {
+    "NOP": "Michael Porter Jr. and Trendon Watford upgraded to available Monday vs. Grizzlies"
+   }
+  },
+  {
    "id": "gh-20261222-egor-demin-available-trail-blazers-right-hip-contusion",
    "level": "official",
    "teams": [
@@ -3479,6 +3503,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T09:05:47+09:00",
+ "updatedAt": "2026-12-22T09:20:49+09:00",
  "version": 1
 }
