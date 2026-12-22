@@ -1,9 +1,17 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T07:15:00+09:00",
- "edition": "2026-12-22_05_15PM",
+ "updatedAt": "2026-12-23T07:45:00+09:00",
+ "edition": "2026-12-22_05_45PM",
  "teams": {
   "TOR": [
+   {
+    "name": "ヤコブ・ポエルトル",
+    "nameEn": "Jakob Poeltl",
+    "status": "Out",
+    "reason": "Right Oblique Strain",
+    "reasonJa": "右腹斜筋の肉離れ",
+    "lastSeen": "2026-12-23"
+   },
    {
     "name": "カワイ・レナード",
     "nameEn": "Kawhi Leonard",
@@ -39,14 +47,6 @@
     "lastSeen": "2026-12-23",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   },
-   {
-    "name": "ヤコブ・ポエルトル",
-    "nameEn": "Jakob Poeltl",
-    "status": "Questionable",
-    "reason": "Right Oblique Strain",
-    "reasonJa": "右腹斜筋の肉離れ",
-    "lastSeen": "2026-12-23"
    }
   ],
   "WAS": [
@@ -851,6 +851,76 @@
     "lastSeen": "2026-12-23"
    }
   ],
+  "MIL": [
+   {
+    "name": "カリス・ルバート",
+    "nameEn": "Caris LeVert",
+    "status": "Out",
+    "reason": "Left Patellar Tendinopathy",
+    "reasonJa": "左膝蓋腱の腱障害",
+    "lastSeen": "2026-12-23"
+   },
+   {
+    "name": "ハイメ・ハケスJr.",
+    "nameEn": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "reason": "Left Ankle Synovitis",
+    "reasonJa": "左足首の滑膜炎",
+    "lastSeen": "2026-12-23"
+   },
+   {
+    "name": "カイル・クーズマ",
+    "nameEn": "Kyle Kuzma",
+    "status": "Out",
+    "reason": "Right Adductor Injury Management",
+    "reasonJa": "右内転筋の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "マイルズ・ターナー",
+    "nameEn": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
+    "reasonJa": "右内側側副靭帯の捻挫",
+    "lastSeen": "2026-12-23",
+    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
+    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
+   },
+   {
+    "name": "ネイト・エイメント",
+    "nameEn": "Nate Ament",
+    "status": "Questionable",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-23"
+   },
+   {
+    "name": "タイラー・ヒーロー",
+    "nameEn": "Tyler Herro",
+    "status": "Questionable",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-23"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-23"
+   },
+   {
+    "name": "カルロ・マトコビッチ",
+    "nameEn": "Karlo Matkovic",
+    "status": "Questionable",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
+    "lastSeen": "2026-12-23"
+   }
+  ],
   "SAC": [
    {
     "name": "ベン・シモンズ",
@@ -917,76 +987,6 @@
     "lastSeen": "2026-12-22",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 3 (ESPN estimate)"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Out",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "カルロ・マトコビッチ",
-    "nameEn": "Karlo Matkovic",
-    "status": "Out",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
-    "lastSeen": "2026-12-22"
-   }
-  ],
-  "MIL": [
-   {
-    "name": "カリス・ルバート",
-    "nameEn": "Caris LeVert",
-    "status": "Out",
-    "reason": "Left Patellar Tendinopathy",
-    "reasonJa": "左膝蓋腱の腱障害",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "ハイメ・ハケスJr.",
-    "nameEn": "Jaime Jaquez Jr.",
-    "status": "Out",
-    "reason": "Left Ankle Synovitis",
-    "reasonJa": "左足首の滑膜炎",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "カイル・クーズマ",
-    "nameEn": "Kyle Kuzma",
-    "status": "Out",
-    "reason": "Right Adductor Injury Management",
-    "reasonJa": "右内転筋の負傷（経過観察）",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "マイルズ・ターナー",
-    "nameEn": "Myles Turner",
-    "status": "Out",
-    "reason": "Right MCL Sprain",
-    "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2026-12-22",
-    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
-    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
-   },
-   {
-    "name": "ネイト・エイメント",
-    "nameEn": "Nate Ament",
-    "status": "Out",
-    "reason": "Lumbar Spine Spasm",
-    "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "タイラー・ヒーロー",
-    "nameEn": "Tyler Herro",
-    "status": "Out",
-    "reason": "Lumbar Spine Spasm",
-    "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-22"
    }
   ],
   "PHX": [
