@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261223-lebron-banchero-expected-remove-futures-league-backing",
+      "level": "rumor",
+      "teams": [
+        "PHI",
+        "ORL"
+      ],
+      "headline": "レブロン・ジェームズとパオロ・バンケロ、Futures League支援を取りやめナイキと継続する見込みとShams Charania記者",
+      "headlineEn": "LeBron James and Paolo Banchero expected to remove Futures League backing and continue with Nike, per Shams Charania",
+      "date": "2026-12-23",
+      "time": "01:10",
+      "ts": "2026-12-23T01:10:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50858715/sources-lebron-expected-remove-backing-youth-circuit",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "レブロン・ジェームズは、ナイキのユースプログラムと競合するFutures Leagueへの支援を解消し、ナイキとの関係を継続する見込みだと、関係者の話としてShams Charania記者が報じた。マジックのパオロ・バンケロも同リーグへの支援を取りやめ、ジョーダンブランドを擁するナイキとの関係を継続する見込みという。ナイキは先に、同じく同リーグへ投資していたケビン・デュラントとの提携を終了していた。",
+      "summaryEn": "LeBron James is expected to remove his backing of the Futures League, which competes with Nike's youth programs, and continue his relationship with Nike, sources told Shams Charania. Orlando Magic forward Paolo Banchero is also expected to remove his backing of the league and continue with Nike, which includes his Jordan Brand deal. Nike had earlier terminated its partnership with Kevin Durant over his investment in the same league."
+    },
+    {
       "id": "gh-20261222-hachimura-23pts-clippers-win-basketballking",
       "level": "reported",
       "teams": [
@@ -3047,4 +3067,5 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-22T23:23:42+09:00",
   "version": 1
-};
+}
+;
