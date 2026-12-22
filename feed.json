@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-cameron-boozer-isaiah-stewart-available-pelicans",
+   "level": "official",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "キャメロン・ブーザーとアイザイア・スチュワート、22日（火）ペリカンズ戦は出場可能へ　右足首内側捻挫／右膝の痛み",
+   "headlineEn": "Cameron Boozer and Isaiah Stewart upgraded to available Monday vs. Pelicans",
+   "date": "2026-12-22",
+   "time": "09:30",
+   "ts": "2026-12-22T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_07_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "グリズリーズのキャメロン・ブーザー（右足首内側捻挫）とアイザイア・スチュワート（右膝の痛み）は、米月曜（日本時間22日火曜）のペリカンズ戦について出場微妙（クエスチョナブル）とされていたが、いずれも出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月21日午後7時30分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Grizzlies forward Cameron Boozer (right medial ankle sprain) and center Isaiah Stewart (right knee soreness), both previously questionable, have been upgraded to available for Monday's game against the Pelicans (Tuesday JST). The update is based on the NBA's official injury report (7:30 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "MEM": "キャメロン・ブーザーとアイザイア・スチュワート、22日（火）ペリカンズ戦は出場可能へ　右足首内側捻挫／右膝の痛み"
+   },
+   "roomHeadsEn": {
+    "MEM": "Cameron Boozer and Isaiah Stewart upgraded to available Monday vs. Pelicans"
+   }
+  },
+  {
    "id": "gh-20261222-michael-porter-jr-trendon-watford-available-grizzlies",
    "level": "official",
    "teams": [
@@ -3503,6 +3527,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T09:20:49+09:00",
+ "updatedAt": "2026-12-22T09:36:01+09:00",
  "version": 1
 }
