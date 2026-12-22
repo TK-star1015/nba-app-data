@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-dayron-sharpe-questionable-spurs-traore-out-hamstring",
+   "level": "official",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "デイロン・シャープ、24日（木）スパーズ戦は出場微妙へ格上げ　右股関節インピンジメント／ノーラン・トラオレは欠場継続　右ハムストリングの肉離れ、1月27日頃に再評価の見通し",
+   "headlineEn": "Day'Ron Sharpe upgraded to questionable Wednesday vs. Spurs with right hip impingement / Nolan Traore remains out with right hamstring strain, to be re-evaluated around Jan. 27",
+   "date": "2026-12-23",
+   "time": "07:15",
+   "ts": "2026-12-23T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "前戦ブレイザーズ戦を右股関節インピンジメントで欠場したネッツのデイロン・シャープは、米水曜（日本時間24日木曜）のスパーズ戦について出場微妙（クエスチョナブル）に格上げされた。右ハムストリングの肉離れで離脱中のノーラン・トラオレは同戦も欠場し、1月27日頃に再評価の見通しとされている。NBA公式インジャリーレポート（米東部時間12月22日午後5時15分版）に、デイロン・シャープの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Nets center Day'Ron Sharpe, who missed the previous game against the Trail Blazers with right hip impingement, has been upgraded to questionable for Wednesday's game against the Spurs (Thursday JST). Nolan Traore, sidelined with a right hamstring strain, will also miss the game and is expected to be re-evaluated around Jan. 27. The NBA's official injury report (5:15 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for Sharpe.",
+   "roomHeads": {
+    "BKN": "デイロン・シャープ、24日（木）スパーズ戦は出場微妙へ格上げ　右股関節インピンジメント／ノーラン・トラオレは欠場継続　右ハムストリングの肉離れ、1月27日頃に再評価の見通し"
+   },
+   "roomHeadsEn": {
+    "BKN": "Day'Ron Sharpe upgraded to questionable Wednesday vs. Spurs with right hip impingement / Nolan Traore remains out with right hamstring strain, to be re-evaluated around Jan. 27"
+   }
+  },
+  {
    "id": "gh-20261223-lebron-embiid-hukporti-out-rockets-rupert-doubtful",
    "level": "official",
    "teams": [
@@ -3267,6 +3291,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T07:09:17+09:00",
+ "updatedAt": "2026-12-23T07:20:54+09:00",
  "version": 1
 }
