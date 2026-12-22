@@ -3,6 +3,23 @@
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
+      "media": "Sports Illustrated",
+      "reporter": "Chris Mannix",
+      "date": "2026-12-23",
+      "kind": "rumor",
+      "titleJa": "ラビーン、バイアウトならヒートが最有力の希望先か　キングスは1巡目指名権要求も引き取り手乏しく",
+      "titleEn": "Heat reportedly LaVine's preferred destination if Kings buy him out",
+      "url": "https://www.hoopsrumors.com/2026/12/heat-are-reportedly-zach-lavines-top-choice-if-hes-bought-out.html",
+      "teams": [
+        "SAC",
+        "MIA",
+        "DET",
+        "DEN",
+        "GSW",
+        "DAL"
+      ]
+    },
+    {
       "media": "The Stein Line",
       "reporter": "Marc Stein",
       "date": "2026-12-21",
