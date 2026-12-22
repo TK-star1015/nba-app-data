@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-robert-williams-left-knee-questionable-return-nets",
+   "level": "reported",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ロバート・ウィリアムズ3世、ネッツ戦で左膝を負傷し途中退場、復帰は出場微妙",
+   "headlineEn": "Robert Williams III questionable to return vs. Nets with left knee injury",
+   "date": "2026-12-22",
+   "time": "11:01",
+   "ts": "2026-12-22T11:01:12+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/robert-williams-knee-questionable-to-return",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ブレイザーズのロバート・ウィリアムズ3世はネッツ戦で左膝を負傷して途中退場し、復帰は出場微妙（クエスチョナブル）とされた。退場前は9分出場で4得点・3リバウンドだった。NBC SportsとRotoWireが伝えた。",
+   "summaryEn": "Trail Blazers center Robert Williams III exited Monday's game against the Nets with a left knee injury and is questionable to return. He had four points and three rebounds in nine minutes before exiting, per NBC Sports and RotoWire.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/robert-williams-injury-questionable-to-return-monday-544933"
+    }
+   ]
+  },
+  {
    "id": "gh-20261222-johnny-furphy-available-tj-mcconnell-out-lakers",
    "level": "official",
    "teams": [
@@ -3656,6 +3682,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T11:20:54+09:00",
+ "updatedAt": "2026-12-22T11:21:28+09:00",
  "version": 1
 }
