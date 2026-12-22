@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-egor-demin-available-trail-blazers-right-hip-contusion",
+   "level": "official",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "エゴール・デミン、22日（火）ブレイザーズ戦は出場可能へ　右股関節打撲",
+   "headlineEn": "Egor Demin upgraded to available Monday vs. Trail Blazers with right hip contusion",
+   "date": "2026-12-22",
+   "time": "09:00",
+   "ts": "2026-12-22T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ネッツのエゴール・デミンは、右股関節打撲のため米月曜（日本時間22日火曜）のブレイザーズ戦について出場見込み（プロバブル）とされていたが、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月21日午後7時版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Nets guard Egor Demin, previously probable with a right hip contusion, has been upgraded to available for Monday's game against the Trail Blazers (Tuesday JST). The update is based on the NBA's official injury report (7:00 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "BKN": "エゴール・デミン、22日（火）ブレイザーズ戦は出場可能へ　右股関節打撲"
+   },
+   "roomHeadsEn": {
+    "BKN": "Egor Demin upgraded to available Monday vs. Trail Blazers with right hip contusion"
+   }
+  },
+  {
    "id": "gh-20261222-collin-gillespie-out-timberwolves-right-ankle-sprain",
    "level": "official",
    "teams": [
@@ -3455,6 +3479,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T08:51:03+09:00",
+ "updatedAt": "2026-12-22T09:05:47+09:00",
  "version": 1
 }
