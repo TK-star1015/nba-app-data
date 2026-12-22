@@ -3008,6 +3008,27 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261223-kings-randle-nets-sabonis-scotto",
+      "level": "rumor",
+      "teams": [
+        "SAC",
+        "MIN",
+        "BKN"
+      ],
+      "headline": "キングスはジュリアス・ランドル獲得に関心も、ネッツはドマンタス・サボニスの高額契約引き受けに消極的とスコット記者",
+      "headlineEn": "Kings interested in Julius Randle, but Nets reluctant to absorb Domantas Sabonis' larger contract, per Scotto",
+      "date": "2026-12-23",
+      "time": "02:25",
+      "ts": "2026-12-23T02:25:04+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
+      "reporter": "Michael Scotto",
+      "category": "トレード",
+      "top": false,
+      "summary": "マイケル・スコット記者は、キングスがジュリアス・ランドルのトレード獲得に関心を持っている一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと伝えた。SiriusXM NBA Radioの番組「Deals and Dunks」で触れた内容で、具体的な協議の進展は報じられていない。",
+      "summaryEn": "Michael Scotto reported that despite the Sacramento Kings' interest in trading for Julius Randle, the Brooklyn Nets have been reluctant to absorb Domantas Sabonis' larger contract. He noted it on SiriusXM NBA Radio's \"Deals and Dunks\" show, with no concrete progress in talks reported."
     }
   ],
   "retracted": [
@@ -3065,6 +3086,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-22T23:23:42+09:00",
+  "updatedAt": "2026-12-23T02:38:00+09:00",
   "version": 1
 }
