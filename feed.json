@@ -1,6 +1,49 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-bucks-fire-gm-jon-horst-shams",
+   "level": "reported",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "バックス、ジョン・ホーストGMを解雇へ　サラリーキャップ回避認定で8.5か月停止処分の直後、後任探しを即開始とシャムズ記者",
+   "headlineEn": "Bucks to fire GM Jon Horst after 8.5-month suspension in cap-circumvention case, search for successor to begin immediately, per Shams Charania",
+   "date": "2026-12-23",
+   "time": "07:49",
+   "ts": "2026-12-23T07:49:00+09:00",
+   "sourceName": "X",
+   "url": "https://x.com/ShamsCharania/status/2135506932198936928",
+   "reporter": "Shams Charania",
+   "category": "話題",
+   "top": true,
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/bucks-firing-general-manager-jon-horst.html"
+    }
+   ],
+   "summary": "バックスはジョン・ホーストGMを解雇することを決めたと、ESPNのシャムズ・シャラニア記者が伝えた。ホーストGMは、ゲイリー・トレントJr.との不適切な契約合意でサラリーキャップ回避と認定され、8.5か月の職務停止処分を受けた直後だった。バックスは新たなバスケットボール運営責任者の後任探しを直ちに開始するという。",
+   "summaryEn": "The Bucks have decided to fire general manager Jon Horst, according to ESPN's Shams Charania. The move comes on the heels of Horst being suspended for eight-and-a-half months after Milwaukee was found guilty of circumventing the salary cap through an illegal contract agreement with Gary Trent Jr. The Bucks will launch a search for a new head of basketball operations immediately."
+  },
+  {
+   "id": "gh-20261223-rss-yahoo-expansion-draft-explainer",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "NBAの拡張ドラフトの仕組みをYahooが解説　プロテクト選手や提案中のルール、ラスベガスとシアトルの編成方法",
+   "headlineEn": "Yahoo explains how the NBA expansion draft works, including protected players, proposed rules and how Las Vegas and Seattle could build rosters",
+   "date": "2026-12-23",
+   "time": "07:37",
+   "ts": "2026-12-23T07:37:17+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-draft-rules-223717112.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは、NBAの拡張ドラフトがどのように行われるかを解説する記事を掲載した。プロテクト選手や提案中のルールに加え、ラスベガスとシアトルがどのようにロスターを編成できるかについても触れている。",
+   "summaryEn": "Yahoo Sports published an explainer on how the NBA expansion draft works. It covers protected players and proposed rules, as well as how Las Vegas and Seattle could build their rosters."
+  },
+  {
    "id": "gh-20261223-jakob-poeltl-out-wizards-oblique",
    "level": "official",
    "teams": [
@@ -288,7 +331,7 @@
    "sourceName": "NBA公式レポート",
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf",
    "category": "怪我",
-   "top": true,
+   "top": false,
    "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）、ドレイモンド・グリーン（左腹部の負傷管理）、アル・ホーフォード（両側腰部の負傷管理）は、出場微妙（クエスチョナブル）から格下げされ、米火曜（日本時間23日水曜）のマーベリックス戦を欠場することになった。ディアンソニー・メルトン（左膝の負傷管理）とゲイリー・ペイトン2世（左足首捻挫）は出場微妙のままで、体調不良で新たに掲載されたチャールズ・バッシーは出場濃厚（プロバブル）とされている。NBA公式インジャリーレポート（米東部時間12月22日午後3時15分版）に、離脱期間や復帰見通しは示されていない。",
    "summaryEn": "Warriors players Stephen Curry (right elbow injury management), Draymond Green (left abdominal injury management) and Al Horford (bilateral low back injury management) have been downgraded from questionable to out for Tuesday's game against the Mavericks (Wednesday JST). De'Anthony Melton (left knee injury management) and Gary Payton II (left ankle sprain) remain questionable, while Charles Bassey, newly listed with an illness, is probable. The NBA's official injury report (3:15 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
    "roomHeads": {
@@ -3329,6 +3372,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T07:51:25+09:00",
+ "updatedAt": "2026-12-23T07:53:05+09:00",
  "version": 1
 }
