@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-jaylin-williams-out-pistons-low-back-spasms",
+   "level": "official",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジェイリン・ウィリアムズ、23日（水）ピストンズ戦は欠場へ格下げ　腰のけいれん",
+   "headlineEn": "Jaylin Williams downgraded to out Tuesday vs. Pistons with low back spasms",
+   "date": "2026-12-23",
+   "time": "08:15",
+   "ts": "2026-12-23T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "サンダーのジェイリン・ウィリアムズは、腰のけいれんのため米火曜（日本時間23日水曜）のピストンズ戦について出場微妙（クエスチョナブル）とされていたが、欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月22日午後6時15分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Thunder forward Jaylin Williams, previously questionable with low back spasms, has been downgraded to out for Tuesday's game against the Pistons (Wednesday JST). The update is based on the NBA's official injury report (6:15 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "OKC": "ジェイリン・ウィリアムズ、23日（水）ピストンズ戦は欠場へ格下げ　腰のけいれん"
+   },
+   "roomHeadsEn": {
+    "OKC": "Jaylin Williams downgraded to out Tuesday vs. Pistons with low back spasms"
+   }
+  },
+  {
    "level": "official",
    "date": "2026-12-23",
    "time": "08:00",
@@ -3440,6 +3464,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T08:07:49+09:00",
+ "updatedAt": "2026-12-23T08:26:17+09:00",
  "version": 1
 }
