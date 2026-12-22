@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-rss-yahoo-knicks-slump-shakeup",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックスの不調をYahooが検証　優勝チームが入れ替えに踏み切る可能性も",
+   "headlineEn": "Yahoo examines what's wrong with the Knicks and why the champs may be open to shaking things up",
+   "date": "2026-12-23",
+   "time": "04:48",
+   "ts": "2026-12-23T04:48:49+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sportsは、大きな不調に陥っているニックスについて、何が問題なのかを検証する分析記事を掲載した。優勝チームであるニックスが、米国クリスマスのスパーズとのファイナル再戦を前に、入れ替えに踏み切る可能性にも触れている。",
+   "summaryEn": "Yahoo Sports published an analysis examining what's wrong with the Knicks amid a major slump. It also looks at why the reigning champions may be open to shaking things up ahead of their Christmas Day Finals rematch against the Spurs."
+  },
+  {
    "id": "gh-20261223-will-riley-available-raptors-right-toe-tre-johnson-questionable",
    "level": "official",
    "teams": [
@@ -69,6 +89,46 @@
    }
   },
   {
+   "id": "gh-20261223-durant-attorney-rips-nike-termination",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ケビン・デュラントの代理人、ナイキの提携終了を「レジェンドへの不当な終了」と批判",
+   "headlineEn": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend'",
+   "date": "2026-12-23",
+   "time": "03:04",
+   "ts": "2026-12-23T03:04:59+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
+   "reporter": "",
+   "category": "契約",
+   "top": false,
+   "summary": "ケビン・デュラントの代理人アレックス・スピロ氏は、ナイキがデュラントとの提携を終了したことについて声明を出し、「株価が80％下落したナイキが、ナイキに多大な貢献をしたレジェンド、ケビン・デュラントを不当に終了させることを優先した」と批判した。スピロ氏は、ナイキが自社系列でないユースリーグを反競争的な力で抑え込もうとしているとし、「その責任を負わなければならない」と述べた。ナイキはこの時点で即時のコメントを出していない。",
+   "summaryEn": "Kevin Durant's attorney Alex Spiro ripped Nike's decision to terminate its partnership with Durant, saying in a statement that Nike, with its stock down 80 percent, had decided to prioritize improperly terminating a legend who gave so much to the company. Spiro accused Nike of using anti-competitive power to throttle a youth sports league because it is not Nike-affiliated and said the company will have to answer for that. Nike did not have an immediate comment."
+  },
+  {
+   "id": "gh-20261223-kings-randle-nets-sabonis-scotto",
+   "level": "rumor",
+   "teams": [
+    "SAC",
+    "MIN",
+    "BKN"
+   ],
+   "headline": "キングスはジュリアス・ランドル獲得に関心も、ネッツはドマンタス・サボニスの高額契約引き受けに消極的とスコット記者",
+   "headlineEn": "Kings interested in Julius Randle, but Nets reluctant to absorb Domantas Sabonis' larger contract, per Scotto",
+   "date": "2026-12-23",
+   "time": "02:25",
+   "ts": "2026-12-23T02:25:04+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
+   "reporter": "Michael Scotto",
+   "category": "トレード",
+   "top": false,
+   "summary": "マイケル・スコット記者は、キングスがジュリアス・ランドルのトレード獲得に関心を持っている一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと伝えた。SiriusXM NBA Radioの番組「Deals and Dunks」で触れた内容で、具体的な協議の進展は報じられていない。",
+   "summaryEn": "Michael Scotto reported that despite the Sacramento Kings' interest in trading for Julius Randle, the Brooklyn Nets have been reluctant to absorb Domantas Sabonis' larger contract. He noted it on SiriusXM NBA Radio's \"Deals and Dunks\" show, with no concrete progress in talks reported."
+  },
+  {
    "id": "gh-20261223-lebron-banchero-expected-remove-futures-league-backing",
    "level": "rumor",
    "teams": [
@@ -87,6 +147,94 @@
    "top": false,
    "summary": "レブロン・ジェームズは、ナイキのユースプログラムと競合するFutures Leagueへの支援を解消し、ナイキとの関係を継続する見込みだと、関係者の話としてShams Charania記者が報じた。マジックのパオロ・バンケロも同リーグへの支援を取りやめ、ジョーダンブランドを擁するナイキとの関係を継続する見込みという。ナイキは先に、同じく同リーグへ投資していたケビン・デュラントとの提携を終了していた。",
    "summaryEn": "LeBron James is expected to remove his backing of the Futures League, which competes with Nike's youth programs, and continue his relationship with Nike, sources told Shams Charania. Orlando Magic forward Paolo Banchero is also expected to remove his backing of the league and continue with Nike, which includes his Jordan Brand deal. Nike had earlier terminated its partnership with Kevin Durant over his investment in the same league."
+  },
+  {
+   "id": "gh-20261222-gossip-cousins-george-karl-feud",
+   "level": "gossip",
+   "teams": [
+    "SAC",
+    "DEN"
+   ],
+   "headline": "デマーカス・カズンズと元指揮官ジョージ・カール、SNSで再び舌戦",
+   "headlineEn": "DeMarcus Cousins and ex-coach George Karl reignite feud on social media",
+   "summary": "ジョージ・カールのアカウントが「デマーカス・カズンズに同意するなんて奇妙な日だ」と投稿すると、カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カール側も「部屋の空気を吸い取ることしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
+   "summaryEn": "After George Karl's account posted that it was 'a strange day' to agree with DeMarcus Cousins, Cousins fired back: 'Even a trash can gets a steak every once in a while.' Karl's account replied that he thought Cousins only knew how to 'suck the blood out of a room,' reviving their Kings-era feud.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:58:47+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_gets_a_steak_demarcus_cousins_fires_back_at_ex_coach_george_karl_after_rare_agreement_on_nuggets/s1_17730_44747182",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-magic-johnson-christmas-tears",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "マジック・ジョンソン、子ども150人のクリスマス企画で涙「これが自分の使命」",
+   "headlineEn": "Magic Johnson tears up at Christmas event for 150 children: 'This is my purpose'",
+   "summary": "低所得地域の子ども150人を招く恒例の無料クリスマス買い物企画で、参加した少年から「地域のために良いことをし、良い人間になろうと思わせてくれる」と伝えられたマジック・ジョンソンが感極まった。財団のホリデー支援は28年で4万人超の子どもに30万点超のおもちゃや自転車を届けてきたという。",
+   "summaryEn": "At his annual free holiday shopping event for 150 children from low-income neighborhoods, Magic Johnson became emotional after a young participant said Johnson inspires him to do good for the community and be a good person. His foundation's holiday initiatives have distributed over 300,000 toys and bikes to more than 40,000 children over 28 years.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T20:52:40+09:00",
+   "sourceName": "EssentiallySports",
+   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-magic-johnson-breaks-down-on-live-tv-during-his-massive-christmas-donation-for-families-in-need/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-siakam-reaves-flopping",
+   "level": "gossip",
+   "teams": [
+    "IND",
+    "LAL"
+   ],
+   "headline": "パスカル・シアカム、オースティン・リーブスのファウル誘いに怒り「バスケのプレーじゃない」",
+   "headlineEn": "Pascal Siakam calls out Austin Reaves' foul-baiting: 'That's not a basketball play'",
+   "summary": "レイカーズ戦の第3クォーター、オースティン・リーブスがシュートモーションで接触を誘ってファウルを得ると、パスカル・シアカムが「それはバスケのプレーじゃない」と2度叫んで抗議した。リーブスは3本のフリースローこそ得なかったが、シアカムの不満があらわになった場面だった。",
+   "summaryEn": "Early in the third quarter against the Lakers, Austin Reaves drew contact with a shooting motion and earned a foul call, prompting Pascal Siakam to bellow twice, 'That's not a basketball play.' Reaves did not get three free throws, but Siakam's frustration was plain to see.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T18:22:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/pascal-siakam-calls-out-austin-reaves-and-the-lakers-for-flopping",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-doncic-stepback-pun",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
+   "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
+   "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
+   "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T17:03:50+09:00",
+   "sourceName": "Eurohoops",
+   "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
+   "level": "gossip",
+   "teams": [
+    "PHX",
+    "MIN"
+   ],
+   "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
+   "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
+   "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
+   "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T16:57:00+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
+   "genre": "キラキラ",
+   "top": false
   },
   {
    "id": "gh-20261222-hachimura-23pts-clippers-win-basketballking",
@@ -405,6 +553,24 @@
    "roomHeadsEn": {
     "BKN": "Egor Demin upgraded to available Monday vs. Trail Blazers with right hip contusion"
    }
+  },
+  {
+   "id": "gh-20261222-gossip-hachimura-oomisoka-all-star-taikusai",
+   "level": "gossip",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁、TBS「大晦日オールスター体育祭」に2年連続参戦　12月31日放送、フリースロー新競技に挑戦",
+   "headlineEn": "Rui Hachimura to appear on TBS New Year's Eve sports festival for second straight year",
+   "summary": "八村塁が、12月31日午後5時から約7時間放送されるTBS系「大晦日オールスター体育祭」へ2年連続で参戦する。今回はフリースローの新競技に挑戦し、出演者は総勢59人と発表された。",
+   "summaryEn": "Rui Hachimura will appear on TBS's New Year's Eve All-Star Sports Festival, airing for about seven hours from 5 p.m. on December 31, for the second straight year. He will take on a new free-throw event, with 59 athletes set to appear.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T09:00:00+09:00",
+   "sourceName": "スポーツ報知",
+   "url": "https://hochi.news/articles/20261221-OHT1T51234.html",
+   "genre": "キラキラ",
+   "top": false,
+   "pin": true
   },
   {
    "id": "gh-20261222-collin-gillespie-out-timberwolves-right-ankle-sprain",
@@ -1140,6 +1306,40 @@
    ]
   },
   {
+   "id": "gh-20261222-gossip-bronny-james-fan-photo",
+   "level": "gossip",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ブロニー・ジェームズ、ビバリーヒルズでファンと急ぎの記念撮影　「行かなきゃ」の一言が話題に",
+   "headlineEn": "Bronny James takes quick fan photo in Beverly Hills, 'I gotta go' clip goes viral",
+   "summary": "ビバリーヒルズでファンに声をかけられたブロニー・ジェームズが、成功へのアドバイスを求められつつ「急げば」と記念撮影に応じた。すぐに「行かなきゃ」と去る様子も映ったが、ファンは親切で謙虚だったと好印象を投稿した。",
+   "summaryEn": "Bronny James, approached by a fan in Beverly Hills who asked for advice on becoming successful, agreed to a quick photo before saying 'I gotta go' and hurrying off. The fan still praised him as kind and humble in the post.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T01:55:30+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/i_gotta_go_bronny_james_seen_hurriedly_leaving_scene_after_avoiding_fan_interaction/s1_17730_44743557",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261222-gossip-damian-lillard-blazers-tickets",
+   "level": "gossip",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、ブレイザーズのチケット2100枚を購入し地元団体へ",
+   "headlineEn": "Damian Lillard to buy 2,100 Blazers tickets for Portland-area charities",
+   "summary": "デイミアン・リラードが、12月29日から4月7日までのブレイザーズのホーム21試合について各100枚、計2100枚のチケットを購入し、ポートランド近郊の慈善・非営利団体に提供すると発表した。「ポートランドはプレーする場所を超えた自分のコミュニティ」と語った。",
+   "summaryEn": "Damian Lillard announced he will buy 100 tickets for each of 21 Trail Blazers home games between Dec. 29 and April 7, 2,100 in all, for charitable and nonprofit organizations around Portland. 'Portland has always been more than just a place where I play basketball. It's my community,' he said.",
+   "date": "2026-12-22",
+   "ts": "2026-12-22T01:39:52+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/portland-trail-blazers/damian-lillard-blazers-ticket-announcement/",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
    "id": "gh-20261222-rss-cooper-flagg-turns-20-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -1197,128 +1397,6 @@
    "summaryEn": "The Bulls' unexpected status as a play-in contender at 12-16, tied for eighth in the East, may make them less likely to be active ahead of the trade deadline, according to Marc Stein of The Stein Line. Chicago may be more inclined to hold onto Jalen Smith, who is extension-eligible on a $9.4 million expiring deal and averaging 12.8 points and 7.5 rebounds, and Norman Powell, who signed a two-year, $44.1 million contract with a $22.6 million team option for next season and is averaging 20.7 points. No specific talks were reported."
   },
   {
-   "id": "gh-20261222-gossip-cousins-george-karl-feud",
-   "level": "gossip",
-   "teams": [
-    "SAC",
-    "DEN"
-   ],
-   "headline": "デマーカス・カズンズと元指揮官ジョージ・カール、SNSで再び舌戦",
-   "headlineEn": "DeMarcus Cousins and ex-coach George Karl reignite feud on social media",
-   "summary": "ジョージ・カールのアカウントが「デマーカス・カズンズに同意するなんて奇妙な日だ」と投稿すると、カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カール側も「部屋の空気を吸い取ることしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
-   "summaryEn": "After George Karl's account posted that it was 'a strange day' to agree with DeMarcus Cousins, Cousins fired back: 'Even a trash can gets a steak every once in a while.' Karl's account replied that he thought Cousins only knew how to 'suck the blood out of a room,' reviving their Kings-era feud.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T20:58:47+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_gets_a_steak_demarcus_cousins_fires_back_at_ex_coach_george_karl_after_rare_agreement_on_nuggets/s1_17730_44747182",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-siakam-reaves-flopping",
-   "level": "gossip",
-   "teams": [
-    "IND",
-    "LAL"
-   ],
-   "headline": "パスカル・シアカム、オースティン・リーブスのファウル誘いに怒り「バスケのプレーじゃない」",
-   "headlineEn": "Pascal Siakam calls out Austin Reaves' foul-baiting: 'That's not a basketball play'",
-   "summary": "レイカーズ戦の第3クォーター、オースティン・リーブスがシュートモーションで接触を誘ってファウルを得ると、パスカル・シアカムが「それはバスケのプレーじゃない」と2度叫んで抗議した。リーブスは3本のフリースローこそ得なかったが、シアカムの不満があらわになった場面だった。",
-   "summaryEn": "Early in the third quarter against the Lakers, Austin Reaves drew contact with a shooting motion and earned a foul call, prompting Pascal Siakam to bellow twice, 'That's not a basketball play.' Reaves did not get three free throws, but Siakam's frustration was plain to see.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T18:22:00+09:00",
-   "sourceName": "Basketball Network",
-   "url": "https://www.basketballnetwork.net/latest-news/pascal-siakam-calls-out-austin-reaves-and-the-lakers-for-flopping",
-   "genre": "ドロドロ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-magic-johnson-christmas-tears",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "マジック・ジョンソン、子ども150人のクリスマス企画で涙「これが自分の使命」",
-   "headlineEn": "Magic Johnson tears up at Christmas event for 150 children: 'This is my purpose'",
-   "summary": "低所得地域の子ども150人を招く恒例の無料クリスマス買い物企画で、参加した少年から「地域のために良いことをし、良い人間になろうと思わせてくれる」と伝えられたマジック・ジョンソンが感極まった。財団のホリデー支援は28年で4万人超の子どもに30万点超のおもちゃや自転車を届けてきたという。",
-   "summaryEn": "At his annual free holiday shopping event for 150 children from low-income neighborhoods, Magic Johnson became emotional after a young participant said Johnson inspires him to do good for the community and be a good person. His foundation's holiday initiatives have distributed over 300,000 toys and bikes to more than 40,000 children over 28 years.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T20:52:40+09:00",
-   "sourceName": "EssentiallySports",
-   "url": "https://www.essentiallysports.com/nba-legends-basketball-news-magic-johnson-breaks-down-on-live-tv-during-his-massive-christmas-donation-for-families-in-need/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-doncic-stepback-pun",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "ルカ・ドンチッチ、試合後の会見でダジャレ「ステップバックはたくさんしてるよ」　記者席が笑いに包まれる",
-   "headlineEn": "Luka Doncic cracks postgame pun: 'I take a lot of stepbacks'",
-   "summary": "「一歩引いて（take a step back）チームのまとまりを味わうことはあるか」と聞かれたルカ・ドンチッチは、得意のステップバックジャンパーにかけ「ステップバックはたくさんしてるよ」と真顔で返答。記者席は一拍置いて笑いに包まれ、本人も「ジョークを理解するのに少し時間がかかったね」と笑った。",
-   "summaryEn": "Asked if he ever takes a step back to appreciate how the Lakers have gelled, Luka Doncic deadpanned, 'I take a lot of stepbacks,' referencing his signature jumper. After a beat, the press room broke into laughter, and Doncic added, 'They needed a minute to get that joke.'",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T17:03:50+09:00",
-   "sourceName": "Eurohoops",
-   "url": "https://www.eurohoops.net/en/nba-news/2053563/luka-doncic-jokes-about-setbacks-los-angeles-lakers-nba/",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-ryan-dunn-poster-dunk",
-   "level": "gossip",
-   "teams": [
-    "PHX",
-    "MIN"
-   ],
-   "headline": "ライアン・ダン、相手を飛び越えるワンハンドのポスターダンクでSNSが騒然",
-   "headlineEn": "Ryan Dunn's poster dunk sends NBA social media into a frenzy",
-   "summary": "サンズのライアン・ダンがウルブズ戦で相手を飛び越えるようなワンハンドのポスターダンクを決め、サンズ公式とNBA公式の投稿が拡散。ファンの間では今季屈指のハイライトとの声が上がり、SNSで大きな話題になった。",
-   "summaryEn": "Suns forward Ryan Dunn threw down a one-hand poster dunk against the Timberwolves, with posts from the Suns and the NBA spreading fast. Fans called it one of the most electrifying highlights of the season as the clip went viral.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T16:57:00+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/ryan_dunns_poster_dunk_sends_nba_social_media_into_a_frenzy/s1_17087_44746210",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-bronny-james-fan-photo",
-   "level": "gossip",
-   "teams": [
-    "LAL"
-   ],
-   "headline": "ブロニー・ジェームズ、ビバリーヒルズでファンと急ぎの記念撮影　「行かなきゃ」の一言が話題に",
-   "headlineEn": "Bronny James takes quick fan photo in Beverly Hills, 'I gotta go' clip goes viral",
-   "summary": "ビバリーヒルズでファンに声をかけられたブロニー・ジェームズが、成功へのアドバイスを求められつつ「急げば」と記念撮影に応じた。すぐに「行かなきゃ」と去る様子も映ったが、ファンは親切で謙虚だったと好印象を投稿した。",
-   "summaryEn": "Bronny James, approached by a fan in Beverly Hills who asked for advice on becoming successful, agreed to a quick photo before saying 'I gotta go' and hurrying off. The fan still praised him as kind and humble in the post.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T01:55:30+09:00",
-   "sourceName": "Yardbarker",
-   "url": "https://www.yardbarker.com/nba/articles/i_gotta_go_bronny_james_seen_hurriedly_leaving_scene_after_avoiding_fan_interaction/s1_17730_44743557",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-damian-lillard-blazers-tickets",
-   "level": "gossip",
-   "teams": [
-    "POR"
-   ],
-   "headline": "デイミアン・リラード、ブレイザーズのチケット2100枚を購入し地元団体へ",
-   "headlineEn": "Damian Lillard to buy 2,100 Blazers tickets for Portland-area charities",
-   "summary": "デイミアン・リラードが、12月29日から4月7日までのブレイザーズのホーム21試合について各100枚、計2100枚のチケットを購入し、ポートランド近郊の慈善・非営利団体に提供すると発表した。「ポートランドはプレーする場所を超えた自分のコミュニティ」と語った。",
-   "summaryEn": "Damian Lillard announced he will buy 100 tickets for each of 21 Trail Blazers home games between Dec. 29 and April 7, 2,100 in all, for charitable and nonprofit organizations around Portland. 'Portland has always been more than just a place where I play basketball. It's my community,' he said.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T01:39:52+09:00",
-   "sourceName": "Heavy",
-   "url": "https://heavy.com/sports/nba/portland-trail-blazers/damian-lillard-blazers-ticket-announcement/",
-   "genre": "ほのぼの",
-   "top": false
-  },
-  {
    "id": "gh-20261222-gossip-luka-doncic-starting-35",
    "level": "gossip",
    "teams": [
@@ -1333,24 +1411,6 @@
    "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-foundation-christmas-announcement/",
    "genre": "ほのぼの",
    "top": false
-  },
-  {
-   "id": "gh-20261222-gossip-hachimura-oomisoka-all-star-taikusai",
-   "level": "gossip",
-   "teams": [
-    "DEN"
-   ],
-   "headline": "八村塁、TBS「大晦日オールスター体育祭」に2年連続参戦　12月31日放送、フリースロー新競技に挑戦",
-   "headlineEn": "Rui Hachimura to appear on TBS New Year's Eve sports festival for second straight year",
-   "summary": "八村塁が、12月31日午後5時から約7時間放送されるTBS系「大晦日オールスター体育祭」へ2年連続で参戦する。今回はフリースローの新競技に挑戦し、出演者は総勢59人と発表された。",
-   "summaryEn": "Rui Hachimura will appear on TBS's New Year's Eve All-Star Sports Festival, airing for about seven hours from 5 p.m. on December 31, for the second straight year. He will take on a new free-throw event, with 59 athletes set to appear.",
-   "date": "2026-12-22",
-   "ts": "2026-12-22T09:00:00+09:00",
-   "sourceName": "スポーツ報知",
-   "url": "https://hochi.news/articles/20261221-OHT1T51234.html",
-   "genre": "キラキラ",
-   "top": false,
-   "pin": true
   },
   {
    "id": "gh-20261221-rss-bucks-whats-next-punishment-yahoo",
@@ -1434,6 +1494,38 @@
      "url": "https://basketball.realgm.com/wiretap/289034/NBPA-President-Fred-VanVleet-Calls-Gary-Trent-Jr-Contract-Ruling-A-Slippery-Slope"
     }
    ]
+  },
+  {
+   "id": "gh-20261221-gossip-jr-smith-asleep-msg",
+   "level": "gossip",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "J.R.スミス、古巣MSGのコートサイドで居眠り姿を目撃されファンの笑いの的に",
+   "headlineEn": "J.R. Smith spotted apparently asleep courtside at MSG, fans poke fun",
+   "summary": "元ニックスのJ.R.スミスが日曜日にマディソン・スクエア・ガーデンで行われたUConn対バージニアの大学バスケをコートサイドで観戦中、目を閉じて眠っているように見える姿を目撃された。SNSでは「ドーランからもう無料チケットはもらえない」とからかう声も上がった。",
+   "summaryEn": "Former Knicks guard J.R. Smith was spotted courtside at Madison Square Garden during Sunday's UConn-Virginia college game with his eyes closed, seemingly asleep. Fans joked on social media that he would get no more free tickets from owner James Dolan.",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T15:06:26+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/basketball/news-no-more-free-tickets-from-dolan-nba-fans-hilariously-react-jr-smith-passing-out-uconn-virginia-msg",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261221-gossip-savannah-james-pixie-cut-ayesha-curry",
+   "level": "gossip",
+   "teams": [],
+   "headline": "サバンナ・ジェームズがピクシーカットを披露　アイーシャ・カリーも「LOVE」と反応",
+   "headlineEn": "Savannah James debuts pixie cut, Ayesha Curry reacts with 'LOVE'",
+   "summary": "レブロン・ジェームズの妻サバンナが日曜日にInstagramで新しいピクシーカットと2つのファッションルックを披露した。ステフィン・カリーの妻アイーシャ・カリーは「LOVE」とコメントし、女優ラ・ラ・アンソニーらも反応した。",
+   "summaryEn": "Savannah James, wife of LeBron James, shared her new pixie cut and two fashion looks on Instagram on Sunday. Ayesha Curry, wife of Stephen Curry, commented 'LOVE,' and actress La La Anthony also reacted.",
+   "date": "2026-12-21",
+   "ts": "2026-12-21T14:18:00+09:00",
+   "sourceName": "Parade",
+   "url": "https://parade.com/news/ayesha-curry-reacts-savannah-james-pixie-cut-photos",
+   "genre": "キラキラ",
+   "top": false
   },
   {
    "id": "gh-20261221-anthony-davis-decline-option-haynes",
@@ -2246,38 +2338,6 @@
    }
   },
   {
-   "id": "gh-20261221-gossip-jr-smith-asleep-msg",
-   "level": "gossip",
-   "teams": [
-    "NYK"
-   ],
-   "headline": "J.R.スミス、古巣MSGのコートサイドで居眠り姿を目撃されファンの笑いの的に",
-   "headlineEn": "J.R. Smith spotted apparently asleep courtside at MSG, fans poke fun",
-   "summary": "元ニックスのJ.R.スミスが日曜日にマディソン・スクエア・ガーデンで行われたUConn対バージニアの大学バスケをコートサイドで観戦中、目を閉じて眠っているように見える姿を目撃された。SNSでは「ドーランからもう無料チケットはもらえない」とからかう声も上がった。",
-   "summaryEn": "Former Knicks guard J.R. Smith was spotted courtside at Madison Square Garden during Sunday's UConn-Virginia college game with his eyes closed, seemingly asleep. Fans joked on social media that he would get no more free tickets from owner James Dolan.",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T15:06:26+09:00",
-   "sourceName": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/basketball/news-no-more-free-tickets-from-dolan-nba-fans-hilariously-react-jr-smith-passing-out-uconn-virginia-msg",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
-   "id": "gh-20261221-gossip-savannah-james-pixie-cut-ayesha-curry",
-   "level": "gossip",
-   "teams": [],
-   "headline": "サバンナ・ジェームズがピクシーカットを披露　アイーシャ・カリーも「LOVE」と反応",
-   "headlineEn": "Savannah James debuts pixie cut, Ayesha Curry reacts with 'LOVE'",
-   "summary": "レブロン・ジェームズの妻サバンナが日曜日にInstagramで新しいピクシーカットと2つのファッションルックを披露した。ステフィン・カリーの妻アイーシャ・カリーは「LOVE」とコメントし、女優ラ・ラ・アンソニーらも反応した。",
-   "summaryEn": "Savannah James, wife of LeBron James, shared her new pixie cut and two fashion looks on Instagram on Sunday. Ayesha Curry, wife of Stephen Curry, commented 'LOVE,' and actress La La Anthony also reacted.",
-   "date": "2026-12-21",
-   "ts": "2026-12-21T14:18:00+09:00",
-   "sourceName": "Parade",
-   "url": "https://parade.com/news/ayesha-curry-reacts-savannah-james-pixie-cut-photos",
-   "genre": "キラキラ",
-   "top": false
-  },
-  {
    "id": "gh-20261221-gossip-doncic-roasted-nfl-game",
    "level": "gossip",
    "teams": [
@@ -3076,27 +3136,6 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-  },
-  {
-   "id": "gh-20261223-kings-randle-nets-sabonis-scotto",
-   "level": "rumor",
-   "teams": [
-    "SAC",
-    "MIN",
-    "BKN"
-   ],
-   "headline": "キングスはジュリアス・ランドル獲得に関心も、ネッツはドマンタス・サボニスの高額契約引き受けに消極的とスコット記者",
-   "headlineEn": "Kings interested in Julius Randle, but Nets reluctant to absorb Domantas Sabonis' larger contract, per Scotto",
-   "date": "2026-12-23",
-   "time": "02:25",
-   "ts": "2026-12-23T02:25:04+09:00",
-   "sourceName": "Bluesky",
-   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
-   "reporter": "Michael Scotto",
-   "category": "トレード",
-   "top": false,
-   "summary": "マイケル・スコット記者は、キングスがジュリアス・ランドルのトレード獲得に関心を持っている一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと伝えた。SiriusXM NBA Radioの番組「Deals and Dunks」で触れた内容で、具体的な協議の進展は報じられていない。",
-   "summaryEn": "Michael Scotto reported that despite the Sacramento Kings' interest in trading for Julius Randle, the Brooklyn Nets have been reluctant to absorb Domantas Sabonis' larger contract. He noted it on SiriusXM NBA Radio's \"Deals and Dunks\" show, with no concrete progress in talks reported."
   }
  ],
  "retracted": [
@@ -3154,6 +3193,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T04:36:26+09:00",
+ "updatedAt": "2026-12-23T04:52:00+09:00",
  "version": 1
 }
