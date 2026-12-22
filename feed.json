@@ -1,6 +1,63 @@
 {
  "articles": [
   {
+   "id": "gh-20261222-ja-morant-nasal-contusion-questionable-return-nets",
+   "level": "reported",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジャ・モラント、ネッツ戦前半に鼻打撲で後半開始時に不在、復帰は出場微妙",
+   "headlineEn": "Ja Morant questionable to return vs. Nets with nasal contusion",
+   "date": "2026-12-22",
+   "time": "11:04",
+   "ts": "2026-12-22T11:04:05+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/ja-morant-nose-questionable-to-return-monday",
+   "reporter": "Raphielle Johnson",
+   "category": "怪我",
+   "top": false,
+   "summary": "ブレイザーズのジャ・モラントはネッツ戦前半に鼻打撲を負い、後半開始時にコートに戻らず、復帰は出場微妙（クエスチョナブル）とされた。代わりにスクート・ヘンダーソンがラインアップに入った。NBC Sportsがブレイザーズ広報の発表を引いて伝えた。",
+   "summaryEn": "Trail Blazers guard Ja Morant suffered a nasal contusion in the first half against the Nets, was not on the court to begin the third quarter and is questionable to return. Scoot Henderson replaced him in the lineup, per NBC Sports citing Portland's PR announcement."
+  },
+  {
+   "id": "gh-20261222-tobias-harris-back-to-back-restriction-not-long",
+   "level": "reported",
+   "teams": [
+    "SAS"
+   ],
+   "minor": true,
+   "headline": "トバイアス・ハリス、連戦の一方を休む制限は長引かない見込みとジョンソンHC",
+   "headlineEn": "Tobias Harris' back-to-back restriction ideally won't last long, coach Mitch Johnson says",
+   "date": "2026-12-22",
+   "time": "11:02",
+   "ts": "2026-12-22T11:02:14+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-harris-wemby-mavs-boozer-pelicans.html",
+   "reporter": "Luke Adams",
+   "category": "怪我",
+   "top": false,
+   "summary": "スパーズのトバイアス・ハリスはふくらはぎの負傷で開幕から25試合を欠場した後、復帰3試合で15分、22分、23分と出場時間を増やし、現在は連戦の一方を休んでいる。ミッチ・ジョンソンHCはこの制限について「理想的には長くない」とし、慎重に負荷を上げていく方針を示した。",
+   "summaryEn": "Spurs forward Tobias Harris, who missed the first 25 games with a calf injury, has played 15, 22 and 23 minutes in his first three games back and is currently sitting out one end of back-to-backs. Head coach Mitch Johnson said the restriction ideally will not last long and that the team wants to be methodical in ramping him up."
+  },
+  {
+   "id": "gh-20261222-rss-espn-seven-players-watch-trade-deadline-playoffs",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ESPN、トレード期限とプレーオフに向けて注目すべき7選手を特集　アンソニー・デイビス、ジョエル・エンビード、カイリー・アービングら",
+   "headlineEn": "ESPN spotlights seven players to watch ahead of the trade deadline and playoffs, including Anthony Davis, Joel Embiid and Kyrie Irving",
+   "date": "2026-12-22",
+   "time": "10:54",
+   "ts": "2026-12-22T10:54:35+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50819571/players-impact-title-race-edwards-davis-irving",
+   "reporter": "Vincent Goodwill",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNは年明けを前に、プレーの向上でチームを押し上げられる選手と、移籍で自身を改善できる選手に注目する分析記事を掲載した。見出しではアンソニー・デイビス、ジョエル・エンビード、カイリー・アービングら7選手が挙げられている。",
+   "summaryEn": "ESPN published an analysis spotlighting players who can push their teams over the edge with improved play and those who can improve themselves by changing addresses. The headline names seven players to watch, including Anthony Davis, Joel Embiid and Kyrie Irving."
+  },
+  {
    "id": "gh-20261222-matisse-thybulle-available-pacers-right-knee-contusion-bone-bruise",
    "level": "official",
    "teams": [
@@ -3575,6 +3632,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-22T11:05:56+09:00",
+ "updatedAt": "2026-12-22T11:07:03+09:00",
  "version": 1
 }
