@@ -2,6 +2,58 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261221-gossip-isaiah-stewart-grizzlies-christmas-families",
+      "level": "gossip",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "アイザイア・スチュワートらグリズリーズ勢、24家族のクリスマスの願いをかなえる",
+      "headlineEn": "Isaiah Stewart and Grizzlies teammates fill Christmas wish lists for 24 families",
+      "summary": "子どもの頃はクリスマスに靴1足が精いっぱいだったというアイザイア・スチュワートが、チームメートとともにメンフィスの24家族へプレゼントや生活必需品、試合観戦のスイート席を用意した。",
+      "summaryEn": "Isaiah Stewart, who as a kid got little more than a pair of shoes for Christmas, joined Grizzlies teammates to buy gifts, household staples and a game-night suite for 24 Memphis families.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T19:00:00+09:00",
+      "sourceName": "Daily Memphian",
+      "url": "https://thememphianprod.azurewebsites.net/subscriber/section/metrospirit-of-memphis/article/69458/memphis-grizzlies-christmas-my-town-miracles-boys-girls-club",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-barkley-apologizes-lamelo-ball",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "チャールズ・バークリー、ラメロ・ボールに「個人的に謝らなきゃ」　長年の酷評を撤回",
+      "headlineEn": "Charles Barkley apologizes to LaMelo Ball, walks back years of criticism",
+      "summary": "チャールズ・バークリーは番組で、高校時代から批判してきたラメロ・ボールについて「個人的に謝らなきゃいけない。こんなにすごい選手だとは知らなかった」と語り、守備とリーダーシップを称えた。",
+      "summaryEn": "Charles Barkley said on air he had to personally apologize to LaMelo Ball, admitting he did not know Ball was this good a defender and leader.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T11:27:41+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-i-got-to-personally-apologize-charles-barkley-admits-he-was-wrong-about-lamelo-ball-in-candid-confession/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-gossip-anthony-edwards-dog-doncic-crybaby",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "LAL"
+      ],
+      "headline": "アンソニー・エドワーズ、愛犬のInstagramでルカ・ドンチッチを「泣き虫」とからかう",
+      "headlineEn": "Anthony Edwards trolls Luka Doncic as a 'crybaby' on his dog's Instagram",
+      "summary": "膝の手術で離脱中のアンソニー・エドワーズが、愛犬アントJr.のInstagramに写真2枚を投稿し、ルカ・ドンチッチをタグ付けして「ラインマンの背番号の泣き虫にへこまされない」とからかった。ドンチッチは先週のティンバーウルブズ戦で2試合連続42得点を挙げていた。",
+      "summaryEn": "Sidelined after knee surgery, Anthony Edwards posted two photos of his bulldog Ant Jr. on the dog's Instagram, tagging Luka Doncic and writing that they would not let 'a crybaby with a lineman jersey number' get them down. Doncic had scored 42 points in consecutive wins over Minnesota last week.",
+      "date": "2026-12-21",
+      "ts": "2026-12-21T08:00:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.ph/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261220-hachimura-nuggets-debut-9pts-lakers-loss",
       "level": "reported",
       "teams": [
