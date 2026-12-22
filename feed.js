@@ -1,6 +1,55 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261223-feature-nike-futures-league-talks-fos",
+      "level": "feature",
+      "teams": [
+        "HOU",
+        "LAL"
+      ],
+      "headline": "ナイキ、デュラントとの決裂前にFutures Leagueと1年以上協議　50対50の合弁案もあったとFront Office Sports",
+      "headlineEn": "Nike held talks with rival Futures League for over a year before Durant breakup, including 50-50 joint venture proposal, FOS reports",
+      "date": "2026-12-23",
+      "time": "05:57",
+      "ts": "2026-12-23T05:57:54+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/nike-lebron-kevin-durant-breakup/",
+      "reporter": "Ben Horney",
+      "category": "話題",
+      "top": false,
+      "summary": "Front Office Sportsによると、ナイキとユースリーグFutures Basketball Leagueは、ケビン・デュラントとの提携終了の前に1年以上にわたり提携を協議していた。リーグ側はナイキが50％を保有する合弁案や、理事会の議席、独占的なアパレルスポンサー権を含む提案を出していたという。協議はナイキ社内の部門間の意見の相違などでまとまらず、デュラントは同リーグへの関与を続ける意向とされる。",
+      "summaryEn": "According to Front Office Sports, Nike and the Futures Basketball League held talks about a potential deal for more than a year before Nike ended its partnership with Kevin Durant. The league made proposals including a 50-50 joint venture, a board seat for Nike and exclusive apparel sponsorship rights. The talks never came to terms amid disagreement between Nike divisions, and Durant intends to stick with the league."
+    },
+    {
+      "id": "gh-20261223-rss-central-notes-merrill-essengue",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE",
+        "CHI"
+      ],
+      "headline": "サム・メリル先発でキャバリアーズの先発陣が好転と地元紙／ノア・エッセングは復帰もデイ・トゥ・デイ継続",
+      "headlineEn": "Sam Merrill may be answer to Cavaliers' starting lineup problems, local paper says / Noa Essengue back but still day-to-day",
+      "date": "2026-12-23",
+      "time": "06:00",
+      "ts": "2026-12-23T06:00:19+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html",
+      "reporter": "Arthur Hill",
+      "category": "怪我",
+      "top": false,
+      "summary": "Hoops Rumorsがセントラル地区の話題をまとめた。キャバリアーズはサム・メリルが先発に入ってから3勝2敗で、新しい先発5人のネットレーティングは81分間でプラス14.5とされ、地元紙はメリルが先発陣の問題への答えになりうると伝えた。ブルズのノア・エッセングは首と骨盤の痛みで2試合を欠場した後、月曜（日本時間火曜）の試合に復帰したが、ティアゴ・スプリッターHCはまだデイ・トゥ・デイで、完全に治るまで追加で欠場する可能性もあると注意を促した。",
+      "summaryEn": "Hoops Rumors rounded up Central Division notes. Cleveland is 3-2 since Sam Merrill became a starter, with the new starting five posting a plus-14.5 net rating in 81 minutes, and a local paper says Merrill may be the answer to the Cavaliers' starting lineup problems. Bulls forward Noa Essengue returned Monday after missing two games with lingering neck and pelvis pain from a hard fall, but coach Tiago Splitter cautioned he is still day-to-day and could miss additional time before he is fully healed.",
+      "roomHeads": {
+        "CLE": "サム・メリル先発でキャバリアーズの先発陣が好転と地元紙",
+        "CHI": "ノア・エッセングは復帰もデイ・トゥ・デイ継続"
+      },
+      "roomHeadsEn": {
+        "CLE": "Sam Merrill may be answer to Cavaliers' starting lineup problems, local paper says",
+        "CHI": "Noa Essengue back but still day-to-day"
+      }
+    },
+    {
       "id": "gh-20261223-curry-green-horford-out-mavericks-melton-payton-questionable-bassey-probable",
       "level": "official",
       "teams": [
@@ -3055,6 +3104,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-23T05:23:21+09:00",
+  "updatedAt": "2026-12-23T06:06:29+09:00",
   "version": 1
 };
