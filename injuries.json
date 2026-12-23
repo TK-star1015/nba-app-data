@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T08:00:00+09:00",
- "edition": "2026-12-23_06_00PM",
+ "updatedAt": "2026-12-24T08:15:00+09:00",
+ "edition": "2026-12-23_06_15PM",
  "teams": {
   "CHA": [
    {
@@ -119,14 +119,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
-   },
-   {
-    "name": "ペイトン・ワトソン",
-    "nameEn": "Peyton Watson",
-    "status": "Questionable",
-    "reason": "Low Back Soreness",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2026-12-24"
    }
   ],
   "WAS": [
@@ -283,7 +275,7 @@
    {
     "name": "ノア・エッセング",
     "nameEn": "Noa Essengue",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Hip Contusion",
     "reasonJa": "左股関節の打撲",
     "lastSeen": "2026-12-24"
@@ -291,7 +283,7 @@
    {
     "name": "パトリック・ウィリアムズ",
     "nameEn": "Patrick Williams",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-24"
@@ -321,22 +313,6 @@
     "reason": "Low Back Spasms",
     "reasonJa": "腰のけいれん",
     "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "マーカス・スマート",
-    "nameEn": "Marcus Smart",
-    "status": "Questionable",
-    "reason": "Low Back Tightness",
-    "reasonJa": "腰の張り",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "タリ・イーソン",
-    "nameEn": "Tari Eason",
-    "status": "Questionable",
-    "reason": "Right Big Toe Inflammation",
-    "reasonJa": "右足の親指の炎症",
-    "lastSeen": "2026-12-24"
    }
   ],
   "PHI": [
@@ -415,14 +391,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   },
-   {
-    "name": "ロバート・ウィリアムズ3世",
-    "nameEn": "Robert Williams III",
-    "status": "Questionable",
-    "reason": "Left Knee Soreness",
-    "reasonJa": "左膝の痛み",
-    "lastSeen": "2026-12-24"
    }
   ],
   "BOS": [
