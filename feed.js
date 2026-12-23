@@ -1,6 +1,24 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-rss-yahoo-young-players-under-radar",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "Yahoo、注目度は低いが伸びている若手5人を特集",
+   "headlineEn": "Yahoo: 5 young NBA players flying under the radar",
+   "date": "2026-12-23",
+   "time": "23:00",
+   "ts": "2026-12-23T23:00:18+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/5-young-nba-players-completely-140018664.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahooは、シーズン序盤の話題とNBAカップが過ぎ、トレード期限前の動きが本格化する前の時期に、注目度は低いながら存在感を示している若手5人を特集した。",
+   "summaryEn": "Yahoo highlights five young players who have been flying under the radar as the early-season buzz and NBA Cup pass and trade-deadline talk begins to heat up."
+  },
+  {
    "id": "gh-20261223-feature-las-vegas-expansion-tax-breaks-sportico",
    "level": "feature",
    "teams": [],
@@ -3233,6 +3251,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T23:05:40+09:00",
+ "updatedAt": "2026-12-23T23:24:00+09:00",
  "version": 1
 };
