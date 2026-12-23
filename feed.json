@@ -1,6 +1,24 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-kelly-oubre-jr-questionable-suns-illness",
+   "level": "official",
+   "teams": [
+    "IND"
+   ],
+   "headline": "ケリー・ウーブレJr.、24日（木）サンズ戦は出場微妙　体調不良",
+   "headlineEn": "Kelly Oubre Jr. questionable Wednesday at Suns with illness",
+   "date": "2026-12-24",
+   "time": "04:15",
+   "ts": "2026-12-24T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ペイサーズのケリー・ウーブレJr.は、米水曜（日本時間24日木曜）のサンズ戦について体調不良で出場微妙（クエスチョナブル）として、NBA公式インジャリーレポート（米東部時間12月23日午後2時15分版）に新たに掲載された。ペイサーズは同戦でタイリース・ハリバートン（左ハムストリングの肉離れ）ら3人が欠場し、イビツァ・ズバッツ（左足首の痛み）ら4人も出場微妙となっている。レポートにウーブレJr.の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pacers forward Kelly Oubre Jr. has been newly listed as questionable with an illness for Wednesday's game at Phoenix (Thursday JST) on the NBA's official injury report (2:15 p.m. ET edition, Dec. 23). Indiana also has three players out, including Tyrese Haliburton (left hamstring strain), and four others questionable, including Ivica Zubac (left ankle soreness). The report does not give an absence timeline or return outlook for Oubre Jr."
+  },
+  {
    "id": "gh-20261224-herro-out-timberwolves-poeltl-battle-questionable-barnes-kawhi-jackson-davis-out-wells-questionable",
    "level": "official",
    "teams": [
@@ -3494,6 +3512,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T04:07:19+09:00",
+ "updatedAt": "2026-12-24T04:21:45+09:00",
  "version": 1
 }
