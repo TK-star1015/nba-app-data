@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T05:45:00+09:00",
- "edition": "2026-12-23_03_45PM",
+ "updatedAt": "2026-12-24T06:15:00+09:00",
+ "edition": "2026-12-23_04_15PM",
  "teams": {
   "CHA": [
    {
@@ -1107,25 +1107,9 @@
    {
     "name": "リーキー・ブラック",
     "nameEn": "Leaky Black",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Ankle Soreness",
     "reasonJa": "左足首の痛み",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "デイクワン・プラウデン",
-    "nameEn": "Daeqwon Plowden",
-    "status": "Questionable",
-    "reason": "Left Shoulder Inflammation / Soreness",
-    "reasonJa": "左肩の炎症・痛み",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ドマンタス・サボニス",
-    "nameEn": "Domantas Sabonis",
-    "status": "Questionable",
-    "reason": "Left Thigh Soreness",
-    "reasonJa": "左大腿部の痛み",
     "lastSeen": "2026-12-24"
    }
   ],
