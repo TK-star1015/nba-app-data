@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-anthony-davis-questionable-cavaliers-mid-back-soreness",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "アンソニー・デイビス、24日（木）キャバリアーズ戦は欠場へ格下げ　背中中部の痛み",
+   "headlineEn": "Anthony Davis downgraded to out Wednesday vs. Cavaliers with mid-back soreness",
+   "date": "2026-12-24",
+   "time": "08:00",
+   "ts": "2026-12-24T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "ウィザーズのアンソニー・デイビスは、背中中部の痛みのため米水曜（日本時間24日木曜）のキャバリアーズ戦について、出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時版）。同戦ではジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節のインピンジメント）、ジャミール・ワトキンス（左前十字靭帯の修復手術）も欠場とされている。レポートにデイビスの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Wizards forward Anthony Davis has been downgraded from questionable to out for Wednesday's game against the Cavaliers (Thursday JST) with mid-back soreness, per the NBA's official injury report (6:00 p.m. ET edition, Dec. 23). Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are also listed as out for Washington. The report does not give an absence timeline or return outlook for Davis."
+  },
+  {
    "id": "gh-20261224-jalen-brunson-available-jazz-left-wrist-soreness",
    "level": "official",
    "teams": [
@@ -335,25 +354,6 @@ window.NBA_FEED = {
    "top": false,
    "summary": "The Athleticのジョエル・ロレンズィ記者によると、ブルズはロスターのほぼ全選手について他球団からの問い合わせに応じる姿勢だが、期限への対応は積極的というより慎重で、ベテランを急いで放出するつもりはないという。ケイレブ・ウィルソンだけが不可侵とみられ、ジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエルが最も放出の可能性が高い層で、特にスミスとジョーンズには外部から強い関心が寄せられているとされる。",
    "summaryEn": "The Bulls are willing to listen to calls on just about everyone on the roster but are taking a patient rather than aggressive approach to the deadline, according to Joel Lorenzi of The Athletic. Caleb Wilson is viewed as the only untouchable, while Jalen Smith, Tre Jones and Norman Powell are in the most-likely-to-be-traded tier, with Smith and Jones in particular drawing lots of external interest."
-  },
-  {
-   "id": "gh-20261224-anthony-davis-questionable-cavaliers-mid-back-soreness",
-   "level": "official",
-   "teams": [
-    "WAS"
-   ],
-   "headline": "アンソニー・デイビス、24日（木）キャバリアーズ戦は出場微妙　背中中部の痛み",
-   "headlineEn": "Anthony Davis questionable Thursday vs. Cavaliers with mid-back soreness",
-   "date": "2026-12-24",
-   "time": "02:30",
-   "ts": "2026-12-24T02:30:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_30PM.pdf",
-   "category": "怪我",
-   "top": true,
-   "minor": false,
-   "summary": "ウィザーズのアンソニー・デイビスは、背中中部の痛みのため米水曜（日本時間24日木曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）とされた。同戦ではジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節のインピンジメント）、ジャミール・ワトキンス（左前十字靭帯の修復手術）も欠場とされている。NBA公式インジャリーレポート（米東部時間12月23日午後12時30分版）に、デイビスの離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Wizards forward Anthony Davis is questionable for Wednesday's game against the Cavaliers (Thursday JST) with mid-back soreness. Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are also listed as out for Washington. The NBA's official injury report (12:30 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for Davis."
   },
   {
    "id": "gh-20261224-feature-las-vegas-expansion-salary-cap-sportico",
@@ -3277,6 +3277,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T07:50:58+09:00",
+ "updatedAt": "2026-12-24T08:06:51+09:00",
  "version": 1
 };
