@@ -1,6 +1,30 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-charles-bassey-available-mavericks-illness",
+   "level": "official",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "チャールズ・バッシー、23日（水）マーベリックス戦は出場可能へ格上げ　体調不良",
+   "headlineEn": "Charles Bassey upgraded to available Tuesday vs. Mavericks with illness",
+   "date": "2026-12-23",
+   "time": "10:30",
+   "ts": "2026-12-23T10:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_08_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "ウォリアーズのチャールズ・バッシーは、体調不良のため米火曜（日本時間23日水曜）のマーベリックス戦について出場濃厚（プロバブル）とされていたが、出場可能（アベイラブル）へ格上げされた。同戦ではステフィン・カリー、ドレイモンド・グリーン、アル・ホーフォードの欠場が決まっており、ディアンソニー・メルトンとゲイリー・ペイトン2世は出場微妙のままとなっている。NBA公式インジャリーレポート（米東部時間12月22日午後8時30分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Warriors center Charles Bassey, previously probable with an illness, has been upgraded to available for Tuesday's game against the Mavericks (Wednesday JST). Stephen Curry, Draymond Green and Al Horford remain out for the game, while De'Anthony Melton and Gary Payton II remain questionable. The update is based on the NBA's official injury report (8:30 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
+   "roomHeads": {
+    "GSW": "チャールズ・バッシー、23日（水）マーベリックス戦は出場可能へ格上げ　体調不良"
+   },
+   "roomHeadsEn": {
+    "GSW": "Charles Bassey upgraded to available Tuesday vs. Mavericks with illness"
+   }
+  },
+  {
    "id": "gh-20261223-john-collins-available-thunder-right-hamstring-tightness",
    "level": "official",
    "teams": [
@@ -3531,6 +3555,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T09:36:10+09:00",
+ "updatedAt": "2026-12-23T10:36:28+09:00",
  "version": 1
 };
