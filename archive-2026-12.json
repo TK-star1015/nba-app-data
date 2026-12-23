@@ -2,6 +2,472 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261222-jrue-holiday-available-nets-left-shoulder",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジュルー・ホリデー、22日（火）ネッツ戦は出場可能へ　左肩の炎症／痛み、クエスチョナブルから格上げ",
+      "headlineEn": "Jrue Holiday upgraded to available Monday at Nets after questionable listing for left shoulder inflammation/soreness",
+      "date": "2026-12-22",
+      "time": "07:30",
+      "ts": "2026-12-22T07:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "トレイルブレイザーズのジュルー・ホリデーは、左肩の炎症／痛みでクエスチョナブルとされていた米月曜（日本時間22日火曜）のネッツ戦について、出場可能（アベイラブル）へ格上げされた。ホリデーは左肩の肉離れから米土曜（日本時間20日日曜）のホーネッツ戦で復帰したばかりだった。NBA公式インジャリーレポート（米東部時間12月21日午後5時30分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Trail Blazers guard Jrue Holiday has been upgraded to available for Monday's game at Brooklyn (Tuesday JST) after being listed as questionable with left shoulder inflammation/soreness. Holiday had just returned from a left shoulder strain in Saturday's game against Charlotte (Sunday JST). The update is based on the NBA's official injury report (5:30 p.m. ET edition, Dec. 21), which does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "POR": "ジュルー・ホリデー、22日（火）ネッツ戦は出場可能へ　左肩の炎症／痛み、クエスチョナブルから格上げ"
+      },
+      "roomHeadsEn": {
+        "POR": "Jrue Holiday upgraded to available Monday at Nets after questionable listing for left shoulder inflammation/soreness"
+      }
+    },
+    {
+      "id": "gh-20261222-wizards-tre-johnson-riley-questionable-raptors-champagnie-vukcevic-watkins-out",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "トレ・ジョンソンとウィル・ライリー、23日（水）ラプターズ戦は出場微妙　右膝打撲／骨挫傷、右足指の痛み／ジャスティン・シャンパニーら3人は欠場",
+      "headlineEn": "Tre Johnson and Will Riley questionable Tuesday vs. Raptors; Justin Champagnie among three Wizards out",
+      "date": "2026-12-22",
+      "time": "07:00",
+      "ts": "2026-12-22T07:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズは米火曜（日本時間23日水曜）のラプターズ戦について、トレ・ジョンソン（右膝打撲／骨挫傷）とウィル・ライリー（右足指の痛み）が出場微妙（クエスチョナブル）として公式インジャリーレポートに掲載された。ジョンソンは前戦のネッツ戦を欠場しており、復帰の可能性がある。ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靭帯の修復手術）の3人は欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後5時版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Wizards have listed Tre Johnson (right knee contusion/bone bruise) and Will Riley (right toe soreness) as questionable for Tuesday's game against the Raptors (Wednesday JST) on the official injury report. Johnson missed the previous game against the Nets and could return. Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) are listed as out. The NBA's official injury report (5:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+      "roomHeads": {
+        "WAS": "トレ・ジョンソンとウィル・ライリー、23日（水）ラプターズ戦は出場微妙　右膝打撲／骨挫傷、右足指の痛み／ジャスティン・シャンパニーら3人は欠場"
+      },
+      "roomHeadsEn": {
+        "WAS": "Tre Johnson and Will Riley questionable Tuesday vs. Raptors; Justin Champagnie among three Wizards out"
+      }
+    },
+    {
+      "id": "gh-20261222-nike-terminates-kevin-durant-partnership",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ナイキ、ケビン・デュラントとの提携を即時終了　同社がESPNに伝えたとShams Charania記者",
+      "headlineEn": "Nike terminates partnership with Kevin Durant effective immediately, company tells ESPN, per Shams Charania",
+      "date": "2026-12-22",
+      "time": "06:53",
+      "ts": "2026-12-22T06:53:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/21/nike-terminates-partnership-with-kevin-durant/93338594007/",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "ナイキはヒューストン・ロケッツのケビン・デュラントとの提携を即時終了したと、同社がESPNに伝えたとShams Charania記者が報じた。理由は、ナイキのEYBLと競合するユースリーグ「Futures Basketball League」へのデュラントの投資・提携が契約違反に当たると関係者がCharania記者に語ったためとされる。デュラントは2007年のNBA入り以来ナイキと契約し、2023年には生涯契約を結んでいた。デュラントはその後声明を出し、提携終了について「衝撃を受け、悲しんでいる」と述べた。",
+      "summaryEn": "Nike has terminated its partnership with Houston Rockets star Kevin Durant, effective immediately, the company told ESPN, Shams Charania reported. Sources told Charania the move came because Durant’s investment in and partnership with the Futures Basketball League, a youth circuit competing with Nike’s EYBL, violated his contract. Durant had been with Nike since entering the NBA in 2007 and signed a lifetime deal in 2023. Durant later released a statement saying he was “shocked and saddened” by the termination.",
+      "related": [
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant"
+        },
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/kevin-durant-releases-statement-in-response-to-nike-terminating-lifetime-contract-shocked-and-saddened-032639312.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261222-dayron-sharpe-out-blazers-right-hip-impingement",
+      "level": "official",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "デイロン・シャープ、22日（火）ブレイザーズ戦は欠場へ格下げ　右股関節インピンジメント",
+      "headlineEn": "Day'Ron Sharpe downgraded to out Monday vs. Trail Blazers with right hip impingement",
+      "date": "2026-12-22",
+      "time": "06:45",
+      "ts": "2026-12-22T06:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ネッツのデイロン・シャープは右股関節インピンジメントのため、米月曜（日本時間22日火曜）のブレイザーズ戦について出場困難（ダウトフル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後4時45分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Nets center Day'Ron Sharpe has been downgraded from doubtful to out for Monday's game against the Trail Blazers (Tuesday JST) because of right hip impingement. The NBA's official injury report (4:45 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "BKN": "デイロン・シャープ、22日（火）ブレイザーズ戦は欠場へ格下げ　右股関節インピンジメント"
+      },
+      "roomHeadsEn": {
+        "BKN": "Day'Ron Sharpe downgraded to out Monday vs. Trail Blazers with right hip impingement"
+      }
+    },
+    {
+      "id": "gh-20261222-pacers-haliburton-out-lakers-furphy-mcconnell-questionable",
+      "level": "official",
+      "teams": [
+        "IND"
+      ],
+      "headline": "タイリース・ハリバートンら4人、22日（火）レイカーズ戦は欠場　左ハムストリング肉離れほか／ジョニー・ファーフィーとT.J.・マコネルは出場微妙",
+      "headlineEn": "Tyrese Haliburton and three others out Monday vs. Lakers; Johnny Furphy and T.J. McConnell questionable",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "ts": "2026-12-22T06:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ペイサーズは米月曜（日本時間22日火曜）のレイカーズ戦について、タイリース・ハリバートン（左ハムストリング肉離れ）、クエントン・ジャクソン（左第5中足骨骨折＝ジョーンズ骨折）、ベン・シェパード（左半月板手術）、ブレイデン・スミス（体調不良）が欠場として公式インジャリーレポートに掲載された。ジョニー・ファーフィー（左膝負傷の管理）とT.J.・マコネル（左ハムストリング負傷の管理）は出場微妙（クエスチョナブル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後4時版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Pacers have listed Tyrese Haliburton (left hamstring strain), Quenton Jackson (left fifth metatarsal Jones fracture), Ben Sheppard (left meniscus surgery) and Braden Smith (illness) as out for Monday's game against the Lakers (Tuesday JST) on the official injury report. Johnny Furphy (left knee injury management) and T.J. McConnell (left hamstring injury management) are listed as questionable. The NBA's official injury report (4:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "IND": "タイリース・ハリバートンら4人、22日（火）レイカーズ戦は欠場　左ハムストリング肉離れほか／ジョニー・ファーフィーとT.J.・マコネルは出場微妙"
+      },
+      "roomHeadsEn": {
+        "IND": "Tyrese Haliburton and three others out Monday vs. Lakers; Johnny Furphy and T.J. McConnell questionable"
+      }
+    },
+    {
+      "id": "gh-20261222-adou-thiero-out-pacers-left-orbital-contusion",
+      "level": "official",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "アドゥ・ティエロ、22日（火）ペイサーズ戦は欠場へ格下げ　左眼窩打撲",
+      "headlineEn": "Adou Thiero downgraded to out Monday vs. Pacers with left orbital contusion",
+      "date": "2026-12-22",
+      "time": "06:00",
+      "ts": "2026-12-22T06:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "レイカーズのアドゥ・ティエロは左眼窩打撲のため、米月曜（日本時間22日火曜）のペイサーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。NBA公式インジャリーレポート（米東部時間12月21日午後4時版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Lakers forward Adou Thiero has been downgraded from questionable to out for Monday's game against the Pacers (Tuesday JST) because of a left orbital contusion. The NBA's official injury report (4:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "LAL": "アドゥ・ティエロ、22日（火）ペイサーズ戦は欠場へ格下げ　左眼窩打撲"
+      },
+      "roomHeadsEn": {
+        "LAL": "Adou Thiero downgraded to out Monday vs. Pacers with left orbital contusion"
+      }
+    },
+    {
+      "id": "gh-20261222-reaves-tatum-players-of-the-week",
+      "level": "reported",
+      "teams": [
+        "LAL",
+        "BOS"
+      ],
+      "headline": "オースティン・リーブスとジェイソン・テイタム、週間MVPに選出　リーブスは平均32.0得点、テイタムは平均35.3得点",
+      "headlineEn": "Austin Reaves and Jayson Tatum named Players of the Week; Reaves averaged 32.0 points, Tatum 35.3",
+      "date": "2026-12-22",
+      "time": "05:41",
+      "ts": "2026-12-22T05:41:29+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/austin-reaves-jayson-tatum-named-players-of-the-week.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは、レイカーズのオースティン・リーブス（西地区）とセルティックスのジェイソン・テイタム（東地区）を週間MVPに選出したと発表した。対象は12月14〜20日の試合で、リーブスは4戦全勝の中で平均32.0得点・7.5アシスト・5.8リバウンド、テイタムはホーム3勝で平均35.3得点・7.3リバウンド・7.0アシストを記録した。",
+      "summaryEn": "The NBA announced Lakers guard Austin Reaves (West) and Celtics forward Jayson Tatum (East) as Players of the Week for games played Dec. 14-20. Reaves averaged 32.0 points, 7.5 assists and 5.8 rebounds as Los Angeles went 4-0, while Tatum averaged 35.3 points, 7.3 rebounds and 7.0 assists in three home wins.",
+      "roomHeads": {
+        "LAL": "オースティン・リーブス、週間MVP（西地区）に選出　平均32.0得点・7.5アシスト",
+        "BOS": "ジェイソン・テイタム、週間MVP（東地区）に選出　平均35.3得点・7.3リバウンド"
+      },
+      "roomHeadsEn": {
+        "LAL": "Austin Reaves named Western Conference Player of the Week, averaging 32.0 points and 7.5 assists",
+        "BOS": "Jayson Tatum named Eastern Conference Player of the Week, averaging 35.3 points and 7.3 rebounds"
+      }
+    },
+    {
+      "id": "gh-20261222-clippers-beal-garland-out-nuggets-jackson-miller",
+      "level": "official",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ブラッドリー・ビールとダリアス・ガーランド、22日（火）ナゲッツ戦は欠場　右膝負傷の管理／休養、アイザイア・ジャクソンとジョーダン・ミラーも欠場",
+      "headlineEn": "Bradley Beal and Darius Garland out Monday vs. Nuggets (right knee injury management / rest); Isaiah Jackson and Jordan Miller also out",
+      "date": "2026-12-22",
+      "time": "05:30",
+      "ts": "2026-12-22T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_03_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "クリッパーズは米月曜（日本時間22日火曜）のナゲッツ戦について、ブラッドリー・ビールが右膝負傷の管理、ダリアス・ガーランドが休養でいずれも欠場として公式インジャリーレポートに掲載された。アイザイア・ジャクソン（体調不良）とジョーダン・ミラー（左肩回旋筋腱板の手術）も欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後3時30分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Clippers have listed Bradley Beal (right knee injury management) and Darius Garland (rest) as out for Monday's game against the Nuggets (Tuesday JST) on the official injury report. Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery) are also listed as out. The NBA's official injury report (3:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "LAC": "ブラッドリー・ビールとダリアス・ガーランド、22日（火）ナゲッツ戦は欠場　右膝負傷の管理／休養、アイザイア・ジャクソンとジョーダン・ミラーも欠場"
+      },
+      "roomHeadsEn": {
+        "LAC": "Bradley Beal and Darius Garland out Monday vs. Nuggets (right knee injury management / rest); Isaiah Jackson and Jordan Miller also out"
+      }
+    },
+    {
+      "id": "gh-20261222-magic-bitadze-probably-surgery-isaac-progressing",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ゴガ・ビターゼ、左大胸筋腱断裂で「おそらく手術」と本人／ジョナサン・アイザックは左膝捻挫から前進も復帰時期は未定",
+      "headlineEn": "Goga Bitadze says he will 'probably' have surgery for ruptured pectoral tendon; Jonathan Isaac progressing from knee sprain, return date unclear",
+      "date": "2026-12-22",
+      "time": "04:33",
+      "ts": "2026-12-22T04:33:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-boozer-wemby-vassell-nets-bitadze-isaac.html",
+      "reporter": "Rory Maher",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "今季絶望となったゴガ・ビターゼは、左大胸筋腱断裂について「おそらく手術を受ける」と話した。3月に左膝を捻挫して今季未出場のジョナサン・アイザックについて、ショーン・スウィーニーHCはコート上での動きが増えて前進していると説明したが、復帰は治療への反応次第で時期は示されなかった。",
+      "summaryEn": "Goga Bitadze, out for the season, said he will probably have surgery to address his ruptured left pectoral tendon. Head coach Sean Sweeney said Jonathan Isaac, yet to debut this season after a March left knee sprain, is progressing and doing more on the court, but his return depends on how he responds to treatment."
+    },
+    {
+      "id": "gh-20261222-grizzlies-boozer-questionable-pelicans-stewart-questionable",
+      "level": "official",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、22日（火）ペリカンズ戦は出場微妙　右足首内側捻挫／アイザイア・スチュワートも出場微妙、GGジャクソンら5人は欠場",
+      "headlineEn": "Cameron Boozer questionable Monday vs. Pelicans with right medial ankle sprain; Isaiah Stewart questionable, GG Jackson among five out",
+      "date": "2026-12-22",
+      "time": "04:15",
+      "ts": "2026-12-22T04:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "グリズリーズは米月曜（日本時間22日火曜）のペリカンズ戦について、キャメロン・ブーザーが右足首内側捻挫、アイザイア・スチュワートが右膝の痛みでいずれも出場微妙（クエスチョナブル）として公式インジャリーレポートに掲載された。GGジャクソン（左第5中足骨骨折）、タイ・ジェロームとカリム・ロペス（いずれも右ハムストリングの肉離れ）、クインテン・ポスト（左足首捻挫）、リッチー・ソーンダース（右膝の手術）の5人は欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Grizzlies have listed Cameron Boozer (right medial ankle sprain) and Isaiah Stewart (right knee soreness) as questionable for Monday's game against the Pelicans (Tuesday JST) on the official injury report. GG Jackson (left fifth metatarsal fracture), Ty Jerome and Karim Lopez (both right hamstring strain), Quinten Post (left ankle sprain) and Richie Saunders (right knee surgery) are out. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+      "roomHeads": {
+        "MEM": "キャメロン・ブーザー、22日（火）ペリカンズ戦は出場微妙　右足首内側捻挫／アイザイア・スチュワートも出場微妙、GGジャクソンら5人は欠場"
+      },
+      "roomHeadsEn": {
+        "MEM": "Cameron Boozer questionable Monday vs. Pelicans with right medial ankle sprain; Isaiah Stewart questionable, GG Jackson among five out"
+      }
+    },
+    {
+      "id": "gh-20261222-bucks-herro-turner-out-spurs-kuzma-levert-jaquez",
+      "level": "official",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "タイラー・ヒーローとマイルズ・ターナー、22日（火）スパーズ戦は欠場　腰椎のけいれん／右膝MCL捻挫、カイル・クーズマら3人も欠場",
+      "headlineEn": "Tyler Herro and Myles Turner out Monday vs. Spurs (lumbar spine spasm / right MCL sprain); Kyle Kuzma, Caris LeVert and Jaime Jaquez Jr. also out",
+      "date": "2026-12-22",
+      "time": "04:15",
+      "ts": "2026-12-22T04:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスは米月曜（日本時間22日火曜）のスパーズ戦について、タイラー・ヒーローが腰椎のけいれん、マイルズ・ターナーが右膝内側側副靱帯（MCL）捻挫で欠場として公式インジャリーレポートに掲載された。カイル・クーズマ（右内転筋の負傷管理）、カリス・ルバート（左膝蓋腱の腱障害）、ハイメ・ハケスJr.（左足首の滑膜炎）も欠場とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Bucks have listed Tyler Herro (lumbar spine spasm) and Myles Turner (right MCL sprain) as out for Monday's game against the Spurs (Tuesday JST) on the official injury report. Kyle Kuzma (right adductor injury management), Caris LeVert (left patellar tendinopathy) and Jaime Jaquez Jr. (left ankle synovitis) are also out. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+      "roomHeads": {
+        "MIL": "タイラー・ヒーローとマイルズ・ターナー、22日（火）スパーズ戦は欠場　腰椎のけいれん／右膝MCL捻挫、カイル・クーズマら3人も欠場"
+      },
+      "roomHeadsEn": {
+        "MIL": "Tyler Herro and Myles Turner out Monday vs. Spurs (lumbar spine spasm / right MCL sprain); Kyle Kuzma, Caris LeVert and Jaime Jaquez Jr. also out"
+      }
+    },
+    {
+      "id": "gh-20261222-suns-brooks-out-timberwolves-gillespie-doubtful",
+      "level": "official",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ディロン・ブルックス、22日（火）ティンバーウルブズ戦は欠場　左膝腱の張り／コリン・ギレスピーは出場困難、コア・ピートとマーク・ウィリアムズも欠場",
+      "headlineEn": "Dillon Brooks out Monday vs. Timberwolves with left knee tendon strain; Collin Gillespie doubtful, Koa Peat and Mark Williams out",
+      "date": "2026-12-22",
+      "time": "04:15",
+      "ts": "2026-12-22T04:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_02_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "サンズは米月曜（日本時間22日火曜）のティンバーウルブズ戦について、ディロン・ブルックスが左膝腱の張り、コア・ピートが左足首の骨浮腫、マーク・ウィリアムズが左肩の手術でいずれも欠場として公式インジャリーレポートに掲載された。コリン・ギレスピーは右足首捻挫で出場困難（ダウトフル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後2時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Suns have listed Dillon Brooks (left knee tendon strain), Koa Peat (left ankle boney edema) and Mark Williams (left shoulder surgery) as out for Monday's game against the Timberwolves (Tuesday JST) on the official injury report. Collin Gillespie is doubtful with a right ankle sprain. The NBA's official injury report (2:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+      "roomHeads": {
+        "PHX": "ディロン・ブルックス、22日（火）ティンバーウルブズ戦は欠場　左膝腱の張り／コリン・ギレスピーは出場困難、コア・ピートとマーク・ウィリアムズも欠場"
+      },
+      "roomHeadsEn": {
+        "PHX": "Dillon Brooks out Monday vs. Timberwolves with left knee tendon strain; Collin Gillespie doubtful, Koa Peat and Mark Williams out"
+      }
+    },
+    {
+      "id": "gh-20261222-bones-hyland-out-suns-right-ankle-sprain",
+      "level": "official",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ボーンズ・ハイランド、22日（火）サンズ戦は欠場確定　右足首の捻挫",
+      "headlineEn": "Bones Hyland out Monday vs. Suns with right ankle sprain",
+      "date": "2026-12-22",
+      "time": "03:30",
+      "ts": "2026-12-22T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ティンバーウルブズのボーンズ・ハイランドは、右足首の捻挫のため米月曜（日本時間22日火曜）のサンズ戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ変更された。NBA公式インジャリーレポート（米東部時間12月21日午後1時30分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Timberwolves guard Bones Hyland has been downgraded from questionable to out for Monday's game against the Suns (Tuesday JST) with a right ankle sprain. The NBA's official injury report (1:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MIN": "ボーンズ・ハイランド、22日（火）サンズ戦は欠場確定　右足首の捻挫"
+      },
+      "roomHeadsEn": {
+        "MIN": "Bones Hyland out Monday vs. Suns with right ankle sprain"
+      }
+    },
+    {
+      "id": "gh-20261222-rss-hoops-rumors-and-ones-early-trades",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "シーズン序盤のトレード4件の背景にエプロン制度と新抽選方式があると球団幹部、ESPNが伝える",
+      "headlineEn": "Team executives cite aprons and new lottery format behind four early-season trades, ESPN reports",
+      "date": "2026-12-22",
+      "time": "03:25",
+      "ts": "2026-12-22T03:25:20+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-early-trades-warren-butler-scariolo-perry.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Hoops Rumorsは、ESPNのブライアン・ウィンドホースト記者とティム・マクマホン記者の報道として、球団幹部がタックス・エプロンと新しいドラフト抽選方式をシーズン序盤のトレード4件の要因と見ていると伝えた。12月には既に3件のトレードが成立している。",
+      "summaryEn": "Hoops Rumors, citing ESPN's Brian Windhorst and Tim MacMahon, reported that team executives view the tax aprons and the new draft lottery format as factors behind four early-season trades. Three trades have already been completed in December."
+    },
+    {
+      "id": "gh-20261222-rss-yahoo-stock-up-down-dec21",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL",
+        "NYK",
+        "DAL",
+        "ORL"
+      ],
+      "headline": "Yahooの週間評価、レイカーズ・マーベリックス・マジックが上昇しニックスが下降",
+      "headlineEn": "Yahoo stock report: Lakers, Mavericks and Magic up, Knicks down",
+      "date": "2026-12-22",
+      "time": "03:20",
+      "ts": "2026-12-22T03:20:23+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/nba-stock-stock-down-dec-182023108.html",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは12月21日時点の週間評価で、レイカーズを上昇組とし、ニックスを下降組とした。好調なマーベリックスとマジックも今週の上昇組に挙げられている。",
+      "summaryEn": "Yahoo Sports' Dec. 21 stock report put the Lakers on the rise and the Knicks on the decline. Dallas and Orlando, both surging of late, were also listed as stock-up teams this week."
+    },
+    {
+      "id": "gh-20261222-nets-murphy-out-demin-probable-sharpe-doubtful-blazers",
+      "level": "official",
+      "teams": [
+        "BKN"
+      ],
+      "headline": "トレイ・マーフィー、22日（火）ブレイザーズ戦は欠場　両膝蓋腱の腱障害／エゴール・デミンは出場見込み　右股関節打撲／デイロン・シャープは出場困難　右股関節インピンジメント／ミケル・ブラウンJr.とノーラン・トラオレも欠場",
+      "headlineEn": "Trey Murphy III out Monday vs. Trail Blazers with bilateral patellar tendinopathy; Egor Demin probable (right hip contusion), Day'Ron Sharpe doubtful (right hip impingement), Mikel Brown Jr. and Nolan Traore out",
+      "date": "2026-12-22",
+      "time": "03:15",
+      "ts": "2026-12-22T03:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ネッツは米月曜（日本時間22日火曜）のブレイザーズ戦について、トレイ・マーフィーが両膝蓋腱の腱障害、ミケル・ブラウンJr.が背中の負傷管理、ノーラン・トラオレが右ハムストリングの肉離れでいずれも欠場として公式インジャリーレポートに掲載された。デイロン・シャープは右股関節インピンジメントで出場困難（ダウトフル）、エゴール・デミンは右股関節打撲で出場見込み（プロバブル）とされている。NBA公式インジャリーレポート（米東部時間12月21日午後1時15分版）に各選手の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Nets have listed Trey Murphy III (bilateral patellar tendinopathy), Mikel Brown Jr. (back injury management) and Nolan Traore (right hamstring strain) as out for Monday's game against the Trail Blazers (Tuesday JST) on the official injury report. Day'Ron Sharpe is doubtful with right hip impingement, while Egor Demin is probable with a right hip contusion. The NBA's official injury report (1:15 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook for the players.",
+      "roomHeads": {
+        "BKN": "トレイ・マーフィー、22日（火）ブレイザーズ戦は欠場　両膝蓋腱の腱障害／エゴール・デミンは出場見込み　右股関節打撲／デイロン・シャープは出場困難　右股関節インピンジメント／ミケル・ブラウンJr.とノーラン・トラオレも欠場"
+      },
+      "roomHeadsEn": {
+        "BKN": "Trey Murphy III out Monday vs. Trail Blazers with bilateral patellar tendinopathy; Egor Demin probable (right hip contusion), Day'Ron Sharpe doubtful (right hip impingement), Mikel Brown Jr. and Nolan Traore out"
+      }
+    },
+    {
+      "id": "gh-20261222-steven-adams-back-spasms-hoped-return-76ers",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "スティーブン・アダムス、腰のけいれんで2試合連続欠場　25日（金）76ers戦での復帰をウドカHCが希望",
+      "headlineEn": "Steven Adams misses second straight game with back spasms; Udoka hopes for return Friday vs. 76ers (JST)",
+      "date": "2026-12-22",
+      "time": "03:12",
+      "ts": "2026-12-22T03:12:38+09:00",
+      "sourceName": "Houston Chronicle",
+      "url": "https://www.houstonchronicle.com/sports/rockets/article/amen-thompson-steven-adams-rockets-22590868.php",
+      "reporter": "Varun Shankar",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ロケッツのスティーブン・アダムスは腰のけいれんで2試合連続の欠場となった。イーメ・ウドカHCは、数日の休養を経て日本時間25日（金）の76ers戦で復帰できることを希望していると地元紙が伝えた。",
+      "summaryEn": "Rockets center Steven Adams missed his second straight game with lower back spasms. Head coach Ime Udoka said he hoped Adams would return for Friday's game in Philadelphia (JST) after a few days off, the Houston Chronicle reported."
+    },
+    {
+      "id": "gh-20261222-andrew-wiggins-questionable-bulls-low-back-spasms",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "アンドリュー・ウィギンズ、22日（火）ブルズ戦は出場微妙　腰のけいれん",
+      "headlineEn": "Andrew Wiggins questionable Monday vs. Bulls with low back spasms",
+      "date": "2026-12-22",
+      "time": "03:00",
+      "ts": "2026-12-22T03:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_01_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのアンドリュー・ウィギンズは、腰のけいれんのため米月曜（日本時間22日火曜）のブルズ戦について出場微妙（クエスチョナブル）として公式インジャリーレポートに新規掲載された。前日のキングス戦は背中両側のけいれんで欠場しており、NBA公式インジャリーレポート（米東部時間12月21日午後1時版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Heat forward Andrew Wiggins has been newly listed as questionable for Monday's game against the Bulls (Tuesday JST) with low back spasms. Wiggins missed the previous game against the Kings with bilateral back spasms, and the NBA's official injury report (1:00 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MIA": "アンドリュー・ウィギンズ、22日（火）ブルズ戦は出場微妙　腰のけいれん"
+      },
+      "roomHeadsEn": {
+        "MIA": "Andrew Wiggins questionable Monday vs. Bulls with low back spasms"
+      }
+    },
+    {
+      "id": "gh-20261222-keegan-murray-out-magic-left-ankle",
+      "level": "official",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キーガン・マレー、22日（火）マジック戦は欠場へ　左足首の負傷管理",
+      "headlineEn": "Keegan Murray out Tuesday at Magic with left ankle injury management",
+      "date": "2026-12-22",
+      "time": "02:45",
+      "ts": "2026-12-22T02:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "キングスのキーガン・マレーは、左足首の負傷管理のため米月曜（日本時間22日火曜）のマジック戦を欠場する。16日のサンダー戦で復帰した後、ペリカンズ戦とヒート戦に続く3試合連続の欠場となる。NBA公式インジャリーレポート（米東部時間12月21日午後12時45分版）に基づくもので、復帰見通しは示されていない。",
+      "summaryEn": "Kings forward Keegan Murray will miss Monday's game at Orlando (Tuesday JST) with left ankle injury management. It will be his third straight absence after the Pelicans and Heat games, following a brief return against Oklahoma City on Dec. 16. The update is based on the NBA's official injury report (12:45 p.m. ET edition, Dec. 21), which does not give a return outlook.",
+      "roomHeads": {
+        "SAC": "キーガン・マレー、22日（火）マジック戦は欠場へ　左足首の負傷管理"
+      },
+      "roomHeadsEn": {
+        "SAC": "Keegan Murray out Tuesday at Magic with left ankle injury management"
+      }
+    },
+    {
+      "id": "gh-20261222-peyton-watson-questionable-knicks-low-back-soreness",
+      "level": "official",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ペイトン・ワトソン、22日（火）ニックス戦は出場微妙　腰の痛み",
+      "headlineEn": "Peyton Watson questionable Monday vs. Knicks with low back soreness",
+      "date": "2026-12-22",
+      "time": "02:30",
+      "ts": "2026-12-22T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "キャバリアーズのペイトン・ワトソンは、腰の痛みのため米月曜（日本時間22日火曜）のニックス戦について出場微妙（クエスチョナブル）として公式インジャリーレポートに新規掲載された。NBA公式インジャリーレポート（米東部時間12月21日午後0時30分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Cavaliers forward Peyton Watson has been newly listed as questionable for Monday's game against the Knicks (Tuesday JST) with low back soreness. The NBA's official injury report (12:30 p.m. ET edition, Dec. 21) does not give an absence timeline or return outlook."
+    },
+    {
       "id": "gh-20261222-dereck-lively-full-contact-january-return",
       "level": "reported",
       "teams": [
