@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T01:30:00+09:00",
- "edition": "2026-12-23_11_30AM",
+ "updatedAt": "2026-12-24T02:00:00+09:00",
+ "edition": "2026-12-23_12_00PM",
  "teams": {
   "CHA": [
    {
@@ -844,7 +844,7 @@
     "name": "ドマンタス・サボニス",
     "nameEn": "Domantas Sabonis",
     "status": "Questionable",
-    "reason": "Left Left Thigh Soreness",
+    "reason": "Left Thigh Soreness",
     "reasonJa": "左大腿部の痛み",
     "lastSeen": "2026-12-24"
    }
@@ -906,8 +906,8 @@
     "name": "ブラッドリー・ビール",
     "nameEn": "Bradley Beal",
     "status": "Out",
-    "reason": "Right Knee Injury",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
     "lastSeen": "2026-12-24",
     "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
