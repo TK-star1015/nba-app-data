@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-zion-williamson-out-thunder-personal-matkovic-out-achilles",
+   "level": "official",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ザイオン・ウィリアムソン、24日（木）サンダー戦は私事で欠場／カルロ・マトコビッチも左アキレス腱炎で欠場へ格下げ",
+   "headlineEn": "Zion Williamson out Thursday vs. Thunder for personal reasons; Karlo Matkovic downgraded to out with left Achilles tendinitis",
+   "date": "2026-12-24",
+   "time": "02:45",
+   "ts": "2026-12-24T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ペリカンズのザイオン・ウィリアムソンは、私事のため米水曜（日本時間24日木曜）のサンダー戦を欠場する。カルロ・マトコビッチも左アキレス腱炎でクエスチョナブルから欠場へ格下げされた。NBA公式インジャリーレポート（米東部時間12月23日午後12時45分版）に、両選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Pelicans forward Zion Williamson will miss Wednesday's game against the Thunder (Thursday JST) for personal reasons. Karlo Matkovic was also downgraded from questionable to out with left Achilles tendinitis. The NBA's official injury report (12:45 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for either player."
+  },
+  {
    "id": "gh-20261224-anthony-davis-questionable-cavaliers-mid-back-soreness",
    "level": "official",
    "teams": [
@@ -3302,6 +3321,23 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261224-feature-las-vegas-expansion-salary-cap-sportico",
+   "level": "feature",
+   "teams": [],
+   "headline": "ラスベガス新球団はサラリーキャップ制限で苦戦必至、初年度は他チームの3分の2とSporticoが分析",
+   "headlineEn": "Las Vegas expansion team faces uphill battle under salary cap rules, capped at two-thirds in year one, Sportico analysis",
+   "date": "2026-12-24",
+   "time": "02:20",
+   "ts": "2026-12-24T02:20:00+09:00",
+   "sourceName": "Sportico",
+   "url": "https://www.sportico.com/leagues/basketball/2026/nba-expansion-las-vegas-seattle-team-salary-cap-1234961585/",
+   "reporter": "Lev Akabas",
+   "category": "分析",
+   "top": false,
+   "summary": "Sporticoは、2029-30シーズンに参入するラスベガスの拡張チームが、現行CBAのサラリーキャップ制限で序盤は苦戦すると分析した。拡張チームのキャップは初年度が他チームの3分の2、2年目が80％に制限され、拡張ドラフトでも既存チームが最大8人をプロテクトできるため、割安なローテーション選手を集めにくい。過去の拡張5チームはいずれも初年度22勝60敗以下で、最初の4シーズンに勝ち越しはなかったと指摘している。",
+   "summaryEn": "Sportico analyzed that the Las Vegas expansion team, set to begin play in 2029-30, will struggle early under the current CBA's salary cap restrictions. An expansion team's cap is limited to two-thirds of other teams' in its first season and 80% in its second, and existing teams can protect up to eight players in the expansion draft, making affordable rotation players hard to land. None of the NBA's previous five expansion franchises won more than 22 games in its first season or posted a winning record in any of its first four seasons."
   }
  ],
  "retracted": [
@@ -3359,6 +3395,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T02:36:38+09:00",
+ "updatedAt": "2026-12-24T02:51:54+09:00",
  "version": 1
 };
