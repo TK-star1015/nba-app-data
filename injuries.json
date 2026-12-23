@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T07:30:00+09:00",
- "edition": "2026-12-23_05_30PM",
+ "updatedAt": "2026-12-24T07:45:00+09:00",
+ "edition": "2026-12-23_05_45PM",
  "teams": {
   "CHA": [
    {
@@ -584,14 +584,6 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ジェイレン・ブランソン",
-    "nameEn": "Jalen Brunson",
-    "status": "Questionable",
-    "reason": "Left Wrist Soreness",
-    "reasonJa": "左手首の痛み",
     "lastSeen": "2026-12-24"
    }
   ],
