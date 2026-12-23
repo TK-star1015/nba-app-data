@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-jalen-brunson-available-jazz-left-wrist-soreness",
+   "level": "official",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジェイレン・ブランソン、24日（木）ジャズ戦は出場可能へ格上げ　左手首の痛み",
+   "headlineEn": "Jalen Brunson upgraded to available Wednesday vs. Jazz, left wrist soreness",
+   "date": "2026-12-24",
+   "time": "07:45",
+   "ts": "2026-12-24T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_45PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "ニックスのジェイレン・ブランソンは、左手首の痛みのため米水曜（日本時間24日木曜）のジャズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後5時45分版）。ブランソンは左手首の痛みで日本時間22日のキャバリアーズ戦を今季初めて欠場していた。同戦ではジョーダン・クラークソン（右足底筋膜炎）、モハメド・ディアワラ（左ふくらはぎ肉離れ）、マイルズ・マクブライド（左側の運動性恥骨痛）、ランドリー・シャメット（右ふくらはぎ肉離れ）が欠場のままとされている。",
+   "summaryEn": "Knicks guard Jalen Brunson has been upgraded from questionable to available for Wednesday's game against the Jazz (Thursday JST) after being listed with left wrist soreness on the NBA's official injury report (5:45 p.m. ET edition, Dec. 23). Brunson had missed Tuesday's game against the Cavaliers (JST) with the wrist issue, his first absence of the season. Jordan Clarkson (right plantar fasciitis), Mohamed Diawara (left calf strain), Miles McBride (left athletic pubalgia) and Landry Shamet (right calf strain) remain out for the game.",
+   "roomHeads": {
+    "NYK": "ジェイレン・ブランソン、24日（木）ジャズ戦は出場可能へ格上げ　左手首の痛み"
+   },
+   "roomHeadsEn": {
+    "NYK": "Jalen Brunson upgraded to available Wednesday vs. Jazz, left wrist soreness"
+   }
+  },
+  {
    "id": "gh-20261224-rayan-rupert-available-rockets-personal-reasons",
    "level": "official",
    "teams": [
@@ -3252,6 +3277,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T07:35:42+09:00",
+ "updatedAt": "2026-12-24T07:50:58+09:00",
  "version": 1
 }
