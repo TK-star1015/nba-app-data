@@ -2155,6 +2155,8 @@ body.lang-en .section-head h2{font-size:var(--fs-h3)}
 .trade-rumor-kind{flex:0 0 auto;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:#FEF3C7;color:#92400E}
 .trade-rumor-kind.idea{background:#DBEAFE;color:#1E40AF}
 .trade-rumor-row a{color:inherit;text-decoration:none}
+button.trade-rumor-row{width:100%;background:none;border:0;border-top:1px solid var(--line,#E5E7EB);color:inherit;font:inherit;text-align:left;cursor:pointer}
+.trade-rumor-title{flex:1 1 auto;min-width:0}
 .trade-rumor-note{font-size:12px;color:var(--sub,#707070);margin:4px 0 0}
 
 .trade-tabs{display:flex;gap:6px;margin:10px 0 4px}
@@ -5417,7 +5419,7 @@ var TRADE_FILTER="all";var TRADE_CLOSED={};var TRADE_QUERY="";var TRADE_TEAM="al
    内蔵TRADE_ITEMS（30件）のまま無音で表示する。巡回がJSONへ追加
    すればページ再公開なしで反映される。
    形式: {updatedAt, items:[{media,reporter,date:"YYYY-MM-DD",
-   kind:"rumor"|"idea",titleJa,titleEn,url,teams:["SAC"]}]} */
+   kind:"rumor"|"idea",titleJa,titleEn,url,teams:["SAC"],summaryJa?,summaryEn?}]} */
 var GH_RUMOR_URLS=[
  "https://raw.githubusercontent.com/TK-star1015/nba-app-data/main/trade-rumors.json",
  "https://cdn.jsdelivr.net/gh/TK-star1015/nba-app-data@main/trade-rumors.json",
@@ -5426,7 +5428,7 @@ var GH_RUMOR_URLS=[
 var RUMOR_CACHE_KEY="nbaSignalTradeRumorsCacheV1";
 /* 内蔵分も共通形へ正規化: [media,reporter,"MM/DD",kind,titleJa,titleEn,url,teams,fullDate] */
 var TRADE_BUILTIN_TEAMS=[["SAC"], ["LAC"], ["IND"], ["PHI"], ["NOP"], [], ["CLE", "GSW"], ["DEN"], [], ["LAC"], ["PHI"], ["SAC", "DEN"], ["TOR", "GSW", "ATL"], ["NOP"], ["TOR"], ["IND", "NYK", "BKN", "MIL"], ["SAC", "MIN"], ["BKN"], ["DEN"], ["LAL"], ["ATL", "GSW", "TOR", "POR", "DET"], ["SAC", "MIL"], ["DAL", "MIL", "SAC"], ["MIL"], ["CHI"], ["UTA"], ["CLE"], ["DET"], ["NYK"], ["PHI", "IND", "MIN", "CLE", "LAC", "ORL", "DEN"]];
-TRADE_ITEMS=TRADE_ITEMS.map(function(it,ix){return [it[0],it[1],it[2],it[3],it[4],it[5],it[6],TRADE_BUILTIN_TEAMS[ix]||[],"2026-"+it[2].replace("/","-")];});
+TRADE_ITEMS=TRADE_ITEMS.map(function(it,ix){return [it[0],it[1],it[2],it[3],it[4],it[5],it[6],TRADE_BUILTIN_TEAMS[ix]||[],"2026-"+it[2].replace("/","-"),"",""];});
 function ghConvertTradeRumors(data){
   if(!data||typeof data!=="object"||!Array.isArray(data.items))return null;
   var valid={};TEAMS.forEach(function(t){valid[t[0]]=1;});
@@ -5445,7 +5447,9 @@ function ghConvertTradeRumors(data){
     var disp=dm?(("0"+dm[2]).slice(-2)+"/"+("0"+dm[3]).slice(-2)):"";
     if(!full)return;
     var teams=[];(Array.isArray(it.teams)?it.teams:[]).forEach(function(a){a=String(a||"").toUpperCase();if(valid[a]&&teams.indexOf(a)<0)teams.push(a);});
-    out.push([media,reporter,disp,kind,ja,en,url,teams,full]);
+    /* 要約（任意・v216）: summaryJa / summaryEn があればシート要約に優先表示 */
+    var sumJa=String(it.summaryJa||"").trim(),sumEn=String(it.summaryEn||"").trim();
+    out.push([media,reporter,disp,kind,ja,en,url,teams,full,sumJa,sumEn]);
   });
   return out.length?out:null;
 }
@@ -5495,11 +5499,38 @@ function tradeQueryMatch(it){
   var hay=(it[4]+" "+it[5]+" "+it[1]+" "+it[0]).toLowerCase().replace(/[\s・]/g,"");
   return hay.indexOf(q)>=0;
 }
+/* ===== トレード噂・案の要約シート（v216・2026-12-23 TK指示）=====
+   行タップで元記事へ直接飛ばず、他の記事と同じ下からせり上がる
+   詳細シートを開く。項目は描画のたびに表示順（メディア別・各メディア内は
+   新しい順）どおり tradeSheetItems へ積み直し、行にはその番号
+   （data-trade-sheet-idx）を埋める。前後ナビはこの表示順の中で移動する。
+   要約は summaryJa / summaryEn がある時だけそれを出し、無い時は
+   段階の説明文を出す（見出しの言い換えで要約を作らない） */
+var tradeSheetItems=[];
+function tradeRumorSheetItemFor(it,en){
+  var dm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(it[8]||""));
+  var idea=(it[3]==="idea");
+  var sum=en?String(it[10]||""):String(it[9]||"");
+  var stage=idea
+    ?(en?"A media proposal or prediction. This is not reporting.":"メディアの提案・予測です。報道ではありません。")
+    :(en?"A rumor based on reporting. This is not a confirmed move.":"取材報道ベースの噂です。確定した移籍ではありません。");
+  return {id:"",y:dm?parseInt(dm[1],10):2026,mo:dm?parseInt(dm[2],10):1,d:dm?parseInt(dm[3],10):1,
+    chip:'<span class="trade-rumor-kind'+(idea?" idea":"")+'">'+(idea?(en?"Idea":"案"):(en?"Rumor":"噂"))+'</span>',
+    title:escapeHtml(en?it[5]:it[4]),url:String(it[6]||""),time:"",
+    detail:escapeHtml(sum||stage),
+    srcName:String(it[0]||"")+(it[1]?" / "+String(it[1]):""),
+    related:null};
+}
+function openTradeRumorSheet(idx,trigger){
+  var it=tradeSheetItems[idx];
+  if(it)showArticleSheet(it,trigger,tradeSheetItems,idx);
+}
 function renderTradePage(el){
+  tradeSheetItems=[];
   var en=(typeof state!=="undefined"&&state.lang==="en");
   var _rc=TRADE_ITEMS.filter(function(it){return it[3]==="rumor"}).length,_ic=TRADE_ITEMS.length-_rc;
   var tabs=[["all",(en?"All ":"全部 ")+TRADE_ITEMS.length],["rumor",(en?"Rumors ":"噂 ")+_rc],["idea",(en?"Ideas ":"案 ")+_ic]];
-  var html='<p class="trade-rumor-note">'+(en?("Rumors and proposals by media, "+TRADE_ITEMS.length+" items. Proposals are not reporting. Grouped by originating media; links may go to secondary reports. The Athletic is excluded (paid articles are not used, even via secondary reports)."):("各メディアの噂と案、主な"+TRADE_ITEMS.length+"件。案は報道ではない。見出しは発信元メディア別で、リンク先は二次報道の場合がある。The Athleticは有料記事のため二次報道経由でも扱わない。"))+'</p>';
+  var html='<p class="trade-rumor-note">'+(en?("Rumors and proposals by media, "+TRADE_ITEMS.length+" items. Proposals are not reporting. Grouped by originating media; tap an item for a summary, then read the original article (which may be a secondary report). The Athletic is excluded (paid articles are not used, even via secondary reports)."):("各メディアの噂と案、主な"+TRADE_ITEMS.length+"件。案は報道ではない。見出しは発信元メディア別。タップで要約が開き、元記事（二次報道の場合がある）へはシートから進める。The Athleticは有料記事のため二次報道経由でも扱わない。"))+'</p>';
   html+='<div class="trade-search"><svg class="ic ic-s" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><input type="text" inputmode="search" id="tradeSearchInput" value="'+escapeHtml(TRADE_QUERY)+'" placeholder="'+(en?"Search player name":"選手名で検索")+'" aria-label="'+(en?"Search player name":"選手名で検索")+'">'+(TRADE_QUERY?'<button type="button" class="trade-search-clear" id="tradeSearchClear" aria-label="'+(en?"Clear search":"検索を消す")+'">×</button>':"")+'</div>'
   html+='<div class="trade-tabs">'+'<button type="button" class="trade-tab" id="tradeToggleAll">'+(en?'Open/close all':'全部開閉')+'</button>'+tabs.map(function(t){return '<button type="button" class="trade-tab'+(TRADE_FILTER===t[0]?" on":"")+'" data-tf="'+t[0]+'" aria-pressed="'+(TRADE_FILTER===t[0])+'">'+t[1]+'</button>'}).join("")+'</div>';
   /* チーム別絞り込み（v209・サイト改善4/5）: データにあるチームだけ件数付きで横スクロール表示。全部/噂/案・検索と併用可 */
@@ -5514,7 +5545,9 @@ function renderTradePage(el){
     html+='<button type="button" class="trade-rumor-head" data-media="'+escapeHtml(m)+'" aria-expanded="'+(!closed)+'"><span>'+escapeHtml(m)+' ('+rows.length+')</span><span class="chev">'+(closed?"▶":"▼")+'</span></button>';
     if(closed)return;
     rows.forEach(function(it){
-      html+='<div class="trade-rumor-row"><span class="trade-rumor-date">'+escapeHtml(it[2])+'</span><span class="trade-rumor-kind'+(it[3]==="idea"?" idea":"")+'">'+(it[3]==="idea"?(en?"Idea":"案"):(en?"Rumor":"噂"))+'</span><a href="'+escapeHtml(it[6])+'" target="_blank" rel="noopener">'+escapeHtml(en?it[5]:it[4])+(it[1]?' <span style="color:#707070">('+escapeHtml(it[1])+')</span>':'')+'</a></div>';
+      var sheetIdx=tradeSheetItems.length;
+      tradeSheetItems.push(tradeRumorSheetItemFor(it,en));
+      html+='<button type="button" class="trade-rumor-row" data-trade-sheet-idx="'+sheetIdx+'" aria-haspopup="dialog"><span class="trade-rumor-date">'+escapeHtml(it[2])+'</span><span class="trade-rumor-kind'+(it[3]==="idea"?" idea":"")+'">'+(it[3]==="idea"?(en?"Idea":"案"):(en?"Rumor":"噂"))+'</span><span class="trade-rumor-title">'+escapeHtml(en?it[5]:it[4])+(it[1]?' <span style="color:#707070">('+escapeHtml(it[1])+')</span>':'')+'</span></button>';
     });
   });
   /* 成立済みトレード自動表示（v210・サイト改善5/5）: trades.json（GH_TRADES）を
@@ -5551,6 +5584,7 @@ function renderTradePage(el){
   if(_sc)_sc.onclick=function(){TRADE_QUERY="";renderTradePage(el);var n=el.querySelector("#tradeSearchInput");if(n)n.focus();};
   Array.prototype.forEach.call(el.querySelectorAll("[data-tf]"),function(b){b.onclick=function(){TRADE_FILTER=b.getAttribute("data-tf");renderTradePage(el)}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-tteam]"),function(b){b.onclick=function(){TRADE_TEAM=b.getAttribute("data-tteam");renderTradePage(el)}});
+  Array.prototype.forEach.call(el.querySelectorAll("[data-trade-sheet-idx]"),function(b){b.onclick=function(){try{openTradeRumorSheet(parseInt(b.getAttribute("data-trade-sheet-idx"),10),b);}catch(e){}}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-done-idx]"),function(b){b.onclick=function(){try{openTradeSheet(parseInt(b.getAttribute("data-done-idx"),10),b,0);}catch(e){}}});
   Array.prototype.forEach.call(el.querySelectorAll("[data-media]"),function(b){b.onclick=function(){var m=b.getAttribute("data-media");TRADE_CLOSED[m]=!TRADE_CLOSED[m];renderTradePage(el)}});
   var _ta=el.querySelector("#tradeToggleAll");if(_ta)_ta.onclick=function(){var anyOpen=media.some(function(m){return !TRADE_CLOSED[m]});media.forEach(function(m){TRADE_CLOSED[m]=anyOpen});renderTradePage(el)};
