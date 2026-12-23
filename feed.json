@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-sabonis-available-mavericks-plowden-available-black-out",
+   "level": "official",
+   "date": "2026-12-24",
+   "time": "06:15",
+   "ts": "2026-12-24T06:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_04_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "SAC"
+   ],
+   "headline": "ドマンタス・サボニス、24日（木）マーベリックス戦は出場可能へ格上げ　左大腿部の痛み／デイクワン・プラウデンも出場可能、リーキー・ブラックは欠場へ格下げ",
+   "headlineEn": "Domantas Sabonis upgraded to available Wednesday vs Mavericks after left thigh soreness; Daeqwon Plowden also available, Leaky Black downgraded to out",
+   "summary": "キングスのドマンタス・サボニス（左大腿部の痛み）は、出場微妙（クエスチョナブル）から、米水曜（日本時間24日木曜）のマーベリックス戦では出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後4時15分版）。デイクワン・プラウデンも出場微妙から出場可能へ格上げされ、リーキー・ブラック（左足首の痛み）は出場困難（ダウトフル）から欠場へ格下げされた。キーガン・マレー（左足首の負傷管理）とベン・シモンズ（右アキレス腱の修復手術）は欠場のままで、レポートにブラックの離脱期間は示されていない。",
+   "summaryEn": "Kings center Domantas Sabonis (left thigh soreness) has been upgraded from questionable to available for Wednesday's game against the Mavericks (Thursday JST) on the NBA's official injury report (4:15 p.m. ET edition, Dec. 23). Daeqwon Plowden was also upgraded from questionable to available, while Leaky Black (left ankle soreness) was downgraded from doubtful to out. Keegan Murray (left ankle injury management) and Ben Simmons (right Achilles tendon repair/surgery) remain out, and the report gives no absence timeline for Black."
+  },
+  {
    "level": "official",
    "date": "2026-12-24",
    "time": "05:45",
@@ -3179,6 +3198,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T05:56:09+09:00",
+ "updatedAt": "2026-12-24T06:21:22+09:00",
  "version": 1
 }
