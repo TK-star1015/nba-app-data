@@ -1,6 +1,65 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "date": "2026-12-23",
+      "time": "13:56",
+      "ts": "2026-12-23T13:56:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+      "top": false,
+      "id": "gh-20261223-brice-sensabaugh-trade-interest-lowe",
+      "level": "rumor",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ブライス・センサボーに他球団から問い合わせが相次ぐとザック・ロー氏　ジャズは1巡目指名権を望む可能性も、獲得は難しいとの見方",
+      "headlineEn": "Teams are calling the Jazz about Brice Sensabaugh, Zach Lowe says; Utah may want a first-round pick, though getting one could be difficult",
+      "reporter": "Zach Lowe",
+      "category": "トレード",
+      "summary": "ザック・ロー氏はポッドキャストで、ジャズのブライス・センサボーが他球団から関心を集め、問い合わせが入っていると語った。契約最終年のセンサボーについてジャズは1巡目指名権を望む可能性があるが、ロー氏はその対価を得るのは難しいかもしれないとみている。地元紙の記者も大きな関心があると聞いているという。",
+      "summaryEn": "Zach Lowe said on his podcast that teams are calling the Jazz about Brice Sensabaugh, describing him as a coveted player on an expiring deal. Utah may want a first-round pick for him, though Lowe is unsure the Jazz will get that. A Salt Lake Tribune reporter has also heard of plenty of interest."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:56",
+      "ts": "2026-12-23T13:56:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+      "top": false,
+      "id": "gh-20261223-darryn-peterson-groin-not-that-bad",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "minor": true,
+      "headline": "ダリン・ピーターソン、鼠径部の負傷は「そこまで悪くない」と本人が明かす",
+      "headlineEn": "Darryn Peterson says his groin injury is 'not that bad'",
+      "reporter": "Marc J. Spears",
+      "category": "怪我",
+      "summary": "ジャズの新人ダリン・ピーターソンはAndscapeの日記で、鼠径部の負傷について「そこまで悪くない」と語った。ラウリ・マルカネンとジャレン・ジャクソンJr.が長期離脱から戻った直後の離脱で、全員がそろってプレーできることを楽しみにしていただけに残念だったとも明かした。",
+      "summaryEn": "Jazz rookie Darryn Peterson told Andscape in his diary entry that his groin injury is 'not that bad.' He said it was disappointing to go down so soon after Lauri Markkanen and Jaren Jackson Jr. returned from lengthy absences, as the team had been excited to finally play together healthy."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "13:56",
+      "ts": "2026-12-23T13:56:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+      "top": false,
+      "id": "gh-20261223-lamelo-ball-flagrant-foul-1-retroactive",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "minor": true,
+      "headline": "ラメロ・ボール、サンズ戦のプレーに事後でフレグラントファウル1が認定される",
+      "headlineEn": "LaMelo Ball assessed a retroactive flagrant foul 1 for play against the Suns",
+      "reporter": "",
+      "category": "話題",
+      "summary": "NBAは、ウルブズのラメロ・ボールが22日（火）のサンズ戦第3クォーターで見せたプレーに、事後でフレグラントファウル1を認定した。ボールは倒れた際にカマン・マルアチの足首に脚を絡める形となり、マルアチがつまずいた。",
+      "summaryEn": "The NBA retroactively assessed Timberwolves guard LaMelo Ball a flagrant foul penalty 1 for a third-quarter play in Monday's loss to Phoenix. After falling to the floor, Ball appeared to wrap his legs around Khaman Maluach's ankle, tripping the Suns center."
+    },
+    {
       "id": "gh-20261223-rss-yahoo-lendeborg-college-coach",
       "level": "rumor",
       "provisional": true,
@@ -3222,6 +3281,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-23T12:36:34+09:00",
+  "updatedAt": "2026-12-23T14:06:01+09:00",
   "version": 1
 };
