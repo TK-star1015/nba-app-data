@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T02:15:00+09:00",
- "edition": "2026-12-23_12_15PM",
+ "updatedAt": "2026-12-24T02:30:00+09:00",
+ "edition": "2026-12-23_12_30PM",
  "teams": {
   "CHA": [
    {
@@ -127,6 +127,44 @@
     "lastSeen": "2026-12-24"
    }
   ],
+  "WAS": [
+   {
+    "name": "ジャミール・ワトキンス",
+    "nameEn": "Jamir Watkins",
+    "status": "Out",
+    "reason": "Left ACL Repair / Surgery",
+    "reasonJa": "左前十字靭帯の修復手術",
+    "lastSeen": "2026-12-24",
+    "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
+    "outlookEn": "Out for the season after surgery to repair a torn left ACL"
+   },
+   {
+    "name": "ジャスティン・シャンパニー",
+    "nameEn": "Justin Champagnie",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-24",
+    "outlook": "足の負傷で数か月の離脱、復帰は2月25日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
+   },
+   {
+    "name": "トリスタン・ブクチェビッチ",
+    "nameEn": "Tristan Vukcevic",
+    "status": "Out",
+    "reason": "Left Hip Impingement",
+    "reasonJa": "左股関節のインピンジメント",
+    "lastSeen": "2026-12-24"
+   },
+   {
+    "name": "アンソニー・デイビス",
+    "nameEn": "Anthony Davis",
+    "status": "Questionable",
+    "reason": "Mid back Soreness",
+    "reasonJa": "背中中部の痛み",
+    "lastSeen": "2026-12-24"
+   }
+  ],
   "ATL": [
    {
     "name": "アーロン・ウィギンズ",
@@ -220,8 +258,8 @@
     "name": "パトリック・ウィリアムズ",
     "nameEn": "Patrick Williams",
     "status": "Questionable",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
+    "reason": "Right Hamstring",
+    "reasonJa": "右ハムストリングの負傷",
     "lastSeen": "2026-12-24"
    }
   ],
@@ -764,8 +802,8 @@
     "name": "T.J.・マコネル",
     "nameEn": "T.J. McConnell",
     "status": "Questionable",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "reason": "Left Hamstring Injury",
+    "reasonJa": "左ハムストリングの負傷",
     "lastSeen": "2026-12-24"
    }
   ],
@@ -999,36 +1037,6 @@
     "lastSeen": "2026-12-23",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   }
-  ],
-  "WAS": [
-   {
-    "name": "ジャミール・ワトキンス",
-    "nameEn": "Jamir Watkins",
-    "status": "Out",
-    "reason": "Left ACL Repair / Surgery",
-    "reasonJa": "左前十字靭帯の修復手術",
-    "lastSeen": "2026-12-23",
-    "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
-    "outlookEn": "Out for the season after surgery to repair a torn left ACL"
-   },
-   {
-    "name": "ジャスティン・シャンパニー",
-    "nameEn": "Justin Champagnie",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-23",
-    "outlook": "足の負傷で数か月の離脱、復帰は2月25日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
-   },
-   {
-    "name": "トリスタン・ブクチェビッチ",
-    "nameEn": "Tristan Vukcevic",
-    "status": "Out",
-    "reason": "Left Hip Impingement",
-    "reasonJa": "左股関節のインピンジメント",
-    "lastSeen": "2026-12-23"
    }
   ],
   "DET": [
