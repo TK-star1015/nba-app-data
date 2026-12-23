@@ -1,6 +1,35 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-rss-los-angeles-notes-gordon-lue-kessler",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAC",
+    "LAL"
+   ],
+   "headline": "アーロン・ゴードン、クリッパーズで若手の指導役をタイロン・ルーHCから託される／ウォーカー・ケスラーはレイカーズでダブルダブル平均",
+   "headlineEn": "Aaron Gordon tasked by Tyronn Lue with mentoring Clippers' young players / Walker Kessler averaging a double-double with Lakers",
+   "date": "2026-12-24",
+   "time": "07:00",
+   "ts": "2026-12-24T07:00:55+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/los-angeles-notes-gordon-lue-buss-kessler.html",
+   "reporter": "Dana Gauruder",
+   "category": "分析",
+   "top": false,
+   "roomHeads": {
+    "LAC": "アーロン・ゴードン、クリッパーズで若手の指導役をタイロン・ルーHCから託される",
+    "LAL": "ウォーカー・ケスラーはレイカーズでダブルダブル平均"
+   },
+   "roomHeadsEn": {
+    "LAC": "Aaron Gordon tasked by Tyronn Lue with mentoring Clippers' young players",
+    "LAL": "Walker Kessler averaging a double-double with Lakers"
+   },
+   "summary": "Hoops Rumorsがロサンゼルスの2チームの話題をまとめた。ナゲッツからクリッパーズへ移ったアーロン・ゴードンについて、タイロン・ルーHCは優勝争いの経験を若手に伝え、プロとしての姿勢を教える指導役を託したと明かした。ルーは今季を指導者人生で最も厳しいシーズンだと認めている。レイカーズのウォーカー・ケスラーは加入1年目でダブルダブル平均を記録し、成長面でも評価されている。",
+   "summaryEn": "Hoops Rumors rounded up notes on the two Los Angeles teams. Clippers coach Tyronn Lue said he has asked Aaron Gordon, acquired from Denver, to lead and mentor the team's young players and teach them how to be professional, bringing his championship pedigree. Lue also admitted this has been the toughest season of his coaching career. Lakers center Walker Kessler is averaging a double-double in his first season with the team and making developmental strides."
+  },
+  {
    "id": "gh-20261224-sabonis-available-mavericks-plowden-available-black-out",
    "level": "official",
    "date": "2026-12-24",
@@ -3198,6 +3227,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T06:21:22+09:00",
+ "updatedAt": "2026-12-24T07:05:50+09:00",
  "version": 1
 };
