@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
@@ -906,6 +906,20 @@
       ],
       "summaryJa": "ザック・ロウによると、契約最終年のフォワード、ブライス・センサボーについて他球団からジャズへ問い合わせが来ており、狙われている選手だという。ジャズは対価に1巡目指名権を望む可能性が高いが、それが得られるかは分からないとロウは述べ、具体的な候補球団やジャズ側が放出を望んでいるかまでは示されていない。",
       "summaryEn": "Teams are calling the Jazz about Brice Sensabaugh, a coveted forward on an expiring deal, according to Zach Lowe. Utah probably wants a first-round pick for him, though Lowe does not know whether the Jazz will get that, and no specific suitors or desire by Utah to trade him were identified."
+    },
+    {
+      "media": "The Athletic",
+      "reporter": "Joel Lorenzi",
+      "date": "2026-12-24",
+      "kind": "rumor",
+      "titleJa": "ブルズはほぼ全選手への問い合わせに応じる姿勢、スミスとジョーンズに強い関心",
+      "titleEn": "Bulls willing to listen on almost everyone; strong interest in Jalen Smith and Tre Jones",
+      "summaryJa": "The Athleticのジョエル・ロレンズィ記者によると、ブルズはロスターのほぼ全選手について問い合わせに応じる姿勢だが、期限対応は積極的というより慎重でベテランを急いで放出しないという。ケイレブ・ウィルソンだけが不可侵とみられ、ジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエルが最も放出の可能性が高い層で、特にスミスとジョーンズには強い外部関心があるとされる。",
+      "summaryEn": "The Bulls are willing to listen to calls on just about everyone but are patient rather than aggressive ahead of the deadline and in no rush to move veterans, according to Joel Lorenzi of The Athletic. Caleb Wilson is viewed as the only untouchable, while Jalen Smith, Tre Jones and Norman Powell are most likely to be traded, with Smith and Jones drawing lots of external interest.",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html",
+      "teams": [
+        "CHI"
+      ]
     }
   ]
 }
