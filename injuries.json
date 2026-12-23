@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T04:00:00+09:00",
- "edition": "2026-12-23_02_00PM",
+ "updatedAt": "2026-12-24T04:15:00+09:00",
+ "edition": "2026-12-23_02_15PM",
  "teams": {
   "CHA": [
    {
@@ -889,6 +889,14 @@
     "lastSeen": "2026-12-24"
    },
    {
+    "name": "ケリー・ウーブレJr.",
+    "nameEn": "Kelly Oubre Jr.",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "T.J.・マコネル",
     "nameEn": "T.J. McConnell",
     "status": "Questionable",
@@ -902,8 +910,8 @@
     "name": "ディロン・ブルックス",
     "nameEn": "Dillon Brooks",
     "status": "Out",
-    "reason": "Left Knee Tendon",
-    "reasonJa": "左膝腱の負傷",
+    "reason": "Left Knee Tendon Strain",
+    "reasonJa": "左膝腱の張り",
     "lastSeen": "2026-12-24"
    },
    {
