@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T03:15:00+09:00",
- "edition": "2026-12-23_01_15PM",
+ "updatedAt": "2026-12-24T03:30:00+09:00",
+ "edition": "2026-12-23_01_30PM",
  "teams": {
   "CHA": [
    {
@@ -167,6 +167,36 @@
     "lastSeen": "2026-12-24"
    }
   ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-24",
+    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-24"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-24",
+    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
+   }
+  ],
   "ATL": [
    {
     "name": "アーロン・ウィギンズ",
@@ -312,8 +342,8 @@
     "name": "アリエル・ハクポーティ",
     "nameEn": "Ariel Hukporti",
     "status": "Out",
-    "reason": "Right Achilles Tendon Rupture / Tear",
-    "reasonJa": "右アキレス腱の断裂",
+    "reason": "Right Achilles Tendon",
+    "reasonJa": "右アキレス腱の負傷",
     "lastSeen": "2026-12-24",
     "outlook": "右アキレス腱断裂で今季絶望",
     "outlookEn": "Out for the season with a ruptured right Achilles"
@@ -858,8 +888,8 @@
     "name": "ベン・シモンズ",
     "nameEn": "Ben Simmons",
     "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
     "lastSeen": "2026-12-24",
     "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after right Achilles surgery"
@@ -1039,36 +1069,6 @@
     "lastSeen": "2026-12-23",
     "outlook": "少なくとも2週間離脱し、12月22日頃に再評価の見通し",
     "outlookEn": "Out at least two weeks; to be re-evaluated around Dec. 22"
-   }
-  ],
-  "DET": [
-   {
-    "name": "ケイド・カニングハム",
-    "nameEn": "Cade Cunningham",
-    "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-23",
-    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-23"
-   },
-   {
-    "name": "トーリアン・プリンス",
-    "nameEn": "Taurean Prince",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-23",
-    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
    }
   ],
   "OKC": [
