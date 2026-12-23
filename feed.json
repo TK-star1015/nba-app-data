@@ -3302,6 +3302,23 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261224-feature-las-vegas-expansion-salary-cap-sportico",
+   "level": "feature",
+   "teams": [],
+   "headline": "ラスベガス新球団はサラリーキャップ制限で苦戦必至、初年度は他チームの3分の2とSporticoが分析",
+   "headlineEn": "Las Vegas expansion team faces uphill battle under salary cap rules, capped at two-thirds in year one, Sportico analysis",
+   "date": "2026-12-24",
+   "time": "02:20",
+   "ts": "2026-12-24T02:20:00+09:00",
+   "sourceName": "Sportico",
+   "url": "https://www.sportico.com/leagues/basketball/2026/nba-expansion-las-vegas-seattle-team-salary-cap-1234961585/",
+   "reporter": "Lev Akabas",
+   "category": "分析",
+   "top": false,
+   "summary": "Sporticoは、2029-30シーズンに参入するラスベガスの拡張チームが、現行CBAのサラリーキャップ制限で序盤は苦戦すると分析した。拡張チームのキャップは初年度が他チームの3分の2、2年目が80％に制限され、拡張ドラフトでも既存チームが最大8人をプロテクトできるため、割安なローテーション選手を集めにくい。過去の拡張5チームはいずれも初年度22勝60敗以下で、最初の4シーズンに勝ち越しはなかったと指摘している。",
+   "summaryEn": "Sportico analyzed that the Las Vegas expansion team, set to begin play in 2029-30, will struggle early under the current CBA's salary cap restrictions. An expansion team's cap is limited to two-thirds of other teams' in its first season and 80% in its second, and existing teams can protect up to eight players in the expansion draft, making affordable rotation players hard to land. None of the NBA's previous five expansion franchises won more than 22 games in its first season or posted a winning record in any of its first four seasons."
   }
  ],
  "retracted": [
@@ -3359,6 +3376,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T02:36:38+09:00",
+ "updatedAt": "2026-12-24T02:36:51+09:00",
  "version": 1
 }
