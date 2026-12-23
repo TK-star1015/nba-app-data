@@ -2,6 +2,644 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261222-gossip-luka-doncic-starting-35",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、若手アスリート35人に最大2万5000ドルの支援を発表",
+      "headlineEn": "Luka Doncic announces grants of up to $25,000 for 35 young athletes",
+      "summary": "ルカ・ドンチッチの財団が、スポーツを続ける経済的負担を支える「Stay in Play」の第1期として、10か国1000人超の応募から選ばれた20競技の若手35人を発表した。各選手に用具や指導、遠征費などへ最大2万5000ドルが助成される。",
+      "summaryEn": "Luka Doncic's foundation announced the first class of its Stay in Play program: 35 young athletes across 20 sports, chosen from more than 1,000 applicants in 10 countries. Each will receive a grant of up to $25,000 for costs such as equipment, coaching and travel.",
+      "date": "2026-12-22",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/los-angeles-lakers/luka-doncic-foundation-christmas-announcement/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261221-rss-bucks-whats-next-punishment-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIL"
+      ],
+      "headline": "バックス処分は「思ったより厳しかった」と他球団幹部、処分後の立て直しをYahooが検証",
+      "headlineEn": "'It was harsher than I thought it would be': What's next for Bucks after Gary Trent Jr. punishment, Yahoo examines",
+      "date": "2026-12-21",
+      "time": "23:55",
+      "ts": "2026-12-21T23:55:37+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/it-was-harsher-than-i-thought-it-would-be-whats-next-for-bucks-after-punishment-for-gary-trent-jr-deal-145537727.html",
+      "category": "分析",
+      "top": false,
+      "summary": "ゲイリー・トレントJr.の契約を巡るサラリーキャップ違反で、バックスは2031年と2032年の1巡目指名権剥奪、1500万ドルの罰金、ジョン・ホーストGMの停止処分を受けた。他球団幹部は「思ったより厳しかった」と語り、Yahoo Sportsはオフェンス27位・ディフェンス30位と低迷するチームの今後の立て直しを検証している。",
+      "summaryEn": "The Bucks lost their 2031 and 2032 first-round picks, were fined $15 million and saw GM Jon Horst suspended over Gary Trent Jr.'s contract. One league executive called the punishment harsher than expected, and Yahoo Sports examines what comes next for a team ranked 27th on offense and 30th on defense."
+    },
+    {
+      "id": "gh-20261221-bucks-active-deadline-turner-kuzma-levert-stein",
+      "level": "rumor",
+      "teams": [
+        "MIL"
+      ],
+      "headline": "バックス、2月11日期限前に積極姿勢か　ライアン・ロリンズへの提示が既に届き、マイルズ・ターナー／カイル・クーズマ／カリス・ルバートの放出も希望とスタイン記者",
+      "headlineEn": "Bucks expected to be active before Feb. 11 deadline; offers already in for Ryan Rollins, with desire to move Myles Turner, Kyle Kuzma and Caris LeVert, per Stein",
+      "date": "2026-12-21",
+      "time": "23:02",
+      "ts": "2026-12-21T23:02:08+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-moving-forward-with-my-career.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "スタイン記者によると、バックスは2月11日のトレード期限前に積極的に動く構えで、ライアン・ロリンズへの提示は既に届いており、マイルズ・ターナー、カイル・クーズマ、カリス・ルバートらベテランの放出も希望しているという。ジョン・ホーストGMの職務停止に伴う暫定GM候補にはミルト・ニュートン、デイブ・ディーン、サメル・ジャッサーの名が挙がり、ロッド・ソーンの顧問起用案もある一方、テイラー・ジェンキンスHCの肩書は変わらず、オーナー側はフロントとコーチ陣の線引きを明確に保ちたい考えだとされる。",
+      "summaryEn": "According to Marc Stein, the Bucks intend to be active ahead of the Feb. 11 trade deadline, with offers for Ryan Rollins already coming in and a desire to move on from veterans such as Myles Turner, Kyle Kuzma and Caris LeVert. Milt Newton, Dave Dean and Samer Jassar are cited as potential interim GM candidates, with a possible consulting role for Rod Thorn, while head coach Taylor Jenkins' title will not change as ownership wants a clear delineation between the front office and coaching staff."
+    },
+    {
+      "id": "gh-20261221-embiid-sixers-wont-trade-stein",
+      "level": "rumor",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "76ersはジョエル・エンビードをトレードしないと球団に近い関係者が主張とスタイン記者",
+      "headlineEn": "76ers won't trade Joel Embiid, source close to franchise insists, Stein reports",
+      "date": "2026-12-21",
+      "time": "21:35",
+      "ts": "2026-12-21T21:35:53+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/289035/Sixers-Wont-Trade-Joel-Embiid-Due-To-Bond-With-Franchise-Fans",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "マーク・スタイン記者によると、76ersに近い関係者は、球団がジョエル・エンビードをトレードしないと主張している。2014年ドラフト全体3位で加入してから12シーズン以上にわたり築いてきた球団やファンとの関係が理由だという。エンビードは左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価される見通し。",
+      "summaryEn": "A source closely connected to the 76ers insists the team will not trade Joel Embiid, Marc Stein reported, pointing to the relationship Embiid has built with the organization and its fans over more than 12 seasons since he was the No. 3 overall pick in the 2014 draft. Embiid is out at least one week with a left ankle sprain and bone bruise and will be reevaluated in one week."
+    },
+    {
+      "id": "gh-20261221-vanvleet-defends-trent-slippery-slope",
+      "level": "reported",
+      "teams": [
+        "MIL",
+        "HOU"
+      ],
+      "headline": "選手会会長フレッド・バンブリート、ゲイリー・トレントJr.の契約修正裁定を「危険な前例」と批判し擁護",
+      "headlineEn": "NBPA president Fred VanVleet defends Gary Trent Jr., calls contract ruling a 'slippery slope'",
+      "date": "2026-12-21",
+      "time": "21:22",
+      "ts": "2026-12-21T21:22:42+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+      "reporter": "Jamal Collier",
+      "category": "契約",
+      "top": false,
+      "summary": "選手会（NBPA）会長のフレッド・バンブリートは、サラリーキャップ回避と認定され契約が修正されたゲイリー・トレントJr.を擁護し、NBAの裁定を「危険な前例（slippery slope）」と呼んだとESPNが伝えた。トレントJr.の契約は4年6400万ドルから1年1520万ドルに修正され、バックスは2031年と2032年の1巡目指名権剥奪と罰金1500万ドルなどの処分を受けた。",
+      "summaryEn": "NBPA president Fred VanVleet defended Gary Trent Jr. after the league's salary-cap circumvention ruling amended his contract, calling the punishment a \"slippery slope,\" ESPN reported. Trent's deal was amended from four years and $64 million to one year and $15.2 million, and the Bucks were stripped of their 2031 and 2032 first-round picks and fined $15 million, among other penalties.",
+      "related": [
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/289034/NBPA-President-Fred-VanVleet-Calls-Gary-Trent-Jr-Contract-Ruling-A-Slippery-Slope"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-anthony-davis-decline-option-haynes",
+      "level": "rumor",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、期限までにトレードされなければ6270万ドルのプレーヤーオプションを破棄しFAへとヘインズ記者／ウィザーズへの初期の話し合いは物足りない内容か",
+      "headlineEn": "Anthony Davis expected to decline $62.7M player option and enter free agency if Wizards don't trade him by deadline, Haynes reports / Initial Davis talks underwhelming",
+      "date": "2026-12-21",
+      "time": "14:13",
+      "ts": "2026-12-21T14:13:45+09:00",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/anthony-davis-expected-to-opt-out-of-contract-if-wizards-dont-trade-him/",
+      "reporter": "Chris Haynes / Sean Deveney",
+      "category": "トレード",
+      "top": false,
+      "summary": "クリス・ヘインズ記者はNBA on Prime Videoで、アンソニー・デイビスが2月11日のトレード期限までに移籍しなければ、6270万ドルのプレーヤーオプションを破棄して今夏フリーエージェントになると関係者から聞いたと語った。その場合ウィザーズは対価なしで失う可能性があるという。一方、Heavyのショーン・デベニー記者によると、デイビスを巡る初期の話し合いは物足りない内容で、ウィザーズは期限後も残留させる可能性を残して交渉の主導権を保とうとしていると他球団幹部らはみている。具体的な提示内容は報じられていない。",
+      "summaryEn": "Chris Haynes said on NBA on Prime Video that sources told him Anthony Davis will decline his $62.7 million player option and become a free agent this offseason if he is not traded by the Feb. 11 deadline, potentially leaving the Wizards with nothing in return. Separately, Sean Deveney of Heavy reported that initial talks around Davis have been underwhelming, with rival executives believing Washington is keeping alive the possibility of retaining Davis past the deadline to maintain negotiating leverage. No specific offers were reported.",
+      "related": [
+        {
+          "label": "Hoops Wire",
+          "url": "https://hoopswire.com/wizards-not-particularly-impressed-with-early-anthony-davis-trade-offers/"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-gleague-showcase-orlando-houston-stein",
+      "level": "rumor",
+      "teams": [],
+      "headline": "Gリーグ・ショーケース、オーランドからヒューストンへ移転の可能性とスタイン記者",
+      "headlineEn": "G League Showcase could move from Orlando to Houston, per Marc Stein",
+      "date": "2026-12-21",
+      "time": "13:17",
+      "ts": "2026-12-21T13:17:19+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/thesteinline.bsky.social/post/3n55ol5swj22f",
+      "reporter": "Marc Stein",
+      "category": "話題",
+      "top": false,
+      "summary": "スタイン記者は、オーランドで開催中のGリーグ・ショーケースについて、ヒューストンへ移転する可能性が取り沙汰されていると伝えた。正式な決定ではなく、現時点では噂の段階にとどまる。",
+      "summaryEn": "Marc Stein reports there is a rumble that the G League Showcase, currently held in Orlando, is poised for a move to Houston. No formal decision has been announced."
+    },
+    {
+      "id": "gh-20261221-johnny-furphy-season-debut",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "ジョニー・ファーフィー、右膝前十字靱帯断裂から復帰し21日（月）クリッパーズ戦で今季初出場へ",
+      "headlineEn": "Johnny Furphy to make season debut Sunday vs. Clippers after torn right ACL",
+      "date": "2026-12-21",
+      "time": "11:01",
+      "ts": "2026-12-21T11:01:16+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/johnny-furphy-to-make-season-debut-sunday.html",
+      "reporter": "Dustin Dopirak",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ペイサーズのジョニー・ファーフィーは、右膝前十字靱帯断裂で2月8日から離脱していたが、21日（月）のクリッパーズ戦で今季初出場する見通しとなった。12月上旬からGリーグのノーブルズビル・ブルームで3試合に出場し、平均18.7分で12.0得点・5.7リバウンドを記録して復帰過程を進めてきた。リック・カーライルHCによれば、復帰直後は出場時間制限がかかる。NBA公式インジャリーレポート（米東部時間12月20日午後9時版）でも、復帰調整を理由にクエスチョナブルから出場可能へ格上げされた。",
+      "summaryEn": "Pacers wing Johnny Furphy is set to make his season debut Sunday against the Clippers after being out since Feb. 8 with a torn right ACL. Furphy played three games for the Noblesville Bloom in the G League in early December, averaging 12.0 points and 5.7 rebounds in 18.7 minutes as part of his recovery. Head coach Rick Carlisle said Furphy will start his season on a minutes restriction. The NBA's official injury report (9 p.m. ET edition, Dec. 20) also upgraded Furphy from questionable to available, listed under return-to-competition reconditioning.",
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_00PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-hachimura-nuggets-debut-comments-basketballking",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、ナゲッツデビュー戦後にヨキッチとの共闘へ手応え　「常に準備しておかないといけない」",
+      "headlineEn": "Rui Hachimura feels positive about playing with Jokic after Nuggets debut: 'You always have to be ready'",
+      "date": "2026-12-21",
+      "time": "10:46",
+      "ts": "2026-12-21T10:46:22+09:00",
+      "sourceName": "バスケットボールキング",
+      "url": "https://news.yahoo.co.jp/articles/189005e03de6441bdb9e1d547762c6750a901db8",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "八村塁はナゲッツ移籍後初戦となった20日（日）のレイカーズ戦に先発し、9得点・6リバウンドを記録したが、チームは106-114で敗れた。試合後、ニコラ・ヨキッチやジャマール・マレーとプレーすることについて、相手の守備の注意が2人に集まる状況には慣れているとし、コーナーで待つプレーは自分の得意分野だと語った。いつパスが来るか分からないため常に準備しておく必要があるとも述べ、連携には時間が必要としながら初戦で手応えを感じていることを明かした。",
+      "summaryEn": "Rui Hachimura started his Nuggets debut against the Lakers on Sunday and finished with nine points and six rebounds in a 114-106 loss. Afterward, he said he is used to defenses focusing on Nikola Jokic and Jamal Murray and that waiting in the corner is one of his strengths. Hachimura added that he always has to be ready because he never knows when a pass will come, and said he felt positive after the first game even though building chemistry will take time."
+    },
+    {
+      "id": "gh-20261221-jrue-holiday-questionable-nets-left-shoulder",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ジュルー・ホリデー、22日（火）ネッツ戦はクエスチョナブル　左肩の炎症／痛み",
+      "headlineEn": "Jrue Holiday questionable Monday at Nets with left shoulder inflammation/soreness",
+      "date": "2026-12-21",
+      "time": "10:15",
+      "ts": "2026-12-21T10:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_08_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "トレイルブレイザーズのジュルー・ホリデーは、米月曜（日本時間22日火曜）のネッツ戦に向け、左肩の炎症／痛みでクエスチョナブルとして新たに掲載された。ホリデーは左肩の肉離れから、米土曜（日本時間20日日曜）のホーネッツ戦で出場可能へ格上げされ、復帰したばかりだった。NBA公式インジャリーレポート（米東部時間12月20日午後8時15分版）に基づくもので、離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Trail Blazers guard Jrue Holiday is newly listed as questionable for Monday's game at Brooklyn (Tuesday JST) with left shoulder inflammation/soreness. Holiday had just been upgraded to available for Saturday's game against Charlotte (Sunday JST) and returned from a left shoulder strain. The update is based on the NBA's official injury report (8:15 p.m. ET edition, Dec. 20), which does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "POR": "ジュルー・ホリデー、22日（火）ネッツ戦はクエスチョナブル　左肩の炎症／痛み"
+      },
+      "roomHeadsEn": {
+        "POR": "Jrue Holiday questionable Monday at Nets with left shoulder inflammation/soreness"
+      }
+    },
+    {
+      "id": "gh-20261221-rss-bulls-notes-trade-assets-wilson-collins",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、トレード資産はジェイレン・スミス／トレ・ジョーンズ／ノーマン・パウエル／バディ・ヒールドの4人との地元紙の見立て／ケイレブ・ウィルソンは手の骨折から復帰間近",
+      "headlineEn": "Bulls' clear trade assets are Jalen Smith, Tre Jones, Norman Powell and Buddy Hield, local paper says / Caleb Wilson nearing return from hand fracture",
+      "date": "2026-12-21",
+      "time": "09:01",
+      "ts": "2026-12-21T09:01:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-trade-rumors-wilson-splitter-collins.html",
+      "category": "トレード",
+      "top": false,
+      "summary": "シカゴ・トリビューンのジュリア・ポー記者によると、再建中のブルズがトレードシーズンに持つ明確な資産はジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエル、バディ・ヒールドの4人で、球団は悪い契約を引き受ける代わりに価値ある指名権を得る形の取引を狙っているという。スミスとジョーンズは他球団に需要がある一方、急いで放出する必要はなく、パウエルとヒールドは期待する見返りが得られない可能性があるとしている。また、手を骨折している新人ケイレブ・ウィルソンは復帰が近づいており、段階的に練習量を増やす計画が組まれているという。",
+      "summaryEn": "According to Julia Poe of the Chicago Tribune, the rebuilding Bulls' four clear trade assets are Jalen Smith, Tre Jones, Norman Powell and Buddy Hield, and the team is hoping for a deal in which it takes on bad money to land a valuable draft pick. Smith and Jones would draw interest but Chicago need not rush to move them, while Powell and Hield may not bring back the desired value. Rookie Caleb Wilson is also close to returning from his hand fracture, with a mapped-out plan to gradually ramp up his practice work."
+    },
+    {
+      "id": "gh-20261221-tyler-herro-out-warriors-javonte-green-paul-reed-available-celtics",
+      "level": "official",
+      "teams": [
+        "MIL",
+        "DET"
+      ],
+      "headline": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は欠場へ　腰椎のけいれん／ジャボンテ・グリーンとポール・リード、21日（月）セルティックス戦は出場可能へ",
+      "headlineEn": "Tyler Herro out Monday vs. Warriors with lumbar spine spasm / Javonte Green and Paul Reed available Monday vs. Celtics",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "ts": "2026-12-21T09:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "バックスのタイラー・ヒーローは、腰椎のけいれんのため米日曜（日本時間21日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。ピストンズのジャボンテ・グリーン（左内転筋の肉離れ）とポール・リード（右足首捻挫）は、同セルティックス戦について出場微妙から出場可能（アベイラブル）に格上げされた。NBA公式インジャリーレポート（米東部時間12月20日午後7時版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Bucks guard Tyler Herro has been downgraded from questionable to out for Sunday's game against Golden State (Monday JST) with a lumbar spine spasm. Pistons forward Javonte Green (left adductor strain) and center Paul Reed (right ankle sprain) have been upgraded from questionable to available for the Celtics game. The NBA's official injury report (7:00 p.m. ET edition, Dec. 20) does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MIL": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は欠場へ　腰椎のけいれん",
+        "DET": "ジャボンテ・グリーンとポール・リード、21日（月）セルティックス戦は出場可能へ"
+      },
+      "roomHeadsEn": {
+        "MIL": "Tyler Herro out Monday vs. Warriors with lumbar spine spasm",
+        "DET": "Javonte Green and Paul Reed available Monday vs. Celtics"
+      }
+    },
+    {
+      "id": "gh-20261221-neemias-queta-out-pistons-tyler-herro-questionable-warriors",
+      "level": "official",
+      "teams": [
+        "BOS",
+        "MIL"
+      ],
+      "headline": "ニーミアス・クエタ、21日（月）ピストンズ戦は欠場へ　右膝の打撲・骨挫傷／タイラー・ヒーロー、21日（月）ウォリアーズ戦は腰椎のけいれんで出場微妙",
+      "headlineEn": "Neemias Queta out Monday vs. Pistons with right knee contusion/bone bruise / Tyler Herro questionable Monday vs. Warriors with lumbar spine spasm",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "ts": "2026-12-21T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "セルティックスのニーミアス・クエタは、右膝の打撲・骨挫傷のため米日曜（日本時間21日月曜）のピストンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）に格下げされた。バックスのタイラー・ヒーローは腰椎のけいれんのため、同ウォリアーズ戦について新たに出場微妙（クエスチョナブル）として掲載された。NBA公式インジャリーレポート（米東部時間12月20日午後6時15分版）に離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Celtics center Neemias Queta has been downgraded from questionable to out for Sunday's game against Detroit (Monday JST) with a right knee contusion/bone bruise. Bucks guard Tyler Herro has been newly listed as questionable for the Warriors game with a lumbar spine spasm. The NBA's official injury report (6:15 p.m. ET edition, Dec. 20) does not give an absence timeline or return outlook for either player.",
+      "roomHeads": {
+        "BOS": "ニーミアス・クエタ、21日（月）ピストンズ戦は欠場へ　右膝の打撲・骨挫傷",
+        "MIL": "タイラー・ヒーロー、21日（月）ウォリアーズ戦は腰椎のけいれんで出場微妙"
+      },
+      "roomHeadsEn": {
+        "BOS": "Neemias Queta out Monday vs. Pistons with right knee contusion/bone bruise",
+        "MIL": "Tyler Herro questionable Monday vs. Warriors with lumbar spine spasm"
+      }
+    },
+    {
+      "id": "gh-20261221-jaylin-williams-out-hawks-mcgowens-available-watford-out-spurs",
+      "level": "official",
+      "teams": [
+        "OKC",
+        "NOP"
+      ],
+      "headline": "ジェイリン・ウィリアムズ、21日（月）ホークス戦は欠場へ格下げ　腰のけいれん／ブライス・マクゴーウェンズは出場可能へ、トレンドン・ワトフォードは欠場へ格下げ　スパーズ戦",
+      "headlineEn": "Jaylin Williams downgraded to out Monday vs. Hawks with low back spasms; Bryce McGowens available, Trendon Watford out vs. Spurs",
+      "date": "2026-12-21",
+      "time": "07:30",
+      "ts": "2026-12-21T07:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "サンダーのジェイリン・ウィリアムズは、腰のけいれんのため米日曜（日本時間21日月曜）のホークス戦を欠場することが決まった。クエスチョナブルからNBA公式インジャリーレポート（米東部時間12月20日午後5時30分版）で欠場へ格下げされた。同じ版でペリカンズは、インフルエンザ様症状のブライス・マクゴーウェンズが出場見込みから出場可能へ格上げされ、右足首捻挫のトレンドン・ワトフォードはクエスチョナブルからスパーズ戦欠場へ格下げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Thunder forward Jaylin Williams will miss Sunday's game against the Hawks (Monday JST) with low back spasms after being downgraded from questionable to out in the NBA's official injury report (5:30 p.m. ET edition, Dec. 20). In the same edition, Pelicans guard Bryce McGowens was upgraded from probable to available against the Spurs despite flu-like symptoms, while Trendon Watford was downgraded from questionable to out with a right ankle sprain. The official report does not give absence timelines or return outlooks.",
+      "roomHeads": {
+        "OKC": "ジェイリン・ウィリアムズ、21日（月）ホークス戦は欠場へ格下げ　腰のけいれん",
+        "NOP": "ブライス・マクゴーウェンズ、21日（月）スパーズ戦は出場可能へ／トレンドン・ワトフォードは欠場へ格下げ　右足首捻挫"
+      },
+      "roomHeadsEn": {
+        "OKC": "Jaylin Williams downgraded to out Monday vs. Hawks with low back spasms",
+        "NOP": "Bryce McGowens available Monday vs. Spurs; Trendon Watford downgraded to out with right ankle sprain"
+      }
+    },
+    {
+      "id": "gh-20261221-jabari-smith-jr-ankle-locker-room-raptors",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ジャバリ・スミスJr.、足首を痛めてラプターズ戦で途中退場　そのまま復帰せず",
+      "headlineEn": "Jabari Smith Jr. exits with ankle injury vs. Raptors, will not return",
+      "date": "2026-12-21",
+      "time": "07:20",
+      "ts": "2026-12-21T07:20:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jabari-smith-injury-exits-to-locker-room-544669",
+      "reporter": "Will Guillory",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ロケッツのジャバリ・スミスJr.はラプターズ戦の第2クォーターに足首を痛めてロッカールームへ下がり、そのまま試合に復帰しないことが分かった。アダム・ウェクスラー記者が伝えた。診断や離脱期間はまだ示されていない。",
+      "summaryEn": "Rockets forward Jabari Smith Jr. injured his ankle in the second quarter against Toronto, headed to the locker room and will not return to the game, Adam Wexler reported. No diagnosis or absence timeline has been given yet.",
+      "related": [
+        {
+          "label": "X",
+          "url": "https://x.com/WillGuillory/status/2134761775782601033"
+        },
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/628016/jabari-smith-jr-ankle-will-not-return-sunday.php"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-andrew-wiggins-out-kings-bilateral-back-spasms",
+      "level": "official",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "アンドリュー・ウィギンズ、21日（月）キングス戦は欠場へ格下げ　背中両側のけいれん",
+      "headlineEn": "Andrew Wiggins downgraded to out Monday vs. Kings with bilateral back spasms",
+      "date": "2026-12-21",
+      "time": "07:15",
+      "ts": "2026-12-21T07:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ヒートのアンドリュー・ウィギンズは、背中両側のけいれんのため米日曜（日本時間21日月曜）のキングス戦を欠場することが決まった。個人的な理由でクエスチョナブルから出場可能へ格上げされていたが、NBA公式インジャリーレポート（米東部時間12月20日午後5時15分版）で欠場へ格下げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Heat forward Andrew Wiggins will miss Sunday's game against the Kings (Monday JST) with bilateral back spasms. Wiggins had been upgraded to available after being questionable for personal reasons, but was downgraded to out in the NBA's official injury report (5:15 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MIA": "アンドリュー・ウィギンズ、21日（月）キングス戦は欠場へ格下げ　背中両側のけいれん"
+      },
+      "roomHeadsEn": {
+        "MIA": "Andrew Wiggins downgraded to out Monday vs. Kings with bilateral back spasms"
+      }
+    },
+    {
+      "id": "gh-20261221-paolo-banchero-return-couple-weeks",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "パオロ・バンケロ、右足首の高位捻挫から数週間以内の復帰見込み　本人が「かなり良くなっている」と明かす",
+      "headlineEn": "Paolo Banchero expects to return within next couple of weeks from high right ankle sprain",
+      "date": "2026-12-21",
+      "time": "07:03",
+      "ts": "2026-12-21T07:03:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/magics-banchero-grizzlies-booker-nearing-returns.html",
+      "reporter": "Jason Beede",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのパオロ・バンケロは、10月23日から続く右足首の高位捻挫で21日（月）のキングス戦も欠場し、26試合連続の欠場となる。ただ本人は「かなり良くなっている」「ここ1週間半で回復が進んだ」と語り、近いうちにローテーション外の選手とのフルコートのスクリメージを目指すとした。復帰は「次の数週間以内」の見込みで、復帰直後は出場時間制限がかかる可能性も示した。",
+      "summaryEn": "Magic forward Paolo Banchero will miss his 26th consecutive game Monday against Sacramento with a high right ankle sprain that has sidelined him since Oct. 23. Banchero said he is feeling really good and has turned a corner over the last week and a half, and he aims to play full-court scrimmages with stay-ready players soon. He expects to be back within the next couple of weeks, likely on a minutes restriction at first."
+    },
+    {
+      "id": "gh-20261221-seattle-expansion-asking-price-barrier",
+      "level": "rumor",
+      "teams": [],
+      "headline": "シアトル拡張、NBA提示の80億ドルが交渉の壁に　ホロウェイ陣営は65億〜70億ドル提示か、承認投票は2027年第1四半期見通し",
+      "headlineEn": "NBA's $8B asking price a barrier in Seattle expansion talks; Holloway group offered $6.5B-$7B, vote expected in Q1 2027",
+      "date": "2026-12-21",
+      "time": "06:01",
+      "ts": "2026-12-21T06:01:09+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nbas-asking-price-a-barrier-in-seattle-expansion-talks.html",
+      "reporter": "Mike Vorkunov / Tom Friend",
+      "category": "話題",
+      "top": false,
+      "summary": "シアトル拡張を巡り、NBAが提示した80億ドルの拡張料が、サマンサ・ホロウェイ氏率いる陣営との交渉で壁になっていると報じられた。同陣営は2026年序盤に65億〜70億ドル程度を提示していたとされ、予想より高い価格を受けて新たな投資家を探しているという。理事会の承認投票は2027年第1四半期、遅ければ3月になる見通しとされる。",
+      "summaryEn": "The NBA's $8 billion expansion fee is reportedly a barrier in talks with Samantha Holloway's group over a Seattle franchise. The group is believed to have offered $6.5 billion to $7 billion earlier in 2026 and is seeking additional investors after the higher-than-expected asking price. A Board of Governors vote is not expected until the first quarter of 2027, possibly as late as March."
+    },
+    {
+      "id": "gh-20261221-boozer-day-to-day-return-verge",
+      "level": "reported",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "キャメロン・ブーザー、右足首捻挫から復帰間近　イーサロHC「今はデイ・トゥ・デイ」",
+      "headlineEn": "Cameron Boozer on verge of return from ankle sprain, coach Iisalo says he is day-to-day",
+      "date": "2026-12-21",
+      "time": "05:54",
+      "ts": "2026-12-21T05:54:31+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "グリズリーズのキャメロン・ブーザーは、右足首の捻挫で11月21日から欠場が続く中、復帰が近づいている。トゥオマス・イーサロHCは21日（月）のサンズ戦前に「今はデイ・トゥ・デイ」と説明し、チームとの実戦形式の負荷への反応を確認していると語った。ブーザーは同戦は欠場で、次戦は日本時間22日（火）のペリカンズ戦。",
+      "summaryEn": "Grizzlies rookie Cameron Boozer is on the verge of returning from a right ankle sprain that has kept him out since Nov. 21. Coach Tuomas Iisalo said before Sunday's game against the Suns that Boozer is day-to-day now, with the team checking how he reacts to live exposures. Boozer missed that game, and Memphis next plays the Pelicans on Monday."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-21",
+      "time": "05:30",
+      "ts": "2026-12-21T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "id": "gh-20261221-olivier-maxence-prosper-available-suns-head-injury",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "オリビエ・マクセンス・プロスパー、21日（月）サンズ戦は出場可能へ格上げ　頭部の負傷",
+      "headlineEn": "Olivier-Maxence Prosper upgraded to available Monday vs. Suns with head injury",
+      "summary": "グリズリーズのオリビエ・マクセンス・プロスパーは、頭部の負傷のため出場が危ぶまれていた米日曜（日本時間21日月曜）のサンズ戦で、出場可能へ格上げされた。クエスチョナブルからの変更で、NBA公式インジャリーレポート（米東部時間12月20日午後3時30分版）に基づく。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Grizzlies forward Olivier-Maxence Prosper has been upgraded to available for Sunday's game against Phoenix (Monday JST) despite a head injury. Prosper was previously listed as questionable in the NBA's official injury report (3:30 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MEM": "オリビエ・マクセンス・プロスパー、21日（月）サンズ戦は出場可能へ格上げ　頭部の負傷"
+      },
+      "roomHeadsEn": {
+        "MEM": "Olivier-Maxence Prosper upgraded to available Monday vs. Suns with head injury"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-21",
+      "time": "05:30",
+      "ts": "2026-12-21T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "id": "gh-20261221-ingram-jackson-probable-niederhauser-out-pacers",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ブランドン・イングラムとアイザイア・ジャクソン、21日（月）ペイサーズ戦はプロバブルへ格上げ　頭部打撲／ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理で欠場へ",
+      "headlineEn": "Brandon Ingram, Isaiah Jackson upgraded to probable Monday vs. Pacers with head contusions; Yanic Konan Niederhauser downgraded to out (right toe)",
+      "summary": "クリッパーズのブランドン・イングラムとアイザイア・ジャクソンは、いずれも頭部打撲のため出場が危ぶまれていた米日曜（日本時間21日月曜）のペイサーズ戦で、出場見込みのプロバブルへ格上げされた。一方、ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理のため、クエスチョナブルから欠場へ格下げされた。いずれもNBA公式インジャリーレポート（米東部時間12月20日午後3時30分版）に基づき、離脱期間や復帰見通しは示されていない。その後のNBA公式インジャリーレポート（米東部時間12月20日午後9時15分版）で、ブランドン・イングラムとアイザイア・ジャクソンはいずれもプロバブルから出場可能へ格上げされた。",
+      "summaryEn": "Clippers forward Brandon Ingram and center Isaiah Jackson have both been upgraded to probable for Sunday's game against Indiana (Monday JST) after head contusions. Yanic Konan Niederhauser, meanwhile, has been downgraded from questionable to out for right toe injury management. All three changes come from the NBA's official injury report (3:30 p.m. ET edition, Dec. 20), which gives no absence timeline or return outlook. In the later official injury report (9:15 p.m. ET edition, Dec. 20), both Brandon Ingram and Isaiah Jackson were upgraded from probable to available.",
+      "roomHeads": {
+        "LAC": "ブランドン・イングラムとアイザイア・ジャクソン、21日（月）ペイサーズ戦はプロバブルへ格上げ　頭部打撲／ヤニック・コナン・ニーダーハウザーは右つま先負傷の管理で欠場へ"
+      },
+      "roomHeadsEn": {
+        "LAC": "Brandon Ingram, Isaiah Jackson upgraded to probable Monday vs. Pacers with head contusions; Yanic Konan Niederhauser downgraded to out (right toe)"
+      },
+      "related": [
+        {
+          "label": "NBA公式レポート",
+          "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_09_15PM.pdf"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-luke-kennard-available-grizzlies-cervical-thoracic-sprain",
+      "level": "official",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ルーク・ケナード、21日（月）グリズリーズ戦は出場可能へ格上げ　頸胸部捻挫",
+      "headlineEn": "Luke Kennard upgraded to available Monday at Grizzlies with cervical thoracic sprain",
+      "date": "2026-12-21",
+      "time": "05:15",
+      "ts": "2026-12-21T05:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "サンズのルーク・ケナードは、頸胸部捻挫のため出場が危ぶまれていた米日曜（日本時間21日月曜）のグリズリーズ戦で、出場可能へ格上げされた。クエスチョナブルからの変更で、NBA公式インジャリーレポート（米東部時間12月20日午後3時15分版）に基づく。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Suns guard Luke Kennard has been upgraded to available for Sunday's game at Memphis (Monday JST) despite a cervical thoracic sprain. Kennard was previously listed as questionable in the NBA's official injury report (3:15 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "PHX": "ルーク・ケナード、21日（月）グリズリーズ戦は出場可能へ格上げ　頸胸部捻挫"
+      },
+      "roomHeadsEn": {
+        "PHX": "Luke Kennard upgraded to available Monday at Grizzlies with cervical thoracic sprain"
+      }
+    },
+    {
+      "id": "gh-20261221-goga-bitadze-ruptured-left-pectoral-tendon-season-ending-scotto",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ゴガ・ビターゼ、左大胸筋腱断裂で今季絶望へ",
+      "headlineEn": "Goga Bitadze to miss remainder of season with ruptured left pectoral tendon",
+      "date": "2026-12-21",
+      "time": "05:03",
+      "ts": "2026-12-21T05:03:36+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n54syd5wn22i",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのセンター、ゴガ・ビターゼは左大胸筋腱の断裂により2026-27シーズンの残りを欠場する見通しとなったと、マイケル・スコット記者が報じた。ビターゼは20日（日）のホークス戦で左肩を痛めて途中退場し、オーランド帰還後に再評価を受ける予定だった。",
+      "summaryEn": "Orlando Magic center Goga Bitadze will miss the remainder of the 2026-27 season after suffering a ruptured left pectoral tendon, Michael Scotto reported. Bitadze left Sunday's game against the Hawks with a left shoulder injury and was set to be re-evaluated after returning to Orlando."
+    },
+    {
+      "id": "gh-20261221-dillon-brooks-out-grizzlies-left-knee-soreness",
+      "level": "official",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ディロン・ブルックス、21日（月）グリズリーズ戦は欠場へ格下げ　左膝の痛み",
+      "headlineEn": "Dillon Brooks downgraded to out Monday at Grizzlies with left knee soreness",
+      "date": "2026-12-21",
+      "time": "05:00",
+      "ts": "2026-12-21T05:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "サンズのディロン・ブルックスは、左膝の痛みのため米日曜（日本時間21日月曜）のグリズリーズ戦を欠場することが決まった。出場困難（ダウトフル）から欠場へ格下げされたもので、NBA公式インジャリーレポート（米東部時間12月20日午後3時版）に基づく。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Suns forward Dillon Brooks will miss Sunday's game at Memphis (Monday JST) with left knee soreness. Brooks was downgraded from doubtful to out in the NBA's official injury report (3:00 p.m. ET edition, Dec. 20). The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "PHX": "ディロン・ブルックス、21日（月）グリズリーズ戦は欠場へ格下げ　左膝の痛み"
+      },
+      "roomHeadsEn": {
+        "PHX": "Dillon Brooks downgraded to out Monday at Grizzlies with left knee soreness"
+      }
+    },
+    {
+      "id": "gh-20261221-olivier-maxence-prosper-questionable-suns-head-injury",
+      "level": "official",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "オリビエ・マクセンス・プロスパー、21日（月）サンズ戦はクエスチョナブル　頭部の負傷で新規掲載",
+      "headlineEn": "Olivier-Maxence Prosper questionable Monday vs. Suns with head injury",
+      "date": "2026-12-21",
+      "time": "04:15",
+      "ts": "2026-12-21T04:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "グリズリーズのオリビエ・マクセンス・プロスパーは、米日曜（日本時間21日月曜）のサンズ戦についてクエスチョナブルと掲載された。頭部の負傷によるもので、NBA公式インジャリーレポート（米東部時間12月20日午後2時15分版）で新たに名前が加わった。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Grizzlies forward Olivier-Maxence Prosper is listed as questionable for Sunday's game against Phoenix (Monday JST). Prosper was newly added to the NBA's official injury report (2:15 p.m. ET edition, Dec. 20) with a head injury. The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "MEM": "オリビエ・マクセンス・プロスパー、21日（月）サンズ戦はクエスチョナブル　頭部の負傷で新規掲載"
+      },
+      "roomHeadsEn": {
+        "MEM": "Olivier-Maxence Prosper questionable Monday vs. Suns with head injury"
+      }
+    },
+    {
+      "id": "gh-20261221-scottie-barnes-right-knee-out-at-least-one-week",
+      "level": "reported",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "スコッティ・バーンズ、右膝過伸展で最低1週間欠場へ　構造的な損傷はなし、1週間後に再評価",
+      "headlineEn": "Scottie Barnes out at least one week with hyperextended right knee, no structural damage; to be re-evaluated in one week",
+      "date": "2026-12-21",
+      "time": "04:02",
+      "ts": "2026-12-21T04:02:54+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/scottie-barnes-right-knee-out-at-least-one-week.html",
+      "reporter": "Josh Lewenberg",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのダルコ・ラヤコビッチHCは、右膝を過伸展したスコッティ・バーンズについて、画像検査で構造的な損傷は見つからなかったものの、最低1週間は欠場すると説明した。バーンズは1週間後に再評価される見通しで、復帰時期はその結果次第となる。",
+      "summaryEn": "Raptors head coach Darko Rajakovic said imaging on Scottie Barnes' hyperextended right knee revealed no structural damage, but Barnes will still miss at least one week. He is expected to be re-evaluated in one week, with his return timeline depending on that check.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/scottie-barnes-knee-out-at-least-one-week"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261221-anthony-davis-available-tre-johnson-out-nets",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "アンソニー・デイビス、21日（月）ネッツ戦は出場可能へ　背中中部／上部のけいれん／トレ・ジョンソンは欠場へ格下げ　右膝打撲／骨挫傷",
+      "headlineEn": "Anthony Davis available Monday at Nets with mid/upper back spasm; Tre Johnson downgraded to out with right knee contusion/bone bruise",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "ts": "2026-12-21T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのアンソニー・デイビスは、米日曜（日本時間21日月曜）のネッツ戦について出場可能と掲載された。背中中部／上部のけいれんで、NBA公式インジャリーレポート（米東部時間12月20日午後2時版）でクエスチョナブルから格上げとなった。一方、トレ・ジョンソンは右膝打撲／骨挫傷でクエスチョナブルから欠場へ格下げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Wizards star Anthony Davis is listed as available for Sunday's game at Brooklyn (Monday JST). Davis, dealing with a mid/upper back spasm, was upgraded from questionable in the NBA's official injury report (2:00 p.m. ET edition, Dec. 20). Tre Johnson was downgraded from questionable to out with a right knee contusion/bone bruise. The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "WAS": "アンソニー・デイビス、21日（月）ネッツ戦は出場可能へ　背中中部／上部のけいれん／トレ・ジョンソンは欠場へ格下げ　右膝打撲／骨挫傷"
+      },
+      "roomHeadsEn": {
+        "WAS": "Anthony Davis available Monday at Nets with mid/upper back spasm; Tre Johnson downgraded to out with right knee contusion/bone bruise"
+      }
+    },
+    {
+      "id": "gh-20261221-jakob-poeltl-out-battle-shead-available-rockets",
+      "level": "official",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ヤコブ・ポエルトル、21日（月）ロケッツ戦は欠場へ格下げ　右腹斜筋の肉離れ／ジェイミソン・バトルとジャマール・シェッドは出場可能へ",
+      "headlineEn": "Jakob Poeltl downgraded to out Monday vs. Rockets with right oblique strain; Jamison Battle and Jamal Shead available",
+      "date": "2026-12-21",
+      "time": "04:00",
+      "ts": "2026-12-21T04:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのヤコブ・ポエルトルは、米日曜（日本時間21日月曜）のロケッツ戦について欠場（アウト）と掲載された。右腹斜筋の肉離れで、NBA公式インジャリーレポート（米東部時間12月20日午後2時版）でクエスチョナブルから格下げとなった。一方、ジェイミソン・バトル（腰の張り）とジャマール・シェッド（体調不良）はクエスチョナブルから出場可能へ格上げされた。公式レポートに離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Raptors center Jakob Poeltl is listed as out for Sunday's game against Houston (Monday JST). Poeltl, dealing with a right oblique strain, was downgraded from questionable in the NBA's official injury report (2:00 p.m. ET edition, Dec. 20). Jamison Battle (low back tightness) and Jamal Shead (illness) were upgraded from questionable to available. The official report does not give an absence timeline or return outlook.",
+      "roomHeads": {
+        "TOR": "ヤコブ・ポエルトル、21日（月）ロケッツ戦は欠場へ格下げ　右腹斜筋の肉離れ／ジェイミソン・バトルとジャマール・シェッドは出場可能へ"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jakob Poeltl downgraded to out Monday vs. Rockets with right oblique strain; Jamison Battle and Jamal Shead available"
+      }
+    },
+    {
       "id": "gh-20261221-green-out-santos-probable-bucks",
       "level": "official",
       "teams": [
