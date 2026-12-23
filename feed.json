@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-rayan-rupert-available-rockets-personal-reasons",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ライアン・ルパート、24日（木）ロケッツ戦は出場可能へ格上げ　私事",
+   "headlineEn": "Rayan Rupert upgraded to available Wednesday vs. Rockets, personal reasons",
+   "date": "2026-12-24",
+   "time": "07:30",
+   "ts": "2026-12-24T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "76ersのライアン・ルパートは、私事のため米水曜（日本時間24日木曜）のロケッツ戦について出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後5時30分版）。同戦ではレブロン・ジェームズ（腰・坐骨神経痛の管理）、ジョエル・エンビード（左足首の捻挫と骨挫傷）、アリエル・ハクポーティ（右アキレス腱）も欠場のままとされている。",
+   "summaryEn": "76ers guard Rayan Rupert has been upgraded from probable to available for Wednesday's game against the Rockets (Thursday JST) after being listed for personal reasons on the NBA's official injury report (5:30 p.m. ET edition, Dec. 23). LeBron James (low back/sciatica management), Joel Embiid (left ankle sprain and bone bruise) and Ariel Hukporti (right Achilles tendon) remain out for the game.",
+   "roomHeads": {
+    "PHI": "ライアン・ルパート、24日（木）ロケッツ戦は出場可能へ格上げ　私事"
+   },
+   "roomHeadsEn": {
+    "PHI": "Rayan Rupert upgraded to available Wednesday vs. Rockets, personal reasons"
+   }
+  },
+  {
    "id": "gh-20261224-rss-los-angeles-notes-gordon-lue-kessler",
    "level": "rumor",
    "provisional": true,
@@ -3227,6 +3252,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T07:05:50+09:00",
+ "updatedAt": "2026-12-24T07:35:42+09:00",
  "version": 1
 }
