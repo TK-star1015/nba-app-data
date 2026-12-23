@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T02:00:00+09:00",
- "edition": "2026-12-23_12_00PM",
+ "updatedAt": "2026-12-24T02:15:00+09:00",
+ "edition": "2026-12-23_12_15PM",
  "teams": {
   "CHA": [
    {
@@ -63,6 +63,14 @@
     "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 1 (ESPN estimate)"
    },
    {
+    "name": "ジェイス・リチャードソン",
+    "nameEn": "Jase Richardson",
+    "status": "Out",
+    "reason": "Concussion",
+    "reasonJa": "脳震盪",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "ジョナサン・アイザック",
     "nameEn": "Jonathan Isaac",
     "status": "Out",
@@ -106,8 +114,8 @@
     "name": "ジェイロン・タイソン",
     "nameEn": "Jaylon Tyson",
     "status": "Questionable",
-    "reason": "Right Ankle Injury Management",
-    "reasonJa": "右足首の負傷（経過観察）",
+    "reason": "Right Ankle Injury",
+    "reasonJa": "右足首の負傷",
     "lastSeen": "2026-12-24"
    },
    {
@@ -547,19 +555,19 @@
     "outlookEn": "Left knee posterior capsule sprain; to be re-evaluated in 7-10 days, expected to miss at least four games"
    },
    {
+    "name": "テレンス・シャノンJr.",
+    "nameEn": "Terrence Shannon Jr",
+    "status": "Out",
+    "reason": "Left Wrist Contusion",
+    "reasonJa": "左手首の打撲",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "ボーンズ・ハイランド",
     "nameEn": "Bones Hyland",
     "status": "Questionable",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "テレンス・シャノンJr.",
-    "nameEn": "Terrence Shannon Jr",
-    "status": "Questionable",
-    "reason": "Left Wrist Contusion",
-    "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-24"
    }
   ],
