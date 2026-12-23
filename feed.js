@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261224-hornets-recall-steinbach-gleague",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "ハンネス・シュタインバッハ、Gリーグからホーネッツへリコール",
+      "headlineEn": "Hannes Steinbach recalled by Hornets from G League",
+      "date": "2026-12-24",
+      "time": "00:09",
+      "ts": "2026-12-24T00:09:08+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/hannes-steinbach-news-recalled-tuesday-545162",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ホーネッツはハンネス・シュタインバッハをGリーグのグリーンズボロ・スウォームからリコールした。シュタインバッハはGリーグ11試合で平均24.2得点、14.4リバウンドを記録しており、ムーサ・ディアバテの欠場を受けてマジック戦で出場機会を得る可能性がある。",
+      "summaryEn": "The Hornets recalled Hannes Steinbach from the G League's Greensboro Swarm. Steinbach averaged 24.2 points and 14.4 rebounds in 11 G League games and could see the floor against Orlando with Moussa Diabate sidelined."
+    },
+    {
       "id": "gh-20261224-rss-yahoo-lakers-thriving-without-lebron",
       "level": "rumor",
       "provisional": true,
@@ -3175,6 +3195,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T00:54:06+09:00",
+  "updatedAt": "2026-12-24T01:22:05+09:00",
   "version": 1
 };
