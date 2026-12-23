@@ -1,6 +1,51 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-gossip-jason-williams-fires-back-eddie-johnson",
+   "level": "gossip",
+   "teams": [],
+   "headline": "ジェイソン・ウィリアムズ、服装までいじったエディ・ジョンソンに反撃　「人生は短い、そんなに意地悪になるな」",
+   "headlineEn": "Jason Williams fires back at Eddie Johnson for mocking his outfit in Harden-Magic debate",
+   "summary": "ジェームズ・ハーデンはマジック・ジョンソンより優れた選手だと主張したジェイソン・ウィリアムズを、エディ・ジョンソンが服装まで持ち出して批判。これにウィリアムズはポッドキャストで「人生は短い。俺がそう思ったくらいで、そんなに意地悪になるな」と反撃し、ジョンソンは再生数稼ぎだと切り捨てた。",
+   "summaryEn": "After Eddie Johnson criticized Jason Williams, including his outfit, for saying James Harden is a better player than Magic Johnson, Williams fired back on a podcast: 'Life's too short for you to be so bitter.' Williams also accused Johnson of just looking for views.",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T22:02:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/latest-news/jason-williams-fires-back-at-eddie-johnson-after-saying-james-harden-is-better-than-magic-johnson",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261223-gossip-kerr-randolph-christmas-break",
+   "level": "gossip",
+   "teams": [],
+   "headline": "スティーブ・カー、ルーキー時代のザック・ランドルフの質問を回想　「クリスマス休暇は何日もらえるんですか？」",
+   "headlineEn": "Steve Kerr recalls rookie Zach Randolph asking how much time off players get for Christmas",
+   "summary": "スティーブ・カー監督が、ブレイザーズで同僚だったルーキー時代のザック・ランドルフについて、NBAの仕組みをまだ知らず「クリスマス休暇は何日もらえるんですか？」と無邪気に尋ねてきたと振り返った。カーは「本当に素直でいい子だった」と懐かしんでいる。",
+   "summaryEn": "Steve Kerr recalled that rookie Zach Randolph, his teammate in Portland, had no idea how the NBA worked and innocently asked, 'How much time do we get off for Christmas?' Kerr called him 'just the sweetest, nicest kid.'",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T21:16:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/old-school/steve-kerr-on-rookie-zach-randolph-having-no-idea-how-nba-worked",
+   "genre": "ほのぼの",
+   "top": false
+  },
+  {
+   "id": "gh-20261223-gossip-mcgrady-las-vegas-distractions",
+   "level": "gossip",
+   "teams": [],
+   "headline": "トレイシー・マグレディ、ラスベガス新球団に忠告　「誘惑の街、選手を律する指揮官が必要」",
+   "headlineEn": "Tracy McGrady warns Las Vegas expansion team will need discipline amid Sin City distractions",
+   "summary": "ラスベガスへのNBA新球団参入が正式決定したことを受け、トレイシー・マグレディが、誘惑の多い街でチームを運営するには、パット・ライリーがマイアミでやったように選手を律する強い指揮官が必要だと語った。いとこのビンス・カーターは、ホームの観客が集まるかが心配だと話している。",
+   "summaryEn": "With Las Vegas officially awarded an NBA franchise, Tracy McGrady said running a team in Sin City will take a leader with major discipline over the players, just like Pat Riley in Miami. His cousin Vince Carter wondered whether the team will draw a home crowd.",
+   "date": "2026-12-23",
+   "ts": "2026-12-23T14:17:00+09:00",
+   "sourceName": "Basketball Network",
+   "url": "https://www.basketballnetwork.net/off-the-court/tracy-mcgrady-explains-why-running-an-nba-team-in-vegas-wont-be-easy",
+   "genre": "舞台裏",
+   "top": false
+  },
+  {
    "id": "gh-20261223-rss-yahoo-young-players-under-radar",
    "level": "rumor",
    "provisional": true,
@@ -3251,6 +3296,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T23:24:00+09:00",
+ "updatedAt": "2026-12-23T23:22:24+09:00",
  "version": 1
 }
