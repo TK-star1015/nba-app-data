@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-franz-wagner-ankle-progressing-return-next-week",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "フランツ・ワグナー、足首の回復は順調で来週中の復帰見通しと地元記者",
+   "headlineEn": "Franz Wagner progressing well in ankle recovery, expected back sometime next week",
+   "date": "2026-12-24",
+   "time": "01:19",
+   "ts": "2026-12-24T01:19:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/franz-wagner-injury-progressing-well-in-recovery-545175",
+   "reporter": "Philip Rossman-Reich",
+   "category": "怪我",
+   "top": false,
+   "summary": "マジックのフランツ・ワグナーは足首の負傷からの回復が順調に進んでおり、来週中にもコートに戻る見通しだと、OrlandoMagicDaily.comのフィリップ・ロスマン＝ライヒ記者が伝えた。",
+   "summaryEn": "Magic forward Franz Wagner is progressing well in his recovery from an ankle injury and is expected to be back on the court sometime next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
+  },
+  {
    "id": "gh-20261224-bulls-wilson-out-essengue-doubtful-williams-questionable-heat",
    "level": "official",
    "teams": [
@@ -3219,6 +3238,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T01:22:12+09:00",
+ "updatedAt": "2026-12-24T01:37:15+09:00",
  "version": 1
 }
