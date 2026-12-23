@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-morant-doubtful-nasal-fracture-celtics-williams-questionable-lillard-sharpe-krejci-out",
+   "level": "official",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジャ・モラント、24日（木）セルティックス戦は欠場へ格下げ　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場",
+   "headlineEn": "Ja Morant downgraded to out Thursday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out",
+   "date": "2026-12-24",
+   "time": "03:15",
+   "ts": "2026-12-24T03:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_01_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "前戦ネッツ戦で鼻の打撲により途中退場し鼻骨骨折とされていたブレイザーズのジャ・モラントは、米水曜（日本時間24日木曜）のセルティックス戦について出場困難（ダウトフル）から欠場へ格下げされた。ロバート・ウィリアムズ3世（左膝の痛み）は出場微妙（クエスチョナブル）のままで、デイミアン・リラード（右ふくらはぎの負傷管理）、シェイドン・シャープ（右半月板の手術）、ビト・クレイチ（左足首の骨折）は欠場する。NBA公式インジャリーレポート（米東部時間12月23日午後1時15分版）に、モラントの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Trail Blazers guard Ja Morant, listed with a nasal fracture after leaving the previous game against the Nets with a nasal contusion, has been downgraded from doubtful to out for Wednesday's game at Boston (Thursday JST). Robert Williams III (left knee soreness) remains questionable, while Damian Lillard (right calf injury management), Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) are out. The NBA's official injury report (1:15 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for Morant.",
+   "roomHeads": {
+    "POR": "ジャ・モラント、24日（木）セルティックス戦は欠場へ格下げ　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場"
+   },
+   "roomHeadsEn": {
+    "POR": "Ja Morant downgraded to out Thursday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out"
+   },
+   "minor": false
+  },
+  {
    "id": "gh-20261224-jaylon-tyson-out-wizards-right-ankle-khalifa-diop-available",
    "level": "official",
    "teams": [
@@ -982,30 +1007,6 @@ window.NBA_FEED = {
    },
    "roomHeadsEn": {
     "PHI": "LeBron James out Wednesday vs. Rockets with low back/sciatica / Joel Embiid and Ariel Hukporti also out / Rayan Rupert doubtful"
-   }
-  },
-  {
-   "id": "gh-20261223-morant-doubtful-nasal-fracture-celtics-williams-questionable-lillard-sharpe-krejci-out",
-   "level": "official",
-   "teams": [
-    "POR"
-   ],
-   "headline": "ジャ・モラント、24日（木）セルティックス戦は出場困難　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場",
-   "headlineEn": "Ja Morant doubtful Wednesday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out",
-   "date": "2026-12-23",
-   "time": "07:00",
-   "ts": "2026-12-23T07:00:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
-   "category": "怪我",
-   "top": false,
-   "summary": "前戦ネッツ戦で鼻の打撲により途中退場したブレイザーズのジャ・モラントは、鼻骨骨折とされ、米水曜（日本時間24日木曜）のセルティックス戦は出場困難（ダウトフル）とされている。同戦で左膝を負傷して途中退場したロバート・ウィリアムズ3世（左膝の痛み）は出場微妙（クエスチョナブル）で、デイミアン・リラード（右ふくらはぎの負傷管理）、シェイドン・シャープ（右半月板の手術）、ビト・クレイチ（左足首の骨折）は欠場する。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、モラントとウィリアムズ3世の離脱期間や復帰見通しは示されていない。",
-   "summaryEn": "Trail Blazers guard Ja Morant, who left the previous game against the Nets with a nasal contusion, is listed with a nasal fracture and is doubtful for Wednesday's game at Boston (Thursday JST). Robert Williams III (left knee soreness), who also left that game with a left knee injury, is questionable, while Damian Lillard (right calf injury management), Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) are out. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for Morant or Williams.",
-   "roomHeads": {
-    "POR": "ジャ・モラント、24日（木）セルティックス戦は出場困難　鼻骨骨折／ロバート・ウィリアムズ3世は出場微妙／デイミアン・リラードら3人は欠場"
-   },
-   "roomHeadsEn": {
-    "POR": "Ja Morant doubtful Wednesday at Celtics with nasal fracture / Robert Williams III questionable / Damian Lillard and two others out"
    }
   },
   {
@@ -3439,6 +3440,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T03:06:25+09:00",
+ "updatedAt": "2026-12-24T03:21:58+09:00",
  "version": 1
 };
