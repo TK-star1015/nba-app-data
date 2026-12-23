@@ -1,6 +1,44 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-24",
+   "time": "05:45",
+   "ts": "2026-12-24T05:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261224-curry-green-questionable-clippers-bassey-probable",
+   "teams": [
+    "GSW"
+   ],
+   "minor": false,
+   "headline": "ステフィン・カリー、24日（木）クリッパーズ戦は出場微妙へ格上げ　右肘の負傷管理／ドレイモンド・グリーンも出場微妙へ、チャールズ・バッシーは出場見込み",
+   "headlineEn": "Stephen Curry upgraded to questionable Wednesday at Clippers with right elbow injury management; Draymond Green also questionable, Charles Bassey probable",
+   "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）とドレイモンド・グリーン（左腹部の負傷管理）は、前戦マーベリックス戦の欠場から、米水曜（日本時間24日木曜）のクリッパーズ戦では出場微妙（クエスチョナブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後3時45分版）。チャールズ・バッシーは体調不良で出場見込みとなっている。ジミー・バトラー（右前十字靱帯の修復手術）、モーゼス・ムーディー（左膝蓋腱の修復手術）、ディアンソニー・メルトン（左膝の負傷管理）、クリスタプス・ポルジンギス（チーム離脱）は欠場のままで、レポートにカリーとグリーンの復帰時期は示されていない。",
+   "summaryEn": "Warriors guard Stephen Curry (right elbow injury management) and forward Draymond Green (left abdominal injury management) have been upgraded from out against Dallas to questionable for Wednesday's game at the Clippers (Thursday JST) on the NBA's official injury report (3:45 p.m. ET edition, Dec. 23). Charles Bassey is probable with an illness. Jimmy Butler III (right ACL repair/surgery), Moses Moody (left patellar tendon repair/surgery), De'Anthony Melton (left knee injury management) and Kristaps Porzingis (not with team) remain out, and the report gives no return date for Curry or Green."
+  },
+  {
+   "level": "official",
+   "date": "2026-12-24",
+   "time": "05:45",
+   "ts": "2026-12-24T05:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261224-marshall-questionable-kings-biberovic-questionable-martin-available",
+   "teams": [
+    "DAL"
+   ],
+   "minor": true,
+   "headline": "ナジ・マーシャル、24日（木）キングス戦は出場微妙へ格下げ　右肩のスティンガー／タリク・ビベロビッチは出場微妙へ格上げ、ケイレブ・マーティンは出場可能",
+   "headlineEn": "Naji Marshall downgraded to questionable Wednesday at Kings with right shoulder stinger; Tarik Biberovic upgraded to questionable, Caleb Martin available",
+   "summary": "マーベリックスのナジ・マーシャルは、前戦ウォリアーズ戦で出場可能へ格上げされていたが、米水曜（日本時間24日木曜）のキングス戦では右肩のスティンガーで出場微妙（クエスチョナブル）へ格下げされた（NBA公式インジャリーレポート米東部時間12月23日午後3時45分版）。タリク・ビベロビッチ（右かかとの滑液包炎）は欠場から出場微妙へ格上げされ、ケイレブ・マーティン（右親指の副木）は出場可能と掲載された。カイリー・アービング、デレック・ライブリー2世、P.J.・ワシントン、ジェット・ハワード、トビ・ラワルは欠場のままで、レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Mavericks forward Naji Marshall, upgraded to available against Golden State, has been downgraded to questionable with a right shoulder stinger for Wednesday's game at Sacramento (Thursday JST) on the NBA's official injury report (3:45 p.m. ET edition, Dec. 23). Tarik Biberovic (right heel bursitis) was upgraded from out to questionable, and Caleb Martin (right thumb splint) is listed as available. Kyrie Irving, Dereck Lively II, P.J. Washington, Jett Howard and Tobi Lawal remain out, and the report gives no absence timeline or return outlook."
+  },
+  {
    "id": "gh-20261224-rss-pistons-notes-jenkins-collins",
    "level": "rumor",
    "provisional": true,
@@ -3141,6 +3179,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T05:36:10+09:00",
+ "updatedAt": "2026-12-24T05:56:09+09:00",
  "version": 1
 }
