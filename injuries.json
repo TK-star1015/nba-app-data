@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-23T10:45:00+09:00",
- "edition": "2026-12-22_08_45PM",
+ "updatedAt": "2026-12-23T11:30:00+09:00",
+ "edition": "2026-12-22_09_30PM",
  "teams": {
   "TOR": [
    {
@@ -235,22 +235,6 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "ナジ・マーシャル",
-    "nameEn": "Naji Marshall",
-    "status": "Questionable",
-    "reason": "Right Shoulder Stinger",
-    "reasonJa": "右肩のスティンガー（神経の痛み）",
-    "lastSeen": "2026-12-23"
-   },
-   {
-    "name": "セルヒオ・デ・ラレア",
-    "nameEn": "Sergio de Larrea",
-    "status": "Probable",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-23"
    }
   ],
   "GSW": [
@@ -260,6 +244,14 @@
     "status": "Out",
     "reason": "Bilateral Low Back Injury Management",
     "reasonJa": "両側腰部の負傷（経過観察）",
+    "lastSeen": "2026-12-23"
+   },
+   {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
     "lastSeen": "2026-12-23"
    },
    {
@@ -296,14 +288,6 @@
     "status": "Out",
     "reason": "Right Elbow Injury Management",
     "reasonJa": "右肘の負傷（経過観察）",
-    "lastSeen": "2026-12-23"
-   },
-   {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
-    "status": "Questionable",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
     "lastSeen": "2026-12-23"
    }
   ],
