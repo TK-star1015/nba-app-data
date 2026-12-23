@@ -1,6 +1,64 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261223-ryan-rollins-most-likely-moved-bucks-fischer",
+   "level": "rumor",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "ライアン・ロリンズ、バックスで2月11日期限前に動く可能性が最も高い選手とフィッシャー記者　以前から大きな関心",
+   "headlineEn": "Ryan Rollins is the Bucks player most likely to be moved ahead of Feb. 11 deadline, per Fischer; previously drew considerable interest",
+   "date": "2026-12-23",
+   "time": "11:32",
+   "ts": "2026-12-23T11:32:32+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+   "reporter": "Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "ジェイク・フィッシャー記者は、ライアン・ロリンズがバックスの選手の中で2月11日のトレード期限前に動く可能性が最も高い選手だと伝えた。フィッシャー記者は以前にも、ロリンズが大きなトレード関心を集めていると報じていた。具体的な協議先や提示内容は報じられていない。",
+   "summaryEn": "Jake Fischer reports that Ryan Rollins is the Milwaukee Bucks player most likely to be moved ahead of the Feb. 11 trade deadline. Fischer previously reported that Rollins was generating considerable trade interest. No specific suitor or offer was reported."
+  },
+  {
+   "id": "gh-20261223-bucks-turned-down-nuggets-kevin-porter-jr-offer-fischer",
+   "level": "rumor",
+   "teams": [
+    "MIL",
+    "DEN"
+   ],
+   "headline": "バックス、開幕前にナゲッツのケビン・ポーターJr.への提示を断っていたとフィッシャー記者　2巡目指名権2本・スワップ・ジーク・ナジ",
+   "headlineEn": "Bucks turned down Nuggets' preseason offer of two second-round picks, a pick swap and Zeke Nnaji for Kevin Porter Jr., per Fischer",
+   "date": "2026-12-23",
+   "time": "11:32",
+   "ts": "2026-12-23T11:32:32+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+   "reporter": "Jake Fischer",
+   "category": "トレード",
+   "top": false,
+   "summary": "他球団の幹部らがゲイリー・トレントJr.契約の調査でバックスが指名権を失うと見込んでいたため、開幕前にバックスがナゲッツの提示を断ったことにナゲッツ関係者の一部が驚いたとフィッシャー記者が伝えた。提示はケビン・ポーターJr.に対して2巡目指名権2本、指名権スワップ、ジーク・ナジという内容だった。バックスは結局ポーターJr.をウェイブし、保証額540万ドルを負担した。",
+   "summaryEn": "Some Nuggets officials were surprised Milwaukee turned down Denver's preseason offer for Kevin Porter Jr. because rival executives had expected the Bucks to lose draft picks in the Gary Trent Jr. investigation, Jake Fischer reports. The offer was two second-round picks, a second-round pick swap and Zeke Nnaji. Milwaukee instead waived Porter and ate his $5.4 million guaranteed salary."
+  },
+  {
+   "id": "gh-20261223-bucks-take-unwanted-contracts-draft-capital-windhorst",
+   "level": "rumor",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "バックス、不要な契約を引き受けて他球団の指名権を取り戻すしかないとウィンドホースト記者が見立て　デッドマネーでFA補強も困難",
+   "headlineEn": "Bucks will have to take on unwanted contracts to replenish draft capital, Windhorst expects; dead money limits free agency",
+   "date": "2026-12-23",
+   "time": "11:32",
+   "ts": "2026-12-23T11:32:32+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+   "reporter": "Brian Windhorst",
+   "category": "トレード",
+   "top": false,
+   "summary": "ブライアン・ウィンドホースト記者はESPNの番組で、バックスがトレード市場で不要な契約を引き受け、指名権を取り戻そうとすると見込んだ。デッドマネーを抱えるためフリーエージェント市場での補強はできず、自前の指名もできず、トレード材料も乏しいと指摘した。具体的な協議や対象選手は報じられていない。",
+   "summaryEn": "Brian Windhorst said on ESPN that he expects the Milwaukee Bucks to take on unwanted contracts on the trade market to try to replenish their draft capital. He noted the dead money on their books will prevent spending in free agency, and that they will not be able to draft players or offer much in trades. No specific talks or players were reported."
+  },
+  {
    "id": "gh-20261223-marshall-available-melton-out-de-larrea-available-warriors-mavericks",
    "level": "official",
    "teams": [
@@ -240,8 +298,14 @@ window.NBA_FEED = {
    "reporter": "Michael Scotto",
    "category": "話題",
    "top": false,
-   "summary": "マイケル・スコット記者はリーグ関係者の話として、ジョン・ホーストGMを解雇したバックスが、個人を暫定GMに任命しない方針だと伝えた。フロント陣はそれぞれの役職にとどまり、これまでどおりの形で運営するという。選手人事に関する最終決定は、共同オーナーのウェス・エデンズ氏とジミー・ハスラム氏が下すとされる。",
-   "summaryEn": "Michael Scotto reported, citing a league source, that the Milwaukee Bucks will not name an individual as interim general manager after firing Jon Horst. The front office members will remain in their respective positions and the group will work as it has in the past. Co-owners Wes Edens and Jimmy Haslam will have final say on all personnel decisions."
+   "summary": "マイケル・スコット記者はリーグ関係者の話として、ジョン・ホーストGMを解雇したバックスが、個人を暫定GMに任命しない方針だと伝えた。フロント陣はそれぞれの役職にとどまり、これまでどおりの形で運営するという。選手人事に関する最終決定は、共同オーナーのウェス・エデンズ氏とジミー・ハスラム氏が下すとされる。その後、現フロント陣が委員会方式でGM業務を担い、テイラー・ジェンキンスHCも選手人事の議論に発言権を持つと報じられた。",
+   "summaryEn": "Michael Scotto reported, citing a league source, that the Milwaukee Bucks will not name an individual as interim general manager after firing Jon Horst. The front office members will remain in their respective positions and the group will work as it has in the past. Co-owners Wes Edens and Jimmy Haslam will have final say on all personnel decisions. Later reports said the current executives will handle GM duties by committee and head coach Taylor Jenkins will also have a voice in personnel discussions.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
+    }
+   ]
   },
   {
    "id": "gh-20261223-bucks-herro-jaquez-extension-scotto",
@@ -3138,6 +3202,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T11:36:28+09:00",
+ "updatedAt": "2026-12-23T11:36:00+09:00",
  "version": 1
 };
