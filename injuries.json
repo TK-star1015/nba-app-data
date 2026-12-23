@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T08:15:00+09:00",
- "edition": "2026-12-23_06_15PM",
+ "updatedAt": "2026-12-24T08:30:00+09:00",
+ "edition": "2026-12-23_06_30PM",
  "teams": {
   "CHA": [
    {
@@ -409,14 +409,6 @@
     "reason": "Left Knee Stiffness",
     "reasonJa": "左膝の張り",
     "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ニーミアス・クエタ",
-    "nameEn": "Neemias Queta",
-    "status": "Probable",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-24"
    }
   ],
   "SAS": [
