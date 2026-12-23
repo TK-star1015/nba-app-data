@@ -2,6 +2,89 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261222-dereck-lively-full-contact-january-return",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、フルコンタクト練習を許可され1月復帰見込み／カイリー・アービングは左膝の違和感でデイ・トゥ・デイ",
+      "headlineEn": "Dereck Lively II cleared for full-contact practice, expected back in January; Kyrie Irving day-to-day with left knee discomfort",
+      "date": "2026-12-22",
+      "time": "01:59",
+      "ts": "2026-12-22T01:59:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-risacher-lively-irving-flagg-may.html",
+      "reporter": "Arthur Hill",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスは、デレック・ライブリー2世がフルコンタクト練習とスクリメージを許可されたと発表した。復帰に向けたプロトコルを続け、1月の復帰が見込まれている。ライブリーは昨年12月に右足のシーズン終了手術を受けていた。またダスティ・メイHCは、カイリー・アービングが左膝の違和感でデイ・トゥ・デイだと明かした。その後メイHCは、アービングが23日（水）のウォリアーズ戦と24日（木）のキングス戦の連戦2試合を欠場すると明かした。",
+      "summaryEn": "The Mavericks announced Dereck Lively II has been cleared for full-contact practices and scrimmages. He will continue through the return-to-play protocol with an expected return in January, after undergoing season-ending surgery on his right foot last December. Head coach Dusty May also said Kyrie Irving is day-to-day with discomfort in his left knee. May later said Irving will miss both legs of the upcoming back-to-back, Tuesday at Golden State and Wednesday at Sacramento.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/kyrie-irving-knee-to-miss-next-two-games"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261222-rss-cooper-flagg-turns-20-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグが20歳に、NBA史上最も実績を残したティーンエイジャーかをYahooが検証",
+      "headlineEn": "Cooper Flagg turns 20: Is he the most accomplished teenager in NBA history? Yahoo examines",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:36+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/cooper-flagg-turns-20-is-he-the-most-accomplished-teenager-in-nba-history-150036153.html",
+      "category": "分析",
+      "top": false,
+      "summary": "クーパー・フラッグは21日に20歳の誕生日を迎えた。Yahoo Sportsは、ティーンエイジャー時代に残した実績がNBA史上最高と言えるかを検証している。フラッグは10代最後の試合で48得点・7リバウンド・8アシストを記録していた。",
+      "summaryEn": "Cooper Flagg turned 20 on Dec. 21. Yahoo Sports examines whether he is the most accomplished teenager in NBA history. Flagg recorded 48 points, seven rebounds and eight assists in his final game as a teenager."
+    },
+    {
+      "id": "gh-20261222-karlo-matkovic-trade-interest-stein",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "カルロ・マトコビッチに複数球団がトレード関心とスタイン記者　左アキレス腱炎を抱えながらも",
+      "headlineEn": "Several teams showing trade interest in Karlo Matkovic despite left Achilles tendinitis, Marc Stein reports",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "リーグ関係者によると、ペリカンズのカルロ・マトコビッチは左アキレス腱炎を抱えながらも複数球団のトレード関心を集めていると、The Stein Lineのマーク・スタイン記者が伝えた。25歳のマトコビッチは年俸230万ドルの満期契約で、制限付きフリーエージェントになる見通し。ペリカンズで期限前に動く可能性のある選手の1人とされている。具体的な協議先は報じられていないため噂とする。",
+      "summaryEn": "League sources tell Marc Stein of The Stein Line that Pelicans power forward Karlo Matkovic is generating trade interest among several teams, even though he has been dealing with left Achilles tendinitis. Matkovic, 25, has a $2.3 million expiring contract and is headed toward restricted free agency. He is among several New Orleans players who might be moved before the deadline. No specific suitors were reported."
+    },
+    {
+      "id": "gh-20261222-bulls-reluctant-smith-powell-stein",
+      "level": "rumor",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、プレーイン争いで期限前の動きは抑制か　ジェイレン・スミス／ノーマン・パウエルの保持に傾くとスタイン記者",
+      "headlineEn": "Bulls may be less active at deadline amid play-in push, inclined to hold Jalen Smith and Norman Powell, Marc Stein reports",
+      "date": "2026-12-22",
+      "time": "00:00",
+      "ts": "2026-12-22T00:00:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "12勝16敗で東地区8位タイにつけ、プレーイン圏内を争うブルズは、トレード期限前に積極的に動く可能性が低くなっているとThe Stein Lineのマーク・スタイン記者が伝えた。契約状況から放出候補と見られてきたジェイレン・スミス（年俸940万ドルの満期契約、延長対象、平均12.8得点・7.5リバウンド）とノーマン・パウエル（2年4410万ドル、来季2260万ドルのチームオプション、平均20.7得点）の保持に傾いているという。具体的な協議は報じられていないため噂とする。",
+      "summaryEn": "The Bulls' unexpected status as a play-in contender at 12-16, tied for eighth in the East, may make them less likely to be active ahead of the trade deadline, according to Marc Stein of The Stein Line. Chicago may be more inclined to hold onto Jalen Smith, who is extension-eligible on a $9.4 million expiring deal and averaging 12.8 points and 7.5 rebounds, and Norman Powell, who signed a two-year, $44.1 million contract with a $22.6 million team option for next season and is averaging 20.7 points. No specific talks were reported."
+    },
+    {
       "id": "gh-20261222-gossip-luka-doncic-starting-35",
       "level": "gossip",
       "teams": [
@@ -188,6 +271,70 @@
       "sourceName": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/nba/lebron-james-76ers-hornets/",
       "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261222-gossip-barkley-nicky-hilton-lobster-salad",
+      "level": "gossip",
+      "teams": [],
+      "headline": "チャールズ・バークリー、ベビーシッターのロブスターサラダを嘆いたニッキー・ヒルトンを一刀両断",
+      "headlineEn": "Charles Barkley rips Nicky Hilton over viral nanny lobster salad complaint",
+      "summary": "チャールズ・バークリーが、ベビーシッターが54ドルのロブスターサラダを注文したと嘆くニッキー・ヒルトンのバズった映像に反応し、「子どもを見てくれる人にはサラダどころかロブスターを」と切り捨てた。ヒルトンは謝罪したうえで、出来事は10年以上前のことだったと説明している。",
+      "summaryEn": "Charles Barkley reacted to a viral clip of Nicky Hilton complaining that her nanny ordered a $54 lobster salad, saying someone taking care of your kids should get a lobster, not just a salad. Hilton later apologized and noted the incident happened more than 10 years ago.",
+      "date": "2026-12-22",
+      "ts": "2026-12-22T23:00:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/charles-barkley-calls-out-american-heiress-for-complaining-about-nanny-ordering-lobster-salad",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261222-gossip-doncic-foundation-youth-grants",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチの財団、若手アスリート支援に500万ドル　レディック監督「本当に心が温かい」",
+      "headlineEn": "Luka Doncic Foundation launches $5M youth grant program, Redick praises his 'great heart'",
+      "summary": "ルカ・ドンチッチ財団が、若手アスリートの経済的負担を減らす3年総額500万ドルの助成プログラムを発表し、第1期として10か国35人が指導料や用具、遠征費などに最大2万5000ドルの支援を受ける。JJ・レディック監督は「彼は本当に心が温かく、恩返しをしたいという気持ちを持っている」と語った。",
+      "summaryEn": "The Luka Doncic Foundation announced a three-year, $5 million global grant program to reduce financial barriers for young athletes, with 35 athletes across 10 countries receiving up to $25,000 for coaching, equipment and tournament travel in the first class. Coach JJ Redick said Doncic has 'such a great heart' and a desire to give back.",
+      "date": "2026-12-22",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/21/sports/jj-redick-luka-doncic-great-heart/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261222-gossip-cousins-rips-nuggets-cheap",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デマーカス・カズンズ、古巣ナゲッツを「ケチ」と批判　練習場の天井漏れにモップバケツが1週間放置だったと暴露",
+      "headlineEn": "DeMarcus Cousins rips former team Nuggets as 'cheap', recalls mop bucket left on practice floor for a week",
+      "summary": "デマーカス・カズンズがポッドキャスト「Run It Back」で、古巣ナゲッツはニコラ・ヨキッチの全盛期を最大限に活かす補強をしないだろうと語り、「内部にいたから分かる。ナゲッツはケチだ」と批判した。2021-22シーズンの在籍時、練習場の天井から雨漏りし、コート中央に置かれたモップバケツの周りを走らされた状態が約1週間続いたという。",
+      "summaryEn": "DeMarcus Cousins said on the 'Run It Back' podcast that he does not believe the Nuggets will make the moves needed to maximize Nikola Jokic's prime, calling his former team 'cheap.' He recalled that during his 2021-22 stint in Denver, a ceiling leak left a mop bucket in the middle of the practice floor for about a week, with players running around it.",
+      "date": "2026-12-22",
+      "ts": "2026-12-22T11:14:52+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/demarcus-cousins-rips-team-nuggets-cheap/783197",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261222-gossip-devin-booker-starting5-holiday-party",
+      "level": "gossip",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "デビン・ブッカー、支援する子どもたちへホリデーパーティーでシグネチャーシューズ「Book 2」を贈呈",
+      "headlineEn": "Devin Booker gifts Book 2 sneakers to kids at Starting 5 holiday party",
+      "summary": "デビン・ブッカーがチームの練習施設で、自身の「Starting 5 Initiative」で支援する子どもたちを招いた恒例のホリデーパーティーを開催し、シグネチャーシューズ「Book 2」を贈った。子どもたちは「雪」のヤードゲームやホリデーのお菓子も楽しんだ。ブッカーは「できるだけ多くの人生に影響を与えたい」と語った。",
+      "summaryEn": "Devin Booker hosted his annual holiday party at the Suns' practice facility for kids supported by his Starting 5 Initiative, gifting them pairs of his Book 2 sneakers. The kids also played 'snow' yard games and received holiday treats. 'We want to impact the most lives that we can,' Booker said.",
+      "date": "2026-12-22",
+      "sourceName": "Arizona Republic",
+      "url": "https://www.azcentral.com/story/sports/nba/suns/2026/12/22/suns-enter-holiday-week-with-key-matchups-devin-booker-gives-back/93320384007/",
+      "genre": "ほのぼの",
       "top": false
     },
     {
