@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261224-rss-yahoo-lakers-thriving-without-lebron",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "レブロン・ジェームズ不在でも好調なレイカーズ、クリスマスの復帰を前にYahooが分析",
+      "headlineEn": "Yahoo: Lakers thriving without LeBron James ahead of his Christmas return",
+      "date": "2026-12-24",
+      "time": "00:40",
+      "ts": "2026-12-24T00:40:36+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/lakers-are-thriving-without-lebron-james-ahead-of-his-christmas-return-154036781.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahooは、レブロン・ジェームズがクリスマスにロサンゼルスへ戻るのを前に、不在期間中のレイカーズの変化がどのように機能しているかを検証した。チームが本物の優勝候補に見える理由も取り上げている。",
+      "summaryEn": "Yahoo breaks down how the Lakers' shift without LeBron James is working ahead of his Christmas return to Los Angeles, and why they look like legitimate contenders."
+    },
+    {
       "id": "gh-20261223-rss-yahoo-young-players-under-radar",
       "level": "rumor",
       "provisional": true,
@@ -2668,8 +2688,14 @@ window.NBA_FEED = {
       "reporter": "Shams Charania",
       "category": "怪我",
       "top": true,
-      "summary": "ティンバーウルブズは、アキレス腱を負傷しているドンテ・ディビンチェンゾが12月末までに、膝を負傷しているアンソニー・エドワーズが1月中旬〜下旬までに復帰すると見込んでいる。ESPNのShams Charania記者がNBA Todayで語った内容をAPHoopsが引用した。",
-      "summaryEn": "The Timberwolves expect Donte DiVincenzo (Achilles) to return by the end of December and Anthony Edwards (knee) in mid-to-late January. APHoops quoted ESPN's Shams Charania speaking on NBA Today."
+      "summary": "ティンバーウルブズは、アキレス腱を負傷しているドンテ・ディビンチェンゾが12月末までに、膝を負傷しているアンソニー・エドワーズが1月中旬〜下旬までに復帰すると見込んでいる。ESPNのShams Charania記者がNBA Todayで語った内容をAPHoopsが引用した。12月24日には地元記者のジョン・クラウチンスキー氏が、公式な更新はないとしつつ、エドワーズはあと3〜4週間、1月中旬〜下旬の復帰が見込まれると語った。",
+      "summaryEn": "The Timberwolves expect Donte DiVincenzo (Achilles) to return by the end of December and Anthony Edwards (knee) in mid-to-late January. APHoops quoted ESPN's Shams Charania speaking on NBA Today. On December 24, local reporter Jon Krawczynski said there has been no official update, but Edwards is probably three to four weeks away, pointing to a mid-to-late January return.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/wolves-anthony-edwards-aiming-to-return-in-3-4-weeks.html"
+        }
+      ]
     },
     {
       "id": "gh-20261216-feature-kawamura-yuki-sportiva-injury-return",
@@ -3149,6 +3175,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-23T23:22:24+09:00",
+  "updatedAt": "2026-12-24T00:54:06+09:00",
   "version": 1
 };
