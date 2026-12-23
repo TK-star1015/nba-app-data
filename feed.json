@@ -1,6 +1,34 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-jase-richardson-out-hornets-concussion-terrence-shannon-jr-out-bucks",
+   "level": "official",
+   "teams": [
+    "ORL",
+    "MIN"
+   ],
+   "headline": "ジェイス・リチャードソン、24日（木）ホーネッツ戦は欠場　脳震とう／テレンス・シャノンJr.、24日（木）バックス戦は欠場へ格下げ　左手首打撲",
+   "headlineEn": "Jase Richardson out Wednesday vs. Hornets with concussion; Terrence Shannon Jr. downgraded to out Wednesday at Bucks with left wrist contusion",
+   "date": "2026-12-24",
+   "time": "02:15",
+   "ts": "2026-12-24T02:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "マジックのジェイス・リチャードソンは、脳震とうのため米水曜（日本時間24日木曜）のホーネッツ戦を欠場する。同戦ではパオロ・バンケロ（右足首の高位捻挫）とフランツ・ワグナー（左足首捻挫）も欠場とされている。ティンバーウルブズのテレンス・シャノンJr.は左手首打撲で出場微妙（クエスチョナブル）から欠場へ格下げされ、同戦ではアンソニー・エドワーズらも欠場する。NBA公式インジャリーレポート（米東部時間12月23日午後12時15分版）に、両選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Magic guard Jase Richardson will miss Wednesday's game against the Hornets (Thursday JST) with a concussion. Paolo Banchero (right high ankle sprain) and Franz Wagner (left ankle sprain) are also listed as out for Orlando. Timberwolves guard Terrence Shannon Jr. has been downgraded from questionable to out at Milwaukee with a left wrist contusion, with Anthony Edwards among the other Minnesota players sidelined. The NBA's official injury report (12:15 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for either player.",
+   "roomHeads": {
+    "ORL": "ジェイス・リチャードソン、24日（木）ホーネッツ戦は欠場　脳震とう",
+    "MIN": "テレンス・シャノンJr.、24日（木）バックス戦は欠場へ格下げ　左手首打撲"
+   },
+   "roomHeadsEn": {
+    "ORL": "Jase Richardson out Wednesday vs. Hornets with concussion",
+    "MIN": "Terrence Shannon Jr. downgraded to out Wednesday at Bucks with left wrist contusion"
+   }
+  },
+  {
    "id": "gh-20261224-rayan-rupert-probable-rockets-personal-reasons",
    "level": "official",
    "teams": [
@@ -3312,6 +3340,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T02:06:50+09:00",
+ "updatedAt": "2026-12-24T02:22:33+09:00",
  "version": 1
 }
