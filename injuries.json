@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T01:15:00+09:00",
- "edition": "2026-12-23_11_15AM",
+ "updatedAt": "2026-12-24T01:30:00+09:00",
+ "edition": "2026-12-23_11_30AM",
  "teams": {
   "CHA": [
    {
@@ -347,6 +347,14 @@
   ],
   "BOS": [
    {
+    "name": "アマリ・ウィリアムズ",
+    "nameEn": "Amari Williams",
+    "status": "Out",
+    "reason": "Wisdom Teeth Extraction",
+    "reasonJa": "親知らずの抜歯",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "ポール・ジョージ",
     "nameEn": "Paul George",
     "status": "Out",
@@ -445,14 +453,6 @@
     "reason": "Bilateral Patellar Tendinopathy",
     "reasonJa": "両膝蓋腱の腱障害",
     "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "デイロン・シャープ",
-    "nameEn": "Day'Ron Sharpe",
-    "status": "Questionable",
-    "reason": "Right Hip Impingement",
-    "reasonJa": "右股関節のインピンジメント",
-    "lastSeen": "2026-12-24"
    }
   ],
   "UTA": [
