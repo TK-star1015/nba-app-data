@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T07:45:00+09:00",
- "edition": "2026-12-23_05_45PM",
+ "updatedAt": "2026-12-24T08:00:00+09:00",
+ "edition": "2026-12-23_06_00PM",
  "teams": {
   "CHA": [
    {
@@ -131,6 +131,14 @@
   ],
   "WAS": [
    {
+    "name": "アンソニー・デイビス",
+    "nameEn": "Anthony Davis",
+    "status": "Out",
+    "reason": "Mid back Soreness",
+    "reasonJa": "背中中部の痛み",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
@@ -159,14 +167,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "左股関節の負傷で今季未出場、復帰は12月26日頃の見通し（ESPN推定）",
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
-   },
-   {
-    "name": "アンソニー・デイビス",
-    "nameEn": "Anthony Davis",
-    "status": "Questionable",
-    "reason": "Mid back Soreness",
-    "reasonJa": "背中中部の痛み",
-    "lastSeen": "2026-12-24"
    }
   ],
   "DET": [
