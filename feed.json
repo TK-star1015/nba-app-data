@@ -1,6 +1,23 @@
 {
  "articles": [
   {
+   "id": "gh-20261223-feature-las-vegas-expansion-tax-breaks-sportico",
+   "level": "feature",
+   "teams": [],
+   "headline": "ラスベガス拡張105億ドル、オーナーには大きな税制メリットも　無形資産を15年で償却できるとSportico",
+   "headlineEn": "Las Vegas expansion's $10.5B price brings big tax breaks for new owners through 15-year amortization, Sportico explains",
+   "date": "2026-12-23",
+   "time": "23:00",
+   "ts": "2026-12-23T23:00:00+09:00",
+   "sourceName": "Sportico",
+   "url": "https://www.sportico.com/business/finance/2026/nba-expansion-las-vegas-tax-breaks-owners-1234961547/",
+   "reporter": "Kurt Badenhausen",
+   "category": "分析",
+   "top": false,
+   "summary": "Sporticoによると、ナンシー・ウォルトン・ローリー夫妻がラスベガスの拡張チームに払う105億ドル（アリーナ費用を含めると130億ドル）には、大きな税制メリットが伴う。球団価値の9割以上を占める選手契約や放映権などの無形資産は15年かけて償却でき、専門家は100億ドルの球団で9割が償却対象なら年6億ドルを他の所得と相殺でき、連邦税率37％で累計33億ドルの節税になりうると試算する。ただしスポーツオーナー向けの特別措置ではなく全事業に適用される税制で、実質は課税の繰り延べだと指摘している。",
+   "summaryEn": "According to Sportico, the $10.5 billion Nancy Walton Laurie and Bill Laurie are paying for the Las Vegas expansion team — $13 billion including arena costs — comes with significant tax breaks. Intangible assets such as player contracts and media rights, which make up 90% or more of a team's value, can be amortized over 15 years; one expert's example of a $10 billion team with 90% amortizable could offset $600 million of other income annually, for $3.3 billion in cumulative tax savings at a 37% federal rate. The treatment is not a special bonus for sports owners but part of the tax code for all businesses, and effectively a tax deferral."
+  },
+  {
    "id": "gh-20261223-rss-espn-power-rankings-holiday-wish-list",
    "level": "rumor",
    "provisional": true,
@@ -3216,6 +3233,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-23T21:51:10+09:00",
+ "updatedAt": "2026-12-23T23:05:40+09:00",
  "version": 1
 }
