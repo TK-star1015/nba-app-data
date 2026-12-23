@@ -1,6 +1,55 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-dayron-sharpe-available-spurs-right-hip-impingement",
+   "level": "official",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "デイロン・シャープ、24日（木）スパーズ戦は出場可能へ格上げ　右股関節インピンジメント",
+   "headlineEn": "Day'Ron Sharpe upgraded to available Wednesday vs. Spurs with right hip impingement",
+   "date": "2026-12-24",
+   "time": "01:30",
+   "ts": "2026-12-24T01:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30AM.pdf",
+   "category": "怪我",
+   "top": false,
+   "summary": "右股関節インピンジメントで前戦ブレイザーズ戦を欠場したネッツのデイロン・シャープは、米水曜（日本時間24日木曜）のスパーズ戦についてクエスチョナブルから出場可能（アベイラブル）へ格上げされた。右ハムストリングの肉離れで離脱中のノーラン・トラオレは同戦も欠場し、1月27日頃に再評価の見通しとされている。NBA公式インジャリーレポート（米東部時間12月23日午前11時30分版）で、デイロン・シャープは出場可能として掲載された。",
+   "summaryEn": "Nets center Day'Ron Sharpe, who missed the previous game against the Trail Blazers with right hip impingement, has been upgraded from questionable to available for Wednesday's game against the Spurs (Thursday JST). Nolan Traore, sidelined with a right hamstring strain, will also miss the game and is expected to be re-evaluated around Jan. 27. Sharpe is listed as available in the NBA's official injury report (11:30 a.m. ET edition, Dec. 23).",
+   "roomHeads": {
+    "BKN": "デイロン・シャープ、24日（木）スパーズ戦は出場可能へ格上げ　右股関節インピンジメント"
+   },
+   "roomHeadsEn": {
+    "BKN": "Day'Ron Sharpe upgraded to available Wednesday vs. Spurs with right hip impingement"
+   }
+  },
+  {
+   "id": "gh-20261224-amari-williams-out-blazers-wisdom-teeth",
+   "level": "official",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "アマリ・ウィリアムズ、24日（木）ブレイザーズ戦は欠場へ格下げ　親知らずの抜歯",
+   "headlineEn": "Amari Williams downgraded to out Wednesday vs. Trail Blazers due to wisdom teeth extraction",
+   "date": "2026-12-24",
+   "time": "01:30",
+   "ts": "2026-12-24T01:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30AM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "セルティックスのアマリ・ウィリアムズは、米水曜（日本時間24日木曜）のブレイザーズ戦について、親知らずの抜歯によりクエスチョナブルから欠場へ格下げされた。右膝の打撲・骨挫傷のニーミアス・クエタは同戦で出場見込みとされている。NBA公式インジャリーレポート（米東部時間12月23日午前11時30分版）に、アマリ・ウィリアムズの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Celtics center Amari Williams has been downgraded from questionable to out for Wednesday's game against the Trail Blazers (Thursday JST) due to wisdom teeth extraction. Neemias Queta, dealing with a right knee contusion/bone bruise, is listed as probable for the game. The NBA's official injury report (11:30 a.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for Williams.",
+   "roomHeads": {
+    "BOS": "アマリ・ウィリアムズ、24日（木）ブレイザーズ戦は欠場へ格下げ　親知らずの抜歯"
+   },
+   "roomHeadsEn": {
+    "BOS": "Amari Williams downgraded to out Wednesday vs. Trail Blazers due to wisdom teeth extraction"
+   }
+  },
+  {
    "id": "gh-20261224-franz-wagner-ankle-progressing-return-next-week",
    "level": "reported",
    "teams": [
@@ -3238,6 +3287,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T01:37:15+09:00",
+ "updatedAt": "2026-12-24T01:42:37+09:00",
  "version": 1
 }
