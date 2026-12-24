@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "id": "gh-20261224-keegan-murray-reevaluated-one-week-left-ankle",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キーガン・マレー、左足首は構造的損傷なし　1週間後に再評価へ",
+      "headlineEn": "Keegan Murray has no structural damage in left ankle, to be re-evaluated in one week",
+      "date": "2026-12-24",
+      "time": "09:54",
+      "ts": "2026-12-24T09:54:50+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5eunt7dis26",
+      "reporter": "Michael Scotto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "キングスのキーガン・マレーは左足首の管理のため直近3試合を欠場し、再評価を受けた。MRIで構造的な損傷は見つからなかったとチームが発表した。左足首の関節包炎の管理を続け、1週間後に再び再評価される予定だ。",
+      "summaryEn": "Kings forward Keegan Murray was re-evaluated after missing the last three games with left ankle injury management. An MRI revealed no structural damage, the team said. He continues to manage left ankle capsulitis and will be re-evaluated in one week."
+    },
+    {
+      "id": "gh-20261224-brooks-peat-week-to-week-suns",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ディロン・ブルックスとコア・ピート、復帰は週単位の見通し　サンズHCが説明",
+      "headlineEn": "Dillon Brooks and Koa Peat on week-to-week timelines, Suns coach says",
+      "date": "2026-12-24",
+      "time": "09:51",
+      "ts": "2026-12-24T09:51:23+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのディロン・ブルックス（左膝腱の張り）とコア・ピート（左足首の骨浮腫）は欠場が続いており、どちらも復帰が近い状態ではないとジョーダン・オットHCが説明した。両選手とも日単位ではなく週単位の見通しで回復を目指している。",
+      "summaryEn": "Suns forwards Dillon Brooks (left knee tendon strain) and Koa Peat (left ankle bone edema) remain sidelined, and neither is especially close to returning, head coach Jordan Ott said. Both are on week-to-week rather than day-to-day timelines as they work their way back."
+    },
+    {
+      "id": "gh-20261224-coby-white-returns-magic",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コビー・ホワイト、マジック戦に復帰　肩を痛めてロッカールームへ下がっていた",
+      "headlineEn": "Coby White returns against Magic after heading to locker room with shoulder issue",
+      "date": "2026-12-24",
+      "time": "09:55",
+      "ts": "2026-12-24T09:55:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/coby-white-4801",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホーネッツのコビー・ホワイトはマジック戦で肩を痛めてロッカールームへ下がっていたが、その後試合に復帰した。RotoWireが短報で伝えた。",
+      "summaryEn": "Hornets guard Coby White returned to Wednesday's game against the Magic after heading to the locker room with a shoulder issue, RotoWire reported."
+    },
+    {
       "id": "gh-20261224-coby-white-heads-locker-room-magic-shoulder",
       "level": "reported",
       "teams": [
@@ -3524,6 +3584,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T09:51:51+09:00",
+  "updatedAt": "2026-12-24T10:05:37+09:00",
   "version": 1
 }
