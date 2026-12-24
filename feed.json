@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "id": "gh-20261224-bridges-available-gillespie-out-pacers",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "マイルズ・ブリッジス、24日（木）ペイサーズ戦は出場可能へ格上げ　左足／足首の捻挫／コリン・ギレスピーは右足首捻挫で欠場へ",
+   "headlineEn": "Miles Bridges upgraded to available Wednesday vs. Pacers; Collin Gillespie out with right ankle sprain",
+   "date": "2026-12-24",
+   "time": "10:15",
+   "ts": "2026-12-24T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "サンズのマイルズ・ブリッジス（左足／足首の捻挫）は、米水曜（日本時間24日木曜）のペイサーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた。一方、コリン・ギレスピー（右足首の捻挫）は出場微妙から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月23日午後8時15分版）。ディロン・ブルックス、コア・ピート、マーク・ウィリアムズの欠場は続き、レポートにギレスピーの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Suns forward Miles Bridges (left foot/ankle sprain) has been upgraded from questionable to available for Wednesday's game against the Pacers (Thursday JST), while guard Collin Gillespie (right ankle sprain) has been downgraded from questionable to out on the NBA's official injury report (8:15 p.m. ET edition, Dec. 23). Dillon Brooks, Koa Peat and Mark Williams remain out for Phoenix, and the report gives no absence timeline or return outlook for Gillespie.",
+   "roomHeads": {
+    "PHX": "マイルズ・ブリッジス、24日（木）ペイサーズ戦は出場可能へ格上げ　左足／足首の捻挫／コリン・ギレスピーは右足首捻挫で欠場へ"
+   },
+   "roomHeadsEn": {
+    "PHX": "Miles Bridges upgraded to available Wednesday vs. Pacers; Collin Gillespie out with right ankle sprain"
+   }
+  },
+  {
+   "id": "gh-20261224-thiero-available-nuggets-left-orbital-contusion",
+   "level": "official",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "アドゥ・ティエロ、24日（木）ナゲッツ戦は出場可能へ格上げ　左眼窩の打撲",
+   "headlineEn": "Adou Thiero upgraded to available Wednesday vs. Nuggets after left orbital contusion",
+   "date": "2026-12-24",
+   "time": "10:15",
+   "ts": "2026-12-24T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "レイカーズのアドゥ・ティエロ（左眼窩の打撲）は、米水曜（日本時間24日木曜）のナゲッツ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後8時15分版）。レポートにティエロの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Lakers forward Adou Thiero (left orbital contusion) has been upgraded from questionable to available for Wednesday's game against the Nuggets (Thursday JST) on the NBA's official injury report (8:15 p.m. ET edition, Dec. 23). The report gives no absence timeline or return outlook for Thiero.",
+   "roomHeads": {
+    "LAL": "アドゥ・ティエロ、24日（木）ナゲッツ戦は出場可能へ格上げ　左眼窩の打撲"
+   },
+   "roomHeadsEn": {
+    "LAL": "Adou Thiero upgraded to available Wednesday vs. Nuggets after left orbital contusion"
+   }
+  },
+  {
    "id": "gh-20261224-zubac-oubre-furphy-mcconnell-available-suns",
    "level": "official",
    "teams": [
@@ -3609,6 +3659,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T10:05:56+09:00",
+ "updatedAt": "2026-12-24T10:21:01+09:00",
  "version": 1
 }
