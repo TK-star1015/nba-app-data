@@ -1,55 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261224-gossip-lebron-midgame-nike-post-backlash",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、大敗中の試合中にナイキ声明を投稿し批判殺到　「タイミングが悪すぎる」",
-      "headlineEn": "LeBron James catches heat for posting Nike statement during 76ers blowout loss",
-      "summary": "欠場中のレブロン・ジェームズが、76ersがロケッツに大敗している試合の最中にナイキとの関係継続をXで発表した。投稿のタイミングを巡り、ファンや識者から批判の声が相次いだ。",
-      "summaryEn": "Sidelined LeBron James posted on X during the 76ers' blowout loss to the Rockets that nothing is changing between him and Nike. The timing of the post drew criticism from fans and commentators.",
-      "date": "2026-12-24",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/lebron-james-catches-heat-tweeting-nike-drama-76ers-blowout-loss/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-cam-johnson-luka-doncic-bump",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "LAL"
-      ],
-      "headline": "キャム・ジョンソンとルカ・ドンチッチ、ダンク後の接触から一触即発　ファンの意見は真っ二つ",
-      "headlineEn": "Cam Johnson and Luka Doncic get into heated exchange after bump, fans split over who started it",
-      "summary": "キャム・ジョンソンがダンク後にレイカーズベンチ付近でルカ・ドンチッチに接触し、ドンチッチが言い返して両軍が割って入る場面があった。どちらが悪いかでファンの意見は分かれている。",
-      "summaryEn": "Cam Johnson bumped into Luka Doncic near the Lakers bench after a dunk, Doncic snapped back, and teammates from both sides pulled them apart. Fans were split over who started it.",
-      "date": "2026-12-24",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/fans-divided-luka-doncic-cam-johnson-bump-lakers-nuggets/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-durant-signed-shoes-green-brothers",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、試合で履いたKD19にサインして少年兄弟へクリスマスプレゼント",
-      "headlineEn": "Kevin Durant signs his game-worn KD 19s and gives them to two young brothers",
-      "summary": "ケビン・デュラントは76ers戦の後、履いていたKD19の両足にサインし、10歳のクリストファー・グリーンと弟のカシアスに1足ずつ手渡した。クリストファーはデュラントのAAUプログラムでプレーしているという。",
-      "summaryEn": "After the win over the 76ers, Kevin Durant signed both of his KD 19s and gave one to 10-year-old Christopher Green and the other to his younger brother Cassius. Christopher reportedly plays for Durant's AAU program.",
-      "date": "2026-12-24",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/rockets/onsi/kevin-durant-addresses-nike-split-after-win-against-76ers-01mak5jfj3ve",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261224-yanic-konan-niederhauser-head-wont-return-warriors",
       "level": "reported",
       "teams": [
@@ -382,24 +333,6 @@ window.NBA_FEED = {
           "url": "https://www.rotowire.com/basketball/headlines/coby-white-injury-wont-return-wednesday-545300"
         }
       ]
-    },
-    {
-      "id": "gh-20261224-gossip-silver-loves-replay-transparency",
-      "level": "gossip",
-      "teams": [
-        "OKC",
-        "DET"
-      ],
-      "headline": "アダム・シルバー、物議のリプレー判定会話公開を歓迎　「透明性が大好きだ」",
-      "headlineEn": "Adam Silver loves transparency of viral replay review conversation",
-      "summary": "シェイ・ギルジャス＝アレクサンダーのファウル判定を巡り審判とリプレーセンターが食い違う会話が公開され話題になった。アダム・シルバー・コミッショナーは、ファンがそのやり取りを聞ける透明性を歓迎すると語った。",
-      "summaryEn": "A replay review involving Shai Gilgeous-Alexander went viral after officials and the replay center disagreed on air, and Commissioner Adam Silver said he loves the transparency of fans hearing the exchange.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T10:18:20+09:00",
-      "sourceName": "Awful Announcing",
-      "url": "https://awfulannouncing.com/nba/adam-silver-loves-transparency-of-viral-replay-review.html",
-      "genre": "舞台裏",
-      "top": false
     },
     {
       "id": "gh-20261224-bridges-available-gillespie-out-pacers",
@@ -1045,23 +978,6 @@ window.NBA_FEED = {
       "summaryEn": "Hoops Rumors rounded up Pistons notes. With Cade Cunningham sidelined by a knee injury, Daniss Jenkins is averaging 20.3 points and 4.4 assists in December and has started 21 of 29 games this season. John Collins will eventually return to his natural power forward spot but is starting at center until Jalen Duren returns to the lineup. Ausar Thompson also had a technical foul rescinded by the league office."
     },
     {
-      "id": "gh-20261224-gossip-wembanyama-social-views-record",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、SNS再生数17億4000万回で今季トップ　クリスマス前としては史上最多",
-      "headlineEn": "Victor Wembanyama tops NBA social views with record 1.74 billion heading into Christmas",
-      "summary": "NBAが今季のSNS再生数ランキングを発表し、ビクター・ウェンバンヤマが17億4000万回でトップに立った。クリスマス前としては史上最多で、ステフィン・カリー、ルカ・ドンチッチ、レブロン・ジェームズと合わせて史上初めて4人が10億回を突破した。一方でファンからは「NBAが押しすぎている」との声も上がっている。",
-      "summaryEn": "The NBA released its most-viewed players list for this season, with Victor Wembanyama on top at 1.74 billion views, the most ever heading into Christmas Day. Stephen Curry, Luka Doncic and LeBron James joined him in the one-billion club, a first in league history, though some fans complained the NBA is pushing Wembanyama too hard.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T05:02:37+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-only-reason-wemby-is-so-high-is-because-nba-is-forcing-him-down-our-throats-fans-react-wemby-tops-nba-social-media-views",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
       "id": "gh-20261224-banchero-isaac-penda-defensive-shell-drills-wagner-clarification",
       "level": "reported",
       "teams": [
@@ -1344,6 +1260,90 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ホーネッツはハンネス・シュタインバッハをGリーグのグリーンズボロ・スウォームからリコールした。シュタインバッハはGリーグ11試合で平均24.2得点、14.4リバウンドを記録しており、ムーサ・ディアバテの欠場を受けてマジック戦で出場機会を得る可能性がある。",
       "summaryEn": "The Hornets recalled Hannes Steinbach from the G League's Greensboro Swarm. Steinbach averaged 24.2 points and 14.4 rebounds in 11 G League games and could see the floor against Orlando with Moussa Diabate sidelined."
+    },
+    {
+      "id": "gh-20261224-gossip-lebron-midgame-nike-post-backlash",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、大敗中の試合中にナイキ声明を投稿し批判殺到　「タイミングが悪すぎる」",
+      "headlineEn": "LeBron James catches heat for posting Nike statement during 76ers blowout loss",
+      "summary": "欠場中のレブロン・ジェームズが、76ersがロケッツに大敗している試合の最中にナイキとの関係継続をXで発表した。投稿のタイミングを巡り、ファンや識者から批判の声が相次いだ。",
+      "summaryEn": "Sidelined LeBron James posted on X during the 76ers' blowout loss to the Rockets that nothing is changing between him and Nike. The timing of the post drew criticism from fans and commentators.",
+      "date": "2026-12-24",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/lebron-james-catches-heat-tweeting-nike-drama-76ers-blowout-loss/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-cam-johnson-luka-doncic-bump",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "headline": "キャム・ジョンソンとルカ・ドンチッチ、ダンク後の接触から一触即発　ファンの意見は真っ二つ",
+      "headlineEn": "Cam Johnson and Luka Doncic get into heated exchange after bump, fans split over who started it",
+      "summary": "キャム・ジョンソンがダンク後にレイカーズベンチ付近でルカ・ドンチッチに接触し、ドンチッチが言い返して両軍が割って入る場面があった。どちらが悪いかでファンの意見は分かれている。",
+      "summaryEn": "Cam Johnson bumped into Luka Doncic near the Lakers bench after a dunk, Doncic snapped back, and teammates from both sides pulled them apart. Fans were split over who started it.",
+      "date": "2026-12-24",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/fans-divided-luka-doncic-cam-johnson-bump-lakers-nuggets/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-durant-signed-shoes-green-brothers",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、試合で履いたKD19にサインして少年兄弟へクリスマスプレゼント",
+      "headlineEn": "Kevin Durant signs his game-worn KD 19s and gives them to two young brothers",
+      "summary": "ケビン・デュラントは76ers戦の後、履いていたKD19の両足にサインし、10歳のクリストファー・グリーンと弟のカシアスに1足ずつ手渡した。クリストファーはデュラントのAAUプログラムでプレーしているという。",
+      "summaryEn": "After the win over the 76ers, Kevin Durant signed both of his KD 19s and gave one to 10-year-old Christopher Green and the other to his younger brother Cassius. Christopher reportedly plays for Durant's AAU program.",
+      "date": "2026-12-24",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/rockets/onsi/kevin-durant-addresses-nike-split-after-win-against-76ers-01mak5jfj3ve",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-silver-loves-replay-transparency",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "DET"
+      ],
+      "headline": "アダム・シルバー、物議のリプレー判定会話公開を歓迎　「透明性が大好きだ」",
+      "headlineEn": "Adam Silver loves transparency of viral replay review conversation",
+      "summary": "シェイ・ギルジャス＝アレクサンダーのファウル判定を巡り審判とリプレーセンターが食い違う会話が公開され話題になった。アダム・シルバー・コミッショナーは、ファンがそのやり取りを聞ける透明性を歓迎すると語った。",
+      "summaryEn": "A replay review involving Shai Gilgeous-Alexander went viral after officials and the replay center disagreed on air, and Commissioner Adam Silver said he loves the transparency of fans hearing the exchange.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T10:18:20+09:00",
+      "sourceName": "Awful Announcing",
+      "url": "https://awfulannouncing.com/nba/adam-silver-loves-transparency-of-viral-replay-review.html",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-wembanyama-social-views-record",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、SNS再生数17億4000万回で今季トップ　クリスマス前としては史上最多",
+      "headlineEn": "Victor Wembanyama tops NBA social views with record 1.74 billion heading into Christmas",
+      "summary": "NBAが今季のSNS再生数ランキングを発表し、ビクター・ウェンバンヤマが17億4000万回でトップに立った。クリスマス前としては史上最多で、ステフィン・カリー、ルカ・ドンチッチ、レブロン・ジェームズと合わせて史上初めて4人が10億回を突破した。一方でファンからは「NBAが押しすぎている」との声も上がっている。",
+      "summaryEn": "The NBA released its most-viewed players list for this season, with Victor Wembanyama on top at 1.74 billion views, the most ever heading into Christmas Day. Stephen Curry, Luka Doncic and LeBron James joined him in the one-billion club, a first in league history, though some fans complained the NBA is pushing Wembanyama too hard.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T05:02:37+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-only-reason-wemby-is-so-high-is-because-nba-is-forcing-him-down-our-throats-fans-react-wemby-tops-nba-social-media-views",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261224-bennett-stirtz-exits-locker-room-pelicans-face",
@@ -2206,35 +2206,6 @@ window.NBA_FEED = {
       ]
     },
     {
-      "id": "gh-20261223-rss-central-notes-merrill-essengue",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE",
-        "CHI"
-      ],
-      "headline": "サム・メリル先発でキャバリアーズの先発陣が好転と地元紙／ノア・エッセングは復帰もデイ・トゥ・デイ継続",
-      "headlineEn": "Sam Merrill may be answer to Cavaliers' starting lineup problems, local paper says / Noa Essengue back but still day-to-day",
-      "date": "2026-12-23",
-      "time": "06:00",
-      "ts": "2026-12-23T06:00:19+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/central-notes-merrill-wesley-siakam-essengue.html",
-      "reporter": "Arthur Hill",
-      "category": "怪我",
-      "top": false,
-      "summary": "Hoops Rumorsがセントラル地区の話題をまとめた。キャバリアーズはサム・メリルが先発に入ってから3勝2敗で、新しい先発5人のネットレーティングは81分間でプラス14.5とされ、地元紙はメリルが先発陣の問題への答えになりうると伝えた。ブルズのノア・エッセングは首と骨盤の痛みで2試合を欠場した後、月曜（日本時間火曜）の試合に復帰したが、ティアゴ・スプリッターHCはまだデイ・トゥ・デイで、完全に治るまで追加で欠場する可能性もあると注意を促した。",
-      "summaryEn": "Hoops Rumors rounded up Central Division notes. Cleveland is 3-2 since Sam Merrill became a starter, with the new starting five posting a plus-14.5 net rating in 81 minutes, and a local paper says Merrill may be the answer to the Cavaliers' starting lineup problems. Bulls forward Noa Essengue returned Monday after missing two games with lingering neck and pelvis pain from a hard fall, but coach Tiago Splitter cautioned he is still day-to-day and could miss additional time before he is fully healed.",
-      "roomHeads": {
-        "CLE": "サム・メリル先発でキャバリアーズの先発陣が好転と地元紙",
-        "CHI": "ノア・エッセングは復帰もデイ・トゥ・デイ継続"
-      },
-      "roomHeadsEn": {
-        "CLE": "Sam Merrill may be answer to Cavaliers' starting lineup problems, local paper says",
-        "CHI": "Noa Essengue back but still day-to-day"
-      }
-    },
-    {
       "id": "gh-20261223-feature-nike-futures-league-talks-fos",
       "level": "feature",
       "teams": [
@@ -2253,207 +2224,6 @@ window.NBA_FEED = {
       "top": false,
       "summary": "Front Office Sportsによると、ナイキとユースリーグFutures Basketball Leagueは、ケビン・デュラントとの提携終了の前に1年以上にわたり提携を協議していた。リーグ側はナイキが50％を保有する合弁案や、理事会の議席、独占的なアパレルスポンサー権を含む提案を出していたという。協議はナイキ社内の部門間の意見の相違などでまとまらず、デュラントは同リーグへの関与を続ける意向とされる。",
       "summaryEn": "According to Front Office Sports, Nike and the Futures Basketball League held talks about a potential deal for more than a year before Nike ended its partnership with Kevin Durant. The league made proposals including a 50-50 joint venture, a board seat for Nike and exclusive apparel sponsorship rights. The talks never came to terms amid disagreement between Nike divisions, and Durant intends to stick with the league."
-    },
-    {
-      "id": "gh-20261223-curry-green-horford-out-mavericks-melton-payton-questionable-bassey-probable",
-      "level": "official",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、23日（水）マーベリックス戦は欠場へ　右肘の負傷管理／ドレイモンド・グリーン、アル・ホーフォードも欠場へ／ディアンソニー・メルトン、ゲイリー・ペイトン2世は出場微妙のまま",
-      "headlineEn": "Stephen Curry out Tuesday vs. Mavericks with right elbow injury management / Draymond Green and Al Horford also out / De'Anthony Melton and Gary Payton II remain questionable",
-      "date": "2026-12-23",
-      "time": "05:15",
-      "ts": "2026-12-23T05:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）、ドレイモンド・グリーン（左腹部の負傷管理）、アル・ホーフォード（両側腰部の負傷管理）は、出場微妙（クエスチョナブル）から格下げされ、米火曜（日本時間23日水曜）のマーベリックス戦を欠場することになった。ディアンソニー・メルトン（左膝の負傷管理）とゲイリー・ペイトン2世（左足首捻挫）は出場微妙のままで、体調不良で新たに掲載されたチャールズ・バッシーは出場濃厚（プロバブル）とされている。NBA公式インジャリーレポート（米東部時間12月22日午後3時15分版）に、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Warriors players Stephen Curry (right elbow injury management), Draymond Green (left abdominal injury management) and Al Horford (bilateral low back injury management) have been downgraded from questionable to out for Tuesday's game against the Mavericks (Wednesday JST). De'Anthony Melton (left knee injury management) and Gary Payton II (left ankle sprain) remain questionable, while Charles Bassey, newly listed with an illness, is probable. The NBA's official injury report (3:15 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "GSW": "ステフィン・カリー、23日（水）マーベリックス戦は欠場へ　右肘の負傷管理／ドレイモンド・グリーン、アル・ホーフォードも欠場へ／ディアンソニー・メルトン、ゲイリー・ペイトン2世は出場微妙のまま"
-      },
-      "roomHeadsEn": {
-        "GSW": "Stephen Curry out Tuesday vs. Mavericks with right elbow injury management / Draymond Green and Al Horford also out / De'Anthony Melton and Gary Payton II remain questionable"
-      }
-    },
-    {
-      "id": "gh-20261223-tarik-biberovic-out-warriors-right-heel-bursitis",
-      "level": "official",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "タリク・ビベロビッチ、23日（水）ウォリアーズ戦は欠場へ　右かかとの滑液包炎",
-      "headlineEn": "Tarik Biberovic out Tuesday vs. Warriors with right heel bursitis",
-      "date": "2026-12-23",
-      "time": "05:15",
-      "ts": "2026-12-23T05:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_03_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マーベリックスのタリク・ビベロビッチ（右かかとの滑液包炎）は、出場がかなり微妙（ダウトフル）から格下げされ、米火曜（日本時間23日水曜）のウォリアーズ戦を欠場することになった。NBA公式インジャリーレポート（米東部時間12月22日午後3時15分版）に、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Mavericks forward Tarik Biberovic (right heel bursitis) has been downgraded from doubtful to out for Tuesday's game against the Warriors (Wednesday JST). The NBA's official injury report (3:15 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "DAL": "タリク・ビベロビッチ、23日（水）ウォリアーズ戦は欠場へ　右かかとの滑液包炎"
-      },
-      "roomHeadsEn": {
-        "DAL": "Tarik Biberovic out Tuesday vs. Warriors with right heel bursitis"
-      }
-    },
-    {
-      "id": "gh-20261223-lavine-heat-preferred-buyout-mannix",
-      "level": "rumor",
-      "teams": [
-        "SAC",
-        "MIA",
-        "DET",
-        "DEN",
-        "GSW",
-        "DAL"
-      ],
-      "headline": "ザック・ラビーン、バイアウトならヒートが最有力の希望先とマニックス記者　キングスは1巡目指名権を要求も引き取り手乏しく",
-      "headlineEn": "Heat reportedly Zach LaVine's preferred destination if Kings buy him out, per Mannix",
-      "date": "2026-12-23",
-      "time": "05:02",
-      "ts": "2026-12-23T05:02:00+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/heat-are-reportedly-zach-lavines-top-choice-if-hes-bought-out.html",
-      "reporter": "Chris Mannix",
-      "category": "トレード",
-      "top": false,
-      "summary": "キングスはザック・ラビーンのトレード先を探し続け、対価に1巡目指名権を求めているが、約4,900万ドルの満期契約を引き受ける球団は少なく関心は乏しいと、SIのクリス・マニックス記者が伝えた。2月11日の期限を過ぎて残留すればバイアウトの可能性があり、その場合はヒートが本人の希望先とされ、ピストンズ／ナゲッツ／ウォリアーズ／マーベリックスも獲得に動く可能性があるという。",
-      "summaryEn": "The Kings continue to shop Zach LaVine and are seeking a first-round pick, but interest has been minimal given his roughly $49 million expiring contract, SI's Chris Mannix reports. If LaVine remains past the February 11 deadline, a buyout is possible, with the Heat believed to be his preferred destination and Detroit, Denver, Golden State and Dallas also expected to pursue him."
-    },
-    {
-      "id": "gh-20261223-rss-yahoo-knicks-slump-shakeup",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックスの不調をYahooが検証　優勝チームが入れ替えに踏み切る可能性も",
-      "headlineEn": "Yahoo examines what's wrong with the Knicks and why the champs may be open to shaking things up",
-      "date": "2026-12-23",
-      "time": "04:48",
-      "ts": "2026-12-23T04:48:49+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/whats-wrong-with-the-knicks-why-the-champs-may-be-open-to-shaking-things-up-194849606.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、大きな不調に陥っているニックスについて、何が問題なのかを検証する分析記事を掲載した。優勝チームであるニックスが、米国クリスマスのスパーズとのファイナル再戦を前に、入れ替えに踏み切る可能性にも触れている。",
-      "summaryEn": "Yahoo Sports published an analysis examining what's wrong with the Knicks amid a major slump. It also looks at why the reigning champions may be open to shaking things up ahead of their Christmas Day Finals rematch against the Spurs."
-    },
-    {
-      "id": "gh-20261223-will-riley-available-raptors-right-toe-tre-johnson-questionable",
-      "level": "official",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィル・ライリー、23日（水）ラプターズ戦は出場可能　右足指の痛みから格上げ／トレ・ジョンソンは出場微妙のまま",
-      "headlineEn": "Will Riley available Wednesday vs. Raptors after right toe soreness; Tre Johnson remains questionable",
-      "date": "2026-12-23",
-      "time": "04:30",
-      "ts": "2026-12-23T04:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_02_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ウィザーズのウィル・ライリーは、右足指の痛みで出場微妙（クエスチョナブル）とされていた米火曜（日本時間23日水曜）のラプターズ戦について、出場可能（アベイラブル）に格上げされた。トレ・ジョンソン（右膝打撲／骨挫傷）は出場微妙のままで、ジャスティン・シャンパニーら3人の欠場も変わっていない。NBA公式インジャリーレポート（米東部時間12月22日午後2時30分版）に、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Wizards forward Will Riley has been upgraded from questionable to available for Tuesday's game against the Raptors (Wednesday JST) after being listed with right toe soreness. Tre Johnson (right knee contusion/bone bruise) remains questionable, and Justin Champagnie is among three Wizards still listed as out. The NBA's official injury report (2:30 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "WAS": "ウィル・ライリー、23日（水）ラプターズ戦は出場可能　右足指の痛みから格上げ／トレ・ジョンソンは出場微妙のまま"
-      },
-      "roomHeadsEn": {
-        "WAS": "Will Riley available Wednesday vs. Raptors after right toe soreness; Tre Johnson remains questionable"
-      }
-    },
-    {
-      "id": "gh-20261223-nets-recall-saraf-powell-gleague",
-      "level": "reported",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "ベン・サラフとドレイク・パウエル、Gリーグからネッツへリコール",
-      "headlineEn": "Nets recall Ben Saraf and Drake Powell from G League",
-      "date": "2026-12-23",
-      "time": "04:01",
-      "ts": "2026-12-23T04:01:07+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/nets-notes-brown-jefferson-randle-sabonis-saraf.html",
-      "reporter": "Brian Lewis",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ネッツは、長めのGリーグ派遣を受けていたベン・サラフとドレイク・パウエルをリコールしたと、ニューヨーク・ポストのブライアン・ルイス記者が伝えた。サラフは2025年の1巡目指名選手で、Gリーグではターンオーバーを減らし、攻める場面の判断を学んでいるとされる。",
-      "summaryEn": "The Nets have recalled Ben Saraf and Drake Powell after extended G League assignments, Brian Lewis of the New York Post reports. Saraf, a 2025 first-round pick, has been cutting down his turnovers and learning when to be aggressive in the G League."
-    },
-    {
-      "id": "gh-20261223-john-collins-questionable-thunder-right-hamstring-tightness",
-      "level": "official",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ジョン・コリンズ、23日（水）サンダー戦は出場微妙　右ハムストリングの張り／痛み",
-      "headlineEn": "John Collins questionable Wednesday vs. Thunder with right hamstring tightness/soreness",
-      "date": "2026-12-23",
-      "time": "03:45",
-      "ts": "2026-12-23T03:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_01_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ピストンズのジョン・コリンズは、右ハムストリングの張り／痛みのため米火曜（日本時間23日水曜）のサンダー戦について出場微妙（クエスチョナブル）として新たに掲載された。NBA公式インジャリーレポート（米東部時間12月22日午後1時45分版）に、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Pistons forward John Collins has been added to the injury report as questionable for Tuesday's game against the Thunder (Wednesday JST) with right hamstring tightness/soreness. The NBA's official injury report (1:45 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "DET": "ジョン・コリンズ、23日（水）サンダー戦は出場微妙　右ハムストリングの張り／痛み"
-      },
-      "roomHeadsEn": {
-        "DET": "John Collins questionable Wednesday vs. Thunder with right hamstring tightness/soreness"
-      }
-    },
-    {
-      "id": "gh-20261223-durant-attorney-rips-nike-termination",
-      "level": "reported",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラントの代理人、ナイキの提携終了を「レジェンドへの不当な終了」と批判",
-      "headlineEn": "Kevin Durant's attorney rips Nike for 'improperly terminating a legend'",
-      "date": "2026-12-23",
-      "time": "03:04",
-      "ts": "2026-12-23T03:04:59+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50859478/kevin-durant-attorney-rips-nike-improper-termination",
-      "reporter": "",
-      "category": "契約",
-      "top": false,
-      "summary": "ケビン・デュラントの代理人アレックス・スピロ氏は、ナイキがデュラントとの提携を終了したことについて声明を出し、「株価が80％下落したナイキが、ナイキに多大な貢献をしたレジェンド、ケビン・デュラントを不当に終了させることを優先した」と批判した。スピロ氏は、ナイキが自社系列でないユースリーグを反競争的な力で抑え込もうとしているとし、「その責任を負わなければならない」と述べた。ナイキはこの時点で即時のコメントを出していない。",
-      "summaryEn": "Kevin Durant's attorney Alex Spiro ripped Nike's decision to terminate its partnership with Durant, saying in a statement that Nike, with its stock down 80 percent, had decided to prioritize improperly terminating a legend who gave so much to the company. Spiro accused Nike of using anti-competitive power to throttle a youth sports league because it is not Nike-affiliated and said the company will have to answer for that. Nike did not have an immediate comment."
-    },
-    {
-      "id": "gh-20261223-kings-randle-nets-sabonis-scotto",
-      "level": "rumor",
-      "teams": [
-        "SAC",
-        "MIN",
-        "BKN"
-      ],
-      "headline": "キングスはジュリアス・ランドル獲得に関心も、ネッツはドマンタス・サボニスの高額契約引き受けに消極的とスコット記者",
-      "headlineEn": "Kings interested in Julius Randle, but Nets reluctant to absorb Domantas Sabonis' larger contract, per Scotto",
-      "date": "2026-12-23",
-      "time": "02:25",
-      "ts": "2026-12-23T02:25:04+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
-      "reporter": "Michael Scotto",
-      "category": "トレード",
-      "top": false,
-      "summary": "マイケル・スコット記者は、キングスがジュリアス・ランドルのトレード獲得に関心を持っている一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと伝えた。SiriusXM NBA Radioの番組「Deals and Dunks」で触れた内容で、具体的な協議の進展は報じられていない。",
-      "summaryEn": "Michael Scotto reported that despite the Sacramento Kings' interest in trading for Julius Randle, the Brooklyn Nets have been reluctant to absorb Domantas Sabonis' larger contract. He noted it on SiriusXM NBA Radio's \"Deals and Dunks\" show, with no concrete progress in talks reported."
     },
     {
       "id": "gh-20261223-gossip-hachimura-sapporo-black-label-cm",
