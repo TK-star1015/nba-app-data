@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-lebron-james-divesting-futures-league-nike",
+   "level": "reported",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズ、Futures Leagueへの投資撤退を発表　ナイキとの関係は継続とShams Charania記者",
+   "headlineEn": "LeBron James announces he is divesting his investment in Futures League, remains with Nike, per Shams Charania",
+   "date": "2026-12-24",
+   "time": "11:07",
+   "ts": "2026-12-24T11:07:37+09:00",
+   "sourceName": "X",
+   "url": "https://x.com/ShamsCharania/status/2135920299396809124",
+   "reporter": "Shams Charania",
+   "category": "契約",
+   "top": false,
+   "summary": "レブロン・ジェームズが、ユースバスケットボールのサーキットであるFutures Leagueへの投資を撤退すると発表したと、Shams Charania記者が報じた。予想されていたとおり、ジェームズはナイキとの関係を継続するという。",
+   "summaryEn": "LeBron James has announced he is divesting his investment in the Futures League youth basketball circuit, Shams Charania reported. As expected, James remains with Nike."
+  },
+  {
    "id": "gh-20261224-bennett-stirtz-exits-locker-room-pelicans-face",
    "level": "reported",
    "teams": [
@@ -3751,6 +3770,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T11:07:39+09:00",
+ "updatedAt": "2026-12-24T11:16:18+09:00",
  "version": 1
 };
