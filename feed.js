@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261225-rss-knicks-notes-slump-towns",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、3連敗で勝率5割に　ジョシュ・ハートとジェイレン・ブランソンは立て直しへ自己反省、カール＝アンソニー・タウンズは開幕から28試合連続ダブルダブル",
+      "headlineEn": "Knicks fall to .500 with third straight loss; Josh Hart and Jalen Brunson call for self-reflection, Karl-Anthony Towns posts 28th straight double-double to open season",
+      "date": "2026-12-25",
+      "time": "04:32",
+      "ts": "2026-12-25T04:32:37+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-slump-reserves-towns-bridges.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスはジャズに114-127で敗れて3連敗となり、15勝15敗の勝率5割に落ちた。ジョシュ・ハートは全員が鏡を見て一つの目標に集中すべきだと語り、ジェイレン・ブランソンも言い訳は使わないと述べた一方、カール＝アンソニー・タウンズは22得点15リバウンドで開幕から28試合連続のダブルダブルを記録した。セカンドエプロン下の余裕のなさが2月11日のトレード期限に向けた選択肢にどう影響するかも検証されている。",
+      "summaryEn": "The Knicks lost 127-114 to the Jazz for their third straight defeat, falling to 15-15 and .500 on the season. Josh Hart said everyone needs to look in the mirror and focus on one agenda, and Jalen Brunson said the team will not use excuses, while Karl-Anthony Towns had 22 points and 15 rebounds for his 28th straight double-double to open the season. Their lack of breathing room below the second tax apron and how it affects options ahead of the February 11 trade deadline is also examined."
+    },
+    {
       "id": "gh-20261225-jaylen-brown-anta-741-shams",
       "level": "reported",
       "teams": [
@@ -3283,7 +3303,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T02:56:12+09:00",
+  "updatedAt": "2026-12-25T04:36:31+09:00",
   "version": 1
-}
-;
+};
