@@ -1,8 +1,26 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T13:30:00+09:00",
- "edition": "2026-12-23_11_30PM",
+ "updatedAt": "2026-12-25T05:30:00+09:00",
+ "edition": "2026-12-24_03_30PM",
  "teams": {
+  "BOS": [
+   {
+    "name": "アマリ・ウィリアムズ",
+    "nameEn": "Amari Williams",
+    "status": "Out",
+    "reason": "Wisdom Teeth Extraction",
+    "reasonJa": "親知らずの抜歯",
+    "lastSeen": "2026-12-25"
+   },
+   {
+    "name": "ポール・ジョージ",
+    "nameEn": "Paul George",
+    "status": "Out",
+    "reason": "Left Knee Stiffness",
+    "reasonJa": "左膝の張り",
+    "lastSeen": "2026-12-17"
+   }
+  ],
   "CHA": [
    {
     "name": "コービー・ホワイト",
@@ -393,24 +411,6 @@
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    }
   ],
-  "BOS": [
-   {
-    "name": "アマリ・ウィリアムズ",
-    "nameEn": "Amari Williams",
-    "status": "Out",
-    "reason": "Wisdom Teeth Extraction",
-    "reasonJa": "親知らずの抜歯",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ポール・ジョージ",
-    "nameEn": "Paul George",
-    "status": "Out",
-    "reason": "Left Knee Stiffness",
-    "reasonJa": "左膝の張り",
-    "lastSeen": "2026-12-17"
-   }
-  ],
   "SAS": [
    {
     "name": "ディアロン・フォックス",
@@ -460,14 +460,6 @@
    }
   ],
   "BKN": [
-   {
-    "name": "グラント・ネルソン",
-    "nameEn": "Grant Nelson",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-14"
-   },
    {
     "name": "ミケル・ブラウンJr.",
     "nameEn": "Mikel Brown Jr.",
