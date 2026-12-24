@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261225-rss-sixers-notes-maxey-brown",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHI"
+      ],
+      "headline": "76ers、18勝5敗スタート後に直近7戦1勝6敗　タイリース・マクシーは「こんなにやられ続けた記憶がない」、ジェイレン・ブラウンは立て直しに楽観",
+      "headlineEn": "76ers 1-6 in last seven after 18-5 start; Tyrese Maxey frustrated, Jaylen Brown optimistic about turnaround",
+      "date": "2026-12-25",
+      "time": "00:06",
+      "ts": "2026-12-25T00:06:01+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-lebron-slump-maxey-brown-more.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "76ersは18勝5敗のスタート後、直近7戦で1勝6敗と崩れ、その間のネットレーティングはマイナス17.1で、未勝利のバックスをも下回った。タイリース・マクシーは自身のオフェンスの不調を認めつつ「こんなにやられ続けた記憶がない」と悔しさを口にし、ジェイレン・ブラウンは勝つ習慣とアイデンティティ作りには時間がかかるとしながら立て直しに楽観を示した。ディーン・ウェイドは「まだパニックモードではない」と語り、地元メディアのメールバッグではラバロン・フィロンJr.のトレード価値も検証されている。",
+      "summaryEn": "After an 18-5 start, the 76ers have gone 1-6 over their past seven games with a minus-17.1 net rating in that stretch, worse than the winless Bucks. Tyrese Maxey admitted he has been bad offensively and said he does not remember being blasted like this over and over, while Jaylen Brown expressed optimism about a turnaround, noting that winning habits and identity take time to build. Dean Wade said the team is not in panic mode yet, and a local mailbag also explored Labaron Philon Jr.'s trade value."
+    },
+    {
       "id": "gh-20261224-donte-divincenzo-christmas-debut-shams",
       "level": "reported",
       "teams": [
@@ -3205,6 +3225,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T23:21:17+09:00",
+  "updatedAt": "2026-12-25T00:23:11+09:00",
   "version": 1
 }
