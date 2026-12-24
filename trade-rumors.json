@@ -1,939 +1,953 @@
 {
-  "updatedAt": "2026-12-24",
-  "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
-  "items": [
-    {
-      "media": "Sports Illustrated",
-      "reporter": "Chris Mannix",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ラビーン、バイアウトならヒートが最有力の希望先か　キングスは1巡目指名権要求も引き取り手乏しく",
-      "titleEn": "Heat reportedly LaVine's preferred destination if Kings buy him out",
-      "url": "https://www.hoopsrumors.com/2026/12/heat-are-reportedly-zach-lavines-top-choice-if-hes-bought-out.html",
-      "teams": [
-        "SAC",
-        "MIA",
-        "DET",
-        "DEN",
-        "GSW",
-        "DAL"
-      ],
-      "summaryJa": "キングスはザック・ラビーンの引き取り手を探し続けているが、4900万ドルの満了契約と対価として求める1巡目指名権が壁となり、関心は乏しいとされる。2月11日の期限を過ぎても残ればバイアウトの可能性があり、その場合ラビーンの希望先はヒートで、ピストンズとマーベリックスも獲得に動く可能性があるという。マイアミにはロスター枠があり、第1エプロンのハードキャップまで約280万ドルの余裕があるため、最低年俸を上回る提示も可能とされる。",
-      "summaryEn": "The Kings continue to look for a taker for Zach LaVine, but interest has been minimal, with teams reluctant to absorb his $49 million expiring contract or meet Sacramento's asking price of a first-round pick. If he remains past the Feb. 11 deadline, a buyout is possible, and the Heat would reportedly be LaVine's preferred destination, with the Pistons and Mavericks also potential suitors. Miami has a roster opening and about $2.8 million of room below its first-apron hard cap, so it could offer more than a minimum-salary deal."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "76ersはエンビードをトレードしないと球団に近い関係者が主張",
-      "titleEn": "76ers won't trade Embiid, source close to franchise insists",
-      "url": "https://basketball.realgm.com/wiretap/289035/Sixers-Wont-Trade-Joel-Embiid-Due-To-Bond-With-Franchise-Fans",
-      "teams": [
-        "PHI"
-      ],
-      "summaryJa": "球団に近い関係者は、2014年のドラフト指名以来12シーズン以上にわたる球団やファンとの関係を理由に、76ersはジョエル・エンビードをトレードしないと主張している。この発言は、76ersがアンソニー・デイビスの市場で注目すべきチームと報じられた直後のもので、サラリー合わせにはエンビード（3年1億8700万ドルの延長契約初年度）を含める必要がほぼ確実とされる。エンビード本人もトレードされないと語り、目標はフィラデルフィアでの優勝だとしている。",
-      "summaryEn": "A source closely connected to the franchise insists the 76ers will not trade Joel Embiid, pointing to the relationship he has built with the organization and its fans over more than 12 seasons since being drafted in 2014. The stance followed a report naming Philadelphia as a team to watch for Anthony Davis, a deal that would almost certainly require Embiid — in the first year of a three-year, $187 million extension — for salary matching. Embiid himself said he is not being traded and that his goal remains bringing a championship to Philadelphia."
-    },
-    {
-      "media": "ESPN Cleveland",
-      "reporter": "Brian Windhorst",
-      "date": "2026-12-19",
-      "kind": "rumor",
-      "titleJa": "キャブス、ミッチェルとモーブリーは放出せずアトキンソンHCも解任しないと他球団へ発信か",
-      "titleEn": "Cavs signaling they won't trade Mitchell or Mobley or fire Atkinson",
-      "url": "https://www.hoopsrumors.com/2026/12/cavs-notes-harden-mitchell-mobley-atkinson-allen-watson.html",
-      "teams": [
-        "CLE"
-      ],
-      "summaryJa": "ウィンドホーストによると、キャブスは他球団に対し、ケニー・アトキンソンHCを解任せず、ドノバン・ミッチェルもエバン・モーブリーもトレードしないという3点を発信している。マニックスもミッチェルとモーブリーは動かないと聞いているとし、放出可能になればジャレット・アレンには市場があるものの、見返りがどの程度になるかは不透明だとしている。",
-      "summaryEn": "According to Windhorst, the Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, and they are not trading Donovan Mitchell or Evan Mobley. Mannix has likewise heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the likely return is unclear."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-08",
-      "kind": "rumor",
-      "titleJa": "キングスがサボニス／ラビーン／モンクの市場を探る",
-      "titleEn": "Kings explore the market for Sabonis, LaVine and Monk",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kings-searching-for-trades-for-domantas-sabonis-zach-lavine-and-malik-monk/93142227007/",
-      "teams": [
-        "SAC"
-      ],
-      "summaryJa": "キングスはベテランのドマンタス・サボニス、ザック・ラビーン、マリーク・モンクのトレード先を探している。サボニスは今季の後に1年（2027-28シーズン4860万ドル）が残り、ラビーンは2022年に結んだ5年2億1500万ドル契約の最終年、モンクは来季2150万ドルのプレーヤーオプションを保持している。",
-      "summaryEn": "The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk. Sabonis has one year left after this season at $48.6 million in 2027-28, LaVine is in the final year of the five-year, $215 million deal he signed in 2022, and Monk holds a $21.5 million player option for next season."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-08",
-      "kind": "rumor",
-      "titleJa": "クリッパーズの八村／ロペス／ジョーンズJr.／ダン／ストルースに強い関心",
-      "titleEn": "Strong interest in Clippers' Hachimura, Lopez, Jones Jr., Dunn and Strus",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/the-clippers-have-a-slew-of-high-value-role-players/93142225007/",
-      "teams": [
-        "LAC"
-      ],
-      "summaryJa": "クリッパーズには八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストルースという価値の高いロールプレーヤーが揃い、リーグ全体から強い関心が寄せられているとされる。球団はそのうち複数人を本格的な指名権と引き換えに放出するか、保持するかの判断を迫られる局面にあるという。",
-      "summaryEn": "The Clippers have a slew of high-value role players — Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus — drawing strong interest across the league. That sets up a decision for the franchise on whether to move several of them for legitimate draft capital or hold on to them."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-13",
-      "kind": "rumor",
-      "titleJa": "ペイサーズがガードとシュート力を探し、シェパード／ウォーカー／2巡目を売り出す",
-      "titleEn": "Pacers seek guard help and shooting; Sheppard, Walker and seconds available",
-      "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/13/indiana-pacers-are-seeking-deal-before-nba-trade-deadline-according-to-espn-shams-charania/93222744007/",
-      "teams": [
-        "IND"
-      ],
-      "summaryJa": "シャラニアによると、ペイサーズはガードの補強とシュート力を求めて市場で積極的に動いており、ベン・シェパード、ジャレース・ウォーカー、2巡目指名権を売り出している。期限時点でのチーム状況次第で判断が必要になるチームだとし、パスカル・シアカムの将来も鍵になると指摘した。",
-      "summaryEn": "According to Charania, the Pacers are active in the market looking for guard help and shooting, and are shopping Ben Sheppard, Jarace Walker and second-round picks. He described Indiana as a team that will have to make decisions based on where it stands at the deadline, and flagged Pascal Siakam's future as very key."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-14",
-      "kind": "rumor",
-      "titleJa": "76ersがエンビードの控えセンターを最優先で探す",
-      "titleEn": "76ers prioritize a backup center for Embiid",
-      "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-trade-plans-shams-backup-center/",
-      "teams": [
-        "PHI"
-      ],
-      "summaryJa": "シャラニアによると、76ersはトレード市場で積極的に動いており、最優先はジョエル・エンビードの控えセンターの獲得で、シューターの追加も検討している。サラリーを組み合わせて500万〜800万ドル規模の選手を狙うことができ、2巡目指名権に加えて1巡目資産も使える可能性があるという。具体的な獲得候補の名前は挙げられていない。",
-      "summaryEn": "According to Charania, the 76ers are active on the trade market, with a backup center behind Joel Embiid as the priority, and they could also look for a shooter. Philadelphia can combine salaries to pursue a player in the $5 million to $8 million range, with second-round picks and potentially first-round assets available. No specific targets were identified."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Windhorst／MacMahon",
-      "date": "2026-12-11",
-      "kind": "rumor",
-      "titleJa": "ペリカンズはザイオンを本人が要求しない限り動かさない",
-      "titleEn": "Pelicans won't move Zion unless he presses the issue",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-likely-not-getting-traded-unless-he-presses-the-issue/93192886007/",
-      "teams": [
-        "NOP"
-      ],
-      "summaryJa": "マクマホンによると、ザイオン・ウィリアムソンが動く可能性への関心は高いものの、関係者の中で移籍を予想する声は聞かれないという。ジョー・デュマースはザイオンをトレードしたがっておらず、動くのは本人が強く要求した場合のみで、現時点でその兆候はないとしている。",
-      "summaryEn": "According to MacMahon, despite intrigue about whether Zion Williamson could be available, nobody he has talked to expects Williamson to be moved. He said Joe Dumars does not want to trade Williamson in any way, and the only way a move happens is if Williamson presses the issue — something he has given no indication of planning to do."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Bobby Marks",
-      "date": "2026-12-15",
-      "kind": "idea",
-      "titleJa": "全30チームの優先事項とTrade Lab提案",
-      "titleEn": "All 30 teams' priorities and Trade Lab proposals",
-      "url": "https://www.espn.ph/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-      "teams": [],
-      "summaryJa": "これは報道ではなく、ESPNのボビー・マークスによるトレード期限プレビュー企画で、全30チームを予想される動きの度合いから8つの階層に分け、各チームの優先事項・ターゲット・交渉に使える指名権資産を分析している。各チームにはESPNの「Trade Lab」による現実的なトレード提案が1つずつ添えられ、例えばネッツがサボニスを獲得する案や、ウォリアーズがポルジンギスと2027年1巡目（上位8位保護）でロペスとジョーンズJr.を得る案などが提示されている。",
-      "summaryEn": "This is not reporting but an ESPN trade-deadline preview by Bobby Marks, who sorts all 30 teams into eight tiers by expected activity and examines each franchise's top priorities, targets and draft assets. Every team preview includes one realistic proposal from ESPN's Trade Lab — for example, Brooklyn acquiring Domantas Sabonis, or Golden State landing Brook Lopez and Derrick Jones Jr. for Kristaps Porzingis and a top-eight-protected 2027 first-round pick."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-16",
-      "kind": "rumor",
-      "titleJa": "キャブスが不調ならアレンを放出候補に、ウォリアーズがポルジンギスの契約でトレード模索",
-      "titleEn": "Cavs could make Allen available if slump continues; Warriors explore Porzingis contract trades",
-      "url": "https://www.hoopshype.com/rumors/",
-      "teams": [
-        "CLE",
-        "GSW"
-      ],
-      "summaryJa": "シャラニアによると、キャブスの不調が続けば球団内部でも大きなロスター変更が必要になると理解されており、ミッチェルを軸に据えモーブリーも保持する中で、他球団はジャレット・アレンや他のロールプレーヤーに目を向けているという。ウォリアーズはクリスタプス・ポルジンギスの2000万ドル契約を使ったトレードの可能性を探るため再び電話をかけており、満了契約の獲得を優先しつつ、アンソニー・デイビスのような長期のサラリー負担を引き受けるかどうかが論点になっている。",
-      "summaryEn": "According to Charania, if the Cavaliers' slide continues, there is an internal understanding that major roster changes will have to come; with Donovan Mitchell as the building block and Evan Mobley kept, teams around the league are looking at Jarrett Allen and other role players ahead of Feb. 11. The Warriors, meanwhile, have been back on the phones exploring a trade using Kristaps Porzingis's $20 million contract, prioritizing an expiring contract while weighing whether to take on a longer-term salary commitment such as Anthony Davis."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-16",
-      "kind": "rumor",
-      "titleJa": "ナゲッツがヨキッチ以外は不可侵でないと各チームに伝える",
-      "titleEn": "Nuggets tell teams only Jokic is untouchable",
-      "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-jamal-murray-trade-stance-shams/",
-      "teams": [
-        "DEN"
-      ],
-      "summaryJa": "シャラニアによると、ナゲッツはリーグ全体に対し、不可侵なのはニコラ・ヨキッチだけで、ジャマール・マレーも含め他の選手は協議の対象になり得ると明確に伝えている。ただしマレーへの要求価格は「天井知らず」で、球団は本来彼を放出したがっておらず、アーロン・ゴードンとキャム・ジョンソンが期限前に動く可能性のある選手として挙げられた。セカンドエプロン超えのナゲッツは、キャブスから得た2031年1巡目指名権を使ってヨキッチの周りのベンチを組み替えることもできるという。",
-      "summaryEn": "According to Charania, the Nuggets have made it clear around the league that Nikola Jokic is their only untouchable player, with Jamal Murray included among those open to discussion. The asking price for Murray would be sky-high, however, and Denver would not want to trade him; Aaron Gordon and Cameron Johnson were identified as players worth watching before the deadline. Operating above the second apron, Denver could also use the 2031 first-round pick it acquired from Cleveland to reshuffle the bench around Jokic."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Bobby Marks",
-      "date": "2026-12-16",
-      "kind": "idea",
-      "titleJa": "全30チームの期限前の優先事項とTrade Lab案",
-      "titleEn": "All 30 teams' deadline priorities and Trade Lab ideas",
-      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-      "teams": [],
-      "summaryJa": "これは報道ではなく、ESPNのボビー・マークスによるトレード期限プレビュー企画で、全30チームを予想される動きの度合いから8つの階層に分け、各チームの優先事項・ターゲット・交渉に使える指名権資産を分析している。各チームにはESPNの「Trade Lab」による現実的なトレード提案が1つずつ添えられ、例えばネッツがサボニスを獲得する案や、ウォリアーズがポルジンギスと2027年1巡目（上位8位保護）でロペスとジョーンズJr.を得る案などが提示されている。",
-      "summaryEn": "This is not reporting but an ESPN trade-deadline preview by Bobby Marks, who sorts all 30 teams into eight tiers by expected activity and examines each franchise's top priorities, targets and draft assets. Every team preview includes one realistic proposal from ESPN's Trade Lab — for example, Brooklyn acquiring Domantas Sabonis, or Golden State landing Brook Lopez and Derrick Jones Jr. for Kristaps Porzingis and a top-eight-protected 2027 first-round pick."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-10",
-      "kind": "rumor",
-      "titleJa": "クリッパーズがブルック・ロペスに1巡目指名権を要求する",
-      "titleEn": "Clippers ask a first-round pick for Brook Lopez",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
-      "teams": [
-        "LAC"
-      ],
-      "summaryJa": "クリッパーズはブルック・ロペスのトレード協議で1巡目指名権を求めており、好調なロペスには複数チームの関心が見込まれるという。ただし38歳で920万ドルの満了契約のため、獲得側にとって短期レンタルになりかねず、1巡目を引き出すのは難しいとみられる。カワイ・レナード絡みのサラリーキャップ違反で1巡目5本を剥奪されたクリッパーズは、ベテランを指名権資産に換える意欲が高いと受け止められている。",
-      "summaryEn": "The Clippers are asking for a first-round pick in trade talks for Brook Lopez, with numerous teams expected to be interested in the center amid his strong start. At 38 on a $9.2 million expiring deal, however, Lopez could be a short-term rental, making a first-rounder hard to extract. After being docked five first-round picks in the Kawhi Leonard salary-cap circumvention case, the Clippers are perceived as highly motivated to move veterans for draft assets."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-15",
-      "kind": "rumor",
-      "titleJa": "76ersがアンソニー・デイビス市場で注視すべきチームになる",
-      "titleEn": "76ers a team to watch for Anthony Davis",
-      "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
-      "teams": [
-        "PHI"
-      ],
-      "summaryJa": "76ersはアンソニー・デイビス獲得を注視すべきチームに加わったが、5850万ドルのデイビスを取るには5800万ドルのジョエル・エンビードを出す必要がほぼ避けられないという。ウィザーズはエンビードの契約を引き受ける対価として少なくとも1巡目2本を求めるとみられる一方、76ersが動かせる1巡目はステピエン・ルール上2033年分だけだ。デイビス本人は来季6280万ドルのプレーヤーオプションを新たな複数年延長に置き換えることを望んでいるとされる。",
-      "summaryEn": "The 76ers have joined the teams to watch for Anthony Davis, but acquiring his $58.5 million cap hit would likely require sending out Joel Embiid at $58 million. Washington is believed to want at least two first-round picks to take on Embiid's contract, while Philadelphia can currently move only its 2033 first-rounder under the Stepien rule. Davis reportedly prefers replacing his $62.8 million player option for next season with a new multiyear extension."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-15",
-      "kind": "rumor",
-      "titleJa": "キングスがアーロン・ゴードンに関心を登録する",
-      "titleEn": "Kings register interest in Aaron Gordon",
-      "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
-      "teams": [
-        "SAC",
-        "DEN"
-      ],
-      "summaryJa": "キングスはパワーフォワード補強の一環として、ナゲッツのアーロン・ゴードンに関心を示したチームの一つだという。ただしデンバーが長年先発を務めるゴードンを放出するかは不明で、第2エプロン超過下ではドマンタス・サボニスの4550万ドルを引き取る可能性も低いとみられる。ナゲッツは2月11日の期限前に何らかの動きをすると見られているが、ゴードンら先発級の放出ではなく、第2エプロン回避と税負担軽減のための小規模な取引にとどまる可能性もある。",
-      "summaryEn": "The Kings are among the teams that have expressed interest in Nuggets forward Aaron Gordon as Sacramento looks to upgrade at power forward. It is unclear how open Denver is to moving its longtime starter, and operating above the second apron makes taking on Domantas Sabonis' $45.5 million cap hit unlikely. The Nuggets are expected to make a move before the February 11 deadline, but it could be a smaller deal to get below the second apron and cut their tax bill rather than trading a starter like Gordon."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-11-25",
-      "kind": "rumor",
-      "titleJa": "ラプターズ／ウォリアーズ／ホークスがデイビスが市場に出れば動く",
-      "titleEn": "Raptors, Warriors and Hawks would move if Davis hits the market",
-      "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers",
-      "teams": [
-        "TOR",
-        "GSW",
-        "ATL"
-      ],
-      "summaryJa": "アンソニー・デイビスは移籍を推し進めておらず、ウィザーズがプレーオフ圏を争えるようなら放出に動かない可能性もあるという。デイビスが市場に出る場合に注目すべきチームとして、ラプターズ、ウォリアーズ、ホークスが挙げられている。話し合いの本格化は期限直前になるとみられ、現時点では市場入り自体が確定していない段階だ。",
-      "summaryEn": "Anthony Davis is not pushing for a move, and the Wizards may not look to deal him if they look like a playoff team. If Davis does become available, the Raptors, Warriors and Hawks are the teams to keep an eye on. The conversation is expected to happen close to the trade deadline, so his availability is not yet settled."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-12",
-      "kind": "rumor",
-      "titleJa": "ペリカンズがハーブ・ジョーンズとマサリンを強い候補として残す",
-      "titleEn": "Pelicans keep Herb Jones and Mathurin as strong candidates",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
-      "teams": [
-        "NOP"
-      ],
-      "summaryJa": "マイケル・ポーターJr.の獲得はペリカンズの方針を変えておらず、ハーブ・ジョーンズとベネディクト・マサリンは引き続き有力なトレード候補だという。ペリカンズはポーターのシュートがザイオン・ウィリアムソンのインサイド中心のプレーと噛み合うとみており、ザイオン中心のチーム作りへの姿勢も変わっていない。",
-      "summaryEn": "Acquiring Michael Porter Jr. has not changed the Pelicans' plans, with Herbert Jones and Bennedict Mathurin both remaining strong trade candidates. New Orleans views Porter's shooting as an ideal complement to Zion Williamson's interior-oriented game and remains committed to building around Williamson."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-07",
-      "kind": "rumor",
-      "titleJa": "ラプターズがロペスとターナーをセンター候補に入れる",
-      "titleEn": "Raptors list Lopez and Turner as center targets",
-      "url": "https://heavy.com/sports/nba/toronto-raptors/myles-turner-raptors-list-trade-targets/",
-      "teams": [
-        "TOR"
-      ],
-      "summaryJa": "ラプターズはセンター補強候補のリストにマイルズ・ターナーを入れており、ブルック・ロペスにも関心を示しているという。ただしターナーは右膝MCL捻挫で約6週間の離脱が見込まれるため、近い時期の取引は難しいとされる。ヤコブ・ポエルトルとの交換案も考えられるが、両者の契約は似た水準で他チームには魅力が薄く、ターナーのフロアスペーシングは健康ならトロントのオフェンスに合うとみられている。",
-      "summaryEn": "The Raptors have Myles Turner on their list of big men under consideration as they look to upgrade at center, and they are also interested in Brook Lopez. A deal soon is unlikely, though, because Turner is expected to miss about six weeks with a sprained MCL in his right knee. A Jakob Poeltl-for-Turner swap could be assembled since their contracts are similar and regarded as unappealing, and a healthy Turner's floor spacing would fit Toronto's offense better than Poeltl."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-16",
-      "kind": "rumor",
-      "titleJa": "ペイサーズ／ニックス／ネッツ／バックスの期限前の動き",
-      "titleEn": "Pacers, Knicks, Nets and Bucks before the deadline",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
-      "teams": [
-        "IND",
-        "NYK",
-        "BKN",
-        "MIL"
-      ],
-      "summaryJa": "ペイサーズは今季パスカル・シアカムとアンドリュー・ネムハードへのオファーを受ける見込みはないとされ、放出可能とみられるジャレース・ウォーカーとベン・シェパード（合計1350万ドル）に2巡目指名権を付けて、プレーオフ経験のあるウイング獲得を検討しているという。ニックスはセンター補強を模索し、マイルズ・マクブライドとパコム・ダディエが有力な放出候補でタイラー・コレックは手放したくない一方、ネッツはトレイ・マーフィー3世を再建計画の長期的な柱と位置づけている。バックスは期限前に積極的に動く意向で、タイラー・ヒーロー（3300万ドル）やカイル・クーズマ（2050万ドル）を含む7700万ドル超の満了契約を抱えている。",
-      "summaryEn": "The Pacers do not expect to field trade offers for Pascal Siakam or Andrew Nembhard this season, while Jarace Walker and Ben Sheppard — earning a combined $13.5 million — are considered available and could be packaged with second-round picks for a playoff-tested wing. The Knicks are exploring adding a center, with Miles McBride and Pacome Dadiet their most likely trade candidates and a reluctance to part with Tyler Kolek, while the Nets insist Trey Murphy III is part of their rebuilding plan as a long-term piece. The Bucks intend to be active before the deadline and hold over $77 million in expiring contracts, including Tyler Herro ($33 million) and Kyle Kuzma ($20.5 million)."
-    },
-    {
-      "media": "HoopsHype",
-      "reporter": "Michael Scotto",
-      "date": "2026-12-09",
-      "kind": "rumor",
-      "titleJa": "キングスがジュリアス・ランドルに関心を持つ",
-      "titleEn": "Kings interested in Julius Randle",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/sacramento-interested-in-julius-randle/93167162007/",
-      "teams": [
-        "SAC",
-        "MIN"
-      ],
-      "summaryJa": "キングスがジュリアス・ランドルに関心を持っていると、マイケル・スコットがSiriusXM NBAの番組で触れた内容として報じられている。記事では具体的なオファーや協議の枠組み、見返りの条件までは示されておらず、関心の段階にとどまる。",
-      "summaryEn": "The Kings have interest in Julius Randle, according to Michael Scotto, as noted on SiriusXM NBA's \"Deals and Dunks\" show. The item gives no specific offer, framework or asking price, so it remains at the interest stage."
-    },
-    {
-      "media": "HoopsHype",
-      "reporter": "Michael Scotto",
-      "date": "2026-12-14",
-      "kind": "rumor",
-      "titleJa": "ネッツがジョーダン・プールの満了契約を期限前に再放出する可能性がある",
-      "titleEn": "Nets could flip Jordan Poole's expiring deal before the deadline",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/nets-could-flip-jordan-pooles-expiring-contract-before-february-trade-deadline/93228296007/",
-      "teams": [
-        "BKN"
-      ],
-      "summaryJa": "マイケル・スコットは、満了契約のジョーダン・プールがネッツに長期的に残るとは考えにくく、2月の期限前に再びトレードされる可能性があると述べている。獲得のタイミング上、期限前にプールの契約を再集約して取引に使える点が偶然ではないとみており、それが理想的なシナリオだとしている。ただし実際に成立するかは未定だと留保している。",
-      "summaryEn": "Michael Scotto said he would be surprised if Jordan Poole, on an expiring contract, stays with the Nets long term, and that Poole could be flipped again before the February deadline. Scotto noted the timing allows Poole's deal to be reaggregated and used in a trade before the deadline, calling that the ideal scenario. Whether it actually happens, he added, remains to be seen."
-    },
-    {
-      "media": "Hoops Rumors",
-      "reporter": "Fischer発",
-      "date": "2026-11-25",
-      "kind": "rumor",
-      "titleJa": "ナゲッツがジーク・ナジを放出する機会を探す",
-      "titleEn": "Nuggets explore moving Zeke Nnaji",
-      "url": "https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html",
-      "teams": [
-        "DEN"
-      ],
-      "summaryJa": "ナゲッツは今季750万ドル、2027-28に750万ドルの選手オプションが付くジーク・ナジの放出先を今も探していると、ジェイク・フィッシャーが報じた。ただし唯一トレード可能な1巡目指名権であるキャブス由来の2031年指名権をナジ絡みの取引に含めることには消極的で、次の大きな補強用に温存したい考えのため、シーズン中の取引はより小規模になる見通しだという。",
-      "summaryEn": "The Nuggets continue to explore trade opportunities involving Zeke Nnaji, who makes $7.5 million this season and holds a $7.5 million player option for 2027-28, according to Jake Fischer. Denver is reluctant to include Cleveland's 2031 first-round pick — its lone tradable first-rounder — in a Nnaji deal, preferring to save it for a more significant move, so any in-season trade is expected to be more modest."
-    },
-    {
-      "media": "Hoops Rumors",
-      "reporter": "Stein発",
-      "date": "2026-11-21",
-      "kind": "rumor",
-      "titleJa": "レイカーズが期限前に積極的に動き、控えセンターを探す",
-      "titleEn": "Lakers to be active before the deadline, seek a backup center",
-      "url": "https://www.hoopsrumors.com/2026/11/pelinka-lakers-will-be-active-before-trade-deadline.html",
-      "teams": [
-        "LAL"
-      ],
-      "summaryJa": "レイカーズのロブ・ペリンカは、2月11日のトレード期限前に補強へ「積極的に動く」と明言し、14勝3敗の好スタートでも現戦力で満足していない姿勢を示した。チームは第1エプロンでハードキャップ下にあり、残る指名権資産も1巡目スワップと2巡目3本に限られる中、記事はドンチッチ、リーブス、ケスラーを補う影響力のあるフォワードの獲得が狙いになり得るとみている。",
-      "summaryEn": "Lakers president Rob Pelinka said the team will be \"active\" before the Feb. 11 trade deadline, signaling that even a 14-3 start has not satisfied him with the current roster. Los Angeles is hard-capped at the first apron with limited remaining draft assets — a first-round pick swap and three second-rounders — and the article suggests an impactful forward to complement Luka Doncic, Austin Reaves and Walker Kessler could be the target."
-    },
-    {
-      "media": "NBC Sports",
-      "reporter": "Kurt Helin",
-      "date": "2026-12-11",
-      "kind": "rumor",
-      "titleJa": "ホークス／ウォリアーズ／ラプターズ／ブレイザーズ／ピストンズがデイビスに関心",
-      "titleEn": "Hawks, Warriors, Raptors, Blazers and Pistons interested in Davis",
-      "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
-      "teams": [
-        "ATL",
-        "GSW",
-        "TOR",
-        "POR",
-        "DET"
-      ],
-      "summaryJa": "ワシントンがアンソニー・デイビスの放出を表明したわけでも、本人が移籍を求めたわけでもないが、ホークス、ウォリアーズ、ラプターズ、ブレイザーズが関心を示すチームとして挙がり、ピストンズも関心を持つとSNYのイアン・ベグリーが伝えた。今季5850万ドル、来季6280万ドルの選手オプションという高額契約に加え、次期契約の年数と金額が取引の最大の論点になるとみられている。",
-      "summaryEn": "Washington has not said it wants to trade Anthony Davis and Davis has not asked to be moved, but Atlanta, Golden State, Toronto and Portland have been linked with interest, and SNY's Ian Begley reported Detroit would also be interested. Beyond his $58.5 million salary this season and $62.8 million player option next season, the length and value of his next contract are seen as the central issue in any deal."
-    },
-    {
-      "media": "Sports Illustrated",
-      "reporter": "",
-      "date": "2026-12-14",
-      "kind": "idea",
-      "titleJa": "キングス⇄バックス7選手の交換案",
-      "titleEn": "Seven-player Kings-Bucks swap idea",
-      "url": "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
-      "teams": [
-        "SAC",
-        "MIL"
-      ],
-      "summaryJa": "Sports Illustratedの提案では、キングスがマイルズ・ターナー、カイル・クーズマ、AJグリーン、ハイメ・ハケスJr.を受け取り、バックスがドマンタス・サボニス、デアンドレ・ハンター、アレックス・カラバンとスパーズ由来の2027年1巡目指名権を受け取る7選手の交換案が示された。キングスはサボニスの長期契約から離れてシュート力のあるビッグと若手ウイングを得て、バックスはターナーらの契約を整理しつつリバウンドとプレーメイクで若手中心の編成を支える狙いと説明されている。これは報道ではなくメディアのトレード案である。",
-      "summaryEn": "In this Sports Illustrated proposal, Sacramento would receive Myles Turner, Kyle Kuzma, AJ Green and Jaime Jaquez Jr., while Milwaukee would get Domantas Sabonis, De'Andre Hunter, Alex Karaban and San Antonio's 2027 first-round pick in a seven-player swap. The idea is framed as the Kings moving off Sabonis' long-term money for a floor-spacing big and a young wing, while the Bucks shed the Turner and Green deals and add rebounding and playmaking to support their young core. This is a media trade idea, not a report of talks."
-    },
-    {
-      "media": "USA Today",
-      "reporter": "",
-      "date": "2026-12-15",
-      "kind": "idea",
-      "titleJa": "デイビス／カイリー／ヒーロー／サボニスらの移籍予測",
-      "titleEn": "Trade predictions: Davis, Kyrie, Herro, Sabonis and more",
-      "url": "https://www.usatoday.com/story/sports/nba/2026/12/15/nba-trade-predictions-2027-deadline-anthony-davis/93229013007/",
-      "teams": [
-        "DAL",
-        "MIL",
-        "SAC"
-      ],
-      "summaryJa": "USA Todayの期限前予測では、アンソニー・デイビス、タイラー・ヒーロー、ナズ・リードは移籍すると予想された一方、カイリー・アービング、ドマンタス・サボニス、ジャレット・アレン、ダリアス・ガーランドは残留とみられた。デイビスは新契約交渉が進んでいないこと、ヒーローは再建中のバックスで今夏FAになることが理由に挙げられ、サボニスは来季4800万ドル規模の契約が移籍の障壁になるとされた。これは取材報道ではなく同紙の予測である。",
-      "summaryEn": "USA Today's deadline predictions have Anthony Davis, Tyler Herro and Naz Reid being traded, while Kyrie Irving, Domantas Sabonis, Jarrett Allen and Darius Garland are expected to stay. The reasoning cites the lack of extension talks for Davis, Herro's impending free agency amid Milwaukee's rebuild, and Sabonis' roughly $48 million salary next season as a barrier to a deal. These are the outlet's predictions, not reporting of active talks."
-    },
-    {
-      "media": "Milwaukee Journal Sentinel",
-      "reporter": "Jim Owczarski",
-      "date": "2026-11-03",
-      "kind": "rumor",
-      "titleJa": "バックスが断れないオファーならヒーローを放出し得る",
-      "titleEn": "Bucks could move Herro for an offer they can't refuse",
-      "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/11/03/tyler-herro-on-impending-free-agency-contract-extension-want-to-be-here-in-milwaukee/92521031007/",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "今季限りで契約が切れるタイラー・ヒーローは、2027年1月になれば最大4年・約2億2260万ドルの延長契約が可能になる一方、本人はミルウォーキー残留を希望すると語った。記事は、オールスター級の選手が満了間近の契約でいるため、2月の期限までにバックスが断れないオファーを受ける可能性もあると指摘しており、延長が成立してもオフの移籍市場で選択肢が増えるだけの場合もあるとしている。",
-      "summaryEn": "Tyler Herro, whose contract expires after this season, becomes eligible in January 2027 for an extension of up to four years and about $222.6 million, and he said he wants to stay in Milwaukee. The article notes that an All-Star-level player on an expiring deal could draw an offer the Bucks can't refuse by the February deadline, and that even an extension might simply give Milwaukee more options on the offseason trade market."
-    },
-    {
-      "media": "Chicago Sun-Times",
-      "reporter": "Joe Cowley",
-      "date": "2026-11-28",
-      "kind": "rumor",
-      "titleJa": "ブルズがケイレブ・ウィルソン以外の全員を放出可能とみなす",
-      "titleEn": "Bulls view everyone but Caleb Wilson as available",
-      "url": "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/",
-      "teams": [
-        "CHI"
-      ],
-      "summaryJa": "Chicago Sun-Timesのジョー・カウリーは、ブルズではケイレブ・ウィルソン以外の全員が最終的に放出され得ると伝えた。記事はブルズがトレード可能な資産を多く抱えていると位置づけているが、具体的な交渉相手や放出候補の選手名までは挙げていない。",
-      "summaryEn": "Joe Cowley of the Chicago Sun-Times reported that everyone on the Bulls other than Caleb Wilson could eventually be moved. The piece describes Chicago as loaded with tradeable assets, but it does not name specific trade partners or individual players being shopped."
-    },
-    {
-      "media": "The Salt Lake Tribune",
-      "reporter": "Shreyas Laddha",
-      "date": "2026-12-10",
-      "kind": "rumor",
-      "titleJa": "ジャズがトレ・ジョーンズ／ジェイレン・スミス／ディアン／ハケスJr.／デミンに関心",
-      "titleEn": "Jazz interested in Tre Jones, Jalen Smith, Dieng, Jaquez Jr. and Demin",
-      "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html",
-      "teams": [
-        "UTA"
-      ],
-      "summaryJa": "ジャズはトレ・ジョーンズ、ジェイレン・スミス、ウスマン・ディアン、ハイメ・ハケスJr.、エゴール・デミンら複数選手に程度の差はあれ関心を示していると、The Salt Lake Tribuneのシュレイヤス・ラッダが報じた。チーム関係者によれば最大の補強ポイントはボールハンドラーとつなぎ役のウイングで、先月にはジョーンズとアイザイア・コリアーを軸とするブルズとの協議があったものの、ブルズはジャズのオファーに関心を示さなかったという。",
-      "summaryEn": "The Jazz have expressed varying levels of interest in several players, including Tre Jones, Jalen Smith, Ousmane Dieng, Jaime Jaquez Jr. and Egor Demin, according to Shreyas Laddha of The Salt Lake Tribune. Team sources cited ball-handlers and connective wings as Utah's biggest needs, and the Jazz reportedly discussed a Jones-for-Isaiah Collier framework with Chicago last month, but the Bulls were not interested in Utah's offer."
-    },
-    {
-      "media": "cleveland.com",
-      "reporter": "Chris Fedor",
-      "date": "2026-12-14",
-      "kind": "rumor",
-      "titleJa": "他球団がモブリー／アレン／ミッチェルを問い合わせ、キャブスはモブリーを拒否",
-      "titleEn": "Teams ask about Mobley, Allen and Mitchell; Cavs keep rejecting Mobley",
-      "url": "https://www.talkbasket.net/234069-cavaliers-draw-trade-interest-in-mobley-allen-and-mitchell",
-      "teams": [
-        "CLE"
-      ],
-      "summaryJa": "他球団はエバン・モブリー、ジャレット・アレン、ドノバン・ミッチェルへの関心をキャブスに伝えているが、クリーブランドはモブリーに関する問い合わせを繰り返し拒否していると、cleveland.comのクリス・フェーダーが報じた。アレンはより現実的な候補とされるものの、戦力の明確な上積みになる見返りが見つかっておらず、キャブスは第1エプロンのハードキャップとトレード可能な1巡目指名権の不在で柔軟性も限られている。",
-      "summaryEn": "Rival teams have inquired about Evan Mobley, Jarrett Allen and Donovan Mitchell, but Cleveland has repeatedly rejected inquiries about Mobley, according to Chris Fedor of cleveland.com. Allen is viewed as the more realistic candidate, yet the Cavaliers have rebuffed interest because no package offering a tangible upgrade has emerged, and their flexibility is limited by the first-apron hard cap and a lack of tradable first-round picks."
-    },
-    {
-      "media": "Detroit Free Press",
-      "reporter": "Omari Sankofa II",
-      "date": "2026-12-14",
-      "kind": "idea",
-      "titleJa": "ピストンズが検討すべき6案（デイビス／ランドル／ヒーロー他）",
-      "titleEn": "Six moves the Pistons should consider",
-      "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/14/detroit-pistons-nba-trade-deadline-6-moves/93225321007/",
-      "teams": [
-        "DET"
-      ],
-      "summaryJa": "Detroit Free Pressは、得点力とセンター層の厚みを補うためピストンズが検討すべき6案として、アンソニー・デイビス、ジュリアス・ランドル、タイラー・ヒーロー、ノーマン・パウエル、ナズ・リード、ブルック・ロペスの獲得を挙げた。例えばデイビス案ではジョン・コリンズ、ダンカン・ロビンソン、ケビン・ハーター、ロン・ホランド2世と2028年1巡目指名権（上位8位保護）の放出が想定され、高額な次期契約と負傷歴のリスクも指摘されている。これらは実際の協議の報道ではなく、同紙による提案である。",
-      "summaryEn": "The Detroit Free Press listed six moves the Pistons should consider to add scoring and center depth: Anthony Davis, Julius Randle, Tyler Herro, Norman Powell, Naz Reid and Brook Lopez. Its Davis proposal, for example, would send out John Collins, Duncan Robinson, Kevin Huerter, Ron Holland II and a top-eight-protected 2028 first-round pick, with Davis' next contract and injury history flagged as major risks. These are the paper's proposals, not reports of actual talks."
-    },
-    {
-      "media": "SNY",
-      "reporter": "Ian Begley",
-      "date": "2026-12-16",
-      "kind": "rumor",
-      "titleJa": "ニックスがスミス／ロペス／ダン／ミッシ候補に接触",
-      "titleEn": "Knicks contact teams about Smith, Lopez, Dunn and Missi",
-      "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
-      "teams": [
-        "NYK"
-      ],
-      "summaryJa": "ニックスはセンターとガードの補強先を探して複数チームと接触しており、ブルズのジェイレン・スミス、クリッパーズのブルック・ロペスとクリス・ダン、ペリカンズのイーブ・ミッシが候補に挙がっているとSNYのイアン・ベグリーが報じた。話したチームの少なくとも1つはニックスの姿勢を「積極的」と評し、スミス、ロペス、ダンはいずれも今季終了後に契約が切れるため、市場に出れば強い関心を集めるとみられている。",
-      "summaryEn": "The Knicks have contacted multiple teams while searching for upgrades at center and guard, with Chicago's Jalen Smith, the Clippers' Brook Lopez and Kris Dunn, and New Orleans' Yves Missi on their radar, according to SNY's Ian Begley. At least one team that spoke with New York described the Knicks as aggressive, and Smith, Lopez and Dunn are all on expiring contracts who would be expected to draw robust markets if made available."
-    },
-    {
-      "media": "The Consensus",
-      "reporter": "",
-      "date": "2026-12-15",
-      "kind": "rumor",
-      "titleJa": "76ers／ペイサーズ／ウルブズ／キャブス／クリッパーズ／マジック／ナゲッツの市場動向",
-      "titleEn": "Market watch: 76ers, Pacers, Timberwolves, Cavaliers, Clippers, Magic and Nuggets",
-      "url": "https://theconsensus.substack.com/p/league-confidential-december-15-trade",
-      "teams": [
-        "PHI",
-        "IND",
-        "MIN",
-        "CLE",
-        "LAC",
-        "ORL",
-        "DEN"
-      ],
-      "summaryJa": "76ersは控えセンターを最優先に500万〜800万ドル規模の補強を狙い、デイロン・シャープ、ジェイレン・スミス、ポール・リード、イーブ・ミッシに関心を示す一方、ペイサーズはジャレイス・ウォーカー、ベン・シェパード、指名権を材料にシューターを探し、AJグリーンの名前も内部で出たとされる。ウルブズではテレンス・シャノンJr.が放出候補とみられ、キャブスはナズ・リードへの過去の関心はあるものの実際の協議はなく、ペイトン・ワトソン、ジャレット・アレン、クレイグ・ポーターJr.が候補に挙がり、クリッパーズは八村塁ら主力ロールプレーヤーへの関心に対し指名権の獲得を狙っている。マジックはパオロ・バンケロやフランツ・ワグナーを巡る慌てた動きは見込まれず、ナゲッツはニコラ・ヨキッチ以外は耳を傾ける構えで、ジャマール・マレーには大きな対価が必要な一方、スターターではアーロン・ゴードンが最も移籍しやすく、第2エプロンを下回る動きも予想されている。",
-      "summaryEn": "Philadelphia is prioritizing a backup center in the $5-8 million range, with interest in Day'Ron Sharpe, Jalen Smith, Paul Reed and Yves Missi, while Indiana is shopping Jarace Walker, Ben Sheppard and draft capital for shooting and has discussed AJ Green internally. Terrance Shannon Jr. is viewed as a legitimate trade candidate in Minnesota; Cleveland has past interest in Naz Reid but no real discussions, with Peyton Watson, Jarrett Allen and Craig Porter Jr. mentioned as candidates; and the Clippers are seeking draft capital amid interest in Rui Hachimura and other high-value role players. Orlando is not expected to make a panic move involving Paolo Banchero or Franz Wagner, while Denver will listen on virtually everyone except Nikola Jokic — a huge haul would be needed for Jamal Murray, Aaron Gordon is the most likely starter to move, and the Nuggets are expected to explore getting below the second apron."
-    },
-    {
-      "media": "The Athletic",
-      "reporter": "William Guillory",
-      "date": "2026-12-19",
-      "kind": "idea",
-      "titleJa": "ロケッツが動くならカペラ放出が最有力との見立て、デュラント／シェングン／トンプソンは不可侵",
-      "titleEn": "Capela viewed as most likely Rocket to be dealt; Durant, Sengun and Thompson untouchable",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-rockets-cisse-nunez-alvarado.html",
-      "teams": [
-        "HOU"
-      ]
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Tim MacMahon",
-      "date": "2026-12-19",
-      "kind": "rumor",
-      "titleJa": "クリッパーズのストルース／ロペス／ディックが放出候補のまま、ロペスに強い関心",
-      "titleEn": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest",
-      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
-      "teams": [
-        "LAC"
-      ],
-      "summaryJa": "クリッパーズではマックス・ストルース、ブルック・ロペス、グレイディ・ディックが引き続きトレード協議で放出可能な選手に含まれ、ベテランセンターのロペスには強い関心が寄せられているとESPNのティム・マクマホンが報じた。クリッパーズは放出可能な選手全員について1巡目指名権を求めていると他チーム関係者は見ており、その対価を得るにはサラリーを引き受ける形が必要になる可能性も指摘されている。",
-      "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain among the Clippers available in trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives say the Clippers have told teams they want first-round picks for all of their available players, and that taking on salary may be the only way to secure that return."
-    },
-    {
-      "media": "Yahoo Sports",
-      "reporter": "Harrison Hamm",
-      "date": "2026-12-19",
-      "kind": "idea",
-      "titleJa": "ウィザーズがアンソニー・デイビス放出で得るべき対価をYahooが分析",
-      "titleEn": "What the Wizards need in an Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-anthony-davis-trade-114209146.html",
-      "teams": [
-        "WAS"
-      ]
-    },
-    {
-      "media": "NBA on Prime",
-      "reporter": "Chris Haynes",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "ニックスはブランソン／タウンズ以外放出可能、控えビッグ／控えPG／得点型ウイングを探す",
-      "titleEn": "Knicks make everyone but Brunson and Towns available, seek backup big, backup PG and scoring wing",
-      "url": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns",
-      "teams": [
-        "NYK"
-      ],
-      "summaryJa": "ニックスはジェイレン・ブランソンとカール＝アンソニー・タウンズ以外の全選手の放出に応じると周知し、控えビッグ、控えポイントガード、得点型ウイングを探しているとクリス・ヘインズがNBA on Primeで伝えた。ニックスは第2エプロンまで80万ドル強しか余裕がなく、意味のある取引にはOG・アヌノビー、ミカル・ブリッジス、ジョシュ・ハートのいずれかを出す必要があるとみられている。",
-      "summaryEn": "The Knicks have let it be known that everyone except Jalen Brunson and Karl-Anthony Towns is available, and they are looking for a backup big, a backup point guard and a scoring wing, Chris Haynes reported on NBA on Prime. New York sits just over $800,000 below the second apron, so a meaningful deal would likely require trading one of OG Anunoby, Mikal Bridges or Josh Hart."
-    },
-    {
-      "media": "New York Post",
-      "reporter": "Brian Lewis",
-      "date": "2026-12-20",
-      "kind": "idea",
-      "titleJa": "ネッツはマジックのジェイレン・サッグス／アンソニー・ブラック獲得を検討しうるとの見方",
-      "titleEn": "Nets could look to trade for Magic's Jalen Suggs or Anthony Black, or pursue Black in free agency",
-      "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
-      "teams": [
-        "BKN",
-        "ORL"
-      ],
-      "summaryJa": "これは報道ではなく、ニューヨーク・ポストのブライアン・ルイスによる見立てで、マジックは残り3年契約のジェイレン・サッグスを放出するか、制限付きFAになるアンソニー・ブラックを失うリスクを負うかの判断を迫られるというリーグ内の見方を紹介している。そのうえでルイスは、ネッツが若いバックコートを補強するためどちらかのトレードを検討するか、来夏にブラックへオファーシートを出す可能性があると推測した。",
-      "summaryEn": "This is speculation rather than reporting: Brian Lewis of the New York Post cited a prevailing sense around the league that Orlando may have to trade Jalen Suggs, who has three years left on his contract, or risk losing restricted free agent Anthony Black. Lewis speculated that Brooklyn could look to trade for either guard to fortify its young backcourt or extend an offer sheet to Black next summer."
-    },
-    {
-      "media": "Sports Illustrated",
-      "reporter": "Sahal Arwo",
-      "date": "2026-12-20",
-      "kind": "idea",
-      "titleJa": "ブレイザーズがシェイドン・シャープ／ロバート・ウィリアムズ3世／1巡目指名権でOG・アヌノビーを獲得する案",
-      "titleEn": "Blazers land OG Anunoby for Shaedon Sharpe, Robert Williams III and a first-round pick in trade idea",
-      "url": "https://www.si.com/nba/trailblazers/onsi/blazers-land-og-anunoby-in-intriguing-trade-idea",
-      "teams": [
-        "POR",
-        "NYK"
-      ],
-      "summaryJa": "これはSports Illustratedの提案で、ブレイザーズがシェイドン・シャープ、ロバート・ウィリアムズ3世、プロテクトなし1巡目指名権を出し、ニックスからOG・アヌノビーと2巡目指名権を得る案である。提案では、アヌノビーが薄いフロントコートを補いデイミアン・リラードとの関係もプラスになる一方、ニックスはサラリーを減らして若返りと将来資産を得られるとしつつ、他チームとの競合やブレイザーズのセンター層に穴が空く点が課題とされている。",
-      "summaryEn": "This is a Sports Illustrated trade idea in which Portland sends Shaedon Sharpe, Robert Williams III and an unprotected first-round pick to New York for OG Anunoby and a second-round pick. The proposal argues Anunoby would bolster the Blazers' thin frontcourt and has a strong relationship with Damian Lillard, while the Knicks would shed salary, get younger and add a future asset, though competing bids and a hole at center for Portland are noted as concerns."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "ウィザーズがデイビスを巡る新たな問い合わせを受ける、協議は初期段階で2月まで長引く可能性／セルティックスも関心",
-      "titleEn": "Wizards field new Anthony Davis trade calls, talks preliminary and could stretch into February; Celtics also interested",
-      "url": "https://fastbreakjournal.com/washington-wizards-anthony-davis-new-trade-calls-february-return/",
-      "teams": [
-        "WAS",
-        "BOS"
-      ],
-      "summaryJa": "ウィザーズは今週、アンソニー・デイビスに関する新たなトレード問い合わせを複数受けたが、協議はいずれも初期段階で、2月のトレード期限近くまで長引く可能性があるとジェイク・フィッシャーが報じた。ウィザーズはルーキーのAJディバンツァの成長を助ける人格面で信頼できるベテランを優先し、必要な指名権は引き受ける将来サラリー次第とされ、デイビスの意向や次の契約に応じる勝てるチームへの移籍を代理人のリッチ・ポールと連携して探る構えだという。",
-      "summaryEn": "The Wizards fielded a new wave of Anthony Davis trade calls this week, but all of the conversations remain preliminary and the process could stretch into February, Jake Fischer reported. Washington is prioritizing high-character veterans who can help rookie AJ Dybantsa grow, with the draft compensation depending on the future money it would take on, and it wants to work with Davis' agent Rich Paul to place him with a winning team open to his next contract."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "バックスがライアン・ロリンズへのかなりのトレード関心を受け続ける、2027-28の400万ドル・プレーヤーオプションは破棄見込み",
-      "titleEn": "Bucks continue to receive considerable trade interest in Ryan Rollins; $4M player option for 2027-28 expected to be declined",
-      "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "バックスのライアン・ロリンズにはリーグ内でかなりのトレード関心が寄せ続けられ、2月11日の期限前に長期保有を狙うチームが獲得を試みるとジェイク・フィッシャーが見ている。ロリンズは2027-28の400万ドル・プレーヤーオプションを破棄する見込みで、その場合は6月30日に無制限FAとなるため、バックスは見返りなく失うことを避けたい考えだとされる。",
-      "summaryEn": "Bucks guard Ryan Rollins continues to draw considerable trade interest, and teams are expected to try to acquire him before the Feb. 11 deadline with an eye toward keeping him long term, according to Jake Fischer. Rollins is expected to decline his $4 million player option for 2027-28, which would make him an unrestricted free agent on June 30, and Milwaukee would not want to lose him for nothing."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "ウォリアーズの理想は来夏にデイビス／ヨキッチ／タウンズ級のスター・ビッグ獲得、ポルジンギス保持の可能性も／ホークスはデイビス陣営に強い魅力、ラプターズはレナード手術で後退か",
-      "titleEn": "Warriors' dream is adding a star big like Davis, Jokic or Towns next summer, possibly retaining Porzingis; Hawks hold strong appeal to Davis' camp, Raptors unlikely after Leonard surgery",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-      "teams": [
-        "GSW",
-        "WAS",
-        "DEN",
-        "NYK",
-        "ATL",
-        "TOR"
-      ],
-      "summaryJa": "ウォリアーズの理想は来夏にアンソニー・デイビス、ニコラ・ヨキッチ、カール＝アンソニー・タウンズ級のスター・ビッグを加えてジミー・バトラーとドレイモンド・グリーンを再契約することで、そのためサラリー合わせ用にクリスタプス・ポルジンギスをオフシーズンまで保持する可能性もあるとジェイク・フィッシャーが報じた。デイビス陣営にとってホークスとウォリアーズは強い魅力がある一方、かつて有力候補とみられたラプターズはカワイ・レナードの左膝手術を受けて獲得に動く可能性が低くなったという。",
-      "summaryEn": "The Warriors' dream scenario is adding a star big man next summer — Anthony Davis, Nikola Jokic or Karl-Anthony Towns — and then re-signing Jimmy Butler and Draymond Green, which might require retaining Kristaps Porzingis until the offseason for salary-matching purposes, Jake Fischer reported. Atlanta and Golden State hold strong appeal to Davis' camp, while Toronto, once considered perhaps the leading suitor, is now unlikely to pursue him after Kawhi Leonard's left knee surgery."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "ヨキッチのトレードも2027年FA移籍も可能性は非常に低いとシャムズ、ナゲッツの大勝負は八村ら獲得で完了との見方",
-      "titleEn": "Jokic very unlikely to be traded or sign elsewhere in 2027, per Shams; Nuggets' big swing viewed as the Hachimura deal",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-      "teams": [
-        "DEN"
-      ],
-      "summaryJa": "ESPNのシャムズ・シャラニア記者は、他球団が状況を見守る中でも、ニコラ・ヨキッチがトレードされる可能性も2027年に他球団と契約する可能性も非常に低いとの見方を示した。ナゲッツは八村塁、デリック・ジョーンズJr.、クリス・ダンの獲得で戦力と層が立て直せると自信を持っており、リーグ内ではクリーブランド経由の2031年1巡目指名権を使ったこの動きが今季の大勝負と受け止められているという。",
-      "summaryEn": "ESPN's Shams Charania considers it very unlikely that Nikola Jokic will be traded or sign elsewhere in 2027 free agency, even as rival teams continue to monitor his situation. The Nuggets are confident the additions of Rui Hachimura, Derrick Jones Jr. and Kris Dunn will reinvigorate the roster and improve its depth, and around the league that move — which cost Cleveland's 2031 first-round pick — is viewed as Denver's big in-season swing."
-    },
-    {
-      "media": "The Ringer",
-      "reporter": "Zach Lowe",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "ハーブ・ジョーンズは期限前に放出見通し、ペリカンズでの時代は終わったとロウ記者",
-      "titleEn": "Herb Jones expected to be moved before deadline, Pelicans era over, Lowe says",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
-      "teams": [
-        "NOP"
-      ],
-      "summaryJa": "ザック・ロウ記者は、ハーブ・ジョーンズは確実に放出可能で、2月11日の期限前、早ければ近いうちにトレードされても驚かず、ニューオーリンズでの時代は終わったとの見方を示した。ペリカンズは過去に少なくとも1巡目指名権2枚を求めてきたとされ、ジョーンズは2029-30（最終年は選手オプション）まで契約があり、来季から3年6760万ドルの延長契約が始まる。",
-      "summaryEn": "Zach Lowe expects Herb Jones to be available and moved before the Feb. 11 deadline — possibly soon — saying the Herb Jones era in New Orleans is over. The Pelicans have reportedly sought at least two first-round picks in the past for Jones, who is under contract through 2029-30 (with a player option for the final season) and begins a three-year, $67.6 million extension next season."
-    },
-    {
-      "media": "The Ringer",
-      "reporter": "Zach Lowe",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "ジェイレン・スミスはブルズが残留・延長させる可能性、他球団は放出に悲観的とロウ記者",
-      "titleEn": "Bulls may hang on to Jalen Smith and extend him, rivals pessimistic he is available, Lowe says",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
-      "teams": [
-        "CHI"
-      ],
-      "summaryJa": "ザック・ロウ記者によると、他球団関係者はジェイレン・スミスが本当に放出可能かどうかますます悲観的になっており、ブルズは残留させ、延長契約を結ぶ可能性もあるという。今季940万ドルで2027年にFAとなるスミスは延長資格があり、平均12.8得点・7.5リバウンド・2.4アシストとキャリア最高の数字を残している。",
-      "summaryEn": "According to Zach Lowe, rival teams are increasingly pessimistic that Jalen Smith will truly be available, believing the Bulls may hang on to him and may even extend him. Smith, who is extension-eligible and making $9.4 million ahead of 2027 free agency, is posting career-best numbers of 12.8 points, 7.5 rebounds and 2.4 assists per game."
-    },
-    {
-      "media": "NBA on Prime Video / Heavy",
-      "reporter": "Chris Haynes / Sean Deveney",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "デイビスは期限までにトレードされなければ6270万ドルのオプションを破棄しFAへ、初期の話し合いは物足りない内容",
-      "titleEn": "Anthony Davis expected to decline $62.7M option and enter free agency if not traded by deadline; initial talks underwhelming",
-      "url": "https://hoopswire.com/anthony-davis-expected-to-opt-out-of-contract-if-wizards-dont-trade-him/",
-      "teams": [
-        "WAS"
-      ],
-      "summaryJa": "クリス・ヘインズ記者によると、アンソニー・デイビスは2月11日の期限までにトレードされなければ、6270万ドルの選手オプションを破棄して今夏FA市場に出る見通しで、その場合ウィザーズは見返りなしで失う可能性があるという。今季5840万ドルのデイビス獲得は、ロスターを大きく崩さずサラリーを合わせる難しさや、次期契約への本人の期待が協議を複雑にし得る点が課題とされている。",
-      "summaryEn": "According to Chris Haynes, Anthony Davis is expected to decline his $62.7 million player option and enter free agency this summer if Washington does not trade him by the Feb. 11 deadline, which could leave the Wizards losing him for nothing. Davis is earning $58.4 million this season, and making the money work without gutting a roster — along with his expectations for his next contract — could complicate trade discussions."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "バックスは2月11日期限前に積極姿勢、ロリンズへの提示が既に届きターナー／クズマ／ルバートの放出も希望",
-      "titleEn": "Bucks to be active before Feb. 11 deadline; offers in for Rollins, desire to move Turner, Kuzma and LeVert",
-      "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-moving-forward-with-my-career.html",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "マーク・スタイン記者は、バックスが2月11日のトレード期限前に積極的に動く意向だと聞いたという。ライアン・ロリンズへの提示は既に届いており、チームはマイルズ・ターナー、カイル・クズマ、キャリス・ルバートといったベテランとの決別も望んでいるとされる。",
-      "summaryEn": "Marc Stein heard the Bucks intend to be active ahead of the Feb. 11 trade deadline. Offers for Ryan Rollins are already coming in, and Milwaukee also has a desire to move on from veterans Myles Turner, Kyle Kuzma and Caris LeVert."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-22",
-      "kind": "rumor",
-      "titleJa": "カルロ・マトコビッチに複数球団がトレード関心、左アキレス腱炎を抱えながらも",
-      "titleEn": "Several teams showing trade interest in Karlo Matkovic despite left Achilles tendinitis",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
-      "teams": [
-        "NOP"
-      ],
-      "summaryJa": "マーク・スタイン記者によると、左アキレス腱炎を抱えながらも、ペリカンズのカルロ・マトコビッチには複数球団がトレード関心を示している。25歳のマトコビッチは今季230万ドルの満了契約で制限付きFAに向かっており、期限前に放出され得るニューオーリンズの選手の一人とされる。",
-      "summaryEn": "According to Marc Stein, several teams are showing trade interest in Pelicans power forward Karlo Matkovic even though he has been dealing with left Achilles tendinitis. The 25-year-old is on a $2.3 million expiring contract headed toward restricted free agency and is among several New Orleans players who might be moved before the deadline."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-22",
-      "kind": "rumor",
-      "titleJa": "ブルズはプレーイン争いで期限前の動き抑制か、ジェイレン・スミス／ノーマン・パウエル保持に傾く",
-      "titleEn": "Bulls may be less active at deadline amid play-in push, inclined to hold Jalen Smith and Norman Powell",
-      "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
-      "teams": [
-        "CHI"
-      ],
-      "summaryJa": "マーク・スタイン記者は、12勝16敗でイースト8位タイにつけプレーイン争いに加わるブルズが、期限前の動きを抑える可能性があるとみている。契約状況から放出候補と見られてきたジェイレン・スミス（940万ドルの満了契約、延長資格あり）とノーマン・パウエル（2年4410万ドル、来季2260万ドルのチームオプション）を保持する方向に傾いているという。",
-      "summaryEn": "Marc Stein suggests the Bulls, 12-16 and in a three-way tie for eighth in the East, may be less active at the deadline as they contend for a play-in spot. Chicago may be more inclined to hold onto Jalen Smith ($9.4 million expiring deal, extension-eligible) and Norman Powell (two years, $44.1 million, with a $22.6 million team option for next season), both previously viewed as prime trade candidates because of their contract status."
-    },
-    {
-      "media": "The Third Apron",
-      "reporter": "Yossi Gozlan",
-      "date": "2026-12-22",
-      "kind": "idea",
-      "titleJa": "クリッパーズは不要契約を引き受けて指名権を補充する可能性、ブルック・ロペス／マックス・ストラスが放出候補の筆頭、グレイディ・ディックの710万ドル満了契約は2巡目1〜2枚付けて整理する案も",
-      "titleEn": "Clippers may take on unwanted contracts to restock draft assets; Brook Lopez and Max Strus most likely to be dealt, with a suggestion to attach one or two second-round picks to unload Gradey Dick's $7.1M expiring contract",
-      "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-gordon-zubac-miller-dick.html",
-      "teams": [
-        "LAC"
-      ],
-      "summaryJa": "これは報道ではなく、The Third Apronのヨッシ・ゴズラン氏の見立てで、クリッパーズはゴードン獲得で給与総額が1010万ドル増えた後も、指名権資産を補充するため不要な契約を引き受ける可能性があるという。ブルック・ロペスとマックス・ストラスが放出候補の筆頭とされる一方、税金ラインまで700万ドルしか余裕がなく現ロスターで納税者になる意向はないため、グレイディ・ディックの710万ドル満了契約を2巡目指名権1〜2枚付けて整理し、他の取引の柔軟性を作る案も推測されている。",
-      "summaryEn": "This is an assessment by Yossi Gozlan of The Third Apron, not a report of talks: after their payroll rose by $10.1 million in the Gordon trade, the Clippers may be willing to take on more unwanted contracts to restock their draft assets. Brook Lopez and Max Strus are viewed as the most likely players to be dealt, but with L.A. only $7 million below the tax line and unwilling to be a taxpayer with the current roster, Gozlan speculates the team may attach one or two second-round picks to unload Gradey Dick's $7.1 million expiring contract and create flexibility for other deals."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Vincent Goodwill",
-      "date": "2026-12-22",
-      "kind": "rumor",
-      "titleJa": "カイリー・アービングの移籍先候補にヒート／ピストンズ／ラプターズと他球団幹部ら、大半はマーベリックスが動かすとはみず",
-      "titleEn": "Rival executives view Heat, Pistons and Raptors as potential Kyrie Irving landing spots; most don't think Mavericks want to move him",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
-      "teams": [
-        "DAL",
-        "MIA",
-        "DET",
-        "TOR"
-      ],
-      "summaryJa": "ESPNのヴィンセント・グッドウィル記者によると、他球団幹部らはマーベリックスがオファーに応じる場合のカイリー・アービングの移籍先候補としてヒート、ピストンズ、ラプターズを挙げている。ただ幹部の大半はダラスが放出を望んでいるとはみておらず、本人も残留を希望している一方、2027-28の4240万ドル選手オプション、3月に35歳になる年齢、負傷歴から将来は不透明とされる。",
-      "summaryEn": "According to ESPN's Vincent Goodwill, rival executives view the Heat, Pistons and Raptors as potential landing spots for Kyrie Irving if the Mavericks were to entertain trade offers. Most of those executives do not think Dallas wants to move him and Irving has said he wants to stay, though his $42.4 million player option for 2027-28, turning 35 in March, and his injury history leave his future murky."
-    },
-    {
-      "media": "New York Post",
-      "reporter": "Stefan Bondy",
-      "date": "2026-12-22",
-      "kind": "idea",
-      "titleJa": "ニックスの控えセンター候補にイヴ・ミッシ／ジェイレン・スミス／ムサ・ディアバテ／ブルック・ロペスの4人との見立て",
-      "titleEn": "Yves Missi, Jalen Smith, Moussa Diabate and Brook Lopez listed as Knicks backup center candidates",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
-      "teams": [
-        "NYK"
-      ],
-      "summaryJa": "これは報道ではなく、ニューヨーク・ポストのステファン・ボンディ記者の見立てで、ニックスの最も目立つ補強点は控えセンターだとし、候補にイヴ・ミッシ、ジェイレン・スミス、ムサ・ディアバテ、ブルック・ロペスの4人を挙げている。ボンディ記者はブルズがスミスを保持する可能性を示し、ロペスは個人的に避けるとする一方、ディアバテは指名権資産の面で最も高くつき、ミッシは昨季からニックスのレーダーに入っているという。",
-      "summaryEn": "This is an assessment by Stefan Bondy of the New York Post, not a report of talks: he calls backup center the Knicks' most glaring need and lists Yves Missi, Jalen Smith, Moussa Diabate and Brook Lopez as four potential candidates New York might target. Bondy suggests the Bulls might keep Smith and says he would personally avoid Lopez, while Diabate would likely be the most expensive in draft assets and Missi has been on New York's radar since last season."
-    },
-    {
-      "media": "HoopsHype",
-      "reporter": "Michael Scotto",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "キングスはランドルに関心も、ネッツはサボニスの高額契約引き受けに消極的",
-      "titleEn": "Kings interested in Randle, but Nets reluctant to absorb Sabonis' larger contract",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
-      "teams": [
-        "SAC",
-        "MIN",
-        "BKN"
-      ],
-      "summaryJa": "関係者の話として、キングスはジュリアス・ランドルの獲得に関心を示している一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと、スコットがSiriusXMの番組で伝えた。関心と消極姿勢が報じられた段階で、協議が進んでいるかどうかまでは示されていない。",
-      "summaryEn": "The Kings are interested in trading for Julius Randle, but the Nets have been reluctant to absorb Domantas Sabonis' larger contract, sources told Michael Scotto, as noted on SiriusXM NBA Radio's \"Deals and Dunks.\" The report describes interest and reluctance, without indicating that talks have advanced."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Brian Windhorst",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ニックス、ここ数週間は選手の市場価値を積極的に探る「積極探索モード」",
-      "titleEn": "Knicks in 'active search mode' gauging players' trade value for weeks",
-      "url": "https://www.talkbasket.net/235708-knicks-step-up-trade-search-after-recent-struggles",
-      "teams": [
-        "NYK"
-      ],
-      "summaryJa": "ウィンドホーストによると、15勝14敗と苦戦するニックスはここ数週間、自軍選手のトレード市場での価値を積極的に探っている。ただし選手を売り込んで回っているわけではなく「積極探索モード」だといい、その動き自体がフロントに変更の必要性を感じさせている兆しだと同氏はみている。",
-      "summaryEn": "The Knicks, off to a 15-14 start, have spent recent weeks actively gauging the trade value of their players, according to Brian Windhorst. He stressed they are not shopping players around but are in \"active search mode,\" which he reads as a sign the front office believes changes may be necessary."
-    },
-    {
-      "media": "HoopsHype",
-      "reporter": "Michael Scotto",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "バックス、ヒーロー／ハケスJr.と開幕前に深い延長協議なし、期限に向け将来は不透明",
-      "titleEn": "Bucks had no deep extension talks with Herro or Jaquez Jr. before season; futures unclear heading into deadline",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5caolvdyc2k",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "関係者の話として、バックスはジョン・ホーストGM解雇より前、開幕前にタイラー・ヒーローともハイメ・ハケスJr.とも深い契約延長協議を行っていなかった。そのためトレード期限に向けて2人の将来は不透明なままになっていると、スコットがSiriusXMの番組で伝えた。",
-      "summaryEn": "Before firing GM Jon Horst, the Bucks did not have deep contract extension talks with Tyler Herro or Jaime Jaquez Jr. ahead of the season, sources told Michael Scotto. That has left both players' futures up for interpretation heading into the trade deadline, as noted on SiriusXM NBA Radio's \"Deals and Dunks.\""
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "アンソニー・デイビスへの大型長期延長に前向きな幹部は乏しく短期契約なら関心か、ホークスは期限前獲得に慎重、ウルブズ／キャバリアーズは内部協議も見送り",
-      "titleEn": "Execs wary of lucrative long-term Anthony Davis extension, more open to short-term deal; Hawks cautious, Timberwolves and Cavaliers discussed Davis but passed",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-      "teams": [
-        "WAS",
-        "ATL",
-        "MIN",
-        "CLE"
-      ],
-      "summaryJa": "Gリーグ・ウィンターショーケースで聞いた話としてフィッシャーは、アンソニー・デイビスに大型の長期延長契約を与えることに前向きな他球団幹部はほとんどおらず、短期契約なら応じやすいという声が多かったと伝えた。デイビス側が好ましい移籍先とみるホークスも延長コストを警戒して2月11日の期限前の獲得に慎重とされ、ウルブズは既存の高額契約との兼ね合いで、キャバリアーズは放出資産の大きさから、それぞれ内部協議の末に見送ったという。",
-      "summaryEn": "Jake Fischer was hard-pressed to find an executive at the G League Winter Showcase who liked signing Anthony Davis to a lucrative long-term extension, though many would be more amenable to a short-term deal. Davis' camp views Atlanta as a favorable landing spot, but the Hawks are wary of the extension cost before the February 11 deadline, while the Timberwolves passed after internal talks due to existing commitments and the Cavaliers passed because of what they would have to give up."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "キャバリアーズはミッチェル／モーブリー放出の意向なしと他球団はみる、ジャレット・アレンの市場は以前ほど活発でない可能性",
-      "titleEn": "Rivals believe Cavaliers have no intention of moving Mitchell or Mobley; Jarrett Allen market may not be as robust as before",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-      "teams": [
-        "CLE",
-        "NOP",
-        "TOR",
-        "ATL"
-      ],
-      "summaryJa": "他球団の多くは、キャバリアーズがドノバン・ミッチェルもエバン・モーブリーも放出する意向はないという姿勢を本気だとみており、クリーブランド側にはロールプレーヤーの成績回復で立て直せるという期待もあるという。一方ジャレット・アレンの市場は、以前関心を示したレイカーズやジャズが別の有力ビッグマンを獲得済みのため以前ほど活発でない可能性があり、放出可能となればペリカンズ、ラプターズ、ホークスが再び候補に入り得るとフィッシャーは伝えた。",
-      "summaryEn": "Most rival teams believe the Cavaliers are genuine in having no intention of moving Donovan Mitchell or Evan Mobley, and Cleveland hopes positive regression from role players will help turn around its slow start. Jarrett Allen's trade market may not be as robust as before since past suitors like the Lakers and Jazz have acquired other impact big men, though the Pelicans, Raptors and Hawks could re-enter the mix if he is made available."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ハーブ・ジョーンズの期限前放出を当然視するのは時期尚早とペリカンズ側関係者",
-      "titleEn": "Premature to assume Herbert Jones will be traded by deadline, source familiar with Pelicans' thinking says",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-      "teams": [
-        "NOP"
-      ],
-      "summaryJa": "他球団の多くはハーブ・ジョーンズが2月11日の期限までに放出される可能性が高いとみているが、ペリカンズの考えに詳しい関係者はその見方に反論した。期限後にジョーンズが他チームでプレーしていると決めつけるのは「時期尚早」だという。",
-      "summaryEn": "Many rival teams view Herbert Jones as highly likely to be traded on or before February 11, but a source with knowledge of the Pelicans' thinking pushed back on that idea. The source suggested it is \"premature\" to assume Jones will be playing elsewhere after the deadline."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ネッツはトレイ・マーフィー3世獲得後も期限までに大型補強を続けると他球団幹部ら",
-      "titleEn": "Nets expected to continue pursuing major upgrades before deadline after acquiring Trey Murphy III, rival executives believe",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-      "teams": [
-        "BKN"
-      ],
-      "summaryJa": "複数のNBA幹部は、ネッツがペリカンズからトレイ・マーフィー3世を獲得した後も、2月11日のトレード期限までに「大型」の戦力補強を追い続けるとみている。具体的な獲得候補や協議の有無までは報じられていない。",
-      "summaryEn": "A number of NBA executives believe the Nets will continue to pursue \"major\" roster upgrades between now and the February 11 deadline after acquiring Trey Murphy III from New Orleans. No specific targets or active talks were reported."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ライアン・ロリンズはバックスで期限前に動く可能性が最も高い選手、以前から大きな関心",
-      "titleEn": "Ryan Rollins is the Bucks player most likely to be moved ahead of the deadline; previously drew considerable interest",
-      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "フィッシャーは、ガードのライアン・ロリンズをバックスで2月11日のトレード期限前に動く可能性が最も高い選手だと伝えた。ロリンズには以前から「かなりの」トレード関心が寄せられていると同氏は報じていた。",
-      "summaryEn": "Jake Fischer describes guard Ryan Rollins as the Bucks player most likely to be moved ahead of the February 11 trade deadline. Fischer had previously reported that Rollins was generating \"considerable\" trade interest."
-    },
-    {
-      "media": "ESPN",
-      "reporter": "Brian Windhorst",
-      "date": "2026-12-23",
-      "kind": "idea",
-      "titleJa": "バックスは不要な契約を引き受けて他球団の指名権を取り戻すしかないとの見立て、デッドマネーでFA補強も困難",
-      "titleEn": "Bucks expected to take on unwanted contracts to replenish draft capital; dead money limits free agency",
-      "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
-      "teams": [
-        "MIL"
-      ],
-      "summaryJa": "これは報道ではなく、ウィンドホーストの見立てとして、バックスは他球団の不要な契約（いわゆる毒性のある契約）を引き受ける代わりに指名権を取り戻す動きをすると予想されている。デッドマネーが帳簿に残るためFAでの補強も難しく、改善の道は他球団の指名権しかないため、短中期の将来は厳しいという見方だ。",
-      "summaryEn": "This is Brian Windhorst's expectation rather than a report of talks: he expects the Bucks to take on unwanted, toxic contracts in order to replenish their draft capital. With dead money on their books limiting free-agent spending, he said the only way for Milwaukee to improve is through other teams' draft picks, calling its short- to medium-term future brutal."
-    },
-    {
-      "media": "The Ringer",
-      "reporter": "Zach Lowe",
-      "date": "2026-12-23",
-      "kind": "rumor",
-      "titleJa": "ブライス・センサボーに他球団から問い合わせ、ジャズは1巡目指名権を望む可能性",
-      "titleEn": "Teams calling Jazz about Brice Sensabaugh; Utah may want a first-round pick",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
-      "teams": [
-        "UTA"
-      ],
-      "summaryJa": "ザック・ロウによると、契約最終年のフォワード、ブライス・センサボーについて他球団からジャズへ問い合わせが来ており、狙われている選手だという。ジャズは対価に1巡目指名権を望む可能性が高いが、それが得られるかは分からないとロウは述べ、具体的な候補球団やジャズ側が放出を望んでいるかまでは示されていない。",
-      "summaryEn": "Teams are calling the Jazz about Brice Sensabaugh, a coveted forward on an expiring deal, according to Zach Lowe. Utah probably wants a first-round pick for him, though Lowe does not know whether the Jazz will get that, and no specific suitors or desire by Utah to trade him were identified."
-    },
-    {
-      "media": "The Athletic",
-      "reporter": "Joel Lorenzi",
-      "date": "2026-12-24",
-      "kind": "rumor",
-      "titleJa": "ブルズはほぼ全選手への問い合わせに応じる姿勢、スミスとジョーンズに強い関心",
-      "titleEn": "Bulls willing to listen on almost everyone; strong interest in Jalen Smith and Tre Jones",
-      "summaryJa": "The Athleticのジョエル・ロレンズィ記者によると、ブルズはロスターのほぼ全選手について問い合わせに応じる姿勢だが、期限対応は積極的というより慎重でベテランを急いで放出しないという。ケイレブ・ウィルソンだけが不可侵とみられ、ジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエルが最も放出の可能性が高い層で、特にスミスとジョーンズには強い外部関心があるとされる。",
-      "summaryEn": "The Bulls are willing to listen to calls on just about everyone but are patient rather than aggressive ahead of the deadline and in no rush to move veterans, according to Joel Lorenzi of The Athletic. Caleb Wilson is viewed as the only untouchable, while Jalen Smith, Tre Jones and Norman Powell are most likely to be traded, with Smith and Jones drawing lots of external interest.",
-      "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html",
-      "teams": [
-        "CHI"
-      ]
-    },
-    {
-      "media": "The Chicago Tribune",
-      "reporter": "Julia Poe",
-      "date": "2026-12-24",
-      "kind": "rumor",
-      "titleJa": "ジェイレン・スミスは移籍希望なし「シカゴで一生プレーできれば」",
-      "titleEn": "Jalen Smith not seeking a trade: 'Hopefully it's with Chicago for the rest of my life'",
-      "summaryJa": "トレード市場でフロントコート補強先として人気が見込まれるジェイレン・スミスは、シカゴ・トリビューンのジュリア・ポー記者に移籍希望はないと明言した。今季平均7.5リバウンド、3ポイント成功率36.6%で、940万ドルの満了契約を結んでいる。ブルズの再建の中で長期計画に入るかは不透明だが、本人は今季以降も残留に前向きだという。",
-      "summaryEn": "Jalen Smith, expected to be a popular frontcourt target on the trade market, told Julia Poe of The Chicago Tribune that he is not seeking a change of scenery. He is averaging 7.5 rebounds, shooting 36.6% from three, and playing on a $9.4 million expiring contract. It is unclear whether he fits Chicago's long-term plans amid the rebuild, but he is interested in staying beyond this season.",
-      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
-      "teams": [
-        "CHI"
-      ]
-    }
-  ]
+ "updatedAt": "2026-12-25",
+ "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
+ "items": [
+  {
+   "media": "Sports Illustrated",
+   "reporter": "Chris Mannix",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ラビーン、バイアウトならヒートが最有力の希望先か　キングスは1巡目指名権要求も引き取り手乏しく",
+   "titleEn": "Heat reportedly LaVine's preferred destination if Kings buy him out",
+   "url": "https://www.hoopsrumors.com/2026/12/heat-are-reportedly-zach-lavines-top-choice-if-hes-bought-out.html",
+   "teams": [
+    "SAC",
+    "MIA",
+    "DET",
+    "DEN",
+    "GSW",
+    "DAL"
+   ],
+   "summaryJa": "キングスはザック・ラビーンの引き取り手を探し続けているが、4900万ドルの満了契約と対価として求める1巡目指名権が壁となり、関心は乏しいとされる。2月11日の期限を過ぎても残ればバイアウトの可能性があり、その場合ラビーンの希望先はヒートで、ピストンズとマーベリックスも獲得に動く可能性があるという。マイアミにはロスター枠があり、第1エプロンのハードキャップまで約280万ドルの余裕があるため、最低年俸を上回る提示も可能とされる。",
+   "summaryEn": "The Kings continue to look for a taker for Zach LaVine, but interest has been minimal, with teams reluctant to absorb his $49 million expiring contract or meet Sacramento's asking price of a first-round pick. If he remains past the Feb. 11 deadline, a buyout is possible, and the Heat would reportedly be LaVine's preferred destination, with the Pistons and Mavericks also potential suitors. Miami has a roster opening and about $2.8 million of room below its first-apron hard cap, so it could offer more than a minimum-salary deal."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-21",
+   "kind": "rumor",
+   "titleJa": "76ersはエンビードをトレードしないと球団に近い関係者が主張",
+   "titleEn": "76ers won't trade Embiid, source close to franchise insists",
+   "url": "https://basketball.realgm.com/wiretap/289035/Sixers-Wont-Trade-Joel-Embiid-Due-To-Bond-With-Franchise-Fans",
+   "teams": [
+    "PHI"
+   ],
+   "summaryJa": "球団に近い関係者は、2014年のドラフト指名以来12シーズン以上にわたる球団やファンとの関係を理由に、76ersはジョエル・エンビードをトレードしないと主張している。この発言は、76ersがアンソニー・デイビスの市場で注目すべきチームと報じられた直後のもので、サラリー合わせにはエンビード（3年1億8700万ドルの延長契約初年度）を含める必要がほぼ確実とされる。エンビード本人もトレードされないと語り、目標はフィラデルフィアでの優勝だとしている。",
+   "summaryEn": "A source closely connected to the franchise insists the 76ers will not trade Joel Embiid, pointing to the relationship he has built with the organization and its fans over more than 12 seasons since being drafted in 2014. The stance followed a report naming Philadelphia as a team to watch for Anthony Davis, a deal that would almost certainly require Embiid — in the first year of a three-year, $187 million extension — for salary matching. Embiid himself said he is not being traded and that his goal remains bringing a championship to Philadelphia."
+  },
+  {
+   "media": "ESPN Cleveland",
+   "reporter": "Brian Windhorst",
+   "date": "2026-12-19",
+   "kind": "rumor",
+   "titleJa": "キャブス、ミッチェルとモーブリーは放出せずアトキンソンHCも解任しないと他球団へ発信か",
+   "titleEn": "Cavs signaling they won't trade Mitchell or Mobley or fire Atkinson",
+   "url": "https://www.hoopsrumors.com/2026/12/cavs-notes-harden-mitchell-mobley-atkinson-allen-watson.html",
+   "teams": [
+    "CLE"
+   ],
+   "summaryJa": "ウィンドホーストによると、キャブスは他球団に対し、ケニー・アトキンソンHCを解任せず、ドノバン・ミッチェルもエバン・モーブリーもトレードしないという3点を発信している。マニックスもミッチェルとモーブリーは動かないと聞いているとし、放出可能になればジャレット・アレンには市場があるものの、見返りがどの程度になるかは不透明だとしている。",
+   "summaryEn": "According to Windhorst, the Cavaliers have been signaling three things to rival teams: they are not firing head coach Kenny Atkinson, and they are not trading Donovan Mitchell or Evan Mobley. Mannix has likewise heard Mitchell and Mobley aren't going anywhere, and says there would be a market for Jarrett Allen if he were made available, though the likely return is unclear."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-08",
+   "kind": "rumor",
+   "titleJa": "キングスがサボニス／ラビーン／モンクの市場を探る",
+   "titleEn": "Kings explore the market for Sabonis, LaVine and Monk",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kings-searching-for-trades-for-domantas-sabonis-zach-lavine-and-malik-monk/93142227007/",
+   "teams": [
+    "SAC"
+   ],
+   "summaryJa": "キングスはベテランのドマンタス・サボニス、ザック・ラビーン、マリーク・モンクのトレード先を探している。サボニスは今季の後に1年（2027-28シーズン4860万ドル）が残り、ラビーンは2022年に結んだ5年2億1500万ドル契約の最終年、モンクは来季2150万ドルのプレーヤーオプションを保持している。",
+   "summaryEn": "The Kings are searching for trades for veterans Domantas Sabonis, Zach LaVine and Malik Monk. Sabonis has one year left after this season at $48.6 million in 2027-28, LaVine is in the final year of the five-year, $215 million deal he signed in 2022, and Monk holds a $21.5 million player option for next season."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-08",
+   "kind": "rumor",
+   "titleJa": "クリッパーズの八村／ロペス／ジョーンズJr.／ダン／ストルースに強い関心",
+   "titleEn": "Strong interest in Clippers' Hachimura, Lopez, Jones Jr., Dunn and Strus",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/the-clippers-have-a-slew-of-high-value-role-players/93142225007/",
+   "teams": [
+    "LAC"
+   ],
+   "summaryJa": "クリッパーズには八村塁、ブルック・ロペス、デリック・ジョーンズJr.、クリス・ダン、マックス・ストルースという価値の高いロールプレーヤーが揃い、リーグ全体から強い関心が寄せられているとされる。球団はそのうち複数人を本格的な指名権と引き換えに放出するか、保持するかの判断を迫られる局面にあるという。",
+   "summaryEn": "The Clippers have a slew of high-value role players — Rui Hachimura, Brook Lopez, Derrick Jones Jr., Kris Dunn and Max Strus — drawing strong interest across the league. That sets up a decision for the franchise on whether to move several of them for legitimate draft capital or hold on to them."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-13",
+   "kind": "rumor",
+   "titleJa": "ペイサーズがガードとシュート力を探し、シェパード／ウォーカー／2巡目を売り出す",
+   "titleEn": "Pacers seek guard help and shooting; Sheppard, Walker and seconds available",
+   "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/13/indiana-pacers-are-seeking-deal-before-nba-trade-deadline-according-to-espn-shams-charania/93222744007/",
+   "teams": [
+    "IND"
+   ],
+   "summaryJa": "シャラニアによると、ペイサーズはガードの補強とシュート力を求めて市場で積極的に動いており、ベン・シェパード、ジャレース・ウォーカー、2巡目指名権を売り出している。期限時点でのチーム状況次第で判断が必要になるチームだとし、パスカル・シアカムの将来も鍵になると指摘した。",
+   "summaryEn": "According to Charania, the Pacers are active in the market looking for guard help and shooting, and are shopping Ben Sheppard, Jarace Walker and second-round picks. He described Indiana as a team that will have to make decisions based on where it stands at the deadline, and flagged Pascal Siakam's future as very key."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "76ersがエンビードの控えセンターを最優先で探す",
+   "titleEn": "76ers prioritize a backup center for Embiid",
+   "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-trade-plans-shams-backup-center/",
+   "teams": [
+    "PHI"
+   ],
+   "summaryJa": "シャラニアによると、76ersはトレード市場で積極的に動いており、最優先はジョエル・エンビードの控えセンターの獲得で、シューターの追加も検討している。サラリーを組み合わせて500万〜800万ドル規模の選手を狙うことができ、2巡目指名権に加えて1巡目資産も使える可能性があるという。具体的な獲得候補の名前は挙げられていない。",
+   "summaryEn": "According to Charania, the 76ers are active on the trade market, with a backup center behind Joel Embiid as the priority, and they could also look for a shooter. Philadelphia can combine salaries to pursue a player in the $5 million to $8 million range, with second-round picks and potentially first-round assets available. No specific targets were identified."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Windhorst／MacMahon",
+   "date": "2026-12-11",
+   "kind": "rumor",
+   "titleJa": "ペリカンズはザイオンを本人が要求しない限り動かさない",
+   "titleEn": "Pelicans won't move Zion unless he presses the issue",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/11/zion-williamson-likely-not-getting-traded-unless-he-presses-the-issue/93192886007/",
+   "teams": [
+    "NOP"
+   ],
+   "summaryJa": "マクマホンによると、ザイオン・ウィリアムソンが動く可能性への関心は高いものの、関係者の中で移籍を予想する声は聞かれないという。ジョー・デュマースはザイオンをトレードしたがっておらず、動くのは本人が強く要求した場合のみで、現時点でその兆候はないとしている。",
+   "summaryEn": "According to MacMahon, despite intrigue about whether Zion Williamson could be available, nobody he has talked to expects Williamson to be moved. He said Joe Dumars does not want to trade Williamson in any way, and the only way a move happens is if Williamson presses the issue — something he has given no indication of planning to do."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Bobby Marks",
+   "date": "2026-12-15",
+   "kind": "idea",
+   "titleJa": "全30チームの優先事項とTrade Lab提案",
+   "titleEn": "All 30 teams' priorities and Trade Lab proposals",
+   "url": "https://www.espn.ph/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "teams": [],
+   "summaryJa": "これは報道ではなく、ESPNのボビー・マークスによるトレード期限プレビュー企画で、全30チームを予想される動きの度合いから8つの階層に分け、各チームの優先事項・ターゲット・交渉に使える指名権資産を分析している。各チームにはESPNの「Trade Lab」による現実的なトレード提案が1つずつ添えられ、例えばネッツがサボニスを獲得する案や、ウォリアーズがポルジンギスと2027年1巡目（上位8位保護）でロペスとジョーンズJr.を得る案などが提示されている。",
+   "summaryEn": "This is not reporting but an ESPN trade-deadline preview by Bobby Marks, who sorts all 30 teams into eight tiers by expected activity and examines each franchise's top priorities, targets and draft assets. Every team preview includes one realistic proposal from ESPN's Trade Lab — for example, Brooklyn acquiring Domantas Sabonis, or Golden State landing Brook Lopez and Derrick Jones Jr. for Kristaps Porzingis and a top-eight-protected 2027 first-round pick."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "キャブスが不調ならアレンを放出候補に、ウォリアーズがポルジンギスの契約でトレード模索",
+   "titleEn": "Cavs could make Allen available if slump continues; Warriors explore Porzingis contract trades",
+   "url": "https://www.hoopshype.com/rumors/",
+   "teams": [
+    "CLE",
+    "GSW"
+   ],
+   "summaryJa": "シャラニアによると、キャブスの不調が続けば球団内部でも大きなロスター変更が必要になると理解されており、ミッチェルを軸に据えモーブリーも保持する中で、他球団はジャレット・アレンや他のロールプレーヤーに目を向けているという。ウォリアーズはクリスタプス・ポルジンギスの2000万ドル契約を使ったトレードの可能性を探るため再び電話をかけており、満了契約の獲得を優先しつつ、アンソニー・デイビスのような長期のサラリー負担を引き受けるかどうかが論点になっている。",
+   "summaryEn": "According to Charania, if the Cavaliers' slide continues, there is an internal understanding that major roster changes will have to come; with Donovan Mitchell as the building block and Evan Mobley kept, teams around the league are looking at Jarrett Allen and other role players ahead of Feb. 11. The Warriors, meanwhile, have been back on the phones exploring a trade using Kristaps Porzingis's $20 million contract, prioritizing an expiring contract while weighing whether to take on a longer-term salary commitment such as Anthony Davis."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ナゲッツがヨキッチ以外は不可侵でないと各チームに伝える",
+   "titleEn": "Nuggets tell teams only Jokic is untouchable",
+   "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-jamal-murray-trade-stance-shams/",
+   "teams": [
+    "DEN"
+   ],
+   "summaryJa": "シャラニアによると、ナゲッツはリーグ全体に対し、不可侵なのはニコラ・ヨキッチだけで、ジャマール・マレーも含め他の選手は協議の対象になり得ると明確に伝えている。ただしマレーへの要求価格は「天井知らず」で、球団は本来彼を放出したがっておらず、アーロン・ゴードンとキャム・ジョンソンが期限前に動く可能性のある選手として挙げられた。セカンドエプロン超えのナゲッツは、キャブスから得た2031年1巡目指名権を使ってヨキッチの周りのベンチを組み替えることもできるという。",
+   "summaryEn": "According to Charania, the Nuggets have made it clear around the league that Nikola Jokic is their only untouchable player, with Jamal Murray included among those open to discussion. The asking price for Murray would be sky-high, however, and Denver would not want to trade him; Aaron Gordon and Cameron Johnson were identified as players worth watching before the deadline. Operating above the second apron, Denver could also use the 2031 first-round pick it acquired from Cleveland to reshuffle the bench around Jokic."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Bobby Marks",
+   "date": "2026-12-16",
+   "kind": "idea",
+   "titleJa": "全30チームの期限前の優先事項とTrade Lab案",
+   "titleEn": "All 30 teams' deadline priorities and Trade Lab ideas",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "teams": [],
+   "summaryJa": "これは報道ではなく、ESPNのボビー・マークスによるトレード期限プレビュー企画で、全30チームを予想される動きの度合いから8つの階層に分け、各チームの優先事項・ターゲット・交渉に使える指名権資産を分析している。各チームにはESPNの「Trade Lab」による現実的なトレード提案が1つずつ添えられ、例えばネッツがサボニスを獲得する案や、ウォリアーズがポルジンギスと2027年1巡目（上位8位保護）でロペスとジョーンズJr.を得る案などが提示されている。",
+   "summaryEn": "This is not reporting but an ESPN trade-deadline preview by Bobby Marks, who sorts all 30 teams into eight tiers by expected activity and examines each franchise's top priorities, targets and draft assets. Every team preview includes one realistic proposal from ESPN's Trade Lab — for example, Brooklyn acquiring Domantas Sabonis, or Golden State landing Brook Lopez and Derrick Jones Jr. for Kristaps Porzingis and a top-eight-protected 2027 first-round pick."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-10",
+   "kind": "rumor",
+   "titleJa": "クリッパーズがブルック・ロペスに1巡目指名権を要求する",
+   "titleEn": "Clippers ask a first-round pick for Brook Lopez",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-lopez-j-smith-reid-pelicans-lively.html",
+   "teams": [
+    "LAC"
+   ],
+   "summaryJa": "クリッパーズはブルック・ロペスのトレード協議で1巡目指名権を求めており、好調なロペスには複数チームの関心が見込まれるという。ただし38歳で920万ドルの満了契約のため、獲得側にとって短期レンタルになりかねず、1巡目を引き出すのは難しいとみられる。カワイ・レナード絡みのサラリーキャップ違反で1巡目5本を剥奪されたクリッパーズは、ベテランを指名権資産に換える意欲が高いと受け止められている。",
+   "summaryEn": "The Clippers are asking for a first-round pick in trade talks for Brook Lopez, with numerous teams expected to be interested in the center amid his strong start. At 38 on a $9.2 million expiring deal, however, Lopez could be a short-term rental, making a first-rounder hard to extract. After being docked five first-round picks in the Kawhi Leonard salary-cap circumvention case, the Clippers are perceived as highly motivated to move veterans for draft assets."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "76ersがアンソニー・デイビス市場で注視すべきチームになる",
+   "titleEn": "76ers a team to watch for Anthony Davis",
+   "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
+   "teams": [
+    "PHI"
+   ],
+   "summaryJa": "76ersはアンソニー・デイビス獲得を注視すべきチームに加わったが、5850万ドルのデイビスを取るには5800万ドルのジョエル・エンビードを出す必要がほぼ避けられないという。ウィザーズはエンビードの契約を引き受ける対価として少なくとも1巡目2本を求めるとみられる一方、76ersが動かせる1巡目はステピエン・ルール上2033年分だけだ。デイビス本人は来季6280万ドルのプレーヤーオプションを新たな複数年延長に置き換えることを望んでいるとされる。",
+   "summaryEn": "The 76ers have joined the teams to watch for Anthony Davis, but acquiring his $58.5 million cap hit would likely require sending out Joel Embiid at $58 million. Washington is believed to want at least two first-round picks to take on Embiid's contract, while Philadelphia can currently move only its 2033 first-rounder under the Stepien rule. Davis reportedly prefers replacing his $62.8 million player option for next season with a new multiyear extension."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "キングスがアーロン・ゴードンに関心を登録する",
+   "titleEn": "Kings register interest in Aaron Gordon",
+   "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
+   "teams": [
+    "SAC",
+    "DEN"
+   ],
+   "summaryJa": "キングスはパワーフォワード補強の一環として、ナゲッツのアーロン・ゴードンに関心を示したチームの一つだという。ただしデンバーが長年先発を務めるゴードンを放出するかは不明で、第2エプロン超過下ではドマンタス・サボニスの4550万ドルを引き取る可能性も低いとみられる。ナゲッツは2月11日の期限前に何らかの動きをすると見られているが、ゴードンら先発級の放出ではなく、第2エプロン回避と税負担軽減のための小規模な取引にとどまる可能性もある。",
+   "summaryEn": "The Kings are among the teams that have expressed interest in Nuggets forward Aaron Gordon as Sacramento looks to upgrade at power forward. It is unclear how open Denver is to moving its longtime starter, and operating above the second apron makes taking on Domantas Sabonis' $45.5 million cap hit unlikely. The Nuggets are expected to make a move before the February 11 deadline, but it could be a smaller deal to get below the second apron and cut their tax bill rather than trading a starter like Gordon."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-11-25",
+   "kind": "rumor",
+   "titleJa": "ラプターズ／ウォリアーズ／ホークスがデイビスが市場に出れば動く",
+   "titleEn": "Raptors, Warriors and Hawks would move if Davis hits the market",
+   "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers",
+   "teams": [
+    "TOR",
+    "GSW",
+    "ATL"
+   ],
+   "summaryJa": "アンソニー・デイビスは移籍を推し進めておらず、ウィザーズがプレーオフ圏を争えるようなら放出に動かない可能性もあるという。デイビスが市場に出る場合に注目すべきチームとして、ラプターズ、ウォリアーズ、ホークスが挙げられている。話し合いの本格化は期限直前になるとみられ、現時点では市場入り自体が確定していない段階だ。",
+   "summaryEn": "Anthony Davis is not pushing for a move, and the Wizards may not look to deal him if they look like a playoff team. If Davis does become available, the Raptors, Warriors and Hawks are the teams to keep an eye on. The conversation is expected to happen close to the trade deadline, so his availability is not yet settled."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-12",
+   "kind": "rumor",
+   "titleJa": "ペリカンズがハーブ・ジョーンズとマサリンを強い候補として残す",
+   "titleEn": "Pelicans keep Herb Jones and Mathurin as strong candidates",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-pelicans-sabonis-reid-knueppel-sharpe.html",
+   "teams": [
+    "NOP"
+   ],
+   "summaryJa": "マイケル・ポーターJr.の獲得はペリカンズの方針を変えておらず、ハーブ・ジョーンズとベネディクト・マサリンは引き続き有力なトレード候補だという。ペリカンズはポーターのシュートがザイオン・ウィリアムソンのインサイド中心のプレーと噛み合うとみており、ザイオン中心のチーム作りへの姿勢も変わっていない。",
+   "summaryEn": "Acquiring Michael Porter Jr. has not changed the Pelicans' plans, with Herbert Jones and Bennedict Mathurin both remaining strong trade candidates. New Orleans views Porter's shooting as an ideal complement to Zion Williamson's interior-oriented game and remains committed to building around Williamson."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-07",
+   "kind": "rumor",
+   "titleJa": "ラプターズがロペスとターナーをセンター候補に入れる",
+   "titleEn": "Raptors list Lopez and Turner as center targets",
+   "url": "https://heavy.com/sports/nba/toronto-raptors/myles-turner-raptors-list-trade-targets/",
+   "teams": [
+    "TOR"
+   ],
+   "summaryJa": "ラプターズはセンター補強候補のリストにマイルズ・ターナーを入れており、ブルック・ロペスにも関心を示しているという。ただしターナーは右膝MCL捻挫で約6週間の離脱が見込まれるため、近い時期の取引は難しいとされる。ヤコブ・ポエルトルとの交換案も考えられるが、両者の契約は似た水準で他チームには魅力が薄く、ターナーのフロアスペーシングは健康ならトロントのオフェンスに合うとみられている。",
+   "summaryEn": "The Raptors have Myles Turner on their list of big men under consideration as they look to upgrade at center, and they are also interested in Brook Lopez. A deal soon is unlikely, though, because Turner is expected to miss about six weeks with a sprained MCL in his right knee. A Jakob Poeltl-for-Turner swap could be assembled since their contracts are similar and regarded as unappealing, and a healthy Turner's floor spacing would fit Toronto's offense better than Poeltl."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ペイサーズ／ニックス／ネッツ／バックスの期限前の動き",
+   "titleEn": "Pacers, Knicks, Nets and Bucks before the deadline",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-pacers-knicks-murphy-bucks-konchar.html",
+   "teams": [
+    "IND",
+    "NYK",
+    "BKN",
+    "MIL"
+   ],
+   "summaryJa": "ペイサーズは今季パスカル・シアカムとアンドリュー・ネムハードへのオファーを受ける見込みはないとされ、放出可能とみられるジャレース・ウォーカーとベン・シェパード（合計1350万ドル）に2巡目指名権を付けて、プレーオフ経験のあるウイング獲得を検討しているという。ニックスはセンター補強を模索し、マイルズ・マクブライドとパコム・ダディエが有力な放出候補でタイラー・コレックは手放したくない一方、ネッツはトレイ・マーフィー3世を再建計画の長期的な柱と位置づけている。バックスは期限前に積極的に動く意向で、タイラー・ヒーロー（3300万ドル）やカイル・クーズマ（2050万ドル）を含む7700万ドル超の満了契約を抱えている。",
+   "summaryEn": "The Pacers do not expect to field trade offers for Pascal Siakam or Andrew Nembhard this season, while Jarace Walker and Ben Sheppard — earning a combined $13.5 million — are considered available and could be packaged with second-round picks for a playoff-tested wing. The Knicks are exploring adding a center, with Miles McBride and Pacome Dadiet their most likely trade candidates and a reluctance to part with Tyler Kolek, while the Nets insist Trey Murphy III is part of their rebuilding plan as a long-term piece. The Bucks intend to be active before the deadline and hold over $77 million in expiring contracts, including Tyler Herro ($33 million) and Kyle Kuzma ($20.5 million)."
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-09",
+   "kind": "rumor",
+   "titleJa": "キングスがジュリアス・ランドルに関心を持つ",
+   "titleEn": "Kings interested in Julius Randle",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/09/sacramento-interested-in-julius-randle/93167162007/",
+   "teams": [
+    "SAC",
+    "MIN"
+   ],
+   "summaryJa": "キングスがジュリアス・ランドルに関心を持っていると、マイケル・スコットがSiriusXM NBAの番組で触れた内容として報じられている。記事では具体的なオファーや協議の枠組み、見返りの条件までは示されておらず、関心の段階にとどまる。",
+   "summaryEn": "The Kings have interest in Julius Randle, according to Michael Scotto, as noted on SiriusXM NBA's \"Deals and Dunks\" show. The item gives no specific offer, framework or asking price, so it remains at the interest stage."
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "ネッツがジョーダン・プールの満了契約を期限前に再放出する可能性がある",
+   "titleEn": "Nets could flip Jordan Poole's expiring deal before the deadline",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/14/nets-could-flip-jordan-pooles-expiring-contract-before-february-trade-deadline/93228296007/",
+   "teams": [
+    "BKN"
+   ],
+   "summaryJa": "マイケル・スコットは、満了契約のジョーダン・プールがネッツに長期的に残るとは考えにくく、2月の期限前に再びトレードされる可能性があると述べている。獲得のタイミング上、期限前にプールの契約を再集約して取引に使える点が偶然ではないとみており、それが理想的なシナリオだとしている。ただし実際に成立するかは未定だと留保している。",
+   "summaryEn": "Michael Scotto said he would be surprised if Jordan Poole, on an expiring contract, stays with the Nets long term, and that Poole could be flipped again before the February deadline. Scotto noted the timing allows Poole's deal to be reaggregated and used in a trade before the deadline, calling that the ideal scenario. Whether it actually happens, he added, remains to be seen."
+  },
+  {
+   "media": "Hoops Rumors",
+   "reporter": "Fischer発",
+   "date": "2026-11-25",
+   "kind": "rumor",
+   "titleJa": "ナゲッツがジーク・ナジを放出する機会を探す",
+   "titleEn": "Nuggets explore moving Zeke Nnaji",
+   "url": "https://www.hoopsrumors.com/2026/11/nuggets-notes-nnaji-jones-porter-nembhard-jokic.html",
+   "teams": [
+    "DEN"
+   ],
+   "summaryJa": "ナゲッツは今季750万ドル、2027-28に750万ドルの選手オプションが付くジーク・ナジの放出先を今も探していると、ジェイク・フィッシャーが報じた。ただし唯一トレード可能な1巡目指名権であるキャブス由来の2031年指名権をナジ絡みの取引に含めることには消極的で、次の大きな補強用に温存したい考えのため、シーズン中の取引はより小規模になる見通しだという。",
+   "summaryEn": "The Nuggets continue to explore trade opportunities involving Zeke Nnaji, who makes $7.5 million this season and holds a $7.5 million player option for 2027-28, according to Jake Fischer. Denver is reluctant to include Cleveland's 2031 first-round pick — its lone tradable first-rounder — in a Nnaji deal, preferring to save it for a more significant move, so any in-season trade is expected to be more modest."
+  },
+  {
+   "media": "Hoops Rumors",
+   "reporter": "Stein発",
+   "date": "2026-11-21",
+   "kind": "rumor",
+   "titleJa": "レイカーズが期限前に積極的に動き、控えセンターを探す",
+   "titleEn": "Lakers to be active before the deadline, seek a backup center",
+   "url": "https://www.hoopsrumors.com/2026/11/pelinka-lakers-will-be-active-before-trade-deadline.html",
+   "teams": [
+    "LAL"
+   ],
+   "summaryJa": "レイカーズのロブ・ペリンカは、2月11日のトレード期限前に補強へ「積極的に動く」と明言し、14勝3敗の好スタートでも現戦力で満足していない姿勢を示した。チームは第1エプロンでハードキャップ下にあり、残る指名権資産も1巡目スワップと2巡目3本に限られる中、記事はドンチッチ、リーブス、ケスラーを補う影響力のあるフォワードの獲得が狙いになり得るとみている。",
+   "summaryEn": "Lakers president Rob Pelinka said the team will be \"active\" before the Feb. 11 trade deadline, signaling that even a 14-3 start has not satisfied him with the current roster. Los Angeles is hard-capped at the first apron with limited remaining draft assets — a first-round pick swap and three second-rounders — and the article suggests an impactful forward to complement Luka Doncic, Austin Reaves and Walker Kessler could be the target."
+  },
+  {
+   "media": "NBC Sports",
+   "reporter": "Kurt Helin",
+   "date": "2026-12-11",
+   "kind": "rumor",
+   "titleJa": "ホークス／ウォリアーズ／ラプターズ／ブレイザーズ／ピストンズがデイビスに関心",
+   "titleEn": "Hawks, Warriors, Raptors, Blazers and Pistons interested in Davis",
+   "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
+   "teams": [
+    "ATL",
+    "GSW",
+    "TOR",
+    "POR",
+    "DET"
+   ],
+   "summaryJa": "ワシントンがアンソニー・デイビスの放出を表明したわけでも、本人が移籍を求めたわけでもないが、ホークス、ウォリアーズ、ラプターズ、ブレイザーズが関心を示すチームとして挙がり、ピストンズも関心を持つとSNYのイアン・ベグリーが伝えた。今季5850万ドル、来季6280万ドルの選手オプションという高額契約に加え、次期契約の年数と金額が取引の最大の論点になるとみられている。",
+   "summaryEn": "Washington has not said it wants to trade Anthony Davis and Davis has not asked to be moved, but Atlanta, Golden State, Toronto and Portland have been linked with interest, and SNY's Ian Begley reported Detroit would also be interested. Beyond his $58.5 million salary this season and $62.8 million player option next season, the length and value of his next contract are seen as the central issue in any deal."
+  },
+  {
+   "media": "Sports Illustrated",
+   "reporter": "",
+   "date": "2026-12-14",
+   "kind": "idea",
+   "titleJa": "キングス⇄バックス7選手の交換案",
+   "titleEn": "Seven-player Kings-Bucks swap idea",
+   "url": "https://www.si.com/nba/kings/onsi/nba-trade-idea-revamps-kings-and-bucks-in-seven-player-swap",
+   "teams": [
+    "SAC",
+    "MIL"
+   ],
+   "summaryJa": "Sports Illustratedの提案では、キングスがマイルズ・ターナー、カイル・クーズマ、AJグリーン、ハイメ・ハケスJr.を受け取り、バックスがドマンタス・サボニス、デアンドレ・ハンター、アレックス・カラバンとスパーズ由来の2027年1巡目指名権を受け取る7選手の交換案が示された。キングスはサボニスの長期契約から離れてシュート力のあるビッグと若手ウイングを得て、バックスはターナーらの契約を整理しつつリバウンドとプレーメイクで若手中心の編成を支える狙いと説明されている。これは報道ではなくメディアのトレード案である。",
+   "summaryEn": "In this Sports Illustrated proposal, Sacramento would receive Myles Turner, Kyle Kuzma, AJ Green and Jaime Jaquez Jr., while Milwaukee would get Domantas Sabonis, De'Andre Hunter, Alex Karaban and San Antonio's 2027 first-round pick in a seven-player swap. The idea is framed as the Kings moving off Sabonis' long-term money for a floor-spacing big and a young wing, while the Bucks shed the Turner and Green deals and add rebounding and playmaking to support their young core. This is a media trade idea, not a report of talks."
+  },
+  {
+   "media": "USA Today",
+   "reporter": "",
+   "date": "2026-12-15",
+   "kind": "idea",
+   "titleJa": "デイビス／カイリー／ヒーロー／サボニスらの移籍予測",
+   "titleEn": "Trade predictions: Davis, Kyrie, Herro, Sabonis and more",
+   "url": "https://www.usatoday.com/story/sports/nba/2026/12/15/nba-trade-predictions-2027-deadline-anthony-davis/93229013007/",
+   "teams": [
+    "DAL",
+    "MIL",
+    "SAC"
+   ],
+   "summaryJa": "USA Todayの期限前予測では、アンソニー・デイビス、タイラー・ヒーロー、ナズ・リードは移籍すると予想された一方、カイリー・アービング、ドマンタス・サボニス、ジャレット・アレン、ダリアス・ガーランドは残留とみられた。デイビスは新契約交渉が進んでいないこと、ヒーローは再建中のバックスで今夏FAになることが理由に挙げられ、サボニスは来季4800万ドル規模の契約が移籍の障壁になるとされた。これは取材報道ではなく同紙の予測である。",
+   "summaryEn": "USA Today's deadline predictions have Anthony Davis, Tyler Herro and Naz Reid being traded, while Kyrie Irving, Domantas Sabonis, Jarrett Allen and Darius Garland are expected to stay. The reasoning cites the lack of extension talks for Davis, Herro's impending free agency amid Milwaukee's rebuild, and Sabonis' roughly $48 million salary next season as a barrier to a deal. These are the outlet's predictions, not reporting of active talks."
+  },
+  {
+   "media": "Milwaukee Journal Sentinel",
+   "reporter": "Jim Owczarski",
+   "date": "2026-11-03",
+   "kind": "rumor",
+   "titleJa": "バックスが断れないオファーならヒーローを放出し得る",
+   "titleEn": "Bucks could move Herro for an offer they can't refuse",
+   "url": "https://www.jsonline.com/story/sports/nba/bucks/2026/11/03/tyler-herro-on-impending-free-agency-contract-extension-want-to-be-here-in-milwaukee/92521031007/",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "今季限りで契約が切れるタイラー・ヒーローは、2027年1月になれば最大4年・約2億2260万ドルの延長契約が可能になる一方、本人はミルウォーキー残留を希望すると語った。記事は、オールスター級の選手が満了間近の契約でいるため、2月の期限までにバックスが断れないオファーを受ける可能性もあると指摘しており、延長が成立してもオフの移籍市場で選択肢が増えるだけの場合もあるとしている。",
+   "summaryEn": "Tyler Herro, whose contract expires after this season, becomes eligible in January 2027 for an extension of up to four years and about $222.6 million, and he said he wants to stay in Milwaukee. The article notes that an All-Star-level player on an expiring deal could draw an offer the Bucks can't refuse by the February deadline, and that even an extension might simply give Milwaukee more options on the offseason trade market."
+  },
+  {
+   "media": "Chicago Sun-Times",
+   "reporter": "Joe Cowley",
+   "date": "2026-11-28",
+   "kind": "rumor",
+   "titleJa": "ブルズがケイレブ・ウィルソン以外の全員を放出可能とみなす",
+   "titleEn": "Bulls view everyone but Caleb Wilson as available",
+   "url": "https://www.bleachernation.com/bulls/2026/11/28/bulls-caleb-lonzo/",
+   "teams": [
+    "CHI"
+   ],
+   "summaryJa": "Chicago Sun-Timesのジョー・カウリーは、ブルズではケイレブ・ウィルソン以外の全員が最終的に放出され得ると伝えた。記事はブルズがトレード可能な資産を多く抱えていると位置づけているが、具体的な交渉相手や放出候補の選手名までは挙げていない。",
+   "summaryEn": "Joe Cowley of the Chicago Sun-Times reported that everyone on the Bulls other than Caleb Wilson could eventually be moved. The piece describes Chicago as loaded with tradeable assets, but it does not name specific trade partners or individual players being shopped."
+  },
+  {
+   "media": "The Salt Lake Tribune",
+   "reporter": "Shreyas Laddha",
+   "date": "2026-12-10",
+   "kind": "rumor",
+   "titleJa": "ジャズがトレ・ジョーンズ／ジェイレン・スミス／ディアン／ハケスJr.／デミンに関心",
+   "titleEn": "Jazz interested in Tre Jones, Jalen Smith, Dieng, Jaquez Jr. and Demin",
+   "url": "https://www.hoopsrumors.com/2026/12/jazz-reportedly-interested-in-jaime-jaquez-egor-demin-others.html",
+   "teams": [
+    "UTA"
+   ],
+   "summaryJa": "ジャズはトレ・ジョーンズ、ジェイレン・スミス、ウスマン・ディアン、ハイメ・ハケスJr.、エゴール・デミンら複数選手に程度の差はあれ関心を示していると、The Salt Lake Tribuneのシュレイヤス・ラッダが報じた。チーム関係者によれば最大の補強ポイントはボールハンドラーとつなぎ役のウイングで、先月にはジョーンズとアイザイア・コリアーを軸とするブルズとの協議があったものの、ブルズはジャズのオファーに関心を示さなかったという。",
+   "summaryEn": "The Jazz have expressed varying levels of interest in several players, including Tre Jones, Jalen Smith, Ousmane Dieng, Jaime Jaquez Jr. and Egor Demin, according to Shreyas Laddha of The Salt Lake Tribune. Team sources cited ball-handlers and connective wings as Utah's biggest needs, and the Jazz reportedly discussed a Jones-for-Isaiah Collier framework with Chicago last month, but the Bulls were not interested in Utah's offer."
+  },
+  {
+   "media": "cleveland.com",
+   "reporter": "Chris Fedor",
+   "date": "2026-12-14",
+   "kind": "rumor",
+   "titleJa": "他球団がモブリー／アレン／ミッチェルを問い合わせ、キャブスはモブリーを拒否",
+   "titleEn": "Teams ask about Mobley, Allen and Mitchell; Cavs keep rejecting Mobley",
+   "url": "https://www.talkbasket.net/234069-cavaliers-draw-trade-interest-in-mobley-allen-and-mitchell",
+   "teams": [
+    "CLE"
+   ],
+   "summaryJa": "他球団はエバン・モブリー、ジャレット・アレン、ドノバン・ミッチェルへの関心をキャブスに伝えているが、クリーブランドはモブリーに関する問い合わせを繰り返し拒否していると、cleveland.comのクリス・フェーダーが報じた。アレンはより現実的な候補とされるものの、戦力の明確な上積みになる見返りが見つかっておらず、キャブスは第1エプロンのハードキャップとトレード可能な1巡目指名権の不在で柔軟性も限られている。",
+   "summaryEn": "Rival teams have inquired about Evan Mobley, Jarrett Allen and Donovan Mitchell, but Cleveland has repeatedly rejected inquiries about Mobley, according to Chris Fedor of cleveland.com. Allen is viewed as the more realistic candidate, yet the Cavaliers have rebuffed interest because no package offering a tangible upgrade has emerged, and their flexibility is limited by the first-apron hard cap and a lack of tradable first-round picks."
+  },
+  {
+   "media": "Detroit Free Press",
+   "reporter": "Omari Sankofa II",
+   "date": "2026-12-14",
+   "kind": "idea",
+   "titleJa": "ピストンズが検討すべき6案（デイビス／ランドル／ヒーロー他）",
+   "titleEn": "Six moves the Pistons should consider",
+   "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/14/detroit-pistons-nba-trade-deadline-6-moves/93225321007/",
+   "teams": [
+    "DET"
+   ],
+   "summaryJa": "Detroit Free Pressは、得点力とセンター層の厚みを補うためピストンズが検討すべき6案として、アンソニー・デイビス、ジュリアス・ランドル、タイラー・ヒーロー、ノーマン・パウエル、ナズ・リード、ブルック・ロペスの獲得を挙げた。例えばデイビス案ではジョン・コリンズ、ダンカン・ロビンソン、ケビン・ハーター、ロン・ホランド2世と2028年1巡目指名権（上位8位保護）の放出が想定され、高額な次期契約と負傷歴のリスクも指摘されている。これらは実際の協議の報道ではなく、同紙による提案である。",
+   "summaryEn": "The Detroit Free Press listed six moves the Pistons should consider to add scoring and center depth: Anthony Davis, Julius Randle, Tyler Herro, Norman Powell, Naz Reid and Brook Lopez. Its Davis proposal, for example, would send out John Collins, Duncan Robinson, Kevin Huerter, Ron Holland II and a top-eight-protected 2028 first-round pick, with Davis' next contract and injury history flagged as major risks. These are the paper's proposals, not reports of actual talks."
+  },
+  {
+   "media": "SNY",
+   "reporter": "Ian Begley",
+   "date": "2026-12-16",
+   "kind": "rumor",
+   "titleJa": "ニックスがスミス／ロペス／ダン／ミッシ候補に接触",
+   "titleEn": "Knicks contact teams about Smith, Lopez, Dunn and Missi",
+   "url": "https://www.hoopsrumors.com/2026/12/jalen-smith-brook-lopez-among-players-on-knicks-radar.html",
+   "teams": [
+    "NYK"
+   ],
+   "summaryJa": "ニックスはセンターとガードの補強先を探して複数チームと接触しており、ブルズのジェイレン・スミス、クリッパーズのブルック・ロペスとクリス・ダン、ペリカンズのイーブ・ミッシが候補に挙がっているとSNYのイアン・ベグリーが報じた。話したチームの少なくとも1つはニックスの姿勢を「積極的」と評し、スミス、ロペス、ダンはいずれも今季終了後に契約が切れるため、市場に出れば強い関心を集めるとみられている。",
+   "summaryEn": "The Knicks have contacted multiple teams while searching for upgrades at center and guard, with Chicago's Jalen Smith, the Clippers' Brook Lopez and Kris Dunn, and New Orleans' Yves Missi on their radar, according to SNY's Ian Begley. At least one team that spoke with New York described the Knicks as aggressive, and Smith, Lopez and Dunn are all on expiring contracts who would be expected to draw robust markets if made available."
+  },
+  {
+   "media": "The Consensus",
+   "reporter": "",
+   "date": "2026-12-15",
+   "kind": "rumor",
+   "titleJa": "76ers／ペイサーズ／ウルブズ／キャブス／クリッパーズ／マジック／ナゲッツの市場動向",
+   "titleEn": "Market watch: 76ers, Pacers, Timberwolves, Cavaliers, Clippers, Magic and Nuggets",
+   "url": "https://theconsensus.substack.com/p/league-confidential-december-15-trade",
+   "teams": [
+    "PHI",
+    "IND",
+    "MIN",
+    "CLE",
+    "LAC",
+    "ORL",
+    "DEN"
+   ],
+   "summaryJa": "76ersは控えセンターを最優先に500万〜800万ドル規模の補強を狙い、デイロン・シャープ、ジェイレン・スミス、ポール・リード、イーブ・ミッシに関心を示す一方、ペイサーズはジャレイス・ウォーカー、ベン・シェパード、指名権を材料にシューターを探し、AJグリーンの名前も内部で出たとされる。ウルブズではテレンス・シャノンJr.が放出候補とみられ、キャブスはナズ・リードへの過去の関心はあるものの実際の協議はなく、ペイトン・ワトソン、ジャレット・アレン、クレイグ・ポーターJr.が候補に挙がり、クリッパーズは八村塁ら主力ロールプレーヤーへの関心に対し指名権の獲得を狙っている。マジックはパオロ・バンケロやフランツ・ワグナーを巡る慌てた動きは見込まれず、ナゲッツはニコラ・ヨキッチ以外は耳を傾ける構えで、ジャマール・マレーには大きな対価が必要な一方、スターターではアーロン・ゴードンが最も移籍しやすく、第2エプロンを下回る動きも予想されている。",
+   "summaryEn": "Philadelphia is prioritizing a backup center in the $5-8 million range, with interest in Day'Ron Sharpe, Jalen Smith, Paul Reed and Yves Missi, while Indiana is shopping Jarace Walker, Ben Sheppard and draft capital for shooting and has discussed AJ Green internally. Terrance Shannon Jr. is viewed as a legitimate trade candidate in Minnesota; Cleveland has past interest in Naz Reid but no real discussions, with Peyton Watson, Jarrett Allen and Craig Porter Jr. mentioned as candidates; and the Clippers are seeking draft capital amid interest in Rui Hachimura and other high-value role players. Orlando is not expected to make a panic move involving Paolo Banchero or Franz Wagner, while Denver will listen on virtually everyone except Nikola Jokic — a huge haul would be needed for Jamal Murray, Aaron Gordon is the most likely starter to move, and the Nuggets are expected to explore getting below the second apron."
+  },
+  {
+   "media": "The Athletic",
+   "reporter": "William Guillory",
+   "date": "2026-12-19",
+   "kind": "idea",
+   "titleJa": "ロケッツが動くならカペラ放出が最有力との見立て、デュラント／シェングン／トンプソンは不可侵",
+   "titleEn": "Capela viewed as most likely Rocket to be dealt; Durant, Sengun and Thompson untouchable",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-rockets-cisse-nunez-alvarado.html",
+   "teams": [
+    "HOU"
+   ]
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Tim MacMahon",
+   "date": "2026-12-19",
+   "kind": "rumor",
+   "titleJa": "クリッパーズのストルース／ロペス／ディックが放出候補のまま、ロペスに強い関心",
+   "titleEn": "Clippers' Strus, Lopez and Dick remain available, Lopez drawing significant interest",
+   "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-trade-gordon-griffin-wagler-beal-more.html",
+   "teams": [
+    "LAC"
+   ],
+   "summaryJa": "クリッパーズではマックス・ストルース、ブルック・ロペス、グレイディ・ディックが引き続きトレード協議で放出可能な選手に含まれ、ベテランセンターのロペスには強い関心が寄せられているとESPNのティム・マクマホンが報じた。クリッパーズは放出可能な選手全員について1巡目指名権を求めていると他チーム関係者は見ており、その対価を得るにはサラリーを引き受ける形が必要になる可能性も指摘されている。",
+   "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain among the Clippers available in trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives say the Clippers have told teams they want first-round picks for all of their available players, and that taking on salary may be the only way to secure that return."
+  },
+  {
+   "media": "Yahoo Sports",
+   "reporter": "Harrison Hamm",
+   "date": "2026-12-19",
+   "kind": "idea",
+   "titleJa": "ウィザーズがアンソニー・デイビス放出で得るべき対価をYahooが分析",
+   "titleEn": "What the Wizards need in an Anthony Davis trade",
+   "url": "https://sports.yahoo.com/nba/articles/wizards-anthony-davis-trade-114209146.html",
+   "teams": [
+    "WAS"
+   ]
+  },
+  {
+   "media": "NBA on Prime",
+   "reporter": "Chris Haynes",
+   "date": "2026-12-20",
+   "kind": "rumor",
+   "titleJa": "ニックスはブランソン／タウンズ以外放出可能、控えビッグ／控えPG／得点型ウイングを探す",
+   "titleEn": "Knicks make everyone but Brunson and Towns available, seek backup big, backup PG and scoring wing",
+   "url": "https://basketball.realgm.com/wiretap/288948/Knicks-Open-To-Trading-Anyone-But-Jalen-Brunson-Karl-Anthony-Towns",
+   "teams": [
+    "NYK"
+   ],
+   "summaryJa": "ニックスはジェイレン・ブランソンとカール＝アンソニー・タウンズ以外の全選手の放出に応じると周知し、控えビッグ、控えポイントガード、得点型ウイングを探しているとクリス・ヘインズがNBA on Primeで伝えた。ニックスは第2エプロンまで80万ドル強しか余裕がなく、意味のある取引にはOG・アヌノビー、ミカル・ブリッジス、ジョシュ・ハートのいずれかを出す必要があるとみられている。",
+   "summaryEn": "The Knicks have let it be known that everyone except Jalen Brunson and Karl-Anthony Towns is available, and they are looking for a backup big, a backup point guard and a scoring wing, Chris Haynes reported on NBA on Prime. New York sits just over $800,000 below the second apron, so a meaningful deal would likely require trading one of OG Anunoby, Mikal Bridges or Josh Hart."
+  },
+  {
+   "media": "New York Post",
+   "reporter": "Brian Lewis",
+   "date": "2026-12-20",
+   "kind": "idea",
+   "titleJa": "ネッツはマジックのジェイレン・サッグス／アンソニー・ブラック獲得を検討しうるとの見方",
+   "titleEn": "Nets could look to trade for Magic's Jalen Suggs or Anthony Black, or pursue Black in free agency",
+   "url": "https://www.hoopsrumors.com/2026/12/new-york-notes-brown-knicks-trade-targets-mcbride-nets-trade-targets-murphy.html",
+   "teams": [
+    "BKN",
+    "ORL"
+   ],
+   "summaryJa": "これは報道ではなく、ニューヨーク・ポストのブライアン・ルイスによる見立てで、マジックは残り3年契約のジェイレン・サッグスを放出するか、制限付きFAになるアンソニー・ブラックを失うリスクを負うかの判断を迫られるというリーグ内の見方を紹介している。そのうえでルイスは、ネッツが若いバックコートを補強するためどちらかのトレードを検討するか、来夏にブラックへオファーシートを出す可能性があると推測した。",
+   "summaryEn": "This is speculation rather than reporting: Brian Lewis of the New York Post cited a prevailing sense around the league that Orlando may have to trade Jalen Suggs, who has three years left on his contract, or risk losing restricted free agent Anthony Black. Lewis speculated that Brooklyn could look to trade for either guard to fortify its young backcourt or extend an offer sheet to Black next summer."
+  },
+  {
+   "media": "Sports Illustrated",
+   "reporter": "Sahal Arwo",
+   "date": "2026-12-20",
+   "kind": "idea",
+   "titleJa": "ブレイザーズがシェイドン・シャープ／ロバート・ウィリアムズ3世／1巡目指名権でOG・アヌノビーを獲得する案",
+   "titleEn": "Blazers land OG Anunoby for Shaedon Sharpe, Robert Williams III and a first-round pick in trade idea",
+   "url": "https://www.si.com/nba/trailblazers/onsi/blazers-land-og-anunoby-in-intriguing-trade-idea",
+   "teams": [
+    "POR",
+    "NYK"
+   ],
+   "summaryJa": "これはSports Illustratedの提案で、ブレイザーズがシェイドン・シャープ、ロバート・ウィリアムズ3世、プロテクトなし1巡目指名権を出し、ニックスからOG・アヌノビーと2巡目指名権を得る案である。提案では、アヌノビーが薄いフロントコートを補いデイミアン・リラードとの関係もプラスになる一方、ニックスはサラリーを減らして若返りと将来資産を得られるとしつつ、他チームとの競合やブレイザーズのセンター層に穴が空く点が課題とされている。",
+   "summaryEn": "This is a Sports Illustrated trade idea in which Portland sends Shaedon Sharpe, Robert Williams III and an unprotected first-round pick to New York for OG Anunoby and a second-round pick. The proposal argues Anunoby would bolster the Blazers' thin frontcourt and has a strong relationship with Damian Lillard, while the Knicks would shed salary, get younger and add a future asset, though competing bids and a hole at center for Portland are noted as concerns."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-20",
+   "kind": "rumor",
+   "titleJa": "ウィザーズがデイビスを巡る新たな問い合わせを受ける、協議は初期段階で2月まで長引く可能性／セルティックスも関心",
+   "titleEn": "Wizards field new Anthony Davis trade calls, talks preliminary and could stretch into February; Celtics also interested",
+   "url": "https://fastbreakjournal.com/washington-wizards-anthony-davis-new-trade-calls-february-return/",
+   "teams": [
+    "WAS",
+    "BOS"
+   ],
+   "summaryJa": "ウィザーズは今週、アンソニー・デイビスに関する新たなトレード問い合わせを複数受けたが、協議はいずれも初期段階で、2月のトレード期限近くまで長引く可能性があるとジェイク・フィッシャーが報じた。ウィザーズはルーキーのAJディバンツァの成長を助ける人格面で信頼できるベテランを優先し、必要な指名権は引き受ける将来サラリー次第とされ、デイビスの意向や次の契約に応じる勝てるチームへの移籍を代理人のリッチ・ポールと連携して探る構えだという。",
+   "summaryEn": "The Wizards fielded a new wave of Anthony Davis trade calls this week, but all of the conversations remain preliminary and the process could stretch into February, Jake Fischer reported. Washington is prioritizing high-character veterans who can help rookie AJ Dybantsa grow, with the draft compensation depending on the future money it would take on, and it wants to work with Davis' agent Rich Paul to place him with a winning team open to his next contract."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-20",
+   "kind": "rumor",
+   "titleJa": "バックスがライアン・ロリンズへのかなりのトレード関心を受け続ける、2027-28の400万ドル・プレーヤーオプションは破棄見込み",
+   "titleEn": "Bucks continue to receive considerable trade interest in Ryan Rollins; $4M player option for 2027-28 expected to be declined",
+   "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "バックスのライアン・ロリンズにはリーグ内でかなりのトレード関心が寄せ続けられ、2月11日の期限前に長期保有を狙うチームが獲得を試みるとジェイク・フィッシャーが見ている。ロリンズは2027-28の400万ドル・プレーヤーオプションを破棄する見込みで、その場合は6月30日に無制限FAとなるため、バックスは見返りなく失うことを避けたい考えだとされる。",
+   "summaryEn": "Bucks guard Ryan Rollins continues to draw considerable trade interest, and teams are expected to try to acquire him before the Feb. 11 deadline with an eye toward keeping him long term, according to Jake Fischer. Rollins is expected to decline his $4 million player option for 2027-28, which would make him an unrestricted free agent on June 30, and Milwaukee would not want to lose him for nothing."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-20",
+   "kind": "rumor",
+   "titleJa": "ウォリアーズの理想は来夏にデイビス／ヨキッチ／タウンズ級のスター・ビッグ獲得、ポルジンギス保持の可能性も／ホークスはデイビス陣営に強い魅力、ラプターズはレナード手術で後退か",
+   "titleEn": "Warriors' dream is adding a star big like Davis, Jokic or Towns next summer, possibly retaining Porzingis; Hawks hold strong appeal to Davis' camp, Raptors unlikely after Leonard surgery",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+   "teams": [
+    "GSW",
+    "WAS",
+    "DEN",
+    "NYK",
+    "ATL",
+    "TOR"
+   ],
+   "summaryJa": "ウォリアーズの理想は来夏にアンソニー・デイビス、ニコラ・ヨキッチ、カール＝アンソニー・タウンズ級のスター・ビッグを加えてジミー・バトラーとドレイモンド・グリーンを再契約することで、そのためサラリー合わせ用にクリスタプス・ポルジンギスをオフシーズンまで保持する可能性もあるとジェイク・フィッシャーが報じた。デイビス陣営にとってホークスとウォリアーズは強い魅力がある一方、かつて有力候補とみられたラプターズはカワイ・レナードの左膝手術を受けて獲得に動く可能性が低くなったという。",
+   "summaryEn": "The Warriors' dream scenario is adding a star big man next summer — Anthony Davis, Nikola Jokic or Karl-Anthony Towns — and then re-signing Jimmy Butler and Draymond Green, which might require retaining Kristaps Porzingis until the offseason for salary-matching purposes, Jake Fischer reported. Atlanta and Golden State hold strong appeal to Davis' camp, while Toronto, once considered perhaps the leading suitor, is now unlikely to pursue him after Kawhi Leonard's left knee surgery."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Shams Charania",
+   "date": "2026-12-20",
+   "kind": "rumor",
+   "titleJa": "ヨキッチのトレードも2027年FA移籍も可能性は非常に低いとシャムズ、ナゲッツの大勝負は八村ら獲得で完了との見方",
+   "titleEn": "Jokic very unlikely to be traded or sign elsewhere in 2027, per Shams; Nuggets' big swing viewed as the Hachimura deal",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
+   "teams": [
+    "DEN"
+   ],
+   "summaryJa": "ESPNのシャムズ・シャラニア記者は、他球団が状況を見守る中でも、ニコラ・ヨキッチがトレードされる可能性も2027年に他球団と契約する可能性も非常に低いとの見方を示した。ナゲッツは八村塁、デリック・ジョーンズJr.、クリス・ダンの獲得で戦力と層が立て直せると自信を持っており、リーグ内ではクリーブランド経由の2031年1巡目指名権を使ったこの動きが今季の大勝負と受け止められているという。",
+   "summaryEn": "ESPN's Shams Charania considers it very unlikely that Nikola Jokic will be traded or sign elsewhere in 2027 free agency, even as rival teams continue to monitor his situation. The Nuggets are confident the additions of Rui Hachimura, Derrick Jones Jr. and Kris Dunn will reinvigorate the roster and improve its depth, and around the league that move — which cost Cleveland's 2031 first-round pick — is viewed as Denver's big in-season swing."
+  },
+  {
+   "media": "The Ringer",
+   "reporter": "Zach Lowe",
+   "date": "2026-12-21",
+   "kind": "rumor",
+   "titleJa": "ハーブ・ジョーンズは期限前に放出見通し、ペリカンズでの時代は終わったとロウ記者",
+   "titleEn": "Herb Jones expected to be moved before deadline, Pelicans era over, Lowe says",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+   "teams": [
+    "NOP"
+   ],
+   "summaryJa": "ザック・ロウ記者は、ハーブ・ジョーンズは確実に放出可能で、2月11日の期限前、早ければ近いうちにトレードされても驚かず、ニューオーリンズでの時代は終わったとの見方を示した。ペリカンズは過去に少なくとも1巡目指名権2枚を求めてきたとされ、ジョーンズは2029-30（最終年は選手オプション）まで契約があり、来季から3年6760万ドルの延長契約が始まる。",
+   "summaryEn": "Zach Lowe expects Herb Jones to be available and moved before the Feb. 11 deadline — possibly soon — saying the Herb Jones era in New Orleans is over. The Pelicans have reportedly sought at least two first-round picks in the past for Jones, who is under contract through 2029-30 (with a player option for the final season) and begins a three-year, $67.6 million extension next season."
+  },
+  {
+   "media": "The Ringer",
+   "reporter": "Zach Lowe",
+   "date": "2026-12-21",
+   "kind": "rumor",
+   "titleJa": "ジェイレン・スミスはブルズが残留・延長させる可能性、他球団は放出に悲観的とロウ記者",
+   "titleEn": "Bulls may hang on to Jalen Smith and extend him, rivals pessimistic he is available, Lowe says",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-h-jones-pelicans-j-smith-reid-knicks.html",
+   "teams": [
+    "CHI"
+   ],
+   "summaryJa": "ザック・ロウ記者によると、他球団関係者はジェイレン・スミスが本当に放出可能かどうかますます悲観的になっており、ブルズは残留させ、延長契約を結ぶ可能性もあるという。今季940万ドルで2027年にFAとなるスミスは延長資格があり、平均12.8得点・7.5リバウンド・2.4アシストとキャリア最高の数字を残している。",
+   "summaryEn": "According to Zach Lowe, rival teams are increasingly pessimistic that Jalen Smith will truly be available, believing the Bulls may hang on to him and may even extend him. Smith, who is extension-eligible and making $9.4 million ahead of 2027 free agency, is posting career-best numbers of 12.8 points, 7.5 rebounds and 2.4 assists per game."
+  },
+  {
+   "media": "NBA on Prime Video / Heavy",
+   "reporter": "Chris Haynes / Sean Deveney",
+   "date": "2026-12-21",
+   "kind": "rumor",
+   "titleJa": "デイビスは期限までにトレードされなければ6270万ドルのオプションを破棄しFAへ、初期の話し合いは物足りない内容",
+   "titleEn": "Anthony Davis expected to decline $62.7M option and enter free agency if not traded by deadline; initial talks underwhelming",
+   "url": "https://hoopswire.com/anthony-davis-expected-to-opt-out-of-contract-if-wizards-dont-trade-him/",
+   "teams": [
+    "WAS"
+   ],
+   "summaryJa": "クリス・ヘインズ記者によると、アンソニー・デイビスは2月11日の期限までにトレードされなければ、6270万ドルの選手オプションを破棄して今夏FA市場に出る見通しで、その場合ウィザーズは見返りなしで失う可能性があるという。今季5840万ドルのデイビス獲得は、ロスターを大きく崩さずサラリーを合わせる難しさや、次期契約への本人の期待が協議を複雑にし得る点が課題とされている。",
+   "summaryEn": "According to Chris Haynes, Anthony Davis is expected to decline his $62.7 million player option and enter free agency this summer if Washington does not trade him by the Feb. 11 deadline, which could leave the Wizards losing him for nothing. Davis is earning $58.4 million this season, and making the money work without gutting a roster — along with his expectations for his next contract — could complicate trade discussions."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-21",
+   "kind": "rumor",
+   "titleJa": "バックスは2月11日期限前に積極姿勢、ロリンズへの提示が既に届きターナー／クズマ／ルバートの放出も希望",
+   "titleEn": "Bucks to be active before Feb. 11 deadline; offers in for Rollins, desire to move Turner, Kuzma and LeVert",
+   "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-moving-forward-with-my-career.html",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "マーク・スタイン記者は、バックスが2月11日のトレード期限前に積極的に動く意向だと聞いたという。ライアン・ロリンズへの提示は既に届いており、チームはマイルズ・ターナー、カイル・クズマ、キャリス・ルバートといったベテランとの決別も望んでいるとされる。",
+   "summaryEn": "Marc Stein heard the Bucks intend to be active ahead of the Feb. 11 trade deadline. Offers for Ryan Rollins are already coming in, and Milwaukee also has a desire to move on from veterans Myles Turner, Kyle Kuzma and Caris LeVert."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-22",
+   "kind": "rumor",
+   "titleJa": "カルロ・マトコビッチに複数球団がトレード関心、左アキレス腱炎を抱えながらも",
+   "titleEn": "Several teams showing trade interest in Karlo Matkovic despite left Achilles tendinitis",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+   "teams": [
+    "NOP"
+   ],
+   "summaryJa": "マーク・スタイン記者によると、左アキレス腱炎を抱えながらも、ペリカンズのカルロ・マトコビッチには複数球団がトレード関心を示している。25歳のマトコビッチは今季230万ドルの満了契約で制限付きFAに向かっており、期限前に放出され得るニューオーリンズの選手の一人とされる。",
+   "summaryEn": "According to Marc Stein, several teams are showing trade interest in Pelicans power forward Karlo Matkovic even though he has been dealing with left Achilles tendinitis. The 25-year-old is on a $2.3 million expiring contract headed toward restricted free agency and is among several New Orleans players who might be moved before the deadline."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Marc Stein",
+   "date": "2026-12-22",
+   "kind": "rumor",
+   "titleJa": "ブルズはプレーイン争いで期限前の動き抑制か、ジェイレン・スミス／ノーマン・パウエル保持に傾く",
+   "titleEn": "Bulls may be less active at deadline amid play-in push, inclined to hold Jalen Smith and Norman Powell",
+   "url": "https://www.hoopsrumors.com/2026/12/steins-latest-bulls-matkovic-cavaliers-embiid-nuggets.html",
+   "teams": [
+    "CHI"
+   ],
+   "summaryJa": "マーク・スタイン記者は、12勝16敗でイースト8位タイにつけプレーイン争いに加わるブルズが、期限前の動きを抑える可能性があるとみている。契約状況から放出候補と見られてきたジェイレン・スミス（940万ドルの満了契約、延長資格あり）とノーマン・パウエル（2年4410万ドル、来季2260万ドルのチームオプション）を保持する方向に傾いているという。",
+   "summaryEn": "Marc Stein suggests the Bulls, 12-16 and in a three-way tie for eighth in the East, may be less active at the deadline as they contend for a play-in spot. Chicago may be more inclined to hold onto Jalen Smith ($9.4 million expiring deal, extension-eligible) and Norman Powell (two years, $44.1 million, with a $22.6 million team option for next season), both previously viewed as prime trade candidates because of their contract status."
+  },
+  {
+   "media": "The Third Apron",
+   "reporter": "Yossi Gozlan",
+   "date": "2026-12-22",
+   "kind": "idea",
+   "titleJa": "クリッパーズは不要契約を引き受けて指名権を補充する可能性、ブルック・ロペス／マックス・ストラスが放出候補の筆頭、グレイディ・ディックの710万ドル満了契約は2巡目1〜2枚付けて整理する案も",
+   "titleEn": "Clippers may take on unwanted contracts to restock draft assets; Brook Lopez and Max Strus most likely to be dealt, with a suggestion to attach one or two second-round picks to unload Gradey Dick's $7.1M expiring contract",
+   "url": "https://www.hoopsrumors.com/2026/12/clippers-notes-gordon-zubac-miller-dick.html",
+   "teams": [
+    "LAC"
+   ],
+   "summaryJa": "これは報道ではなく、The Third Apronのヨッシ・ゴズラン氏の見立てで、クリッパーズはゴードン獲得で給与総額が1010万ドル増えた後も、指名権資産を補充するため不要な契約を引き受ける可能性があるという。ブルック・ロペスとマックス・ストラスが放出候補の筆頭とされる一方、税金ラインまで700万ドルしか余裕がなく現ロスターで納税者になる意向はないため、グレイディ・ディックの710万ドル満了契約を2巡目指名権1〜2枚付けて整理し、他の取引の柔軟性を作る案も推測されている。",
+   "summaryEn": "This is an assessment by Yossi Gozlan of The Third Apron, not a report of talks: after their payroll rose by $10.1 million in the Gordon trade, the Clippers may be willing to take on more unwanted contracts to restock their draft assets. Brook Lopez and Max Strus are viewed as the most likely players to be dealt, but with L.A. only $7 million below the tax line and unwilling to be a taxpayer with the current roster, Gozlan speculates the team may attach one or two second-round picks to unload Gradey Dick's $7.1 million expiring contract and create flexibility for other deals."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Vincent Goodwill",
+   "date": "2026-12-22",
+   "kind": "rumor",
+   "titleJa": "カイリー・アービングの移籍先候補にヒート／ピストンズ／ラプターズと他球団幹部ら、大半はマーベリックスが動かすとはみず",
+   "titleEn": "Rival executives view Heat, Pistons and Raptors as potential Kyrie Irving landing spots; most don't think Mavericks want to move him",
+   "url": "https://www.hoopsrumors.com/2026/12/trade-notes-kyrie-ad-h-jones-trail-blazers.html",
+   "teams": [
+    "DAL",
+    "MIA",
+    "DET",
+    "TOR"
+   ],
+   "summaryJa": "ESPNのヴィンセント・グッドウィル記者によると、他球団幹部らはマーベリックスがオファーに応じる場合のカイリー・アービングの移籍先候補としてヒート、ピストンズ、ラプターズを挙げている。ただ幹部の大半はダラスが放出を望んでいるとはみておらず、本人も残留を希望している一方、2027-28の4240万ドル選手オプション、3月に35歳になる年齢、負傷歴から将来は不透明とされる。",
+   "summaryEn": "According to ESPN's Vincent Goodwill, rival executives view the Heat, Pistons and Raptors as potential landing spots for Kyrie Irving if the Mavericks were to entertain trade offers. Most of those executives do not think Dallas wants to move him and Irving has said he wants to stay, though his $42.4 million player option for 2027-28, turning 35 in March, and his injury history leave his future murky."
+  },
+  {
+   "media": "New York Post",
+   "reporter": "Stefan Bondy",
+   "date": "2026-12-22",
+   "kind": "idea",
+   "titleJa": "ニックスの控えセンター候補にイヴ・ミッシ／ジェイレン・スミス／ムサ・ディアバテ／ブルック・ロペスの4人との見立て",
+   "titleEn": "Yves Missi, Jalen Smith, Moussa Diabate and Brook Lopez listed as Knicks backup center candidates",
+   "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-brunson-center-targets-starters-rings.html",
+   "teams": [
+    "NYK"
+   ],
+   "summaryJa": "これは報道ではなく、ニューヨーク・ポストのステファン・ボンディ記者の見立てで、ニックスの最も目立つ補強点は控えセンターだとし、候補にイヴ・ミッシ、ジェイレン・スミス、ムサ・ディアバテ、ブルック・ロペスの4人を挙げている。ボンディ記者はブルズがスミスを保持する可能性を示し、ロペスは個人的に避けるとする一方、ディアバテは指名権資産の面で最も高くつき、ミッシは昨季からニックスのレーダーに入っているという。",
+   "summaryEn": "This is an assessment by Stefan Bondy of the New York Post, not a report of talks: he calls backup center the Knicks' most glaring need and lists Yves Missi, Jalen Smith, Moussa Diabate and Brook Lopez as four potential candidates New York might target. Bondy suggests the Bulls might keep Smith and says he would personally avoid Lopez, while Diabate would likely be the most expensive in draft assets and Missi has been on New York's radar since last season."
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "キングスはランドルに関心も、ネッツはサボニスの高額契約引き受けに消極的",
+   "titleEn": "Kings interested in Randle, but Nets reluctant to absorb Sabonis' larger contract",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5bl2oi2g22t",
+   "teams": [
+    "SAC",
+    "MIN",
+    "BKN"
+   ],
+   "summaryJa": "関係者の話として、キングスはジュリアス・ランドルの獲得に関心を示している一方、ネッツはドマンタス・サボニスのより高額な契約を引き受けることに消極的だと、スコットがSiriusXMの番組で伝えた。関心と消極姿勢が報じられた段階で、協議が進んでいるかどうかまでは示されていない。",
+   "summaryEn": "The Kings are interested in trading for Julius Randle, but the Nets have been reluctant to absorb Domantas Sabonis' larger contract, sources told Michael Scotto, as noted on SiriusXM NBA Radio's \"Deals and Dunks.\" The report describes interest and reluctance, without indicating that talks have advanced."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Brian Windhorst",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ニックス、ここ数週間は選手の市場価値を積極的に探る「積極探索モード」",
+   "titleEn": "Knicks in 'active search mode' gauging players' trade value for weeks",
+   "url": "https://www.talkbasket.net/235708-knicks-step-up-trade-search-after-recent-struggles",
+   "teams": [
+    "NYK"
+   ],
+   "summaryJa": "ウィンドホーストによると、15勝14敗と苦戦するニックスはここ数週間、自軍選手のトレード市場での価値を積極的に探っている。ただし選手を売り込んで回っているわけではなく「積極探索モード」だといい、その動き自体がフロントに変更の必要性を感じさせている兆しだと同氏はみている。",
+   "summaryEn": "The Knicks, off to a 15-14 start, have spent recent weeks actively gauging the trade value of their players, according to Brian Windhorst. He stressed they are not shopping players around but are in \"active search mode,\" which he reads as a sign the front office believes changes may be necessary."
+  },
+  {
+   "media": "HoopsHype",
+   "reporter": "Michael Scotto",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "バックス、ヒーロー／ハケスJr.と開幕前に深い延長協議なし、期限に向け将来は不透明",
+   "titleEn": "Bucks had no deep extension talks with Herro or Jaquez Jr. before season; futures unclear heading into deadline",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5caolvdyc2k",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "関係者の話として、バックスはジョン・ホーストGM解雇より前、開幕前にタイラー・ヒーローともハイメ・ハケスJr.とも深い契約延長協議を行っていなかった。そのためトレード期限に向けて2人の将来は不透明なままになっていると、スコットがSiriusXMの番組で伝えた。",
+   "summaryEn": "Before firing GM Jon Horst, the Bucks did not have deep contract extension talks with Tyler Herro or Jaime Jaquez Jr. ahead of the season, sources told Michael Scotto. That has left both players' futures up for interpretation heading into the trade deadline, as noted on SiriusXM NBA Radio's \"Deals and Dunks.\""
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "アンソニー・デイビスへの大型長期延長に前向きな幹部は乏しく短期契約なら関心か、ホークスは期限前獲得に慎重、ウルブズ／キャバリアーズは内部協議も見送り",
+   "titleEn": "Execs wary of lucrative long-term Anthony Davis extension, more open to short-term deal; Hawks cautious, Timberwolves and Cavaliers discussed Davis but passed",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+   "teams": [
+    "WAS",
+    "ATL",
+    "MIN",
+    "CLE"
+   ],
+   "summaryJa": "Gリーグ・ウィンターショーケースで聞いた話としてフィッシャーは、アンソニー・デイビスに大型の長期延長契約を与えることに前向きな他球団幹部はほとんどおらず、短期契約なら応じやすいという声が多かったと伝えた。デイビス側が好ましい移籍先とみるホークスも延長コストを警戒して2月11日の期限前の獲得に慎重とされ、ウルブズは既存の高額契約との兼ね合いで、キャバリアーズは放出資産の大きさから、それぞれ内部協議の末に見送ったという。",
+   "summaryEn": "Jake Fischer was hard-pressed to find an executive at the G League Winter Showcase who liked signing Anthony Davis to a lucrative long-term extension, though many would be more amenable to a short-term deal. Davis' camp views Atlanta as a favorable landing spot, but the Hawks are wary of the extension cost before the February 11 deadline, while the Timberwolves passed after internal talks due to existing commitments and the Cavaliers passed because of what they would have to give up."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "キャバリアーズはミッチェル／モーブリー放出の意向なしと他球団はみる、ジャレット・アレンの市場は以前ほど活発でない可能性",
+   "titleEn": "Rivals believe Cavaliers have no intention of moving Mitchell or Mobley; Jarrett Allen market may not be as robust as before",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+   "teams": [
+    "CLE",
+    "NOP",
+    "TOR",
+    "ATL"
+   ],
+   "summaryJa": "他球団の多くは、キャバリアーズがドノバン・ミッチェルもエバン・モーブリーも放出する意向はないという姿勢を本気だとみており、クリーブランド側にはロールプレーヤーの成績回復で立て直せるという期待もあるという。一方ジャレット・アレンの市場は、以前関心を示したレイカーズやジャズが別の有力ビッグマンを獲得済みのため以前ほど活発でない可能性があり、放出可能となればペリカンズ、ラプターズ、ホークスが再び候補に入り得るとフィッシャーは伝えた。",
+   "summaryEn": "Most rival teams believe the Cavaliers are genuine in having no intention of moving Donovan Mitchell or Evan Mobley, and Cleveland hopes positive regression from role players will help turn around its slow start. Jarrett Allen's trade market may not be as robust as before since past suitors like the Lakers and Jazz have acquired other impact big men, though the Pelicans, Raptors and Hawks could re-enter the mix if he is made available."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ハーブ・ジョーンズの期限前放出を当然視するのは時期尚早とペリカンズ側関係者",
+   "titleEn": "Premature to assume Herbert Jones will be traded by deadline, source familiar with Pelicans' thinking says",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+   "teams": [
+    "NOP"
+   ],
+   "summaryJa": "他球団の多くはハーブ・ジョーンズが2月11日の期限までに放出される可能性が高いとみているが、ペリカンズの考えに詳しい関係者はその見方に反論した。期限後にジョーンズが他チームでプレーしていると決めつけるのは「時期尚早」だという。",
+   "summaryEn": "Many rival teams view Herbert Jones as highly likely to be traded on or before February 11, but a source with knowledge of the Pelicans' thinking pushed back on that idea. The source suggested it is \"premature\" to assume Jones will be playing elsewhere after the deadline."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ネッツはトレイ・マーフィー3世獲得後も期限までに大型補強を続けると他球団幹部ら",
+   "titleEn": "Nets expected to continue pursuing major upgrades before deadline after acquiring Trey Murphy III, rival executives believe",
+   "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
+   "teams": [
+    "BKN"
+   ],
+   "summaryJa": "複数のNBA幹部は、ネッツがペリカンズからトレイ・マーフィー3世を獲得した後も、2月11日のトレード期限までに「大型」の戦力補強を追い続けるとみている。具体的な獲得候補や協議の有無までは報じられていない。",
+   "summaryEn": "A number of NBA executives believe the Nets will continue to pursue \"major\" roster upgrades between now and the February 11 deadline after acquiring Trey Murphy III from New Orleans. No specific targets or active talks were reported."
+  },
+  {
+   "media": "The Stein Line",
+   "reporter": "Jake Fischer",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ライアン・ロリンズはバックスで期限前に動く可能性が最も高い選手、以前から大きな関心",
+   "titleEn": "Ryan Rollins is the Bucks player most likely to be moved ahead of the deadline; previously drew considerable interest",
+   "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "フィッシャーは、ガードのライアン・ロリンズをバックスで2月11日のトレード期限前に動く可能性が最も高い選手だと伝えた。ロリンズには以前から「かなりの」トレード関心が寄せられていると同氏は報じていた。",
+   "summaryEn": "Jake Fischer describes guard Ryan Rollins as the Bucks player most likely to be moved ahead of the February 11 trade deadline. Fischer had previously reported that Rollins was generating \"considerable\" trade interest."
+  },
+  {
+   "media": "ESPN",
+   "reporter": "Brian Windhorst",
+   "date": "2026-12-23",
+   "kind": "idea",
+   "titleJa": "バックスは不要な契約を引き受けて他球団の指名権を取り戻すしかないとの見立て、デッドマネーでFA補強も困難",
+   "titleEn": "Bucks expected to take on unwanted contracts to replenish draft capital; dead money limits free agency",
+   "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html",
+   "teams": [
+    "MIL"
+   ],
+   "summaryJa": "これは報道ではなく、ウィンドホーストの見立てとして、バックスは他球団の不要な契約（いわゆる毒性のある契約）を引き受ける代わりに指名権を取り戻す動きをすると予想されている。デッドマネーが帳簿に残るためFAでの補強も難しく、改善の道は他球団の指名権しかないため、短中期の将来は厳しいという見方だ。",
+   "summaryEn": "This is Brian Windhorst's expectation rather than a report of talks: he expects the Bucks to take on unwanted, toxic contracts in order to replenish their draft capital. With dead money on their books limiting free-agent spending, he said the only way for Milwaukee to improve is through other teams' draft picks, calling its short- to medium-term future brutal."
+  },
+  {
+   "media": "The Ringer",
+   "reporter": "Zach Lowe",
+   "date": "2026-12-23",
+   "kind": "rumor",
+   "titleJa": "ブライス・センサボーに他球団から問い合わせ、ジャズは1巡目指名権を望む可能性",
+   "titleEn": "Teams calling Jazz about Brice Sensabaugh; Utah may want a first-round pick",
+   "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+   "teams": [
+    "UTA"
+   ],
+   "summaryJa": "ザック・ロウによると、契約最終年のフォワード、ブライス・センサボーについて他球団からジャズへ問い合わせが来ており、狙われている選手だという。ジャズは対価に1巡目指名権を望む可能性が高いが、それが得られるかは分からないとロウは述べ、具体的な候補球団やジャズ側が放出を望んでいるかまでは示されていない。",
+   "summaryEn": "Teams are calling the Jazz about Brice Sensabaugh, a coveted forward on an expiring deal, according to Zach Lowe. Utah probably wants a first-round pick for him, though Lowe does not know whether the Jazz will get that, and no specific suitors or desire by Utah to trade him were identified."
+  },
+  {
+   "media": "The Athletic",
+   "reporter": "Joel Lorenzi",
+   "date": "2026-12-24",
+   "kind": "rumor",
+   "titleJa": "ブルズはほぼ全選手への問い合わせに応じる姿勢、スミスとジョーンズに強い関心",
+   "titleEn": "Bulls willing to listen on almost everyone; strong interest in Jalen Smith and Tre Jones",
+   "summaryJa": "The Athleticのジョエル・ロレンズィ記者によると、ブルズはロスターのほぼ全選手について問い合わせに応じる姿勢だが、期限対応は積極的というより慎重でベテランを急いで放出しないという。ケイレブ・ウィルソンだけが不可侵とみられ、ジェイレン・スミス、トレ・ジョーンズ、ノーマン・パウエルが最も放出の可能性が高い層で、特にスミスとジョーンズには強い外部関心があるとされる。",
+   "summaryEn": "The Bulls are willing to listen to calls on just about everyone but are patient rather than aggressive ahead of the deadline and in no rush to move veterans, according to Joel Lorenzi of The Athletic. Caleb Wilson is viewed as the only untouchable, while Jalen Smith, Tre Jones and Norman Powell are most likely to be traded, with Smith and Jones drawing lots of external interest.",
+   "url": "https://www.hoopsrumors.com/2026/12/bulls-notes-deadline-approach-trade-tiers-wilson-more.html",
+   "teams": [
+    "CHI"
+   ]
+  },
+  {
+   "media": "The Chicago Tribune",
+   "reporter": "Julia Poe",
+   "date": "2026-12-24",
+   "kind": "rumor",
+   "titleJa": "ジェイレン・スミスは移籍希望なし「シカゴで一生プレーできれば」",
+   "titleEn": "Jalen Smith not seeking a trade: 'Hopefully it's with Chicago for the rest of my life'",
+   "summaryJa": "トレード市場でフロントコート補強先として人気が見込まれるジェイレン・スミスは、シカゴ・トリビューンのジュリア・ポー記者に移籍希望はないと明言した。今季平均7.5リバウンド、3ポイント成功率36.6%で、940万ドルの満了契約を結んでいる。ブルズの再建の中で長期計画に入るかは不透明だが、本人は今季以降も残留に前向きだという。",
+   "summaryEn": "Jalen Smith, expected to be a popular frontcourt target on the trade market, told Julia Poe of The Chicago Tribune that he is not seeking a change of scenery. He is averaging 7.5 rebounds, shooting 36.6% from three, and playing on a $9.4 million expiring contract. It is unclear whether he fits Chicago's long-term plans amid the rebuild, but he is interested in staying beyond this season.",
+   "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+   "teams": [
+    "CHI"
+   ]
+  },
+  {
+   "media": "NBC Sports",
+   "reporter": "Chris Haynes",
+   "date": "2026-12-25",
+   "kind": "rumor",
+   "titleJa": "デマー・デローザン、デンバーでの将来は不透明とヘインズ記者",
+   "titleEn": "DeMar DeRozan's future in Denver in question, per Chris Haynes",
+   "summaryJa": "デマー・デローザンはレイカーズ戦で前半6分だけ出場して自ら出場を取りやめたと、クリス・ヘインズ記者が報じた。ヘインズ記者はデンバーでの将来が不透明だと指摘しており、今季の平均出場時間20.7分はキャリア最少となっている。具体的な移籍先や協議は報じられていない。",
+   "summaryEn": "DeMar DeRozan removed himself from the Lakers game after six first-half minutes, Chris Haynes reported. Haynes noted DeRozan's future in Denver is in question, with his 20.7 minutes per game a career low. No specific destination or talks were reported.",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/haynes-derozans-future-in-denver-uncertain",
+   "teams": [
+    "DEN"
+   ]
+  }
+ ]
 }
