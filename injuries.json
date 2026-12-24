@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T09:15:00+09:00",
- "edition": "2026-12-23_07_15PM",
+ "updatedAt": "2026-12-24T10:00:00+09:00",
+ "edition": "2026-12-23_08_00PM",
  "teams": {
   "CHA": [
    {
@@ -874,38 +874,6 @@
     "status": "Questionable",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "イビツァ・ズバッツ",
-    "nameEn": "Ivica Zubac",
-    "status": "Questionable",
-    "reason": "Left Ankle Soreness",
-    "reasonJa": "左足首の痛み",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ジョニー・ファーフィー",
-    "nameEn": "Johnny Furphy",
-    "status": "Questionable",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ケリー・ウーブレJr.",
-    "nameEn": "Kelly Oubre Jr.",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "T.J.・マコネル",
-    "nameEn": "T.J. McConnell",
-    "status": "Questionable",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-24"
    }
   ],
