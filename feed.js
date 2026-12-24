@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-coward-wells-available-raptors-neck-soreness",
+   "level": "official",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "セドリック・カワードとジェイレン・ウェルズ、24日（木）ラプターズ戦は出場可能へ格上げ　首の痛み",
+   "headlineEn": "Cedric Coward and Jaylen Wells upgraded to available Wednesday vs. Raptors with neck soreness",
+   "date": "2026-12-24",
+   "time": "09:15",
+   "ts": "2026-12-24T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "グリズリーズのセドリック・カワードとジェイレン・ウェルズ（いずれも首の痛み）は、米水曜（日本時間24日木曜）のラプターズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた。同戦ではGGジャクソン、タイ・ジェローム、カリム・ロペス、クインテン・ポスト、リッチー・ソーンダースの欠場が続く。NBA公式インジャリーレポート（米東部時間12月23日午後7時15分版）に、両選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Grizzlies forward Cedric Coward and forward Jaylen Wells (both neck soreness) have been upgraded from questionable to available for Wednesday's game against the Raptors (Thursday JST). GG Jackson, Ty Jerome, Karim Lopez, Quinten Post and Richie Saunders remain out for Memphis. The NBA's official injury report (7:15 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for either player.",
+   "roomHeads": {
+    "MEM": "セドリック・カワードとジェイレン・ウェルズ、24日（木）ラプターズ戦は出場可能へ格上げ　首の痛み"
+   },
+   "roomHeadsEn": {
+    "MEM": "Cedric Coward and Jaylen Wells upgraded to available Wednesday vs. Raptors with neck soreness"
+   }
+  },
+  {
    "id": "gh-20261224-hyland-available-bucks-ament-out-timberwolves",
    "level": "official",
    "teams": [
@@ -3441,6 +3466,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T09:06:21+09:00",
+ "updatedAt": "2026-12-24T09:21:29+09:00",
  "version": 1
 };
