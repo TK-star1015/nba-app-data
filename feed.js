@@ -20,6 +20,26 @@ window.NBA_FEED = {
       "summaryEn": "Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Thunder, Shams Charania and Dave McMenamin reported. He returns exactly eight months to the day after tearing his right Achilles tendon in April, a 244-day comeback that ranks among the fastest from an Achilles tear in league history."
     },
     {
+      "id": "gh-20261224-rss-yahoo-thunder-injury-plague",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "OKC"
+      ],
+      "headline": "怪我の連鎖で崩れたサンダーの王朝構想、Guardianが分析　主力の長期離脱が相次ぎ15勝13敗",
+      "headlineEn": "Guardian: Injury plague has laid low the Thunder's would-be dynasty amid long-term absences, 15-13 start",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "ts": "2026-12-24T19:00:06+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/injury-plague-laid-low-oklahoma-100006176.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "アジェイ・ミッチェルが左膝前十字靱帯と内側側副靱帯を断裂して今季絶望となるなど、サンダーは主力の長期離脱が相次いでいる。ジェイレン・ウィリアムズとケイソン・ウォーレスは手術を要し、10月下旬から離脱中のチェット・ホルムグレンは年明け復帰の見通しで、開幕時の先発で健康なのはシェイ・ギルジャス＝アレクサンダーとアイザイア・ハーテンシュタインのみとGuardianが伝えた。チームは15勝13敗でウエスト9位に沈んでいる。",
+      "summaryEn": "The Thunder have been hit by a string of long-term injuries, including Ajay Mitchell tearing his ACL and MCL and being ruled out for the season. Jalen Williams and Cason Wallace required surgery, Chet Holmgren has been out since late October with a return slated for the new year, and Shai Gilgeous-Alexander and Isaiah Hartenstein are the lone healthy starters, The Guardian reports. Oklahoma City sits ninth in the West at 15-13."
+    },
+    {
       "id": "gh-20261224-rss-bronny-lebron-christmas",
       "level": "rumor",
       "provisional": true,
@@ -1477,6 +1497,39 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261224-gossip-durant-teases-adams-manhandled",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "headline": "ケビン・デュラント、タッコ・フォールに首を抱えられたスティーブン・アダムスをいじる　「やり返せ」",
+      "headlineEn": "Kevin Durant teases Steven Adams after Tacko Fall headlock moment",
+      "summary": "タッコ・フォールが笑顔でスティーブン・アダムスの首に腕を回す場面が話題になった。ケビン・デュラントはその画像を投稿し、「何かしろ。手荒く扱われてるぞ、しかも笑ってる」と味方をいじった。",
+      "summaryEn": "Tacko Fall grinning while wrapping his arm around Steven Adams' neck became a viral moment, and Kevin Durant posted the freeze-frame to tease his teammate: \"Do something. You're getting manhandled, mate, and he's smiling!\"",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T21:30:41+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_getting_manhandled_kevin_durant_urges_steven_adams_to_get_revenge_after_incident_with_76ers_star/s1_17730_44755909",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-jamal-crawford-toy-giveaway",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ジャマール・クロフォード、地元シアトルで数百人の子どもに玩具とシューズを配布",
+      "headlineEn": "Jamal Crawford hands out toys and shoes to hundreds of Seattle kids",
+      "summary": "ジャマール・クロフォードが慈善団体と30人のボランティアと組み、地元シアトルのボーイズ・アンド・ガールズ・クラブで数百人の子どもたちに玩具とナイキのシューズを手渡した。",
+      "summaryEn": "Jamal Crawford teamed up with World Vision and 30 volunteers to hand out toys and Nike shoes to hundreds of kids at the Boys and Girls Club in Rainier Beach, Seattle.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T07:18:11+09:00",
+      "sourceName": "FOX LOCAL Seattle",
+      "url": "https://www.fox.com/watch/clip/fmc-qjgg988vjjlx945h/jamal-crawford-hosts-rainier-beach-christmas-toy-giveaway",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261223-rss-yahoo-young-players-under-radar",
       "level": "rumor",
       "provisional": true,
@@ -2115,30 +2168,6 @@ window.NBA_FEED = {
       "summaryEn": "Yahoo Sports published an explainer on how the NBA expansion draft works. It covers protected players and proposed rules, as well as how Las Vegas and Seattle could build their rosters."
     },
     {
-      "id": "gh-20261223-dayron-sharpe-questionable-spurs-traore-out-hamstring",
-      "level": "official",
-      "teams": [
-        "BKN"
-      ],
-      "headline": "デイロン・シャープ、24日（木）スパーズ戦は出場微妙へ格上げ　右股関節インピンジメント／ノーラン・トラオレは欠場継続　右ハムストリングの肉離れ、1月27日頃に再評価の見通し",
-      "headlineEn": "Day'Ron Sharpe upgraded to questionable Wednesday vs. Spurs with right hip impingement / Nolan Traore remains out with right hamstring strain, to be re-evaluated around Jan. 27",
-      "date": "2026-12-23",
-      "time": "07:15",
-      "ts": "2026-12-23T07:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "前戦ブレイザーズ戦を右股関節インピンジメントで欠場したネッツのデイロン・シャープは、米水曜（日本時間24日木曜）のスパーズ戦について出場微妙（クエスチョナブル）に格上げされた。右ハムストリングの肉離れで離脱中のノーラン・トラオレは同戦も欠場し、1月27日頃に再評価の見通しとされている。NBA公式インジャリーレポート（米東部時間12月22日午後5時15分版）に、デイロン・シャープの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Nets center Day'Ron Sharpe, who missed the previous game against the Trail Blazers with right hip impingement, has been upgraded to questionable for Wednesday's game against the Spurs (Thursday JST). Nolan Traore, sidelined with a right hamstring strain, will also miss the game and is expected to be re-evaluated around Jan. 27. The NBA's official injury report (5:15 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for Sharpe.",
-      "roomHeads": {
-        "BKN": "デイロン・シャープ、24日（木）スパーズ戦は出場微妙へ格上げ　右股関節インピンジメント／ノーラン・トラオレは欠場継続　右ハムストリングの肉離れ、1月27日頃に再評価の見通し"
-      },
-      "roomHeadsEn": {
-        "BKN": "Day'Ron Sharpe upgraded to questionable Wednesday vs. Spurs with right hip impingement / Nolan Traore remains out with right hamstring strain, to be re-evaluated around Jan. 27"
-      }
-    },
-    {
       "id": "gh-20261223-las-vegas-expansion-formally-approved",
       "level": "official",
       "teams": [],
@@ -2192,81 +2221,6 @@ window.NBA_FEED = {
       "roomHeadsEn": {
         "PHI": "LeBron James out Wednesday vs. Rockets with low back/sciatica / Joel Embiid and Ariel Hukporti also out / Rayan Rupert doubtful"
       }
-    },
-    {
-      "id": "gh-20261223-diabate-knueppel-out-magic-concussion-hamstring",
-      "level": "official",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "ムサ・ディアバテ、24日（木）マジック戦は欠場へ　脳震盪のような症状／コン・カニップルも欠場　左ハムストリングの肉離れ",
-      "headlineEn": "Moussa Diabate out Wednesday at Magic with concussion-like symptoms / Kon Knueppel also out with left hamstring strain",
-      "date": "2026-12-23",
-      "time": "07:00",
-      "ts": "2026-12-23T07:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ホーネッツのムサ・ディアバテは脳震盪のような症状のため、米水曜（日本時間24日木曜）のマジック戦を欠場することになった。左ハムストリングの肉離れで離脱中のコン・カニップルも同戦を欠場する。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、両選手の離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Hornets center Moussa Diabate will miss Wednesday's game at Orlando (Thursday JST) with concussion-like symptoms. Kon Knueppel, sidelined with a left hamstring strain, will also miss the game. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) does not give an absence timeline or return outlook for either player.",
-      "roomHeads": {
-        "CHA": "ムサ・ディアバテ、24日（木）マジック戦は欠場へ　脳震盪のような症状／コン・カニップルも欠場　左ハムストリングの肉離れ"
-      },
-      "roomHeadsEn": {
-        "CHA": "Moussa Diabate out Wednesday at Magic with concussion-like symptoms / Kon Knueppel also out with left hamstring strain"
-      }
-    },
-    {
-      "id": "gh-20261223-andrew-wiggins-available-bulls-low-back-spasms",
-      "level": "official",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "アンドリュー・ウィギンズ、24日（木）ブルズ戦は出場可能　腰のけいれん",
-      "headlineEn": "Andrew Wiggins available Wednesday vs. Bulls with low back spasms",
-      "date": "2026-12-23",
-      "time": "07:00",
-      "ts": "2026-12-23T07:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ヒートのアンドリュー・ウィギンズ（腰のけいれん）は、米水曜（日本時間24日木曜）のブルズ戦に出場可能とされた。前日のブルズ戦でも出場微妙（クエスチョナブル）から出場可能へ格上げされていた。NBA公式インジャリーレポート（米東部時間12月22日午後5時版）に、それ以上の詳細は示されていない。",
-      "summaryEn": "Heat forward Andrew Wiggins (low back spasms) is available for Wednesday's game against the Bulls (Thursday JST). He had also been upgraded from questionable to available for the previous night's game against Chicago. The NBA's official injury report (5:00 p.m. ET edition, Dec. 22) gives no further detail.",
-      "roomHeads": {
-        "MIA": "アンドリュー・ウィギンズ、24日（木）ブルズ戦は出場可能　腰のけいれん"
-      },
-      "roomHeadsEn": {
-        "MIA": "Andrew Wiggins available Wednesday vs. Bulls with low back spasms"
-      },
-      "minor": true
-    },
-    {
-      "id": "gh-20261223-naismith-hof-2027-candidates-rose-taurasi",
-      "level": "reported",
-      "teams": [],
-      "headline": "デリック・ローズとダイアナ・タウラジ、2027年バスケットボール殿堂候補に初ノミネート　リック・カーライルHC、ダニー・エインジらも",
-      "headlineEn": "Derrick Rose and Diana Taurasi headline first-time nominees for Basketball Hall of Fame Class of 2027",
-      "date": "2026-12-23",
-      "time": "06:56",
-      "ts": "2026-12-23T06:56:33+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/naismith-basketball-hall-of-fame-announces-candidates-for-2027.html",
-      "category": "話題",
-      "top": false,
-      "summary": "ネイスミス・バスケットボール殿堂は2027年クラスの候補者リストを発表し、元MVPのデリック・ローズとWNBA元MVPのダイアナ・タウラジが初めて候補入りした。ペイサーズのリック・カーライルHC、ジャズCEOのダニー・エインジ、ショーン・ケンプ、デトレフ・シュレンプ、メッタ・サンディフォード＝アーテストらも初候補で、ブレイク・グリフィンら前回ファイナリストも名を連ねる。ファイナリストは2月に発表され、殿堂入りは2027年4月3日に発表、式典は同年8月21日にマサチューセッツ州スプリングフィールドで行われる予定。",
-      "summaryEn": "The Naismith Basketball Hall of Fame announced its eligible candidates for the Class of 2027, with former NBA MVP Derrick Rose and former WNBA MVP Diana Taurasi among the first-time nominees. Pacers head coach Rick Carlisle, Jazz CEO Danny Ainge, Shawn Kemp, Detlef Schrempf and Metta Sandiford-Artest are also first-time candidates, joining previous finalists such as Blake Griffin. Finalists will be revealed in February, inductees announced on April 3, 2027, and the enshrinement ceremony held Aug. 21, 2027, in Springfield, Massachusetts.",
-      "related": [
-        {
-          "label": "Basketball Hall of Fame",
-          "url": "https://www.hoophall.com/news/naismith-basketball-hall-of-fame-announces-eligible-candidates-for-the-class-of-2027"
-        },
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50860920/diana-taurasi-derrick-rose-1st-naismith-hof-candidates"
-        }
-      ]
     },
     {
       "id": "gh-20261223-feature-nike-futures-league-talks-fos",
@@ -3194,76 +3148,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261224-rss-yahoo-thunder-injury-plague",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "OKC"
-      ],
-      "headline": "怪我の連鎖で崩れたサンダーの王朝構想、Guardianが分析　主力の長期離脱が相次ぎ15勝13敗",
-      "headlineEn": "Guardian: Injury plague has laid low the Thunder's would-be dynasty amid long-term absences, 15-13 start",
-      "date": "2026-12-24",
-      "time": "19:00",
-      "ts": "2026-12-24T19:00:06+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/injury-plague-laid-low-oklahoma-100006176.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "アジェイ・ミッチェルが左膝前十字靱帯と内側側副靱帯を断裂して今季絶望となるなど、サンダーは主力の長期離脱が相次いでいる。ジェイレン・ウィリアムズとケイソン・ウォーレスは手術を要し、10月下旬から離脱中のチェット・ホルムグレンは年明け復帰の見通しで、開幕時の先発で健康なのはシェイ・ギルジャス＝アレクサンダーとアイザイア・ハーテンシュタインのみとGuardianが伝えた。チームは15勝13敗でウエスト9位に沈んでいる。",
-      "summaryEn": "The Thunder have been hit by a string of long-term injuries, including Ajay Mitchell tearing his ACL and MCL and being ruled out for the season. Jalen Williams and Cason Wallace required surgery, Chet Holmgren has been out since late October with a return slated for the new year, and Shai Gilgeous-Alexander and Isaiah Hartenstein are the lone healthy starters, The Guardian reports. Oklahoma City sits ninth in the West at 15-13."
-    },
-    {
-      "id": "gh-20261224-gossip-durant-teases-adams-manhandled",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "PHI"
-      ],
-      "headline": "ケビン・デュラント、タッコ・フォールに首を抱えられたスティーブン・アダムスをいじる　「やり返せ」",
-      "headlineEn": "Kevin Durant teases Steven Adams after Tacko Fall headlock moment",
-      "summary": "タッコ・フォールが笑顔でスティーブン・アダムスの首に腕を回す場面が話題になった。ケビン・デュラントはその画像を投稿し、「何かしろ。手荒く扱われてるぞ、しかも笑ってる」と味方をいじった。",
-      "summaryEn": "Tacko Fall grinning while wrapping his arm around Steven Adams' neck became a viral moment, and Kevin Durant posted the freeze-frame to tease his teammate: \"Do something. You're getting manhandled, mate, and he's smiling!\"",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T21:30:41+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_getting_manhandled_kevin_durant_urges_steven_adams_to_get_revenge_after_incident_with_76ers_star/s1_17730_44755909",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-jamal-crawford-toy-giveaway",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ジャマール・クロフォード、地元シアトルで数百人の子どもに玩具とシューズを配布",
-      "headlineEn": "Jamal Crawford hands out toys and shoes to hundreds of Seattle kids",
-      "summary": "ジャマール・クロフォードが慈善団体と30人のボランティアと組み、地元シアトルのボーイズ・アンド・ガールズ・クラブで数百人の子どもたちに玩具とナイキのシューズを手渡した。",
-      "summaryEn": "Jamal Crawford teamed up with World Vision and 30 volunteers to hand out toys and Nike shoes to hundreds of kids at the Boys and Girls Club in Rainier Beach, Seattle.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T07:18:11+09:00",
-      "sourceName": "FOX LOCAL Seattle",
-      "url": "https://www.fox.com/watch/clip/fmc-qjgg988vjjlx945h/jamal-crawford-hosts-rainier-beach-christmas-toy-giveaway",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261223-gossip-cousins-george-karl-feud",
-      "level": "gossip",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "デマーカス・カズンズとジョージ・カール、10年前の確執が再燃　SNSで舌戦",
-      "headlineEn": "DeMarcus Cousins and George Karl revive decade-old feud on social media",
-      "summary": "ナゲッツ批判にジョージ・カールが皮肉交じりに同意すると、デマーカス・カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カールも「部屋の血を吸うことしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
-      "summaryEn": "After George Karl snidely agreed with DeMarcus Cousins' criticism of the Nuggets, Cousins replied that even a trash can gets a steak once in a while, and Karl fired back that he thought Cousins only knew how to suck the blood out of a room.",
-      "date": "2026-12-23",
-      "ts": "2026-12-23T18:53:55+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_demarcus_cousins_and_george_karl_take_shots_at_one_another_on_social_media/s1_17664_44751412",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
