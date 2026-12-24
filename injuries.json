@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T10:15:00+09:00",
- "edition": "2026-12-23_08_15PM",
+ "updatedAt": "2026-12-24T11:45:00+09:00",
+ "edition": "2026-12-23_09_45PM",
  "teams": {
   "CHA": [
    {
@@ -933,6 +933,14 @@
     "lastSeen": "2026-12-24"
    },
    {
+    "name": "ナジ・マーシャル",
+    "nameEn": "Naji Marshall",
+    "status": "Out",
+    "reason": "Right Shoulder Stinger",
+    "reasonJa": "右肩のスティンガー（神経の痛み）",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "P.J.・ワシントン",
     "nameEn": "P.J. Washington",
     "status": "Out",
@@ -941,27 +949,19 @@
     "lastSeen": "2026-12-24"
    },
    {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Out",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "トビ・ラワル",
     "nameEn": "Tobi Lawal",
     "status": "Out",
     "reason": "Right Ankle Impingement",
     "reasonJa": "右足首のインピンジメント",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ナジ・マーシャル",
-    "nameEn": "Naji Marshall",
-    "status": "Questionable",
-    "reason": "Right Shoulder Stinger",
-    "reasonJa": "右肩のスティンガー（神経の痛み）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Questionable",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
     "lastSeen": "2026-12-24"
    }
   ],
@@ -1047,30 +1047,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
     "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Questionable",
-    "reason": "Left Abdominal Injury Management",
-    "reasonJa": "左腹部の負傷（経過観察）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ステフィン・カリー",
-    "nameEn": "Stephen Curry",
-    "status": "Questionable",
-    "reason": "Right Elbow Injury Management",
-    "reasonJa": "右肘の負傷（経過観察）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "チャールズ・バッシー",
-    "nameEn": "Charles Bassey",
-    "status": "Probable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-24"
    }
   ],
   "LAC": [
