@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T08:45:00+09:00",
- "edition": "2026-12-23_06_45PM",
+ "updatedAt": "2026-12-24T09:00:00+09:00",
+ "edition": "2026-12-23_07_00PM",
  "teams": {
   "CHA": [
    {
@@ -585,14 +585,6 @@
     "reason": "Left Wrist Contusion",
     "reasonJa": "左手首の打撲",
     "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ボーンズ・ハイランド",
-    "nameEn": "Bones Hyland",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-24"
    }
   ],
   "MIL": [
@@ -631,17 +623,17 @@
     "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
    },
    {
-    "name": "タイラー・ヒーロー",
-    "nameEn": "Tyler Herro",
+    "name": "ネイト・エイメント",
+    "nameEn": "Nate Ament",
     "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
     "lastSeen": "2026-12-24"
    },
    {
-    "name": "ネイト・エイメント",
-    "nameEn": "Nate Ament",
-    "status": "Questionable",
+    "name": "タイラー・ヒーロー",
+    "nameEn": "Tyler Herro",
+    "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
     "lastSeen": "2026-12-24"
