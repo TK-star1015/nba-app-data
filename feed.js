@@ -3602,6 +3602,40 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "ホーネッツのグレイソン・アレンは、マジック戦の第1クォーターにロッカールームへ下がったと地元記者ジェイソン・ビード氏が伝えた。理由は明らかになっておらず、この時点では復帰の可否や離脱期間も示されていない。",
    "summaryEn": "Hornets guard Grayson Allen exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede reports. The reason was undisclosed, and no return status or absence timeline was given at that point."
+  },
+  {
+   "id": "gh-20261224-allen-white-wont-return-magic",
+   "level": "reported",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "グレイソン・アレンは右膝、コビー・ホワイトは左鼠径部を痛め、マジック戦に戻らず",
+   "headlineEn": "Grayson Allen (right knee) and Coby White (left groin) will not return vs. Magic",
+   "date": "2026-12-24",
+   "time": "10:32",
+   "ts": "2026-12-24T10:32:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/grayson-allen-right-knee-will-not-return-on-wed",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ホーネッツのグレイソン・アレンは右膝、コビー・ホワイトは左鼠径部を痛め、マジック戦に戻らないと球団PRが発表した。アレンは第1クォーターに下がって第2クォーター開始から復帰し、ホワイトも肩を痛めて下がった後に復帰していたが、2人とも後半はプレーしなかった。離脱期間は示されていない。",
+   "summaryEn": "Hornets guard Grayson Allen (right knee) and Coby White (left groin) will not return to Wednesday's game against the Magic, the team announced. Both had briefly returned after earlier locker-room exits, but neither played in the second half. No timetable was given.",
+   "related": [
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/coby-white-groin-will-not-return-vs-orlando"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/grayson-allen-injury-wont-return-wednesday-545301"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/coby-white-injury-wont-return-wednesday-545300"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -3659,6 +3693,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T10:21:01+09:00",
+ "updatedAt": "2026-12-24T10:37:28+09:00",
  "version": 1
 };
