@@ -156,23 +156,28 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261225-bulls-waive-drew-peterson-scotto",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "CHI"
    ],
-   "headline": "ブルズ、ドリュー・ピーターソンをウェイブへ　ロスター枠が1つ空くとマイケル・スコット記者",
-   "headlineEn": "Bulls waiving Drew Peterson, opening a roster spot, Michael Scotto reports",
+   "headline": "ブルズ、ドリュー・ピーターソンをウェイブ　ロスター枠が1つ空く",
+   "headlineEn": "Bulls waive Drew Peterson, opening a roster spot",
    "date": "2026-12-25",
    "time": "02:38",
    "ts": "2026-12-25T02:38:41+09:00",
-   "sourceName": "Bluesky",
-   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gmquaxak2w",
-   "reporter": "Michael Scotto",
+   "sourceName": "NBA公式",
+   "url": "https://www.nba.com/players/transactions",
    "category": "契約",
    "top": false,
    "minor": true,
-   "summary": "シカゴ・ブルズがドリュー・ピーターソンをウェイブすると、HoopsHypeのマイケル・スコット記者がリーグ関係者の話として報じた。これによりブルズのロスター枠が1つ空くという。",
-   "summaryEn": "The Chicago Bulls are waiving Drew Peterson, HoopsHype's Michael Scotto reported, citing league sources. The move leaves Chicago with an open roster spot."
+   "summary": "シカゴ・ブルズがドリュー・ピーターソンをウェイブしたことが、NBA公式トランザクション記録で確認された（米12月24日付）。先にマイケル・スコット記者が報じていたとおり、これによりブルズのロスター枠が1つ空く。",
+   "summaryEn": "The Chicago Bulls waiving Drew Peterson has been confirmed in the NBA official transactions record (dated Dec. 24 ET). As Michael Scotto reported earlier, the move leaves Chicago with an open roster spot.",
+   "related": [
+    {
+     "label": "Michael Scotto (Bluesky)",
+     "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gmquaxak2w"
+    }
+   ]
   },
   {
    "id": "gh-20261225-demar-derozan-removed-himself-future-denver-haynes",
@@ -3262,6 +3267,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T08:05:18+09:00",
+ "updatedAt": "2026-12-25T08:22:02+09:00",
  "version": 1
 };
