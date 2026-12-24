@@ -1,6 +1,56 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261225-gossip-durant-fires-back-2016-cavs",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "CLE"
+      ],
+      "headline": "ケビン・デュラント、2016年キャバリアーズ勢に反撃　「二度と笑ってシャンパンを飲む姿を見たくなかった」",
+      "headlineEn": "Kevin Durant fires back at 2016 Cavs: 'I never wanted to see them smile and drink champagne again'",
+      "summary": "ケビン・デュラントは、2016年のウォリアーズ移籍を語る元キャバリアーズ勢のポッドキャストを受け、Xで反撃した。ケビン・ラブら4人の名前を挙げ、「二度と笑ってシャンパンを飲む姿を見たくなかった」と投稿した。",
+      "summaryEn": "Kevin Durant fired back on X after former Cavaliers discussed his 2016 move to Golden State on a podcast. Naming Kevin Love and three others, he wrote that he never wanted to see them smile and drink champagne again.",
+      "date": "2026-12-25",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/kevin-durant-fires-back-at-2016-cavs-i-never-wanted-to-see-them-smile-and-drink-champagne-ever-again/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-reaves-wishes-lebron-terrible-game",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "PHI"
+      ],
+      "headline": "オースティン・リーブス、クリスマスのレブロン・ジェームズ戦へ「ひどい試合をしてほしい」",
+      "headlineEn": "Austin Reaves hopes LeBron James has a 'terrible game' on Christmas",
+      "summary": "オースティン・リーブスは、クリスマスに元同僚レブロン・ジェームズと対戦することについて「見るのは美しいことだった。ひどい試合をしてほしい」と冗談交じりに語った。2人はレイカーズで5シーズン一緒にプレーした。",
+      "summaryEn": "Austin Reaves joked about facing former teammate LeBron James on Christmas, saying it was beautiful to watch him and hopefully he has a terrible game. The two spent five seasons together with the Lakers.",
+      "date": "2026-12-25",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/austin-reaves-playful-wish-lebron-james-christmas-showdown/783584",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-lamelo-ball-funeral-expenses-praise",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、殉職した警察署長の葬儀費用を負担したと報じられミネアポリス市長が称賛",
+      "headlineEn": "LaMelo Ball praised by Minneapolis mayor after reportedly covering police chief's funeral expenses",
+      "summary": "ケンドリック・パーキンスによると、ラメロ・ボールは勤務外で射殺された警察署長クレイグ・ベルの葬儀費用を負担したという。ミネアポリスのジェイコブ・フレイ市長はXで「真に親切な行い」と称賛した。ボール本人と遺族は公に確認していない。",
+      "summaryEn": "According to Kendrick Perkins, LaMelo Ball covered the funeral expenses of police chief Craig Bell, who was fatally shot while off duty. Minneapolis Mayor Jacob Frey praised the gesture on X, though Ball and Bell's family have not publicly confirmed it.",
+      "date": "2026-12-25",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-ball-minneapolis-mayor/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261225-rss-knicks-notes-slump-towns",
       "level": "rumor",
       "provisional": true,
@@ -3303,6 +3353,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T04:36:31+09:00",
+  "updatedAt": "2026-12-25T05:22:52+09:00",
   "version": 1
 };
