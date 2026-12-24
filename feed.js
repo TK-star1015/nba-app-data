@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
+   "level": "official",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場微妙へ格上げ　右アキレス腱修復手術／ジョナサン・クミンガも出場微妙、ボーンズ・ハイランドは欠場へ、アンソニー・エドワーズら3人は欠場継続",
+   "headlineEn": "Donte DiVincenzo upgraded to questionable for Christmas Day vs. Thunder; Jonathan Kuminga also questionable, Bones Hyland out, Anthony Edwards and two others remain out",
+   "date": "2026-12-25",
+   "time": "08:00",
+   "ts": "2026-12-25T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ティンバーウルブズのドンテ・ディビンチェンゾ（右アキレス腱修復手術）は、米金曜クリスマス（日本時間26日土曜）のサンダー戦について出場微妙（クエスチョナブル）として掲載された（NBA公式インジャリーレポート米東部時間12月24日午後6時版）。前戦のバックス戦では欠場だったため出場微妙への格上げで、Shams Charania記者は前日に同戦での今季デビュー見込みを報じていた。ジョナサン・クミンガ（右足／かかとの負傷管理）も出場微妙、前戦は出場可能だったボーンズ・ハイランド（右足首捻挫）は欠場となり、アンソニー・エドワーズ（右膝関節鏡手術）、ジョアン・ベリンガー（左膝捻挫）、テレンス・シャノンJr.（左手首打撲）は欠場が続く。レポートに各選手の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Timberwolves guard Donte DiVincenzo (right Achilles tendon repair/surgery) is listed as questionable for Friday's Christmas Day game against the Thunder (Saturday JST) on the NBA's official injury report (6 p.m. ET edition, Dec. 24). He was out for the previous game against the Bucks, so this is an upgrade to questionable; Shams Charania reported a day earlier that DiVincenzo was expected to make his season debut in this game. Jonathan Kuminga (right foot/heel injury management) is also questionable, Bones Hyland (right ankle sprain), who was available for the previous game, is out, and Anthony Edwards (right knee arthroscopy), Joan Beringer (left knee sprain) and Terrence Shannon Jr. (left wrist contusion) remain out. The report gives no absence timeline or return outlook for any of them.",
+   "roomHeads": {
+    "MIN": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場微妙へ格上げ　右アキレス腱修復手術／ジョナサン・クミンガも出場微妙、ボーンズ・ハイランドは欠場へ、アンソニー・エドワーズら3人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "MIN": "Donte DiVincenzo upgraded to questionable for Christmas Day vs. Thunder; Jonathan Kuminga also questionable, Bones Hyland out, Anthony Edwards and two others remain out"
+   }
+  },
+  {
    "id": "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
    "level": "official",
    "teams": [
@@ -3237,6 +3262,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T06:54:02+09:00",
+ "updatedAt": "2026-12-25T08:05:18+09:00",
  "version": 1
 };
