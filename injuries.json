@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24T10:00:00+09:00",
- "edition": "2026-12-23_08_00PM",
+ "updatedAt": "2026-12-24T10:15:00+09:00",
+ "edition": "2026-12-23_08_15PM",
  "teams": {
   "CHA": [
    {
@@ -871,6 +871,14 @@
   ],
   "PHX": [
    {
+    "name": "コリン・ギレスピー",
+    "nameEn": "Collin Gillespie",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-24"
+   },
+   {
     "name": "ディロン・ブルックス",
     "nameEn": "Dillon Brooks",
     "status": "Out",
@@ -895,22 +903,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   },
-   {
-    "name": "コリン・ギレスピー",
-    "nameEn": "Collin Gillespie",
-    "status": "Questionable",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "マイルズ・ブリッジス",
-    "nameEn": "Miles Bridges",
-    "status": "Questionable",
-    "reason": "Left Foot/Ankle Sprain",
-    "reasonJa": "左足／足首の捻挫",
-    "lastSeen": "2026-12-24"
    }
   ],
   "DAL": [
@@ -1019,40 +1011,6 @@
     "lastSeen": "2026-12-24"
    }
   ],
-  "LAL": [
-   {
-    "name": "ブロニー・ジェームズ",
-    "nameEn": "Bronny James",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Out",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "アドゥ・ティエロ",
-    "nameEn": "Adou Thiero",
-    "status": "Questionable",
-    "reason": "Left Orbital Contusion",
-    "reasonJa": "左眼窩の打撲",
-    "lastSeen": "2026-12-24"
-   }
-  ],
   "GSW": [
    {
     "name": "アル・ホーフォード",
@@ -1102,8 +1060,8 @@
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Questionable",
-    "reason": "Right Elbow Injury",
-    "reasonJa": "右肘の負傷",
+    "reason": "Right Elbow Injury Management",
+    "reasonJa": "右肘の負傷（経過観察）",
     "lastSeen": "2026-12-24"
    },
    {
@@ -1159,6 +1117,32 @@
     "reason": "Right Toe Injury Management",
     "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-21"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "ブロニー・ジェームズ",
+    "nameEn": "Bronny James",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Out",
+    "reason": "Right Calf Contusion",
+    "reasonJa": "右ふくらはぎの打撲",
+    "lastSeen": "2026-12-20"
    }
   ]
  }
