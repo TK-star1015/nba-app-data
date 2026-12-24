@@ -3214,6 +3214,56 @@ window.NBA_FEED = {
       "top": false,
       "summary": "アジェイ・ミッチェルが左膝前十字靱帯と内側側副靱帯を断裂して今季絶望となるなど、サンダーは主力の長期離脱が相次いでいる。ジェイレン・ウィリアムズとケイソン・ウォーレスは手術を要し、10月下旬から離脱中のチェット・ホルムグレンは年明け復帰の見通しで、開幕時の先発で健康なのはシェイ・ギルジャス＝アレクサンダーとアイザイア・ハーテンシュタインのみとGuardianが伝えた。チームは15勝13敗でウエスト9位に沈んでいる。",
       "summaryEn": "The Thunder have been hit by a string of long-term injuries, including Ajay Mitchell tearing his ACL and MCL and being ruled out for the season. Jalen Williams and Cason Wallace required surgery, Chet Holmgren has been out since late October with a return slated for the new year, and Shai Gilgeous-Alexander and Isaiah Hartenstein are the lone healthy starters, The Guardian reports. Oklahoma City sits ninth in the West at 15-13."
+    },
+    {
+      "id": "gh-20261224-gossip-durant-teases-adams-manhandled",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "PHI"
+      ],
+      "headline": "ケビン・デュラント、タッコ・フォールに首を抱えられたスティーブン・アダムスをいじる　「やり返せ」",
+      "headlineEn": "Kevin Durant teases Steven Adams after Tacko Fall headlock moment",
+      "summary": "タッコ・フォールが笑顔でスティーブン・アダムスの首に腕を回す場面が話題になった。ケビン・デュラントはその画像を投稿し、「何かしろ。手荒く扱われてるぞ、しかも笑ってる」と味方をいじった。",
+      "summaryEn": "Tacko Fall grinning while wrapping his arm around Steven Adams' neck became a viral moment, and Kevin Durant posted the freeze-frame to tease his teammate: \"Do something. You're getting manhandled, mate, and he's smiling!\"",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T21:30:41+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/youre_getting_manhandled_kevin_durant_urges_steven_adams_to_get_revenge_after_incident_with_76ers_star/s1_17730_44755909",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-jamal-crawford-toy-giveaway",
+      "level": "gossip",
+      "teams": [],
+      "headline": "ジャマール・クロフォード、地元シアトルで数百人の子どもに玩具とシューズを配布",
+      "headlineEn": "Jamal Crawford hands out toys and shoes to hundreds of Seattle kids",
+      "summary": "ジャマール・クロフォードが慈善団体と30人のボランティアと組み、地元シアトルのボーイズ・アンド・ガールズ・クラブで数百人の子どもたちに玩具とナイキのシューズを手渡した。",
+      "summaryEn": "Jamal Crawford teamed up with World Vision and 30 volunteers to hand out toys and Nike shoes to hundreds of kids at the Boys and Girls Club in Rainier Beach, Seattle.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T07:18:11+09:00",
+      "sourceName": "FOX LOCAL Seattle",
+      "url": "https://www.fox.com/watch/clip/fmc-qjgg988vjjlx945h/jamal-crawford-hosts-rainier-beach-christmas-toy-giveaway",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261223-gossip-cousins-george-karl-feud",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デマーカス・カズンズとジョージ・カール、10年前の確執が再燃　SNSで舌戦",
+      "headlineEn": "DeMarcus Cousins and George Karl revive decade-old feud on social media",
+      "summary": "ナゲッツ批判にジョージ・カールが皮肉交じりに同意すると、デマーカス・カズンズは「ゴミ箱でもたまにはステーキにありつける」と応酬。カールも「部屋の血を吸うことしか知らないと思っていた」と返し、キングス時代からの確執が再燃した。",
+      "summaryEn": "After George Karl snidely agreed with DeMarcus Cousins' criticism of the Nuggets, Cousins replied that even a trash can gets a steak once in a while, and Karl fired back that he thought Cousins only knew how to suck the blood out of a room.",
+      "date": "2026-12-23",
+      "ts": "2026-12-23T18:53:55+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/even_a_trash_can_demarcus_cousins_and_george_karl_take_shots_at_one_another_on_social_media/s1_17664_44751412",
+      "genre": "ドロドロ",
+      "top": false
     }
   ],
   "retracted": [
@@ -3271,6 +3321,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T22:49:00+09:00",
+  "updatedAt": "2026-12-24T23:21:17+09:00",
   "version": 1
 };
