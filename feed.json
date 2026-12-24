@@ -3751,6 +3751,56 @@
       "top": false,
       "summary": "バックスはバスケットボール部門の新責任者探しでサーチファームを起用する計画だと、ジェイク・フィッシャー記者が報じた。候補として、ウィスコンシン州出身でグリズリーズの選手人事担当副社長を務めるクリス・マクリス氏の名前が挙がっている。マクリス氏は、バックスのテイラー・ジェンキンスHCがメンフィス時代に緊密に働いた人物だという。",
       "summaryEn": "The Bucks plan to enlist a search firm to assist in their search for a new head of basketball operations, Jake Fischer reports. Fischer identifies Grizzlies VP of player personnel Chris Makris, a Wisconsin native, as one potential candidate to watch. Makris worked closely with Bucks head coach Taylor Jenkins during Jenkins' time in Memphis."
+    },
+    {
+      "id": "gh-20261224-gossip-durant-wears-nike-after-split",
+      "level": "gossip",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ケビン・デュラント、ナイキと決裂直後の初戦でKD19クリスマス着用　到着時もナイキ姿で話題に",
+      "headlineEn": "Kevin Durant wears KD19 Christmas shoes in first game after Nike split",
+      "summary": "生涯契約を打ち切られた直後の初戦で、ケビン・デュラントは会場到着時も試合でもナイキのシューズを着用した。履いたのは発売直後のKD19「クリスマス」で、フリーエージェントとなった足元に注目が集まった。",
+      "summaryEn": "In his first game after Nike ended his lifetime deal, Kevin Durant arrived and played in Nike shoes, wearing the newly released KD19 Christmas colorway as a footwear free agent.",
+      "date": "2026-12-24",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/fannation/sneakers/news/kevin-durant-gifts-nike-early-christmas-present",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-silver-loves-replay-transparency",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "DET"
+      ],
+      "headline": "アダム・シルバー、物議のリプレー判定会話公開を歓迎　「透明性が大好きだ」",
+      "headlineEn": "Adam Silver loves transparency of viral replay review conversation",
+      "summary": "シェイ・ギルジャス＝アレクサンダーのファウル判定を巡り審判とリプレーセンターが食い違う会話が公開され話題になった。アダム・シルバー・コミッショナーは、ファンがそのやり取りを聞ける透明性を歓迎すると語った。",
+      "summaryEn": "A replay review involving Shai Gilgeous-Alexander went viral after officials and the replay center disagreed on air, and Commissioner Adam Silver said he loves the transparency of fans hearing the exchange.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T10:18:20+09:00",
+      "sourceName": "Awful Announcing",
+      "url": "https://awfulannouncing.com/nba/adam-silver-loves-transparency-of-viral-replay-review.html",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-jaxson-hayes-kids-shopping-spree",
+      "level": "gossip",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャクソン・ヘイズ、地元シンシナティの子ども20人超に1万ドル超のクリスマス買い物支援",
+      "headlineEn": "Jaxson Hayes backs $10K Christmas shopping spree for Cincinnati kids",
+      "summary": "ジャクソン・ヘイズが地元団体と組み、20人を超える子どもたちのクリスマス買い物を支援した。子どもたちは2時間以上かけて買い物を楽しみ、合計で1万ドルを超える品物を選んだ。",
+      "summaryEn": "Jaxson Hayes teamed with a local foundation to treat more than 20 kids to a Christmas shopping spree, with the children spending over $10,000 during more than two hours of shopping.",
+      "date": "2026-12-24",
+      "sourceName": "WKRC (Star64)",
+      "url": "https://star64.tv/newsletter-daily/cincinnati-kids-get-early-christmas-10k-shopping-spree-backed-by-nba-star-uc-xavier-moeller-high-school-jaxson-hayes-utah-jazz-basketball-smith-league-foundation-donations-donate-good-cause-children-ohio",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
   "retracted": [
@@ -3808,6 +3858,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T11:22:08+09:00",
+  "updatedAt": "2026-12-24T11:21:17+09:00",
   "version": 1
 }
