@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261224-garland-ankle-wont-return-warriors",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ダリウス・ガーランド、左足首を捻挫しウォリアーズ戦に戻らず",
+      "headlineEn": "Darius Garland (left ankle sprain) will not return vs. Warriors",
+      "date": "2026-12-24",
+      "time": "13:33",
+      "ts": "2026-12-24T13:33:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/darius-garland-ankle-will-not-return-vs-gsw",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズのダリウス・ガーランドはウォリアーズ戦の第1クォーターに左足首を捻挫した。当初は復帰の可能性が残されていたが、その後この試合には戻らないことが決まった。離脱期間は示されていない。",
+      "summaryEn": "Clippers guard Darius Garland sprained his left ankle in the first quarter against the Warriors. He was initially considered questionable to return but was later ruled out for the night. No timetable was given."
+    },
+    {
       "id": "gh-20261224-rss-and-ones-dazn-ncaa-all-value-n-smith",
       "level": "rumor",
       "provisional": true,
@@ -3264,6 +3284,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T12:36:32+09:00",
+  "updatedAt": "2026-12-24T13:37:03+09:00",
   "version": 1
 }
