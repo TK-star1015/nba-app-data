@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261224-bennett-stirtz-returns-pelicans-face",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ベネット・スティルツ、顔を痛めて下がっていたペリカンズ戦に復帰",
+      "headlineEn": "Bennett Stirtz returns vs. Pelicans after face issue",
+      "date": "2026-12-24",
+      "time": "11:31",
+      "ts": "2026-12-24T11:31:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/bennett-stirtz-6982",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのベネット・スティルツは、顔を痛めてロッカールームへ下がっていた24日（木）のペリカンズ戦に復帰した。DailyThunder.comのブランドン・ラバー記者の報告をRotoWireが伝えた。",
+      "summaryEn": "Thunder guard Bennett Stirtz returned to Thursday's game in New Orleans after exiting with a face issue, per Brandon Rahbar of DailyThunder.com via RotoWire."
+    },
+    {
       "id": "gh-20261224-jalen-smith-happy-bulls-not-seeking-trade",
       "level": "reported",
       "teams": [
@@ -55,7 +75,13 @@
       "category": "契約",
       "top": false,
       "summary": "レブロン・ジェームズが、ユースバスケットボールのサーキットであるFutures Leagueへの投資を撤退すると発表したと、Shams Charania記者が報じた。予想されていたとおり、ジェームズはナイキとの関係を継続するという。",
-      "summaryEn": "LeBron James has announced he is divesting his investment in the Futures League youth basketball circuit, Shams Charania reported. As expected, James remains with Nike."
+      "summaryEn": "LeBron James has announced he is divesting his investment in the Futures League youth basketball circuit, Shams Charania reported. As expected, James remains with Nike.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-after-kevin-durant-fallout-nothing-is-changing-with-nike-and-me-022306971.html"
+        }
+      ]
     },
     {
       "id": "gh-20261224-derrick-white-returns-blazers-eye",
@@ -3166,6 +3192,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T11:21:17+09:00",
+  "updatedAt": "2026-12-24T11:36:28+09:00",
   "version": 1
 }
