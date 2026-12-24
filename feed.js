@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261225-jaylen-brown-anta-741-shams",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、中国ANTAと複数年提携　自身のブランド「741」の100%保有は維持とShams Charania記者",
+      "headlineEn": "Jaylen Brown signs multiyear partnership with ANTA to power his 741 brand, per Shams Charania",
+      "date": "2026-12-25",
+      "time": "02:44",
+      "ts": "2026-12-25T02:44:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/24/jaylen-brown-signs-multi-year-partnership-with-chinese-company-anta-to-power-his/93372911007/",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "76ersのジェイレン・ブラウンが、自身が所有するブランド「741」を世界展開するため、中国のANTAと複数年のパートナーシップ契約を結んだと、Shams Charania記者が報じた。2021年からスニーカー契約のない状態だったブラウンは、741の所有権100%を維持したまま、ANTAバスケットボールの最高イノベーション責任者にも就任するという。",
+      "summaryEn": "Philadelphia 76ers star Jaylen Brown has signed a multiyear partnership with Chinese company ANTA to power his independently owned brand, 741, globally, Shams Charania reported. Brown, who had been a sneaker free agent since 2021, maintains 100% ownership of 741 while assuming the role of ANTA Basketball's Chief Innovation Officer."
+    },
+    {
       "id": "gh-20261225-bulls-waive-drew-peterson-scotto",
       "level": "reported",
       "teams": [
@@ -3264,6 +3283,7 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T02:51:13+09:00",
+  "updatedAt": "2026-12-25T02:56:12+09:00",
   "version": 1
-};
+}
+;
