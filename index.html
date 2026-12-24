@@ -10038,6 +10038,38 @@ function salaryTableHtml(abbr,isEn){
       ? '<span class="lg lg-po">Green</span> player option / <span class="lg lg-to">Red</span> team option / <span class="lg lg-ng">Gray</span> non-guaranteed / <span class="lg lg-ng">Muted italic</span> dead money (cap charge only). Base salary basis (Spotrac-style); trade bonuses and unlikely incentives are counted in the apron total above, so listed totals may differ from team totals.'
       : '<span class="lg lg-po">緑</span>選手オプション／<span class="lg lg-to">赤</span>チームオプション／<span class="lg lg-ng">灰</span>非保証／<span class="lg lg-ng">薄字</span>デッドマネー（キャップ計上のみ）。基本サラリー基準（Spotrac風表記）。トレードボーナス・達成困難インセンティブは上のエプロン総額側に算入されるため、掲載合計とチーム総額は一致しない場合がある。')+'</p></section>';
 }
+
+var EXC={
+ATL:["NT",944000,5477000],BKN:["Room",9366000,"room"],BOS:["NT",0,5477000],CHA:["NT",847026,"prior"],CHI:["Room",9366000,"room"],
+CLE:["NT",15044000,5477000],DAL:["NT",12044000,278017],DEN:["Tax",6064000,"over"],DET:["NT",3720994,"prior"],GSW:["Tax",0,"over"],
+HOU:["NT",8980000,5477000],IND:["NT",6994000,5477000],LAC:["NT",1044000,5477000],LAL:["Room",0,"prior"],MEM:["NT",4694000,5477000],
+MIA:["NT",3379000,5477000],MIL:["NT",15044000,5477000],MIN:["Tax",0,"over"],NOP:["NT",7544000,5477000],NYK:["Tax",6064000,"over"],
+OKC:["Tax",6064000,"over"],ORL:["Tax",6064000,"over"],PHI:["NT",44000,2077000],PHX:["Tax",0,"over"],POR:["NT",15044000,5477000],
+SAC:["NT",15044000,0],SAS:["NT",0,5477000],TOR:["NT",13686237,5477000],UTA:["NT",3044000,"prior"],WAS:["NT",15044000,"prior"]};
+function excHtml(t,isEn){
+  var e=EXC[t.abbr]; if(!e)return "";
+  var typeJa=e[0]==="NT"?"非タックスMLE":(e[0]==="Tax"?"タックスMLE":"Room MLE");
+  var typeEn=e[0]==="NT"?"Non-taxpayer MLE":(e[0]==="Tax"?"Taxpayer MLE":"Room MLE");
+  var mle=e[1]===0?(isEn?"$0 (used up)":"$0（使用済み）"):full(e[1]);
+  var bae;
+  if(typeof e[2]==="number")bae=e[2]===0?(isEn?"$0 (used up)":"$0（使用済み）"):full(e[2]);
+  else if(e[2]==="prior")bae=isEn?"None (used in 2025-26)":"なし（前年使用）";
+  else if(e[2]==="room")bae=isEn?"None (went under cap)":"なし（キャップ下運用）";
+  else bae=isEn?"Unavailable (above 1st apron)":"不可（1stエプロン超）";
+  var note="";
+  if(t.abbr==="SAS")note=isEn?"MLE is used up; BAE only.":"MLEは使用済み。残るのはBAEのみ。";
+  else if(t.abbr==="CLE")note=isEn?"Only $45,045 to the 1st-apron hard cap, so almost none of this is usable as-is.":"1stハードキャップまで$45,045しかなく、現状はほぼ使用不可。";
+  else if(t.abbr==="TOR")note=isEn?"Only $963,598 to the 1st-apron hard cap, so most of this is not usable as-is.":"1stハードキャップまで$963,598しかなく、残額の大半は現状使用不可。";
+  else if(t.abbr==="NYK")note=isEn?"Only $809,347 to the 2nd apron; using the MLE would trigger the 2nd-apron hard cap and exceed it.":"2ndまで$809,347のみ。MLE使用で2ndハードキャップ発動＋超過のため現状ほぼ使用不可。";
+  else if(t.abbr==="ORL")note=isEn?"Only $64,480 to the 2nd apron, so the MLE is effectively unusable as-is.":"2ndまで$64,480のみで、MLEは現状実質使用不可。";
+  else if(t.abbr==="OKC")note=isEn?"Room to the 2nd apron is less than the full MLE; using it triggers the 2nd-apron hard cap.":"2ndまでの余裕がMLE満額未満。使用で2ndハードキャップ発生。";
+  else if(e[1]===0&&(e[0]==="Tax"))note=isEn?"Taxpayer MLE is used up.":"タックスMLEは使用済み。";
+  return '<section class="trade-sec"><h4>'+(isEn?"EXCEPTIONS (MLE / BAE)":"例外（MLE・BAE残額）")+'</h4>'+
+    row(isEn?typeEn+" remaining":typeJa+"残額",esc(mle))+
+    row(isEn?"BAE remaining":"BAE残額",esc(bae))+
+    (note?'<p class="trade-note" style="margin:4px 0 0">'+esc(note)+'</p>':"")+
+    '<p class="trade-note" style="margin:4px 0 0">'+esc(isEn?"Remaining balance is not always fully usable: apron room / hard-cap ceiling still applies. Checked 2026-12-25 (Capsheets + Hoops Rumors; Spotrac direct where reachable).":"残額がそのまま全額使えるとは限らない（エプロン余裕・ハードキャップ上限が別に効く）。2026-12-25確認（Capsheets＋Hoops Rumors、Spotracは開けた範囲）。")+'</p></section>';
+}
 function render(){
   var isEn=en();
   document.getElementById("tradeWindowTitle").textContent=isEn?"Every team: salary, assets & rules":"全チームのサラリー・資産・ルール";
@@ -10193,6 +10225,7 @@ function render(){
         row(isEn?"Room to ceiling":"上限まで",room==null?"—":money(room))+
         row(isEn?"Room to 1st / 2nd":"1st／2ndまで",money(t.firstRoom)+" / "+money(t.secondRoom))+
       '</section>'+
+      excHtml(t,isEn)+
       salaryTableHtml(t.abbr,isEn)+
       '<section class="trade-sec"><h4>'+(isEn?"HARD-CAP TRIGGERS":"ハードキャップになる条件")+'</h4><p class="trade-note" style="margin:0 0 4px">'+esc(hardTriggerState)+'</p><ul class="trade-list">'+hardTriggerItems+'</ul></section>'+
       '<section class="trade-sec"><h4>'+(isEn?"TRADE LIMITS":"トレード制限")+'</h4><ul class="trade-list">'+tradeItems+'</ul></section>'+
