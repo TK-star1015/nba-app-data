@@ -46,56 +46,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261225-gossip-durant-fires-back-2016-cavs",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "CLE"
-      ],
-      "headline": "ケビン・デュラント、2016年キャバリアーズ勢に反撃　「二度と笑ってシャンパンを飲む姿を見たくなかった」",
-      "headlineEn": "Kevin Durant fires back at 2016 Cavs: 'I never wanted to see them smile and drink champagne again'",
-      "summary": "ケビン・デュラントは、2016年のウォリアーズ移籍を語る元キャバリアーズ勢のポッドキャストを受け、Xで反撃した。ケビン・ラブら4人の名前を挙げ、「二度と笑ってシャンパンを飲む姿を見たくなかった」と投稿した。",
-      "summaryEn": "Kevin Durant fired back on X after former Cavaliers discussed his 2016 move to Golden State on a podcast. Naming Kevin Love and three others, he wrote that he never wanted to see them smile and drink champagne again.",
-      "date": "2026-12-25",
-      "sourceName": "Hoops Wire",
-      "url": "https://hoopswire.com/kevin-durant-fires-back-at-2016-cavs-i-never-wanted-to-see-them-smile-and-drink-champagne-ever-again/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261225-gossip-reaves-wishes-lebron-terrible-game",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "PHI"
-      ],
-      "headline": "オースティン・リーブス、クリスマスのレブロン・ジェームズ戦へ「ひどい試合をしてほしい」",
-      "headlineEn": "Austin Reaves hopes LeBron James has a 'terrible game' on Christmas",
-      "summary": "オースティン・リーブスは、クリスマスに元同僚レブロン・ジェームズと対戦することについて「見るのは美しいことだった。ひどい試合をしてほしい」と冗談交じりに語った。2人はレイカーズで5シーズン一緒にプレーした。",
-      "summaryEn": "Austin Reaves joked about facing former teammate LeBron James on Christmas, saying it was beautiful to watch him and hopefully he has a terrible game. The two spent five seasons together with the Lakers.",
-      "date": "2026-12-25",
-      "sourceName": "Larry Brown Sports",
-      "url": "https://larrybrownsports.com/basketball/austin-reaves-playful-wish-lebron-james-christmas-showdown/783584",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261225-gossip-lamelo-ball-funeral-expenses-praise",
-      "level": "gossip",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ラメロ・ボール、殉職した警察署長の葬儀費用を負担したと報じられミネアポリス市長が称賛",
-      "headlineEn": "LaMelo Ball praised by Minneapolis mayor after reportedly covering police chief's funeral expenses",
-      "summary": "ケンドリック・パーキンスによると、ラメロ・ボールは勤務外で射殺された警察署長クレイグ・ベルの葬儀費用を負担したという。ミネアポリスのジェイコブ・フレイ市長はXで「真に親切な行い」と称賛した。ボール本人と遺族は公に確認していない。",
-      "summaryEn": "According to Kendrick Perkins, LaMelo Ball covered the funeral expenses of police chief Craig Bell, who was fatally shot while off duty. Minneapolis Mayor Jacob Frey praised the gesture on X, though Ball and Bell's family have not publicly confirmed it.",
-      "date": "2026-12-25",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-ball-minneapolis-mayor/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261225-rss-knicks-notes-slump-towns",
       "level": "rumor",
       "provisional": true,
@@ -192,6 +142,56 @@ window.NBA_FEED = {
       "top": false,
       "summary": "76ersは18勝5敗のスタート後、直近7戦で1勝6敗と崩れ、その間のネットレーティングはマイナス17.1で、未勝利のバックスをも下回った。タイリース・マクシーは自身のオフェンスの不調を認めつつ「こんなにやられ続けた記憶がない」と悔しさを口にし、ジェイレン・ブラウンは勝つ習慣とアイデンティティ作りには時間がかかるとしながら立て直しに楽観を示した。ディーン・ウェイドは「まだパニックモードではない」と語り、地元メディアのメールバッグではラバロン・フィロンJr.のトレード価値も検証されている。",
       "summaryEn": "After an 18-5 start, the 76ers have gone 1-6 over their past seven games with a minus-17.1 net rating in that stretch, worse than the winless Bucks. Tyrese Maxey admitted he has been bad offensively and said he does not remember being blasted like this over and over, while Jaylen Brown expressed optimism about a turnaround, noting that winning habits and identity take time to build. Dean Wade said the team is not in panic mode yet, and a local mailbag also explored Labaron Philon Jr.'s trade value."
+    },
+    {
+      "id": "gh-20261225-gossip-durant-fires-back-2016-cavs",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "CLE"
+      ],
+      "headline": "ケビン・デュラント、2016年キャバリアーズ勢に反撃　「二度と笑ってシャンパンを飲む姿を見たくなかった」",
+      "headlineEn": "Kevin Durant fires back at 2016 Cavs: 'I never wanted to see them smile and drink champagne again'",
+      "summary": "ケビン・デュラントは、2016年のウォリアーズ移籍を語る元キャバリアーズ勢のポッドキャストを受け、Xで反撃した。ケビン・ラブら4人の名前を挙げ、「二度と笑ってシャンパンを飲む姿を見たくなかった」と投稿した。",
+      "summaryEn": "Kevin Durant fired back on X after former Cavaliers discussed his 2016 move to Golden State on a podcast. Naming Kevin Love and three others, he wrote that he never wanted to see them smile and drink champagne again.",
+      "date": "2026-12-25",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/kevin-durant-fires-back-at-2016-cavs-i-never-wanted-to-see-them-smile-and-drink-champagne-ever-again/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-reaves-wishes-lebron-terrible-game",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "PHI"
+      ],
+      "headline": "オースティン・リーブス、クリスマスのレブロン・ジェームズ戦へ「ひどい試合をしてほしい」",
+      "headlineEn": "Austin Reaves hopes LeBron James has a 'terrible game' on Christmas",
+      "summary": "オースティン・リーブスは、クリスマスに元同僚レブロン・ジェームズと対戦することについて「見るのは美しいことだった。ひどい試合をしてほしい」と冗談交じりに語った。2人はレイカーズで5シーズン一緒にプレーした。",
+      "summaryEn": "Austin Reaves joked about facing former teammate LeBron James on Christmas, saying it was beautiful to watch him and hopefully he has a terrible game. The two spent five seasons together with the Lakers.",
+      "date": "2026-12-25",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/austin-reaves-playful-wish-lebron-james-christmas-showdown/783584",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-lamelo-ball-funeral-expenses-praise",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、殉職した警察署長の葬儀費用を負担したと報じられミネアポリス市長が称賛",
+      "headlineEn": "LaMelo Ball praised by Minneapolis mayor after reportedly covering police chief's funeral expenses",
+      "summary": "ケンドリック・パーキンスによると、ラメロ・ボールは勤務外で射殺された警察署長クレイグ・ベルの葬儀費用を負担したという。ミネアポリスのジェイコブ・フレイ市長はXで「真に親切な行い」と称賛した。ボール本人と遺族は公に確認していない。",
+      "summaryEn": "According to Kendrick Perkins, LaMelo Ball covered the funeral expenses of police chief Craig Bell, who was fatally shot while off duty. Minneapolis Mayor Jacob Frey praised the gesture on X, though Ball and Bell's family have not publicly confirmed it.",
+      "date": "2026-12-25",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-ball-minneapolis-mayor/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20261224-donte-divincenzo-christmas-debut-shams",
@@ -2130,170 +2130,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261223-john-collins-available-thunder-right-hamstring-tightness",
-      "level": "official",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ジョン・コリンズ、23日（水）サンダー戦は出場可能へ格上げ　右ハムストリングの張り／痛み",
-      "headlineEn": "John Collins upgraded to available Wednesday vs. Thunder with right hamstring tightness/soreness",
-      "date": "2026-12-23",
-      "time": "09:30",
-      "ts": "2026-12-23T09:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ピストンズのジョン・コリンズは、右ハムストリングの張り／痛みのため米火曜（日本時間23日水曜）のサンダー戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月22日午後7時30分版）に基づく更新で、同版ではケイド・カニングハム、ジェイレン・デューレン、トーリアン・プリンスが欠場として掲載されている。",
-      "summaryEn": "Pistons forward John Collins, previously questionable with right hamstring tightness/soreness, has been upgraded to available for Tuesday's game against the Thunder (Wednesday JST). The update is based on the NBA's official injury report (7:30 p.m. ET edition, Dec. 22), which also lists Cade Cunningham, Jalen Duren and Taurean Prince as out.",
-      "roomHeads": {
-        "DET": "ジョン・コリンズ、23日（水）サンダー戦は出場可能へ格上げ　右ハムストリングの張り／痛み"
-      },
-      "roomHeadsEn": {
-        "DET": "John Collins upgraded to available Wednesday vs. Thunder with right hamstring tightness/soreness"
-      }
-    },
-    {
-      "id": "gh-20261223-suns-bridges-gillespie-questionable-pacers-brooks-peat-williams-out",
-      "level": "official",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "マイルズ・ブリッジスとコリン・ギレスピー、24日（木）ペイサーズ戦は出場微妙　左足／足首・右足首の捻挫／ディロン・ブルックスら3人は欠場継続",
-      "headlineEn": "Miles Bridges and Collin Gillespie questionable Wednesday vs. Pacers; Dillon Brooks, Koa Peat and Mark Williams remain out",
-      "date": "2026-12-23",
-      "time": "09:15",
-      "ts": "2026-12-23T09:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_07_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "サンズは米水曜（日本時間24日木曜）のペイサーズ戦について、マイルズ・ブリッジスが左足／足首の捻挫、コリン・ギレスピーが右足首捻挫でいずれも出場微妙（クエスチョナブル）として公式インジャリーレポートに掲載された。ギレスピーは前戦のティンバーウルブズ戦を欠場しており、次戦は出場微妙へ格上げされた。ディロン・ブルックス（左膝腱の張り）、コア・ピート（左足首の骨浮腫）、マーク・ウィリアムズ（左肩の手術）は欠場継続で、マーク・ウィリアムズは長期離脱となり復帰は2月上旬の見通し（ESPN推定）とされている。",
-      "summaryEn": "The Suns have listed Miles Bridges (left foot/ankle sprain) and Collin Gillespie (right ankle sprain) as questionable for Wednesday's game against the Pacers (Thursday JST) on the official injury report. Gillespie missed the previous game against the Timberwolves and has been upgraded to questionable for the next game. Dillon Brooks (left knee tendon strain), Koa Peat (left ankle boney edema) and Mark Williams (left shoulder surgery) remain out, with Williams facing a long-term absence and expected back in early February (ESPN estimate).",
-      "roomHeads": {
-        "PHX": "マイルズ・ブリッジスとコリン・ギレスピー、24日（木）ペイサーズ戦は出場微妙　左足／足首・右足首の捻挫／ディロン・ブルックスら3人は欠場継続"
-      },
-      "roomHeadsEn": {
-        "PHX": "Miles Bridges and Collin Gillespie questionable Wednesday vs. Pacers; Dillon Brooks, Koa Peat and Mark Williams remain out"
-      }
-    },
-    {
-      "id": "gh-20261223-bucks-no-interim-gm-scotto",
-      "level": "reported",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "バックス、暫定GMは置かず現フロント陣で運営へ　選手人事の最終決定は共同オーナーのエデンズ氏とハスラム氏とスコット記者",
-      "headlineEn": "Bucks will not name an interim GM, front office to operate as before; co-owners Wes Edens and Jimmy Haslam to have final say on personnel, per Scotto",
-      "date": "2026-12-23",
-      "time": "09:08",
-      "ts": "2026-12-23T09:08:45+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5cbmjqnrs2h",
-      "reporter": "Michael Scotto",
-      "category": "話題",
-      "top": false,
-      "summary": "マイケル・スコット記者はリーグ関係者の話として、ジョン・ホーストGMを解雇したバックスが、個人を暫定GMに任命しない方針だと伝えた。フロント陣はそれぞれの役職にとどまり、これまでどおりの形で運営するという。選手人事に関する最終決定は、共同オーナーのウェス・エデンズ氏とジミー・ハスラム氏が下すとされる。その後、現フロント陣が委員会方式でGM業務を担い、テイラー・ジェンキンスHCも選手人事の議論に発言権を持つと報じられた。",
-      "summaryEn": "Michael Scotto reported, citing a league source, that the Milwaukee Bucks will not name an individual as interim general manager after firing Jon Horst. The front office members will remain in their respective positions and the group will work as it has in the past. Co-owners Wes Edens and Jimmy Haslam will have final say on all personnel decisions. Later reports said the current executives will handle GM duties by committee and head coach Taylor Jenkins will also have a voice in personnel discussions.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/bucks-rumors-front-office-herro-jaquez-rollins.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261223-bucks-herro-jaquez-extension-scotto",
-      "level": "rumor",
-      "teams": [
-        "MIL"
-      ],
-      "headline": "バックス、タイラー・ヒーロー／ハイメ・ハケスJr.と開幕前に深い延長協議なしとスコット記者　期限に向け将来は不透明",
-      "headlineEn": "Bucks had no deep extension talks with Tyler Herro or Jaime Jaquez Jr. before season, per Scotto; futures unclear heading into deadline",
-      "date": "2026-12-23",
-      "time": "08:52",
-      "ts": "2026-12-23T08:52:01+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5caolvdyc2k",
-      "reporter": "Michael Scotto",
-      "category": "トレード",
-      "top": false,
-      "summary": "マイケル・スコット記者は、ジョン・ホーストGM解雇前のバックスが開幕前にタイラー・ヒーロー、ハイメ・ハケスJr.のいずれとも深い延長協議を行っていなかったと関係者の話として伝えた。そのため、トレード期限に向けて両選手の将来は解釈が分かれる状況にあるという。SiriusXM NBA Radioの番組「Deals and Dunks」で言及された内容で、具体的な協議先や放出の動きは報じられていない。",
-      "summaryEn": "Michael Scotto reported, citing sources, that before firing GM Jon Horst, the Milwaukee Bucks did not have deep extension talks with Tyler Herro or Jaime Jaquez Jr. before the season. That leaves both players' futures up for interpretation heading into the trade deadline. Scotto noted it on SiriusXM NBA Radio's \"Deals and Dunks\"; no specific trade talks or move to deal either player was reported."
-    },
-    {
-      "id": "gh-20261223-jaylin-williams-out-pistons-low-back-spasms",
-      "level": "official",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイリン・ウィリアムズ、23日（水）ピストンズ戦は欠場へ格下げ　腰のけいれん",
-      "headlineEn": "Jaylin Williams downgraded to out Tuesday vs. Pistons with low back spasms",
-      "date": "2026-12-23",
-      "time": "08:15",
-      "ts": "2026-12-23T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "サンダーのジェイリン・ウィリアムズは、腰のけいれんのため米火曜（日本時間23日水曜）のピストンズ戦について出場微妙（クエスチョナブル）とされていたが、欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月22日午後6時15分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Thunder forward Jaylin Williams, previously questionable with low back spasms, has been downgraded to out for Tuesday's game against the Pistons (Wednesday JST). The update is based on the NBA's official injury report (6:15 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "OKC": "ジェイリン・ウィリアムズ、23日（水）ピストンズ戦は欠場へ格下げ　腰のけいれん"
-      },
-      "roomHeadsEn": {
-        "OKC": "Jaylin Williams downgraded to out Tuesday vs. Pistons with low back spasms"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-23",
-      "time": "08:00",
-      "ts": "2026-12-23T08:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "id": "gh-20261223-tre-johnson-available-raptors-right-knee-contusion",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "トレ・ジョンソン、23日（水）ラプターズ戦は出場可能へ格上げ　右膝打撲／骨挫傷",
-      "headlineEn": "Tre Johnson upgraded to available Tuesday vs. Raptors with right knee contusion/bone bruise",
-      "summary": "ウィザーズのトレ・ジョンソンは、右膝打撲／骨挫傷のため米火曜（日本時間23日水曜）のラプターズ戦について出場微妙（クエスチョナブル）とされていたが、出場可能（アベイラブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月22日午後6時版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Wizards guard Tre Johnson, previously questionable with a right knee contusion/bone bruise, has been upgraded to available for Tuesday's game against the Raptors (Wednesday JST). The update is based on the NBA's official injury report (6 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "WAS": "トレ・ジョンソン、23日（水）ラプターズ戦は出場可能へ格上げ　右膝打撲／骨挫傷"
-      },
-      "roomHeadsEn": {
-        "WAS": "Tre Johnson upgraded to available Tuesday vs. Raptors with right knee contusion/bone bruise"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-23",
-      "time": "08:00",
-      "ts": "2026-12-23T08:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_06_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "id": "gh-20261223-hyland-shannon-questionable-bucks-edwards-divincenzo-beringer-out",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ボーンズ・ハイランドとテレンス・シャノンJr.、24日（木）バックス戦は出場微妙　右足首の捻挫／左手首打撲、アンソニー・エドワーズら3人は欠場継続",
-      "headlineEn": "Bones Hyland and Terrence Shannon Jr. questionable Wednesday at Bucks; Anthony Edwards and two others remain out",
-      "summary": "ティンバーウルブズのボーンズ・ハイランド（右足首の捻挫）は前戦の欠場から、米水曜（日本時間24日木曜）のバックス戦について出場微妙（クエスチョナブル）へ格上げされた。前戦は出場可能だったテレンス・シャノンJr.（左手首打撲）も出場微妙となり、アンソニー・エドワーズ（右膝の関節鏡手術後、1月中旬〜下旬の復帰見込み）、ドンテ・ディビンチェンゾ（右アキレス腱の修復手術後、12月末までの復帰見込み）、ジョアン・ベリンガー（左膝の捻挫）の3人は欠場が続く。NBA公式インジャリーレポート（米東部時間12月22日午後6時版）に、新たな離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Timberwolves guard Bones Hyland (right ankle sprain), out for the previous game, has been upgraded to questionable for Wednesday's game at Milwaukee (Thursday JST). Terrence Shannon Jr. (left wrist contusion), available for the previous game, is also questionable, while Anthony Edwards (right knee arthroscopy; expected back in mid-to-late January), Donte DiVincenzo (right Achilles tendon repair; expected back by the end of December) and Joan Beringer (left knee sprain) remain out. The NBA's official injury report (6 p.m. ET edition, Dec. 22) gives no new absence timeline or return outlook.",
-      "roomHeads": {
-        "MIN": "ボーンズ・ハイランドとテレンス・シャノンJr.、24日（木）バックス戦は出場微妙　右足首の捻挫／左手首打撲、アンソニー・エドワーズら3人は欠場継続"
-      },
-      "roomHeadsEn": {
-        "MIN": "Bones Hyland and Terrence Shannon Jr. questionable Wednesday at Bucks; Anthony Edwards and two others remain out"
-      }
-    },
-    {
       "id": "gh-20261223-bucks-fire-gm-jon-horst-shams",
       "level": "reported",
       "teams": [
@@ -2317,48 +2153,6 @@ window.NBA_FEED = {
       ],
       "summary": "バックスはジョン・ホーストGMを解雇することを決めたと、ESPNのシャムズ・シャラニア記者が伝えた。ホーストGMは、ゲイリー・トレントJr.との不適切な契約合意でサラリーキャップ回避と認定され、8.5か月の職務停止処分を受けた直後だった。バックスは新たなバスケットボール運営責任者の後任探しを直ちに開始するという。",
       "summaryEn": "The Bucks have decided to fire general manager Jon Horst, according to ESPN's Shams Charania. The move comes on the heels of Horst being suspended for eight-and-a-half months after Milwaukee was found guilty of circumventing the salary cap through an illegal contract agreement with Gary Trent Jr. The Bucks will launch a search for a new head of basketball operations immediately."
-    },
-    {
-      "id": "gh-20261223-jakob-poeltl-out-wizards-oblique",
-      "level": "official",
-      "teams": [
-        "TOR"
-      ],
-      "headline": "ヤコブ・ポエルトル、23日（水）ウィザーズ戦は欠場へ格下げ　右腹斜筋の肉離れ",
-      "headlineEn": "Jakob Poeltl downgraded to out Tuesday vs. Wizards with right oblique strain",
-      "date": "2026-12-23",
-      "time": "07:45",
-      "ts": "2026-12-23T07:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_05_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）は、米火曜（日本時間23日水曜）のウィザーズ戦について出場微妙（クエスチョナブル）とされていたが、欠場（アウト）へ格下げされた。NBA公式インジャリーレポート（米東部時間12月22日午後5時45分版）に基づく更新で、離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Raptors center Jakob Poeltl (right oblique strain), previously questionable, has been downgraded to out for Tuesday's game against the Wizards (Wednesday JST). The update is based on the NBA's official injury report (5:45 p.m. ET edition, Dec. 22), which does not give an absence timeline or return outlook.",
-      "roomHeads": {
-        "TOR": "ヤコブ・ポエルトル、23日（水）ウィザーズ戦は欠場へ格下げ　右腹斜筋の肉離れ"
-      },
-      "roomHeadsEn": {
-        "TOR": "Jakob Poeltl downgraded to out Tuesday vs. Wizards with right oblique strain"
-      }
-    },
-    {
-      "id": "gh-20261223-rss-yahoo-expansion-draft-explainer",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "NBAの拡張ドラフトの仕組みをYahooが解説　プロテクト選手や提案中のルール、ラスベガスとシアトルの編成方法",
-      "headlineEn": "Yahoo explains how the NBA expansion draft works, including protected players, proposed rules and how Las Vegas and Seattle could build rosters",
-      "date": "2026-12-23",
-      "time": "07:37",
-      "ts": "2026-12-23T07:37:17+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-draft-rules-223717112.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、NBAの拡張ドラフトがどのように行われるかを解説する記事を掲載した。プロテクト選手や提案中のルールに加え、ラスベガスとシアトルがどのようにロスターを編成できるかについても触れている。",
-      "summaryEn": "Yahoo Sports published an explainer on how the NBA expansion draft works. It covers protected players and proposed rules, as well as how Las Vegas and Seattle could build their rosters."
     },
     {
       "id": "gh-20261223-las-vegas-expansion-formally-approved",
