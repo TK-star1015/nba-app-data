@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261225-karl-anthony-towns-knicks-extension-shams",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "カール＝アンソニー・タウンズ、ニックスと4年2億2000万ドルの延長契約に合意　2030-31シーズンまでとシャムズ記者",
+   "headlineEn": "Karl-Anthony Towns agrees to four-year, $220 million extension with Knicks through 2030-31, per Shams Charania",
+   "date": "2026-12-25",
+   "time": "08:38",
+   "ts": "2026-12-25T08:38:56+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
+   "reporter": "Shams Charania",
+   "category": "契約",
+   "top": true,
+   "summary": "ニックスのカール＝アンソニー・タウンズが、2030-31シーズンまでの4年2億2000万ドルの延長契約に合意したと、代理人のジェシカ・ホルツ氏がESPNのシャムズ・シャラニア記者に明かした。契約は2027-28シーズンから始まる。",
+   "summaryEn": "New York Knicks star Karl-Anthony Towns has agreed to a four-year, $220 million contract extension through the 2030-31 season, agent Jessica Holtz told ESPN's Shams Charania. The deal starts in the 2027-28 season."
+  },
+  {
    "id": "gh-20261225-demar-derozan-away-nuggets-parting-ways-shams",
    "level": "reported",
    "teams": [
@@ -3286,6 +3305,6 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T08:36:28+09:00",
+ "updatedAt": "2026-12-25T08:47:19+09:00",
  "version": 1
 };
