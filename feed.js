@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261224-donte-divincenzo-christmas-debut-shams",
+   "level": "reported",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、クリスマスのサンダー戦で今季デビューへ　アキレス腱断裂からちょうど8か月とShams Charania記者",
+   "headlineEn": "Donte DiVincenzo to make season debut Christmas Day vs. Thunder, exactly eight months after tearing Achilles, per Shams Charania",
+   "date": "2026-12-24",
+   "time": "21:08",
+   "ts": "2026-12-24T21:08:56+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": false,
+   "summary": "ティンバーウルブズのドンテ・ディビンチェンゾは、クリスマス（金曜）のサンダー戦で今季デビューする見通しだと、Shams Charania記者らが報じた。4月に右アキレス腱を断裂してからちょうど8か月での復帰で、試合復帰まで244日はアキレス腱断裂からの復帰としてリーグ史上でも速い部類に入るという。",
+   "summaryEn": "Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Thunder, Shams Charania and Dave McMenamin reported. He returns exactly eight months to the day after tearing his right Achilles tendon in April, a 244-day comeback that ranks among the fastest from an Achilles tear in league history."
+  },
+  {
    "id": "gh-20261224-rss-bronny-lebron-christmas",
    "level": "rumor",
    "provisional": true,
@@ -3248,6 +3267,7 @@ window.NBA_FEED = {
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T19:19:27+09:00",
+ "updatedAt": "2026-12-24T21:17:03+09:00",
  "version": 1
-};
+}
+;
