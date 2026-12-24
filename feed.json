@@ -3409,6 +3409,26 @@
    "top": false,
    "summary": "レイカーズは5連勝中でリーグ2位の成績につけ、ルカ・ドンチッチは平均36.5得点・6.7リバウンド・7.8アシストで得点王争いの首位に立っている。デマーカス・カズンズは、レイカーズの好成績が予想外だったことを理由にドンチッチの価値を割り引くべきではないと語った。MVP争いではビクター・ウェンバンヤマが本命とされている。",
    "summaryEn": "The Lakers have won five straight with the league's second-best record, and Luka Doncic leads the scoring race at 36.5 points per game to go with 6.7 rebounds and 7.8 assists. DeMarcus Cousins said Doncic's value should not be discounted just because the Lakers' success was unexpected, though Victor Wembanyama remains the MVP favorite."
+  },
+  {
+   "id": "gh-20261224-grayson-allen-exits-locker-room-magic",
+   "level": "reported",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "グレイソン・アレン、マジック戦第1クォーターにロッカールームへ　理由は不明",
+   "headlineEn": "Grayson Allen exits to locker room in first quarter vs. Magic, reason undisclosed",
+   "date": "2026-12-24",
+   "time": "09:21",
+   "ts": "2026-12-24T09:21:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/grayson-allen-injury-exits-to-locker-room-545281",
+   "reporter": "Jason Beede",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ホーネッツのグレイソン・アレンは、マジック戦の第1クォーターにロッカールームへ下がったと地元記者ジェイソン・ビード氏が伝えた。理由は明らかになっておらず、この時点では復帰の可否や離脱期間も示されていない。",
+   "summaryEn": "Hornets guard Grayson Allen exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede reports. The reason was undisclosed, and no return status or absence timeline was given at that point."
   }
  ],
  "retracted": [
@@ -3466,6 +3486,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-24T09:21:29+09:00",
+ "updatedAt": "2026-12-24T09:36:45+09:00",
  "version": 1
 }
