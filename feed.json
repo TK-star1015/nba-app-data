@@ -7,8 +7,8 @@
         "LAL",
         "DEN"
       ],
-      "headline": "ルカ・ドンチッチ、ナゲッツ戦途中で右大腿四頭筋打撲により戻らず　八村塁と右膝が衝突",
-      "headlineEn": "Luka Doncic will not return vs. Nuggets with right quad contusion after banging knees with Rui Hachimura",
+      "headline": "ルカ・ドンチッチ、ナゲッツ戦途中で右大腿四頭筋打撲により戻らず　八村塁と右膝が衝突、画像検査は不要の見通し",
+      "headlineEn": "Luka Doncic will not return vs. Nuggets with right quad contusion after banging knees with Rui Hachimura; no imaging expected",
       "date": "2026-12-24",
       "time": "13:59",
       "ts": "2026-12-24T13:59:26+09:00",
@@ -17,12 +17,16 @@
       "reporter": "Michael Scotto",
       "category": "怪我",
       "top": true,
-      "summary": "レイカーズのルカ・ドンチッチはナゲッツ戦の第3クォーター、ドライブの際に八村塁の右膝と右膝が衝突して倒れ、フリースローを決めた後にロッカールームへ下がった。球団は右大腿四頭筋打撲と発表し、この試合には戻らないことが決まった。離脱期間はまだ示されていない。",
-      "summaryEn": "Lakers star Luka Doncic banged right knees with Rui Hachimura on a drive in the third quarter against the Nuggets, made his free throws, then limped to the locker room. The team listed the injury as a right quad contusion and ruled him out for the rest of the game. No timetable has been given yet.",
+      "summary": "レイカーズのルカ・ドンチッチはナゲッツ戦の第3クォーター、ドライブの際に八村塁の右膝と右膝が衝突して倒れ、フリースローを決めた後にロッカールームへ下がった。球団は右大腿四頭筋打撲と発表し、この試合には戻らないことが決まった。その後、ESPNのDave McMenamin記者は、けがに詳しい関係者の話として画像検査は不要の見通しだと報じた。離脱期間はまだ示されていない。",
+      "summaryEn": "Lakers star Luka Doncic banged right knees with Rui Hachimura on a drive in the third quarter against the Nuggets, made his free throws, then limped to the locker room. The team listed the injury as a right quad contusion and ruled him out for the rest of the game. ESPN's Dave McMenamin later reported, citing a source familiar with the injury, that no medical imaging is expected to be necessary. No timetable has been given yet.",
       "related": [
         {
           "label": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nba/articles/luka-doncic-injury-lakers-star-045119040.html"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/luka-doncic-4396"
         }
       ]
     },
@@ -3335,6 +3339,6 @@
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-24T14:06:14+09:00",
+  "updatedAt": "2026-12-24T14:52:00+09:00",
   "version": 1
 }
