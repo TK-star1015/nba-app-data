@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20261225-demar-derozan-away-nuggets-parting-ways-shams",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "デマー・デローザン、ナゲッツから離れることに　両者は袂を分かつ可能性を含めて協議中とシャムズ記者",
+   "headlineEn": "DeMar DeRozan to be away from Nuggets as sides work through potentially parting ways, per Shams Charania",
+   "date": "2026-12-25",
+   "time": "08:21",
+   "ts": "2026-12-25T08:21:43+09:00",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/rumors/",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "ナゲッツのデマー・デローザンは、チームと袂を分かつ可能性を含めて両者が協議する間、チームから離れることになると、シャムズ・シャラニア記者がESPNの情報筋の話として報じた。デローザンは水曜日のレイカーズ戦（ロサンゼルス）で自ら試合から外れて早めにアリーナを去っており、今季は自身の役割やプレースタイルへの不満を複数回表明していたという。",
+   "summaryEn": "Denver Nuggets forward DeMar DeRozan will be away from the team as both sides work through potentially parting ways, Shams Charania reported, citing ESPN sources. DeRozan removed himself from Wednesday's win over the Lakers in Los Angeles and left the arena early, after expressing frustration with his role and the play style multiple times this season."
+  },
+  {
    "id": "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
    "level": "official",
    "teams": [
@@ -3267,6 +3286,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T08:22:02+09:00",
+ "updatedAt": "2026-12-25T08:36:28+09:00",
  "version": 1
 }
