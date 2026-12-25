@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T09:45:00+09:00",
- "edition": "2026-12-24_07_45PM",
+ "updatedAt": "2026-12-25T10:15:00+09:00",
+ "edition": "2026-12-24_08_15PM",
  "teams": {
   "BOS": [
    {
@@ -19,6 +19,78 @@
     "reason": "Left Knee Stiffness",
     "reasonJa": "左膝の張り",
     "lastSeen": "2026-12-17"
+   }
+  ],
+  "PHI": [
+   {
+    "name": "アリエル・ハクポーティ",
+    "nameEn": "Ariel Hukporti",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Rupture / Tear",
+    "reasonJa": "右アキレス腱の断裂",
+    "lastSeen": "2026-12-25",
+    "outlook": "右アキレス腱断裂で今季絶望",
+    "outlookEn": "Out for the season with a ruptured right Achilles"
+   },
+   {
+    "name": "ジャバリ・ウォーカー",
+    "nameEn": "Jabari Walker",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-18"
+   },
+   {
+    "name": "ジョエル・エンビード",
+    "nameEn": "Joel Embiid",
+    "status": "Out",
+    "reason": "Left Ankle Sprain/Bone Bruise",
+    "reasonJa": "左足首の捻挫・骨挫傷",
+    "lastSeen": "2026-12-25",
+    "outlook": "左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価の見通し（12月21日報道）",
+    "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
+   },
+   {
+    "name": "アデム・ボナ",
+    "nameEn": "Adem Bona",
+    "status": "Probable",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-25"
+   },
+   {
+    "name": "レブロン・ジェームズ",
+    "nameEn": "LeBron James",
+    "status": "Probable",
+    "reason": "Low Back/Sciatica Management",
+    "reasonJa": "腰・坐骨神経痛（経過観察）",
+    "lastSeen": "2026-12-25"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "ブロニー・ジェームズ",
+    "nameEn": "Bronny James",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-17"
+   },
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Out",
+    "reason": "Right Quadriceps Contusion",
+    "reasonJa": "右大腿四頭筋の打撲",
+    "lastSeen": "2026-12-25"
    }
   ],
   "OKC": [
@@ -184,8 +256,8 @@
     "name": "ディアンソニー・メルトン",
     "nameEn": "De'Anthony Melton",
     "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
+    "reason": "Left Knee Injury",
+    "reasonJa": "左膝の負傷",
     "lastSeen": "2026-12-25"
    },
    {
@@ -617,44 +689,6 @@
     "reason": "Low Back Spasms",
     "reasonJa": "腰のけいれん",
     "lastSeen": "2026-12-21"
-   }
-  ],
-  "PHI": [
-   {
-    "name": "アリエル・ハクポーティ",
-    "nameEn": "Ariel Hukporti",
-    "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
-    "lastSeen": "2026-12-24",
-    "outlook": "右アキレス腱断裂で今季絶望",
-    "outlookEn": "Out for the season with a ruptured right Achilles"
-   },
-   {
-    "name": "ジャバリ・ウォーカー",
-    "nameEn": "Jabari Walker",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-18"
-   },
-   {
-    "name": "ジョエル・エンビード",
-    "nameEn": "Joel Embiid",
-    "status": "Out",
-    "reason": "Left Ankle Sprain/Bone Bruise",
-    "reasonJa": "左足首の捻挫・骨挫傷",
-    "lastSeen": "2026-12-24",
-    "outlook": "左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価の見通し（12月21日報道）",
-    "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
-   },
-   {
-    "name": "レブロン・ジェームズ",
-    "nameEn": "LeBron James",
-    "status": "Out",
-    "reason": "Low Back/Sciatica Management",
-    "reasonJa": "腰・坐骨神経痛（経過観察）",
-    "lastSeen": "2026-12-24"
    }
   ],
   "POR": [
@@ -1117,32 +1151,6 @@
     "reason": "Right Toe Injury Management",
     "reasonJa": "右つま先の負傷（経過観察）",
     "lastSeen": "2026-12-21"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "ブロニー・ジェームズ",
-    "nameEn": "Bronny James",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-17"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Out",
-    "reason": "Right Calf Contusion",
-    "reasonJa": "右ふくらはぎの打撲",
-    "lastSeen": "2026-12-20"
    }
   ]
  }
