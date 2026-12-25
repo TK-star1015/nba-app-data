@@ -2,6 +2,59 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261224-gossip-simu-liu-clippers-courtside",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "シム・リウ、クリッパーズ戦をコートサイド観戦　ブルック・ロペスと笑顔の2ショット",
+      "headlineEn": "Simu Liu watches Clippers courtside, poses with Brook Lopez",
+      "summary": "俳優シム・リウがインテュイット・ドームでクリッパーズ戦を観戦し、ビジョンに映るとスタンディングオベーションと歓声を受けた。公式アカウントの舞台裏映像では、ブルック・ロペスと並んで笑顔で写真に収まる姿も公開された。",
+      "summaryEn": "Actor Simu Liu attended a Clippers game at Intuit Dome and received a standing ovation and loud cheers when he appeared on the jumbotron. Behind-the-scenes footage from the team also showed him smiling alongside Brook Lopez in the tunnel.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T07:56:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/los-angeles-clippers/clippers-welcomed-unexpected-avengers-doomsday-superstar-amid-1-15-slump",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261223-rss-yahoo-young-players-under-radar",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "Yahoo、注目度は低いが伸びている若手5人を特集",
+      "headlineEn": "Yahoo: 5 young NBA players flying under the radar",
+      "date": "2026-12-23",
+      "time": "23:00",
+      "ts": "2026-12-23T23:00:18+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/5-young-nba-players-completely-140018664.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahooは、シーズン序盤の話題とNBAカップが過ぎ、トレード期限前の動きが本格化する前の時期に、注目度は低いながら存在感を示している若手5人を特集した。",
+      "summaryEn": "Yahoo highlights five young players who have been flying under the radar as the early-season buzz and NBA Cup pass and trade-deadline talk begins to heat up."
+    },
+    {
+      "id": "gh-20261223-rss-espn-power-rankings-holiday-wish-list",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPNパワーランキング、ホリデーシーズンに全30チームが望むものを特集",
+      "headlineEn": "ESPN Power Rankings: The holiday wish list for each of the 30 teams",
+      "date": "2026-12-23",
+      "time": "21:41",
+      "ts": "2026-12-23T21:41:23+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNは今週のパワーランキングで、ホリデーシーズンに全30チームがそれぞれ何を望んでいるかを特集した。NBAインサイダー陣が各チームの願い事リストを解説している。",
+      "summaryEn": "In this week's Power Rankings, ESPN looks at what each of the 30 teams has on its wish list this holiday season. Its NBA insiders cover the wish list for every team."
+    },
+    {
       "id": "gh-20261223-rss-espn-philly-embrace-lebron",
       "level": "rumor",
       "provisional": true,
@@ -20,6 +73,27 @@
       "top": false,
       "summary": "ESPNは、フィラデルフィアがレブロン・ジェームズをすぐに受け入れた様子が、ロサンゼルスとの冷ややかな関係とは対照的だと伝えた。記事はその受け入れ方の違いを検証している。",
       "summaryEn": "ESPN reported that Philly's embrace of LeBron James has been immediate, a stark contrast to his lukewarm relationship with L.A. The article examines why the embrace differs."
+    },
+    {
+      "id": "gh-20261223-rss-espn-all-value-team-luka-lebron",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL",
+        "PHI"
+      ],
+      "headline": "ESPN「オールバリュー・チーム」、ルカ・ドンチッチとレブロン・ジェームズが15人ロスターの筆頭に",
+      "headlineEn": "ESPN All-Value Team: Luka Doncic and LeBron James headline the 15-player roster",
+      "date": "2026-12-23",
+      "time": "21:35",
+      "ts": "2026-12-23T21:35:40+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+      "reporter": "Bobby Marks",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNのボビー・マークス記者が、契約額をはるかに上回る生産性を上げている選手だけで構成した15人の「オールバリュー・チーム」を選んだ。ルカ・ドンチッチとレブロン・ジェームズがその筆頭に挙がっている。",
+      "summaryEn": "ESPN's Bobby Marks selected a 15-player All-Value Team made exclusively of players producing far beyond their contract numbers. Luka Doncic and LeBron James headline the roster."
     },
     {
       "date": "2026-12-23",
