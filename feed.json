@@ -255,6 +255,35 @@
       }
     },
     {
+      "id": "gh-20261225-anthony-edwards-on-court-workouts-january-return-shams",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズ、コート上練習を再開　右膝手術から1月中旬〜下旬の復帰目標とシャムズ記者",
+      "headlineEn": "Anthony Edwards resumes on-court workouts, targeting mid-to-late January return from right knee procedure, per Shams Charania",
+      "date": "2026-12-25",
+      "time": "04:33",
+      "ts": "2026-12-25T04:33:45+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/anthony-edwards-knee-targeting-january-return",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": true,
+      "summary": "アンソニー・エドワーズはコート上での練習を再開し、1月中旬〜下旬の復帰を目標にしている。ESPNのShams Charania記者が報じた。エドワーズは10月29日に右膝の関節鏡手術を受け、10月26日の試合を最後に欠場が続いている。今季は4試合で平均33.3得点を記録していた。",
+      "summaryEn": "Anthony Edwards has resumed on-court workouts and is targeting a mid-to-late January return, ESPN's Shams Charania reported. Edwards underwent an arthroscopic procedure on his right knee on October 29 and has not played since October 26. He averaged 33.3 points in four games this season.",
+      "related": [
+        {
+          "label": "Reuters",
+          "url": "https://www.reuters.com/sports/report-wolves-anthony-edwards-eyes-mid-january-return--flm-2026-12-24/"
+        },
+        {
+          "label": "RealGM",
+          "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return"
+        }
+      ]
+    },
+    {
       "id": "gh-20261225-rss-knicks-notes-slump-towns",
       "level": "rumor",
       "provisional": true,
@@ -423,6 +452,55 @@
       "sourceName": "Larry Brown Sports",
       "url": "https://larrybrownsports.com/basketball/draymond-green-vulgar-clippers-fan/783617",
       "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-towns-once-a-knick-post",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カール＝アンソニー・タウンズ、契約延長報道の30分前に「一度ニックスなら、ずっとニックス」投稿",
+      "headlineEn": "Karl-Anthony Towns teased extension with 'Once a Knick, always a Knick' post",
+      "summary": "カール＝アンソニー・タウンズは4年2億2000万ドルの契約延長が報じられる約30分前、昨季ファイナル第5戦のユニホームに縫い込まれた「Once a Knick, always a Knick」の文字の写真を文章なしで投稿した。交渉は直近18時間で進み、タウンズはニューヨークに残って引退したい意向を示したと報じられている。",
+      "summaryEn": "About half an hour before his four-year, $220 million extension was reported, Karl-Anthony Towns posted a photo of the 'Once a Knick, always a Knick' stitching on his Finals Game 5 uniform, with no caption. Talks reportedly picked up in the previous 18 hours, with Towns wanting to stay in New York and retire a Knick.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/karl-anthony-towns-message-after-signing-220-million-knicks-contract/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-mike-brown-right-tone-knicks",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイク・ブラウン監督、不調ニックスへの声かけに苦心　「希望を与えながら現実も伝える」",
+      "headlineEn": "Mike Brown searching for right tone amid Knicks' slide",
+      "summary": "直近12試合で9敗と苦しむニックスのマイク・ブラウン監督は、選手への伝え方について「難しい」と明かした。怒りを爆発させたくなる時もあるがタイミングが大事だとし、希望を与えながら現実も伝えることを意識していると語った。ロッカールームは敗戦の痛みを感じつつ、練習では全員が集中しているとも述べた。",
+      "summaryEn": "With the Knicks having lost nine of 12, coach Mike Brown admitted finding the right tone with his players is challenging. He said there are times he wants to go off the deep end, but timing matters, and he tries to give them hope while keeping it real. The locker room hurts after losses, he added, yet everyone stays attentive in practice.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/mike-brown-trying-to-find-right-tone-during-challenging-knicks-stretch/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-magic-big-give-family",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "オーランド・マジック、18年続く「ビッグ・ギブ」で地元母子家庭にクリスマスのサプライズ",
+      "headlineEn": "Magic surprise local family in 18th annual 'Big Give'",
+      "summary": "オーランド・マジックはホーネッツ戦のハーフタイムに、18年連続となる慈善企画「ビッグ・ギブ」で小児がん・血液疾患専門の看護師である母親と2人の子どもを招待し、コートサイド席や55インチテレビ、Nintendo Switchなどを贈った。パートナー企業からも計1万5000ドルの小切手や2500ドルのギフトカードなどが渡された。",
+      "summaryEn": "At halftime of the Hornets game, the Orlando Magic held their 18th straight 'Big Give,' hosting a pediatric cancer and blood-disease nurse and her two children with courtside seats, a 55-inch TV, a Nintendo Switch and more. Partners added $15,000 in checks and a $2,500 gift card, among other gifts.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T14:23:54+09:00",
+      "sourceName": "Florida Sports Report",
+      "url": "https://www.floridasportsreport.com/2026/12/25/orlando-magic-provide-holiday-surprise-for-local-family-during-big-give-2026-12-23/",
+      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -2063,85 +2141,6 @@
       "summaryEn": "ESPN's Bobby Marks selected a 15-player All-Value Team made exclusively of players producing far beyond their contract numbers. Luka Doncic and LeBron James headline the roster."
     },
     {
-      "id": "gh-20261223-rss-espn-philly-embrace-lebron",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHI"
-      ],
-      "headline": "フィラデルフィアがレブロン・ジェームズを受け入れた理由、ロサンゼルスとの違いをESPNが検証",
-      "headlineEn": "Why Philly's embrace of LeBron James differs from L.A.'s, ESPN examines",
-      "date": "2026-12-23",
-      "time": "21:35",
-      "ts": "2026-12-23T21:35:24+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ESPNは、フィラデルフィアがレブロン・ジェームズをすぐに受け入れた様子が、ロサンゼルスとの冷ややかな関係とは対照的だと伝えた。記事はその受け入れ方の違いを検証している。",
-      "summaryEn": "ESPN reported that Philly's embrace of LeBron James has been immediate, a stark contrast to his lukewarm relationship with L.A. The article examines why the embrace differs."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "13:56",
-      "ts": "2026-12-23T13:56:49+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
-      "top": false,
-      "id": "gh-20261223-brice-sensabaugh-trade-interest-lowe",
-      "level": "rumor",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ブライス・センサボーに他球団から問い合わせが相次ぐとザック・ロー氏　ジャズは1巡目指名権を望む可能性も、獲得は難しいとの見方",
-      "headlineEn": "Teams are calling the Jazz about Brice Sensabaugh, Zach Lowe says; Utah may want a first-round pick, though getting one could be difficult",
-      "reporter": "Zach Lowe",
-      "category": "トレード",
-      "summary": "ザック・ロー氏はポッドキャストで、ジャズのブライス・センサボーが他球団から関心を集め、問い合わせが入っていると語った。契約最終年のセンサボーについてジャズは1巡目指名権を望む可能性があるが、ロー氏はその対価を得るのは難しいかもしれないとみている。地元紙の記者も大きな関心があると聞いているという。",
-      "summaryEn": "Zach Lowe said on his podcast that teams are calling the Jazz about Brice Sensabaugh, describing him as a coveted player on an expiring deal. Utah may want a first-round pick for him, though Lowe is unsure the Jazz will get that. A Salt Lake Tribune reporter has also heard of plenty of interest."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "13:56",
-      "ts": "2026-12-23T13:56:49+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
-      "top": false,
-      "id": "gh-20261223-darryn-peterson-groin-not-that-bad",
-      "level": "reported",
-      "teams": [
-        "UTA"
-      ],
-      "minor": true,
-      "headline": "ダリン・ピーターソン、鼠径部の負傷は「そこまで悪くない」と本人が明かす",
-      "headlineEn": "Darryn Peterson says his groin injury is 'not that bad'",
-      "reporter": "Marc J. Spears",
-      "category": "怪我",
-      "summary": "ジャズの新人ダリン・ピーターソンはAndscapeの日記で、鼠径部の負傷について「そこまで悪くない」と語った。ラウリ・マルカネンとジャレン・ジャクソンJr.が長期離脱から戻った直後の離脱で、全員がそろってプレーできることを楽しみにしていただけに残念だったとも明かした。",
-      "summaryEn": "Jazz rookie Darryn Peterson told Andscape in his diary entry that his groin injury is 'not that bad.' He said it was disappointing to go down so soon after Lauri Markkanen and Jaren Jackson Jr. returned from lengthy absences, as the team had been excited to finally play together healthy."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "13:56",
-      "ts": "2026-12-23T13:56:49+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
-      "top": false,
-      "id": "gh-20261223-lamelo-ball-flagrant-foul-1-retroactive",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "minor": true,
-      "headline": "ラメロ・ボール、サンズ戦のプレーに事後でフレグラントファウル1が認定される",
-      "headlineEn": "LaMelo Ball assessed a retroactive flagrant foul 1 for play against the Suns",
-      "reporter": "",
-      "category": "話題",
-      "summary": "NBAは、ウルブズのラメロ・ボールが22日（火）のサンズ戦第3クォーターで見せたプレーに、事後でフレグラントファウル1を認定した。ボールは倒れた際にカマン・マルアチの足首に脚を絡める形となり、マルアチがつまずいた。",
-      "summaryEn": "The NBA retroactively assessed Timberwolves guard LaMelo Ball a flagrant foul penalty 1 for a third-quarter play in Monday's loss to Phoenix. After falling to the floor, Ball appeared to wrap his legs around Khaman Maluach's ankle, tripping the Suns center."
-    },
-    {
       "id": "gh-20261223-bucks-fire-gm-jon-horst-shams",
       "level": "reported",
       "teams": [
@@ -3147,84 +3146,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261225-anthony-edwards-on-court-workouts-january-return-shams",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "アンソニー・エドワーズ、コート上練習を再開　右膝手術から1月中旬〜下旬の復帰目標とシャムズ記者",
-      "headlineEn": "Anthony Edwards resumes on-court workouts, targeting mid-to-late January return from right knee procedure, per Shams Charania",
-      "date": "2026-12-25",
-      "time": "04:33",
-      "ts": "2026-12-25T04:33:45+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/anthony-edwards-knee-targeting-january-return",
-      "reporter": "Shams Charania",
-      "category": "怪我",
-      "top": true,
-      "summary": "アンソニー・エドワーズはコート上での練習を再開し、1月中旬〜下旬の復帰を目標にしている。ESPNのShams Charania記者が報じた。エドワーズは10月29日に右膝の関節鏡手術を受け、10月26日の試合を最後に欠場が続いている。今季は4試合で平均33.3得点を記録していた。",
-      "summaryEn": "Anthony Edwards has resumed on-court workouts and is targeting a mid-to-late January return, ESPN's Shams Charania reported. Edwards underwent an arthroscopic procedure on his right knee on October 29 and has not played since October 26. He averaged 33.3 points in four games this season.",
-      "related": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/sports/report-wolves-anthony-edwards-eyes-mid-january-return--flm-2026-12-24/"
-        },
-        {
-          "label": "RealGM",
-          "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261225-gossip-towns-once-a-knick-post",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "カール＝アンソニー・タウンズ、契約延長報道の30分前に「一度ニックスなら、ずっとニックス」投稿",
-      "headlineEn": "Karl-Anthony Towns teased extension with 'Once a Knick, always a Knick' post",
-      "summary": "カール＝アンソニー・タウンズは4年2億2000万ドルの契約延長が報じられる約30分前、昨季ファイナル第5戦のユニホームに縫い込まれた「Once a Knick, always a Knick」の文字の写真を文章なしで投稿した。交渉は直近18時間で進み、タウンズはニューヨークに残って引退したい意向を示したと報じられている。",
-      "summaryEn": "About half an hour before his four-year, $220 million extension was reported, Karl-Anthony Towns posted a photo of the 'Once a Knick, always a Knick' stitching on his Finals Game 5 uniform, with no caption. Talks reportedly picked up in the previous 18 hours, with Towns wanting to stay in New York and retire a Knick.",
-      "date": "2026-12-25",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/24/sports/karl-anthony-towns-message-after-signing-220-million-knicks-contract/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261225-gossip-mike-brown-right-tone-knicks",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "マイク・ブラウン監督、不調ニックスへの声かけに苦心　「希望を与えながら現実も伝える」",
-      "headlineEn": "Mike Brown searching for right tone amid Knicks' slide",
-      "summary": "直近12試合で9敗と苦しむニックスのマイク・ブラウン監督は、選手への伝え方について「難しい」と明かした。怒りを爆発させたくなる時もあるがタイミングが大事だとし、希望を与えながら現実も伝えることを意識していると語った。ロッカールームは敗戦の痛みを感じつつ、練習では全員が集中しているとも述べた。",
-      "summaryEn": "With the Knicks having lost nine of 12, coach Mike Brown admitted finding the right tone with his players is challenging. He said there are times he wants to go off the deep end, but timing matters, and he tries to give them hope while keeping it real. The locker room hurts after losses, he added, yet everyone stays attentive in practice.",
-      "date": "2026-12-25",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/24/sports/mike-brown-trying-to-find-right-tone-during-challenging-knicks-stretch/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261225-gossip-magic-big-give-family",
-      "level": "gossip",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "オーランド・マジック、18年続く「ビッグ・ギブ」で地元母子家庭にクリスマスのサプライズ",
-      "headlineEn": "Magic surprise local family in 18th annual 'Big Give'",
-      "summary": "オーランド・マジックはホーネッツ戦のハーフタイムに、18年連続となる慈善企画「ビッグ・ギブ」で小児がん・血液疾患専門の看護師である母親と2人の子どもを招待し、コートサイド席や55インチテレビ、Nintendo Switchなどを贈った。パートナー企業からも計1万5000ドルの小切手や2500ドルのギフトカードなどが渡された。",
-      "summaryEn": "At halftime of the Hornets game, the Orlando Magic held their 18th straight 'Big Give,' hosting a pediatric cancer and blood-disease nurse and her two children with courtside seats, a 55-inch TV, a Nintendo Switch and more. Partners added $15,000 in checks and a $2,500 gift card, among other gifts.",
-      "date": "2026-12-25",
-      "ts": "2026-12-25T14:23:54+09:00",
-      "sourceName": "Florida Sports Report",
-      "url": "https://www.floridasportsreport.com/2026/12/25/orlando-magic-provide-holiday-surprise-for-local-family-during-big-give-2026-12-23/",
-      "genre": "ほのぼの",
-      "top": false
     }
   ],
   "retracted": [
