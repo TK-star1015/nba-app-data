@@ -3166,6 +3166,27 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ティンバーウルブズは3年連続でクリスマスデーの試合に出場するが、ホームで迎えるのは球団史上初めてとなる。ジェイデン・マクダニエルズは、その特別な意味を意識していると語った。",
       "summaryEn": "The Timberwolves are playing on Christmas Day for the third straight year, but hosting the game at home for the first time in franchise history. Jaden McDaniels said that significance is not lost on him."
+    },
+    {
+      "id": "gh-20261225-rss-lebron-lakers-legacy-booed",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "headline": "レブロン・ジェームズ、26日（土）のレイカーズ復帰戦でブーイングか　優勝をもたらしてもファンの評価は割れるとYahooが分析",
+      "headlineEn": "Will LeBron James get booed in his Lakers return? Yahoo analyzes a legacy that still divides fans",
+      "date": "2026-12-25",
+      "time": "20:53",
+      "ts": "2026-12-25T20:53:07+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/lebron-booed-la-james-lakers-115307519.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "レブロン・ジェームズはレイカーズに優勝をもたらしたが、すべてのファンに受け入れられたわけではないと記事は指摘する。26日（土）のクリスマス戦でのロサンゼルス復帰が、その評価の割れ方を浮き彫りにするとしている。",
+      "summaryEn": "LeBron James won a championship with the Lakers, but not every fan embraced him, the article notes. His Christmas homecoming to Los Angeles puts that divide in focus."
     }
   ],
   "retracted": [
@@ -3223,6 +3244,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T20:20:49+09:00",
+  "updatedAt": "2026-12-25T21:21:53+09:00",
   "version": 1
 };
