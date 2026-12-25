@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-26",
+   "time": "08:15",
+   "ts": "2026-12-26T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261226-divincenzo-available-thunder",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場可能へ格上げ　右アキレス腱修復手術",
+   "headlineEn": "Donte DiVincenzo upgraded to available for Friday's game vs. Thunder after right Achilles tendon repair surgery",
+   "summary": "ティンバーウルブズのドンテ・ディビンチェンゾは、米金曜（日本時間26日土曜）のサンダー戦で出場微妙から出場可能へ格上げされた。理由は右アキレス腱の修復手術で、シャムズ・シャラニア記者はこのクリスマスの試合で今季デビューする見通しを報じていた。NBA公式インジャリーレポート（米東部時間12月25日午後6時15分版）で出場可能に変更された。",
+   "summaryEn": "Timberwolves guard Donte DiVincenzo has been upgraded from questionable to available for Friday's game against the Thunder (Saturday JST). He is returning from right Achilles tendon repair surgery, and Shams Charania had reported he was expected to make his season debut in this Christmas game. The change appears in the NBA's official injury report (6:15 p.m. ET edition, Dec. 25).",
+   "roomHeads": {
+    "MIN": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場可能へ格上げ　右アキレス腱修復手術"
+   },
+   "roomHeadsEn": {
+    "MIN": "Donte DiVincenzo upgraded to available for Friday's game vs. Thunder after right Achilles tendon repair surgery"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-26",
+   "time": "08:15",
+   "ts": "2026-12-26T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261226-brooks-peat-out-mavericks-gillespie-questionable",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ディロン・ブルックスとコア・ピート、27日（日）マーベリックス戦も欠場継続　左膝腱の張り／左足首の骨浮腫、コリン・ギレスピーは出場微妙へ格上げ、マーク・ウィリアムズも欠場",
+   "headlineEn": "Dillon Brooks and Koa Peat remain out Saturday at Mavericks with left knee tendon strain / left ankle bony edema; Collin Gillespie upgraded to questionable, Mark Williams also out",
+   "summary": "サンズのディロン・ブルックス（左膝腱の張り）とコア・ピート（左足首の骨浮腫）は、米土曜（日本時間27日日曜）のマーベリックス戦も欠場を続け、復帰は週単位の見通しとされている。コリン・ギレスピー（右足首の捻挫）は欠場から出場微妙へ格上げされ、マーク・ウィリアムズ（左肩の手術）も欠場する。ウィリアムズの復帰は2月上旬の見通し（ESPN推定）が既に示されている。",
+   "summaryEn": "Suns forwards Dillon Brooks (left knee tendon strain) and Koa Peat (left ankle bony edema) will remain out for Saturday's game at the Mavericks (Sunday JST), with both on week-to-week timelines. Collin Gillespie (right ankle sprain) has been upgraded from out to questionable, and Mark Williams (left shoulder surgery) is also out. Williams has previously been expected back in early February per ESPN estimate.",
+   "roomHeads": {
+    "PHX": "ディロン・ブルックスとコア・ピート、27日（日）マーベリックス戦も欠場継続　左膝腱の張り／左足首の骨浮腫、コリン・ギレスピーは出場微妙へ格上げ、マーク・ウィリアムズも欠場"
+   },
+   "roomHeadsEn": {
+    "PHX": "Dillon Brooks and Koa Peat remain out Saturday at Mavericks with left knee tendon strain / left ankle bony edema; Collin Gillespie upgraded to questionable, Mark Williams also out"
+   }
+  },
+  {
    "id": "gh-20261226-cunningham-duren-prince-out-bulls",
    "level": "official",
    "teams": [
@@ -3497,6 +3547,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T07:49:19+09:00",
+ "updatedAt": "2026-12-26T08:19:40+09:00",
  "version": 1
 }
