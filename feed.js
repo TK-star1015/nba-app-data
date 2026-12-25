@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261226-poeltl-battle-questionable-magic-barnes-kawhi-jackson-davis-out",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人は欠場継続",
+   "headlineEn": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic with right oblique strain / left ankle sprain; Scottie Barnes and two others remain out",
+   "date": "2026-12-26",
+   "time": "06:45",
+   "ts": "2026-12-26T06:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は、米土曜（日本時間27日日曜）のマジック戦について、前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。スコッティ・バーンズ（右膝の過伸展、最速12月28日のペリカンズ戦復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）は欠場を続ける。NBA公式インジャリーレポート（米東部時間12月25日午後4時45分版）にポエルトルとバトルの復帰見通しは示されていない。",
+   "summaryEn": "Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) have been upgraded from out in the previous game to questionable for Saturday's game at the Magic (Sunday JST). Scottie Barnes (right knee hyperextension; earliest return Dec. 28 vs. the Pelicans), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) remain out. The NBA's official injury report (4:45 p.m. ET edition, Dec. 25) does not give a return outlook for Poeltl or Battle.",
+   "roomHeads": {
+    "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "TOR": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic with right oblique strain / left ankle sprain; Scottie Barnes and two others remain out"
+   }
+  },
+  {
    "id": "gh-20261226-lebron-james-available-lakers-low-back",
    "level": "official",
    "teams": [
@@ -3369,6 +3394,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T06:24:15+09:00",
+ "updatedAt": "2026-12-26T06:49:18+09:00",
  "version": 1
 };
