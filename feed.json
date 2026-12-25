@@ -3212,6 +3212,40 @@
    "top": false,
    "summary": "ESPNはクリスマス（日本時間26日）の5試合について、見どころをまとめた。スパーズ対ニックスのファイナル再戦で始まり、レブロン・ジェームズのロサンゼルス復帰を経て、ナゲッツ対ウォリアーズで締めくくられる日程となっている。",
    "summaryEn": "ESPN breaks down what to watch across the five Christmas Day matchups. The slate opens with a Spurs-Knicks Finals rematch, features LeBron James's return to Los Angeles, and closes with Nuggets-Warriors."
+  },
+  {
+   "id": "gh-20261225-gossip-wembanyama-street-dribble-trend",
+   "level": "gossip",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、ニューヨークの路上でバズり中のドリブル芸に参戦　深く沈んで股下クロスオーバー",
+   "headlineEn": "Victor Wembanyama joins viral street dribble trend in New York",
+   "summary": "スパーズのビクター・ウェンバンヤマが、ニューヨークのチーム宿舎前でクリエイターのバズり中のドリブル芸「シフトモギング」に参加し、膝が地面につきそうなほど深く沈んで股下クロスオーバーを披露した。カーター・ブライアントも加わり、動画はSNSで拡散した。",
+   "summaryEn": "Spurs star Victor Wembanyama joined a viral street dribble trend outside the team hotel in New York, dropping into a deep lunge for a between-the-legs crossover. Carter Bryant joined in too, and the clip spread quickly online.",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T22:02:02+09:00",
+   "sourceName": "Yardbarker",
+   "url": "https://www.yardbarker.com/nba/articles/victor_wembanyama_drops_low_to_join_viral_street_dribble_trend_in_new_york/s1_127_44758901",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261225-gossip-jalen-williams-bape-christmas-gift",
+   "level": "gossip",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "ジェイレン・ウィリアムズ、チーム全員にBAPE特注スニーカーをクリスマスプレゼント　日本旅行がきっかけ",
+   "headlineEn": "Jalen Williams gifts teammates custom BAPE sneakers for Christmas",
+   "summary": "サンダーのジェイレン・ウィリアムズが、日本のファッションブランドBAPEと作ったチーム特注のBAPE STAを、クリスマスにチームメイト全員へプレゼントした。日本旅行でBAPEのクリエイティブディレクターとつながったのがきっかけで、8月から準備していたという。",
+   "summaryEn": "Thunder star Jalen Williams surprised his teammates with custom BAPE STA player exclusives for Christmas. The project began after he connected with a BAPE creative director on a trip to Japan and had been in the works since August.",
+   "date": "2026-12-25",
+   "ts": "2026-12-25T07:13:29+09:00",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jalen-williams-exclusive-christmas-gift/",
+   "genre": "キラキラ",
+   "top": false
   }
  ],
  "retracted": [
@@ -3269,6 +3303,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T22:06:02+09:00",
+ "updatedAt": "2026-12-25T23:22:26+09:00",
  "version": 1
 }
