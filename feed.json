@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261226-adem-bona-available-lakers",
+      "level": "official",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "アデム・ボナ、26日（土）レイカーズ戦は出場可能へ　右ハムストリングの張り・痛み",
+      "headlineEn": "Adem Bona upgraded to available for Friday vs. Lakers with right hamstring tightness/soreness",
+      "date": "2026-12-26",
+      "time": "05:15",
+      "ts": "2026-12-26T05:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "76ersのアデム・ボナ（右ハムストリングの張り・痛み）は、米金曜クリスマス（日本時間26日土曜）のレイカーズ戦について、出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月25日午後3時15分版）。",
+      "summaryEn": "76ers center Adem Bona (right hamstring tightness/soreness) has been upgraded from probable to available for Friday's Christmas Day game against the Lakers (Saturday JST) on the NBA's official injury report (3:15 p.m. ET edition, Dec. 25).",
+      "roomHeads": {
+        "PHI": "アデム・ボナ、26日（土）レイカーズ戦は出場可能へ　右ハムストリングの張り・痛み"
+      },
+      "roomHeadsEn": {
+        "PHI": "Adem Bona upgraded to available for Friday vs. Lakers with right hamstring tightness/soreness"
+      }
+    },
+    {
       "id": "gh-20261226-kuminga-out-thunder-divincenzo-questionable-edwards-out",
       "level": "official",
       "teams": [
@@ -3422,6 +3447,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-26T05:21:17+09:00",
+  "updatedAt": "2026-12-26T05:23:56+09:00",
   "version": 1
 }
