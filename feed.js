@@ -3289,6 +3289,30 @@ window.NBA_FEED = {
    "top": false,
    "summary": "セルティックスのジョー・マズーラHCは、昨季クリスマスデーの試合が組まれず移動日になったことに「腹が立った」と振り返り、それをチームの原動力にしたと語った。ポール・ジョージはジェイソン・テイタムとの相性が良く好調なため、今季中に放出される可能性は下がったとボストン・グローブのゲーリー・ウォッシュバーン記者は見ており、オフに5650万ドルのオプションを破棄して年俸を抑えた複数年契約を結ぶ案にも触れている。Gリーグのメイン・セルティックスで平均18.3得点・8.3リバウンド・3.3アシストを記録するディロン・ミッチェルには球団が大きな期待を寄せているという。",
    "summaryEn": "Celtics coach Joe Mazzulla said the team was 'pissed' to have no Christmas Day game last season and used the travel day as motivation. Paul George's strong fit next to Jayson Tatum makes him less likely to be dealt this season, Gary Washburn of the Boston Globe writes, adding Boston could ask George in the offseason to decline his $56.5 million option and sign a multi-year deal at a lower annual figure. The Celtics also have high hopes for Dillon Mitchell, who is averaging 18.3 points, 8.3 rebounds and 3.3 assists for the Maine Celtics."
+  },
+  {
+   "id": "gh-20261226-rss-and-ones-hezonja-diallo-awards",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "CLE",
+    "DEN",
+    "SAS",
+    "SAC",
+    "POR"
+   ],
+   "headline": "マリオ・ヘゾーニャとアルファ・ディアロ、出場機会少なくハポエル・テルアビブの補強候補か／ESPNの賞レース予想はMVPウェンバンヤマ、新人王エイカフJr.、シックスマン・ジュルー・ホリデーが先行",
+   "headlineEn": "Mario Hezonja and Alpha Diallo playing sparingly, may be on Hapoel Tel Aviv's radar; ESPN awards frontrunners are Wembanyama for MVP, Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man",
+   "date": "2026-12-26",
+   "time": "04:13",
+   "ts": "2026-12-26T04:13:03+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
+   "reporter": "Luke Adams",
+   "category": "分析",
+   "top": false,
+   "summary": "オフにNBAへ戻ったマリオ・ヘゾーニャ（キャバリアーズ）は直近7試合で合計3分出場にとどまり、アルファ・ディアロ（ナゲッツ）も今季11試合で75分出場と、どちらも役割は小さい。最低保証年俸の契約を買い取って欧州へ戻る動きは報じられていないが、ハポエル・テルアビブのオーナーは「クリーブランドやデンバーでプレーする選手でも、適した選手を獲得できる機会があれば狙う」と語り、両名が補強候補である可能性を示唆した。ESPNのアンドレ・スネリングス記者は賞レースの現時点の先行者として、MVPにビクター・ウェンバンヤマ、新人王にダリウス・エイカフJr.、シックスマン賞にジュルー・ホリデーを挙げている。",
+   "summaryEn": "Mario Hezonja has logged just three total minutes in Cleveland's past seven games and Alpha Diallo has played 75 minutes all season in 11 appearances for Denver, with no indication either is looking to be bought out of his minimum-salary contract to return to Europe. Hapoel Tel Aviv owner Ofer Yannay hinted the Israeli team may target them, saying it will try to sign the right player even if he is playing in Cleveland or Denver. ESPN's Andre Snellings lists Victor Wembanyama as the MVP frontrunner, Darius Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man of the Year."
   }
  ],
  "retracted": [
@@ -3348,6 +3372,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T04:20:00+09:00",
+ "updatedAt": "2026-12-26T04:21:19+09:00",
  "version": 1
 };
