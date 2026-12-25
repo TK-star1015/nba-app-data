@@ -3146,6 +3146,26 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261225-rss-mcdaniels-christmas-home",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジェイデン・マクダニエルズ、ティンバーウルブズ初のホームでのクリスマス戦を語る　3年連続のクリスマス出場も本拠地開催は初めて",
+      "headlineEn": "Jaden McDaniels talks Timberwolves' first Christmas Day home game; third straight Christmas appearance, first at home",
+      "date": "2026-12-25",
+      "time": "20:03",
+      "ts": "2026-12-25T20:03:10+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/jaden-mcdaniels-talks-timberwolves-first-110310234.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "ティンバーウルブズは3年連続でクリスマスデーの試合に出場するが、ホームで迎えるのは球団史上初めてとなる。ジェイデン・マクダニエルズは、その特別な意味を意識していると語った。",
+      "summaryEn": "The Timberwolves are playing on Christmas Day for the third straight year, but hosting the game at home for the first time in franchise history. Jaden McDaniels said that significance is not lost on him."
     }
   ],
   "retracted": [
@@ -3203,6 +3223,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T17:21:17+09:00",
+  "updatedAt": "2026-12-25T20:20:49+09:00",
   "version": 1
 };
