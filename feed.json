@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261226-cunningham-duren-prince-out-bulls",
+   "level": "official",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ケイド・カニングハムとジェイレン・デューレン、27日（日）ブルズ戦も欠場継続　右膝の腱障害／右ハムストリング負傷の管理、トーリアン・プリンスも欠場",
+   "headlineEn": "Cade Cunningham and Jalen Duren remain out Saturday at Bulls with right knee tendinopathy / right hamstring injury management; Taurean Prince also out",
+   "date": "2026-12-26",
+   "time": "07:45",
+   "ts": "2026-12-26T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ピストンズのケイド・カニングハム（右膝の腱障害）とジェイレン・デューレン（右ハムストリング負傷の管理）は、米土曜（日本時間27日日曜）のブルズ戦も欠場を続ける。トーリアン・プリンス（右膝の関節鏡手術）も欠場する。NBA公式インジャリーレポート（米東部時間12月25日午後5時45分版）に3人の復帰見通しは示されておらず、カニングハムとプリンスは12月27日頃の復帰見通し（ESPN推定）が既に示されている。",
+   "summaryEn": "Pistons guard Cade Cunningham (right knee tendinopathy) and center Jalen Duren (right hamstring injury management) will remain out for Saturday's game at the Bulls (Sunday JST). Taurean Prince (right knee arthroscopy) is also out. The NBA's official injury report (5:45 p.m. ET edition, Dec. 25) does not give a return outlook for the three; Cunningham and Prince have previously been expected back around Dec. 27 per ESPN estimate.",
+   "roomHeads": {
+    "DET": "ケイド・カニングハムとジェイレン・デューレン、27日（日）ブルズ戦も欠場継続　右膝の腱障害／右ハムストリング負傷の管理、トーリアン・プリンスも欠場"
+   },
+   "roomHeadsEn": {
+    "DET": "Cade Cunningham and Jalen Duren remain out Saturday at Bulls with right knee tendinopathy / right hamstring injury management; Taurean Prince also out"
+   }
+  },
+  {
    "id": "gh-20261226-coby-white-out-hawks-grayson-allen-questionable-knueppel-diabate-out",
    "level": "official",
    "teams": [
@@ -3472,6 +3497,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T07:21:03+09:00",
+ "updatedAt": "2026-12-26T07:49:19+09:00",
  "version": 1
 }
