@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-25T10:15:00+09:00",
- "edition": "2026-12-24_08_15PM",
+ "updatedAt": "2026-12-25T23:15:00+09:00",
+ "edition": "2026-12-25_09_15AM",
  "teams": {
   "BOS": [
    {
@@ -368,14 +368,6 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-25"
-   },
-   {
-    "name": "ジョーダン・クラークソン",
-    "nameEn": "Jordan Clarkson",
-    "status": "Questionable",
-    "reason": "Right Plantar Fasciitis",
-    "reasonJa": "右足底筋膜炎",
     "lastSeen": "2026-12-25"
    }
   ],
