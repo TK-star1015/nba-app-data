@@ -3218,6 +3218,26 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261226-rss-celtics-notes-mazzulla-george-mitchell",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジョー・マズーラHC、昨季クリスマス戦なしに「腹が立った」と振り返る／ポール・ジョージは好調で今季放出の可能性は低下か／ディロン・ミッチェルはGリーグで平均18.3得点",
+      "headlineEn": "Joe Mazzulla recalls being 'pissed' Celtics had no Christmas game last season; Paul George's strong play makes trade less likely; Dillon Mitchell averaging 18.3 points in G League",
+      "date": "2026-12-26",
+      "time": "02:53",
+      "ts": "2026-12-26T02:53:41+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-mazzulla-christmas-game-mitchell-george-scheierman.html",
+      "reporter": "Dana Gauruder",
+      "category": "分析",
+      "top": false,
+      "summary": "セルティックスのジョー・マズーラHCは、昨季クリスマスデーの試合が組まれず移動日になったことに「腹が立った」と振り返り、それをチームの原動力にしたと語った。ポール・ジョージはジェイソン・テイタムとの相性が良く好調なため、今季中に放出される可能性は下がったとボストン・グローブのゲーリー・ウォッシュバーン記者は見ており、オフに5650万ドルのオプションを破棄して年俸を抑えた複数年契約を結ぶ案にも触れている。Gリーグのメイン・セルティックスで平均18.3得点・8.3リバウンド・3.3アシストを記録するディロン・ミッチェルには球団が大きな期待を寄せているという。",
+      "summaryEn": "Celtics coach Joe Mazzulla said the team was 'pissed' to have no Christmas Day game last season and used the travel day as motivation. Paul George's strong fit next to Jayson Tatum makes him less likely to be dealt this season, Gary Washburn of the Boston Globe writes, adding Boston could ask George in the offseason to decline his $56.5 million option and sign a multi-year deal at a lower annual figure. The Celtics also have high hopes for Dillon Mitchell, who is averaging 18.3 points, 8.3 rebounds and 3.3 assists for the Maine Celtics."
     }
   ],
   "retracted": [
@@ -3276,6 +3296,6 @@
     "gh-20261217-joan-beringer-out-lakers-left-knee",
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out"
   ],
-  "updatedAt": "2026-12-26T02:06:10+09:00",
+  "updatedAt": "2026-12-26T03:05:54+09:00",
   "version": 1
 }
