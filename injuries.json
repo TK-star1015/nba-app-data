@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T04:15:00+09:00",
- "edition": "2026-12-25_02_15PM",
+ "updatedAt": "2026-12-26T05:15:00+09:00",
+ "edition": "2026-12-25_03_15PM",
  "teams": {
   "BOS": [
    {
@@ -49,14 +49,6 @@
     "lastSeen": "2026-12-26",
     "outlook": "左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価の見通し（12月21日報道）",
     "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
-   },
-   {
-    "name": "アデム・ボナ",
-    "nameEn": "Adem Bona",
-    "status": "Probable",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
-    "lastSeen": "2026-12-26"
    },
    {
     "name": "レブロン・ジェームズ",
