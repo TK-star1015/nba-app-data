@@ -1,6 +1,32 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261226-wembanyama-ankle-return-knicks",
+      "level": "reported",
+      "teams": [
+        "SAS",
+        "NYK"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、ニックス戦で左足首をひねり一度ロッカールームへ　第3クォーター残り1分2秒にコートへ復帰",
+      "headlineEn": "Victor Wembanyama rolls left ankle vs. Knicks, briefly exits before returning late in third quarter",
+      "date": "2026-12-26",
+      "time": "03:53",
+      "ts": "2026-12-26T03:53:23+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-returns-to-spurs-knicks-after-rolling-ankle-on-flagrant-karl-anthony-towns-closeout-190018737.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ビクター・ウェンバンヤマはニックス戦の第3クォーター中盤、シュートの着地でカール＝アンソニー・タウンズの右足を踏んで左足首をひねり、フラグラント1のフリースローを決めた後にロッカールームへ下がった。その後、第3クォーター残り1分2秒にコートへ戻った。離脱期間などの続報はまだ示されていない。",
+      "summaryEn": "Victor Wembanyama rolled his left ankle midway through the third quarter against the Knicks after landing on Karl-Anthony Towns' right foot, made both flagrant-foul free throws, and briefly went to the locker room. He returned with 1:02 left in the third quarter, and no absence timeline has been given yet.",
+      "related": [
+        {
+          "label": "USA TODAY",
+          "url": "https://www.usatoday.com/story/sports/nba/2026/12/25/victor-wembanyama-injury-spurs-update-knicks/93378275007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261226-rss-northwest-notes-bailey-hachimura-jokic",
       "level": "rumor",
       "provisional": true,
@@ -3296,6 +3322,6 @@ window.NBA_FEED = {
     "gh-20261217-joan-beringer-out-lakers-left-knee",
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out"
   ],
-  "updatedAt": "2026-12-26T03:05:54+09:00",
+  "updatedAt": "2026-12-26T04:10:00+09:00",
   "version": 1
 };
