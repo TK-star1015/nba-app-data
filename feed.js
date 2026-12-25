@@ -3349,6 +3349,58 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261225-gossip-draymond-green-vulgar-clippers-fan",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "LAC"
+      ],
+      "headline": "ドレイモンド・グリーン、クリッパーズファンに放送で拾われる暴言　「シャツをしまえ」",
+      "headlineEn": "Draymond Green caught on hot mic cursing out Clippers fan",
+      "summary": "クリッパーズ戦の終盤、ドレイモンド・グリーンが相手ファンに向けて繰り返し罵声を浴びせる声がテレビ放送のマイクに拾われた。ウォリアーズは109-114で敗れ、直近6試合で5敗目となった。",
+      "summaryEn": "Late in the loss to the Clippers, Draymond Green was caught on the broadcast mic repeatedly cursing at an opposing fan. Golden State fell 114-109, its fifth defeat in six games.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T09:03:15+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/draymond-green-vulgar-clippers-fan/783617",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-wembanyama-celebrity-boundaries",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、ファン対応の線引きを語る　「家族との時間は少し侵入的」",
+      "headlineEn": "Victor Wembanyama explains his boundaries with fan attention",
+      "summary": "ビクター・ウェンバンヤマは、練習場やアリーナの外で待つファンと会うのは楽しく、自分の信じるメッセージを広める機会になると語った。一方で家族と過ごす私的な時間にまで注目が及ぶと少し侵入的だとしつつ、サンアントニオではあまり困っておらず有名であることを楽しんでいると明かした。",
+      "summaryEn": "Victor Wembanyama said meeting fans waiting outside practice or the arena is fun and a chance to spread messages he believes in. Attention during private family time can feel a little invasive, he added, but he has not been too bothered in San Antonio and is enjoying celebrity.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T17:24:16+09:00",
+      "sourceName": "Eurohoops",
+      "url": "https://www.eurohoops.net/en/nba-news/2054799/victor-wembanyama-talks-celebrity-san-antonio-spurs-nba/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-gossip-simu-liu-clippers-courtside",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "シム・リウ、クリッパーズ戦をコートサイド観戦　ブルック・ロペスと笑顔の2ショット",
+      "headlineEn": "Simu Liu watches Clippers courtside, poses with Brook Lopez",
+      "summary": "俳優シム・リウがインテュイット・ドームでクリッパーズ戦を観戦し、ビジョンに映るとスタンディングオベーションと歓声を受けた。公式アカウントの舞台裏映像では、ブルック・ロペスと並んで笑顔で写真に収まる姿も公開された。",
+      "summaryEn": "Actor Simu Liu attended a Clippers game at Intuit Dome and received a standing ovation and loud cheers when he appeared on the jumbotron. Behind-the-scenes footage from the team also showed him smiling alongside Brook Lopez in the tunnel.",
+      "date": "2026-12-24",
+      "ts": "2026-12-24T07:56:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/los-angeles-clippers/clippers-welcomed-unexpected-avengers-doomsday-superstar-amid-1-15-slump",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -3406,6 +3458,6 @@ window.NBA_FEED = {
     "gh-20261215-rss-cavaliers-notes-mobley",
     "gh-20261217-joan-beringer-out-lakers-left-knee"
   ],
-  "updatedAt": "2026-12-25T10:36:25+09:00",
+  "updatedAt": "2026-12-25T11:21:17+09:00",
   "version": 1
 };
