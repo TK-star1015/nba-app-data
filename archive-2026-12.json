@@ -2,6 +2,26 @@
   "version": 1,
   "articles": [
     {
+      "date": "2026-12-23",
+      "time": "13:56",
+      "ts": "2026-12-23T13:56:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-sensabaugh-peterson-ball-mitchell-okc.html",
+      "top": false,
+      "id": "gh-20261223-lamelo-ball-flagrant-foul-1-retroactive",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "minor": true,
+      "headline": "ラメロ・ボール、サンズ戦のプレーに事後でフレグラントファウル1が認定される",
+      "headlineEn": "LaMelo Ball assessed a retroactive flagrant foul 1 for play against the Suns",
+      "reporter": "",
+      "category": "話題",
+      "summary": "NBAは、ウルブズのラメロ・ボールが22日（火）のサンズ戦第3クォーターで見せたプレーに、事後でフレグラントファウル1を認定した。ボールは倒れた際にカマン・マルアチの足首に脚を絡める形となり、マルアチがつまずいた。",
+      "summaryEn": "The NBA retroactively assessed Timberwolves guard LaMelo Ball a flagrant foul penalty 1 for a third-quarter play in Monday's loss to Phoenix. After falling to the floor, Ball appeared to wrap his legs around Khaman Maluach's ankle, tripping the Suns center."
+    },
+    {
       "id": "gh-20261223-rss-yahoo-lendeborg-college-coach",
       "level": "rumor",
       "provisional": true,
