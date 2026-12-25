@@ -1,6 +1,56 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261226-coby-white-out-hawks-grayson-allen-questionable-knueppel-diabate-out",
+   "level": "official",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "コービー・ホワイト、27日（日）ホークス戦は左鼠径部の肉離れで欠場　グレイソン・アレンは右膝の炎症で出場微妙、コン・カニップルとムサ・ディアバテも欠場継続",
+   "headlineEn": "Coby White out Saturday at Hawks with left groin strain; Grayson Allen questionable with right knee inflammation, Kon Knueppel and Moussa Diabate remain out",
+   "date": "2026-12-26",
+   "time": "07:15",
+   "ts": "2026-12-26T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ホーネッツのコービー・ホワイト（左鼠径部の肉離れ）は、米土曜（日本時間27日日曜）のホークス戦を欠場する。グレイソン・アレン（右膝の炎症）は出場微妙（クエスチョナブル）で、コン・カニップル（左ハムストリングの肉離れ、個人練習に移行も復帰時期は未定で12月29日頃の見通し・ESPN推定）とムサ・ディアバテ（脳震盪のような症状）は欠場を続ける。NBA公式インジャリーレポート（米東部時間12月25日午後5時15分版）にホワイト、アレン、ディアバテの復帰見通しは示されていない。",
+   "summaryEn": "Hornets guard Coby White (left groin strain) will miss Saturday's game at the Hawks (Sunday JST). Grayson Allen (right knee inflammation) is questionable, while Kon Knueppel (left hamstring strain; progressed to individual activity but no return timetable, expected back around Dec. 29 per ESPN estimate) and Moussa Diabate (concussion-like symptoms) remain out. The NBA's official injury report (5:15 p.m. ET edition, Dec. 25) does not give a return outlook for White, Allen or Diabate.",
+   "roomHeads": {
+    "CHA": "コービー・ホワイト、27日（日）ホークス戦は左鼠径部の肉離れで欠場　グレイソン・アレンは右膝の炎症で出場微妙、コン・カニップルとムサ・ディアバテも欠場継続"
+   },
+   "roomHeadsEn": {
+    "CHA": "Coby White out Saturday at Hawks with left groin strain; Grayson Allen questionable with right knee inflammation, Kon Knueppel and Moussa Diabate remain out"
+   }
+  },
+  {
+   "id": "gh-20261226-mathurin-matkovic-questionable-nets",
+   "level": "official",
+   "teams": [
+    "NOP"
+   ],
+   "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場微妙へ格上げ　左足底筋膜炎／左アキレス腱炎",
+   "headlineEn": "Bennedict Mathurin and Karlo Matkovic upgraded to questionable Saturday at Nets with left plantar fasciitis / left Achilles tendinitis",
+   "date": "2026-12-26",
+   "time": "07:15",
+   "ts": "2026-12-26T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱炎）は、米土曜（日本時間27日日曜）のネッツ戦について、前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月25日午後5時15分版）に2人の復帰見通しは示されていない。",
+   "summaryEn": "Pelicans guard Bennedict Mathurin (left plantar fasciitis) and center Karlo Matkovic (left Achilles tendinitis) have been upgraded from out in the previous game to questionable for Saturday's game at the Nets (Sunday JST). The NBA's official injury report (5:15 p.m. ET edition, Dec. 25) does not give a return outlook for either player.",
+   "roomHeads": {
+    "NOP": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場微妙へ格上げ　左足底筋膜炎／左アキレス腱炎"
+   },
+   "roomHeadsEn": {
+    "NOP": "Bennedict Mathurin and Karlo Matkovic upgraded to questionable Saturday at Nets with left plantar fasciitis / left Achilles tendinitis"
+   }
+  },
+  {
    "id": "gh-20261226-morant-available-wizards-face-mask-lillard-sharpe-krejci-out",
    "level": "official",
    "teams": [
@@ -3422,6 +3472,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T07:09:44+09:00",
+ "updatedAt": "2026-12-26T07:21:03+09:00",
  "version": 1
 };
