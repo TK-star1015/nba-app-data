@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261226-gary-trent-jr-bucks-release-blazers-sign-shams",
+      "level": "reported",
+      "teams": [
+        "MIL",
+        "POR"
+      ],
+      "headline": "ゲイリー・トレントJr.、バックスと契約解除で合意しフリーエージェントへ　解雇後にブレイザーズと契約する意向とシャムズ記者",
+      "headlineEn": "Gary Trent Jr. agrees to release from Bucks, intends to sign with Trail Blazers, per Shams Charania",
+      "date": "2026-12-26",
+      "time": "06:18",
+      "ts": "2026-12-26T06:18:06+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "ベテランウイングのゲイリー・トレントJr.とバックスは、契約を解除してフリーエージェントにする合意に達したとESPNのシャムズ記者が報じた。トレントJr.はミルウォーキーから解雇された後、トレイルブレイザーズと契約する意向だという。",
+      "summaryEn": "Veteran wing Gary Trent Jr. and the Bucks have reached an agreement to release him from his contract and make him a free agent, ESPN's Shams Charania reports. Trent intends to sign with the Trail Blazers after being cut by Milwaukee."
+    },
+    {
       "id": "gh-20261226-rss-lebron-philly-embrace-espn",
       "level": "rumor",
       "provisional": true,
@@ -3324,6 +3344,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-26T05:51:14+09:00",
+  "updatedAt": "2026-12-26T06:21:26+09:00",
   "version": 1
 }
