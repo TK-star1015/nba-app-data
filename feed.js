@@ -51,6 +51,30 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20261226-rss-and-ones-hezonja-diallo-awards",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE",
+        "DEN",
+        "SAS",
+        "SAC",
+        "POR"
+      ],
+      "headline": "マリオ・ヘゾーニャとアルファ・ディアロ、出場機会少なくハポエル・テルアビブの補強候補か／ESPNの賞レース予想はMVPウェンバンヤマ、新人王エイカフJr.、シックスマン・ジュルー・ホリデーが先行",
+      "headlineEn": "Mario Hezonja and Alpha Diallo playing sparingly, may be on Hapoel Tel Aviv's radar; ESPN awards frontrunners are Wembanyama for MVP, Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man",
+      "date": "2026-12-26",
+      "time": "04:13",
+      "ts": "2026-12-26T04:13:03+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "オフにNBAへ戻ったマリオ・ヘゾーニャ（キャバリアーズ）は直近7試合で合計3分出場にとどまり、アルファ・ディアロ（ナゲッツ）も今季11試合で75分出場と、どちらも役割は小さい。最低保証年俸の契約を買い取って欧州へ戻る動きは報じられていないが、ハポエル・テルアビブのオーナーは「クリーブランドやデンバーでプレーする選手でも、適した選手を獲得できる機会があれば狙う」と語り、両名が補強候補である可能性を示唆した。ESPNのアンドレ・スネリングス記者は賞レースの現時点の先行者として、MVPにビクター・ウェンバンヤマ、新人王にダリウス・エイカフJr.、シックスマン賞にジュルー・ホリデーを挙げている。",
+      "summaryEn": "Mario Hezonja has logged just three total minutes in Cleveland's past seven games and Alpha Diallo has played 75 minutes all season in 11 appearances for Denver, with no indication either is looking to be bought out of his minimum-salary contract to return to Europe. Hapoel Tel Aviv owner Ofer Yannay hinted the Israeli team may target them, saying it will try to sign the right player even if he is playing in Cleveland or Denver. ESPN's Andre Snellings lists Victor Wembanyama as the MVP frontrunner, Darius Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man of the Year."
+    },
+    {
       "id": "gh-20261226-wembanyama-ankle-return-knicks",
       "level": "reported",
       "teams": [
@@ -77,6 +101,26 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261226-rss-celtics-notes-mazzulla-george-mitchell",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ジョー・マズーラHC、昨季クリスマス戦なしに「腹が立った」と振り返る／ポール・ジョージは好調で今季放出の可能性は低下か／ディロン・ミッチェルはGリーグで平均18.3得点",
+      "headlineEn": "Joe Mazzulla recalls being 'pissed' Celtics had no Christmas game last season; Paul George's strong play makes trade less likely; Dillon Mitchell averaging 18.3 points in G League",
+      "date": "2026-12-26",
+      "time": "02:53",
+      "ts": "2026-12-26T02:53:41+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-mazzulla-christmas-game-mitchell-george-scheierman.html",
+      "reporter": "Dana Gauruder",
+      "category": "分析",
+      "top": false,
+      "summary": "セルティックスのジョー・マズーラHCは、昨季クリスマスデーの試合が組まれず移動日になったことに「腹が立った」と振り返り、それをチームの原動力にしたと語った。ポール・ジョージはジェイソン・テイタムとの相性が良く好調なため、今季中に放出される可能性は下がったとボストン・グローブのゲーリー・ウォッシュバーン記者は見ており、オフに5650万ドルのオプションを破棄して年俸を抑えた複数年契約を結ぶ案にも触れている。Gリーグのメイン・セルティックスで平均18.3得点・8.3リバウンド・3.3アシストを記録するディロン・ミッチェルには球団が大きな期待を寄せているという。",
+      "summaryEn": "Celtics coach Joe Mazzulla said the team was 'pissed' to have no Christmas Day game last season and used the travel day as motivation. Paul George's strong fit next to Jayson Tatum makes him less likely to be dealt this season, Gary Washburn of the Boston Globe writes, adding Boston could ask George in the offseason to decline his $56.5 million option and sign a multi-year deal at a lower annual figure. The Celtics also have high hopes for Dillon Mitchell, who is averaging 18.3 points, 8.3 rebounds and 3.3 assists for the Maine Celtics."
+    },
+    {
       "id": "gh-20261226-rss-northwest-notes-bailey-hachimura-jokic",
       "level": "rumor",
       "provisional": true,
@@ -96,6 +140,40 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ジャズのエース・ベイリーはニックス戦で22得点・2スティールを記録し、12月は平均17.9得点・3.8リバウンド・1.4スティール、FG成功率57.4％と好調を維持している。ナゲッツの八村塁は前任のアーロン・ゴードンの映像を見て役割を学んでおり、ヨキッチやマレーへの注目を活かしたスポットアップシュートが鍵になると語った。ヨキッチは自身のプレーの水準が以前ほどではないとしつつ「まだ高い水準にある」と述べ、今季は平均23.3得点・10.0リバウンドと過去7シーズンで最も低い数字にとどまっている。",
       "summaryEn": "Jazz forward Ace Bailey had 22 points and two steals against the Knicks and is averaging 17.9 points, 3.8 rebounds and 1.4 steals on 57.4% shooting in December. Nuggets forward Rui Hachimura is studying film of predecessor Aaron Gordon and expects spot-up shooting to be key with defenses focused on Nikola Jokic and Jamal Murray. Jokic said his level of play is not what it used to be but is still high, averaging 23.3 points and 10.0 rebounds, his lowest marks in seven seasons."
+    },
+    {
+      "id": "gh-20261226-gossip-wembanyama-chirps-knicks-fans",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "NYK"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、クリスマスの決勝でコートサイドのニックスファンを煽る　「グリンチ」役で93-91勝利",
+      "headlineEn": "Victor Wembanyama plays Grinch, chirps courtside Knicks fans in Christmas win",
+      "summary": "ビクター・ウェンバンヤマはクリスマスのニックス戦、残り36秒のターンアラウンドジャンパーを決めた際にコートサイドのニックスファンを煽った。スパーズは93-91で勝利し、ニックスは4連敗で勝率5割を割り込んだ。俳優ベン・スティラーもセレブリティ・ローで観戦していた。",
+      "summaryEn": "Victor Wembanyama chirped at courtside Knicks fans after hitting a turnaround jumper with 36 seconds left on Christmas Day. The Spurs won 93-91, sending New York to a fourth straight loss and below .500, with actor Ben Stiller watching from celebrity row.",
+      "date": "2026-12-26",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-rui-ruined-christmas-fans-split",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "LAL"
+      ],
+      "headline": "八村塁とルカ・ドンチッチの膝衝突巡りファン真っ二つ　「八村がクリスマスを台無しにした」vs「ルカが自分でやった」",
+      "headlineEn": "Fans split over Rui Hachimura-Luka Doncic collision: 'Rui ruined Christmas' vs 'Luka did this to himself'",
+      "summary": "ルカ・ドンチッチが八村塁と膝をぶつけてクリスマスのレブロン・ジェームズ戦を欠場することになり、ファンの間で責任論が真っ二つに割れた。「八村がクリスマスの目玉試合を台無しにした」と責める声がある一方、「ルカが八村の膝に自分から入った」「八村は止まっていた」と擁護する声も上がった。",
+      "summaryEn": "With Luka Doncic ruled out of the Christmas showdown with LeBron James after banging knees with Rui Hachimura, fans split over who was to blame. Some said Rui ruined the biggest Christmas game, while others argued Luka kicked into Rui's knee himself and that Rui was set.",
+      "date": "2026-12-26",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/rui-hachimura-luka-doncic-fans-split-over-collision/",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261225-clarkson-available-spurs-mcbride-shamet-diawara-out",
@@ -723,6 +801,22 @@ window.NBA_FEED = {
       "sourceName": "Heavy",
       "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jalen-williams-exclusive-christmas-gift/",
       "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-josh-hart-ben-stiller-towns-deal",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、カール＝アンソニー・タウンズの延長に「ふさわしい男はいない」　ベン・スティラーも「当然だ」",
+      "headlineEn": "Josh Hart, Ben Stiller celebrate Karl-Anthony Towns' Knicks extension",
+      "summary": "カール＝アンソニー・タウンズの4年2億2000万ドルの契約延長が報じられると、ジョシュ・ハートはXで「これ以上ふさわしい男はいない。おめでとう、兄弟！」と投稿した。ニックスファンの俳優ベン・スティラーも「当然だ」と拳の絵文字3つを添えて喜んだ。",
+      "summaryEn": "After Karl-Anthony Towns' four-year, $220 million extension was reported, Josh Hart posted on X: 'No one more deserving. Congrats my brother!' Actor and Knicks fan Ben Stiller added 'As it should be' with three fist emojis.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/josh-hart-says-it-all-after-karl-anthony-towns-agrees-to-220m-knicks-deal/",
+      "genre": "ほのぼの",
       "top": false
     },
     {
@@ -2103,175 +2197,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261224-gossip-durant-signed-shoes-green-brothers",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、試合で履いたKD19にサインして少年兄弟へクリスマスプレゼント",
-      "headlineEn": "Kevin Durant signs his game-worn KD 19s and gives them to two young brothers",
-      "summary": "ケビン・デュラントは76ers戦の後、履いていたKD19の両足にサインし、10歳のクリストファー・グリーンと弟のカシアスに1足ずつ手渡した。クリストファーはデュラントのAAUプログラムでプレーしているという。",
-      "summaryEn": "After the win over the 76ers, Kevin Durant signed both of his KD 19s and gave one to 10-year-old Christopher Green and the other to his younger brother Cassius. Christopher reportedly plays for Durant's AAU program.",
-      "date": "2026-12-24",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/nba/rockets/onsi/kevin-durant-addresses-nike-split-after-win-against-76ers-01mak5jfj3ve",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-silver-loves-replay-transparency",
-      "level": "gossip",
-      "teams": [
-        "OKC",
-        "DET"
-      ],
-      "headline": "アダム・シルバー、物議のリプレー判定会話公開を歓迎　「透明性が大好きだ」",
-      "headlineEn": "Adam Silver loves transparency of viral replay review conversation",
-      "summary": "シェイ・ギルジャス＝アレクサンダーのファウル判定を巡り審判とリプレーセンターが食い違う会話が公開され話題になった。アダム・シルバー・コミッショナーは、ファンがそのやり取りを聞ける透明性を歓迎すると語った。",
-      "summaryEn": "A replay review involving Shai Gilgeous-Alexander went viral after officials and the replay center disagreed on air, and Commissioner Adam Silver said he loves the transparency of fans hearing the exchange.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T10:18:20+09:00",
-      "sourceName": "Awful Announcing",
-      "url": "https://awfulannouncing.com/nba/adam-silver-loves-transparency-of-viral-replay-review.html",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-wembanyama-social-views-record",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、SNS再生数17億4000万回で今季トップ　クリスマス前としては史上最多",
-      "headlineEn": "Victor Wembanyama tops NBA social views with record 1.74 billion heading into Christmas",
-      "summary": "NBAが今季のSNS再生数ランキングを発表し、ビクター・ウェンバンヤマが17億4000万回でトップに立った。クリスマス前としては史上最多で、ステフィン・カリー、ルカ・ドンチッチ、レブロン・ジェームズと合わせて史上初めて4人が10億回を突破した。一方でファンからは「NBAが押しすぎている」との声も上がっている。",
-      "summaryEn": "The NBA released its most-viewed players list for this season, with Victor Wembanyama on top at 1.74 billion views, the most ever heading into Christmas Day. Stephen Curry, Luka Doncic and LeBron James joined him in the one-billion club, a first in league history, though some fans complained the NBA is pushing Wembanyama too hard.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T05:02:37+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-only-reason-wemby-is-so-high-is-because-nba-is-forcing-him-down-our-throats-fans-react-wemby-tops-nba-social-media-views",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-bennett-stirtz-exits-locker-room-pelicans-face",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ベネット・スティルツ、ペリカンズ戦で顔にタオルを当ててロッカールームへ途中退場",
-      "headlineEn": "Bennett Stirtz exits to locker room with towel over face vs. Pelicans",
-      "date": "2026-12-24",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/bennett-stirtz-injury-exits-to-locker-room-wednesday-545307",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンダーのベネット・スティルツは24日（木）のペリカンズ戦、顔にタオルを当ててロッカールームへ下がった。The Oklahomanのジャスティン・マルティネス記者の報告をRotoWireが伝えた。診断や復帰可否はこの時点では伝えられていない。",
-      "summaryEn": "Thunder guard Bennett Stirtz headed to the locker room with a towel over his face during Thursday's game against New Orleans, per Justin Martinez of The Oklahoman via RotoWire. No diagnosis or return status had been reported at that point."
-    },
-    {
-      "id": "gh-20261224-coby-white-heads-locker-room-magic-shoulder",
-      "level": "reported",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "コビー・ホワイト、マジック戦で肩を痛めてロッカールームへ",
-      "headlineEn": "Coby White heads to locker room with shoulder issue vs. Magic",
-      "date": "2026-12-24",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/coby-white-injury-heads-to-locker-room-545290",
-      "reporter": "Cody Taylor",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ホーネッツのコビー・ホワイトは、マジック戦でスクリーンに当たったように見えた後、肩の問題でロッカールームへ下がったとコーディ・テイラー氏が伝えた。この時点では復帰の可否や離脱期間は示されていない。",
-      "summaryEn": "Hornets guard Coby White went back to the locker room with a shoulder issue after appearing to get hit on a screen during Wednesday's game against the Magic, Cody Taylor reports. No return status or absence timeline was given at that point."
-    },
-    {
-      "id": "gh-20261224-gossip-durant-wears-nike-after-split",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、ナイキと決裂直後の初戦でKD19クリスマス着用　到着時もナイキ姿で話題に",
-      "headlineEn": "Kevin Durant wears KD19 Christmas shoes in first game after Nike split",
-      "summary": "生涯契約を打ち切られた直後の初戦で、ケビン・デュラントは会場到着時も試合でもナイキのシューズを着用した。履いたのは発売直後のKD19「クリスマス」で、フリーエージェントとなった足元に注目が集まった。",
-      "summaryEn": "In his first game after Nike ended his lifetime deal, Kevin Durant arrived and played in Nike shoes, wearing the newly released KD19 Christmas colorway as a footwear free agent.",
-      "date": "2026-12-24",
-      "sourceName": "Sports Illustrated",
-      "url": "https://www.si.com/fannation/sneakers/news/kevin-durant-gifts-nike-early-christmas-present",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-jaxson-hayes-kids-shopping-spree",
-      "level": "gossip",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジャクソン・ヘイズ、地元シンシナティの子ども20人超に1万ドル超のクリスマス買い物支援",
-      "headlineEn": "Jaxson Hayes backs $10K Christmas shopping spree for Cincinnati kids",
-      "summary": "ジャクソン・ヘイズが地元団体と組み、20人を超える子どもたちのクリスマス買い物を支援した。子どもたちは2時間以上かけて買い物を楽しみ、合計で1万ドルを超える品物を選んだ。",
-      "summaryEn": "Jaxson Hayes teamed with a local foundation to treat more than 20 kids to a Christmas shopping spree, with the children spending over $10,000 during more than two hours of shopping.",
-      "date": "2026-12-24",
-      "sourceName": "WKRC (Star64)",
-      "url": "https://star64.tv/newsletter-daily/cincinnati-kids-get-early-christmas-10k-shopping-spree-backed-by-nba-star-uc-xavier-moeller-high-school-jaxson-hayes-utah-jazz-basketball-smith-league-foundation-donations-donate-good-cause-children-ohio",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-durant-teases-adams-manhandled",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "PHI"
-      ],
-      "headline": "ケビン・デュラント、タッコ・フォールに首を抱えられたスティーブン・アダムスをいじる　「やり返せ」",
-      "headlineEn": "Kevin Durant teases Steven Adams after Tacko Fall headlock moment",
-      "summary": "タッコ・フォールが笑顔でスティーブン・アダムスの首に腕を回す場面が話題になった。ケビン・デュラントはその画像を投稿し、「何かしろ。手荒く扱われてるぞ、しかも笑ってる」と味方をいじった。",
-      "summaryEn": "Tacko Fall grinning while wrapping his arm around Steven Adams' neck became a viral moment, and Kevin Durant posted the freeze-frame to tease his teammate: \"Do something. You're getting manhandled, mate, and he's smiling!\"",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T21:30:41+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/youre_getting_manhandled_kevin_durant_urges_steven_adams_to_get_revenge_after_incident_with_76ers_star/s1_17730_44755909",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-jamal-crawford-toy-giveaway",
-      "level": "gossip",
-      "teams": [],
-      "headline": "ジャマール・クロフォード、地元シアトルで数百人の子どもに玩具とシューズを配布",
-      "headlineEn": "Jamal Crawford hands out toys and shoes to hundreds of Seattle kids",
-      "summary": "ジャマール・クロフォードが慈善団体と30人のボランティアと組み、地元シアトルのボーイズ・アンド・ガールズ・クラブで数百人の子どもたちに玩具とナイキのシューズを手渡した。",
-      "summaryEn": "Jamal Crawford teamed up with World Vision and 30 volunteers to hand out toys and Nike shoes to hundreds of kids at the Boys and Girls Club in Rainier Beach, Seattle.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T07:18:11+09:00",
-      "sourceName": "FOX LOCAL Seattle",
-      "url": "https://www.fox.com/watch/clip/fmc-qjgg988vjjlx945h/jamal-crawford-hosts-rainier-beach-christmas-toy-giveaway",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261224-gossip-wembanyama-celebrity-boundaries",
-      "level": "gossip",
-      "teams": [
-        "SAS"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、ファン対応の線引きを語る　「家族との時間は少し侵入的」",
-      "headlineEn": "Victor Wembanyama explains his boundaries with fan attention",
-      "summary": "ビクター・ウェンバンヤマは、練習場やアリーナの外で待つファンと会うのは楽しく、自分の信じるメッセージを広める機会になると語った。一方で家族と過ごす私的な時間にまで注目が及ぶと少し侵入的だとしつつ、サンアントニオではあまり困っておらず有名であることを楽しんでいると明かした。",
-      "summaryEn": "Victor Wembanyama said meeting fans waiting outside practice or the arena is fun and a chance to spread messages he believes in. Attention during private family time can feel a little invasive, he added, but he has not been too bothered in San Antonio and is enjoying celebrity.",
-      "date": "2026-12-24",
-      "ts": "2026-12-24T17:24:16+09:00",
-      "sourceName": "Eurohoops",
-      "url": "https://www.eurohoops.net/en/nba-news/2054799/victor-wembanyama-talks-celebrity-san-antonio-spurs-nba/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261223-feature-las-vegas-expansion-tax-breaks-sportico",
       "level": "feature",
       "teams": [],
@@ -3294,100 +3219,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261226-rss-celtics-notes-mazzulla-george-mitchell",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジョー・マズーラHC、昨季クリスマス戦なしに「腹が立った」と振り返る／ポール・ジョージは好調で今季放出の可能性は低下か／ディロン・ミッチェルはGリーグで平均18.3得点",
-      "headlineEn": "Joe Mazzulla recalls being 'pissed' Celtics had no Christmas game last season; Paul George's strong play makes trade less likely; Dillon Mitchell averaging 18.3 points in G League",
-      "date": "2026-12-26",
-      "time": "02:53",
-      "ts": "2026-12-26T02:53:41+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-mazzulla-christmas-game-mitchell-george-scheierman.html",
-      "reporter": "Dana Gauruder",
-      "category": "分析",
-      "top": false,
-      "summary": "セルティックスのジョー・マズーラHCは、昨季クリスマスデーの試合が組まれず移動日になったことに「腹が立った」と振り返り、それをチームの原動力にしたと語った。ポール・ジョージはジェイソン・テイタムとの相性が良く好調なため、今季中に放出される可能性は下がったとボストン・グローブのゲーリー・ウォッシュバーン記者は見ており、オフに5650万ドルのオプションを破棄して年俸を抑えた複数年契約を結ぶ案にも触れている。Gリーグのメイン・セルティックスで平均18.3得点・8.3リバウンド・3.3アシストを記録するディロン・ミッチェルには球団が大きな期待を寄せているという。",
-      "summaryEn": "Celtics coach Joe Mazzulla said the team was 'pissed' to have no Christmas Day game last season and used the travel day as motivation. Paul George's strong fit next to Jayson Tatum makes him less likely to be dealt this season, Gary Washburn of the Boston Globe writes, adding Boston could ask George in the offseason to decline his $56.5 million option and sign a multi-year deal at a lower annual figure. The Celtics also have high hopes for Dillon Mitchell, who is averaging 18.3 points, 8.3 rebounds and 3.3 assists for the Maine Celtics."
-    },
-    {
-      "id": "gh-20261226-rss-and-ones-hezonja-diallo-awards",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE",
-        "DEN",
-        "SAS",
-        "SAC",
-        "POR"
-      ],
-      "headline": "マリオ・ヘゾーニャとアルファ・ディアロ、出場機会少なくハポエル・テルアビブの補強候補か／ESPNの賞レース予想はMVPウェンバンヤマ、新人王エイカフJr.、シックスマン・ジュルー・ホリデーが先行",
-      "headlineEn": "Mario Hezonja and Alpha Diallo playing sparingly, may be on Hapoel Tel Aviv's radar; ESPN awards frontrunners are Wembanyama for MVP, Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man",
-      "date": "2026-12-26",
-      "time": "04:13",
-      "ts": "2026-12-26T04:13:03+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
-      "reporter": "Luke Adams",
-      "category": "分析",
-      "top": false,
-      "summary": "オフにNBAへ戻ったマリオ・ヘゾーニャ（キャバリアーズ）は直近7試合で合計3分出場にとどまり、アルファ・ディアロ（ナゲッツ）も今季11試合で75分出場と、どちらも役割は小さい。最低保証年俸の契約を買い取って欧州へ戻る動きは報じられていないが、ハポエル・テルアビブのオーナーは「クリーブランドやデンバーでプレーする選手でも、適した選手を獲得できる機会があれば狙う」と語り、両名が補強候補である可能性を示唆した。ESPNのアンドレ・スネリングス記者は賞レースの現時点の先行者として、MVPにビクター・ウェンバンヤマ、新人王にダリウス・エイカフJr.、シックスマン賞にジュルー・ホリデーを挙げている。",
-      "summaryEn": "Mario Hezonja has logged just three total minutes in Cleveland's past seven games and Alpha Diallo has played 75 minutes all season in 11 appearances for Denver, with no indication either is looking to be bought out of his minimum-salary contract to return to Europe. Hapoel Tel Aviv owner Ofer Yannay hinted the Israeli team may target them, saying it will try to sign the right player even if he is playing in Cleveland or Denver. ESPN's Andre Snellings lists Victor Wembanyama as the MVP frontrunner, Darius Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man of the Year."
-    },
-    {
-      "id": "gh-20261226-gossip-wembanyama-chirps-knicks-fans",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "NYK"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、クリスマスの決勝でコートサイドのニックスファンを煽る　「グリンチ」役で93-91勝利",
-      "headlineEn": "Victor Wembanyama plays Grinch, chirps courtside Knicks fans in Christmas win",
-      "summary": "ビクター・ウェンバンヤマはクリスマスのニックス戦、残り36秒のターンアラウンドジャンパーを決めた際にコートサイドのニックスファンを煽った。スパーズは93-91で勝利し、ニックスは4連敗で勝率5割を割り込んだ。俳優ベン・スティラーもセレブリティ・ローで観戦していた。",
-      "summaryEn": "Victor Wembanyama chirped at courtside Knicks fans after hitting a turnaround jumper with 36 seconds left on Christmas Day. The Spurs won 93-91, sending New York to a fourth straight loss and below .500, with actor Ben Stiller watching from celebrity row.",
-      "date": "2026-12-26",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-rui-ruined-christmas-fans-split",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "LAL"
-      ],
-      "headline": "八村塁とルカ・ドンチッチの膝衝突巡りファン真っ二つ　「八村がクリスマスを台無しにした」vs「ルカが自分でやった」",
-      "headlineEn": "Fans split over Rui Hachimura-Luka Doncic collision: 'Rui ruined Christmas' vs 'Luka did this to himself'",
-      "summary": "ルカ・ドンチッチが八村塁と膝をぶつけてクリスマスのレブロン・ジェームズ戦を欠場することになり、ファンの間で責任論が真っ二つに割れた。「八村がクリスマスの目玉試合を台無しにした」と責める声がある一方、「ルカが八村の膝に自分から入った」「八村は止まっていた」と擁護する声も上がった。",
-      "summaryEn": "With Luka Doncic ruled out of the Christmas showdown with LeBron James after banging knees with Rui Hachimura, fans split over who was to blame. Some said Rui ruined the biggest Christmas game, while others argued Luka kicked into Rui's knee himself and that Rui was set.",
-      "date": "2026-12-26",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/rui-hachimura-luka-doncic-fans-split-over-collision/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261225-gossip-josh-hart-ben-stiller-towns-deal",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジョシュ・ハート、カール＝アンソニー・タウンズの延長に「ふさわしい男はいない」　ベン・スティラーも「当然だ」",
-      "headlineEn": "Josh Hart, Ben Stiller celebrate Karl-Anthony Towns' Knicks extension",
-      "summary": "カール＝アンソニー・タウンズの4年2億2000万ドルの契約延長が報じられると、ジョシュ・ハートはXで「これ以上ふさわしい男はいない。おめでとう、兄弟！」と投稿した。ニックスファンの俳優ベン・スティラーも「当然だ」と拳の絵文字3つを添えて喜んだ。",
-      "summaryEn": "After Karl-Anthony Towns' four-year, $220 million extension was reported, Josh Hart posted on X: 'No one more deserving. Congrats my brother!' Actor and Knicks fan Ben Stiller added 'As it should be' with three fist emojis.",
-      "date": "2026-12-25",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/24/sports/josh-hart-says-it-all-after-karl-anthony-towns-agrees-to-220m-knicks-deal/",
-      "genre": "ほのぼの",
-      "top": false
     }
   ],
   "retracted": [
@@ -3449,5 +3280,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-26T05:23:56+09:00",
   "version": 1
-}
-;
+};
