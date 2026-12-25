@@ -1,30 +1,55 @@
 {
  "articles": [
   {
+   "id": "gh-20261226-morant-available-wizards-face-mask-lillard-sharpe-krejci-out",
+   "level": "official",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ジャ・モラント、27日（日）ウィザーズ戦は出場可能へ格上げ　フェイスマスク着用、鼻骨骨折で前戦欠場／デイミアン・リラードら3人は欠場継続",
+   "headlineEn": "Ja Morant upgraded to available Saturday at Wizards with face mask after missing previous game with nasal fracture; Damian Lillard and two others remain out",
+   "date": "2026-12-26",
+   "time": "07:00",
+   "ts": "2026-12-26T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ブレイザーズのジャ・モラントは、鼻骨骨折で前戦を欠場していたが、米土曜（日本時間27日日曜）のウィザーズ戦はフェイスマスク着用で出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月25日午後5時版）。デイミアン・リラード（右ふくらはぎの負傷管理、NBA出場可否審査パネルのクリアランス待ちで復帰は1月2日頃の見通し＝ESPN推定）、シェイドン・シャープ（右半月板の手術、2027年3月上旬頃の復帰見通し）、ビト・クレイチ（左足首の骨折、1月12日頃の復帰見通し）は欠場を続ける。",
+   "summaryEn": "Trail Blazers guard Ja Morant, who missed the previous game with a nasal fracture, has been upgraded to available for Saturday's game at the Wizards (Sunday JST) and will wear a face mask, per the NBA's official injury report (5:00 p.m. ET edition, Dec. 25). Damian Lillard (right calf injury management; awaiting clearance from the NBA fitness-to-play panel, expected back around Jan. 2 per ESPN's estimate), Shaedon Sharpe (right meniscus surgery; expected back in early March 2027) and Vit Krejci (left ankle fracture; expected back around Jan. 12) remain out.",
+   "roomHeads": {
+    "POR": "ジャ・モラント、27日（日）ウィザーズ戦は出場可能へ格上げ　フェイスマスク着用、鼻骨骨折で前戦欠場／デイミアン・リラードら3人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "POR": "Ja Morant upgraded to available Saturday at Wizards with face mask after missing previous game with nasal fracture; Damian Lillard and two others remain out"
+   }
+  },
+  {
    "id": "gh-20261226-poeltl-battle-questionable-magic-barnes-kawhi-jackson-davis-out",
    "level": "official",
    "teams": [
     "TOR",
     "ORL"
    ],
-   "headline": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人は欠場継続／ジェイス・リチャードソンも出場微妙へ格上げ",
-   "headlineEn": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic with right oblique strain / left ankle sprain; Scottie Barnes and two others remain out / Jase Richardson also upgraded to questionable",
+   "headline": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズ（右膝の肉離れに表記変更）ら3人は欠場継続／ジェイス・リチャードソンも出場微妙へ格上げ",
+   "headlineEn": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic with right oblique strain / left ankle sprain; Scottie Barnes (right knee now listed as strain) and two others remain out / Jase Richardson also upgraded to questionable",
    "date": "2026-12-26",
-   "time": "06:45",
-   "ts": "2026-12-26T06:45:00+09:00",
+   "time": "07:00",
+   "ts": "2026-12-26T07:00:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_04_45PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_00PM.pdf",
    "category": "怪我",
    "top": false,
    "minor": false,
-   "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は、米土曜（日本時間27日日曜）のマジック戦について、前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。スコッティ・バーンズ（右膝の過伸展、最速12月28日のペリカンズ戦復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）は欠場を続ける。マジックのジェイス・リチャードソン（脳震盪プロトコル）も前戦の欠場から出場微妙へ格上げされ、NBA公式インジャリーレポート（米東部時間12月25日午後4時45分版）にポエルトル、バトル、リチャードソンの復帰見通しは示されていない。",
-   "summaryEn": "Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) have been upgraded from out in the previous game to questionable for Saturday's game at the Magic (Sunday JST). Scottie Barnes (right knee hyperextension; earliest return Dec. 28 vs. the Pelicans), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) remain out. Magic guard Jase Richardson (concussion protocol) has also been upgraded from out to questionable, and the NBA's official injury report (4:45 p.m. ET edition, Dec. 25) does not give a return outlook for Poeltl, Battle or Richardson.",
+   "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は、米土曜（日本時間27日日曜）のマジック戦について、前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。スコッティ・バーンズは右膝の表記が過伸展から肉離れに変更され（最速12月28日のペリカンズ戦復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）とともに欠場を続ける。マジックのジェイス・リチャードソン（脳震盪プロトコル）も前戦の欠場から出場微妙へ格上げされ、NBA公式インジャリーレポート（米東部時間12月25日午後5時版）にポエルトル、バトル、リチャードソンの復帰見通しは示されていない。",
+   "summaryEn": "Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) have been upgraded from out in the previous game to questionable for Saturday's game at the Magic (Sunday JST). Scottie Barnes, whose right knee is now listed as a strain rather than a hyperextension (earliest return Dec. 28 vs. the Pelicans), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) remain out. Magic guard Jase Richardson (concussion protocol) has also been upgraded from out to questionable, and the NBA's official injury report (5:00 p.m. ET edition, Dec. 25) does not give a return outlook for Poeltl, Battle or Richardson.",
    "roomHeads": {
-    "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人は欠場継続",
+    "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズ（右膝の肉離れに表記変更）ら3人は欠場継続",
     "ORL": "ジェイス・リチャードソン、27日（日）ラプターズ戦は出場微妙へ格上げ　脳震盪プロトコル"
    },
    "roomHeadsEn": {
-    "TOR": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic; Scottie Barnes and two others remain out",
+    "TOR": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic; Scottie Barnes (right knee now listed as strain) and two others remain out",
     "ORL": "Jase Richardson upgraded to questionable Saturday vs. Raptors, concussion protocol"
    }
   },
@@ -3397,6 +3422,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T06:50:14+09:00",
+ "updatedAt": "2026-12-26T07:09:44+09:00",
  "version": 1
 }
