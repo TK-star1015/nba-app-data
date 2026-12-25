@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T07:15:00+09:00",
- "edition": "2026-12-25_05_15PM",
+ "updatedAt": "2026-12-26T07:45:00+09:00",
+ "edition": "2026-12-25_05_45PM",
  "teams": {
   "BOS": [
    {
@@ -703,6 +703,36 @@
     "lastSeen": "2026-12-26"
    }
   ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-26",
+    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-26",
+    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
+   }
+  ],
   "CHI": [
    {
     "name": "ジェイレン・スミス",
@@ -739,6 +769,66 @@
     "lastSeen": "2026-12-26"
    }
   ],
+  "DAL": [
+   {
+    "name": "デレック・ライブリー2世",
+    "nameEn": "Dereck Lively II",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-26",
+    "outlook": "12月21日にフルコンタクト練習・スクリメージへの参加が許可されたが、復帰日は未定（マーベリックス発表）",
+    "outlookEn": "Cleared for full-contact practices and scrimmages on Dec. 21; no return date announced (Mavericks)"
+   },
+   {
+    "name": "ジェット・ハワード",
+    "nameEn": "Jett Howard",
+    "status": "Out",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "カイリー・アービング",
+    "nameEn": "Kyrie Irving",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "P.J.・ワシントン",
+    "nameEn": "P.J. Washington",
+    "status": "Out",
+    "reason": "Left Fourth Finger Sprain",
+    "reasonJa": "左薬指の捻挫",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "ナジ・マーシャル",
+    "nameEn": "Naji Marshall",
+    "status": "Questionable",
+    "reason": "Right Shoulder Stinger",
+    "reasonJa": "右肩のスティンガー（神経の痛み）",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "タリク・ビベロビッチ",
+    "nameEn": "Tarik Biberovic",
+    "status": "Questionable",
+    "reason": "Right Heel Bursitis",
+    "reasonJa": "右かかとの滑液包炎",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Questionable",
+    "reason": "Right Ankle Impingement",
+    "reasonJa": "右足首のインピンジメント",
+    "lastSeen": "2026-12-26"
+   }
+  ],
   "CLE": [
    {
     "name": "ジェイロン・タイソン",
@@ -759,36 +849,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
-   }
-  ],
-  "DET": [
-   {
-    "name": "ケイド・カニングハム",
-    "nameEn": "Cade Cunningham",
-    "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-24",
-    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "トーリアン・プリンス",
-    "nameEn": "Taurean Prince",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-24",
-    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
    }
   ],
   "HOU": [
@@ -993,66 +1053,6 @@
     "lastSeen": "2026-12-24",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
-   }
-  ],
-  "DAL": [
-   {
-    "name": "デレック・ライブリー2世",
-    "nameEn": "Dereck Lively II",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-24",
-    "outlook": "12月21日にフルコンタクト練習・スクリメージへの参加が許可されたが、復帰日は未定（マーベリックス発表）",
-    "outlookEn": "Cleared for full-contact practices and scrimmages on Dec. 21; no return date announced (Mavericks)"
-   },
-   {
-    "name": "ジェット・ハワード",
-    "nameEn": "Jett Howard",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "カイリー・アービング",
-    "nameEn": "Kyrie Irving",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ナジ・マーシャル",
-    "nameEn": "Naji Marshall",
-    "status": "Out",
-    "reason": "Right Shoulder Stinger",
-    "reasonJa": "右肩のスティンガー（神経の痛み）",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "P.J.・ワシントン",
-    "nameEn": "P.J. Washington",
-    "status": "Out",
-    "reason": "Left Fourth Finger Sprain",
-    "reasonJa": "左薬指の捻挫",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Out",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "トビ・ラワル",
-    "nameEn": "Tobi Lawal",
-    "status": "Out",
-    "reason": "Right Ankle Impingement",
-    "reasonJa": "右足首のインピンジメント",
-    "lastSeen": "2026-12-24"
    }
   ],
   "SAC": [
