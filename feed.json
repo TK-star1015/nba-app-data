@@ -1,23 +1,60 @@
 {
  "articles": [
   {
-   "id": "gh-20261225-luka-doncic-out-christmas-76ers-right-quad-shams",
-   "level": "rumor",
+   "id": "gh-20261225-grimes-thiero-available-76ers",
+   "level": "official",
    "teams": [
     "LAL"
    ],
-   "headline": "ルカ・ドンチッチ、26日（土）76ers戦は欠場へ　右大腿四頭筋打撲とシャムズ記者",
-   "headlineEn": "Luka Doncic out for Christmas Day vs. 76ers due to right quad contusion, per Shams Charania",
+   "headline": "クエンティン・グライムズとアドゥ・ティエロ、26日（土）76ers戦は出場可能　右指の副木／フェイスマスク着用",
+   "headlineEn": "Quentin Grimes and Adou Thiero available Friday vs. 76ers; Grimes with right finger splint, Thiero in face mask",
    "date": "2026-12-25",
-   "time": "10:05",
-   "ts": "2026-12-25T10:05:18+09:00",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/rumors/",
-   "reporter": "Shams Charania",
+   "time": "10:15",
+   "ts": "2026-12-25T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf",
    "category": "怪我",
    "top": false,
-   "summary": "レイカーズのルカ・ドンチッチは、右大腿四頭筋打撲のため米金曜クリスマス（日本時間26日土曜）の76ers戦を欠場すると、シャムズ・シャラニア記者が報じた。ドンチッチは水曜日のナゲッツ戦で右大腿四頭筋を打撲して途中退場しており、クリスマスゲームの出場可否が注目されていた。",
-   "summaryEn": "Los Angeles Lakers star Luka Doncic is out for Friday's Christmas Day game against the Philadelphia 76ers (Saturday JST) due to a right quad contusion, Shams Charania reported. Doncic left Wednesday's game against the Nuggets with the injury, and his availability for the Christmas game had been in question."
+   "minor": true,
+   "summary": "レイカーズのクエンティン・グライムズ（右指の副木）とアドゥ・ティエロ（フェイスマスク着用）は、米金曜クリスマス（日本時間26日土曜）の76ers戦について出場可能（アベイラブル）として公式レポートに掲載された（NBA公式インジャリーレポート米東部時間12月24日午後8時15分版）。同じ試合でルカ・ドンチッチは右大腿四頭筋打撲のため欠場する。",
+   "summaryEn": "Lakers guard Quentin Grimes (right finger splint) and forward Adou Thiero (face mask) are listed as available for Friday's Christmas Day game against the 76ers (Saturday JST) on the NBA's official injury report (8:15 p.m. ET edition, Dec. 24). Luka Doncic is out for the same game with a right quad contusion.",
+   "roomHeads": {
+    "LAL": "クエンティン・グライムズとアドゥ・ティエロ、26日（土）76ers戦は出場可能　右指の副木／フェイスマスク着用"
+   },
+   "roomHeadsEn": {
+    "LAL": "Quentin Grimes and Adou Thiero available Friday vs. 76ers; Grimes with right finger splint, Thiero in face mask"
+   }
+  },
+  {
+   "id": "gh-20261225-luka-doncic-out-christmas-76ers-right-quad-shams",
+   "level": "official",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチ、26日（土）76ers戦は欠場へ　右大腿四頭筋打撲、公式レポートに掲載",
+   "headlineEn": "Luka Doncic out for Christmas Day vs. 76ers due to right quad contusion, listed on official injury report",
+   "date": "2026-12-25",
+   "time": "10:15",
+   "ts": "2026-12-25T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_08_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "レイカーズのルカ・ドンチッチは、右大腿四頭筋打撲のため米金曜クリスマス（日本時間26日土曜）の76ers戦を欠場する（NBA公式インジャリーレポート米東部時間12月24日午後8時15分版にOutとして掲載）。欠場は先にシャムズ・シャラニア記者が報じていたもので、公式レポートで確定した。ドンチッチは水曜日のナゲッツ戦で右大腿四頭筋を打撲して途中退場しており、レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Los Angeles Lakers star Luka Doncic is out for Friday's Christmas Day game against the Philadelphia 76ers (Saturday JST) due to a right quad contusion, listed as out on the NBA's official injury report (8:15 p.m. ET edition, Dec. 24). Shams Charania had reported the absence earlier, and the official report confirms it. Doncic left Wednesday's game against the Nuggets with the injury, and the report gives no absence timeline or return outlook.",
+   "minor": false,
+   "roomHeads": {
+    "LAL": "ルカ・ドンチッチ、26日（土）76ers戦は欠場へ　右大腿四頭筋打撲、公式レポートに掲載"
+   },
+   "roomHeadsEn": {
+    "LAL": "Luka Doncic out for Christmas Day vs. 76ers due to right quad contusion, listed on official injury report"
+   },
+   "related": [
+    {
+     "label": "HoopsHype（シャムズ記者）",
+     "url": "https://www.hoopshype.com/rumors/"
+    }
+   ]
   },
   {
    "id": "gh-20261225-derozan-out-personal-warriors-spencer-jones-out-brazile-out",
@@ -3349,6 +3386,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T10:15:32+09:00",
+ "updatedAt": "2026-12-25T10:25:05+09:00",
  "version": 1
 }
