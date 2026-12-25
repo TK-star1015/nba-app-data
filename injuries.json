@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T07:00:00+09:00",
- "edition": "2026-12-25_05_00PM",
+ "updatedAt": "2026-12-26T07:15:00+09:00",
+ "edition": "2026-12-25_05_15PM",
  "teams": {
   "BOS": [
    {
@@ -443,6 +443,42 @@
     "lastSeen": "2026-12-26"
    }
   ],
+  "CHA": [
+   {
+    "name": "コービー・ホワイト",
+    "nameEn": "Coby White",
+    "status": "Out",
+    "reason": "Left Groin Strain",
+    "reasonJa": "左鼠径部の肉離れ",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-26",
+    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月29日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 29 (ESPN estimate)"
+   },
+   {
+    "name": "ムサ・ディアバテ",
+    "nameEn": "Moussa Diabate",
+    "status": "Out",
+    "reason": "Concussion-Like Symptoms",
+    "reasonJa": "脳震盪のような症状",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "グレイソン・アレン",
+    "nameEn": "Grayson Allen",
+    "status": "Questionable",
+    "reason": "Right Knee Inflammation",
+    "reasonJa": "右膝の炎症",
+    "lastSeen": "2026-12-26"
+   }
+  ],
   "ATL": [
    {
     "name": "アーロン・ウィギンズ",
@@ -503,6 +539,24 @@
     "lastSeen": "2026-12-26",
     "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
     "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ベネディクト・マサリン",
+    "nameEn": "Bennedict Mathurin",
+    "status": "Questionable",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-26"
+   },
+   {
+    "name": "カルロ・マトコビッチ",
+    "nameEn": "Karlo Matkovic",
+    "status": "Questionable",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
+    "lastSeen": "2026-12-26"
    }
   ],
   "BKN": [
@@ -685,34 +739,6 @@
     "lastSeen": "2026-12-26"
    }
   ],
-  "CHA": [
-   {
-    "name": "コービー・ホワイト",
-    "nameEn": "Coby White",
-    "status": "Out",
-    "reason": "Left Calf Injury Management",
-    "reasonJa": "左ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-19"
-   },
-   {
-    "name": "コン・カニップル",
-    "nameEn": "Kon Knueppel",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-24",
-    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月29日頃の見通し（ESPN推定）",
-    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 29 (ESPN estimate)"
-   },
-   {
-    "name": "ムサ・ディアバテ",
-    "nameEn": "Moussa Diabate",
-    "status": "Out",
-    "reason": "Concussion-Like Symptoms",
-    "reasonJa": "脳震盪のような症状",
-    "lastSeen": "2026-12-24"
-   }
-  ],
   "CLE": [
    {
     "name": "ジェイロン・タイソン",
@@ -850,24 +876,6 @@
     "status": "Out",
     "reason": "Lumbar Spine Spasm",
     "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-24"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Out",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "カルロ・マトコビッチ",
-    "nameEn": "Karlo Matkovic",
-    "status": "Out",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2026-12-24"
    }
   ],
