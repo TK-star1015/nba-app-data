@@ -3147,6 +3147,35 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261225-anthony-edwards-on-court-workouts-january-return-shams",
+   "level": "reported",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "アンソニー・エドワーズ、コート上練習を再開　右膝手術から1月中旬〜下旬の復帰目標とシャムズ記者",
+   "headlineEn": "Anthony Edwards resumes on-court workouts, targeting mid-to-late January return from right knee procedure, per Shams Charania",
+   "date": "2026-12-25",
+   "time": "04:33",
+   "ts": "2026-12-25T04:33:45+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/anthony-edwards-knee-targeting-january-return",
+   "reporter": "Shams Charania",
+   "category": "怪我",
+   "top": true,
+   "summary": "アンソニー・エドワーズはコート上での練習を再開し、1月中旬〜下旬の復帰を目標にしている。ESPNのShams Charania記者が報じた。エドワーズは10月29日に右膝の関節鏡手術を受け、10月26日の試合を最後に欠場が続いている。今季は4試合で平均33.3得点を記録していた。",
+   "summaryEn": "Anthony Edwards has resumed on-court workouts and is targeting a mid-to-late January return, ESPN's Shams Charania reported. Edwards underwent an arthroscopic procedure on his right knee on October 29 and has not played since October 26. He averaged 33.3 points in four games this season.",
+   "related": [
+    {
+     "label": "Reuters",
+     "url": "https://www.reuters.com/sports/report-wolves-anthony-edwards-eyes-mid-january-return--flm-2026-12-24/"
+    },
+    {
+     "label": "RealGM",
+     "url": "https://basketball.realgm.com/wiretap/289103/Anthony-Edwards-Starts-On-Court-Workouts-Targets-Mid-To-Late-January-Return"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -3204,6 +3233,6 @@
   "gh-20261215-rss-cavaliers-notes-mobley",
   "gh-20261217-joan-beringer-out-lakers-left-knee"
  ],
- "updatedAt": "2026-12-25T11:21:17+09:00",
+ "updatedAt": "2026-12-25T16:21:31+09:00",
  "version": 1
 }
