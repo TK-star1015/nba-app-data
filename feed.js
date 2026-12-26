@@ -3488,6 +3488,64 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261226-rss-towns-surprised-extension-timing-espn",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NYK"
+   ],
+   "headline": "カール＝アンソニー・タウンズ、ニックスとの4年2億2000万ドル延長は時期に「驚いた」　ブランソンとの残留を喜ぶ",
+   "headlineEn": "Karl-Anthony Towns says he was 'surprised' by timing of Knicks' four-year, $220 million extension",
+   "date": "2026-12-26",
+   "time": "09:09",
+   "ts": "2026-12-26T09:09:44+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
+   "reporter": "",
+   "category": "契約",
+   "top": false,
+   "summary": "カール＝アンソニー・タウンズは、ニックスとの4年2億2000万ドルの延長契約について、その時期に「驚いた」と語った。ニックスは10月にタウンズとの交渉を止めると表明しており、タウンズはジェイレン・ブランソンとともに残れることを喜んでいる。",
+   "summaryEn": "Karl-Anthony Towns said he was 'surprised' by the timing of his four-year, $220 million extension with the Knicks. New York had said in October that it was halting talks with Towns, who is happy to stay alongside Jalen Brunson."
+  },
+  {
+   "id": "gh-20261226-rss-durant-nike-reconciliation-espn",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ケビン・デュラント、KD19を履いてナイキとの和解に前向き　契約終了後も関係修復を望む",
+   "headlineEn": "Kevin Durant, sporting KD19s, open to reconciliation with Nike after terminated deal",
+   "date": "2026-12-26",
+   "time": "09:09",
+   "ts": "2026-12-26T09:09:44+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "ケビン・デュラントは水曜日に、パートナーシップを終了したナイキとの和解に向けて取り組みたい意向を示した。KD19を履いての発言で、関係修復に前向きな姿勢を見せている。",
+   "summaryEn": "Kevin Durant expressed a desire on Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him. He made the comments while sporting KD19s."
+  },
+  {
+   "id": "gh-20261226-rss-espn-power-rankings-holiday-wish-list",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ESPNパワーランキング、全30チームのホリデー・ウィッシュリストを特集",
+   "headlineEn": "ESPN Power Rankings: The holiday wish list for each of the 30 teams",
+   "date": "2026-12-26",
+   "time": "09:09",
+   "ts": "2026-12-26T09:09:44+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNは今週のパワーランキングで、全30チームそれぞれのホリデー・ウィッシュリストを特集した。インサイダー陣が各チームの願い事をまとめている。",
+   "summaryEn": "ESPN's Power Rankings this week feature a holiday wish list for each of the 30 teams, with its insiders covering what every team wants."
   }
  ],
  "retracted": [
@@ -3547,6 +3605,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T08:19:40+09:00",
+ "updatedAt": "2026-12-26T09:22:46+09:00",
  "version": 1
 };
