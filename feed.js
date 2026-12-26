@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-tristan-vukcevic-close-to-season-debut",
+   "level": "reported",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "トリスタン・ブクチェビッチ、左股関節インピンジメントから今季初出場が「近づいている」とカポーンHC　コート上練習の負荷を増加",
+   "headlineEn": "Tristan Vukcevic ramping up on-court work, 'getting close' to season debut, Caporn says",
+   "date": "2026-12-27",
+   "time": "07:07",
+   "ts": "2026-12-27T07:07:19+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-towns-shamet-vukcevic-nelson.html",
+   "reporter": "Josh Robbins",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ウィザーズのトリスタン・ブクチェビッチは左股関節インピンジメントのため今季まだ出場していないが、最近コート上練習の負荷を増やしており、今季初出場が「近づいている」とアダム・カポーンHC代行がブレイザーズ戦前に明かした。ウィザーズはブクチェビッチについて2027-28シーズンの300万ドルのチームオプションを保有している。",
+   "summaryEn": "Wizards big man Tristan Vukcevic has yet to play this season because of a left hip impingement, but he has ramped up his on-court work of late and is 'getting close' to making his season debut, interim head coach Adam Caporn said before the game against Portland. Washington holds a $3MM team option on Vukcevic for 2027/28."
+  },
+  {
    "id": "gh-20261227-banchero-partial-shootaround",
    "level": "reported",
    "teams": [
@@ -3367,6 +3387,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T07:05:54+09:00",
+ "updatedAt": "2026-12-27T07:21:08+09:00",
  "version": 1
 };
