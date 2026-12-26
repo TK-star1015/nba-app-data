@@ -2,6 +2,121 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261224-herro-out-timberwolves-poeltl-battle-questionable-barnes-kawhi-jackson-davis-out-wells-questionable",
+      "level": "official",
+      "teams": [
+        "MIL",
+        "TOR",
+        "MEM"
+      ],
+      "headline": "ヤコブ・ポエルトルとジェイミソン・バトル、24日（木）グリズリーズ戦は欠場へ格下げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人も欠場／タイラー・ヒーローは欠場、ジェイレン・ウェルズは出場微妙",
+      "headlineEn": "Jakob Poeltl and Jamison Battle downgraded to out Wednesday at Grizzlies with right oblique strain / left ankle sprain; Scottie Barnes and two others also out / Tyler Herro out, Jaylen Wells questionable",
+      "date": "2026-12-24",
+      "time": "08:45",
+      "ts": "2026-12-24T08:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は、米水曜（日本時間24日木曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から欠場へ格下げされ、スコッティ・バーンズ（右膝の肉離れ、少なくとも1週間離脱で最速12月28日復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）も欠場する。バックスのタイラー・ヒーロー（腰椎のけいれん）は同日のティンバーウルブズ戦を欠場し、マイルズ・ターナー（右膝内側側副靱帯の捻挫）、ハイメ・ハケスJr.（左足首の滑膜炎）、カリス・ルバート（左膝蓋腱の腱障害）も欠場する。グリズリーズのジェイレン・ウェルズ（首の痛み）は出場微妙で、NBA公式インジャリーレポート（米東部時間12月23日午後6時45分版）にポエルトルとバトルの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) have been downgraded from questionable to out for Wednesday's game at the Grizzlies (Thursday JST), with Scottie Barnes (right knee strain; out at least one week, earliest return Dec. 28), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) also out. Bucks guard Tyler Herro (lumbar spine spasm) is out against the Timberwolves, as are Myles Turner (right MCL sprain), Jaime Jaquez Jr. (left ankle synovitis) and Caris LeVert (left patellar tendinopathy). Grizzlies forward Jaylen Wells (neck soreness) is questionable, and the NBA's official injury report (6:45 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for Poeltl or Battle.",
+      "roomHeads": {
+        "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、24日（木）グリズリーズ戦は欠場へ格下げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人も欠場",
+        "MIL": "タイラー・ヒーロー、24日（木）ティンバーウルブズ戦は欠場へ格下げ　腰椎のけいれん",
+        "MEM": "ジェイレン・ウェルズ、24日（木）ラプターズ戦は出場微妙へ格上げ　首の痛み"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jakob Poeltl and Jamison Battle downgraded to out Wednesday at Grizzlies; Scottie Barnes and two others also out",
+        "MIL": "Tyler Herro downgraded to out Wednesday vs. Timberwolves with lumbar spine spasm",
+        "MEM": "Jaylen Wells upgraded to questionable Wednesday vs. Raptors with neck soreness"
+      }
+    },
+    {
+      "id": "gh-20261224-amari-williams-out-blazers-wisdom-teeth",
+      "level": "official",
+      "teams": [
+        "BOS"
+      ],
+      "headline": "ニーミアス・クエタ、24日（木）ブレイザーズ戦は出場可能へ格上げ　右膝打撲・骨挫傷／アマリ・ウィリアムズは欠場",
+      "headlineEn": "Neemias Queta upgraded to available Wednesday vs. Trail Blazers with right knee contusion/bone bruise; Amari Williams out",
+      "date": "2026-12-24",
+      "time": "08:30",
+      "ts": "2026-12-24T08:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "セルティックスのニーミアス・クエタは、右膝の打撲・骨挫傷のため米水曜（日本時間24日木曜）のブレイザーズ戦について、出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時30分版）。同戦ではアマリ・ウィリアムズ（親知らずの抜歯）は欠場のままである。レポートにアマリ・ウィリアムズの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Celtics center Neemias Queta has been upgraded from probable to available for Wednesday's game against the Trail Blazers (Thursday JST) despite a right knee contusion/bone bruise, per the NBA's official injury report (6:30 p.m. ET edition, Dec. 23). Amari Williams (wisdom teeth extraction) remains out for Boston. The report does not give an absence timeline or return outlook for Williams.",
+      "roomHeads": {
+        "BOS": "ニーミアス・クエタ、24日（木）ブレイザーズ戦は出場可能へ格上げ　右膝打撲・骨挫傷／アマリ・ウィリアムズは欠場"
+      },
+      "roomHeadsEn": {
+        "BOS": "Neemias Queta upgraded to available Wednesday vs. Trail Blazers with right knee contusion/bone bruise; Amari Williams out"
+      }
+    },
+    {
+      "id": "gh-20261224-rss-kerr-christmas",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "GSW"
+      ],
+      "headline": "スティーブ・カーHC、クリスマスの試合は「最悪だ」と本音　例外は1つだけ",
+      "headlineEn": "Steve Kerr gets honest about playing on Christmas: 'It sucks' — with one exception",
+      "date": "2026-12-24",
+      "time": "08:28",
+      "ts": "2026-12-24T08:28:50+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-playing-232850132.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "ウォリアーズのスティーブ・カーHCが、クリスマスの試合について「最悪だ」と率直な本音を語った。Yahoo Sportsは、クリスマス当日のNBAの試合は恒例行事として人気が高い一方、出場するチームの関係者は休日に働くことになると伝えている。カーHCは例外が1つだけあるとも述べた。",
+      "summaryEn": "Warriors coach Steve Kerr gave an honest take on playing on Christmas, saying 'it sucks' with one exception. Yahoo Sports notes that while Christmas Day NBA games are a beloved tradition, the teams involved have to work through the holiday."
+    },
+    {
+      "id": "gh-20261224-zion-williamson-expected-saturday-nets",
+      "level": "reported",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ザイオン・ウィリアムソン、私事欠場は1試合のみで次戦ネッツ戦は出場見込み　モズリーHC",
+      "headlineEn": "Zion Williamson expected back Saturday vs. Nets after one-game personal absence, Mosley says",
+      "date": "2026-12-24",
+      "time": "08:23",
+      "ts": "2026-12-24T08:23:54+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/mosley-zion-personal-expected-to-play-saturday",
+      "reporter": "Rod Walker",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ペリカンズのジャマール・モズリーHCは、私事で24日（木）のサンダー戦を欠場するザイオン・ウィリアムソンについて、次戦のネッツ戦には出場できる見込みだと語った。欠場は1試合にとどまる見通しだ。",
+      "summaryEn": "Pelicans coach Jamahl Mosley said Zion Williamson, out Wednesday against the Thunder for personal reasons, is expected to be available Saturday against the Nets. The absence is expected to last one game."
+    },
+    {
+      "id": "gh-20261224-rss-doncic-mvp-cousins",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチのMVP評価を軽く見るなとデマーカス・カズンズ　平均36.5得点で得点王争い首位",
+      "headlineEn": "DeMarcus Cousins says don't downplay Luka Doncic's MVP case as he leads the league at 36.5 points per game",
+      "date": "2026-12-24",
+      "time": "08:20",
+      "ts": "2026-12-24T08:20:24+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-mvp-debate-settled-232024557.html",
+      "reporter": "Valentina Martinez",
+      "category": "分析",
+      "top": false,
+      "summary": "レイカーズは5連勝中でリーグ2位の成績につけ、ルカ・ドンチッチは平均36.5得点・6.7リバウンド・7.8アシストで得点王争いの首位に立っている。デマーカス・カズンズは、レイカーズの好成績が予想外だったことを理由にドンチッチの価値を割り引くべきではないと語った。MVP争いではビクター・ウェンバンヤマが本命とされている。",
+      "summaryEn": "The Lakers have won five straight with the league's second-best record, and Luka Doncic leads the scoring race at 36.5 points per game to go with 6.7 rebounds and 7.8 assists. DeMarcus Cousins said Doncic's value should not be discounted just because the Lakers' success was unexpected, though Victor Wembanyama remains the MVP favorite."
+    },
+    {
       "id": "gh-20261224-bulls-wilson-out-essengue-doubtful-williams-questionable-heat",
       "level": "official",
       "teams": [
@@ -50,6 +165,56 @@
         "POR": "Robert Williams III upgraded to available Wednesday at Celtics with left knee soreness; Ja Morant and three others out"
       },
       "minor": false
+    },
+    {
+      "id": "gh-20261224-peyton-watson-available-wizards-low-back-soreness",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ペイトン・ワトソン、24日（木）ウィザーズ戦は出場可能へ格上げ　腰の痛み",
+      "headlineEn": "Peyton Watson upgraded to available Wednesday at Wizards with low back soreness",
+      "summary": "キャバリアーズのペイトン・ワトソンは、腰の痛みのため米水曜（日本時間24日木曜）のウィザーズ戦について、出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではジェイロン・タイソン（右足首の負傷管理）とネイクワン・トムリン（腰の疲労反応）は欠場のままである。",
+      "summaryEn": "Cavaliers forward Peyton Watson has been upgraded from questionable to available for Wednesday's game at Washington (Thursday JST) despite low back soreness, per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Jaylon Tyson (right ankle injury management) and Nae'Qwan Tomlin (low back stress reaction) remain out for Cleveland.",
+      "date": "2026-12-24",
+      "time": "08:15",
+      "ts": "2026-12-24T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
+      "category": "怪我",
+      "level": "official",
+      "top": false,
+      "minor": false,
+      "roomHeads": {
+        "CLE": "ペイトン・ワトソン、24日（木）ウィザーズ戦は出場可能へ格上げ　腰の痛み"
+      },
+      "roomHeadsEn": {
+        "CLE": "Peyton Watson upgraded to available Wednesday at Wizards with low back soreness"
+      }
+    },
+    {
+      "id": "gh-20261224-eason-smart-available-76ers-toe-back",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "タリ・イーソンとマーカス・スマート、24日（木）76ers戦は出場可能へ格上げ　右足親指の炎症／腰の張り",
+      "headlineEn": "Tari Eason and Marcus Smart upgraded to available Wednesday at 76ers with right big toe inflammation and low back tightness",
+      "summary": "ロケッツは米水曜（日本時間24日木曜）の76ers戦について、右足親指の炎症のタリ・イーソンと腰の張りのマーカス・スマートを、いずれも出場微妙（クエスチョナブル）から出場可能へ格上げした（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではジャバリ・スミスJr.（右足首捻挫）は欠場のままである。",
+      "summaryEn": "The Rockets have upgraded Tari Eason (right big toe inflammation) and Marcus Smart (low back tightness) from questionable to available for Wednesday's game at Philadelphia (Thursday JST), per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Jabari Smith Jr. (right ankle sprain) remains out for Houston.",
+      "date": "2026-12-24",
+      "time": "08:15",
+      "ts": "2026-12-24T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
+      "category": "怪我",
+      "level": "official",
+      "top": false,
+      "minor": false,
+      "roomHeads": {
+        "HOU": "タリ・イーソンとマーカス・スマート、24日（木）76ers戦は出場可能へ格上げ　右足親指の炎症／腰の張り"
+      },
+      "roomHeadsEn": {
+        "HOU": "Tari Eason and Marcus Smart upgraded to available Wednesday at 76ers with right big toe inflammation and low back tightness"
+      }
     },
     {
       "id": "gh-20261224-magic-apply-disabled-player-exception-bitadze",
