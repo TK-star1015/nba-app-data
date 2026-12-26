@@ -2,6 +2,56 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261224-bulls-wilson-out-essengue-doubtful-williams-questionable-heat",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ノア・エッセングとパトリック・ウィリアムズ、24日（木）ヒート戦は欠場へ格下げ　左股関節打撲／右ハムストリングの張り・痛み",
+      "headlineEn": "Noa Essengue and Patrick Williams downgraded to out Wednesday at Heat with left hip contusion and right hamstring tightness/soreness",
+      "date": "2026-12-24",
+      "time": "08:15",
+      "ts": "2026-12-24T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ブルズは米水曜（日本時間24日木曜）のヒート戦について、左股関節打撲のノア・エッセングを出場困難（ダウトフル）から、右ハムストリングの張り・痛みのパトリック・ウィリアムズを出場微妙（クエスチョナブル）から、それぞれ欠場へ格下げした（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではケイレブ・ウィルソン（右中手骨骨折）とジェイレン・スミス（左ふくらはぎの肉離れ）も欠場のままである。レポートにエッセングとウィリアムズの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "The Bulls have downgraded Noa Essengue (left hip contusion) from doubtful to out and Patrick Williams (right hamstring tightness/soreness) from questionable to out for Wednesday's game at Miami (Thursday JST), per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Caleb Wilson (right metacarpal fracture) and Jalen Smith (left calf strain) also remain out for Chicago. The report does not give an absence timeline or return outlook for Essengue or Williams.",
+      "roomHeads": {
+        "CHI": "ノア・エッセングとパトリック・ウィリアムズ、24日（木）ヒート戦は欠場へ格下げ　左股関節打撲／右ハムストリングの張り・痛み"
+      },
+      "roomHeadsEn": {
+        "CHI": "Noa Essengue and Patrick Williams downgraded to out Wednesday at Heat with left hip contusion and right hamstring tightness/soreness"
+      },
+      "minor": false
+    },
+    {
+      "id": "gh-20261223-morant-doubtful-nasal-fracture-celtics-williams-questionable-lillard-sharpe-krejci-out",
+      "level": "official",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ロバート・ウィリアムズ3世、24日（木）セルティックス戦は出場可能へ格上げ　左膝の痛み／ジャ・モラントら4人は欠場",
+      "headlineEn": "Robert Williams III upgraded to available Wednesday at Celtics with left knee soreness; Ja Morant and three others out",
+      "date": "2026-12-24",
+      "time": "08:15",
+      "ts": "2026-12-24T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "summary": "ブレイザーズのロバート・ウィリアムズ3世は、左膝の痛みのため米水曜（日本時間24日木曜）のセルティックス戦について、出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではジャ・モラント（鼻骨骨折）、デイミアン・リラード（右ふくらはぎの負傷管理）、シェイドン・シャープ（右半月板の手術）、ビト・クレイチ（左足首の骨折）は欠場のままである。",
+      "summaryEn": "Trail Blazers center Robert Williams III has been upgraded from questionable to available for Wednesday's game at Boston (Thursday JST) despite left knee soreness, per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Ja Morant (nasal fracture), Damian Lillard (right calf injury management), Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) remain out for Portland.",
+      "roomHeads": {
+        "POR": "ロバート・ウィリアムズ3世、24日（木）セルティックス戦は出場可能へ格上げ　左膝の痛み／ジャ・モラントら4人は欠場"
+      },
+      "roomHeadsEn": {
+        "POR": "Robert Williams III upgraded to available Wednesday at Celtics with left knee soreness; Ja Morant and three others out"
+      },
+      "minor": false
+    },
+    {
       "id": "gh-20261224-magic-apply-disabled-player-exception-bitadze",
       "level": "reported",
       "teams": [
