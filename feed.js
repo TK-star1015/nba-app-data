@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-caleb-wilson-noa-essengue-available-pistons",
+   "level": "official",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ケイレブ・ウィルソンとノア・エッセング、27日（日）ピストンズ戦は出場可能へ格上げ　ウィルソンは右中手骨骨折から復帰へ",
+   "headlineEn": "Caleb Wilson and Noa Essengue upgraded to available Saturday vs. Pistons; Wilson set to return from right metacarpal fracture",
+   "date": "2026-12-27",
+   "time": "08:45",
+   "ts": "2026-12-27T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ブルズのケイレブ・ウィルソン（右中手骨の骨折）とノア・エッセング（左股関節の打撲）は、出場見込み（プロバブル）とされていた米土曜（日本時間27日日曜）のピストンズ戦について、出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後6時45分版）。ウィルソンは11月11日の骨折以来20試合を欠場しており、12月17日のブルズ発表で12月30日頃に再評価とされていた見通しより早く復帰する。パトリック・ウィリアムズ（右ハムストリングの張り・痛み）とジェイレン・スミス（左ふくらはぎの肉離れ）は欠場を続ける。",
+   "summaryEn": "Bulls forwards Caleb Wilson (right metacarpal fracture) and Noa Essengue (left hip contusion), previously probable, have been upgraded to available for Saturday's game against the Pistons (Sunday JST) on the NBA's official injury report (6:45 p.m. ET edition, Dec. 26). Wilson had missed 20 games since fracturing his right hand on Nov. 11 and returns ahead of the Dec. 30 re-evaluation timeline in the Bulls' Dec. 17 update. Patrick Williams (right hamstring tightness and soreness) and Jalen Smith (left calf strain) remain out.",
+   "roomHeads": {
+    "CHI": "ケイレブ・ウィルソンとノア・エッセング、27日（日）ピストンズ戦は出場可能へ格上げ　ウィルソンは右中手骨骨折から復帰へ"
+   },
+   "roomHeadsEn": {
+    "CHI": "Caleb Wilson and Noa Essengue upgraded to available Saturday vs. Pistons; Wilson set to return from right metacarpal fracture"
+   }
+  },
+  {
    "id": "gh-20261227-jakob-poeltl-available-magic-right-oblique-strain",
    "level": "official",
    "teams": [
@@ -3461,6 +3486,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T08:44:16+09:00",
+ "updatedAt": "2026-12-27T08:49:19+09:00",
  "version": 1
 };
