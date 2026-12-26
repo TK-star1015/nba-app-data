@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T01:45:00+09:00",
- "edition": "2026-12-26_11_45AM",
+ "updatedAt": "2026-12-27T02:00:00+09:00",
+ "edition": "2026-12-26_12_00PM",
  "teams": {
   "POR": [
    {
@@ -37,6 +37,14 @@
   ],
   "WAS": [
    {
+    "name": "アンソニー・デイビス",
+    "nameEn": "Anthony Davis",
+    "status": "Out",
+    "reason": "Mid back soreness",
+    "reasonJa": "背中中部の痛み",
+    "lastSeen": "2026-12-27"
+   },
+   {
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
@@ -57,6 +65,14 @@
     "outlookEn": "Expected back around Feb. 25 after missing several months (ESPN estimate)"
    },
    {
+    "name": "キーショーン・ジョージ",
+    "nameEn": "Kyshawn George",
+    "status": "Out",
+    "reason": "Right Groin Soreness",
+    "reasonJa": "右鼠径部の痛み",
+    "lastSeen": "2026-12-27"
+   },
+   {
     "name": "トリスタン・ブクチェビッチ",
     "nameEn": "Tristan Vukcevic",
     "status": "Out",
@@ -67,19 +83,11 @@
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
    },
    {
-    "name": "アンソニー・デイビス",
-    "nameEn": "Anthony Davis",
+    "name": "ディアンドレ・エイトン",
+    "nameEn": "Deandre Ayton",
     "status": "Questionable",
-    "reason": "Mid back soreness",
-    "reasonJa": "背中中部の痛み",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "キーショーン・ジョージ",
-    "nameEn": "Kyshawn George",
-    "status": "Questionable",
-    "reason": "Right Groin Soreness",
-    "reasonJa": "右鼠径部の痛み",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2026-12-27"
    }
   ],
@@ -358,8 +366,8 @@
     "name": "ゴガ・ビターゼ",
     "nameEn": "Goga Bitadze",
     "status": "Out",
-    "reason": "Left Ruptured pectoral tendon",
-    "reasonJa": "左大胸筋腱断裂",
+    "reason": "Left Ruptured pectoral",
+    "reasonJa": "左大胸筋断裂",
     "lastSeen": "2026-12-27",
     "outlook": "左大胸筋腱断裂で今季残りは欠場の見通し（12月21日、マイケル・スコット記者）",
     "outlookEn": "Expected to miss the rest of the season with a ruptured left pectoral tendon (Michael Scotto, Dec. 21)"
