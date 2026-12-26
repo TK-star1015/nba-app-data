@@ -3308,6 +3308,56 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261226-gossip-luka-gift-cards-arena-staff",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、アリーナ職員1700人全員に100ドルギフトカード　欠場のクリスマスに感謝の手紙も",
+      "headlineEn": "Luka Doncic gifts $100 cards to all 1,700 arena employees on Christmas",
+      "summary": "ルカ・ドンチッチはクリスマスの76ers戦を欠場したが、クリプトドットコム・アリーナの職員1700人全員に100ドルのギフトカードと感謝の手紙を贈った。手紙には「今日ここにいることは家族と離れることだと分かっています。感謝しています」と記されていた。",
+      "summaryEn": "Though sidelined for the Christmas game against the 76ers, Luka Doncic gifted all 1,700 Crypto.com Arena employees a $100 gift card and a thank-you note. The note said he knew working that day meant time away from family and that he appreciated it.",
+      "date": "2026-12-26",
+      "sourceName": "People",
+      "url": "https://people.com/luka-doncic-surprises-1700-arena-employees-100-dollars-christmas-bonus-12415841",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-lebron-signed-jersey-reaves",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "headline": "レブロン・ジェームズ、古巣戦後にオースティン・リーブスへサイン入り実使用ユニフォームをプレゼント",
+      "headlineEn": "LeBron James gifts Austin Reaves signed game jersey after Lakers return",
+      "summary": "レブロン・ジェームズはクリスマスのレイカーズ戦で126-104と古巣を破った後、元チームメートのオースティン・リーブスにサインとメッセージ入りの実使用ユニフォームを贈った。リーブスは試合前に「毎日背中を押してくれた彼がいなければ今の自分はない」と語っていた。",
+      "summaryEn": "After beating his former team 126-104 on Christmas, LeBron James gave ex-teammate Austin Reaves his autographed game-used jersey with a special inscription. Reaves had said before the game that he would not be in his position without James pushing him every day.",
+      "date": "2026-12-26",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/25/sports/lebron-james-austin-reaves-jersey-special-christmas-present-lakers-76ers/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-mccain-christmas-nails",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "MIN"
+      ],
+      "headline": "ジャレッド・マケイン、キャンディケーン柄のクリスマスネイルで決勝3ポイント　指3本を掲げて長めのセレブレーション",
+      "headlineEn": "Jared McCain shows off Christmas nails after banked dagger three",
+      "summary": "ジャレッド・マケインはクリスマスのティンバーウルブズ戦、キャンディケーンの縞やイルミネーション、金の星を描いたクリスマス仕様のネイルでプレーした。第4クオーターにショットクロック間際の3ポイントをバンクで決めると、指3本を掲げたまま守備に戻り、サンダーの114-107勝利に31得点で貢献した。",
+      "summaryEn": "Jared McCain played the Christmas game at Minnesota with holiday nails painted with candy cane stripes, string lights and a gold star. After banking in a shot-clock-beating three in the fourth quarter, he held up three fingers on his way back on defense, finishing with 31 points in Oklahoma City's 114-107 win.",
+      "date": "2026-12-26",
+      "sourceName": "The Oklahoman",
+      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/25/thunder-vs-timberwolves-score-nba-christmas-day-game-sga-donte-divincenzo-stats/93379873007/",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -3367,6 +3417,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-26T14:12:00+09:00",
+  "updatedAt": "2026-12-26T17:21:17+09:00",
   "version": 1
 }
