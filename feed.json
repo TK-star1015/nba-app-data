@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261227-banchero-partial-shootaround",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "パオロ・バンケロ、シュートアラウンドに一部参加　右足首の重い捻挫で10月23日以降欠場、復帰へ活動量を段階的に増加",
+   "headlineEn": "Paolo Banchero takes part in portion of shootaround as he ramps up toward return from high right ankle sprain",
+   "date": "2026-12-27",
+   "time": "06:20",
+   "ts": "2026-12-27T06:20:09+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/injury-notes-peterson-green-banchero-mathurin-matkovic-clark.html",
+   "reporter": "Jason Beede",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "パオロ・バンケロは27日（日）朝のシュートアラウンドに一部参加し、右足首の重い捻挫からの復帰が近づいていると報じられた。バンケロは10月23日以降試合に出場しておらず、ショーン・スウィーニーHCは活動量を段階的に増やしている最中だと説明した。",
+   "summaryEn": "Paolo Banchero went through part of Sunday morning's shootaround, the latest sign he is nearing a return from a high right ankle sprain. Banchero has not played since Oct. 23, and head coach Sean Sweeney said he is still ramping up his activity."
+  },
+  {
    "id": "gh-20261227-markkanen-available-nurkic-out-pacers",
    "level": "official",
    "teams": [
@@ -3327,6 +3347,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T06:19:40+09:00",
+ "updatedAt": "2026-12-27T06:36:48+09:00",
  "version": 1
 }
