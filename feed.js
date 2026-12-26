@@ -776,6 +776,107 @@ window.NBA_FEED = {
       ]
     },
     {
+      "id": "gh-20261226-gossip-luka-gift-cards-arena-staff",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、アリーナ職員1700人全員に100ドルギフトカード　欠場のクリスマスに感謝の手紙も",
+      "headlineEn": "Luka Doncic gifts $100 cards to all 1,700 arena employees on Christmas",
+      "summary": "ルカ・ドンチッチはクリスマスの76ers戦を欠場したが、クリプトドットコム・アリーナの職員1700人全員に100ドルのギフトカードと感謝の手紙を贈った。手紙には「今日ここにいることは家族と離れることだと分かっています。感謝しています」と記されていた。",
+      "summaryEn": "Though sidelined for the Christmas game against the 76ers, Luka Doncic gifted all 1,700 Crypto.com Arena employees a $100 gift card and a thank-you note. The note said he knew working that day meant time away from family and that he appreciated it.",
+      "date": "2026-12-26",
+      "sourceName": "People",
+      "url": "https://people.com/luka-doncic-surprises-1700-arena-employees-100-dollars-christmas-bonus-12415841",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-lebron-signed-jersey-reaves",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "headline": "レブロン・ジェームズ、古巣戦後にオースティン・リーブスへサイン入り実使用ユニフォームをプレゼント",
+      "headlineEn": "LeBron James gifts Austin Reaves signed game jersey after Lakers return",
+      "summary": "レブロン・ジェームズはクリスマスのレイカーズ戦で126-104と古巣を破った後、元チームメートのオースティン・リーブスにサインとメッセージ入りの実使用ユニフォームを贈った。リーブスは試合前に「毎日背中を押してくれた彼がいなければ今の自分はない」と語っていた。",
+      "summaryEn": "After beating his former team 126-104 on Christmas, LeBron James gave ex-teammate Austin Reaves his autographed game-used jersey with a special inscription. Reaves had said before the game that he would not be in his position without James pushing him every day.",
+      "date": "2026-12-26",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/25/sports/lebron-james-austin-reaves-jersey-special-christmas-present-lakers-76ers/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-mccain-christmas-nails",
+      "level": "gossip",
+      "teams": [
+        "OKC",
+        "MIN"
+      ],
+      "headline": "ジャレッド・マケイン、キャンディケーン柄のクリスマスネイルで決勝3ポイント　指3本を掲げて長めのセレブレーション",
+      "headlineEn": "Jared McCain shows off Christmas nails after banked dagger three",
+      "summary": "ジャレッド・マケインはクリスマスのティンバーウルブズ戦、キャンディケーンの縞やイルミネーション、金の星を描いたクリスマス仕様のネイルでプレーした。第4クオーターにショットクロック間際の3ポイントをバンクで決めると、指3本を掲げたまま守備に戻り、サンダーの114-107勝利に31得点で貢献した。",
+      "summaryEn": "Jared McCain played the Christmas game at Minnesota with holiday nails painted with candy cane stripes, string lights and a gold star. After banking in a shot-clock-beating three in the fourth quarter, he held up three fingers on his way back on defense, finishing with 31 points in Oklahoma City's 114-107 win.",
+      "date": "2026-12-26",
+      "sourceName": "The Oklahoman",
+      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/25/thunder-vs-timberwolves-score-nba-christmas-day-game-sga-donte-divincenzo-stats/93379873007/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-divincenzo-micd-up-nevermind",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "OKC"
+      ],
+      "headline": "ドンテ・ディビンチェンゾ、シェイ・ギルジャス＝アレクサンダーに「マイク付いてる？」と聞いて「やっぱいいや」　言いかけた一言が話題に",
+      "headlineEn": "Donte DiVincenzo asks if SGA is mic'd up, then says 'nevermind'",
+      "summary": "クリスマスのサンダー戦で、ドンテ・ディビンチェンゾがシェイ・ギルジャス＝アレクサンダーに「マイク付いてる？」と尋ね、「うん」と答えられると「やっぱいいや」と引き下がった場面が拡散した。何を言おうとしていたのかは分からず、ファンの間では罰金もののトラッシュトークを飲み込んだのではないかと話題になっている。",
+      "summaryEn": "During the Christmas game against Oklahoma City, Donte DiVincenzo asked Shai Gilgeous-Alexander if he was mic'd up and, on hearing yes, replied 'nevermind, then.' The clip went viral, with fans guessing he had swallowed a fine-worthy line of trash talk.",
+      "date": "2026-12-26",
+      "ts": "2026-12-26T16:04:23+09:00",
+      "sourceName": "NDTV Sports",
+      "url": "https://sports.ndtv.com/us/nba/donte-divincenzo-holds-back-after-learning-shai-gilgeous-alexander-was-micd-up-12514226",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-shaq-christmas-tree-inside-nba",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、クリスマスの「インサイド・ザ・NBA」でツリーに突っ込む恒例行事　息子たちにも倒される",
+      "headlineEn": "Shaquille O'Neal crashes into Christmas tree on Inside the NBA again",
+      "summary": "クリスマスのレイカーズ対76ers戦のハーフタイム、シャキール・オニールがチャールズ・バークレーとのボードまでの競走に挑んだところ、ケニー・スミスにセットのクリスマスツリーへ押し込まれた。起き上がった直後には息子2人にタックルされて再び倒れ、ツリーもオニールの上に倒れ込んだ。",
+      "summaryEn": "At halftime of the Christmas Lakers-76ers game, Shaquille O'Neal raced Charles Barkley to the video board and was shoved by Kenny Smith into the set's Christmas tree. As he got up, his two sons tackled him back down and the tree came crashing on top of him.",
+      "date": "2026-12-26",
+      "ts": "2026-12-26T22:00:49+09:00",
+      "sourceName": "Awful Announcing",
+      "url": "https://awfulannouncing.com/espn/shaquille-oneal-tumbles-into-christmas-tree-inside-the-nba.html",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-gossip-savannah-zhuri-lebron-bronny",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "headline": "レブロン・ジェームズとブロニー・ジェームズの父子対決、真剣な表情の妻サバンナと大はしゃぎの娘ズーリの対比が話題に",
+      "headlineEn": "Savannah's serious face vs Zhuri's cheers during LeBron-Bronny duel goes viral",
+      "summary": "クリスマスに史上初の父子対決が実現したレブロン・ジェームズとブロニー・ジェームズの試合を、妻サバンナは子どもたちと観戦した。娘ズーリが歓声を上げる一方でサバンナはほとんど表情を変えず、その対比に「お母さん真剣すぎる」「息子を傷つけないでって顔だ」とファンの反応が集まった。",
+      "summaryEn": "Savannah James watched the historic first father-son matchup between LeBron and Bronny James with their other children on Christmas. While daughter Zhuri cheered, Savannah barely changed expression, drawing fan comments about how serious she looked.",
+      "date": "2026-12-26",
+      "ts": "2026-12-26T17:32:29+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-momma-serious-she-mad-get-video-nba-fans-spot-savannah-james-stressed-out-as-lebron-james-goes-head-to-head-with-bronny",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261225-clarkson-available-spurs-mcbride-shamet-diawara-out",
       "level": "official",
       "teams": [
@@ -2080,171 +2181,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "id": "gh-20261224-herro-out-timberwolves-poeltl-battle-questionable-barnes-kawhi-jackson-davis-out-wells-questionable",
-      "level": "official",
-      "teams": [
-        "MIL",
-        "TOR",
-        "MEM"
-      ],
-      "headline": "ヤコブ・ポエルトルとジェイミソン・バトル、24日（木）グリズリーズ戦は欠場へ格下げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人も欠場／タイラー・ヒーローは欠場、ジェイレン・ウェルズは出場微妙",
-      "headlineEn": "Jakob Poeltl and Jamison Battle downgraded to out Wednesday at Grizzlies with right oblique strain / left ankle sprain; Scottie Barnes and two others also out / Tyler Herro out, Jaylen Wells questionable",
-      "date": "2026-12-24",
-      "time": "08:45",
-      "ts": "2026-12-24T08:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "summary": "ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は、米水曜（日本時間24日木曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から欠場へ格下げされ、スコッティ・バーンズ（右膝の肉離れ、少なくとも1週間離脱で最速12月28日復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）も欠場する。バックスのタイラー・ヒーロー（腰椎のけいれん）は同日のティンバーウルブズ戦を欠場し、マイルズ・ターナー（右膝内側側副靱帯の捻挫）、ハイメ・ハケスJr.（左足首の滑膜炎）、カリス・ルバート（左膝蓋腱の腱障害）も欠場する。グリズリーズのジェイレン・ウェルズ（首の痛み）は出場微妙で、NBA公式インジャリーレポート（米東部時間12月23日午後6時45分版）にポエルトルとバトルの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) have been downgraded from questionable to out for Wednesday's game at the Grizzlies (Thursday JST), with Scottie Barnes (right knee strain; out at least one week, earliest return Dec. 28), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) also out. Bucks guard Tyler Herro (lumbar spine spasm) is out against the Timberwolves, as are Myles Turner (right MCL sprain), Jaime Jaquez Jr. (left ankle synovitis) and Caris LeVert (left patellar tendinopathy). Grizzlies forward Jaylen Wells (neck soreness) is questionable, and the NBA's official injury report (6:45 p.m. ET edition, Dec. 23) does not give an absence timeline or return outlook for Poeltl or Battle.",
-      "roomHeads": {
-        "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、24日（木）グリズリーズ戦は欠場へ格下げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズら3人も欠場",
-        "MIL": "タイラー・ヒーロー、24日（木）ティンバーウルブズ戦は欠場へ格下げ　腰椎のけいれん",
-        "MEM": "ジェイレン・ウェルズ、24日（木）ラプターズ戦は出場微妙へ格上げ　首の痛み"
-      },
-      "roomHeadsEn": {
-        "TOR": "Jakob Poeltl and Jamison Battle downgraded to out Wednesday at Grizzlies; Scottie Barnes and two others also out",
-        "MIL": "Tyler Herro downgraded to out Wednesday vs. Timberwolves with lumbar spine spasm",
-        "MEM": "Jaylen Wells upgraded to questionable Wednesday vs. Raptors with neck soreness"
-      }
-    },
-    {
-      "id": "gh-20261224-amari-williams-out-blazers-wisdom-teeth",
-      "level": "official",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ニーミアス・クエタ、24日（木）ブレイザーズ戦は出場可能へ格上げ　右膝打撲・骨挫傷／アマリ・ウィリアムズは欠場",
-      "headlineEn": "Neemias Queta upgraded to available Wednesday vs. Trail Blazers with right knee contusion/bone bruise; Amari Williams out",
-      "date": "2026-12-24",
-      "time": "08:30",
-      "ts": "2026-12-24T08:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "セルティックスのニーミアス・クエタは、右膝の打撲・骨挫傷のため米水曜（日本時間24日木曜）のブレイザーズ戦について、出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時30分版）。同戦ではアマリ・ウィリアムズ（親知らずの抜歯）は欠場のままである。レポートにアマリ・ウィリアムズの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Celtics center Neemias Queta has been upgraded from probable to available for Wednesday's game against the Trail Blazers (Thursday JST) despite a right knee contusion/bone bruise, per the NBA's official injury report (6:30 p.m. ET edition, Dec. 23). Amari Williams (wisdom teeth extraction) remains out for Boston. The report does not give an absence timeline or return outlook for Williams.",
-      "roomHeads": {
-        "BOS": "ニーミアス・クエタ、24日（木）ブレイザーズ戦は出場可能へ格上げ　右膝打撲・骨挫傷／アマリ・ウィリアムズは欠場"
-      },
-      "roomHeadsEn": {
-        "BOS": "Neemias Queta upgraded to available Wednesday vs. Trail Blazers with right knee contusion/bone bruise; Amari Williams out"
-      }
-    },
-    {
-      "id": "gh-20261224-rss-kerr-christmas",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "GSW"
-      ],
-      "headline": "スティーブ・カーHC、クリスマスの試合は「最悪だ」と本音　例外は1つだけ",
-      "headlineEn": "Steve Kerr gets honest about playing on Christmas: 'It sucks' — with one exception",
-      "date": "2026-12-24",
-      "time": "08:28",
-      "ts": "2026-12-24T08:28:50+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-gets-honest-playing-232850132.html",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "summary": "ウォリアーズのスティーブ・カーHCが、クリスマスの試合について「最悪だ」と率直な本音を語った。Yahoo Sportsは、クリスマス当日のNBAの試合は恒例行事として人気が高い一方、出場するチームの関係者は休日に働くことになると伝えている。カーHCは例外が1つだけあるとも述べた。",
-      "summaryEn": "Warriors coach Steve Kerr gave an honest take on playing on Christmas, saying 'it sucks' with one exception. Yahoo Sports notes that while Christmas Day NBA games are a beloved tradition, the teams involved have to work through the holiday."
-    },
-    {
-      "id": "gh-20261224-zion-williamson-expected-saturday-nets",
-      "level": "reported",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ザイオン・ウィリアムソン、私事欠場は1試合のみで次戦ネッツ戦は出場見込み　モズリーHC",
-      "headlineEn": "Zion Williamson expected back Saturday vs. Nets after one-game personal absence, Mosley says",
-      "date": "2026-12-24",
-      "time": "08:23",
-      "ts": "2026-12-24T08:23:54+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/mosley-zion-personal-expected-to-play-saturday",
-      "reporter": "Rod Walker",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ペリカンズのジャマール・モズリーHCは、私事で24日（木）のサンダー戦を欠場するザイオン・ウィリアムソンについて、次戦のネッツ戦には出場できる見込みだと語った。欠場は1試合にとどまる見通しだ。",
-      "summaryEn": "Pelicans coach Jamahl Mosley said Zion Williamson, out Wednesday against the Thunder for personal reasons, is expected to be available Saturday against the Nets. The absence is expected to last one game."
-    },
-    {
-      "id": "gh-20261224-rss-doncic-mvp-cousins",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチのMVP評価を軽く見るなとデマーカス・カズンズ　平均36.5得点で得点王争い首位",
-      "headlineEn": "DeMarcus Cousins says don't downplay Luka Doncic's MVP case as he leads the league at 36.5 points per game",
-      "date": "2026-12-24",
-      "time": "08:20",
-      "ts": "2026-12-24T08:20:24+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/luka-doncic-mvp-debate-settled-232024557.html",
-      "reporter": "Valentina Martinez",
-      "category": "分析",
-      "top": false,
-      "summary": "レイカーズは5連勝中でリーグ2位の成績につけ、ルカ・ドンチッチは平均36.5得点・6.7リバウンド・7.8アシストで得点王争いの首位に立っている。デマーカス・カズンズは、レイカーズの好成績が予想外だったことを理由にドンチッチの価値を割り引くべきではないと語った。MVP争いではビクター・ウェンバンヤマが本命とされている。",
-      "summaryEn": "The Lakers have won five straight with the league's second-best record, and Luka Doncic leads the scoring race at 36.5 points per game to go with 6.7 rebounds and 7.8 assists. DeMarcus Cousins said Doncic's value should not be discounted just because the Lakers' success was unexpected, though Victor Wembanyama remains the MVP favorite."
-    },
-    {
-      "id": "gh-20261224-peyton-watson-available-wizards-low-back-soreness",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ペイトン・ワトソン、24日（木）ウィザーズ戦は出場可能へ格上げ　腰の痛み",
-      "headlineEn": "Peyton Watson upgraded to available Wednesday at Wizards with low back soreness",
-      "summary": "キャバリアーズのペイトン・ワトソンは、腰の痛みのため米水曜（日本時間24日木曜）のウィザーズ戦について、出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではジェイロン・タイソン（右足首の負傷管理）とネイクワン・トムリン（腰の疲労反応）は欠場のままである。",
-      "summaryEn": "Cavaliers forward Peyton Watson has been upgraded from questionable to available for Wednesday's game at Washington (Thursday JST) despite low back soreness, per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Jaylon Tyson (right ankle injury management) and Nae'Qwan Tomlin (low back stress reaction) remain out for Cleveland.",
-      "date": "2026-12-24",
-      "time": "08:15",
-      "ts": "2026-12-24T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
-      "category": "怪我",
-      "level": "official",
-      "top": false,
-      "minor": false,
-      "roomHeads": {
-        "CLE": "ペイトン・ワトソン、24日（木）ウィザーズ戦は出場可能へ格上げ　腰の痛み"
-      },
-      "roomHeadsEn": {
-        "CLE": "Peyton Watson upgraded to available Wednesday at Wizards with low back soreness"
-      }
-    },
-    {
-      "id": "gh-20261224-eason-smart-available-76ers-toe-back",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "タリ・イーソンとマーカス・スマート、24日（木）76ers戦は出場可能へ格上げ　右足親指の炎症／腰の張り",
-      "headlineEn": "Tari Eason and Marcus Smart upgraded to available Wednesday at 76ers with right big toe inflammation and low back tightness",
-      "summary": "ロケッツは米水曜（日本時間24日木曜）の76ers戦について、右足親指の炎症のタリ・イーソンと腰の張りのマーカス・スマートを、いずれも出場微妙（クエスチョナブル）から出場可能へ格上げした（NBA公式インジャリーレポート米東部時間12月23日午後6時15分版）。同戦ではジャバリ・スミスJr.（右足首捻挫）は欠場のままである。",
-      "summaryEn": "The Rockets have upgraded Tari Eason (right big toe inflammation) and Marcus Smart (low back tightness) from questionable to available for Wednesday's game at Philadelphia (Thursday JST), per the NBA's official injury report (6:15 p.m. ET edition, Dec. 23). Jabari Smith Jr. (right ankle sprain) remains out for Houston.",
-      "date": "2026-12-24",
-      "time": "08:15",
-      "ts": "2026-12-24T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf",
-      "category": "怪我",
-      "level": "official",
-      "top": false,
-      "minor": false,
-      "roomHeads": {
-        "HOU": "タリ・イーソンとマーカス・スマート、24日（木）76ers戦は出場可能へ格上げ　右足親指の炎症／腰の張り"
-      },
-      "roomHeadsEn": {
-        "HOU": "Tari Eason and Marcus Smart upgraded to available Wednesday at 76ers with right big toe inflammation and low back tightness"
-      }
-    },
-    {
       "id": "gh-20261224-anthony-davis-questionable-cavaliers-mid-back-soreness",
       "level": "official",
       "teams": [
@@ -3328,107 +3264,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261226-gossip-luka-gift-cards-arena-staff",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、アリーナ職員1700人全員に100ドルギフトカード　欠場のクリスマスに感謝の手紙も",
-      "headlineEn": "Luka Doncic gifts $100 cards to all 1,700 arena employees on Christmas",
-      "summary": "ルカ・ドンチッチはクリスマスの76ers戦を欠場したが、クリプトドットコム・アリーナの職員1700人全員に100ドルのギフトカードと感謝の手紙を贈った。手紙には「今日ここにいることは家族と離れることだと分かっています。感謝しています」と記されていた。",
-      "summaryEn": "Though sidelined for the Christmas game against the 76ers, Luka Doncic gifted all 1,700 Crypto.com Arena employees a $100 gift card and a thank-you note. The note said he knew working that day meant time away from family and that he appreciated it.",
-      "date": "2026-12-26",
-      "sourceName": "People",
-      "url": "https://people.com/luka-doncic-surprises-1700-arena-employees-100-dollars-christmas-bonus-12415841",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-lebron-signed-jersey-reaves",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "レブロン・ジェームズ、古巣戦後にオースティン・リーブスへサイン入り実使用ユニフォームをプレゼント",
-      "headlineEn": "LeBron James gifts Austin Reaves signed game jersey after Lakers return",
-      "summary": "レブロン・ジェームズはクリスマスのレイカーズ戦で126-104と古巣を破った後、元チームメートのオースティン・リーブスにサインとメッセージ入りの実使用ユニフォームを贈った。リーブスは試合前に「毎日背中を押してくれた彼がいなければ今の自分はない」と語っていた。",
-      "summaryEn": "After beating his former team 126-104 on Christmas, LeBron James gave ex-teammate Austin Reaves his autographed game-used jersey with a special inscription. Reaves had said before the game that he would not be in his position without James pushing him every day.",
-      "date": "2026-12-26",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/25/sports/lebron-james-austin-reaves-jersey-special-christmas-present-lakers-76ers/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-mccain-christmas-nails",
-      "level": "gossip",
-      "teams": [
-        "OKC",
-        "MIN"
-      ],
-      "headline": "ジャレッド・マケイン、キャンディケーン柄のクリスマスネイルで決勝3ポイント　指3本を掲げて長めのセレブレーション",
-      "headlineEn": "Jared McCain shows off Christmas nails after banked dagger three",
-      "summary": "ジャレッド・マケインはクリスマスのティンバーウルブズ戦、キャンディケーンの縞やイルミネーション、金の星を描いたクリスマス仕様のネイルでプレーした。第4クオーターにショットクロック間際の3ポイントをバンクで決めると、指3本を掲げたまま守備に戻り、サンダーの114-107勝利に31得点で貢献した。",
-      "summaryEn": "Jared McCain played the Christmas game at Minnesota with holiday nails painted with candy cane stripes, string lights and a gold star. After banking in a shot-clock-beating three in the fourth quarter, he held up three fingers on his way back on defense, finishing with 31 points in Oklahoma City's 114-107 win.",
-      "date": "2026-12-26",
-      "sourceName": "The Oklahoman",
-      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/25/thunder-vs-timberwolves-score-nba-christmas-day-game-sga-donte-divincenzo-stats/93379873007/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-divincenzo-micd-up-nevermind",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "OKC"
-      ],
-      "headline": "ドンテ・ディビンチェンゾ、シェイ・ギルジャス＝アレクサンダーに「マイク付いてる？」と聞いて「やっぱいいや」　言いかけた一言が話題に",
-      "headlineEn": "Donte DiVincenzo asks if SGA is mic'd up, then says 'nevermind'",
-      "summary": "クリスマスのサンダー戦で、ドンテ・ディビンチェンゾがシェイ・ギルジャス＝アレクサンダーに「マイク付いてる？」と尋ね、「うん」と答えられると「やっぱいいや」と引き下がった場面が拡散した。何を言おうとしていたのかは分からず、ファンの間では罰金もののトラッシュトークを飲み込んだのではないかと話題になっている。",
-      "summaryEn": "During the Christmas game against Oklahoma City, Donte DiVincenzo asked Shai Gilgeous-Alexander if he was mic'd up and, on hearing yes, replied 'nevermind, then.' The clip went viral, with fans guessing he had swallowed a fine-worthy line of trash talk.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T16:04:23+09:00",
-      "sourceName": "NDTV Sports",
-      "url": "https://sports.ndtv.com/us/nba/donte-divincenzo-holds-back-after-learning-shai-gilgeous-alexander-was-micd-up-12514226",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-shaq-christmas-tree-inside-nba",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、クリスマスの「インサイド・ザ・NBA」でツリーに突っ込む恒例行事　息子たちにも倒される",
-      "headlineEn": "Shaquille O'Neal crashes into Christmas tree on Inside the NBA again",
-      "summary": "クリスマスのレイカーズ対76ers戦のハーフタイム、シャキール・オニールがチャールズ・バークレーとのボードまでの競走に挑んだところ、ケニー・スミスにセットのクリスマスツリーへ押し込まれた。起き上がった直後には息子2人にタックルされて再び倒れ、ツリーもオニールの上に倒れ込んだ。",
-      "summaryEn": "At halftime of the Christmas Lakers-76ers game, Shaquille O'Neal raced Charles Barkley to the video board and was shoved by Kenny Smith into the set's Christmas tree. As he got up, his two sons tackled him back down and the tree came crashing on top of him.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T22:00:49+09:00",
-      "sourceName": "Awful Announcing",
-      "url": "https://awfulannouncing.com/espn/shaquille-oneal-tumbles-into-christmas-tree-inside-the-nba.html",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-savannah-zhuri-lebron-bronny",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "レブロン・ジェームズとブロニー・ジェームズの父子対決、真剣な表情の妻サバンナと大はしゃぎの娘ズーリの対比が話題に",
-      "headlineEn": "Savannah's serious face vs Zhuri's cheers during LeBron-Bronny duel goes viral",
-      "summary": "クリスマスに史上初の父子対決が実現したレブロン・ジェームズとブロニー・ジェームズの試合を、妻サバンナは子どもたちと観戦した。娘ズーリが歓声を上げる一方でサバンナはほとんど表情を変えず、その対比に「お母さん真剣すぎる」「息子を傷つけないでって顔だ」とファンの反応が集まった。",
-      "summaryEn": "Savannah James watched the historic first father-son matchup between LeBron and Bronny James with their other children on Christmas. While daughter Zhuri cheered, Savannah barely changed expression, drawing fan comments about how serious she looked.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T17:32:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-momma-serious-she-mad-get-video-nba-fans-spot-savannah-james-stressed-out-as-lebron-james-goes-head-to-head-with-bronny",
-      "genre": "ほのぼの",
-      "top": false
     }
   ],
   "retracted": [
