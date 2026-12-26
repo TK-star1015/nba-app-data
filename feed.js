@@ -3288,6 +3288,26 @@ window.NBA_FEED = {
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261227-cade-cunningham-on-court-activity-reevaluated-two-weeks",
+   "level": "reported",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ケイド・カニングハム、右膝の腱障害からコート上練習を再開　2週間後に再評価、少なくともあと2週間離脱へ",
+   "headlineEn": "Cade Cunningham progresses to on-court activity in right knee tendinopathy recovery, to be re-evaluated in two weeks",
+   "date": "2026-12-27",
+   "time": "07:02",
+   "ts": "2026-12-27T07:02:36+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5m4gmvdik2x",
+   "reporter": "Michael Scotto",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "ピストンズはケイド・カニングハム（右膝の腱障害）がコート上でのバスケットボール活動に進んだと発表した。2週間後に再評価を受ける予定で、少なくともあと2週間は離脱が続く見通し。カニングハムは12月11日にも少なくとも2週間の離脱が報じられていた。",
+   "summaryEn": "The Pistons said Cade Cunningham (right knee tendinopathy) has progressed to on-court basketball activity. He will be re-evaluated in two weeks and is expected to remain out for at least two more weeks. Cunningham had also been reported on Dec. 11 to miss at least two more weeks."
   }
  ],
  "retracted": [
@@ -3347,6 +3367,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T06:36:48+09:00",
+ "updatedAt": "2026-12-27T07:05:54+09:00",
  "version": 1
 };
