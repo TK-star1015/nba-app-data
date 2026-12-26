@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-anthony-davis-kyshawn-george-out-ayton-questionable-blazers",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "アンソニー・デイビス、27日（日）ブレイザーズ戦は欠場へ格下げ　背中中部の痛み／キーショーン・ジョージも欠場へ、ディアンドレ・エイトンは体調不良で出場微妙",
+   "headlineEn": "Anthony Davis downgraded to out Sunday vs. Blazers with mid-back soreness; Kyshawn George also out, Deandre Ayton questionable with illness",
+   "date": "2026-12-27",
+   "time": "02:00",
+   "ts": "2026-12-27T02:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "ウィザーズのアンソニー・デイビス（背中中部の痛み）とキーショーン・ジョージ（右鼠径部の痛み）は、米土曜（日本時間27日日曜）のブレイザーズ戦について、出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月26日正午版）。ディアンドレ・エイトンは体調不良で新たにレポート入りし、出場微妙とされている。公式レポートに3人の復帰見通しは示されておらず、ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節のインピンジメント）、ジャミール・ワトキンス（左前十字靭帯の修復手術）も欠場を続ける。",
+   "summaryEn": "Wizards star Anthony Davis (mid-back soreness) and forward Kyshawn George (right groin soreness) have been downgraded from questionable to out for Saturday's game against the Trail Blazers (Sunday JST), per the NBA's official injury report (noon ET edition, Dec. 26). Deandre Ayton has been added to the report as questionable with an illness. The official report does not give a return outlook for the three, and Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) also remain out.",
+   "roomHeads": {
+    "WAS": "アンソニー・デイビス、27日（日）ブレイザーズ戦は欠場へ格下げ　背中中部の痛み／キーショーン・ジョージも欠場へ、ディアンドレ・エイトンは体調不良で出場微妙"
+   },
+   "roomHeadsEn": {
+    "WAS": "Anthony Davis downgraded to out Sunday vs. Blazers with mid-back soreness; Kyshawn George also out, Deandre Ayton questionable with illness"
+   }
+  },
+  {
    "id": "gh-20261226-poeltl-battle-questionable-magic-barnes-kawhi-jackson-davis-out",
    "level": "official",
    "teams": [
@@ -3392,6 +3417,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T01:53:08+09:00",
+ "updatedAt": "2026-12-27T02:03:44+09:00",
  "version": 1
 };
