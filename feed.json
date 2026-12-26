@@ -888,22 +888,27 @@
   },
   {
    "id": "gh-20261225-karl-anthony-towns-knicks-extension-shams",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "NYK"
    ],
-   "headline": "カール＝アンソニー・タウンズ、ニックスと4年2億2000万ドルの延長契約に合意　2030-31シーズンまでとシャムズ記者",
-   "headlineEn": "Karl-Anthony Towns agrees to four-year, $220 million extension with Knicks through 2030-31, per Shams Charania",
+   "headline": "カール＝アンソニー・タウンズ、ニックスと4年2億2000万ドルの延長契約を締結　2030-31シーズンまで",
+   "headlineEn": "Karl-Anthony Towns signs four-year, $220 million extension with Knicks through 2030-31",
    "date": "2026-12-25",
    "time": "08:38",
    "ts": "2026-12-25T08:38:56+09:00",
-   "sourceName": "Hoops Rumors",
-   "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html",
-   "reporter": "Shams Charania",
+   "sourceName": "NBA公式",
+   "url": "https://www.nba.com/players/transactions",
    "category": "契約",
    "top": true,
-   "summary": "ニックスのカール＝アンソニー・タウンズが、2030-31シーズンまでの4年2億2000万ドルの延長契約に合意したと、代理人のジェシカ・ホルツ氏がESPNのシャムズ・シャラニア記者に明かした。契約は2027-28シーズンから始まる。",
-   "summaryEn": "New York Knicks star Karl-Anthony Towns has agreed to a four-year, $220 million contract extension through the 2030-31 season, agent Jessica Holtz told ESPN's Shams Charania. The deal starts in the 2027-28 season."
+   "summary": "ニックスがカール＝アンソニー・タウンズと延長契約を結んだことが、NBA公式トランザクション記録で確認された（米12月25日付）。契約は2027-28シーズンから始まる4年2億2000万ドルで、2030-31シーズンまで。合意は代理人のジェシカ・ホルツ氏がESPNのシャムズ・シャラニア記者に明かしていた。",
+   "summaryEn": "The New York Knicks signing Karl-Anthony Towns to a contract extension has been confirmed in the NBA official transactions record (dated Dec. 25 ET). The four-year, $220 million deal starts in the 2027-28 season and runs through 2030-31. Agent Jessica Holtz had told ESPN's Shams Charania of the agreement.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/karl-anthony-towns-knicks-agree-to-four-year-extension.html"
+    }
+   ]
   },
   {
    "id": "gh-20261225-demar-derozan-away-nuggets-parting-ways-shams",
@@ -3341,6 +3346,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T11:51:00+09:00",
+ "updatedAt": "2026-12-26T12:05:09+09:00",
  "version": 1
 }
