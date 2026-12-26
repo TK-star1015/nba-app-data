@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T06:00:00+09:00",
- "edition": "2026-12-26_04_00PM",
+ "updatedAt": "2026-12-27T06:15:00+09:00",
+ "edition": "2026-12-26_04_15PM",
  "teams": {
   "POR": [
    {
@@ -233,20 +233,10 @@
    {
     "name": "ユスフ・ヌルキッチ",
     "nameEn": "Jusuf Nurkic",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Foot injury management",
     "reasonJa": "右足の負傷（経過観察）",
     "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ラウリ・マルカネン",
-    "nameEn": "Lauri Markkanen",
-    "status": "Questionable",
-    "reason": "Left Calf Contusion",
-    "reasonJa": "左ふくらはぎの打撲",
-    "lastSeen": "2026-12-27",
-    "outlook": "右手の骨折で少なくとも1か月の離脱、復帰は1月4日頃の見通し",
-    "outlookEn": "Expected back around Jan. 4 after missing at least one month with a right hand fracture"
    }
   ],
   "BKN": [
