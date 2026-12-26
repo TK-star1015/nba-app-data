@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-jamison-battle-out-magic",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ジェイミソン・バトル、27日（日）マジック戦は左足首の捻挫で欠場へ格下げ",
+   "headlineEn": "Jamison Battle downgraded to out Saturday at Magic with left ankle sprain",
+   "date": "2026-12-27",
+   "time": "08:00",
+   "ts": "2026-12-27T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ラプターズのジェイミソン・バトル（左足首の捻挫）は、米土曜（日本時間27日日曜）のマジック戦について、出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月26日午後6時版）。ヤコブ・ポエルトル（右腹斜筋の肉離れ）は出場微妙のままで、スコッティ・バーンズ（右膝の肉離れ）、トレイス・ジャクソン＝デイビス（左足首の捻挫）、カワイ・レナード（左膝の手術）も欠場を続ける。公式レポートにバトルの復帰見通しは示されていない。",
+   "summaryEn": "Raptors forward Jamison Battle (left ankle sprain) has been downgraded from questionable to out for Saturday's game at the Magic (Sunday JST) on the NBA's official injury report (6 p.m. ET edition, Dec. 26). Jakob Poeltl (right oblique strain) remains questionable, while Scottie Barnes (right knee strain), Trayce Jackson-Davis (left ankle sprain) and Kawhi Leonard (left knee surgery) also remain out for Toronto. The official report does not give a return outlook for Battle.",
+   "roomHeads": {
+    "TOR": "ジェイミソン・バトル、27日（日）マジック戦は左足首の捻挫で欠場へ格下げ"
+   },
+   "roomHeadsEn": {
+    "TOR": "Jamison Battle downgraded to out Saturday at Magic with left ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261227-tristan-vukcevic-close-to-season-debut",
    "level": "reported",
    "teams": [
@@ -3387,6 +3412,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T07:21:08+09:00",
+ "updatedAt": "2026-12-27T08:09:36+09:00",
  "version": 1
 };
