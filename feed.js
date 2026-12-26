@@ -3566,6 +3566,50 @@ window.NBA_FEED = {
    "top": false,
    "summary": "Yahooは、ウォリアーズがクリスマスに望んだ補強が届かなかったと分析した。クリスタプス・ポルジンギスは依然として行方知れずの状態で、アンソニー・デイビスをめぐる動きもワシントン側で進んでいるという。ステフィン・カリーは再びインジャリーレポートに名前が載ったが、金曜のナゲッツ戦には自身13度目のクリスマス戦として出場した。",
    "summaryEn": "Yahoo analyzed that the Warriors did not get the Christmas reinforcement they wished for, with Kristaps Porzingis still lost and the Anthony Davis situation being worked on in Washington. Stephen Curry was again on the injury report but suited up Friday against the Nuggets for his 13th Christmas Day game."
+  },
+  {
+   "id": "gh-20261226-shamet-cleared-on-court-activities-bondy",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ランドリー・シャメット、右ふくらはぎの肉離れからオンコートでのバスケットボール活動を許可されたとボンディ記者",
+   "headlineEn": "Landry Shamet cleared for on-court basketball activities, Stefan Bondy reports",
+   "date": "2026-12-26",
+   "sourceName": "X",
+   "url": "https://x.com/SbondyNBA/status/2136482476537331888",
+   "reporter": "Stefan Bondy",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ニックスのランドリー・シャメットは、右ふくらはぎの肉離れで12月16日から欠場が続いているが、オンコートでのバスケットボール活動を許可されたとニューヨーク・ポストのステファン・ボンディ記者が伝えた。シャメットは今季27試合で平均11.6得点と自己最高のペースで得点している。",
+   "summaryEn": "Knicks guard Landry Shamet, sidelined since December 16 with a strained right calf, has been cleared for on-court basketball activities, Stefan Bondy of the New York Post reports. Shamet is averaging a career-high 11.6 points per game through 27 games this season.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261226-rss-knicks-notes-bench-shamet-towns",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ニックス、地元紙ボンディ記者はベンチ補強と先発変更を提言　マイク・ブラウンHCは「同じ5人で先発」と明言",
+   "headlineEn": "Knicks: Bondy urges bench upgrades and a lineup change; Mike Brown says the same five will start",
+   "date": "2026-12-26",
+   "time": "10:01",
+   "ts": "2026-12-26T10:01:20+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html",
+   "reporter": "Stefan Bondy",
+   "category": "分析",
+   "top": false,
+   "summary": "スパーズ戦に敗れて15勝16敗と勝率5割を切ったニックスについて、ニューヨーク・ポストのステファン・ボンディ記者は、2月のトレード期限を待たずに控えセンターとウイング、ボールハンドラーの補強を優先すべきだと提言した。ランドリー・シャメットの先発起用も提案したが、マイク・ブラウンHCは先発変更は検討しておらず「同じ5人で先発する」と明言した。",
+   "summaryEn": "After the Knicks fell to 15-16 with Friday's loss to San Antonio, Stefan Bondy of the New York Post argued the team should prioritize finding a backup center, another wing and a ballhandler as soon as possible rather than waiting for the February trade deadline. Bondy also suggested inserting Landry Shamet into the starting lineup, but coach Mike Brown said that is not a consideration, telling reporters, \"We're starting the same five guys.\""
   }
  ],
  "retracted": [
@@ -3625,6 +3669,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T09:36:28+09:00",
+ "updatedAt": "2026-12-26T10:07:12+09:00",
  "version": 1
 };
