@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261226-holmgren-return-window-progress-daigneault",
+   "level": "reported",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "チェット・ホルムグレン、右膝の復帰見通し8〜10週の開始時期に到達　デイグノルトHCは「順調に進んでいる」",
+   "headlineEn": "Chet Holmgren reaches start of 8-to-10-week return window for right knee; coach Mark Daigneault says rehab is progressing",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "ts": "2026-12-26T11:00:58+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html",
+   "reporter": "Justin Martinez",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンダーのチェット・ホルムグレンは10月下旬に右膝の膝蓋腱を小さく断裂し、回復見通しは8〜10週とされていた。その開始時期に到達し、マーク・デイグノルトHCは26日（土）の試合前に、リハビリは順調に進んでいると説明した。具体的な復帰日は示されていない。",
+   "summaryEn": "Thunder big man Chet Holmgren suffered a small patellar tendon tear in his right knee in late October and was given an eight-to-10-week recovery window. The start of that window has arrived, and coach Mark Daigneault said before Friday's game that Holmgren is making progress in his rehab. No specific return date was given."
+  },
+  {
    "id": "gh-20261226-garland-out-grizzlies-beal-jackson-miller-out",
    "level": "official",
    "teams": [
@@ -3694,6 +3714,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T10:37:11+09:00",
+ "updatedAt": "2026-12-26T11:06:14+09:00",
  "version": 1
 };
