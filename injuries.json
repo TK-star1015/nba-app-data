@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T03:30:00+09:00",
- "edition": "2026-12-26_01_30PM",
+ "updatedAt": "2026-12-27T04:00:00+09:00",
+ "edition": "2026-12-26_02_00PM",
  "teams": {
   "POR": [
    {
@@ -93,6 +93,14 @@
     "lastSeen": "2026-12-27"
    },
    {
+    "name": "グレイソン・アレン",
+    "nameEn": "Grayson Allen",
+    "status": "Out",
+    "reason": "Right Knee Inflammation",
+    "reasonJa": "右膝の炎症",
+    "lastSeen": "2026-12-27"
+   },
+   {
     "name": "コン・カニップル",
     "nameEn": "Kon Knueppel",
     "status": "Out",
@@ -108,14 +116,6 @@
     "status": "Out",
     "reason": "Concussion-Like Symptoms",
     "reasonJa": "脳震盪のような症状",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "グレイソン・アレン",
-    "nameEn": "Grayson Allen",
-    "status": "Questionable",
-    "reason": "Right Knee Inflammation",
-    "reasonJa": "右膝の炎症",
     "lastSeen": "2026-12-27"
    }
   ],
