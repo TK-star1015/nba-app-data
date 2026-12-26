@@ -3520,6 +3520,44 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261227-darryn-peterson-reevaluated-one-week",
+   "level": "reported",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ダリン・ピーターソン、右内転筋の肉離れで少なくともあと1週間欠場　1週間後に再評価",
+   "headlineEn": "Darryn Peterson to miss at least one more week with right adductor strain, re-evaluated in one week",
+   "date": "2026-12-27",
+   "time": "05:04",
+   "ts": "2026-12-27T05:04:54+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/peterson-adductor-to-be-re-evaluated-in-one-week",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ジャズはダリン・ピーターソンが1週間後に再評価を受けると発表した。ピーターソンは12月14日のティンバーウルブズ戦で右内転筋を痛め、当初は1〜2週間後に再評価とされていた。少なくともあと1週間は欠場し、その間はエース・ベイリーが先発シューティングガードを続ける見通し。",
+   "summaryEn": "The Jazz announced that Darryn Peterson will be re-evaluated in one week. Peterson strained his right adductor during the Dec. 14 game against Minnesota and was initially given a one-to-two-week re-evaluation timeline. He will miss at least one more week, with Ace Bailey continuing to start at shooting guard."
+  },
+  {
+   "id": "gh-20261227-josh-green-returned-to-practice",
+   "level": "reported",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ジョシュ・グリーン、右足首の捻挫から練習に復帰　デイ・トゥ・デイ",
+   "headlineEn": "Josh Green returns to practice after right ankle sprain, considered day-to-day",
+   "date": "2026-12-27",
+   "time": "05:07",
+   "ts": "2026-12-27T05:07:03+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/josh-green-ankle-has-returned-to-practice",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ジャズはジョシュ・グリーンが練習に復帰したと発表した。グリーンは12月1日のウォリアーズ戦で右足首を捻挫して以降欠場が続いており、現時点ではデイ・トゥ・デイとされている。欠場中はブリス・センサボーの出場時間が増えていた。",
+   "summaryEn": "The Jazz announced that Josh Green has returned to practice. Green has been out since spraining his right ankle during the Dec. 1 game against Golden State and is now considered day-to-day. His absence had led to increased minutes for Brice Sensabaugh."
   }
  ],
  "retracted": [
@@ -3579,6 +3617,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T04:06:55+09:00",
+ "updatedAt": "2026-12-27T05:21:53+09:00",
  "version": 1
 }
