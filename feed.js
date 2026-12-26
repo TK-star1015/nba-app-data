@@ -21,6 +21,32 @@ window.NBA_FEED = {
       "summaryEn": "Spurs guard De'Aaron Fox and forward Keldon Johnson will remain inactive for the next few games, according to the report. Head coach Mitch Johnson is uncertain when either player might return. Both are dealing with right hamstring strains."
     },
     {
+      "id": "gh-20261226-spencer-jones-reaggravated-left-thumb",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "スペンサー・ジョーンズ、左親指の捻挫を再び悪化させてウォリアーズ戦欠場　復帰直後で8試合離脱した箇所",
+      "headlineEn": "Spencer Jones misses Warriors game after reaggravating left thumb sprain that recently sidelined him for eight games",
+      "date": "2026-12-26",
+      "time": "23:53",
+      "ts": "2026-12-26T23:53:29+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury",
+      "reporter": "Bennett Durando",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ナゲッツのスペンサー・ジョーンズは、レイカーズ戦で左親指の負傷を再び悪化させ、26日（土）のウォリアーズ戦を欠場した。ジョーンズは左親指の捻挫で8試合を欠場した後、最近復帰したばかりだった。復帰時期の見通しは示されていない。",
+      "summaryEn": "Nuggets forward Spencer Jones missed Friday's Christmas Day game against the Warriors after reaggravating his left thumb injury against the Lakers. Jones had only recently returned after missing eight games with a sprained left thumb. No return timeline was given.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html"
+        }
+      ]
+    },
+    {
       "id": "gh-20261226-rss-atlantic-notes-celtics-brown-saraf",
       "level": "rumor",
       "provisional": true,
@@ -3366,6 +3392,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T01:21:13+09:00",
+  "updatedAt": "2026-12-27T01:51:40+09:00",
   "version": 1
 };
