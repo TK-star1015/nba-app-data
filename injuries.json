@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T02:00:00+09:00",
- "edition": "2026-12-26_12_00PM",
+ "updatedAt": "2026-12-27T02:30:00+09:00",
+ "edition": "2026-12-26_12_30PM",
  "teams": {
   "POR": [
    {
@@ -81,14 +81,6 @@
     "lastSeen": "2026-12-27",
     "outlook": "左股関節の負傷で今季未出場、復帰は12月26日頃の見通し（ESPN推定）",
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
-   },
-   {
-    "name": "ディアンドレ・エイトン",
-    "nameEn": "Deandre Ayton",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-27"
    }
   ],
   "CHA": [
@@ -255,24 +247,6 @@
     "lastSeen": "2026-12-27",
     "outlook": "右手の骨折で少なくとも1か月の離脱、復帰は1月4日頃の見通し",
     "outlookEn": "Expected back around Jan. 4 after missing at least one month with a right hand fracture"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ベネディクト・マサリン",
-    "nameEn": "Bennedict Mathurin",
-    "status": "Questionable",
-    "reason": "Left Plantar Fasciitis",
-    "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "カルロ・マトコビッチ",
-    "nameEn": "Karlo Matkovic",
-    "status": "Questionable",
-    "reason": "Left Achilles Tendinitis",
-    "reasonJa": "左アキレス腱の腱炎",
-    "lastSeen": "2026-12-27"
    }
   ],
   "BKN": [
@@ -459,29 +433,29 @@
     "lastSeen": "2026-12-27"
    },
    {
+    "name": "パトリック・ウィリアムズ",
+    "nameEn": "Patrick Williams",
+    "status": "Out",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-27"
+   },
+   {
     "name": "ケイレブ・ウィルソン",
     "nameEn": "Caleb Wilson",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Right Metacarpal Fracture",
     "reasonJa": "右中手骨の骨折",
     "lastSeen": "2026-12-27",
-    "outlook": "管理下の接触練習は許可され、約2週間後（12月30日頃）に再評価の見通し（12月17日、ブルズ発表）",
-    "outlookEn": "Cleared for controlled contact; to be re-evaluated in approximately two weeks, around Dec. 30 (Bulls, Dec. 17)"
+    "outlook": "12月17日発表では約2週間後（12月30日頃）に再評価の見通しだったが、12月26日ピストンズ戦は出場見込みへ格上げ（NBA公式レポート）",
+    "outlookEn": "Was to be re-evaluated around Dec. 30 per the Bulls' Dec. 17 update, but upgraded to probable for Dec. 26 vs. Detroit (NBA official injury report)"
    },
    {
     "name": "ノア・エッセング",
     "nameEn": "Noa Essengue",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Left Hip Contusion",
     "reasonJa": "左股関節の打撲",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "パトリック・ウィリアムズ",
-    "nameEn": "Patrick Williams",
-    "status": "Questionable",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
    }
   ],
@@ -557,9 +531,17 @@
     "lastSeen": "2026-12-27"
    },
    {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Doubtful",
+    "reason": "Right Ankle Impingement",
+    "reasonJa": "右足首のインピンジメント",
+    "lastSeen": "2026-12-27"
+   },
+   {
     "name": "ナジ・マーシャル",
     "nameEn": "Naji Marshall",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Right Shoulder Stinger",
     "reasonJa": "右肩のスティンガー（神経の痛み）",
     "lastSeen": "2026-12-27"
@@ -567,17 +549,9 @@
    {
     "name": "タリク・ビベロビッチ",
     "nameEn": "Tarik Biberovic",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Right Heel Bursitis",
     "reasonJa": "右かかとの滑液包炎",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "トビ・ラワル",
-    "nameEn": "Tobi Lawal",
-    "status": "Questionable",
-    "reason": "Right Ankle Impingement",
-    "reasonJa": "右足首のインピンジメント",
     "lastSeen": "2026-12-27"
    }
   ],
