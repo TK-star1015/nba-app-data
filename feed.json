@@ -3546,6 +3546,26 @@
    "top": false,
    "summary": "ESPNは今週のパワーランキングで、全30チームそれぞれのホリデー・ウィッシュリストを特集した。インサイダー陣が各チームの願い事をまとめている。",
    "summaryEn": "ESPN's Power Rankings this week feature a holiday wish list for each of the 30 teams, with its insiders covering what every team wants."
+  },
+  {
+   "id": "gh-20261226-rss-warriors-christmas-wish-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ウォリアーズ、クリスマスに欲しかった補強は手に入らずとYahooが分析　ステフィン・カリーは再びインジャリーレポート入り",
+   "headlineEn": "Yahoo: Warriors' top Christmas wish is one thing they can't have",
+   "date": "2026-12-26",
+   "time": "09:20",
+   "ts": "2026-12-26T09:20:17+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/warriors-top-christmas-wish-one-002017200.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahooは、ウォリアーズがクリスマスに望んだ補強が届かなかったと分析した。クリスタプス・ポルジンギスは依然として行方知れずの状態で、アンソニー・デイビスをめぐる動きもワシントン側で進んでいるという。ステフィン・カリーは再びインジャリーレポートに名前が載ったが、金曜のナゲッツ戦には自身13度目のクリスマス戦として出場した。",
+   "summaryEn": "Yahoo analyzed that the Warriors did not get the Christmas reinforcement they wished for, with Kristaps Porzingis still lost and the Anthony Davis situation being worked on in Washington. Stephen Curry was again on the injury report but suited up Friday against the Nuggets for his 13th Christmas Day game."
   }
  ],
  "retracted": [
@@ -3605,6 +3625,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T09:22:46+09:00",
+ "updatedAt": "2026-12-26T09:36:28+09:00",
  "version": 1
 }
