@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261226-garland-out-grizzlies-beal-jackson-miller-out",
+   "level": "official",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場",
+   "headlineEn": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out",
+   "date": "2026-12-26",
+   "time": "10:30",
+   "ts": "2026-12-26T10:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "クリッパーズのダリウス・ガーランドは、米水曜のウォリアーズ戦で左足首を捻挫して途中離脱し、米土曜（日本時間27日日曜）のグリズリーズ戦も欠場する。復帰時期は示されておらず、タイロン・ルーHCは前戦後に見通しはまだ分からないとしていた。ブラッドリー・ビール（右膝の負傷管理、復帰は12月31日頃の見通し・ESPN推定）、アイザイア・ジャクソン（体調不良）、ジョーダン・ミラー（左回旋筋腱板の手術、再評価は2027年3月上旬の見通し）も欠場を続ける。",
+   "summaryEn": "Clippers guard Darius Garland, who left Wednesday's game against the Warriors with a sprained left ankle, will also miss Saturday's game against the Grizzlies (Sunday JST). No return timetable has been given, and coach Tyronn Lue said after the Warriors game that the outlook was still unclear. Bradley Beal (right knee injury management; expected back around Dec. 31 per ESPN estimate), Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery; to be re-evaluated in early March 2027) also remain out.",
+   "roomHeads": {
+    "LAC": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場"
+   },
+   "roomHeadsEn": {
+    "LAC": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out"
+   }
+  },
+  {
    "level": "official",
    "date": "2026-12-26",
    "time": "08:15",
@@ -3669,6 +3694,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-26T10:07:12+09:00",
+ "updatedAt": "2026-12-26T10:37:11+09:00",
  "version": 1
 };
