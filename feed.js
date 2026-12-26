@@ -26,6 +26,25 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20261227-jabari-smith-jr-full-practice-ankle",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ジャバリ・スミスJr.、右足首の捻挫からフル練習参加　28日（月）サンダー戦は出場見込みの可能性",
+   "headlineEn": "Jabari Smith Jr. fully practices after right ankle sprain, likely probable Sunday vs. Thunder",
+   "date": "2026-12-27",
+   "time": "03:35",
+   "ts": "2026-12-27T03:35:48+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/jabari-smith-jr-ankle-practiced-saturday",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツのジャバリ・スミスJr.は右足首の捻挫からフル練習に参加したと、イメ・ウードカHCが明かした。練習後に問題がなければ、米日曜（日本時間28日月曜）のサンダー戦は出場見込み（プロバブル）として登録される見通しで、復帰に近づいている。スミスJr.は12月20日のラプターズ戦で右足首を捻挫し、直近の76ers戦を欠場していた。",
+   "summaryEn": "Rockets forward Jabari Smith Jr. fully participated in Saturday's practice after spraining his right ankle, according to head coach Ime Udoka. If the ankle responds well, he is likely to be listed as probable for Sunday's game against the Thunder. Smith Jr. sprained the ankle on Dec. 20 against Toronto and missed Wednesday's win over Philadelphia."
+  },
+  {
    "id": "gh-20261227-ayton-available-blazers",
    "level": "official",
    "teams": [
@@ -3560,6 +3579,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T04:04:04+09:00",
+ "updatedAt": "2026-12-27T04:06:55+09:00",
  "version": 1
 };
