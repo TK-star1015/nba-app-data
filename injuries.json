@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T08:30:00+09:00",
- "edition": "2026-12-26_06_30PM",
+ "updatedAt": "2026-12-27T08:45:00+09:00",
+ "edition": "2026-12-26_06_45PM",
  "teams": {
   "POR": [
    {
@@ -421,24 +421,6 @@
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ケイレブ・ウィルソン",
-    "nameEn": "Caleb Wilson",
-    "status": "Probable",
-    "reason": "Right Metacarpal Fracture",
-    "reasonJa": "右中手骨の骨折",
-    "lastSeen": "2026-12-27",
-    "outlook": "12月17日発表では約2週間後（12月30日頃）に再評価の見通しだったが、12月26日ピストンズ戦は出場見込みへ格上げ（NBA公式レポート）",
-    "outlookEn": "Was to be re-evaluated around Dec. 30 per the Bulls' Dec. 17 update, but upgraded to probable for Dec. 26 vs. Detroit (NBA official injury report)"
-   },
-   {
-    "name": "ノア・エッセング",
-    "nameEn": "Noa Essengue",
-    "status": "Probable",
-    "reason": "Left Hip Contusion",
-    "reasonJa": "左股関節の打撲",
-    "lastSeen": "2026-12-27"
    }
   ],
   "PHX": [
@@ -542,8 +524,8 @@
     "name": "GGジャクソン",
     "nameEn": "GG Jackson",
     "status": "Out",
-    "reason": "Left 5th Metatarsal",
-    "reasonJa": "左第5中足骨の負傷",
+    "reason": "Left 5th Metatarsal Fracture",
+    "reasonJa": "左第5中足骨の骨折",
     "lastSeen": "2026-12-27",
     "outlook": "左足の手術で、再評価は約3か月後の2月中旬頃の見通し",
     "outlookEn": "To be re-evaluated in mid-February, about three months after left foot surgery"
