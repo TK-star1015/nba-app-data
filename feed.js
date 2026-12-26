@@ -21,6 +21,26 @@ window.NBA_FEED = {
       "summaryEn": "Jimmy Butler worked with a trainer and took jumpers before the Clippers game, his first pregame work since tearing his ACL in January. Golden State is counting on Butler and Moses Moody to contribute in the second half, but both season debuts project to be far away, with little game action expected before the Feb. 11 trade deadline."
     },
     {
+      "id": "gh-20261226-jaylen-clark-hamstring-wont-return",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジェイレン・クラーク、サンダー戦は右ハムストリングの痛みで後半欠場　11月に1か月離脱した箇所",
+      "headlineEn": "Jaylen Clark ruled out for second half vs. Thunder with sore right hamstring, same one that sidelined him for a month in November",
+      "date": "2026-12-26",
+      "time": "11:44",
+      "ts": "2026-12-26T11:44:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jaylen-clark-hamstring-will-not-return-friday",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ジェイレン・クラークはジョナサン・クミンガの足の怪我による欠場を受けて先発に入ったが、右ハムストリングの痛みのためサンダー戦の後半は出場しないことになった。痛めたのは11月に1か月の離脱を強いられたのと同じ箇所で、離脱期間はまだ示されていない。",
+      "summaryEn": "Jaylen Clark was inserted into the starting lineup with Jonathan Kuminga out with a foot injury, but was ruled out for the second half against the Thunder due to a sore right hamstring. It is the same hamstring that kept him out for a month in November, and no timeline has been given yet."
+    },
+    {
       "id": "gh-20261226-curry-green-available-nuggets",
       "level": "official",
       "teams": [
@@ -3366,6 +3386,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-26T12:06:26+09:00",
+  "updatedAt": "2026-12-26T12:21:49+09:00",
   "version": 1
 };
