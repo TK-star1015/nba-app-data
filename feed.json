@@ -1,6 +1,30 @@
 {
  "articles": [
   {
+   "id": "gh-20261227-shai-gilgeous-alexander-out-rockets-right-ankle-sprain",
+   "level": "official",
+   "teams": [
+    "OKC"
+   ],
+   "headline": "シェイ・ギルジャス＝アレクサンダー、28日（月）ロケッツ戦は右足首捻挫で欠場へ／アレックス・カルーソ、アイザイア・ハーテンシュタインら計9人が欠場",
+   "headlineEn": "Shai Gilgeous-Alexander out Sunday at Rockets with right ankle sprain; Alex Caruso, Isaiah Hartenstein among nine Thunder players out",
+   "date": "2026-12-27",
+   "time": "08:15",
+   "ts": "2026-12-27T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "summary": "サンダーのシェイ・ギルジャス＝アレクサンダー（右足首の捻挫）は、米日曜（日本時間28日月曜）のロケッツ戦を欠場する（NBA公式インジャリーレポート米東部時間12月26日午後6時15分版）。アレックス・カルーソ（左足首の痛み）とアイザイア・ハーテンシュタイン（腰の痛み）も欠場し、チェット・ホルムグレン（右膝の負傷回復中）、ジェイレン・ウィリアムズ（左足首の手術）、ケイソン・ウォレス（左肩の手術）、アジェイ・ミッチェル（左膝の前十字靱帯・内側側副靱帯断裂）、トーマス・ソーバー（右膝の手術）、ジェイリン・ウィリアムズ（体調不良）を含め計9人が欠場する。公式レポートにギルジャス＝アレクサンダーの復帰見通しは示されていない。",
+   "summaryEn": "Thunder guard Shai Gilgeous-Alexander (right ankle sprain) will miss Sunday's game at the Rockets (Monday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 26). Alex Caruso (left ankle soreness) and Isaiah Hartenstein (low back soreness) are also out, with nine Thunder players sidelined in all, including Chet Holmgren (right knee injury recovery), Jalen Williams (left ankle surgery), Cason Wallace (left shoulder surgery), Ajay Mitchell (torn ACL and MCL in his left knee), Thomas Sorber (right knee surgery) and Jaylin Williams (illness). The official report does not give a return outlook for Gilgeous-Alexander.",
+   "roomHeads": {
+    "OKC": "シェイ・ギルジャス＝アレクサンダー、28日（月）ロケッツ戦は右足首捻挫で欠場へ／アレックス・カルーソ、アイザイア・ハーテンシュタインら計9人が欠場"
+   },
+   "roomHeadsEn": {
+    "OKC": "Shai Gilgeous-Alexander out Sunday at Rockets with right ankle sprain; Alex Caruso, Isaiah Hartenstein among nine Thunder players out"
+   }
+  },
+  {
    "id": "gh-20261227-jamison-battle-out-magic",
    "level": "official",
    "teams": [
@@ -3412,6 +3436,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T08:09:36+09:00",
+ "updatedAt": "2026-12-27T08:20:18+09:00",
  "version": 1
 }
