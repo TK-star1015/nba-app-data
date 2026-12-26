@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261227-jakob-poeltl-available-magic-right-oblique-strain",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ヤコブ・ポエルトル、27日（日）マジック戦は出場可能へ格上げ　右腹斜筋の肉離れで3試合欠場から復帰へ",
+   "headlineEn": "Jakob Poeltl upgraded to available Saturday at Magic, set to return from three-game absence with right oblique strain",
+   "date": "2026-12-27",
+   "time": "08:30",
+   "ts": "2026-12-27T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ラプターズのヤコブ・ポエルトルは、右腹斜筋の肉離れで出場微妙（クエスチョナブル）とされていた米土曜（日本時間27日日曜）のマジック戦について、出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後6時30分版）。ポエルトルは同箇所の負傷で直近3試合を欠場しており、この試合で復帰する見通しとなった。一方、スコッティ・バーンズ（右膝の肉離れ）、カワイ・レナード（左膝の手術）、トレイス・ジャクソン＝デイビス（左足首の捻挫）、ジェイミソン・バトル（左足首の捻挫）は欠場を続ける。",
+   "summaryEn": "Raptors center Jakob Poeltl, previously questionable with a right oblique strain, has been upgraded to available for Saturday's game at the Magic (Sunday JST) on the NBA's official injury report (6:30 p.m. ET edition, Dec. 26). Poeltl had missed Toronto's last three games with the injury and is set to return. Scottie Barnes (right knee strain), Kawhi Leonard (left knee surgery), Trayce Jackson-Davis (left ankle sprain) and Jamison Battle (left ankle sprain) remain out for Toronto.",
+   "roomHeads": {
+    "TOR": "ヤコブ・ポエルトル、27日（日）マジック戦は出場可能へ格上げ　右腹斜筋の肉離れで3試合欠場から復帰へ"
+   },
+   "roomHeadsEn": {
+    "TOR": "Jakob Poeltl upgraded to available Saturday at Magic, set to return from three-game absence with right oblique strain"
+   }
+  },
+  {
    "id": "gh-20261227-shai-gilgeous-alexander-out-rockets-right-ankle-sprain",
    "level": "official",
    "teams": [
@@ -3436,6 +3461,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T08:20:18+09:00",
+ "updatedAt": "2026-12-27T08:44:16+09:00",
  "version": 1
 }
