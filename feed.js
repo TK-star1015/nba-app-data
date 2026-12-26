@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-grayson-allen-out-hawks",
+   "level": "official",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "グレイソン・アレン、27日（日）ホークス戦は右膝の炎症で欠場へ格下げ",
+   "headlineEn": "Grayson Allen downgraded to out Saturday at Hawks with right knee inflammation",
+   "date": "2026-12-27",
+   "time": "04:00",
+   "ts": "2026-12-27T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_02_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ホーネッツのグレイソン・アレン（右膝の炎症）は、米土曜（日本時間27日日曜）のホークス戦について、出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月26日午後2時版）。コービー・ホワイト（左鼠径部の肉離れ）、コン・カニップル（左ハムストリングの肉離れ）、ムサ・ディアバテ（脳震盪のような症状）も欠場を続ける。公式レポートにアレンの復帰見通しは示されていない。",
+   "summaryEn": "Hornets guard Grayson Allen (right knee inflammation) has been downgraded from questionable to out for Saturday's game at the Hawks (Sunday JST) on the NBA's official injury report (2 p.m. ET edition, Dec. 26). Coby White (left groin strain), Kon Knueppel (left hamstring strain) and Moussa Diabate (concussion-like symptoms) also remain out for Charlotte. The official report does not give a return outlook for Allen.",
+   "roomHeads": {
+    "CHA": "グレイソン・アレン、27日（日）ホークス戦は右膝の炎症で欠場へ格下げ"
+   },
+   "roomHeadsEn": {
+    "CHA": "Grayson Allen downgraded to out Saturday at Hawks with right knee inflammation"
+   }
+  },
+  {
    "id": "gh-20261227-ayton-available-blazers",
    "level": "official",
    "teams": [
@@ -3535,6 +3560,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T02:39:18+09:00",
+ "updatedAt": "2026-12-27T04:04:04+09:00",
  "version": 1
 };
