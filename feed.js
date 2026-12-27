@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-will-riley-questionable-cavaliers-migraine-wizards-out",
+   "level": "official",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "ウィル・ライリー、28日（月）キャバリアーズ戦は偏頭痛で出場微妙／キーショーン・ジョージら4人は欠場継続",
+   "headlineEn": "Will Riley questionable Monday vs. Cavaliers with migraine; Kyshawn George and three others remain out",
+   "date": "2026-12-28",
+   "time": "02:30",
+   "ts": "2026-12-28T02:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ウィザーズのウィル・ライリーは、偏頭痛のため米日曜（日本時間28日月曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月27日午後12時30分版）。キーショーン・ジョージ（右鼠径部の痛み）、ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靱帯の修復手術）は欠場を続ける。レポートにライリーの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Wizards forward Will Riley is newly listed as questionable for Sunday's game against the Cavaliers (Monday JST) due to a migraine on the NBA's official injury report (12:30 p.m. ET edition, Dec. 27). Kyshawn George (right groin soreness), Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) remain out. The report gives no absence timeline or return outlook for Riley.",
+   "roomHeads": {
+    "WAS": "ウィル・ライリー、28日（月）キャバリアーズ戦は偏頭痛で出場微妙／キーショーン・ジョージら4人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "WAS": "Will Riley questionable Monday vs. Cavaliers with migraine; Kyshawn George and three others remain out"
+   }
+  },
+  {
    "id": "gh-20261228-luka-doncic-doubtful-grizzlies-right-quad-contusion",
    "level": "official",
    "teams": [
@@ -3464,6 +3489,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T01:56:21+09:00",
+ "updatedAt": "2026-12-28T02:35:45+09:00",
  "version": 1
 };
