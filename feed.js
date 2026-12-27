@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261227-stephen-curry-right-elbow-headed-right-direction",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、右肘は「いい方向に向かっている」　治るまで出場を続ける意向",
+      "headlineEn": "Stephen Curry says right elbow is headed in right direction, will keep playing through it while it heals",
+      "date": "2026-12-27",
+      "time": "13:59",
+      "ts": "2026-12-27T13:59:09+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-curry-green-kerr-davis.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ウォリアーズのステフィン・カリーは、右肘の負傷について「いい方向に向かっている」と語った。回復にどれくらいかかるかは分からないとしつつ、治るまで出場を続けると述べた。カリーは米金曜（日本時間26日土曜）のナゲッツ戦に30分出場して23得点を記録した。",
+      "summaryEn": "Warriors star Stephen Curry said his right elbow injury is headed in the right direction. He said he does not know how long it will take to heal, but that he will keep playing through it while it heals. Curry played 30 minutes and scored 23 points in Friday's game against Denver (Saturday JST)."
+    },
+    {
       "id": "gh-20261227-cooper-flagg-youngest-40-points-15-assists",
       "level": "reported",
       "teams": [
@@ -3419,7 +3439,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T13:21:52+09:00",
+  "updatedAt": "2026-12-27T14:06:11+09:00",
   "version": 1
-}
-;
+};
