@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261227-marshall-biberovic-available-suns-lawal-out",
+   "level": "official",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "ナジ・マーシャルとタリク・ビベロビッチ、27日（日）サンズ戦は出場可能に　右肩のスティンガー／右かかとの滑液包炎、トビ・ラワルは欠場確定",
+   "headlineEn": "Naji Marshall and Tarik Biberovic available Saturday vs. Suns; Tobi Lawal ruled out",
+   "date": "2026-12-27",
+   "time": "09:15",
+   "ts": "2026-12-27T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "マーベリックスのナジ・マーシャル（右肩のスティンガー）とタリク・ビベロビッチ（右かかとの滑液包炎）は、出場見込み（プロバブル）とされていた米土曜（日本時間27日日曜）のサンズ戦について、出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後7時15分版）。トビ・ラワル（右足首のインピンジメント）は出場困難（ダウトフル）から欠場確定となり、カイリー・アービング、デレック・ライブリー2世、P.J.・ワシントン、ジェット・ハワードも欠場を続ける。レポートにラワルの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Mavericks forward Naji Marshall (right shoulder stinger) and Tarik Biberovic (right heel bursitis), previously probable, have been upgraded to available for Saturday's game against the Suns (Sunday JST) on the NBA's official injury report (7:15 p.m. ET edition, Dec. 26). Tobi Lawal (right ankle impingement) was downgraded from doubtful to out, while Kyrie Irving, Dereck Lively II, P.J. Washington and Jett Howard also remain out. The report gives no absence timeline or return outlook for Lawal.",
+   "roomHeads": {
+    "DAL": "ナジ・マーシャルとタリク・ビベロビッチ、27日（日）サンズ戦は出場可能に　右肩のスティンガー／右かかとの滑液包炎、トビ・ラワルは欠場確定"
+   },
+   "roomHeadsEn": {
+    "DAL": "Naji Marshall and Tarik Biberovic available Saturday vs. Suns; Tobi Lawal ruled out"
+   }
+  },
+  {
    "id": "gh-20261227-collin-gillespie-available-mavericks",
    "level": "official",
    "teams": [
@@ -3553,6 +3578,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T09:22:03+09:00",
+ "updatedAt": "2026-12-27T09:24:27+09:00",
  "version": 1
 }
