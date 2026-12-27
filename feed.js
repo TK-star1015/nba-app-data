@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "07:15",
+   "ts": "2026-12-28T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261228-will-riley-available-cavaliers-migraine",
+   "teams": [
+    "WAS"
+   ],
+   "minor": true,
+   "headline": "ウィル・ライリー、28日（月）キャバリアーズ戦は出場可能へ格上げ　偏頭痛から回復、前戦先発で24得点",
+   "headlineEn": "Will Riley upgraded to available Sunday vs. Cavaliers after migraine; scored 24 points as starter Saturday",
+   "summary": "ウィザーズのウィル・ライリー（偏頭痛）は、米日曜（日本時間28日月曜）のキャバリアーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時15分版）。ライリーは前日ブレイザーズ戦でキーショーン・ジョージの代わりに先発し、シーズンハイの24得点を挙げていた。連戦2戦目のこの試合にも出場できる見通しとなった。",
+   "summaryEn": "Washington Wizards forward Will Riley (migraine) has been upgraded from questionable to available for Sunday's game against the Cavaliers (Monday JST) on the NBA's official injury report (5:15 p.m. ET edition, Dec. 27). Riley started in place of Kyshawn George against Portland on Saturday and scored a season-high 24 points. He is now expected to be available for the second night of the back-to-back.",
+   "roomHeads": {
+    "WAS": "ウィル・ライリー、28日（月）キャバリアーズ戦は出場可能へ格上げ　偏頭痛から回復、前戦先発で24得点"
+   },
+   "roomHeadsEn": {
+    "WAS": "Will Riley upgraded to available Sunday vs. Cavaliers after migraine; scored 24 points as starter Saturday"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "07:15",
+   "ts": "2026-12-28T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261228-tolu-smith-out-trail-blazers-left-knee-sprain",
+   "teams": [
+    "DET"
+   ],
+   "minor": true,
+   "headline": "トル・スミス、28日（月）ブレイザーズ戦は左膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に",
+   "headlineEn": "Tolu Smith ruled out Sunday vs. Trail Blazers with left knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins",
+   "summary": "ピストンズのトル・スミス（左膝の捻挫）は、米日曜（日本時間28日月曜）のブレイザーズ戦について出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時15分版）。スミスは前日ブルズ戦で24分出場し8得点・9リバウンドを記録していた。ジェイレン・デューレン（右ハムストリングの負傷管理）、ジョン・コリンズ（左足首の捻挫）、ケイド・カニングハム（右膝の腱障害）、トーリアン・プリンス（右膝の関節鏡手術）も欠場するため、ピストンズで健康なセンターはポール・リードのみとなった。レポートにスミスの離脱期間は示されていない。",
+   "summaryEn": "Detroit Pistons center Tolu Smith (left knee sprain) has been downgraded from questionable to out for Sunday's game against the Trail Blazers (Monday JST) on the NBA's official injury report (5:15 p.m. ET edition, Dec. 27). Smith played 24 minutes and had eight points and nine rebounds against Chicago on Saturday. With Jalen Duren (right hamstring injury management), John Collins (left ankle sprain), Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) also out, Paul Reed is left as Detroit's lone healthy center. The report gives no timetable for Smith's absence.",
+   "roomHeads": {
+    "DET": "トル・スミス、28日（月）ブレイザーズ戦は左膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に"
+   },
+   "roomHeadsEn": {
+    "DET": "Tolu Smith ruled out Sunday vs. Trail Blazers with left knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "06:15",
    "ts": "2026-12-28T06:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3596,6 +3646,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T06:27:39+09:00",
+ "updatedAt": "2026-12-28T07:19:14+09:00",
  "version": 1
 };
