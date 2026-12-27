@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T07:30:00+09:00",
- "edition": "2026-12-27_05_30PM",
+ "updatedAt": "2026-12-28T08:00:00+09:00",
+ "edition": "2026-12-27_06_00PM",
  "teams": {
   "OKC": [
    {
@@ -547,14 +547,6 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ステフォン・キャッスル",
-    "nameEn": "Stephon Castle",
-    "status": "Questionable",
-    "reason": "Right Biceps Contusion",
-    "reasonJa": "右上腕二頭筋の打撲",
-    "lastSeen": "2026-12-28"
    }
   ],
   "POR": [
@@ -604,8 +596,8 @@
     "name": "ジェイレン・デューレン",
     "nameEn": "Jalen Duren",
     "status": "Out",
-    "reason": "Right Hamstring Injury",
-    "reasonJa": "右ハムストリングの負傷",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-28",
     "outlook": "右ハムストリングの負傷でデイ・トゥ・デイ、復帰は12月30日頃の見通し（ESPN推定）",
     "outlookEn": "Day-to-day with a right hamstring injury; expected back around Dec. 30 (ESPN estimate)"
@@ -742,8 +734,8 @@
     "name": "ドンテ・ディビンチェンゾ",
     "nameEn": "Donte DiVincenzo",
     "status": "Out",
-    "reason": "Right Achilles Injury Management",
-    "reasonJa": "右アキレス腱の負傷（経過観察）",
+    "reason": "Right Achilles Injury",
+    "reasonJa": "右アキレス腱の負傷",
     "lastSeen": "2026-12-28"
    },
    {
