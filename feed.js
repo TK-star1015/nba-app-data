@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261227-cooper-flagg-youngest-40-points-15-assists",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、41得点・15アシストでNBA史上最年少の40得点＆15アシスト達成　マーベリックスはサンズに勝利",
+      "headlineEn": "Cooper Flagg becomes youngest in NBA history with 40 points and 15 assists in a game, leading Mavericks past Suns",
+      "date": "2026-12-27",
+      "time": "13:07",
+      "ts": "2026-12-27T13:07:59+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "クーパー・フラッグはサンズ戦で41得点・7リバウンド・15アシストを記録し、1試合で40得点以上と15アシスト以上を同時に達成したNBA史上最年少の選手となった。マーベリックスは117対109でサンズに勝利した。",
+      "summaryEn": "Cooper Flagg recorded 41 points, seven rebounds and 15 assists against the Suns, becoming the youngest player in NBA history with at least 40 points and 15 assists in a game. The Mavericks beat the Suns 117-109."
+    },
+    {
       "id": "gh-20261227-michael-porter-jr-noncommittal-pelicans-fa-future-scotto",
       "level": "rumor",
       "teams": [
@@ -3400,7 +3419,7 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T12:50:51+09:00",
+  "updatedAt": "2026-12-27T13:21:52+09:00",
   "version": 1
 }
 ;
