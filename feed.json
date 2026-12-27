@@ -1,6 +1,81 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "06:15",
+   "ts": "2026-12-28T06:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261228-ingram-garland-beal-out-76ers-baba-miller-questionable",
+   "teams": [
+    "LAC"
+   ],
+   "minor": false,
+   "headline": "ブランドン・イングラム、28日（月）76ers戦は欠場へ　右足／かかとの負傷管理、連戦2戦目／ダリウス・ガーランド、ブラッドリー・ビールらも欠場継続、ババ・ミラーは出場微妙",
+   "headlineEn": "Brandon Ingram out Sunday vs. 76ers for right foot/heel injury management on second night of back-to-back; Darius Garland, Bradley Beal and others remain out, Baba Miller questionable",
+   "summary": "クリッパーズのブランドン・イングラム（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）の76ers戦を欠場する（NBA公式インジャリーレポート米東部時間12月27日午後4時15分版）。前日グリズリーズ戦で19得点を挙げた連戦2戦目に当たり、ダリウス・ガーランド（左足首の捻挫）、ブラッドリー・ビール（右膝の負傷管理、復帰は12月31日頃の見通し・ESPN推定）、アイザイア・ジャクソン（体調不良）、ジョーダン・ミラー（左回旋筋腱板の手術、回復は予定より早くコート上での練習を開始）も欠場を続ける。ババ・ミラー（右足の炎症・痛み）は出場微妙（クエスチョナブル）とされた。",
+   "summaryEn": "Los Angeles Clippers forward Brandon Ingram (right foot/heel injury management) will miss Sunday's game against the 76ers (Monday JST) on the NBA's official injury report (4:15 p.m. ET edition, Dec. 27), the second night of a back-to-back after he scored 19 points against Memphis on Saturday. Darius Garland (left ankle sprain), Bradley Beal (right knee injury management, expected back around Dec. 31 per ESPN estimate), Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery, recovering ahead of schedule and back to on-court work) also remain out. Baba Miller (right foot inflammation/soreness) is questionable.",
+   "roomHeads": {
+    "LAC": "ブランドン・イングラム、28日（月）76ers戦は欠場へ　右足／かかとの負傷管理、連戦2戦目／ダリウス・ガーランド、ブラッドリー・ビールらも欠場継続、ババ・ミラーは出場微妙"
+   },
+   "roomHeadsEn": {
+    "LAC": "Brandon Ingram out Sunday vs. 76ers for right foot/heel injury management on second night of back-to-back; Darius Garland, Bradley Beal and others remain out, Baba Miller questionable"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "06:15",
+   "ts": "2026-12-28T06:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261228-barnes-kawhi-jackson-davis-out-pelicans-battle-questionable",
+   "teams": [
+    "TOR"
+   ],
+   "minor": false,
+   "headline": "スコッティ・バーンズ、29日（火）ペリカンズ戦も欠場へ　右膝の肉離れ、最速復帰とされた試合にも間に合わず／カワイ・レナード、トレイス・ジャクソン＝デイビスも欠場継続、ジェイミソン・バトルは出場微妙へ格上げ",
+   "headlineEn": "Scottie Barnes to miss Monday vs. Pelicans with right knee strain, missing earliest targeted return game; Kawhi Leonard and Trayce Jackson-Davis remain out, Jamison Battle upgraded to questionable",
+   "summary": "ラプターズのスコッティ・バーンズ（右膝の肉離れ）は、米月曜（日本時間29日火曜）のペリカンズ戦も欠場する（NBA公式インジャリーレポート米東部時間12月27日午後4時15分版）。12月20日報道では少なくとも1週間離脱し、最速でこのペリカンズ戦に復帰する見通しだったが間に合わず、新たな復帰見通しは示されていない。カワイ・レナード（左膝の手術、少なくとも2か月離脱）とトレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）も欠場を続け、ジェイミソン・バトル（左足首の捻挫）は前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。",
+   "summaryEn": "Toronto Raptors forward Scottie Barnes (right knee strain) will also miss Monday's game against the Pelicans (Tuesday JST) on the NBA's official injury report (4:15 p.m. ET edition, Dec. 27). Reporting on Dec. 20 had him out at least one week with this Pelicans game as his earliest possible return, but he will not make it back and no new timetable has been given. Kawhi Leonard (left knee surgery, out at least two months) and Trayce Jackson-Davis (left ankle sprain, week-to-week) also remain out, while Jamison Battle (left ankle sprain) has been upgraded to questionable after missing the previous game.",
+   "roomHeads": {
+    "TOR": "スコッティ・バーンズ、29日（火）ペリカンズ戦も欠場へ　右膝の肉離れ、最速復帰とされた試合にも間に合わず／カワイ・レナード、トレイス・ジャクソン＝デイビスも欠場継続、ジェイミソン・バトルは出場微妙へ格上げ"
+   },
+   "roomHeadsEn": {
+    "TOR": "Scottie Barnes to miss Monday vs. Pelicans with right knee strain, missing earliest targeted return game; Kawhi Leonard and Trayce Jackson-Davis remain out, Jamison Battle upgraded to questionable"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "06:15",
+   "ts": "2026-12-28T06:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "id": "gh-20261228-shamet-available-nets-calf-strain",
+   "teams": [
+    "NYK"
+   ],
+   "minor": true,
+   "headline": "ランドリー・シャメット、28日（月）ネッツ戦は出場可能へ格上げ　右ふくらはぎの肉離れから復帰へ",
+   "headlineEn": "Landry Shamet upgraded to available Sunday vs. Nets, set to return from right calf strain",
+   "summary": "ニックスのランドリー・シャメット（右ふくらはぎの肉離れ）は、米日曜（日本時間28日月曜）のネッツ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後4時15分版）。シャメットは12月16日から欠場が続いていたが、オンコートでのバスケットボール活動を許可されたと報じられていた。今季27試合で平均11.6得点を記録している。",
+   "summaryEn": "New York Knicks guard Landry Shamet (right calf strain) has been upgraded from questionable to available for Sunday's game against the Nets (Monday JST) on the NBA's official injury report (4:15 p.m. ET edition, Dec. 27). Shamet had been sidelined since Dec. 16 but was reported to have been cleared for on-court basketball activities. He is averaging 11.6 points over 27 games this season.",
+   "roomHeads": {
+    "NYK": "ランドリー・シャメット、28日（月）ネッツ戦は出場可能へ格上げ　右ふくらはぎの肉離れから復帰へ"
+   },
+   "roomHeadsEn": {
+    "NYK": "Landry Shamet upgraded to available Sunday vs. Nets, set to return from right calf strain"
+   }
+  },
+  {
    "id": "gh-20261228-lebron-james-out-clippers-low-back-sciatica",
    "level": "official",
    "teams": [
@@ -3521,6 +3596,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T06:09:32+09:00",
+ "updatedAt": "2026-12-28T06:27:39+09:00",
  "version": 1
 }
