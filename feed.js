@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-collin-gillespie-available-mavericks",
+   "level": "official",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "コリン・ギレスピー、27日（日）マーベリックス戦は出場可能へ格上げ　右足首の捻挫から5試合欠場を経て復帰へ",
+   "headlineEn": "Collin Gillespie upgraded to available Saturday at Mavericks; set to return from right ankle sprain after five games missed",
+   "date": "2026-12-27",
+   "time": "09:00",
+   "ts": "2026-12-27T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンズのコリン・ギレスピー（右足首の捻挫）は、出場微妙とされていた米土曜（日本時間27日日曜）のマーベリックス戦について、出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後7時版）。ギレスピーは12月14日のホークス戦で右足首を捻挫して以来5試合を欠場しており、この試合で復帰する見込みとなった。ディロン・ブルックス（左膝腱の張り）、コア・ピート（左足首の骨浮腫）、マーク・ウィリアムズ（左肩の手術）は欠場を続ける。",
+   "summaryEn": "Suns guard Collin Gillespie (right ankle sprain), previously questionable, has been upgraded to available for Saturday's game at the Mavericks (Sunday JST) on the NBA's official injury report (7:00 p.m. ET edition, Dec. 26). Gillespie has missed five games since spraining his right ankle on Dec. 14 against the Hawks and is set to return. Dillon Brooks (left knee tendon strain), Koa Peat (left ankle bony edema) and Mark Williams (left shoulder surgery) remain out.",
+   "roomHeads": {
+    "PHX": "コリン・ギレスピー、27日（日）マーベリックス戦は出場可能へ格上げ　右足首の捻挫から5試合欠場を経て復帰へ"
+   },
+   "roomHeadsEn": {
+    "PHX": "Collin Gillespie upgraded to available Saturday at Mavericks; set to return from right ankle sprain after five games missed"
+   }
+  },
+  {
    "id": "gh-20261227-caleb-wilson-noa-essengue-available-pistons",
    "level": "official",
    "teams": [
@@ -3486,6 +3511,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T08:49:19+09:00",
+ "updatedAt": "2026-12-27T09:08:47+09:00",
  "version": 1
 };
