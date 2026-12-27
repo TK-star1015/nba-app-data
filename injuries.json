@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T09:00:00+09:00",
- "edition": "2026-12-26_07_00PM",
+ "updatedAt": "2026-12-27T09:15:00+09:00",
+ "edition": "2026-12-26_07_15PM",
  "teams": {
   "POR": [
    {
@@ -489,25 +489,9 @@
    {
     "name": "トビ・ラワル",
     "nameEn": "Tobi Lawal",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Ankle Impingement",
     "reasonJa": "右足首のインピンジメント",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ナジ・マーシャル",
-    "nameEn": "Naji Marshall",
-    "status": "Probable",
-    "reason": "Right Shoulder Stinger",
-    "reasonJa": "右肩のスティンガー（神経の痛み）",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "タリク・ビベロビッチ",
-    "nameEn": "Tarik Biberovic",
-    "status": "Probable",
-    "reason": "Right Heel Bursitis",
-    "reasonJa": "右かかとの滑液包炎",
     "lastSeen": "2026-12-27"
    }
   ],
