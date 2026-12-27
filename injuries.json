@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T02:30:00+09:00",
- "edition": "2026-12-27_12_30PM",
+ "updatedAt": "2026-12-28T03:00:00+09:00",
+ "edition": "2026-12-27_01_00PM",
  "teams": {
   "OKC": [
    {
@@ -105,6 +105,34 @@
     "lastSeen": "2026-12-28"
    }
   ],
+  "BKN": [
+   {
+    "name": "ミケル・ブラウンJr.",
+    "nameEn": "Mikel Brown Jr.",
+    "status": "Out",
+    "reason": "Back, Injury Management",
+    "reasonJa": "背中の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-28",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "トレイ・マーフィー",
+    "nameEn": "Trey Murphy III",
+    "status": "Out",
+    "reason": "Bilateral Patellar Tendinopathy",
+    "reasonJa": "両膝蓋腱の腱障害",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "NYK": [
    {
     "name": "マイルズ・マクブライド",
@@ -128,6 +156,50 @@
     "status": "Questionable",
     "reason": "Right Calf Strain",
     "reasonJa": "右ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-28"
+   }
+  ],
+  "CHA": [
+   {
+    "name": "コービー・ホワイト",
+    "nameEn": "Coby White",
+    "status": "Out",
+    "reason": "Left Groin Strain",
+    "reasonJa": "左鼠径部の肉離れ",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "グレイソン・アレン",
+    "nameEn": "Grayson Allen",
+    "status": "Out",
+    "reason": "Right Knee Inflammation",
+    "reasonJa": "右膝の炎症",
+    "lastSeen": "2026-12-27"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-28",
+    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月29日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 29 (ESPN estimate)"
+   },
+   {
+    "name": "ムサ・ディアバテ",
+    "nameEn": "Moussa Diabate",
+    "status": "Out",
+    "reason": "Concussion-like symptoms",
+    "reasonJa": "脳震盪のような症状",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ナズ・リード",
+    "nameEn": "Naz Reid",
+    "status": "Out",
+    "reason": "Right Patellar Tendinopathy",
+    "reasonJa": "右膝蓋腱の腱障害",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -256,6 +328,34 @@
     "status": "Questionable",
     "reason": "Left Hip soreness",
     "reasonJa": "左股関節の痛み",
+    "lastSeen": "2026-12-28"
+   }
+  ],
+  "UTA": [
+   {
+    "name": "ダリン・ピーターソン",
+    "nameEn": "Darryn Peterson",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2026-12-28",
+    "outlook": "右内転筋の肉離れで少なくともあと1週間欠場し、1週間後に再評価の見通し（12月27日報道）",
+    "outlookEn": "Out at least one more week with a right adductor strain; to be re-evaluated in one week (reported Dec. 27)"
+   },
+   {
+    "name": "ジョシュ・グリーン",
+    "nameEn": "Josh Green",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ユスフ・ヌルキッチ",
+    "nameEn": "Jusuf Nurkic",
+    "status": "Out",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -452,8 +552,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-28",
     "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）、復帰は1月18日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17); expected back around Jan. 18 (ESPN estimate)"
@@ -550,8 +650,8 @@
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Probable",
-    "reason": "Right Elbow Injury Management",
-    "reasonJa": "右肘の負傷（経過観察）",
+    "reason": "Right Elbow Injury",
+    "reasonJa": "右肘の負傷",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -604,8 +704,8 @@
     "name": "ジョエル・エンビード",
     "nameEn": "Joel Embiid",
     "status": "Doubtful",
-    "reason": "Left Ankle",
-    "reasonJa": "左足首の負傷",
+    "reason": "Left Ankle Sprain/Bone Bruise",
+    "reasonJa": "左足首の捻挫・骨挫傷",
     "lastSeen": "2026-12-28",
     "outlook": "左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価の見通し（12月21日報道）",
     "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
@@ -641,42 +741,6 @@
     "lastSeen": "2026-12-27",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   }
-  ],
-  "CHA": [
-   {
-    "name": "コービー・ホワイト",
-    "nameEn": "Coby White",
-    "status": "Out",
-    "reason": "Left Groin Strain",
-    "reasonJa": "左鼠径部の肉離れ",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "グレイソン・アレン",
-    "nameEn": "Grayson Allen",
-    "status": "Out",
-    "reason": "Right Knee Inflammation",
-    "reasonJa": "右膝の炎症",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "コン・カニップル",
-    "nameEn": "Kon Knueppel",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-27",
-    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月29日頃の見通し（ESPN推定）",
-    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 29 (ESPN estimate)"
-   },
-   {
-    "name": "ムサ・ディアバテ",
-    "nameEn": "Moussa Diabate",
-    "status": "Out",
-    "reason": "Concussion-Like Symptoms",
-    "reasonJa": "脳震盪のような症状",
-    "lastSeen": "2026-12-27"
    }
   ],
   "ATL": [
@@ -771,60 +835,6 @@
     "lastSeen": "2026-12-27",
     "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価の見通し",
     "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January"
-   }
-  ],
-  "UTA": [
-   {
-    "name": "ダリン・ピーターソン",
-    "nameEn": "Darryn Peterson",
-    "status": "Out",
-    "reason": "Right Adductor Strain",
-    "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ジョシュ・グリーン",
-    "nameEn": "Josh Green",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ユスフ・ヌルキッチ",
-    "nameEn": "Jusuf Nurkic",
-    "status": "Out",
-    "reason": "Right Foot injury management",
-    "reasonJa": "右足の負傷（経過観察）",
-    "lastSeen": "2026-12-27"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "ミケル・ブラウンJr.",
-    "nameEn": "Mikel Brown Jr.",
-    "status": "Out",
-    "reason": "Back, Injury Management",
-    "reasonJa": "背中の負傷（経過観察）",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-27",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   },
-   {
-    "name": "トレイ・マーフィー",
-    "nameEn": "Trey Murphy III",
-    "status": "Out",
-    "reason": "Bilateral Patellar Tendinopathy",
-    "reasonJa": "両膝蓋腱の腱障害",
-    "lastSeen": "2026-12-22"
    }
   ],
   "TOR": [
