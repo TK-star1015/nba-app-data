@@ -25,19 +25,22 @@ window.NBA_FEED = {
    "teams": [
     "PHX"
    ],
-   "headline": "ライアン・ダン、マーベリックス戦で左足首を痛めてロッカールームへ　復帰可否は未定",
-   "headlineEn": "Ryan Dunn exits Saturday vs. Mavericks with left ankle injury, return uncertain",
+   "headline": "ライアン・ダン、マーベリックス戦で左足首を痛めて一時退場も試合に復帰",
+   "headlineEn": "Ryan Dunn returns to Saturday game vs. Mavericks after exiting with left ankle injury",
    "date": "2026-12-27",
-   "time": "10:40",
-   "ts": "2026-12-27T10:40:00+09:00",
    "sourceName": "RotoWire",
-   "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-injury-injures-ankle-vs-dallas-545659",
-   "reporter": "Ron Harrod Jr.",
+   "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-news-returns-to-saturdays-game-545665",
    "category": "怪我",
    "top": false,
    "minor": true,
-   "summary": "サンズのライアン・ダンは米土曜（日本時間27日日曜）のマーベリックス戦で左足首を痛めて大きく足を引きずりながらロッカールームへ下がったと報じられた。試合への復帰可否や診断は未発表。",
-   "summaryEn": "Suns forward Ryan Dunn exited Saturday's game against the Mavericks (Sunday JST) and limped badly to the locker room with a left ankle injury, according to Ron Harrod Jr. Whether he will return, and any diagnosis, had not been announced."
+   "summary": "サンズのライアン・ダンは米土曜（日本時間27日日曜）のマーベリックス戦で左足首を痛めて大きく足を引きずりながらロッカールームへ下がったが、その後試合に復帰したと中継で伝えられた。診断の詳細は未発表。",
+   "summaryEn": "Suns forward Ryan Dunn exited Saturday's game against the Mavericks (Sunday JST) and limped badly to the locker room with a left ankle injury, but later returned to the game, per the broadcast. No diagnosis details have been announced.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-injury-injures-ankle-vs-dallas-545659"
+    }
+   ]
   },
   {
    "id": "gh-20261227-kevin-porter-jr-will-not-return-raptors-right-hip",
@@ -3723,6 +3726,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T10:52:24+09:00",
+ "updatedAt": "2026-12-27T11:07:04+09:00",
  "version": 1
 };
