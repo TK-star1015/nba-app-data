@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T07:15:00+09:00",
- "edition": "2026-12-27_05_15PM",
+ "updatedAt": "2026-12-28T07:30:00+09:00",
+ "edition": "2026-12-27_05_30PM",
  "teams": {
   "OKC": [
    {
@@ -295,14 +295,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "復帰時期は未定で週単位の経過観察。本人は12月22日に数週間以内の復帰見通し、復帰は12月29日頃の見通し（ESPN推定）",
     "outlookEn": "No timetable to return and considered week-to-week; he said Dec. 22 he expects to return within a couple of weeks, expected back around Dec. 29 (ESPN estimate)"
-   },
-   {
-    "name": "ケビン・ポーターJr.",
-    "nameEn": "Kevin Porter Jr.",
-    "status": "Questionable",
-    "reason": "Right Hip soreness",
-    "reasonJa": "右股関節の痛み",
-    "lastSeen": "2026-12-28"
    }
   ],
   "UTA": [
