@@ -1,6 +1,57 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261228-gossip-jaylen-brown-miss-tatum",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "BOS"
+      ],
+      "headline": "ジェイレン・ブラウン、「ジェイソン・テイタムとプレーするのが恋しい？」に「そうは言わない。でも幸運を祈る」　ファン真っ二つ",
+      "headlineEn": "Jaylen Brown on missing Jayson Tatum: \"I wouldn't say that, but I wish him well\"",
+      "summary": "ANTAのイベントでファンに聞かれたブラウンは、短くそう答えた。映像が日曜に広がると、未練と見る声と当然の答えと見る声にファンの反応は分かれた。",
+      "summaryEn": "Asked by a fan at an ANTA event, Brown gave that brief answer. When the clip spread Sunday, fans split between seeing lingering resentment and a straightforward reply.",
+      "date": "2026-12-28",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/jaylen-brown-jayson-tatum-fans-react-2/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-flagg-kyrie-celebration",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、リバースレイアップ後の仕草をNBA公式がカイリー・アービングのセレブレーションと並べて投稿",
+      "headlineEn": "NBA pairs Cooper Flagg's reverse-layup gesture with Kyrie Irving's celebration",
+      "summary": "フラッグはサンズ戦の第3クォーターにリバースレイアップを決め、右手を口元へ持っていった。NBA公式は翌朝、アービングの映像と並べた編集を投稿した。",
+      "summaryEn": "Flagg brought his right hand to his mouth after a third-quarter reverse layup against Phoenix. The next morning, the NBA posted the play beside a clip of Irving's celebration.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T02:16:00+09:00",
+      "sourceName": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/cooper-flagg-reverse-layup-kyrie-irving-celebration-mavericks-suns/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-angel-reese-clapback",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "エンジェル・リース、批判コメントに「オールスター3回、オールWNBA、DPOY」と実績並べて即反撃",
+      "headlineEn": "Angel Reese claps back at critic: \"3x All-Star, All-WNBA and DPOY\"",
+      "summary": "背番号5の選手を紹介する動画で実力を疑問視されたリースは、自身の実績を並べて反撃し、相手はすぐに撤回した。前日はマジック戦でウェンデル・カーターJr.を応援し、背番号34入りのバッグ姿を投稿していた。",
+      "summaryEn": "Questioned in the comments of a No. 5 jersey video, Reese listed her honors in reply and the critic quickly backtracked. The day before, she had cheered on Wendell Carter Jr. at the Magic game with a sparkling No. 34 handbag.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T15:30:42+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-yeah-i-m-super-a-angel-reese-makes-fan-eat-crow-immediately-with-loaded-resume-flex",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261228-pistons-linked-irving-herro-murray-cam-johnson-scotto",
       "level": "rumor",
       "teams": [
@@ -3699,6 +3750,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-28T05:22:00+09:00",
+  "updatedAt": "2026-12-28T05:24:03+09:00",
   "version": 1
 };
