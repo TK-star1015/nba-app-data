@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "08:00",
+   "ts": "2026-12-28T08:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_06_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-stephon-castle-available-hawks-right-biceps",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ステフォン・キャッスル、28日（月）ホークス戦は出場可能へ格上げ　右上腕二頭筋の打撲、試合開始1時間前の公式レポートで出場可能に／ビクター・ウェンバンヤマ、ディアロン・フォックスらは欠場継続",
+   "headlineEn": "Stephon Castle upgraded to available Sunday vs. Hawks one hour before tip after late addition as questionable with right biceps contusion; Victor Wembanyama and De'Aaron Fox remain out",
+   "summary": "スパーズのステフォン・キャッスル（右上腕二頭筋の打撲）は、米日曜（日本時間28日月曜）のホークス戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後6時版、試合開始1時間前）。キャッスルは同日午後に右上腕二頭筋の打撲で出場微妙として直前追加されていた。ビクター・ウェンバンヤマ（左足首捻挫）、ディアロン・フォックスとケルドン・ジョンソン（ともに右ハムストリングの肉離れ）、ジョーダン・マクラフリン（体調不良）は欠場を続けるため、キャッスルの出場可否が注目されていた。",
+   "summaryEn": "San Antonio Spurs guard Stephon Castle (right biceps contusion) has been upgraded from questionable to available for Sunday's game against the Hawks (Monday JST) on the NBA's official injury report (6 p.m. ET edition, Dec. 27, one hour before tip-off). Castle had been a late addition to the report that afternoon as questionable with the contusion. His availability had been in focus with Victor Wembanyama (left ankle sprain), De'Aaron Fox and Keldon Johnson (both right hamstring strains) and Jordan McLaughlin (illness) all remaining out.",
+   "roomHeads": {
+    "SAS": "ステフォン・キャッスル、28日（月）ホークス戦は出場可能へ格上げ　右上腕二頭筋の打撲、試合開始1時間前の公式レポートで出場可能に／ビクター・ウェンバンヤマ、ディアロン・フォックスらは欠場継続"
+   },
+   "roomHeadsEn": {
+    "SAS": "Stephon Castle upgraded to available Sunday vs. Hawks one hour before tip after late addition as questionable with right biceps contusion; Victor Wembanyama and De'Aaron Fox remain out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "07:30",
    "ts": "2026-12-28T07:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3671,6 +3696,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T07:44:30+09:00",
+ "updatedAt": "2026-12-28T08:05:43+09:00",
  "version": 1
 };
