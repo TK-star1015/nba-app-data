@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261227-michael-porter-jr-noncommittal-pelicans-fa-future-scotto",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マイケル・ポーターJr.、ペリカンズでのFAの将来は明言せず「一日一日、チームの化学反応を見ながら」",
+      "headlineEn": "Michael Porter Jr. noncommittal on Pelicans free-agency future, taking it day by day",
+      "date": "2026-12-27",
+      "time": "12:10",
+      "ts": "2026-12-27T12:10:01+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5mnmdfl6k2p",
+      "reporter": "Michael Scotto",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "マイケル・ポーターJr.は、ペリカンズでのフリーエージェントとしての将来について明言を避けた。一日一日、グループが化学反応を生めるかを見ながら進めるとし、今はチームの結束を高めることに集中していると語った。",
+      "summaryEn": "Michael Porter Jr. was noncommittal about his free-agency future with the Pelicans. He said the team is taking it day by day to see if the group can develop chemistry, and that the focus right now is on gelling better as a group."
+    },
+    {
       "id": "gh-20261227-john-collins-will-not-return-bulls-left-ankle-sprain",
       "level": "reported",
       "teams": [
@@ -3372,6 +3392,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T12:05:54+09:00",
+  "updatedAt": "2026-12-27T12:21:12+09:00",
   "version": 1
 }
