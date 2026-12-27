@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
  "items": [
   {
@@ -977,6 +977,20 @@
    "teams": [
     "GSW",
     "WAS"
+   ]
+  },
+  {
+   "media": "MassLive",
+   "reporter": "Brian Robb",
+   "date": "2026-12-27",
+   "kind": "idea",
+   "titleJa": "セルティックス、期限前の大型補強は税金面で見送りか　2760万ドルのTPE使用も課税域入りの見込み",
+   "titleEn": "Celtics unlikely to make major deadline deal due to tax; using $27.6M TPE would push them into tax territory",
+   "summaryJa": "これは協議の報道ではなく、MassLiveのブライアン・ロブ記者の見立てとして、セルティックスはリピーター税のリセットを優先してきたため、東地区首位でも期限前に大きく使う可能性は低いとされている。2760万ドルのトレード例外枠を使えばサラリー合わせなしで選手を加えられるが、ほぼ確実に課税域に入るという。サム・ハウザーの1070万ドルの契約などを出せば1900万ドル級の選手を受け取れる計算だが、球団がハウザーを高く評価しているため可能性は低いとロブ記者はみている。",
+   "summaryEn": "This is MassLive writer Brian Robb's expectation rather than reporting of talks: having focused on getting below the tax line to reset the repeater tax, the Celtics are unlikely to spend big at the deadline even with the East's best record. Their $27.6 million traded player exception could add salary without matching, but using it would almost certainly push them into tax territory. Trading Sam Hauser's $10.7 million contract and small salaries could bring back a player in the $19 million range, but Robb believes that is unlikely because the front office values Hauser highly.",
+   "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-giannis-queta-trade-deadline-robinson-conley.html",
+   "teams": [
+    "BOS"
    ]
   }
  ]
