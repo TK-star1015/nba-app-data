@@ -1,6 +1,56 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-lebron-james-out-clippers-low-back-sciatica",
+   "level": "official",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズ、28日（月）クリッパーズ戦は欠場へ　腰・坐骨神経痛の管理、クリスマス戦出場の次戦で",
+   "headlineEn": "LeBron James out Sunday vs. Clippers for low back/sciatica management after playing on Christmas Day",
+   "date": "2026-12-28",
+   "time": "06:00",
+   "ts": "2026-12-28T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "76ersのレブロン・ジェームズは腰・坐骨神経痛の管理のため、米日曜（日本時間28日月曜）のクリッパーズ戦を欠場するとして新たに掲載された（NBA公式インジャリーレポート米東部時間12月27日午後4時版）。レブロンはクリスマスのレイカーズ戦に出場していたが、その前のロケッツ戦も同じ理由で欠場していた。ジョエル・エンビード（左足首の捻挫・骨挫傷）は出場困難（ダウトフル）、アリエル・ハクポーティ（右アキレス腱断裂）は欠場を続け、レポートにレブロンの復帰見通しは示されていない。",
+   "summaryEn": "76ers forward LeBron James was newly listed as out for Sunday's game against the Clippers (Monday JST) for low back/sciatica management on the NBA's official injury report (4:00 p.m. ET edition, Dec. 27). James played on Christmas Day against the Lakers after missing the previous game against Houston for the same reason. Joel Embiid (left ankle sprain/bone bruise) is doubtful and Ariel Hukporti (right Achilles tendon rupture) remains out, and the report gives no return outlook for James.",
+   "roomHeads": {
+    "PHI": "レブロン・ジェームズ、28日（月）クリッパーズ戦は欠場へ　腰・坐骨神経痛の管理、クリスマス戦出場の次戦で"
+   },
+   "roomHeadsEn": {
+    "PHI": "LeBron James out Sunday vs. Clippers for low back/sciatica management after playing on Christmas Day"
+   }
+  },
+  {
+   "id": "gh-20261228-kris-murray-scotty-pippen-jr-questionable-lakers-low-back",
+   "level": "official",
+   "teams": [
+    "MEM"
+   ],
+   "headline": "クリス・マレーとスコッティ・ピッペンJr.、28日（月）レイカーズ戦は腰の痛みで出場微妙／タイ・ジェロームら5人は欠場継続",
+   "headlineEn": "Kris Murray and Scotty Pippen Jr. questionable Sunday vs. Lakers with low back soreness; Ty Jerome among five Grizzlies still out",
+   "date": "2026-12-28",
+   "time": "06:00",
+   "ts": "2026-12-28T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_04_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "グリズリーズのクリス・マレーとスコッティ・ピッペンJr.はともに腰の痛みのため、米日曜（日本時間28日月曜）のレイカーズ戦は出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月27日午後4時版）。2人とも前日のクリッパーズ戦には出場していた。タイ・ジェローム（右ハムストリングの肉離れ、復帰は1月3日頃の見通し＝ESPN推定）、GGジャクソン（左第5中足骨の骨折）、カリム・ロペス（右ハムストリングの肉離れ、復帰は12月29日頃の見通し＝ESPN推定）、クインテン・ポスト（左足首の捻挫）、リッチー・ソーンダース（右膝の手術）は欠場を続ける。",
+   "summaryEn": "Grizzlies players Kris Murray and Scotty Pippen Jr. were newly listed as questionable for Sunday's game against the Lakers (Monday JST), both with low back soreness, on the NBA's official injury report (4:00 p.m. ET edition, Dec. 27). Both played Saturday against the Clippers. Ty Jerome (right hamstring strain; expected back around Jan. 3 per ESPN's estimate), GG Jackson (left fifth metatarsal fracture), Karim Lopez (right hamstring strain; expected back around Dec. 29 per ESPN's estimate), Quinten Post (left ankle sprain) and Richie Saunders (right knee surgery) remain out.",
+   "roomHeads": {
+    "MEM": "クリス・マレーとスコッティ・ピッペンJr.、28日（月）レイカーズ戦は腰の痛みで出場微妙／タイ・ジェロームら5人は欠場継続"
+   },
+   "roomHeadsEn": {
+    "MEM": "Kris Murray and Scotty Pippen Jr. questionable Sunday vs. Lakers with low back soreness; Ty Jerome among five Grizzlies still out"
+   }
+  },
+  {
    "id": "gh-20261228-feature-sixers-prediction-markets",
    "level": "feature",
    "category": "話題",
@@ -3471,6 +3521,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T06:08:08+09:00",
+ "updatedAt": "2026-12-28T06:09:32+09:00",
  "version": 1
 };
