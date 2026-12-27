@@ -162,8 +162,8 @@
    "category": "怪我",
    "top": false,
    "minor": false,
-   "summary": "マジックのケビン・ポーターJr.は、米日曜（日本時間28日月曜）のバックス戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月27日午前11時45分版、理由は左股関節の痛みと記載。前戦ラプターズ戦の途中退場時は右股関節の痛みと発表されていた）。マジックはパオロ・バンケロ（右足首の重い捻挫）、フランツ・ワグナー（左足首の捻挫）、ゴガ・ビターゼ（左大胸筋腱断裂）、ジョナサン・アイザック（左膝の負傷管理）、イザイヤ・ネルソン（左足首の負傷回復中）、ノア・ペンダ（右ハムストリング部分断裂）、ジェイス・リチャードソン（脳震盪プロトコル）の7人が欠場を続ける。一方バックスのカリス・ルバート（左膝蓋腱の腱障害、出場見込みから）とケレル・ウェア（左ハムストリングの痛み、出場微妙から）は出場可能へ格上げされ、マイルズ・ターナー（右内側側副靭帯の捻挫）らは欠場を続ける。",
-   "summaryEn": "Orlando Magic guard Kevin Porter Jr. is questionable for Sunday's game against the Bucks (Monday JST) on the NBA's official injury report (11:45 a.m. ET edition, Dec. 27), listed with left hip soreness after the team had announced right hip soreness when he exited the previous game against the Raptors. The Magic remain without Paolo Banchero (high right ankle sprain), Franz Wagner (left ankle sprain), Goga Bitadze (ruptured left pectoral tendon), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery), Noah Penda (partially torn right hamstring) and Jase Richardson (concussion protocol). For Milwaukee, Caris LeVert (left patellar tendinopathy, from probable) and Kel'el Ware (left hamstring soreness, from questionable) have been upgraded to available, while Myles Turner (right MCL sprain) and others remain out.",
+   "summary": "マジックのケビン・ポーターJr.は、米日曜（日本時間28日月曜）のバックス戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月27日午後1時45分版で、理由は右股関節の痛みに訂正された。前版では左股関節の痛みと記載されていたが、前戦ラプターズ戦の途中退場時は右股関節の痛みと発表されていた）。マジックはパオロ・バンケロ（右足首の重い捻挫）、フランツ・ワグナー（左足首の捻挫）、ゴガ・ビターゼ（左大胸筋腱断裂）、ジョナサン・アイザック（左膝の負傷管理）、イザイヤ・ネルソン（左足首の負傷回復中）、ノア・ペンダ（右ハムストリング部分断裂）、ジェイス・リチャードソン（脳震盪プロトコル）の7人が欠場を続ける。一方バックスのカリス・ルバート（左膝蓋腱の腱障害、出場見込みから）とケレル・ウェア（左ハムストリングの痛み、出場微妙から）は出場可能へ格上げされ、マイルズ・ターナー（右内側側副靭帯の捻挫）らは欠場を続ける。",
+   "summaryEn": "Orlando Magic guard Kevin Porter Jr. is questionable for Sunday's game against the Bucks (Monday JST) on the NBA's official injury report, with the reason corrected to right hip soreness in the 1:45 p.m. ET edition on Dec. 27 after the previous edition listed left hip soreness; the team had announced right hip soreness when he exited the previous game against the Raptors. The Magic remain without Paolo Banchero (high right ankle sprain), Franz Wagner (left ankle sprain), Goga Bitadze (ruptured left pectoral tendon), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery), Noah Penda (partially torn right hamstring) and Jase Richardson (concussion protocol). For Milwaukee, Caris LeVert (left patellar tendinopathy, from probable) and Kel'el Ware (left hamstring soreness, from questionable) have been upgraded to available, while Myles Turner (right MCL sprain) and others remain out.",
    "roomHeads": {
     "ORL": "ケビン・ポーターJr.、28日（月）バックス戦は出場微妙　前戦で股関節を痛めて途中退場／パオロ・バンケロとフランツ・ワグナーら7人は欠場継続",
     "MIL": "カリス・ルバートとケレル・ウェア、28日（月）マジック戦は出場可能へ格上げ　左膝蓋腱の腱障害／左ハムストリングの痛み"
@@ -3584,6 +3584,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T03:21:12+09:00",
+ "updatedAt": "2026-12-28T03:51:10+09:00",
  "version": 1
 }
