@@ -2,6 +2,99 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261225-jaylen-brown-anta-741-shams",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、中国ANTAと複数年提携　自身のブランド「741」の100%保有は維持とShams Charania記者",
+      "headlineEn": "Jaylen Brown signs multiyear partnership with ANTA to power his 741 brand, per Shams Charania",
+      "date": "2026-12-25",
+      "time": "02:44",
+      "ts": "2026-12-25T02:44:00+09:00",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/24/jaylen-brown-signs-multi-year-partnership-with-chinese-company-anta-to-power-his/93372911007/",
+      "reporter": "Shams Charania",
+      "category": "契約",
+      "top": false,
+      "summary": "76ersのジェイレン・ブラウンが、自身が所有するブランド「741」を世界展開するため、中国のANTAと複数年のパートナーシップ契約を結んだと、Shams Charania記者が報じた。2021年からスニーカー契約のない状態だったブラウンは、741の所有権100%を維持したまま、ANTAバスケットボールの最高イノベーション責任者にも就任するという。",
+      "summaryEn": "Philadelphia 76ers star Jaylen Brown has signed a multiyear partnership with Chinese company ANTA to power his independently owned brand, 741, globally, Shams Charania reported. Brown, who had been a sneaker free agent since 2021, maintains 100% ownership of 741 while assuming the role of ANTA Basketball's Chief Innovation Officer."
+    },
+    {
+      "id": "gh-20261225-bulls-waive-drew-peterson-scotto",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ブルズ、ドリュー・ピーターソンをウェイブ　ロスター枠が1つ空く",
+      "headlineEn": "Bulls waive Drew Peterson, opening a roster spot",
+      "date": "2026-12-25",
+      "time": "02:38",
+      "ts": "2026-12-25T02:38:41+09:00",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "シカゴ・ブルズがドリュー・ピーターソンをウェイブしたことが、NBA公式トランザクション記録で確認された（米12月24日付）。先にマイケル・スコット記者が報じていたとおり、これによりブルズのロスター枠が1つ空く。",
+      "summaryEn": "The Chicago Bulls waiving Drew Peterson has been confirmed in the NBA official transactions record (dated Dec. 24 ET). As Michael Scotto reported earlier, the move leaves Chicago with an open roster spot.",
+      "related": [
+        {
+          "label": "Michael Scotto (Bluesky)",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gmquaxak2w"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261225-demar-derozan-removed-himself-future-denver-haynes",
+      "level": "rumor",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デマー・デローザン、レイカーズ戦で自ら出場を取りやめ前半6分のみ　デンバーでの将来は不透明とヘインズ記者",
+      "headlineEn": "DeMar DeRozan removed himself from Lakers game after six first-half minutes; future in Denver in question, per Chris Haynes",
+      "date": "2026-12-25",
+      "time": "00:57",
+      "ts": "2026-12-25T00:57:26+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/haynes-derozans-future-in-denver-uncertain",
+      "reporter": "Chris Haynes",
+      "category": "トレード",
+      "top": false,
+      "summary": "ナゲッツのデマー・デローザンは24日（木）のレイカーズ戦で前半に6分だけ出場して自ら出場を取りやめたと、クリス・ヘインズ記者が報じた。ヘインズ記者はデンバーでの将来が不透明だと指摘しており、今季の平均出場時間20.7分はキャリア最少で、30分を下回るのはルーキーだった2009-10シーズン以来だという。 その後、デービッド・アデルマンHCは26日（土）のウォリアーズ戦前に、報道は「部分的に真実」で、デローザンは交代で下がって気持ちを落ち着かせるために戻ったのだと説明し、将来をめぐるフロントとの協議は続いているとした。デローザンについて「悪く言うことは何もない」とも述べた。 アデルマンHCは、デローザンがチームに残る道があるかについては明言を避け、「フロントが対応する」と述べた。",
+      "summaryEn": "Nuggets wing DeMar DeRozan removed himself from Thursday's win over the Lakers after playing only six minutes in the first half, Chris Haynes reported. Haynes noted DeRozan's future in Denver is in question; he is averaging a career-low 20.7 minutes per game, below 30 per night for the first time since his 2009-10 rookie season. Nuggets coach David Adelman later said before Friday's Christmas Day game against the Warriors that the story was \"partially true\": DeRozan was subbed out and went back to cool off, and discussions with the front office about his future are ongoing. Adelman added he has \"nothing ill to say about him.\" Adelman declined to say whether there is a path for DeRozan to remain with the team, saying the front office will handle it.",
+      "related": [
+        {
+          "label": "Heavy",
+          "url": "https://heavy.com/sports/nba/denver-nuggets/nuggets-david-adelman-demar-derozan-trade-report/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/david-adelman-addresses-demar-derozans-absence-says-front-office-will-handle-it.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261225-rss-sixers-notes-maxey-brown",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHI"
+      ],
+      "headline": "76ers、18勝5敗スタート後に直近7戦1勝6敗　タイリース・マクシーは「こんなにやられ続けた記憶がない」、ジェイレン・ブラウンは立て直しに楽観",
+      "headlineEn": "76ers 1-6 in last seven after 18-5 start; Tyrese Maxey frustrated, Jaylen Brown optimistic about turnaround",
+      "date": "2026-12-25",
+      "time": "00:06",
+      "ts": "2026-12-25T00:06:01+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-lebron-slump-maxey-brown-more.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "76ersは18勝5敗のスタート後、直近7戦で1勝6敗と崩れ、その間のネットレーティングはマイナス17.1で、未勝利のバックスをも下回った。タイリース・マクシーは自身のオフェンスの不調を認めつつ「こんなにやられ続けた記憶がない」と悔しさを口にし、ジェイレン・ブラウンは勝つ習慣とアイデンティティ作りには時間がかかるとしながら立て直しに楽観を示した。ディーン・ウェイドは「まだパニックモードではない」と語り、地元メディアのメールバッグではラバロン・フィロンJr.のトレード価値も検証されている。",
+      "summaryEn": "After an 18-5 start, the 76ers have gone 1-6 over their past seven games with a minus-17.1 net rating in that stretch, worse than the winless Bucks. Tyrese Maxey admitted he has been bad offensively and said he does not remember being blasted like this over and over, while Jaylen Brown expressed optimism about a turnaround, noting that winning habits and identity take time to build. Dean Wade said the team is not in panic mode yet, and a local mailbag also explored Labaron Philon Jr.'s trade value."
+    },
+    {
       "id": "gh-20261225-gossip-reaves-wishes-lebron-terrible-game",
       "level": "gossip",
       "teams": [
@@ -149,6 +242,23 @@
       "sourceName": "New York Post",
       "url": "https://nypost.com/2026/12/24/sports/josh-hart-says-it-all-after-karl-anthony-towns-agrees-to-220m-knicks-deal/",
       "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-durant-fires-back-2016-cavs",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "CLE"
+      ],
+      "headline": "ケビン・デュラント、2016年キャバリアーズ勢に反撃　「二度と笑ってシャンパンを飲む姿を見たくなかった」",
+      "headlineEn": "Kevin Durant fires back at 2016 Cavs: 'I never wanted to see them smile and drink champagne again'",
+      "summary": "ケビン・デュラントは、2016年のウォリアーズ移籍を語る元キャバリアーズ勢のポッドキャストを受け、Xで反撃した。ケビン・ラブら4人の名前を挙げ、「二度と笑ってシャンパンを飲む姿を見たくなかった」と投稿した。",
+      "summaryEn": "Kevin Durant fired back on X after former Cavaliers discussed his 2016 move to Golden State on a podcast. Naming Kevin Love and three others, he wrote that he never wanted to see them smile and drink champagne again.",
+      "date": "2026-12-25",
+      "sourceName": "Hoops Wire",
+      "url": "https://hoopswire.com/kevin-durant-fires-back-at-2016-cavs-i-never-wanted-to-see-them-smile-and-drink-champagne-ever-again/",
+      "genre": "ドロドロ",
       "top": false
     },
     {
