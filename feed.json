@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261228-victor-wembanyama-out-hawks-left-ankle-sprain",
+   "level": "official",
+   "teams": [
+    "SAS"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、28日（月）ホークス戦は欠場へ格下げ　左足首捻挫／ジョーダン・マクラフリンは体調不良で出場困難",
+   "headlineEn": "Victor Wembanyama downgraded to out Monday vs. Hawks with left ankle sprain; Jordan McLaughlin doubtful with illness",
+   "date": "2026-12-28",
+   "time": "03:15",
+   "ts": "2026-12-28T03:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "summary": "スパーズのビクター・ウェンバンヤマは、左足首の捻挫のため米日曜（日本時間28日月曜）のホークス戦を欠場するとして掲載された（NBA公式インジャリーレポート米東部時間12月27日午後1時15分版）。前版の出場困難（ダウトフル）から欠場（アウト）へ格下げされた。同じスパーズのジョーダン・マクラフリンも体調不良で出場困難として新たに掲載されており、レポートに両者の離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Spurs center Victor Wembanyama is listed as out for Sunday's game against the Hawks (Monday JST) with a left ankle sprain on the NBA's official injury report (1:15 p.m. ET edition, Dec. 27). He was downgraded from doubtful in the previous edition. Teammate Jordan McLaughlin was also newly listed as doubtful with an illness, and the report gives no absence timeline or return outlook for either player.",
+   "roomHeads": {
+    "SAS": "ビクター・ウェンバンヤマ、28日（月）ホークス戦は欠場へ格下げ　左足首捻挫／ジョーダン・マクラフリンは体調不良で出場困難"
+   },
+   "roomHeadsEn": {
+    "SAS": "Victor Wembanyama downgraded to out Monday vs. Hawks with left ankle sprain; Jordan McLaughlin doubtful with illness"
+   }
+  },
+  {
    "id": "gh-20261228-nolan-traore-out-knicks-right-hamstring",
    "level": "official",
    "teams": [
@@ -3559,6 +3584,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T03:06:32+09:00",
+ "updatedAt": "2026-12-28T03:21:12+09:00",
  "version": 1
 }
