@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "id": "gh-20261227-gossip-michael-porter-jr-unfried-food",
+      "level": "gossip",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マイケル・ポーターJr.、移籍先ニューオーリンズで「揚げ物じゃない食べ物が見つからない」と本音　ファンから総ツッコミ",
+      "headlineEn": "Michael Porter Jr. says he can't find unfried food in New Orleans, drawing fan backlash",
+      "summary": "シーズン途中のトレードで専属シェフもいなくなり、Uber Eatsで「揚げていない食べ物」を探すのが一番の適応の難しさだと語った。地元ファンからは「一番ダサい言い訳」など厳しい反応が相次いだ。",
+      "summaryEn": "Porter said losing his chef after the midseason trade and hunting for unfried food on Uber Eats has been his hardest adjustment. Fans fired back, calling it the lamest excuse ever.",
+      "date": "2026-12-27",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/nba-fans-torch-michael-porter-jr-complaining-new-orleans-life/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-jalen-williams-bape-tease",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイレン・ウィリアムズ、BAPEコラボスニーカーを前に復帰時期を笑ってはぐらかす　「今年プレーするかツアーか分からないでしょ」",
+      "headlineEn": "Jalen Williams playfully teases fans about his return in front of his BAPE sneakers",
+      "summary": "カスタムBAPEスニーカーを前にした動画で、今季プレーするのかツアーに出るのか周囲が分からないのが面白いと笑った。今季復帰するか直接聞かれても否定はしなかった。",
+      "summaryEn": "In a video behind his custom BAPE sneakers, Williams joked that nobody knows if he means playing this year or going on tour. Asked directly about returning this season, he did not say no.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T11:38:38+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jalen-williams-potential-injury-return/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261227-stephen-curry-right-elbow-headed-right-direction",
       "level": "reported",
       "teams": [
@@ -3439,6 +3472,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T14:06:11+09:00",
+  "updatedAt": "2026-12-27T17:24:10+09:00",
   "version": 1
 }
