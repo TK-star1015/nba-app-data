@@ -1,6 +1,56 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-nolan-traore-out-knicks-right-hamstring",
+   "level": "official",
+   "teams": [
+    "BKN"
+   ],
+   "headline": "ノーラン・トラオレ、28日（月）ニックス戦も欠場　右ハムストリングの肉離れ",
+   "headlineEn": "Nolan Traore remains out Monday vs. Knicks with right hamstring strain",
+   "date": "2026-12-28",
+   "time": "03:00",
+   "ts": "2026-12-28T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ネッツのノーラン・トラオレは、右ハムストリングの肉離れのため米日曜（日本時間28日月曜）のニックス戦も欠場するとして掲載された（NBA公式インジャリーレポート米東部時間12月27日午後1時版）。ステータスは欠場（アウト）と明記されている。レポートに離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Nets guard Nolan Traore is listed as out for Sunday's game against the Knicks (Monday JST) with a right hamstring strain on the NBA's official injury report (1:00 p.m. ET edition, Dec. 27). His status is listed as out. The report gives no absence timeline or return outlook.",
+   "roomHeads": {
+    "BKN": "ノーラン・トラオレ、28日（月）ニックス戦も欠場　右ハムストリングの肉離れ"
+   },
+   "roomHeadsEn": {
+    "BKN": "Nolan Traore remains out Monday vs. Knicks with right hamstring strain"
+   }
+  },
+  {
+   "id": "gh-20261228-darryn-peterson-josh-green-jusuf-nurkic-out-kings",
+   "level": "official",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ダリン・ピーターソンら3人、28日（月）キングス戦も欠場　ジョシュ・グリーンとユスフ・ヌルキッチも継続",
+   "headlineEn": "Darryn Peterson, Josh Green and Jusuf Nurkic remain out Monday vs. Kings",
+   "date": "2026-12-28",
+   "time": "03:00",
+   "ts": "2026-12-28T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ジャズのダリン・ピーターソン（右内転筋の肉離れ）、ジョシュ・グリーン（右足首の捻挫）、ユスフ・ヌルキッチ（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）のキングス戦も欠場するとして掲載された（NBA公式インジャリーレポート米東部時間12月27日午後1時版）。ピーターソンは少なくともあと1週間欠場し1週間後に再評価される見通しが報じられており、グリーンは練習への復帰が伝えられていたが同戦は欠場となる。レポート自体に3人の復帰見通しは示されていない。",
+   "summaryEn": "Jazz players Darryn Peterson (right adductor strain), Josh Green (right ankle sprain) and Jusuf Nurkic (right foot/heel injury management) are listed as out for Sunday's game against the Kings (Monday JST) on the NBA's official injury report (1:00 p.m. ET edition, Dec. 27). Peterson has been reported to miss at least one more week before being re-evaluated, and Green had returned to practice but will sit out this game. The report itself gives no return outlook for the three.",
+   "roomHeads": {
+    "UTA": "ダリン・ピーターソンら3人、28日（月）キングス戦も欠場　ジョシュ・グリーンとユスフ・ヌルキッチも継続"
+   },
+   "roomHeadsEn": {
+    "UTA": "Darryn Peterson, Josh Green and Jusuf Nurkic remain out Monday vs. Kings"
+   }
+  },
+  {
    "id": "gh-20261228-jordan-miller-ahead-schedule-shoulder-rehab-clippers",
    "level": "reported",
    "teams": [
@@ -3509,6 +3559,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T02:36:09+09:00",
+ "updatedAt": "2026-12-28T03:06:32+09:00",
  "version": 1
 };
