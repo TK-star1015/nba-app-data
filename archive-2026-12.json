@@ -2,6 +2,398 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261225-gossip-reaves-wishes-lebron-terrible-game",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "PHI"
+      ],
+      "headline": "オースティン・リーブス、クリスマスのレブロン・ジェームズ戦へ「ひどい試合をしてほしい」",
+      "headlineEn": "Austin Reaves hopes LeBron James has a 'terrible game' on Christmas",
+      "summary": "オースティン・リーブスは、クリスマスに元同僚レブロン・ジェームズと対戦することについて「見るのは美しいことだった。ひどい試合をしてほしい」と冗談交じりに語った。2人はレイカーズで5シーズン一緒にプレーした。",
+      "summaryEn": "Austin Reaves joked about facing former teammate LeBron James on Christmas, saying it was beautiful to watch him and hopefully he has a terrible game. The two spent five seasons together with the Lakers.",
+      "date": "2026-12-25",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/austin-reaves-playful-wish-lebron-james-christmas-showdown/783584",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-lamelo-ball-funeral-expenses-praise",
+      "level": "gossip",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ラメロ・ボール、殉職した警察署長の葬儀費用を負担したと報じられミネアポリス市長が称賛",
+      "headlineEn": "LaMelo Ball praised by Minneapolis mayor after reportedly covering police chief's funeral expenses",
+      "summary": "ケンドリック・パーキンスによると、ラメロ・ボールは勤務外で射殺された警察署長クレイグ・ベルの葬儀費用を負担したという。ミネアポリスのジェイコブ・フレイ市長はXで「真に親切な行い」と称賛した。ボール本人と遺族は公に確認していない。",
+      "summaryEn": "According to Kendrick Perkins, LaMelo Ball covered the funeral expenses of police chief Craig Bell, who was fatally shot while off duty. Minneapolis Mayor Jacob Frey praised the gesture on X, though Ball and Bell's family have not publicly confirmed it.",
+      "date": "2026-12-25",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/minnesota-timberwolves/lamelo-ball-minneapolis-mayor/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-draymond-green-vulgar-clippers-fan",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "LAC"
+      ],
+      "headline": "ドレイモンド・グリーン、クリッパーズファンに放送で拾われる暴言　「シャツをしまえ」",
+      "headlineEn": "Draymond Green caught on hot mic cursing out Clippers fan",
+      "summary": "クリッパーズ戦の終盤、ドレイモンド・グリーンが相手ファンに向けて繰り返し罵声を浴びせる声がテレビ放送のマイクに拾われた。ウォリアーズは109-114で敗れ、直近6試合で5敗目となった。",
+      "summaryEn": "Late in the loss to the Clippers, Draymond Green was caught on the broadcast mic repeatedly cursing at an opposing fan. Golden State fell 114-109, its fifth defeat in six games.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T09:03:15+09:00",
+      "sourceName": "Larry Brown Sports",
+      "url": "https://larrybrownsports.com/basketball/draymond-green-vulgar-clippers-fan/783617",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-towns-once-a-knick-post",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "カール＝アンソニー・タウンズ、契約延長報道の30分前に「一度ニックスなら、ずっとニックス」投稿",
+      "headlineEn": "Karl-Anthony Towns teased extension with 'Once a Knick, always a Knick' post",
+      "summary": "カール＝アンソニー・タウンズは4年2億2000万ドルの契約延長が報じられる約30分前、昨季ファイナル第5戦のユニホームに縫い込まれた「Once a Knick, always a Knick」の文字の写真を文章なしで投稿した。交渉は直近18時間で進み、タウンズはニューヨークに残って引退したい意向を示したと報じられている。",
+      "summaryEn": "About half an hour before his four-year, $220 million extension was reported, Karl-Anthony Towns posted a photo of the 'Once a Knick, always a Knick' stitching on his Finals Game 5 uniform, with no caption. Talks reportedly picked up in the previous 18 hours, with Towns wanting to stay in New York and retire a Knick.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/karl-anthony-towns-message-after-signing-220-million-knicks-contract/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-mike-brown-right-tone-knicks",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイク・ブラウン監督、不調ニックスへの声かけに苦心　「希望を与えながら現実も伝える」",
+      "headlineEn": "Mike Brown searching for right tone amid Knicks' slide",
+      "summary": "直近12試合で9敗と苦しむニックスのマイク・ブラウン監督は、選手への伝え方について「難しい」と明かした。怒りを爆発させたくなる時もあるがタイミングが大事だとし、希望を与えながら現実も伝えることを意識していると語った。ロッカールームは敗戦の痛みを感じつつ、練習では全員が集中しているとも述べた。",
+      "summaryEn": "With the Knicks having lost nine of 12, coach Mike Brown admitted finding the right tone with his players is challenging. He said there are times he wants to go off the deep end, but timing matters, and he tries to give them hope while keeping it real. The locker room hurts after losses, he added, yet everyone stays attentive in practice.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/mike-brown-trying-to-find-right-tone-during-challenging-knicks-stretch/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-magic-big-give-family",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "オーランド・マジック、18年続く「ビッグ・ギブ」で地元母子家庭にクリスマスのサプライズ",
+      "headlineEn": "Magic surprise local family in 18th annual 'Big Give'",
+      "summary": "オーランド・マジックはホーネッツ戦のハーフタイムに、18年連続となる慈善企画「ビッグ・ギブ」で小児がん・血液疾患専門の看護師である母親と2人の子どもを招待し、コートサイド席や55インチテレビ、Nintendo Switchなどを贈った。パートナー企業からも計1万5000ドルの小切手や2500ドルのギフトカードなどが渡された。",
+      "summaryEn": "At halftime of the Hornets game, the Orlando Magic held their 18th straight 'Big Give,' hosting a pediatric cancer and blood-disease nurse and her two children with courtside seats, a 55-inch TV, a Nintendo Switch and more. Partners added $15,000 in checks and a $2,500 gift card, among other gifts.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T14:23:54+09:00",
+      "sourceName": "Florida Sports Report",
+      "url": "https://www.floridasportsreport.com/2026/12/25/orlando-magic-provide-holiday-surprise-for-local-family-during-big-give-2026-12-23/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-wembanyama-street-dribble-trend",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ビクター・ウェンバンヤマ、ニューヨークの路上でバズり中のドリブル芸に参戦　深く沈んで股下クロスオーバー",
+      "headlineEn": "Victor Wembanyama joins viral street dribble trend in New York",
+      "summary": "スパーズのビクター・ウェンバンヤマが、ニューヨークのチーム宿舎前でクリエイターのバズり中のドリブル芸「シフトモギング」に参加し、膝が地面につきそうなほど深く沈んで股下クロスオーバーを披露した。カーター・ブライアントも加わり、動画はSNSで拡散した。",
+      "summaryEn": "Spurs star Victor Wembanyama joined a viral street dribble trend outside the team hotel in New York, dropping into a deep lunge for a between-the-legs crossover. Carter Bryant joined in too, and the clip spread quickly online.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T22:02:02+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/victor_wembanyama_drops_low_to_join_viral_street_dribble_trend_in_new_york/s1_127_44758901",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-jalen-williams-bape-christmas-gift",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイレン・ウィリアムズ、チーム全員にBAPE特注スニーカーをクリスマスプレゼント　日本旅行がきっかけ",
+      "headlineEn": "Jalen Williams gifts teammates custom BAPE sneakers for Christmas",
+      "summary": "サンダーのジェイレン・ウィリアムズが、日本のファッションブランドBAPEと作ったチーム特注のBAPE STAを、クリスマスにチームメイト全員へプレゼントした。日本旅行でBAPEのクリエイティブディレクターとつながったのがきっかけで、8月から準備していたという。",
+      "summaryEn": "Thunder star Jalen Williams surprised his teammates with custom BAPE STA player exclusives for Christmas. The project began after he connected with a BAPE creative director on a trip to Japan and had been in the works since August.",
+      "date": "2026-12-25",
+      "ts": "2026-12-25T07:13:29+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jalen-williams-exclusive-christmas-gift/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261225-gossip-josh-hart-ben-stiller-towns-deal",
+      "level": "gossip",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、カール＝アンソニー・タウンズの延長に「ふさわしい男はいない」　ベン・スティラーも「当然だ」",
+      "headlineEn": "Josh Hart, Ben Stiller celebrate Karl-Anthony Towns' Knicks extension",
+      "summary": "カール＝アンソニー・タウンズの4年2億2000万ドルの契約延長が報じられると、ジョシュ・ハートはXで「これ以上ふさわしい男はいない。おめでとう、兄弟！」と投稿した。ニックスファンの俳優ベン・スティラーも「当然だ」と拳の絵文字3つを添えて喜んだ。",
+      "summaryEn": "After Karl-Anthony Towns' four-year, $220 million extension was reported, Josh Hart posted on X: 'No one more deserving. Congrats my brother!' Actor and Knicks fan Ben Stiller added 'As it should be' with three fist emojis.",
+      "date": "2026-12-25",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/24/sports/josh-hart-says-it-all-after-karl-anthony-towns-agrees-to-220m-knicks-deal/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261224-donte-divincenzo-christmas-debut-shams",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ドンテ・ディビンチェンゾ、クリスマスのサンダー戦で今季デビューへ　アキレス腱断裂からちょうど8か月とShams Charania記者",
+      "headlineEn": "Donte DiVincenzo to make season debut Christmas Day vs. Thunder, exactly eight months after tearing Achilles, per Shams Charania",
+      "date": "2026-12-24",
+      "time": "21:08",
+      "ts": "2026-12-24T21:08:56+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "ティンバーウルブズのドンテ・ディビンチェンゾは、クリスマス（金曜）のサンダー戦で今季デビューする見通しだと、Shams Charania記者らが報じた。4月に右アキレス腱を断裂してからちょうど8か月での復帰で、試合復帰まで244日はアキレス腱断裂からの復帰としてリーグ史上でも速い部類に入るという。",
+      "summaryEn": "Timberwolves guard Donte DiVincenzo will make his season debut on Christmas Day against the Thunder, Shams Charania and Dave McMenamin reported. He returns exactly eight months to the day after tearing his right Achilles tendon in April, a 244-day comeback that ranks among the fastest from an Achilles tear in league history."
+    },
+    {
+      "id": "gh-20261224-rss-yahoo-thunder-injury-plague",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "OKC"
+      ],
+      "headline": "怪我の連鎖で崩れたサンダーの王朝構想、Guardianが分析　主力の長期離脱が相次ぎ15勝13敗",
+      "headlineEn": "Guardian: Injury plague has laid low the Thunder's would-be dynasty amid long-term absences, 15-13 start",
+      "date": "2026-12-24",
+      "time": "19:00",
+      "ts": "2026-12-24T19:00:06+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/injury-plague-laid-low-oklahoma-100006176.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "アジェイ・ミッチェルが左膝前十字靱帯と内側側副靱帯を断裂して今季絶望となるなど、サンダーは主力の長期離脱が相次いでいる。ジェイレン・ウィリアムズとケイソン・ウォーレスは手術を要し、10月下旬から離脱中のチェット・ホルムグレンは年明け復帰の見通しで、開幕時の先発で健康なのはシェイ・ギルジャス＝アレクサンダーとアイザイア・ハーテンシュタインのみとGuardianが伝えた。チームは15勝13敗でウエスト9位に沈んでいる。",
+      "summaryEn": "The Thunder have been hit by a string of long-term injuries, including Ajay Mitchell tearing his ACL and MCL and being ruled out for the season. Jalen Williams and Cason Wallace required surgery, Chet Holmgren has been out since late October with a return slated for the new year, and Shai Gilgeous-Alexander and Isaiah Hartenstein are the lone healthy starters, The Guardian reports. Oklahoma City sits ninth in the West at 15-13."
+    },
+    {
+      "id": "gh-20261224-rss-bronny-lebron-christmas",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAL",
+        "PHI"
+      ],
+      "headline": "ブロニー・ジェームズ、父レブロン・ジェームズとのクリスマスの初対決へ「いつも通りの試合」と語る",
+      "headlineEn": "Bronny James calls Christmas matchup against father LeBron James 'another game'",
+      "date": "2026-12-24",
+      "time": "18:02",
+      "ts": "2026-12-24T18:02:17+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/bronny-james-opens-christmas-day-090217877.html",
+      "reporter": "Khobi Price",
+      "category": "話題",
+      "top": false,
+      "summary": "2シーズン同じチームでプレーしたブロニー・ジェームズとレブロン・ジェームズが、クリスマスのレイカーズ対76ers戦でNBAで初めて相手同士として対戦する。ブロニーは「いつも通りの試合として、ゲームプランに集中して勝ちにいくだけ」と語った。",
+      "summaryEn": "After two seasons as teammates, Bronny James and LeBron James will face each other as opponents for the first time in the NBA in the Lakers' Christmas Day matchup against the 76ers. Bronny said it is another game where they just have to lock in on the game plan and try to come out with a win."
+    },
+    {
+      "id": "gh-20261224-curry-right-elbow-inflammation-lingering-yahoo",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、右肘の炎症が長引く　本人は「少しずつ良くなっている、長期化は見込まない」",
+      "headlineEn": "Stephen Curry's right elbow inflammation lingers; he says it's slowly improving and shouldn't be long-term",
+      "date": "2026-12-24",
+      "time": "17:36",
+      "ts": "2026-12-24T17:36:17+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/stephen-curry-elbow-injury-isn-083617677.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのステフィン・カリーはクリッパーズ戦で32得点・10リバウンドを記録したが、シュートを打つ右肘の炎症はまだ残っており、カーHCも肘が気になっている様子だったと語った。カリー本人は少しずつ良くなっており長期化は見込まないとし、画像検査では構造的な損傷は確認されていないと伝えられている。",
+      "summaryEn": "Warriors star Stephen Curry had 32 points and 10 rebounds against the Clippers, but inflammation in his shooting elbow is still lingering, and coach Steve Kerr said it appeared to be bothering him. Curry said it is slowly getting better and he does not expect it to be long-term, and imaging reportedly showed no structural damage."
+    },
+    {
+      "id": "gh-20261224-yanic-konan-niederhauser-head-wont-return-warriors",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ヤニック・コナン・ニーダーハウザー、頭部を痛めウォリアーズ戦に戻らず　脳震とうの検査見込み",
+      "headlineEn": "Yanic Konan Niederhauser (head) will not return vs. Warriors",
+      "date": "2026-12-24",
+      "time": "14:38",
+      "ts": "2026-12-24T14:38:45+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/yanic-konan-niederhauser-head-will-not-return",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズのヤニック・コナン・ニーダーハウザーはウォリアーズ戦の途中で頭部を痛め、この試合には戻らないことが決まった。脳震とうの検査を受ける見込みと伝えられており、離脱期間は示されていない。",
+      "summaryEn": "Clippers center Yanic Konan Niederhauser left Wednesday's game against the Warriors with a head injury and will not return. He is expected to be tested for a concussion, and no timetable was given.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/lawmurraythenu.bsky.social/post/3n5fdycocok2s"
+        },
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/628880/yanic-konan-niederhauser-suffers-head-injury-wednesday.php"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261224-spectrum-sportsnet-sues-lakers-tv-deal",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "Spectrum SportsNet、レイカーズを提訴　年2億ドルの地元放映契約を巡り今季限りでの終了確認求める",
+      "headlineEn": "Spectrum SportsNet sues Lakers over $200M-per-year local TV deal, seeks ruling it can end after this season",
+      "date": "2026-12-24",
+      "time": "13:44",
+      "ts": "2026-12-24T13:44:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-k-murray-lakers-suns-lendeborg.html",
+      "reporter": "Mike Vorkunov",
+      "category": "話題",
+      "top": false,
+      "summary": "レイカーズの地元放映パートナーSpectrum SportsNetが、支払い停止の意向を受けて法的措置を示唆したレイカーズに対し、連邦裁判所へ先制提訴した。今季終了後に運営継続を強制できないことと、親会社Charter Communicationsへの請求権がないことの確認を求めている。契約は年2億ドル規模で、次回支払いは12月31日が期限とされるが、同局は支払わない意向で、今季の放送は続けるという。",
+      "summaryEn": "Spectrum SportsNet, the Lakers' local broadcast partner, has filed a preemptive federal lawsuit after the team threatened legal action over the network's plan to stop payments. Spectrum is seeking a ruling that it cannot be forced to keep operating after this season and that the Lakers have no claim against parent company Charter Communications. The deal is worth $200 million per year; the next payment is reportedly due Dec. 31, which Spectrum does not plan to pay, though it will continue airing games this season.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/spectrum-sportsnet-reportedly-sues-lakers-over-ending-200m-per-year-tv-deal-043538587.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261224-garland-ankle-wont-return-warriors",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ダリウス・ガーランド、左足首を捻挫しウォリアーズ戦に戻らず",
+      "headlineEn": "Darius Garland (left ankle sprain) will not return vs. Warriors",
+      "date": "2026-12-24",
+      "time": "13:33",
+      "ts": "2026-12-24T13:33:00+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/darius-garland-ankle-will-not-return-vs-gsw",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "クリッパーズのダリウス・ガーランドはウォリアーズ戦の第1クォーターに左足首を捻挫した。当初は復帰の可能性が残されていたが、その後この試合には戻らないことが決まった。離脱期間は示されていない。",
+      "summaryEn": "Clippers guard Darius Garland sprained his left ankle in the first quarter against the Warriors. He was initially considered questionable to return but was later ruled out for the night. No timetable was given."
+    },
+    {
+      "id": "gh-20261224-rss-and-ones-dazn-ncaa-all-value-n-smith",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "DAZN、売却・合併・IPOなど将来の選択肢を検討とロイター　NBA複数チームの配信契約に不透明感",
+      "headlineEn": "DAZN weighing sale, merger or IPO, Reuters reports, clouding NBA teams' streaming deals",
+      "date": "2026-12-24",
+      "time": "12:31",
+      "ts": "2026-12-24T12:31:17+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/and-ones-dazn-ncaa-all-value-team-n-smith.html",
+      "reporter": "Luke Adams",
+      "category": "分析",
+      "top": false,
+      "summary": "Hoops Rumorsは、Main Street Sports Groupの破綻で13チームの地元放映権契約が解消された後、多くの球団が2026-27シーズンに向けてDAZNと新たに契約したと伝えた。一方でロイターは、DAZNが事業売却や他社との合併、新規株式公開（IPO）などの選択肢を検討しており、ディズニーとの商業提携についても協議していると報じている。",
+      "summaryEn": "Hoops Rumors notes that after Main Street Sports Group went under, dissolving local media rights deals with 13 NBA teams, many of those clubs reached new agreements with DAZN for the 2026-27 season. Reuters, however, reports that DAZN is weighing options such as a sale of the business, a merger or an IPO, and has been in talks with Disney about a potential commercial partnership."
+    },
+    {
+      "id": "gh-20261224-curry-green-bassey-available-clippers",
+      "level": "official",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリーとドレイモンド・グリーン、24日（木）クリッパーズ戦は出場可能へ格上げ　チャールズ・バッシーも出場可能",
+      "headlineEn": "Stephen Curry and Draymond Green upgraded to available Wednesday at Clippers; Charles Bassey also available",
+      "date": "2026-12-24",
+      "time": "11:45",
+      "ts": "2026-12-24T11:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）とドレイモンド・グリーン（左腹部の負傷管理）は、米水曜（日本時間24日木曜）のクリッパーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月23日午後9時45分版）。体調不良で出場見込みだったチャールズ・バッシーも出場可能となった。ジミー・バトラー、モーゼス・ムーディー、ディアンソニー・メルトン、クリスタプス・ポルジンギスは欠場のままである。",
+      "summaryEn": "Warriors guard Stephen Curry (right elbow injury management) and forward Draymond Green (left abdominal injury management) have been upgraded from questionable to available for Wednesday's game at the Clippers (Thursday JST) on the NBA's official injury report (9:45 p.m. ET edition, Dec. 23). Charles Bassey (illness) has also been upgraded from probable to available. Jimmy Butler III, Moses Moody, De'Anthony Melton and Kristaps Porzingis remain out for Golden State.",
+      "roomHeads": {
+        "GSW": "ステフィン・カリーとドレイモンド・グリーン、24日（木）クリッパーズ戦は出場可能へ格上げ　チャールズ・バッシーも出場可能"
+      },
+      "roomHeadsEn": {
+        "GSW": "Stephen Curry and Draymond Green upgraded to available Wednesday at Clippers; Charles Bassey also available"
+      }
+    },
+    {
+      "id": "gh-20261224-marshall-biberovic-out-kings",
+      "level": "official",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ナジ・マーシャルとタリク・ビベロビッチ、24日（木）キングス戦は欠場へ格下げ　右肩のスティンガー／右かかとの滑液包炎",
+      "headlineEn": "Naji Marshall and Tarik Biberovic downgraded to out Wednesday at Kings",
+      "date": "2026-12-24",
+      "time": "11:45",
+      "ts": "2026-12-24T11:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのナジ・マーシャル（右肩のスティンガー）とタリク・ビベロビッチ（右かかとの滑液包炎）は、米水曜（日本時間24日木曜）のキングス戦について出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月23日午後9時45分版）。カイリー・アービング、デレック・ライブリー2世、P.J.・ワシントン、ジェット・ハワード、トビ・ラワルも欠場のままで、レポートにマーシャルとビベロビッチの離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Mavericks forward Naji Marshall (right shoulder stinger) and Tarik Biberovic (right heel bursitis) have been downgraded from questionable to out for Wednesday's game at Sacramento (Thursday JST) on the NBA's official injury report (9:45 p.m. ET edition, Dec. 23). Kyrie Irving, Dereck Lively II, P.J. Washington, Jett Howard and Tobi Lawal also remain out for Dallas, and the report gives no absence timeline or return outlook for Marshall or Biberovic.",
+      "roomHeads": {
+        "DAL": "ナジ・マーシャルとタリク・ビベロビッチ、24日（木）キングス戦は欠場へ格下げ　右肩のスティンガー／右かかとの滑液包炎"
+      },
+      "roomHeadsEn": {
+        "DAL": "Naji Marshall and Tarik Biberovic downgraded to out Wednesday at Kings"
+      }
+    },
+    {
+      "id": "gh-20261224-bennett-stirtz-returns-pelicans-face",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ベネット・スティルツ、顔を痛めて下がっていたペリカンズ戦に復帰",
+      "headlineEn": "Bennett Stirtz returns vs. Pelicans after face issue",
+      "date": "2026-12-24",
+      "time": "11:31",
+      "ts": "2026-12-24T11:31:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com//basketball/player/bennett-stirtz-6982",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのベネット・スティルツは、顔を痛めてロッカールームへ下がっていた24日（木）のペリカンズ戦に復帰した。DailyThunder.comのブランドン・ラバー記者の報告をRotoWireが伝えた。",
+      "summaryEn": "Thunder guard Bennett Stirtz returned to Thursday's game in New Orleans after exiting with a face issue, per Brandon Rahbar of DailyThunder.com via RotoWire."
+    },
+    {
       "id": "gh-20261224-bucks-search-firm-makris-candidate-fischer",
       "level": "rumor",
       "teams": [
@@ -19,6 +411,25 @@
       "top": false,
       "summary": "バックスはバスケットボール部門の新責任者探しでサーチファームを起用する計画だと、ジェイク・フィッシャー記者が報じた。候補として、ウィスコンシン州出身でグリズリーズの選手人事担当副社長を務めるクリス・マクリス氏の名前が挙がっている。マクリス氏は、バックスのテイラー・ジェンキンスHCがメンフィス時代に緊密に働いた人物だという。",
       "summaryEn": "The Bucks plan to enlist a search firm to assist in their search for a new head of basketball operations, Jake Fischer reports. Fischer identifies Grizzlies VP of player personnel Chris Makris, a Wisconsin native, as one potential candidate to watch. Makris worked closely with Bucks head coach Taylor Jenkins during Jenkins' time in Memphis."
+    },
+    {
+      "id": "gh-20261224-jalen-smith-happy-bulls-not-seeking-trade",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ジェイレン・スミス「シカゴで一生プレーできれば」移籍希望なしと明言",
+      "headlineEn": "Jalen Smith says he's not seeking a trade: 'Hopefully it's with Chicago for the rest of my life'",
+      "date": "2026-12-24",
+      "time": "11:12",
+      "ts": "2026-12-24T11:12:46+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
+      "reporter": "Julia Poe",
+      "category": "トレード",
+      "top": false,
+      "summary": "トレード市場でフロントコート補強先として人気が見込まれるジェイレン・スミスは、シカゴ・トリビューンのジュリア・ポー記者に移籍希望はないと明言した。今季平均7.5リバウンド、3ポイント成功率36.6%で、940万ドルの満了契約を結んでいる。ブルズの再建の中で長期計画に入るかは不透明だが、本人は今季以降も残留に前向きだという。",
+      "summaryEn": "Jalen Smith, expected to be a popular frontcourt target on the trade market, told Julia Poe of The Chicago Tribune that he is not seeking a change of scenery. He is averaging 7.5 rebounds, shooting 36.6% from three, and playing on a $9.4 million expiring contract. It is unclear whether he fits Chicago's long-term plans amid the rebuild, but he is interested in staying beyond this season."
     },
     {
       "id": "gh-20261224-lebron-james-divesting-futures-league-nike",
