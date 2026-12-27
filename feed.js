@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "07:30",
+   "ts": "2026-12-28T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261228-kevin-porter-jr-available-bucks-right-hip",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ケビン・ポーターJr.、28日（月）バックス戦は出場可能へ格上げ　前戦で右股関節を痛めて途中退場も、試合開始30分前の公式レポートで出場可能に",
+   "headlineEn": "Kevin Porter Jr. upgraded to available Sunday vs. Bucks 30 minutes before tip after exiting previous game with right hip soreness",
+   "summary": "マジックのケビン・ポーターJr.（右股関節の痛み）は、米日曜（日本時間28日月曜）のバックス戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時30分版、試合開始30分前）。ポーターJr.は前日ラプターズ戦で前半5分強プレーした後に右股関節の痛みで退場し、そのまま戻らなかった。マジックはパオロ・バンケロ（右足首の高位捻挫）とフランツ・ワグナー（左足首の捻挫）ら7人が欠場を続けるため、ポーターJr.の出場可否が注目されていた。",
+   "summaryEn": "Orlando Magic guard Kevin Porter Jr. (right hip soreness) has been upgraded from questionable to available for Sunday's game against the Bucks (Monday JST) on the NBA's official injury report (5:30 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Porter Jr. played just over five minutes in the first half against the Raptors on Saturday before exiting with a sore right hip and not returning. His availability had been in focus with Orlando still without seven players, including Paolo Banchero (high right ankle sprain) and Franz Wagner (left ankle sprain).",
+   "roomHeads": {
+    "ORL": "ケビン・ポーターJr.、28日（月）バックス戦は出場可能へ格上げ　前戦で右股関節を痛めて途中退場も、試合開始30分前の公式レポートで出場可能に"
+   },
+   "roomHeadsEn": {
+    "ORL": "Kevin Porter Jr. upgraded to available Sunday vs. Bucks 30 minutes before tip after exiting previous game with right hip soreness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "07:15",
    "ts": "2026-12-28T07:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3646,6 +3671,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T07:19:14+09:00",
+ "updatedAt": "2026-12-28T07:44:30+09:00",
  "version": 1
 };
