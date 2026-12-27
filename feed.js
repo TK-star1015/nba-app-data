@@ -3452,6 +3452,48 @@ window.NBA_FEED = {
    "minor": false,
    "summary": "ピストンズはケイド・カニングハム（右膝の腱障害）がコート上でのバスケットボール活動に進んだと発表した。2週間後に再評価を受ける予定で、少なくともあと2週間は離脱が続く見通し。カニングハムは12月11日にも少なくとも2週間の離脱が報じられていた。",
    "summaryEn": "The Pistons said Cade Cunningham (right knee tendinopathy) has progressed to on-court basketball activity. He will be re-evaluated in two weeks and is expected to remain out for at least two more weeks. Cunningham had also been reported on Dec. 11 to miss at least two more weeks."
+  },
+  {
+   "id": "gh-20261227-jalen-smith-calf-miss-one-more-week",
+   "level": "reported",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ジェイレン・スミス、ふくらはぎの肉離れで少なくともあと1週間欠場　1週間後に再評価",
+   "headlineEn": "Jalen Smith to miss at least one more week with calf strain, re-evaluated in one week",
+   "date": "2026-12-27",
+   "time": "09:14",
+   "ts": "2026-12-27T09:14:00+09:00",
+   "sourceName": "FantasyPros",
+   "url": "https://www.fantasypros.com/nba/news/629306/jalen-smith-calf-to-miss-one-week.php",
+   "reporter": "K.C. Johnson",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ブルズのチアゴ・スプリッターHCは、ふくらはぎを痛めているジェイレン・スミスが1週間後に再評価を受けると明かした。スミスは少なくともあと1週間欠場する見通しで、昨季もふくらはぎの問題を抱えていた。欠場中はニック・クラクストンの出場時間が増える見込み。",
+   "summaryEn": "Bulls coach Tiago Splitter said Jalen Smith, who is dealing with a calf issue, will be re-evaluated in one week. Smith is expected to miss at least one more week after also battling calf problems last season. Nic Claxton should continue to see more minutes in his absence."
+  },
+  {
+   "id": "gh-20261227-rss-southwest-notes-champagnie-bogdanovic-irving",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "SAS",
+    "HOU",
+    "DAL"
+   ],
+   "headline": "ジュリアン・シャンパニー、昨季ファイナルの敗戦は「もう考えていない」／アルペレン・シェングン、ボグダン・ボグダノビッチ加入でロケッツの結束を評価／カイリー・アービングは左膝の管理で5試合連続欠場へ、ダスティ・メイHCは懸念は高くないと説明",
+   "headlineEn": "Julian Champagnie says he has moved past last season's Finals loss; Alperen Sengun credits Bogdan Bogdanovic for Rockets' chemistry; Kyrie Irving to miss fifth straight game for left knee management, with coach Dusty May not overly concerned",
+   "date": "2026-12-27",
+   "time": "09:15",
+   "ts": "2026-12-27T09:15:18+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-wembanyama-champagnie-bogdanovic-irving.html",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "summary": "スパーズのジュリアン・シャンパニーは、昨季ファイナルでニックスに敗れた記憶について、過去を考えず試合を流す新しい取り組みをしていると語った。ロケッツのアルペレン・シェングンは、オフに加わったボグダン・ボグダノビッチがチームの結束を強めたと評価した。マーベリックスのカイリー・アービングは左膝の負傷管理で5試合連続欠場となる見通しだが、ダスティ・メイHCは懸念の度合いは高くなく、100％の状態になるまで無理に戻さないと説明した。",
+   "summaryEn": "Spurs wing Julian Champagnie said he is trying a new approach of not thinking about the past after last season's Finals loss to the Knicks. Rockets center Alperen Sengun credited offseason addition Bogdan Bogdanovic with helping the team develop better chemistry. Mavericks guard Kyrie Irving is set to miss his fifth straight game for left knee injury management, but coach Dusty May said his concern level is not overly high and the team will not rush him back before he is fully ready."
   }
  ],
  "retracted": [
@@ -3511,6 +3553,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T09:08:47+09:00",
+ "updatedAt": "2026-12-27T09:22:03+09:00",
  "version": 1
 };
