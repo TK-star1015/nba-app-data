@@ -1,6 +1,64 @@
 {
  "articles": [
   {
+   "id": "gh-20261227-john-collins-will-not-return-bulls-left-ankle-sprain",
+   "level": "reported",
+   "teams": [
+    "DET"
+   ],
+   "headline": "ジョン・コリンズ、ブルズ戦第1クォーター序盤に左足首を捻挫し戻らず",
+   "headlineEn": "John Collins will not return Saturday vs. Bulls after spraining left ankle early in first quarter",
+   "date": "2026-12-27",
+   "time": "10:45",
+   "ts": "2026-12-27T10:45:44+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/john-collins-ankle-will-not-return-saturday",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "summary": "ピストンズのジョン・コリンズは米土曜（日本時間27日日曜）のブルズ戦で第1クォーター序盤に左足首を捻挫して退場し、そのまま試合に戻らないことが決まった。離脱期間は未発表。",
+   "summaryEn": "Pistons forward John Collins sprained his left ankle early in the first quarter of Saturday's game against the Bulls (Sunday JST) and will not return. No timetable for his absence has been announced."
+  },
+  {
+   "id": "gh-20261227-ryan-dunn-exits-mavericks-left-ankle",
+   "level": "reported",
+   "teams": [
+    "PHX"
+   ],
+   "headline": "ライアン・ダン、マーベリックス戦で左足首を痛めてロッカールームへ　復帰可否は未定",
+   "headlineEn": "Ryan Dunn exits Saturday vs. Mavericks with left ankle injury, return uncertain",
+   "date": "2026-12-27",
+   "time": "10:40",
+   "ts": "2026-12-27T10:40:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-injury-injures-ankle-vs-dallas-545659",
+   "reporter": "Ron Harrod Jr.",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "サンズのライアン・ダンは米土曜（日本時間27日日曜）のマーベリックス戦で左足首を痛めて大きく足を引きずりながらロッカールームへ下がったと報じられた。試合への復帰可否や診断は未発表。",
+   "summaryEn": "Suns forward Ryan Dunn exited Saturday's game against the Mavericks (Sunday JST) and limped badly to the locker room with a left ankle injury, according to Ron Harrod Jr. Whether he will return, and any diagnosis, had not been announced."
+  },
+  {
+   "id": "gh-20261227-kevin-porter-jr-will-not-return-raptors-right-hip",
+   "level": "reported",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ケビン・ポーターJr.、ラプターズ戦で右股関節の痛みにより途中退場し戻らず",
+   "headlineEn": "Kevin Porter Jr. will not return Saturday vs. Raptors due to sore right hip",
+   "date": "2026-12-27",
+   "time": "10:25",
+   "ts": "2026-12-27T10:25:44+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/kevin-porter-jr-hip-will-not-return-saturday",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "summary": "マジックのケビン・ポーターJr.は米土曜（日本時間27日日曜）のラプターズ戦で前半に5分強プレーした後、右股関節の痛みで退場し、そのまま試合に戻らないことが決まった。離脱期間は未発表。",
+   "summaryEn": "Magic guard Kevin Porter Jr. played just over five minutes in the first half of Saturday's game against the Raptors (Sunday JST) before exiting with a sore right hip and will not return. No timetable for his absence has been announced."
+  },
+  {
    "id": "gh-20261227-rss-celtics-notes-giannis-queta-deadline",
    "level": "rumor",
    "provisional": true,
@@ -3665,6 +3723,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T10:37:03+09:00",
+ "updatedAt": "2026-12-27T10:52:24+09:00",
  "version": 1
 }
