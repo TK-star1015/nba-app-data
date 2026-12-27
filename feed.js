@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261227-divincenzo-clark-out-warriors-kuminga-questionable",
+   "level": "official",
+   "teams": [
+    "MIN"
+   ],
+   "headline": "ドンテ・ディビンチェンゾ、28日（月）ウォリアーズ戦は欠場へ　今季デビュー直後、右アキレス腱の負傷管理／ジェイレン・クラークも欠場、ジョナサン・クミンガは出場微妙へ格上げ",
+   "headlineEn": "Donte DiVincenzo out Sunday at Warriors with right Achilles injury management after season debut; Jaylen Clark also out, Jonathan Kuminga upgraded to questionable",
+   "date": "2026-12-27",
+   "time": "10:00",
+   "ts": "2026-12-27T10:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_08_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ティンバーウルブズのドンテ・ディビンチェンゾ（右アキレス腱の負傷管理）とジェイレン・クラーク（右ハムストリングの肉離れ）は、米日曜（日本時間28日月曜）のウォリアーズ戦を欠場する（NBA公式インジャリーレポート米東部時間12月26日午後8時版）。ディビンチェンゾはクリスマスのサンダー戦で右アキレス腱断裂から今季デビューしたばかりで、クラークは同戦で11月に1か月離脱したのと同じ右ハムストリングを痛めて後半を欠場していた。一方、ジョナサン・クミンガ（右足／かかとの負傷管理）は前戦の欠場から出場微妙（クエスチョナブル）へ格上げされ、アンソニー・エドワーズ（右膝の関節鏡手術）、ジョアン・ベリンガー（左膝の捻挫）、ボーンズ・ハイランド（右足首の捻挫）、テレンス・シャノンJr.（左手首の打撲）は欠場を続ける。",
+   "summaryEn": "Timberwolves guard Donte DiVincenzo (right Achilles injury management) and guard Jaylen Clark (right hamstring strain) are out for Sunday's game at the Warriors (Monday JST), per the NBA's official injury report (8 p.m. ET edition, Dec. 26). DiVincenzo had just made his season debut on Christmas Day against the Thunder after rupturing his right Achilles tendon, while Clark sat out the second half of that game after hurting the same right hamstring that sidelined him for a month in November. Jonathan Kuminga (right foot/heel injury management) has been upgraded from out to questionable, while Anthony Edwards (right knee arthroscopy), Joan Beringer (left knee sprain), Bones Hyland (right ankle sprain) and Terrence Shannon Jr. (left wrist contusion) remain out.",
+   "roomHeads": {
+    "MIN": "ドンテ・ディビンチェンゾ、28日（月）ウォリアーズ戦は欠場へ　今季デビュー直後、右アキレス腱の負傷管理／ジェイレン・クラークも欠場、ジョナサン・クミンガは出場微妙へ格上げ"
+   },
+   "roomHeadsEn": {
+    "MIN": "Donte DiVincenzo out Sunday at Warriors with right Achilles injury management after season debut; Jaylen Clark also out, Jonathan Kuminga upgraded to questionable"
+   }
+  },
+  {
    "id": "gh-20261227-marshall-biberovic-available-suns-lawal-out",
    "level": "official",
    "teams": [
@@ -3578,6 +3603,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-27T09:24:27+09:00",
+ "updatedAt": "2026-12-27T10:04:40+09:00",
  "version": 1
 };
