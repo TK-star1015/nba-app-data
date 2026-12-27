@@ -1971,19 +1971,25 @@ window.NBA_FEED = {
       "teams": [
         "UTA"
       ],
-      "headline": "ジャズ、チャッキー・ヘップバーンとツーウェイ契約へ　昨季Gリーグで平均12.4得点・8.6アシストとマイケル・スコット記者",
-      "headlineEn": "Jazz plan to sign Chucky Hepburn to two-way deal, Michael Scotto reports",
-      "date": "2026-12-25",
-      "time": "05:53",
-      "ts": "2026-12-25T05:53:20+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gxmwhye22m",
-      "reporter": "Michael Scotto",
+      "headline": "ジャズ、チャッキー・ヘップバーンとツーウェイ契約を公式発表　昨季Gリーグで平均12.4得点・8.6アシスト",
+      "headlineEn": "Jazz officially sign Chucky Hepburn to two-way deal",
+      "date": "2026-12-27",
+      "time": "11:58",
+      "ts": "2026-12-27T11:58:52+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html",
+      "reporter": "",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "ユタ・ジャズがチャッキー・ヘップバーンとツーウェイ契約を結ぶ予定だと、代理人のハリソン・ゲインズ氏がHoopsHypeのマイケル・スコット記者に明かした。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録した。",
-      "summaryEn": "The Utah Jazz plan to sign Chucky Hepburn to a two-way deal, agent Harrison Gaines of Slash Sports told HoopsHype's Michael Scotto. Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season."
+      "summary": "ユタ・ジャズはチャッキー・ヘップバーンとのツーウェイ契約を公式発表した。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録したが、今季はプレシーズンのハムストリング負傷でまだ出場しておらず、復帰が近づいていると報じられている。",
+      "summaryEn": "The Utah Jazz officially announced the signing of Chucky Hepburn to a two-way contract. Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season, but has yet to play this season after a preseason hamstring injury and is reportedly nearing a return.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gxmwhye22m"
+        }
+      ]
     },
     {
       "id": "gh-20261225-jazz-waive-kobe-bufkin-scotto",
@@ -3366,6 +3372,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T11:21:17+09:00",
+  "updatedAt": "2026-12-27T12:05:54+09:00",
   "version": 1
 };
