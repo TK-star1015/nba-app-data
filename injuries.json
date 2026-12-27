@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T06:00:00+09:00",
- "edition": "2026-12-27_04_00PM",
+ "updatedAt": "2026-12-28T06:15:00+09:00",
+ "edition": "2026-12-27_04_15PM",
  "teams": {
   "OKC": [
    {
@@ -130,14 +130,6 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ランドリー・シャメット",
-    "nameEn": "Landry Shamet",
-    "status": "Questionable",
-    "reason": "Right Calf Strain",
-    "reasonJa": "右ふくらはぎの肉離れ",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -981,32 +973,84 @@
     "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
    }
   ],
-  "HOU": [
+  "LAC": [
    {
-    "name": "スティーブン・アダムズ",
-    "nameEn": "Steven Adams",
+    "name": "ブラッドリー・ビール",
+    "nameEn": "Bradley Beal",
     "status": "Out",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-21"
-   }
-  ],
-  "TOR": [
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-28",
+    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
+   },
    {
-    "name": "ジェイミソン・バトル",
-    "nameEn": "Jamison Battle",
+    "name": "ブランドン・イングラム",
+    "nameEn": "Brandon Ingram",
+    "status": "Out",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ダリウス・ガーランド",
+    "nameEn": "Darius Garland",
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-27"
+    "lastSeen": "2026-12-28"
    },
+   {
+    "name": "アイザイア・ジャクソン",
+    "nameEn": "Isaiah Jackson",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ジョーダン・ミラー",
+    "nameEn": "Jordan Miller",
+    "status": "Out",
+    "reason": "Left Rotator Cuff Surgery",
+    "reasonJa": "左回旋筋腱板の手術",
+    "lastSeen": "2026-12-28",
+    "outlook": "左肩の回復は予定より早く進みコート上での練習を開始、今季中の復帰デビューが近づく（12月27日報道）",
+    "outlookEn": "Recovering ahead of schedule from left shoulder surgery and has begun on-court work, with his season debut approaching (reported Dec. 27)"
+   },
+   {
+    "name": "キートン・ワグラー",
+    "nameEn": "Keaton Wagler",
+    "status": "Out",
+    "reason": "Left Adductor / Groin Soreness / Tightness",
+    "reasonJa": "左内転筋・鼠径部の痛み・張り",
+    "lastSeen": "2026-12-24"
+   },
+   {
+    "name": "ヤニック・コナン・ニーダーハウザー",
+    "nameEn": "Yanic Konan Niederhauser",
+    "status": "Out",
+    "reason": "Right Toe Injury Management",
+    "reasonJa": "右つま先の負傷（経過観察）",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "ババ・ミラー",
+    "nameEn": "Baba Miller",
+    "status": "Questionable",
+    "reason": "Right Foot Inflammation / Soreness",
+    "reasonJa": "右足の炎症・痛み",
+    "lastSeen": "2026-12-28"
+   }
+  ],
+  "TOR": [
    {
     "name": "カワイ・レナード",
     "nameEn": "Kawhi Leonard",
     "status": "Out",
     "reason": "Left Knee Surgery",
     "reasonJa": "左膝の手術",
-    "lastSeen": "2026-12-27",
+    "lastSeen": "2026-12-28",
     "outlook": "左膝の関節鏡手術で少なくとも2か月離脱し、オールスターブレイク後に再評価。レギュラーシーズン終了前の復帰見込み",
     "outlookEn": "Out at least two months after arthroscopic left knee surgery; to be re-evaluated after the All-Star break, with a return expected before the end of the regular season"
    },
@@ -1016,9 +1060,9 @@
     "status": "Out",
     "reason": "Right Knee Strain",
     "reasonJa": "右膝の肉離れ",
-    "lastSeen": "2026-12-27",
-    "outlook": "右膝の肉離れで構造的な損傷はなく、少なくとも1週間離脱。最速で12月28日のペリカンズ戦復帰の見通し（12月20日報道）",
-    "outlookEn": "Out at least one week with a right knee strain and no structural damage; earliest return Dec. 28 vs. Pelicans (reported Dec. 20)"
+    "lastSeen": "2026-12-28",
+    "outlook": "右膝の肉離れで構造的な損傷はなく、最速復帰とされた12月28日のペリカンズ戦も欠場。新たな復帰見通しは示されていない（12月20日報道の見通しを更新）",
+    "outlookEn": "Right knee strain with no structural damage; will also miss Dec. 28 vs. Pelicans, his earliest targeted return game, with no new timetable given (updating Dec. 20 reporting)"
    },
    {
     "name": "トレイス・ジャクソン＝デイビス",
@@ -1026,9 +1070,27 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-27",
+    "lastSeen": "2026-12-28",
     "outlook": "左足首の捻挫で復帰時期は未定、週単位の離脱継続（12月22日報道）",
     "outlookEn": "Without a clear return timetable for a sprained left ankle and considered week-to-week (reported Dec. 22)"
+   },
+   {
+    "name": "ジェイミソン・バトル",
+    "nameEn": "Jamison Battle",
+    "status": "Questionable",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-28"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "スティーブン・アダムズ",
+    "nameEn": "Steven Adams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-21"
    }
   ],
   "CHI": [
@@ -1119,60 +1181,6 @@
     "reason": "Right Ankle Impingement",
     "reasonJa": "右足首のインピンジメント",
     "lastSeen": "2026-12-27"
-   }
-  ],
-  "LAC": [
-   {
-    "name": "ブラッドリー・ビール",
-    "nameEn": "Bradley Beal",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-27",
-    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
-   },
-   {
-    "name": "ダリウス・ガーランド",
-    "nameEn": "Darius Garland",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "アイザイア・ジャクソン",
-    "nameEn": "Isaiah Jackson",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ジョーダン・ミラー",
-    "nameEn": "Jordan Miller",
-    "status": "Out",
-    "reason": "Left Rotator Cuff Surgery",
-    "reasonJa": "左回旋筋腱板の手術",
-    "lastSeen": "2026-12-27",
-    "outlook": "左肩の手術で、再評価は2027年3月上旬の見通し",
-    "outlookEn": "To be re-evaluated in early March 2027 after left shoulder surgery"
-   },
-   {
-    "name": "キートン・ワグラー",
-    "nameEn": "Keaton Wagler",
-    "status": "Out",
-    "reason": "Left Adductor / Groin Soreness / Tightness",
-    "reasonJa": "左内転筋・鼠径部の痛み・張り",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ヤニック・コナン・ニーダーハウザー",
-    "nameEn": "Yanic Konan Niederhauser",
-    "status": "Out",
-    "reason": "Right Toe Injury Management",
-    "reasonJa": "右つま先の負傷（経過観察）",
-    "lastSeen": "2026-12-21"
    }
   ],
   "BOS": [
