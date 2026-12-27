@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-feature-sixers-prediction-markets",
+   "level": "feature",
+   "category": "話題",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "レブロン・ジェームズとタイリース・マクシー、競合する予測市場2社の広告にクリスマス同時登場　76ersが予測市場の顔に",
+   "headlineEn": "LeBron James and Tyrese Maxey front rival prediction markets as the Sixers go all-in",
+   "date": "2026-12-28",
+   "time": "06:02",
+   "ts": "2026-12-28T06:02:48+09:00",
+   "sourceName": "Front Office Sports",
+   "url": "https://frontofficesports.com/article/lebron-james-polymarket-maxey-kalshi/",
+   "reporter": "Dennis Young",
+   "summary": "クリスマスに、レブロン・ジェームズはPolymarket、マクシーはKalshiと、競合する予測市場2社の新しい広告にそれぞれ登場した。76ersは10月にKalshiと複数年契約を結んでおり、NBA／WNBAで予測市場企業とエンドースメント契約を結んだ初のチームとされる。Front Office Sportsの報道では、レブロンのPolymarket契約は年1500万ドルで、76ersとの契約を上回るという。",
+   "summaryEn": "On Christmas, LeBron James and Tyrese Maxey appeared in new ads for rival prediction-market companies, Polymarket and Kalshi. The 76ers signed a multiyear Kalshi deal in October, becoming the first NBA or WNBA team to strike an endorsement deal with a prediction-market company. Front Office Sports has reported James's Polymarket deal pays $15 million per year, more than his 76ers contract.",
+   "top": false
+  },
+  {
    "id": "gh-20261228-stephon-castle-questionable-hawks-right-biceps-mclaughlin-out",
    "level": "official",
    "teams": [
@@ -3452,6 +3471,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T05:52:01+09:00",
+ "updatedAt": "2026-12-28T06:08:08+09:00",
  "version": 1
 };
