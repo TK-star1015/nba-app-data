@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T05:00:00+09:00",
- "edition": "2026-12-27_03_00PM",
+ "updatedAt": "2026-12-28T05:45:00+09:00",
+ "edition": "2026-12-27_03_45PM",
  "teams": {
   "OKC": [
    {
@@ -539,6 +539,14 @@
     "outlookEn": "Without a return timetable after right knee surgery and considered week-to-week; expected back around Jan. 1 (ESPN estimate)"
    },
    {
+    "name": "ジョーダン・マクラフリン",
+    "nameEn": "Jordan McLaughlin",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-28"
+   },
+   {
     "name": "ケルドン・ジョンソン",
     "nameEn": "Keldon Johnson",
     "status": "Out",
@@ -565,11 +573,11 @@
     "lastSeen": "2026-12-28"
    },
    {
-    "name": "ジョーダン・マクラフリン",
-    "nameEn": "Jordan McLaughlin",
-    "status": "Doubtful",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
+    "name": "ステフォン・キャッスル",
+    "nameEn": "Stephon Castle",
+    "status": "Questionable",
+    "reason": "Right Biceps Contusion",
+    "reasonJa": "右上腕二頭筋の打撲",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -613,16 +621,18 @@
     "reason": "Right Knee Tendinopathy",
     "reasonJa": "右膝の腱障害",
     "lastSeen": "2026-12-28",
-    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
+    "outlook": "右膝の腱障害からコート上練習を再開し2週間後に再評価、復帰は1月10日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to on-court activity in his recovery from right knee tendinopathy and will be re-evaluated in two weeks; expected back around Jan. 10 (ESPN estimate)"
    },
    {
     "name": "ジェイレン・デューレン",
     "nameEn": "Jalen Duren",
     "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-28"
+    "reason": "Right Hamstring Injury",
+    "reasonJa": "右ハムストリングの負傷",
+    "lastSeen": "2026-12-28",
+    "outlook": "右ハムストリングの負傷でデイ・トゥ・デイ、復帰は12月30日頃の見通し（ESPN推定）",
+    "outlookEn": "Day-to-day with a right hamstring injury; expected back around Dec. 30 (ESPN estimate)"
    },
    {
     "name": "ジョン・コリンズ",
@@ -639,8 +649,8 @@
     "reason": "Right Knee Arthroscopy",
     "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-28",
-    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
+    "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
    },
    {
     "name": "トル・スミス",
