@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-jordan-miller-ahead-schedule-shoulder-rehab-clippers",
+   "level": "reported",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ジョーダン・ミラー、左肩の回復は予定より早く進みコート上での練習を開始　今季中の復帰デビューも近づく",
+   "headlineEn": "Jordan Miller ahead of schedule in left shoulder rehab, doing on-court work with season debut approaching",
+   "date": "2026-12-28",
+   "time": "02:22",
+   "ts": "2026-12-28T02:22:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/pacific-notes-miller-podziemski-brooks-suns.html",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "クリッパーズのジョーダン・ミラーは、左（シュート側）肩の回旋腱板断裂からのリハビリが予定より早く進んでいる。当初はオールスター明けの再評価が見込まれていたが、ミラーはサイドラインリポーターのオーム・ヤングミスク氏に、コート上での練習を行っており今季のデビューも近づいていると語ったと報じられた。ミラーは昨季60試合で平均10.0得点・3.0リバウンド・2.3アシストを記録し、今夏に3年1530万ドルで再契約していた。",
+   "summaryEn": "Clippers guard/forward Jordan Miller appears to be ahead of schedule in his rehab from a torn rotator cuff in his left (shooting) shoulder. He was originally expected to be reevaluated after the All-Star break, but told sideline reporter Ohm Youngmisuk he is doing on-court work and should be able to make his season debut soon, according to the report. Miller averaged 10.0 points, 3.0 rebounds and 2.3 assists in 60 games last season and re-signed on a three-year, $15.3 million contract over the summer."
+  },
+  {
    "id": "gh-20261228-will-riley-questionable-cavaliers-migraine-wizards-out",
    "level": "official",
    "teams": [
@@ -3489,6 +3509,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T02:35:45+09:00",
+ "updatedAt": "2026-12-28T02:36:09+09:00",
  "version": 1
 };
