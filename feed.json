@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261227-draymond-green-admits-awful-play",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、不振を自認し「最悪の出来だった」　トレード示唆のファンに「責任は自分、もっと良くプレーする」",
+      "headlineEn": "Draymond Green admits he has been 'awful,' takes blame after fan suggests Warriors trade him",
+      "date": "2026-12-27",
+      "time": "10:06",
+      "ts": "2026-12-27T10:06:48+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/draymond-green-drops-truth-bomb-010648347.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ドレイモンド・グリーンは、米金曜（日本時間26日土曜）のナゲッツ戦に108-116で敗れた後、自身のトレードを示唆したファンの投稿に返信し、不振の責任は自分にあると認めた。「真実は真実。最悪の出来だった」とし、もっと良くプレーすると述べた。同戦は20分で3得点、2リバウンド、2アシスト、4ターンオーバーだった。",
+      "summaryEn": "After Friday's 116-108 Christmas Day loss to the Nuggets (Saturday JST), Draymond Green replied to a fan who suggested trading him and took blame for his poor play. 'Truth is truth. I've been awful,' he wrote, promising to play better. He finished with three points, two rebounds, two assists and four turnovers in 20 minutes."
+    },
+    {
       "id": "gh-20261227-divincenzo-clark-out-warriors-kuminga-questionable",
       "level": "official",
       "teams": [
@@ -3624,6 +3644,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T10:06:14+09:00",
+  "updatedAt": "2026-12-27T10:21:29+09:00",
   "version": 1
 }
