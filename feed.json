@@ -1987,7 +1987,7 @@
     },
     {
       "id": "gh-20261225-jazz-sign-chucky-hepburn-two-way-scotto",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "UTA"
       ],
@@ -1996,15 +1996,18 @@
       "date": "2026-12-27",
       "time": "11:58",
       "ts": "2026-12-27T11:58:52+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html",
-      "reporter": "",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "ユタ・ジャズはチャッキー・ヘップバーンとのツーウェイ契約を公式発表した。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録したが、今季はプレシーズンのハムストリング負傷でまだ出場しておらず、復帰が近づいていると報じられている。",
-      "summaryEn": "The Utah Jazz officially announced the signing of Chucky Hepburn to a two-way contract. Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season, but has yet to play this season after a preseason hamstring injury and is reportedly nearing a return.",
+      "summary": "ユタ・ジャズがチャッキー・ヘップバーンとツーウェイ契約を結んだことが、NBA公式トランザクション記録で確認された（米12月26日付）。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録したが、今季はプレシーズンのハムストリング負傷でまだ出場しておらず、復帰が近づいていると報じられている。",
+      "summaryEn": "The Utah Jazz signing Chucky Hepburn to a two-way contract has been confirmed in the NBA official transactions record (dated Dec. 26 ET). Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season, but has yet to play this season after a preseason hamstring injury and is reportedly nearing a return.",
       "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html"
+        },
         {
           "label": "Bluesky",
           "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gxmwhye22m"
@@ -2013,23 +2016,28 @@
     },
     {
       "id": "gh-20261225-jazz-waive-kobe-bufkin-scotto",
-      "level": "reported",
+      "level": "official",
       "teams": [
         "UTA"
       ],
-      "headline": "ジャズ、ツーウェイ契約のコービー・バフキンをウェイブへ　Gリーグで平均19.9得点・4.7アシストとマイケル・スコット記者",
-      "headlineEn": "Jazz to waive two-way guard Kobe Bufkin, Michael Scotto reports",
+      "headline": "ジャズ、コービー・バフキンをウェイブ　Gリーグで平均19.9得点・4.7アシスト",
+      "headlineEn": "Jazz waive Kobe Bufkin",
       "date": "2026-12-25",
       "time": "05:33",
       "ts": "2026-12-25T05:33:35+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gwjmrd2s25",
-      "reporter": "Michael Scotto",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
       "category": "契約",
       "top": false,
       "minor": true,
-      "summary": "ユタ・ジャズがツーウェイ契約のガード、コービー・バフキンをウェイブすると、HoopsHypeのマイケル・スコット記者がリーグ関係者の話として報じた。バフキンは今季Gリーグで平均19.9得点・4.7アシストを記録しており、2023年ドラフト全体15位指名の選手として他チームの関心を集める見通しだという。",
-      "summaryEn": "The Utah Jazz will waive two-way guard Kobe Bufkin, HoopsHype's Michael Scotto reported, citing league sources. Bufkin has averaged 19.9 points and 4.7 assists in the G League this season, and the former No. 15 pick in the 2023 NBA Draft is expected to draw interest from other teams."
+      "summary": "ユタ・ジャズがツーウェイ契約のガード、コービー・バフキンをウェイブしたことが、NBA公式トランザクション記録で確認された（米12月26日付）。バフキンは今季Gリーグで平均19.9得点・4.7アシストを記録しており、2023年ドラフト全体15位指名の選手として他チームの関心を集める見通しだと報じられていた。",
+      "summaryEn": "The Utah Jazz waiving two-way guard Kobe Bufkin has been confirmed in the NBA official transactions record (dated Dec. 26 ET). Bufkin averaged 19.9 points and 4.7 assists in the G League this season, and the former No. 15 pick in the 2023 NBA Draft was reported to be expected to draw interest from other teams.",
+      "related": [
+        {
+          "label": "Michael Scotto (Bluesky)",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gwjmrd2s25"
+        }
+      ]
     },
     {
       "id": "gh-20261225-andrew-wiggins-available-celtics",
@@ -3392,6 +3400,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-27T12:21:12+09:00",
+  "updatedAt": "2026-12-27T12:50:51+09:00",
   "version": 1
 }
