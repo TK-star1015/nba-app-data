@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T03:00:00+09:00",
- "edition": "2026-12-27_01_00PM",
+ "updatedAt": "2026-12-28T03:15:00+09:00",
+ "edition": "2026-12-27_01_15PM",
  "teams": {
   "OKC": [
    {
@@ -515,9 +515,95 @@
    {
     "name": "ビクター・ウェンバンヤマ",
     "nameEn": "Victor Wembanyama",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ジョーダン・マクラフリン",
+    "nameEn": "Jordan McLaughlin",
+    "status": "Doubtful",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-28"
+   }
+  ],
+  "POR": [
+   {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Out",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-28",
+    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
+    "status": "Out",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2026-12-28",
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
+   },
+   {
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2026-12-28",
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   }
+  ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-28",
+    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Out",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ジョン・コリンズ",
+    "nameEn": "John Collins",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-28",
+    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
+   },
+   {
+    "name": "トル・スミス",
+    "nameEn": "Tolu Smith",
+    "status": "Questionable",
+    "reason": "Left Knee Sprain",
+    "reasonJa": "左膝の捻挫",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -650,8 +736,8 @@
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Probable",
-    "reason": "Right Elbow Injury",
-    "reasonJa": "右肘の負傷",
+    "reason": "Right Elbow Injury Management",
+    "reasonJa": "右肘の負傷（経過観察）",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -709,38 +795,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "左足首の捻挫と骨挫傷で少なくとも1週間離脱し、1週間後に再評価の見通し（12月21日報道）",
     "outlookEn": "Out at least one week with a left ankle sprain and bone bruise; to be re-evaluated in one week (reported Dec. 21)"
-   }
-  ],
-  "POR": [
-   {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Out",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-27",
-    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "シェイドン・シャープ",
-    "nameEn": "Shaedon Sharpe",
-    "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-27",
-    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
-    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
-   },
-   {
-    "name": "ビト・クレイチ",
-    "nameEn": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-27",
-    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
-    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    }
   ],
   "ATL": [
@@ -875,36 +929,6 @@
     "lastSeen": "2026-12-27",
     "outlook": "左足首の捻挫で復帰時期は未定、週単位の離脱継続（12月22日報道）",
     "outlookEn": "Without a clear return timetable for a sprained left ankle and considered week-to-week (reported Dec. 22)"
-   }
-  ],
-  "DET": [
-   {
-    "name": "ケイド・カニングハム",
-    "nameEn": "Cade Cunningham",
-    "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-27",
-    "outlook": "右膝の腱障害で少なくともあと2週間離脱、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least two more weeks with right knee tendinopathy; expected back around Dec. 27 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "トーリアン・プリンス",
-    "nameEn": "Taurean Prince",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-27",
-    "outlook": "右膝関節鏡手術（11月18日）後、復帰は12月27日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 27 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
    }
   ],
   "CHI": [
