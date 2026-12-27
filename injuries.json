@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T10:00:00+09:00",
- "edition": "2026-12-26_08_00PM",
+ "updatedAt": "2026-12-27T11:45:00+09:00",
+ "edition": "2026-12-26_09_45PM",
  "teams": {
   "POR": [
    {
@@ -1008,7 +1008,7 @@
     "name": "ジミー・バトラー",
     "nameEn": "Jimmy Butler III",
     "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
+    "reason": "Right ACL Repair /",
     "reasonJa": "右前十字靭帯の修復手術",
     "lastSeen": "2026-12-27",
     "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
@@ -1028,8 +1028,8 @@
     "name": "ステフィン・カリー",
     "nameEn": "Stephen Curry",
     "status": "Probable",
-    "reason": "Right Elbow Injury",
-    "reasonJa": "右肘の負傷",
+    "reason": "Right Elbow Injury Management",
+    "reasonJa": "右肘の負傷（経過観察）",
     "lastSeen": "2026-12-27"
    }
   ],
