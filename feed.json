@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "id": "gh-20261228-jalen-johnson-cj-mccollum-kispert-out-spurs",
+   "level": "official",
+   "teams": [
+    "ATL"
+   ],
+   "headline": "ジェイレン・ジョンソンとCJ・マッカラム、28日（月）スパーズ戦も欠場　復帰は29日頃の見通し（ESPN推定）／コーリー・キスパートは個人的な理由で欠場",
+   "headlineEn": "Jalen Johnson and CJ McCollum remain out Sunday vs. Spurs, expected back around Dec. 29 (ESPN estimate); Corey Kispert out for personal reasons",
+   "date": "2026-12-28",
+   "time": "04:00",
+   "ts": "2026-12-28T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ホークスのジェイレン・ジョンソン（左足首の捻挫）とCJ・マッカラム（左ふくらはぎの肉離れ）は、米日曜（日本時間28日月曜）のスパーズ戦も欠場するとして掲載された（NBA公式インジャリーレポート米東部時間12月27日午後2時版）。2人とも復帰は12月29日頃の見通しとESPNが推定している。コーリー・キスパートは個人的な理由で欠場し、ムハメド・ゲイェ（左足の骨折）、エイサ・ニューウェル（左母趾の手術）、ヘンリ・ヴェーサル（右前十字靭帯の修復手術）、アーロン・ウィギンズ（左アキレス腱炎）も欠場を続ける。",
+   "summaryEn": "Hawks players Jalen Johnson (left ankle sprain) and CJ McCollum (left calf strain) are listed as out for Sunday's game against the Spurs (Monday JST) on the NBA's official injury report (2:00 p.m. ET edition, Dec. 27). ESPN estimates both will return around Dec. 29. Corey Kispert is out for personal reasons, while Mouhamed Gueye (left foot fracture), Asa Newell (left great toe surgery), Henri Veesaar (right ACL repair surgery) and Aaron Wiggins (left Achilles tendinitis) also remain out.",
+   "roomHeads": {
+    "ATL": "ジェイレン・ジョンソンとCJ・マッカラム、28日（月）スパーズ戦も欠場　復帰は29日頃の見通し（ESPN推定）／コーリー・キスパートは個人的な理由で欠場"
+   },
+   "roomHeadsEn": {
+    "ATL": "Jalen Johnson and CJ McCollum remain out Sunday vs. Spurs, expected back around Dec. 29 (ESPN estimate); Corey Kispert out for personal reasons"
+   }
+  },
+  {
+   "id": "gh-20261228-jabari-smith-jr-available-thunder",
+   "level": "official",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ジャバリ・スミスJr.、28日（月）サンダー戦は出場可能へ格上げ　右足首捻挫から復帰へ",
+   "headlineEn": "Jabari Smith Jr. upgraded to available Sunday vs. Thunder after right ankle sprain",
+   "date": "2026-12-28",
+   "time": "04:00",
+   "ts": "2026-12-28T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_02_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツのジャバリ・スミスJr.は、右足首の捻挫から回復し、米日曜（日本時間28日月曜）のサンダー戦で出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後2時版）。前版では出場見込み（プロバブル）とされていた。スミスJr.は12月20日のラプターズ戦で右足首を捻挫して76ers戦を欠場していたが、フル練習への参加が伝えられていた。",
+   "summaryEn": "Rockets forward Jabari Smith Jr. has been upgraded to available for Sunday's game against the Thunder (Monday JST) after recovering from a right ankle sprain, according to the NBA's official injury report (2:00 p.m. ET edition, Dec. 27). He was listed as probable in the previous edition. Smith Jr. sprained the ankle on Dec. 20 against Toronto and missed the game against Philadelphia, but had returned to full practice.",
+   "roomHeads": {
+    "HOU": "ジャバリ・スミスJr.、28日（月）サンダー戦は出場可能へ格上げ　右足首捻挫から復帰へ"
+   },
+   "roomHeadsEn": {
+    "HOU": "Jabari Smith Jr. upgraded to available Sunday vs. Thunder after right ankle sprain"
+   }
+  },
+  {
    "id": "gh-20261228-victor-wembanyama-out-hawks-left-ankle-sprain",
    "level": "official",
    "teams": [
@@ -3584,6 +3634,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T03:51:10+09:00",
+ "updatedAt": "2026-12-28T04:08:11+09:00",
  "version": 1
 }
