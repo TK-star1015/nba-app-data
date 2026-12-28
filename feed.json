@@ -67,6 +67,25 @@
       }
     },
     {
+      "id": "gh-20261228-will-riley-will-not-return-cavaliers-migraine",
+      "level": "reported",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィル・ライリー、キャバリアーズ戦で偏頭痛のため途中退場し戻らず",
+      "headlineEn": "Will Riley will not return Sunday vs. Cavaliers due to migraine",
+      "date": "2026-12-28",
+      "time": "10:01",
+      "ts": "2026-12-28T10:01:01+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/will-riley-migraine-will-not-return-vs-cavs",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのウィル・ライリーは米日曜（日本時間28日月曜）のキャバリアーズ戦で偏頭痛のため途中退場し、そのまま試合に戻らないことが決まった。試合前は出場微妙から出場可能へ格上げされベンチから22分プレーしていたが、第3クォーターと第4クォーターの間にウィザーズが残り時間の欠場を発表した。離脱期間は未発表。",
+      "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
+    },
+    {
       "level": "official",
       "date": "2026-12-28",
       "time": "10:00",
@@ -211,33 +230,6 @@
       "summaryEn": "Utah Jazz guard Josh Okogie will not return to Sunday's game against the Kings (Monday JST) due to a back injury. Okogie played just over nine minutes in the first half, finishing with five points, four rebounds and one assist. No timetable for his absence has been announced."
     },
     {
-      "id": "gh-20261228-jalen-brunson-locker-room-nets-shoulder-collision",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ジェイレン・ブランソン、ネッツ戦で右肩を押さえて一時退場も後半開始から復帰　第2クォーターにノア・クラウニーと衝突",
-      "headlineEn": "Jalen Brunson returns to start second half vs. Nets after right-shoulder scare in collision with Noah Clowney",
-      "date": "2026-12-28",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-jalen-brunson-shoulder-injury-nets/",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。その後、後半開始からコートに戻り先発として出場した（ニューヨーク・デイリーニューズのC.J.ホームズ報道をRotoWireが伝えた）。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
-      "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). He returned to start the second half, according to C.J. Holmes of the New York Daily News via RotoWire. Brunson had only recently returned after missing a game last week with left wrist soreness.",
-      "related": [
-        {
-          "label": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-star-jalen-brunson-returns-vs-nets-after-injury-scare-in-the-first-half-003828015.html"
-        },
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
-        }
-      ]
-    },
-    {
       "level": "official",
       "date": "2026-12-28",
       "time": "09:15",
@@ -316,26 +308,6 @@
       }
     },
     {
-      "id": "gh-20261228-john-collins-ankle-miss-time-bickerstaff",
-      "level": "reported",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ジョン・コリンズ、左足首捻挫でしばらく離脱の見通し　ピストンズHC「重さ次第で少し時間がかかる」",
-      "headlineEn": "John Collins likely to miss time with left ankle sprain, Pistons coach says",
-      "date": "2026-12-28",
-      "time": "07:18",
-      "ts": "2026-12-28T07:18:30+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5onryimts2g",
-      "reporter": "Omari Sankofa II",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ピストンズのヘッドコーチは、左足首を捻挫したジョン・コリンズについて、経過を見ながら判断するとしつつ、捻挫の重さから復帰まで少し時間がかかる見通しを示した。具体的な離脱期間は示されていない。",
-      "summaryEn": "The Pistons' head coach said the team will wait to see how John Collins' sprained left ankle responds, but that he is likely to miss some time given the severity of the sprain. No specific timetable was given."
-    },
-    {
       "level": "official",
       "date": "2026-12-28",
       "time": "08:00",
@@ -384,6 +356,26 @@
       "roomHeadsEn": {
         "ORL": "Kevin Porter Jr. upgraded to available Sunday vs. Bucks 30 minutes before tip after exiting previous game with right hip soreness"
       }
+    },
+    {
+      "id": "gh-20261228-john-collins-ankle-miss-time-bickerstaff",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジョン・コリンズ、左足首捻挫でしばらく離脱の見通し　ピストンズHC「重さ次第で少し時間がかかる」",
+      "headlineEn": "John Collins likely to miss time with left ankle sprain, Pistons coach says",
+      "date": "2026-12-28",
+      "time": "07:18",
+      "ts": "2026-12-28T07:18:30+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n5onryimts2g",
+      "reporter": "Omari Sankofa II",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ピストンズのヘッドコーチは、左足首を捻挫したジョン・コリンズについて、経過を見ながら判断するとしつつ、捻挫の重さから復帰まで少し時間がかかる見通しを示した。具体的な離脱期間は示されていない。",
+      "summaryEn": "The Pistons' head coach said the team will wait to see how John Collins' sprained left ankle responds, but that he is likely to miss some time given the severity of the sprain. No specific timetable was given."
     },
     {
       "level": "official",
@@ -511,6 +503,25 @@
       }
     },
     {
+      "id": "gh-20261228-feature-sixers-prediction-markets",
+      "level": "feature",
+      "category": "話題",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズとタイリース・マクシー、競合する予測市場2社の広告にクリスマス同時登場　76ersが予測市場の顔に",
+      "headlineEn": "LeBron James and Tyrese Maxey front rival prediction markets as the Sixers go all-in",
+      "date": "2026-12-28",
+      "time": "06:02",
+      "ts": "2026-12-28T06:02:48+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/lebron-james-polymarket-maxey-kalshi/",
+      "reporter": "Dennis Young",
+      "summary": "クリスマスに、レブロン・ジェームズはPolymarket、マクシーはKalshiと、競合する予測市場2社の新しい広告にそれぞれ登場した。76ersは10月にKalshiと複数年契約を結んでおり、NBA／WNBAで予測市場企業とエンドースメント契約を結んだ初のチームとされる。Front Office Sportsの報道では、レブロンのPolymarket契約は年1500万ドルで、76ersとの契約を上回るという。",
+      "summaryEn": "On Christmas, LeBron James and Tyrese Maxey appeared in new ads for rival prediction-market companies, Polymarket and Kalshi. The 76ers signed a multiyear Kalshi deal in October, becoming the first NBA or WNBA team to strike an endorsement deal with a prediction-market company. Front Office Sports has reported James's Polymarket deal pays $15 million per year, more than his 76ers contract.",
+      "top": false
+    },
+    {
       "id": "gh-20261228-lebron-james-out-clippers-low-back-sciatica",
       "level": "official",
       "teams": [
@@ -559,25 +570,6 @@
       "roomHeadsEn": {
         "MEM": "Kris Murray and Scotty Pippen Jr. questionable Sunday vs. Lakers with low back soreness; Ty Jerome among five Grizzlies still out"
       }
-    },
-    {
-      "id": "gh-20261228-feature-sixers-prediction-markets",
-      "level": "feature",
-      "category": "話題",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズとタイリース・マクシー、競合する予測市場2社の広告にクリスマス同時登場　76ersが予測市場の顔に",
-      "headlineEn": "LeBron James and Tyrese Maxey front rival prediction markets as the Sixers go all-in",
-      "date": "2026-12-28",
-      "time": "06:02",
-      "ts": "2026-12-28T06:02:48+09:00",
-      "sourceName": "Front Office Sports",
-      "url": "https://frontofficesports.com/article/lebron-james-polymarket-maxey-kalshi/",
-      "reporter": "Dennis Young",
-      "summary": "クリスマスに、レブロン・ジェームズはPolymarket、マクシーはKalshiと、競合する予測市場2社の新しい広告にそれぞれ登場した。76ersは10月にKalshiと複数年契約を結んでおり、NBA／WNBAで予測市場企業とエンドースメント契約を結んだ初のチームとされる。Front Office Sportsの報道では、レブロンのPolymarket契約は年1500万ドルで、76ersとの契約を上回るという。",
-      "summaryEn": "On Christmas, LeBron James and Tyrese Maxey appeared in new ads for rival prediction-market companies, Polymarket and Kalshi. The 76ers signed a multiyear Kalshi deal in October, becoming the first NBA or WNBA team to strike an endorsement deal with a prediction-market company. Front Office Sports has reported James's Polymarket deal pays $15 million per year, more than his 76ers contract.",
-      "top": false
     },
     {
       "id": "gh-20261228-stephon-castle-questionable-hawks-right-biceps-mclaughlin-out",
@@ -898,6 +890,33 @@
       "summaryEn": "Zach LaVine has been linked to the Heat if he reaches a buyout with the Kings, but Ethan J. Skolnick of Five Reasons Sports Network said media friends who know LaVine keep telling him LaVine is not giving up any money. Miami does not have much to offer, and LaVine would likely have to give back a significant portion of his $49 million salary, roughly $11-13 million even close to March 1 to remain playoff-eligible, making a move this season unlikely. Wizards forward John Ukomadu had seven points, six rebounds and two blocks in 17 minutes against Portland, while Hornets coach Charles Lee praised rookie Hannes Steinbach's G League progress but noted he still has work to do to earn regular minutes."
     },
     {
+      "id": "gh-20261228-jalen-brunson-locker-room-nets-shoulder-collision",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、ネッツ戦で右肩を押さえて一時退場も後半開始から復帰　第2クォーターにノア・クラウニーと衝突",
+      "headlineEn": "Jalen Brunson returns to start second half vs. Nets after right-shoulder scare in collision with Noah Clowney",
+      "date": "2026-12-28",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-jalen-brunson-shoulder-injury-nets/",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。その後、後半開始からコートに戻り先発として出場した（ニューヨーク・デイリーニューズのC.J.ホームズ報道をRotoWireが伝えた）。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
+      "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). He returned to start the second half, according to C.J. Holmes of the New York Daily News via RotoWire. Brunson had only recently returned after missing a game last week with left wrist soreness.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-star-jalen-brunson-returns-vs-nets-after-injury-scare-in-the-first-half-003828015.html"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        }
+      ]
+    },
+    {
       "id": "gh-20261228-gossip-jaylen-brown-miss-tatum",
       "level": "gossip",
       "teams": [
@@ -948,6 +967,40 @@
       "minor": true,
       "summary": "マーベリックスはデレック・ライブリー2世をムーサ・シセ、セルヒオ・デ・ラレアとともにGリーグのテキサス・レジェンズへ派遣し、3人はリコール前に練習とスクリメージを行うと発表した。ライブリー2世については復帰プロトコルの一環で、マーク・スタイン記者によればダラスは複数回の足の手術を経て1月の試合復帰を期待している。",
       "summaryEn": "The Mavericks announced they assigned Dereck Lively II, Moussa Cisse and Sergio De Larrea to the G League's Texas Legends, where all three will practice and scrimmage before being recalled. For Lively II, the assignment is part of his return-to-play protocol, and Marc Stein reports Dallas hopes he can return to game action in January after multiple foot surgeries."
+    },
+    {
+      "id": "gh-20261228-gossip-jarrett-allen-chuck-taylors",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジャレット・アレン、ウィザーズ戦でコンバース・チャックテイラーを着用　ファン「足の骨が全部折れる」「カイリー3が尽きたか」",
+      "headlineEn": "Jarrett Allen wears Chuck Taylors vs. Wizards, fans can't believe it",
+      "summary": "ジャレット・アレンはウィザーズ戦で、1970年代までNBAの定番だったコンバース・チャックテイラーを履いてプレーした。長年愛用してきたナイキ・カイリー3が廃盤で最後の1足だと明かしていたこともあり、ファンからは足への負担を心配する声や「カイリー3が尽きたのか」という反応が相次いだ。",
+      "summaryEn": "Jarrett Allen played against the Wizards in Converse Chuck Taylors, the NBA's go-to shoe until the 1970s. With Allen having said he is down to his last pair of his beloved Nike Kyrie 3s, fans worried about his feet and wondered if he had run out.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T10:19:25+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-boy-finna-break-every-bone-feet-bruh-ran-kyrie-3-s-nba-fans-can-t-believe-jarrett-allen-s-wild-shoe-choice-for-wizards-clash",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-barkley-lebron-no3",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "チャールズ・バークリー、レブロン・ジェームズは歴代3位と譲らず　「マイケル、コービー、レブロン。意見は変えない」",
+      "headlineEn": "Charles Barkley won't budge: LeBron James is No. 3 all time",
+      "summary": "チャールズ・バークリーはポッドキャストで、歴代ランキングはマイケル・ジョーダン、コービー・ブライアント、レブロン・ジェームズの順だと改めて主張した。「レブロンは歴代3位。意見は変えない」と言い切り、コービーの下に置く評価にファンからは反発の声が上がっている。",
+      "summaryEn": "Charles Barkley reiterated on a podcast that his all-time ranking goes Michael Jordan, Kobe Bryant, then LeBron James. 'He's No. 3. I'm not going to change my mind,' Barkley said, drawing pushback from fans over placing LeBron behind Kobe.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T10:30:00+09:00",
+      "sourceName": "The Spun",
+      "url": "https://thespun.com/sports-media/charles-barkley-refuses-to-change-his-all-time-ranking-for-lebron-james",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261227-rss-southwest-notes-bogdanovic-spurs",
@@ -1907,6 +1960,23 @@
       "top": false
     },
     {
+      "id": "gh-20261227-gossip-trey-murphy-fears-celebration",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "NOP"
+      ],
+      "headline": "トレイ・マーフィー、古巣ペリカンズ戦でジェレマイア・フィアーズに銃ポーズの煽り　ファン「ロッカールームは荒れていたのでは」",
+      "headlineEn": "Trey Murphy's gun-gesture celebration at Jeremiah Fears sparks beef talk",
+      "summary": "トレード後初のペリカンズ戦で、トレイ・マーフィーは元同僚ジェレマイア・フィアーズの守備の上から3ポイントを決め、厳しい表情でフィアーズを指さす銃ポーズを見せた。試合中にはフィアーズが言葉をかけてマーフィーが押し返す場面もあり、ファンの間では2人の間に確執があったのではないかという声が上がった。",
+      "summaryEn": "In his first game against the Pelicans since the trade, Trey Murphy hit a three over former teammate Jeremiah Fears and pointed gun gestures at him with a stern look. Murphy also pushed Fears away after Fears talked to him earlier, leading fans to speculate about real beef between the two.",
+      "date": "2026-12-27",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/obnoxious-teammate-nba-fans-think-trey-murphy-iii-mocking-jeremiah-fears-is-proof-they-had-beef/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
       "id": "gh-20261226-spencer-jones-reaggravated-left-thumb",
       "level": "reported",
       "teams": [
@@ -2147,239 +2217,6 @@
       "summaryEn": "Yahoo analyzed that the Warriors did not get the Christmas reinforcement they wished for, with Kristaps Porzingis still lost and the Anthony Davis situation being worked on in Washington. Stephen Curry was again on the injury report but suited up Friday against the Nuggets for his 13th Christmas Day game."
     },
     {
-      "id": "gh-20261226-rss-towns-surprised-extension-timing-espn",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK"
-      ],
-      "headline": "カール＝アンソニー・タウンズ、ニックスとの4年2億2000万ドル延長は時期に「驚いた」　ブランソンとの残留を喜ぶ",
-      "headlineEn": "Karl-Anthony Towns says he was 'surprised' by timing of Knicks' four-year, $220 million extension",
-      "date": "2026-12-26",
-      "time": "09:09",
-      "ts": "2026-12-26T09:09:44+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50880554/knicks-towns-surprised-timing-contract-extension",
-      "reporter": "",
-      "category": "契約",
-      "top": false,
-      "summary": "カール＝アンソニー・タウンズは、ニックスとの4年2億2000万ドルの延長契約について、その時期に「驚いた」と語った。ニックスは10月にタウンズとの交渉を止めると表明しており、タウンズはジェイレン・ブランソンとともに残れることを喜んでいる。",
-      "summaryEn": "Karl-Anthony Towns said he was 'surprised' by the timing of his four-year, $220 million extension with the Knicks. New York had said in October that it was halting talks with Towns, who is happy to stay alongside Jalen Brunson."
-    },
-    {
-      "id": "gh-20261226-rss-durant-nike-reconciliation-espn",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラント、KD19を履いてナイキとの和解に前向き　契約終了後も関係修復を望む",
-      "headlineEn": "Kevin Durant, sporting KD19s, open to reconciliation with Nike after terminated deal",
-      "date": "2026-12-26",
-      "time": "09:09",
-      "ts": "2026-12-26T09:09:44+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "summary": "ケビン・デュラントは水曜日に、パートナーシップを終了したナイキとの和解に向けて取り組みたい意向を示した。KD19を履いての発言で、関係修復に前向きな姿勢を見せている。",
-      "summaryEn": "Kevin Durant expressed a desire on Wednesday to work toward a reconciliation with Nike after it terminated its partnership with him. He made the comments while sporting KD19s."
-    },
-    {
-      "id": "gh-20261226-rss-espn-power-rankings-holiday-wish-list",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [],
-      "headline": "ESPNパワーランキング、全30チームのホリデー・ウィッシュリストを特集",
-      "headlineEn": "ESPN Power Rankings: The holiday wish list for each of the 30 teams",
-      "date": "2026-12-26",
-      "time": "09:09",
-      "ts": "2026-12-26T09:09:44+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ESPNは今週のパワーランキングで、全30チームそれぞれのホリデー・ウィッシュリストを特集した。インサイダー陣が各チームの願い事をまとめている。",
-      "summaryEn": "ESPN's Power Rankings this week feature a holiday wish list for each of the 30 teams, with its insiders covering what every team wants."
-    },
-    {
-      "level": "official",
-      "date": "2026-12-26",
-      "time": "08:15",
-      "ts": "2026-12-26T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261226-divincenzo-available-thunder",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場可能へ格上げ　右アキレス腱修復手術",
-      "headlineEn": "Donte DiVincenzo upgraded to available for Friday's game vs. Thunder after right Achilles tendon repair surgery",
-      "summary": "ティンバーウルブズのドンテ・ディビンチェンゾは、米金曜（日本時間26日土曜）のサンダー戦で出場微妙から出場可能へ格上げされた。理由は右アキレス腱の修復手術で、シャムズ・シャラニア記者はこのクリスマスの試合で今季デビューする見通しを報じていた。NBA公式インジャリーレポート（米東部時間12月25日午後6時15分版）で出場可能に変更された。",
-      "summaryEn": "Timberwolves guard Donte DiVincenzo has been upgraded from questionable to available for Friday's game against the Thunder (Saturday JST). He is returning from right Achilles tendon repair surgery, and Shams Charania had reported he was expected to make his season debut in this Christmas game. The change appears in the NBA's official injury report (6:15 p.m. ET edition, Dec. 25).",
-      "roomHeads": {
-        "MIN": "ドンテ・ディビンチェンゾ、26日（土）サンダー戦は出場可能へ格上げ　右アキレス腱修復手術"
-      },
-      "roomHeadsEn": {
-        "MIN": "Donte DiVincenzo upgraded to available for Friday's game vs. Thunder after right Achilles tendon repair surgery"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-26",
-      "time": "08:15",
-      "ts": "2026-12-26T08:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_06_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261226-brooks-peat-out-mavericks-gillespie-questionable",
-      "teams": [
-        "PHX"
-      ],
-      "headline": "ディロン・ブルックスとコア・ピート、27日（日）マーベリックス戦も欠場継続　左膝腱の張り／左足首の骨浮腫、コリン・ギレスピーは出場微妙へ格上げ、マーク・ウィリアムズも欠場",
-      "headlineEn": "Dillon Brooks and Koa Peat remain out Saturday at Mavericks with left knee tendon strain / left ankle bony edema; Collin Gillespie upgraded to questionable, Mark Williams also out",
-      "summary": "サンズのディロン・ブルックス（左膝腱の張り）とコア・ピート（左足首の骨浮腫）は、米土曜（日本時間27日日曜）のマーベリックス戦も欠場を続け、復帰は週単位の見通しとされている。コリン・ギレスピー（右足首の捻挫）は欠場から出場微妙へ格上げされ、マーク・ウィリアムズ（左肩の手術）も欠場する。ウィリアムズの復帰は2月上旬の見通し（ESPN推定）が既に示されている。",
-      "summaryEn": "Suns forwards Dillon Brooks (left knee tendon strain) and Koa Peat (left ankle bony edema) will remain out for Saturday's game at the Mavericks (Sunday JST), with both on week-to-week timelines. Collin Gillespie (right ankle sprain) has been upgraded from out to questionable, and Mark Williams (left shoulder surgery) is also out. Williams has previously been expected back in early February per ESPN estimate.",
-      "roomHeads": {
-        "PHX": "ディロン・ブルックスとコア・ピート、27日（日）マーベリックス戦も欠場継続　左膝腱の張り／左足首の骨浮腫、コリン・ギレスピーは出場微妙へ格上げ、マーク・ウィリアムズも欠場"
-      },
-      "roomHeadsEn": {
-        "PHX": "Dillon Brooks and Koa Peat remain out Saturday at Mavericks with left knee tendon strain / left ankle bony edema; Collin Gillespie upgraded to questionable, Mark Williams also out"
-      }
-    },
-    {
-      "id": "gh-20261226-cunningham-duren-prince-out-bulls",
-      "level": "official",
-      "teams": [
-        "DET"
-      ],
-      "headline": "ケイド・カニングハムとジェイレン・デューレン、27日（日）ブルズ戦も欠場継続　右膝の腱障害／右ハムストリング負傷の管理、トーリアン・プリンスも欠場",
-      "headlineEn": "Cade Cunningham and Jalen Duren remain out Saturday at Bulls with right knee tendinopathy / right hamstring injury management; Taurean Prince also out",
-      "date": "2026-12-26",
-      "time": "07:45",
-      "ts": "2026-12-26T07:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ピストンズのケイド・カニングハム（右膝の腱障害）とジェイレン・デューレン（右ハムストリング負傷の管理）は、米土曜（日本時間27日日曜）のブルズ戦も欠場を続ける。トーリアン・プリンス（右膝の関節鏡手術）も欠場する。NBA公式インジャリーレポート（米東部時間12月25日午後5時45分版）に3人の復帰見通しは示されておらず、カニングハムとプリンスは12月27日頃の復帰見通し（ESPN推定）が既に示されている。",
-      "summaryEn": "Pistons guard Cade Cunningham (right knee tendinopathy) and center Jalen Duren (right hamstring injury management) will remain out for Saturday's game at the Bulls (Sunday JST). Taurean Prince (right knee arthroscopy) is also out. The NBA's official injury report (5:45 p.m. ET edition, Dec. 25) does not give a return outlook for the three; Cunningham and Prince have previously been expected back around Dec. 27 per ESPN estimate.",
-      "roomHeads": {
-        "DET": "ケイド・カニングハムとジェイレン・デューレン、27日（日）ブルズ戦も欠場継続　右膝の腱障害／右ハムストリング負傷の管理、トーリアン・プリンスも欠場"
-      },
-      "roomHeadsEn": {
-        "DET": "Cade Cunningham and Jalen Duren remain out Saturday at Bulls with right knee tendinopathy / right hamstring injury management; Taurean Prince also out"
-      }
-    },
-    {
-      "id": "gh-20261226-coby-white-out-hawks-grayson-allen-questionable-knueppel-diabate-out",
-      "level": "official",
-      "teams": [
-        "CHA"
-      ],
-      "headline": "コービー・ホワイト、27日（日）ホークス戦は左鼠径部の肉離れで欠場　グレイソン・アレンは右膝の炎症で出場微妙、コン・カニップルとムサ・ディアバテも欠場継続",
-      "headlineEn": "Coby White out Saturday at Hawks with left groin strain; Grayson Allen questionable with right knee inflammation, Kon Knueppel and Moussa Diabate remain out",
-      "date": "2026-12-26",
-      "time": "07:15",
-      "ts": "2026-12-26T07:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ホーネッツのコービー・ホワイト（左鼠径部の肉離れ）は、米土曜（日本時間27日日曜）のホークス戦を欠場する。グレイソン・アレン（右膝の炎症）は出場微妙（クエスチョナブル）で、コン・カニップル（左ハムストリングの肉離れ、個人練習に移行も復帰時期は未定で12月29日頃の見通し・ESPN推定）とムサ・ディアバテ（脳震盪のような症状）は欠場を続ける。NBA公式インジャリーレポート（米東部時間12月25日午後5時15分版）にホワイト、アレン、ディアバテの復帰見通しは示されていない。",
-      "summaryEn": "Hornets guard Coby White (left groin strain) will miss Saturday's game at the Hawks (Sunday JST). Grayson Allen (right knee inflammation) is questionable, while Kon Knueppel (left hamstring strain; progressed to individual activity but no return timetable, expected back around Dec. 29 per ESPN estimate) and Moussa Diabate (concussion-like symptoms) remain out. The NBA's official injury report (5:15 p.m. ET edition, Dec. 25) does not give a return outlook for White, Allen or Diabate.",
-      "roomHeads": {
-        "CHA": "コービー・ホワイト、27日（日）ホークス戦は左鼠径部の肉離れで欠場　グレイソン・アレンは右膝の炎症で出場微妙、コン・カニップルとムサ・ディアバテも欠場継続"
-      },
-      "roomHeadsEn": {
-        "CHA": "Coby White out Saturday at Hawks with left groin strain; Grayson Allen questionable with right knee inflammation, Kon Knueppel and Moussa Diabate remain out"
-      }
-    },
-    {
-      "id": "gh-20261226-mathurin-matkovic-questionable-nets",
-      "level": "official",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場微妙へ格上げ　左足底筋膜炎／左アキレス腱炎",
-      "headlineEn": "Bennedict Mathurin and Karlo Matkovic upgraded to questionable Saturday at Nets with left plantar fasciitis / left Achilles tendinitis",
-      "date": "2026-12-26",
-      "time": "07:15",
-      "ts": "2026-12-26T07:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱炎）は、米土曜（日本時間27日日曜）のネッツ戦について、前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた。NBA公式インジャリーレポート（米東部時間12月25日午後5時15分版）に2人の復帰見通しは示されていない。",
-      "summaryEn": "Pelicans guard Bennedict Mathurin (left plantar fasciitis) and center Karlo Matkovic (left Achilles tendinitis) have been upgraded from out in the previous game to questionable for Saturday's game at the Nets (Sunday JST). The NBA's official injury report (5:15 p.m. ET edition, Dec. 25) does not give a return outlook for either player.",
-      "roomHeads": {
-        "NOP": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場微妙へ格上げ　左足底筋膜炎／左アキレス腱炎"
-      },
-      "roomHeadsEn": {
-        "NOP": "Bennedict Mathurin and Karlo Matkovic upgraded to questionable Saturday at Nets with left plantar fasciitis / left Achilles tendinitis"
-      }
-    },
-    {
-      "id": "gh-20261226-morant-available-wizards-face-mask-lillard-sharpe-krejci-out",
-      "level": "official",
-      "teams": [
-        "POR"
-      ],
-      "headline": "ジャ・モラント、27日（日）ウィザーズ戦は出場可能へ格上げ　フェイスマスク着用、鼻骨骨折で前戦欠場／デイミアン・リラードら3人は欠場継続",
-      "headlineEn": "Ja Morant upgraded to available Saturday at Wizards with face mask after missing previous game with nasal fracture; Damian Lillard and two others remain out",
-      "date": "2026-12-26",
-      "time": "07:00",
-      "ts": "2026-12-26T07:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_05_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ブレイザーズのジャ・モラントは、鼻骨骨折で前戦を欠場していたが、米土曜（日本時間27日日曜）のウィザーズ戦はフェイスマスク着用で出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月25日午後5時版）。デイミアン・リラード（右ふくらはぎの負傷管理、NBA出場可否審査パネルのクリアランス待ちで復帰は1月2日頃の見通し＝ESPN推定）、シェイドン・シャープ（右半月板の手術、2027年3月上旬頃の復帰見通し）、ビト・クレイチ（左足首の骨折、1月12日頃の復帰見通し）は欠場を続ける。",
-      "summaryEn": "Trail Blazers guard Ja Morant, who missed the previous game with a nasal fracture, has been upgraded to available for Saturday's game at the Wizards (Sunday JST) and will wear a face mask, per the NBA's official injury report (5:00 p.m. ET edition, Dec. 25). Damian Lillard (right calf injury management; awaiting clearance from the NBA fitness-to-play panel, expected back around Jan. 2 per ESPN's estimate), Shaedon Sharpe (right meniscus surgery; expected back in early March 2027) and Vit Krejci (left ankle fracture; expected back around Jan. 12) remain out.",
-      "roomHeads": {
-        "POR": "ジャ・モラント、27日（日）ウィザーズ戦は出場可能へ格上げ　フェイスマスク着用、鼻骨骨折で前戦欠場／デイミアン・リラードら3人は欠場継続"
-      },
-      "roomHeadsEn": {
-        "POR": "Ja Morant upgraded to available Saturday at Wizards with face mask after missing previous game with nasal fracture; Damian Lillard and two others remain out"
-      }
-    },
-    {
-      "id": "gh-20261226-gary-trent-jr-bucks-release-blazers-sign-shams",
-      "level": "official",
-      "teams": [
-        "MIL",
-        "POR"
-      ],
-      "headline": "ゲイリー・トレントJr.、ブレイザーズと今季終了までの契約を締結　バックスとの契約解除を受けて古巣へ復帰",
-      "headlineEn": "Gary Trent Jr. signs rest-of-season contract with Trail Blazers after Bucks release, returning to former team",
-      "date": "2026-12-26",
-      "time": "06:18",
-      "ts": "2026-12-26T06:18:06+09:00",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "category": "契約",
-      "top": false,
-      "summary": "ポートランド・トレイルブレイザーズがゲイリー・トレントJr.と今季終了までの契約を結んだことが、NBA公式トランザクション記録で確認された（米12月25日付）。トレントJr.はバックスとの契約解除でフリーエージェントとなり、ブレイザーズと契約する意向だとESPNのシャムズ記者が報じていた。",
-      "summaryEn": "The Portland Trail Blazers signing Gary Trent Jr. to a rest-of-season contract has been confirmed in the NBA official transactions record (dated Dec. 25 ET). Trent became a free agent after agreeing to a release from the Bucks and had been reported by ESPN's Shams Charania to intend to sign with Portland.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/gary-trent-jr-to-sign-with-blazers-after-being-cut-by-bucks.html"
-        }
-      ]
-    },
-    {
       "id": "gh-20261226-lebron-james-available-lakers-low-back",
       "level": "official",
       "teams": [
@@ -2403,372 +2240,6 @@
       "roomHeadsEn": {
         "PHI": "LeBron James upgraded to available for Friday vs. Lakers with low back/sciatica management"
       }
-    },
-    {
-      "id": "gh-20261226-rss-lebron-philly-embrace-espn",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "レブロン・ジェームズ、フィラデルフィアでの歓迎はロサンゼルス時代と対照的とESPNが分析",
-      "headlineEn": "ESPN: Philly's embrace of LeBron James contrasts with his lukewarm L.A. relationship",
-      "date": "2026-12-26",
-      "time": "05:43",
-      "ts": "2026-12-26T05:43:39+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
-      "reporter": "Dave McMenamin and Kris Rhim",
-      "category": "分析",
-      "top": false,
-      "summary": "ESPNは、レブロン・ジェームズがフィラデルフィアで即座に受け入れられている一方、ロサンゼルスとの関係は冷ややかだったと対比して分析した。クリスマス戦でのロサンゼルス復帰を前に、両都市のファンの受け止め方の違いを掘り下げている。",
-      "summaryEn": "ESPN analyzed how LeBron James has been embraced immediately in Philadelphia, in stark contrast to his lukewarm relationship with Los Angeles. The piece explores the difference ahead of his Christmas Day return to L.A."
-    },
-    {
-      "id": "gh-20261226-rui-hachimura-out-warriors-illness",
-      "level": "official",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、26日（土）ウォリアーズ戦は体調不良で欠場へ　公式レポートに新規掲載",
-      "headlineEn": "Rui Hachimura out Saturday vs. Warriors due to illness, newly listed on official injury report",
-      "date": "2026-12-26",
-      "time": "05:30",
-      "ts": "2026-12-26T05:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ナゲッツの八村塁は、体調不良のため米金曜クリスマス（日本時間26日土曜）のウォリアーズ戦を欠場する（NBA公式インジャリーレポート米東部時間12月25日午後3時30分版にOutとして新規掲載）。レポートに離脱期間や復帰見通しは示されていない。同じ試合でウォリアーズのディアンソニー・メルトンは左膝の負傷管理のため欠場を続ける。",
-      "summaryEn": "Denver Nuggets forward Rui Hachimura is out for Friday's Christmas Day game against the Golden State Warriors (Saturday JST) due to illness, newly listed as out on the NBA's official injury report (3:30 p.m. ET edition, Dec. 25). The report gives no absence timeline or return outlook. Warriors guard De'Anthony Melton remains out for the same game with left knee injury management.",
-      "roomHeads": {
-        "DEN": "八村塁、26日（土）ウォリアーズ戦は体調不良で欠場へ　公式レポートに新規掲載"
-      },
-      "roomHeadsEn": {
-        "DEN": "Rui Hachimura out Saturday vs. Warriors due to illness, newly listed on official injury report"
-      }
-    },
-    {
-      "id": "gh-20261226-adem-bona-available-lakers",
-      "level": "official",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "アデム・ボナ、26日（土）レイカーズ戦は出場可能へ　右ハムストリングの張り・痛み",
-      "headlineEn": "Adem Bona upgraded to available for Friday vs. Lakers with right hamstring tightness/soreness",
-      "date": "2026-12-26",
-      "time": "05:15",
-      "ts": "2026-12-26T05:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_03_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "76ersのアデム・ボナ（右ハムストリングの張り・痛み）は、米金曜クリスマス（日本時間26日土曜）のレイカーズ戦について、出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月25日午後3時15分版）。",
-      "summaryEn": "76ers center Adem Bona (right hamstring tightness/soreness) has been upgraded from probable to available for Friday's Christmas Day game against the Lakers (Saturday JST) on the NBA's official injury report (3:15 p.m. ET edition, Dec. 25).",
-      "roomHeads": {
-        "PHI": "アデム・ボナ、26日（土）レイカーズ戦は出場可能へ　右ハムストリングの張り・痛み"
-      },
-      "roomHeadsEn": {
-        "PHI": "Adem Bona upgraded to available for Friday vs. Lakers with right hamstring tightness/soreness"
-      }
-    },
-    {
-      "id": "gh-20261226-kuminga-out-thunder-divincenzo-questionable-edwards-out",
-      "level": "official",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョナサン・クミンガ、26日（土）サンダー戦は欠場へ格下げ　右足／かかとの負傷管理／ドンテ・ディビンチェンゾは出場微妙のまま、アンソニー・エドワーズら4人も欠場継続",
-      "headlineEn": "Jonathan Kuminga downgraded to out for Christmas Day vs. Thunder; Donte DiVincenzo remains questionable, Anthony Edwards and three others remain out",
-      "date": "2026-12-26",
-      "time": "04:15",
-      "ts": "2026-12-26T04:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_02_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "ティンバーウルブズのジョナサン・クミンガ（右足／かかとの負傷管理）は、米金曜クリスマス（日本時間26日土曜）のサンダー戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月25日午後2時15分版）。ドンテ・ディビンチェンゾ（右アキレス腱修復手術）は出場微妙のままで、アンソニー・エドワーズ（右膝関節鏡手術）、ボーンズ・ハイランド（右足首捻挫）、ジョアン・ベリンガー（左膝捻挫）、テレンス・シャノンJr.（左手首打撲）は欠場が続く。レポートにクミンガの離脱期間や復帰見通しは示されていない。",
-      "summaryEn": "Timberwolves forward Jonathan Kuminga (right foot/heel injury management) has been downgraded from questionable to out for Friday's Christmas Day game against the Thunder (Saturday JST) on the NBA's official injury report (2:15 p.m. ET edition, Dec. 25). Donte DiVincenzo (right Achilles tendon repair/surgery) remains questionable, while Anthony Edwards (right knee arthroscopy), Bones Hyland (right ankle sprain), Joan Beringer (left knee sprain) and Terrence Shannon Jr. (left wrist contusion) remain out. The report gives no absence timeline or return outlook for Kuminga.",
-      "roomHeads": {
-        "MIN": "ジョナサン・クミンガ、26日（土）サンダー戦は欠場へ格下げ　右足／かかとの負傷管理／ドンテ・ディビンチェンゾは出場微妙のまま、アンソニー・エドワーズら4人も欠場継続"
-      },
-      "roomHeadsEn": {
-        "MIN": "Jonathan Kuminga downgraded to out for Christmas Day vs. Thunder; Donte DiVincenzo remains questionable, Anthony Edwards and three others remain out"
-      }
-    },
-    {
-      "id": "gh-20261226-rss-and-ones-hezonja-diallo-awards",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "CLE",
-        "DEN",
-        "SAS",
-        "SAC",
-        "POR"
-      ],
-      "headline": "マリオ・ヘゾーニャとアルファ・ディアロ、出場機会少なくハポエル・テルアビブの補強候補か／ESPNの賞レース予想はMVPウェンバンヤマ、新人王エイカフJr.、シックスマン・ジュルー・ホリデーが先行",
-      "headlineEn": "Mario Hezonja and Alpha Diallo playing sparingly, may be on Hapoel Tel Aviv's radar; ESPN awards frontrunners are Wembanyama for MVP, Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man",
-      "date": "2026-12-26",
-      "time": "04:13",
-      "ts": "2026-12-26T04:13:03+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/and-ones-hezonja-diallo-awards-lakers-tv-deal-more.html",
-      "reporter": "Luke Adams",
-      "category": "分析",
-      "top": false,
-      "summary": "オフにNBAへ戻ったマリオ・ヘゾーニャ（キャバリアーズ）は直近7試合で合計3分出場にとどまり、アルファ・ディアロ（ナゲッツ）も今季11試合で75分出場と、どちらも役割は小さい。最低保証年俸の契約を買い取って欧州へ戻る動きは報じられていないが、ハポエル・テルアビブのオーナーは「クリーブランドやデンバーでプレーする選手でも、適した選手を獲得できる機会があれば狙う」と語り、両名が補強候補である可能性を示唆した。ESPNのアンドレ・スネリングス記者は賞レースの現時点の先行者として、MVPにビクター・ウェンバンヤマ、新人王にダリウス・エイカフJr.、シックスマン賞にジュルー・ホリデーを挙げている。",
-      "summaryEn": "Mario Hezonja has logged just three total minutes in Cleveland's past seven games and Alpha Diallo has played 75 minutes all season in 11 appearances for Denver, with no indication either is looking to be bought out of his minimum-salary contract to return to Europe. Hapoel Tel Aviv owner Ofer Yannay hinted the Israeli team may target them, saying it will try to sign the right player even if he is playing in Cleveland or Denver. ESPN's Andre Snellings lists Victor Wembanyama as the MVP frontrunner, Darius Acuff Jr. for Rookie of the Year and Jrue Holiday for Sixth Man of the Year."
-    },
-    {
-      "id": "gh-20261226-wembanyama-ankle-return-knicks",
-      "level": "reported",
-      "teams": [
-        "SAS",
-        "NYK"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、ニックス戦で左足首をひねり一度ロッカールームへ　第3クォーター残り1分2秒にコートへ復帰",
-      "headlineEn": "Victor Wembanyama rolls left ankle vs. Knicks, briefly exits before returning late in third quarter",
-      "date": "2026-12-26",
-      "time": "03:53",
-      "ts": "2026-12-26T03:53:23+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/victor-wembanyama-returns-to-spurs-knicks-after-rolling-ankle-on-flagrant-karl-anthony-towns-closeout-190018737.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ビクター・ウェンバンヤマはニックス戦の第3クォーター中盤、シュートの着地でカール＝アンソニー・タウンズの右足を踏んで左足首をひねり、フラグラント1のフリースローを決めた後にロッカールームへ下がった。その後、第3クォーター残り1分2秒にコートへ戻った。離脱期間などの続報はまだ示されていない。",
-      "summaryEn": "Victor Wembanyama rolled his left ankle midway through the third quarter against the Knicks after landing on Karl-Anthony Towns' right foot, made both flagrant-foul free throws, and briefly went to the locker room. He returned with 1:02 left in the third quarter, and no absence timeline has been given yet.",
-      "related": [
-        {
-          "label": "USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nba/2026/12/25/victor-wembanyama-injury-spurs-update-knicks/93378275007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261226-rss-celtics-notes-mazzulla-george-mitchell",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "BOS"
-      ],
-      "headline": "ジョー・マズーラHC、昨季クリスマス戦なしに「腹が立った」と振り返る／ポール・ジョージは好調で今季放出の可能性は低下か／ディロン・ミッチェルはGリーグで平均18.3得点",
-      "headlineEn": "Joe Mazzulla recalls being 'pissed' Celtics had no Christmas game last season; Paul George's strong play makes trade less likely; Dillon Mitchell averaging 18.3 points in G League",
-      "date": "2026-12-26",
-      "time": "02:53",
-      "ts": "2026-12-26T02:53:41+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/celtics-notes-mazzulla-christmas-game-mitchell-george-scheierman.html",
-      "reporter": "Dana Gauruder",
-      "category": "分析",
-      "top": false,
-      "summary": "セルティックスのジョー・マズーラHCは、昨季クリスマスデーの試合が組まれず移動日になったことに「腹が立った」と振り返り、それをチームの原動力にしたと語った。ポール・ジョージはジェイソン・テイタムとの相性が良く好調なため、今季中に放出される可能性は下がったとボストン・グローブのゲーリー・ウォッシュバーン記者は見ており、オフに5650万ドルのオプションを破棄して年俸を抑えた複数年契約を結ぶ案にも触れている。Gリーグのメイン・セルティックスで平均18.3得点・8.3リバウンド・3.3アシストを記録するディロン・ミッチェルには球団が大きな期待を寄せているという。",
-      "summaryEn": "Celtics coach Joe Mazzulla said the team was 'pissed' to have no Christmas Day game last season and used the travel day as motivation. Paul George's strong fit next to Jayson Tatum makes him less likely to be dealt this season, Gary Washburn of the Boston Globe writes, adding Boston could ask George in the offseason to decline his $56.5 million option and sign a multi-year deal at a lower annual figure. The Celtics also have high hopes for Dillon Mitchell, who is averaging 18.3 points, 8.3 rebounds and 3.3 assists for the Maine Celtics."
-    },
-    {
-      "id": "gh-20261226-rss-northwest-notes-bailey-hachimura-jokic",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "UTA",
-        "DEN"
-      ],
-      "headline": "エース・ベイリー、12月は平均17.9得点・FG成功率57.4％と成長／八村塁はゴードンの映像でナゲッツへの適応を模索／ニコラ・ヨキッチは「以前の水準にはないが、まだ高い水準」と語る",
-      "headlineEn": "Ace Bailey averaging 17.9 points on 57.4% shooting in December; Rui Hachimura studying Aaron Gordon film to fit in with Nuggets; Nikola Jokic says level has dipped but is still high",
-      "date": "2026-12-26",
-      "time": "02:03",
-      "ts": "2026-12-26T02:03:27+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-bailey-hachimura-ball-jokic.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ジャズのエース・ベイリーはニックス戦で22得点・2スティールを記録し、12月は平均17.9得点・3.8リバウンド・1.4スティール、FG成功率57.4％と好調を維持している。ナゲッツの八村塁は前任のアーロン・ゴードンの映像を見て役割を学んでおり、ヨキッチやマレーへの注目を活かしたスポットアップシュートが鍵になると語った。ヨキッチは自身のプレーの水準が以前ほどではないとしつつ「まだ高い水準にある」と述べ、今季は平均23.3得点・10.0リバウンドと過去7シーズンで最も低い数字にとどまっている。",
-      "summaryEn": "Jazz forward Ace Bailey had 22 points and two steals against the Knicks and is averaging 17.9 points, 3.8 rebounds and 1.4 steals on 57.4% shooting in December. Nuggets forward Rui Hachimura is studying film of predecessor Aaron Gordon and expects spot-up shooting to be key with defenses focused on Nikola Jokic and Jamal Murray. Jokic said his level of play is not what it used to be but is still high, averaging 23.3 points and 10.0 rebounds, his lowest marks in seven seasons."
-    },
-    {
-      "id": "gh-20261226-gossip-holmgren-fur-coat",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "チェット・ホルムグレン、ベンチで特大クリーム色ファーコート　「シロクマみたい」とSNSでいじられる",
-      "headlineEn": "Chet Holmgren's oversized cream fur coat on the bench gets roasted online",
-      "summary": "欠場中のチェット・ホルムグレンはクリスマスのティンバーウルブズ戦、白Tシャツと白パンツの上に特大のクリーム色ファーコートを羽織ってベンチに座り話題になった。SNSではシロクマに例えるなど、ファンのいじりが相次いだ。",
-      "summaryEn": "Sidelined Chet Holmgren went viral on Christmas for wearing an oversized cream-colored fur coat over a white T-shirt and pants on the bench against Minnesota. Fans roasted the look online, comparing him to a polar bear.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T16:42:02+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/star-catches-attention-with-christmas-look/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-reaves-mocks-lebron-flop",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "PHI"
-      ],
-      "headline": "オースティン・リーブス、レブロン・ジェームズのファウル誘いをまねてからかう　レブロンは笑って応戦せず",
-      "headlineEn": "Austin Reaves mocks LeBron James for flopping; LeBron just laughs",
-      "summary": "クリスマスのレイカーズ対76ers戦の第3クォーター、オースティン・リーブスはレブロン・ジェームズのファウル誘いを審判に抗議し、倒れ方をまねてからかった。レブロンは怒らず、リーブスと笑い合ったという。",
-      "summaryEn": "In the third quarter of the Christmas Lakers-76ers game, Austin Reaves argued with the officials and mocked LeBron James for flopping. James took no offense and laughed with Reaves.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T10:14:45+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-he-s-imitating-luka-holy-irony-nba-fans-drag-austin-reaves-for-his-savage-lebron-james-mockery-after-foul-on-76ers-star",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-lebron-bronny-first-faceoff",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "レブロン・ジェームズとブロニー・ジェームズ、クリスマスにNBA史上初の父子対決　レブロン「家族が何より大事」",
-      "headlineEn": "LeBron and Bronny James face off as opponents for first time on Christmas",
-      "summary": "クリスマスの76ers対レイカーズ戦で、第4クオーター残り約1分間、父レブロン・ジェームズと息子ブロニー・ジェームズが敵同士としてコートに立った。レブロンは試合後、息子を「とても誇らしい」と語り、家族が何より大事だと述べた。",
-      "summaryEn": "LeBron James and his son Bronny shared the court as opponents for about a minute in the fourth quarter of the 76ers-Lakers Christmas game. LeBron said afterward he was ultra proud of his son and that family matters most.",
-      "date": "2026-12-26",
-      "sourceName": "People",
-      "url": "https://people.com/lebron-james-and-bronny-face-off-historic-christmas-nba-game-12416017",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-tacko-fall-palms-kevin-hart",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "タッコ・フォール、コートサイドのケビン・ハートの頭を鷲づかみ　妻の前でファン大笑い",
-      "headlineEn": "Tacko Fall palms Kevin Hart's head courtside, fans crack up",
-      "summary": "クリスマスの76ers対レイカーズ戦で、タッコ・フォールが最前列のケビン・ハートに近づき、妻の前で頭に手のひらをのせた。NBAがXに投稿した映像に、ファンから笑いの反応が殺到した。",
-      "summaryEn": "During the 76ers-Lakers Christmas game, Tacko Fall walked up to front-row fan Kevin Hart and placed his palm on Hart's head in front of his wife. The NBA's post of the moment drew a flood of laughing reactions.",
-      "date": "2026-12-26",
-      "ts": "2026-12-26T09:56:35+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-doing-right-front-man-s-wife-violation-nba-fans-flip-out-as-kevin-hart-gets-palmed-by-7-6-tacko-fall-in-front-of-his-wife",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-jefferson-pancake-callback",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "NYK",
-        "HOU"
-      ],
-      "headline": "リチャード・ジェファーソン、ケビン・デュラントの「パンケーキ」いじりをクリスマス中継で即返し",
-      "headlineEn": "Richard Jefferson fires Kevin Durant's pancake line back on Christmas broadcast",
-      "summary": "解説のリチャード・ジェファーソンが、クリスマスのスパーズ対ニックス戦でビクター・ウェンバンヤマのシュートを「縁がカリカリのパンケーキ」と表現した。前日にケビン・デュラントがジェファーソンへ放った言い回しを、24時間以内に中継で返した形でファンが沸いた。",
-      "summaryEn": "Broadcaster Richard Jefferson described a Victor Wembanyama jumper in the Spurs-Knicks Christmas game as a pancake with crispy edges, throwing back the line Kevin Durant had used on him a day earlier. Fans loved the quick callback.",
-      "date": "2026-12-26",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/fans-react-richard-jefferson-kevin-durant-pancake-diss/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-wembanyama-chirps-knicks-fans",
-      "level": "gossip",
-      "teams": [
-        "SAS",
-        "NYK"
-      ],
-      "headline": "ビクター・ウェンバンヤマ、クリスマスの決勝でコートサイドのニックスファンを煽る　「グリンチ」役で93-91勝利",
-      "headlineEn": "Victor Wembanyama plays Grinch, chirps courtside Knicks fans in Christmas win",
-      "summary": "ビクター・ウェンバンヤマはクリスマスのニックス戦、残り36秒のターンアラウンドジャンパーを決めた際にコートサイドのニックスファンを煽った。スパーズは93-91で勝利し、ニックスは4連敗で勝率5割を割り込んだ。俳優ベン・スティラーもセレブリティ・ローで観戦していた。",
-      "summaryEn": "Victor Wembanyama chirped at courtside Knicks fans after hitting a turnaround jumper with 36 seconds left on Christmas Day. The Spurs won 93-91, sending New York to a fourth straight loss and below .500, with actor Ben Stiller watching from celebrity row.",
-      "date": "2026-12-26",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-rui-ruined-christmas-fans-split",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "LAL"
-      ],
-      "headline": "八村塁とルカ・ドンチッチの膝衝突巡りファン真っ二つ　「八村がクリスマスを台無しにした」vs「ルカが自分でやった」",
-      "headlineEn": "Fans split over Rui Hachimura-Luka Doncic collision: 'Rui ruined Christmas' vs 'Luka did this to himself'",
-      "summary": "ルカ・ドンチッチが八村塁と膝をぶつけてクリスマスのレブロン・ジェームズ戦を欠場することになり、ファンの間で責任論が真っ二つに割れた。「八村がクリスマスの目玉試合を台無しにした」と責める声がある一方、「ルカが八村の膝に自分から入った」「八村は止まっていた」と擁護する声も上がった。",
-      "summaryEn": "With Luka Doncic ruled out of the Christmas showdown with LeBron James after banging knees with Rui Hachimura, fans split over who was to blame. Some said Rui ruined the biggest Christmas game, while others argued Luka kicked into Rui's knee himself and that Rui was set.",
-      "date": "2026-12-26",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/rui-hachimura-luka-doncic-fans-split-over-collision/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-shamet-cleared-on-court-activities-bondy",
-      "level": "reported",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ランドリー・シャメット、右ふくらはぎの肉離れからオンコートでのバスケットボール活動を許可されたとボンディ記者",
-      "headlineEn": "Landry Shamet cleared for on-court basketball activities, Stefan Bondy reports",
-      "date": "2026-12-26",
-      "sourceName": "X",
-      "url": "https://x.com/SbondyNBA/status/2136482476537331888",
-      "reporter": "Stefan Bondy",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ニックスのランドリー・シャメットは、右ふくらはぎの肉離れで12月16日から欠場が続いているが、オンコートでのバスケットボール活動を許可されたとニューヨーク・ポストのステファン・ボンディ記者が伝えた。シャメットは今季27試合で平均11.6得点と自己最高のペースで得点している。",
-      "summaryEn": "Knicks guard Landry Shamet, sidelined since December 16 with a strained right calf, has been cleared for on-court basketball activities, Stefan Bondy of the New York Post reports. Shamet is averaging a career-high 11.6 points per game through 27 games this season.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261226-gossip-luka-gift-cards-arena-staff",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、アリーナ職員1700人全員に100ドルギフトカード　欠場のクリスマスに感謝の手紙も",
-      "headlineEn": "Luka Doncic gifts $100 cards to all 1,700 arena employees on Christmas",
-      "summary": "ルカ・ドンチッチはクリスマスの76ers戦を欠場したが、クリプトドットコム・アリーナの職員1700人全員に100ドルのギフトカードと感謝の手紙を贈った。手紙には「今日ここにいることは家族と離れることだと分かっています。感謝しています」と記されていた。",
-      "summaryEn": "Though sidelined for the Christmas game against the 76ers, Luka Doncic gifted all 1,700 Crypto.com Arena employees a $100 gift card and a thank-you note. The note said he knew working that day meant time away from family and that he appreciated it.",
-      "date": "2026-12-26",
-      "sourceName": "People",
-      "url": "https://people.com/luka-doncic-surprises-1700-arena-employees-100-dollars-christmas-bonus-12415841",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261226-gossip-lebron-signed-jersey-reaves",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAL"
-      ],
-      "headline": "レブロン・ジェームズ、古巣戦後にオースティン・リーブスへサイン入り実使用ユニフォームをプレゼント",
-      "headlineEn": "LeBron James gifts Austin Reaves signed game jersey after Lakers return",
-      "summary": "レブロン・ジェームズはクリスマスのレイカーズ戦で126-104と古巣を破った後、元チームメートのオースティン・リーブスにサインとメッセージ入りの実使用ユニフォームを贈った。リーブスは試合前に「毎日背中を押してくれた彼がいなければ今の自分はない」と語っていた。",
-      "summaryEn": "After beating his former team 126-104 on Christmas, LeBron James gave ex-teammate Austin Reaves his autographed game-used jersey with a special inscription. Reaves had said before the game that he would not be in his position without James pushing him every day.",
-      "date": "2026-12-26",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/25/sports/lebron-james-austin-reaves-jersey-special-christmas-present-lakers-76ers/",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "id": "gh-20261225-luka-doncic-out-christmas-76ers-right-quad-shams",
@@ -3972,76 +3443,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261228-will-riley-will-not-return-cavaliers-migraine",
-      "level": "reported",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィル・ライリー、キャバリアーズ戦で偏頭痛のため途中退場し戻らず",
-      "headlineEn": "Will Riley will not return Sunday vs. Cavaliers due to migraine",
-      "date": "2026-12-28",
-      "time": "10:01",
-      "ts": "2026-12-28T10:01:01+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/will-riley-migraine-will-not-return-vs-cavs",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ウィザーズのウィル・ライリーは米日曜（日本時間28日月曜）のキャバリアーズ戦で偏頭痛のため途中退場し、そのまま試合に戻らないことが決まった。試合前は出場微妙から出場可能へ格上げされベンチから22分プレーしていたが、第3クォーターと第4クォーターの間にウィザーズが残り時間の欠場を発表した。離脱期間は未発表。",
-      "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
-    },
-    {
-      "id": "gh-20261228-gossip-jarrett-allen-chuck-taylors",
-      "level": "gossip",
-      "teams": [
-        "CLE"
-      ],
-      "headline": "ジャレット・アレン、ウィザーズ戦でコンバース・チャックテイラーを着用　ファン「足の骨が全部折れる」「カイリー3が尽きたか」",
-      "headlineEn": "Jarrett Allen wears Chuck Taylors vs. Wizards, fans can't believe it",
-      "summary": "ジャレット・アレンはウィザーズ戦で、1970年代までNBAの定番だったコンバース・チャックテイラーを履いてプレーした。長年愛用してきたナイキ・カイリー3が廃盤で最後の1足だと明かしていたこともあり、ファンからは足への負担を心配する声や「カイリー3が尽きたのか」という反応が相次いだ。",
-      "summaryEn": "Jarrett Allen played against the Wizards in Converse Chuck Taylors, the NBA's go-to shoe until the 1970s. With Allen having said he is down to his last pair of his beloved Nike Kyrie 3s, fans worried about his feet and wondered if he had run out.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T10:19:25+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-boy-finna-break-every-bone-feet-bruh-ran-kyrie-3-s-nba-fans-can-t-believe-jarrett-allen-s-wild-shoe-choice-for-wizards-clash",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261227-gossip-trey-murphy-fears-celebration",
-      "level": "gossip",
-      "teams": [
-        "BKN",
-        "NOP"
-      ],
-      "headline": "トレイ・マーフィー、古巣ペリカンズ戦でジェレマイア・フィアーズに銃ポーズの煽り　ファン「ロッカールームは荒れていたのでは」",
-      "headlineEn": "Trey Murphy's gun-gesture celebration at Jeremiah Fears sparks beef talk",
-      "summary": "トレード後初のペリカンズ戦で、トレイ・マーフィーは元同僚ジェレマイア・フィアーズの守備の上から3ポイントを決め、厳しい表情でフィアーズを指さす銃ポーズを見せた。試合中にはフィアーズが言葉をかけてマーフィーが押し返す場面もあり、ファンの間では2人の間に確執があったのではないかという声が上がった。",
-      "summaryEn": "In his first game against the Pelicans since the trade, Trey Murphy hit a three over former teammate Jeremiah Fears and pointed gun gestures at him with a stern look. Murphy also pushed Fears away after Fears talked to him earlier, leading fans to speculate about real beef between the two.",
-      "date": "2026-12-27",
-      "sourceName": "HITC",
-      "url": "https://www.hitc.com/obnoxious-teammate-nba-fans-think-trey-murphy-iii-mocking-jeremiah-fears-is-proof-they-had-beef/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261228-gossip-barkley-lebron-no3",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "チャールズ・バークリー、レブロン・ジェームズは歴代3位と譲らず　「マイケル、コービー、レブロン。意見は変えない」",
-      "headlineEn": "Charles Barkley won't budge: LeBron James is No. 3 all time",
-      "summary": "チャールズ・バークリーはポッドキャストで、歴代ランキングはマイケル・ジョーダン、コービー・ブライアント、レブロン・ジェームズの順だと改めて主張した。「レブロンは歴代3位。意見は変えない」と言い切り、コービーの下に置く評価にファンからは反発の声が上がっている。",
-      "summaryEn": "Charles Barkley reiterated on a podcast that his all-time ranking goes Michael Jordan, Kobe Bryant, then LeBron James. 'He's No. 3. I'm not going to change my mind,' Barkley said, drawing pushback from fans over placing LeBron behind Kobe.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T10:30:00+09:00",
-      "sourceName": "The Spun",
-      "url": "https://thespun.com/sports-media/charles-barkley-refuses-to-change-his-all-time-ranking-for-lebron-james",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
