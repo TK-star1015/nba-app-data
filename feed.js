@@ -1,6 +1,29 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261228-rss-anthony-davis-trade-guide-espn",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "WAS",
+        "PHI",
+        "GSW",
+        "ATL"
+      ],
+      "headline": "ESPN、アンソニー・デイビスのトレード案5件を提示　76ers／ウォリアーズ／ホークスなど、ウィザーズが検討し得る大型案",
+      "headlineEn": "ESPN lays out five Anthony Davis trade proposals involving the 76ers, Warriors and Hawks",
+      "date": "2026-12-28",
+      "time": "23:36",
+      "ts": "2026-12-28T23:36:09+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+      "reporter": "NBA Insiders",
+      "category": "トレード",
+      "top": false,
+      "summary": "ESPNは、アンソニー・デイビスのトレードは「起きるかどうかではなく、いつ起きるか」の問題だとして、リスクと見返りを整理したガイドを公開した。ウィザーズが検討し得る大型トレード案5件を提示する内容で、76ers、ウォリアーズ、ホークスなどが関わる案が含まれる。これはメディアの提案・分析であり、協議の成立や合意を報じるものではない。",
+      "summaryEn": "ESPN published a guide framing an Anthony Davis trade as a matter of when, not if, and laying out the risks and rewards. It presents five blockbuster proposals the Wizards could consider, involving teams including the 76ers, Warriors and Hawks. This is media proposal and analysis, not a report of agreed or completed talks."
+    },
+    {
       "id": "gh-20261228-rss-keaton-wagler-clippers-rookie-starter-growth-yahoo",
       "level": "rumor",
       "provisional": true,
@@ -3515,6 +3538,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-28T23:21:17+09:00",
+  "updatedAt": "2026-12-28T23:52:00+09:00",
   "version": 1
 };
