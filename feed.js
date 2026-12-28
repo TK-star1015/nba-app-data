@@ -3,6 +3,34 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "10:15",
+   "ts": "2026-12-28T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-austin-reaves-available-grizzlies-illness-kris-murray-out-pippen-available",
+   "teams": [
+    "LAL",
+    "MEM"
+   ],
+   "headline": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま／グリズリーズはクリス・マレーが腰の痛みで欠場へ、スコッティ・ピッペンJr.は出場可能",
+   "headlineEn": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out; Kris Murray downgraded to out with low back soreness, Scotty Pippen Jr. available",
+   "summary": "レイカーズのオースティン・リーブス（体調不良）は、米日曜（日本時間28日月曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時15分版、試合開始45分前）。ルカ・ドンチッチ（右大腿四頭筋の打撲）とキャメロン・カー（右股関節の打撲）は欠場のままで、公式レポートにドンチッチの復帰見通しは示されていない。グリズリーズではクリス・マレー（腰の痛み）が出場微妙から欠場へ格下げされ、スコッティ・ピッペンJr.（腰の痛み）は出場可能へ格上げされたほか、タイ・ジェローム、GGジャクソン、カリム・ロペス、クインテン・ポスト、リッチー・ソーンダースは欠場を続ける。",
+   "summaryEn": "Los Angeles Lakers guard Austin Reaves (illness) has been upgraded from questionable to available for Sunday's game against the Grizzlies (Monday JST) on the NBA's official injury report (8:15 p.m. ET edition, Dec. 27, 45 minutes before tip-off). Luka Doncic (right quadriceps contusion) and Cameron Carr (right hip contusion) remain out, and the official report gives no return timetable for Doncic. For Memphis, Kris Murray (low back soreness) has been downgraded from questionable to out and Scotty Pippen Jr. (low back soreness) upgraded to available, while Ty Jerome, GG Jackson, Karim Lopez, Quinten Post and Richie Saunders remain out.",
+   "roomHeads": {
+    "LAL": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま",
+    "MEM": "クリス・マレー、28日（月）レイカーズ戦は腰の痛みで欠場へ格下げ／スコッティ・ピッペンJr.は腰の痛みから出場可能へ格上げ"
+   },
+   "roomHeadsEn": {
+    "LAL": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out",
+    "MEM": "Kris Murray downgraded from questionable to out Sunday vs. Lakers with low back soreness; Scotty Pippen Jr. upgraded to available"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "10:00",
    "ts": "2026-12-28T10:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3965,6 +3993,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T10:09:39+09:00",
+ "updatedAt": "2026-12-28T10:20:16+09:00",
  "version": 1
 };
