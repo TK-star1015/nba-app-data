@@ -35,12 +35,16 @@ window.NBA_FEED = {
    "reporter": "",
    "category": "怪我",
    "top": false,
-   "summary": "ティンバーウルブズのジョナサン・クミンガは米日曜（日本時間28日月曜）のウォリアーズ戦第3クォーターに右肩を痛めて退場し、そのまま試合に戻らないことが決まった。古巣ウォリアーズへの凱旋試合だったが、途中退場となった。離脱期間は未発表。",
-   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and was ruled out for the rest of the game. His return to Golden State was cut short, and no timetable for his absence has been announced.",
+   "summary": "ティンバーウルブズのジョナサン・クミンガは米日曜（日本時間28日月曜）のウォリアーズ戦第3クォーターに右肩を痛めて退場し、そのまま試合に戻らないことが決まった。古巣ウォリアーズへの凱旋試合だったが、途中退場となった。試合後は腕を吊った状態で、米月曜（日本時間29日火曜）にMRI検査を受ける予定だと本人がAndscapeのマーク・J・スピアーズ記者に明かした。離脱期間は未発表。",
+   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and was ruled out for the rest of the game. His return to Golden State was cut short. He had his arm in a sling after the game and told Andscape's Marc J. Spears he will undergo an MRI on Monday. No timetable for his absence has been announced.",
    "related": [
     {
      "label": "ESPN",
      "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/jonathan-kuminga-shoulder-to-undergo-mri-monday"
     }
    ]
   },
@@ -3640,6 +3644,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T16:22:00+09:00",
+ "updatedAt": "2026-12-28T16:52:00+09:00",
  "version": 1
 };
