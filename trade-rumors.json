@@ -3,6 +3,23 @@
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
+      "media": "ESPN",
+      "reporter": "NBA Insiders",
+      "date": "2026-12-28",
+      "kind": "idea",
+      "titleJa": "ESPN、アンソニー・デイビスのトレード案5件を提示（76ers／ウォリアーズ／ホークスなど）",
+      "titleEn": "ESPN proposes five Anthony Davis trades involving the 76ers, Warriors and Hawks",
+      "summaryJa": "ESPNは、アンソニー・デイビスのトレードは「起きるかどうかではなく、いつ起きるか」の問題だとして、リスクと見返りを整理し、ウィザーズが検討し得る大型トレード案5件を提示した。76ers、ウォリアーズ、ホークスなどが関わる案が含まれる。これはメディアの提案・予測であり、取材報道や協議の成立を示すものではない。",
+      "summaryEn": "ESPN framed an Anthony Davis trade as a matter of when, not if, weighed the risks and rewards, and proposed five blockbuster deals the Wizards could consider. The proposals involve teams including the 76ers, Warriors and Hawks. This is a media proposal and prediction, not reporting of talks or an agreement.",
+      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
+      "teams": [
+        "WAS",
+        "PHI",
+        "GSW",
+        "ATL"
+      ]
+    },
+    {
       "media": "HoopsHype / SiriusXM NBA Radio",
       "reporter": "Michael Scotto",
       "date": "2026-12-25",
