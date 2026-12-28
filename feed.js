@@ -1,6 +1,32 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261229-patrick-williams-full-practice-caleb-wilson-b2b",
+      "level": "reported",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "パトリック・ウィリアムズ、右ハムストリングの張り・痛みから月曜練習にフル参加　チアゴ・スプリッターHCが確認",
+      "headlineEn": "Patrick Williams fully practices Monday after right hamstring tightness, per coach Tiago Splitter",
+      "date": "2026-12-29",
+      "time": "04:50",
+      "ts": "2026-12-29T04:50:00+09:00",
+      "sourceName": "FantasyPros",
+      "url": "https://www.fantasypros.com/nba/news/629739/patrick-williams-hamstring-logs-full-practice-monday.php",
+      "reporter": "Elias Schuster",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "右ハムストリングの張り・痛みで欠場していたパトリック・ウィリアムズが、月曜の練習にフル参加した。チアゴ・スプリッターHCの説明としてK.C.ジョンソン記者も伝えている。あわせて、右中手骨骨折から復帰したケイレブ・ウィルソンは今週の連戦2試合とも出場予定で、出場時間は慎重に管理されるという。",
+      "summaryEn": "Patrick Williams, who had been out with right hamstring tightness and soreness, was a full participant in Monday's practice. K.C. Johnson also reported the update per coach Tiago Splitter. Caleb Wilson, back from a right metacarpal fracture, is scheduled to play both games of this week's back-to-back with his minutes watched closely.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/28/patrick-williams-caleb-wilson-injury-full-practice/93399474007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261229-demar-derozan-nuggets-release-shams",
       "level": "reported",
       "teams": [
@@ -3832,6 +3858,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-29T04:36:14+09:00",
+  "updatedAt": "2026-12-29T04:52:13+09:00",
   "version": 1
 };
