@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T08:00:00+09:00",
- "edition": "2026-12-27_06_00PM",
+ "updatedAt": "2026-12-28T09:00:00+09:00",
+ "edition": "2026-12-27_07_00PM",
  "teams": {
   "OKC": [
    {
@@ -624,8 +624,8 @@
     "name": "トル・スミス",
     "nameEn": "Tolu Smith",
     "status": "Out",
-    "reason": "Left Knee Sprain",
-    "reasonJa": "左膝の捻挫",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -649,6 +649,14 @@
     "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
    },
    {
+    "name": "ジョニー・ファーフィー",
+    "nameEn": "Johnny Furphy",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
     "name": "クエントン・ジャクソン",
     "nameEn": "Quenton Jackson",
     "status": "Out",
@@ -667,25 +675,17 @@
     "lastSeen": "2026-12-28",
     "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価、復帰は1月9日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January, expected back around Jan. 9 (ESPN estimate)"
-   },
-   {
-    "name": "ジョニー・ファーフィー",
-    "nameEn": "Johnny Furphy",
-    "status": "Questionable",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "T.J.・マコネル",
-    "nameEn": "T.J. McConnell",
-    "status": "Questionable",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-28"
    }
   ],
   "DEN": [
+   {
+    "name": "八村塁",
+    "nameEn": "Rui Hachimura",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-28"
+   },
    {
     "name": "スペンサー・ジョーンズ",
     "nameEn": "Spencer Jones",
@@ -700,14 +700,6 @@
     "status": "Out",
     "reason": "Right Thumb Sprain",
     "reasonJa": "右親指の捻挫",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "八村塁",
-    "nameEn": "Rui Hachimura",
-    "status": "Doubtful",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -895,6 +887,14 @@
     "lastSeen": "2026-12-20"
    },
    {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Doubtful",
+    "reason": "Right Hip Contusion",
+    "reasonJa": "右股関節の打撲",
+    "lastSeen": "2026-12-28"
+   },
+   {
     "name": "ルカ・ドンチッチ",
     "nameEn": "Luka Doncic",
     "status": "Doubtful",
@@ -903,11 +903,11 @@
     "lastSeen": "2026-12-28"
    },
    {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
+    "name": "オースティン・リーブス",
+    "nameEn": "Austin Reaves",
     "status": "Questionable",
-    "reason": "Right Hip Contusion",
-    "reasonJa": "右股関節の打撲",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -1014,8 +1014,8 @@
     "name": "ババ・ミラー",
     "nameEn": "Baba Miller",
     "status": "Questionable",
-    "reason": "Right Foot Inflammation / Soreness",
-    "reasonJa": "右足の炎症・痛み",
+    "reason": "Right Foot",
+    "reasonJa": "右足の負傷",
     "lastSeen": "2026-12-28"
    }
   ],
