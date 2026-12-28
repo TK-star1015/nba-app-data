@@ -2,6 +2,172 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261226-rss-cooper-flagg-smack-talk-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、リーグに慣れてトラッシュトークも増えたとYahooが特集",
+      "headlineEn": "Cooper Flagg talking more smack as he settles into the league, Yahoo reports",
+      "date": "2026-12-26",
+      "time": "21:33",
+      "ts": "2026-12-26T21:33:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-turning-filter-down-123300372.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、クーパー・フラッグがリーグに慣れてきた一つの兆しとして、コート上でトラッシュトークを口にすることが増えたと特集した。遠慮が減り、発言のフィルターを下げてきているという内容だ。",
+      "summaryEn": "Yahoo Sports featured Cooper Flagg talking more smack as one sign he has settled into the league. The piece describes him turning his filter down and holding back less."
+    },
+    {
+      "id": "gh-20261226-rss-kerr-praises-nuggets-trade-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "GSW",
+        "DEN"
+      ],
+      "headline": "スティーブ・カーHC、ナゲッツのクリス・ダン／デリック・ジョーンズJr.／八村塁獲得を「すごいトレード」と称賛　ウォリアーズにも合った補強とYahoo",
+      "headlineEn": "Steve Kerr praises Nuggets' trade for Dunn, Jones Jr. and Hachimura as a 'hell of a trade' Warriors should have made",
+      "date": "2026-12-26",
+      "time": "12:51",
+      "ts": "2026-12-26T12:51:46+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-praises-hell-trade-035146588.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ウォリアーズのスティーブ・カーHCが、ナゲッツがクリス・ダン、デリック・ジョーンズJr.、八村塁を獲得したトレードを「すごいトレード」と称賛したとYahoo Sportsが伝えた。同記事は、その補強はウォリアーズにとっても良い獲得になったはずだとしている。",
+      "summaryEn": "Warriors coach Steve Kerr praised the Nuggets' trade for Kris Dunn, Derrick Jones Jr. and Rui Hachimura as a 'hell of a trade,' Yahoo Sports reported. The article notes the same pickup would also have been a great fit for Golden State."
+    },
+    {
+      "id": "gh-20261226-butler-pregame-work-acl-recovery",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ジミー・バトラー、1月のACL断裂以来初めて試合前ワークを実施　復帰はまだ遠く、2月11日のトレード期限前は出場が少ない見通し",
+      "headlineEn": "Jimmy Butler does pregame work for first time since January ACL tear; return still far off",
+      "date": "2026-12-26",
+      "time": "12:01",
+      "ts": "2026-12-26T12:01:12+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-butler-curry-green-podziemski.html",
+      "reporter": "Luca Evans",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ジミー・バトラーがクリッパーズ戦前にトレーナーとワークし、ジャンプシュートも打った。1月にACLを断裂して以来、試合前ワークに参加するのは初めてだという。ウォリアーズはバトラーとモーゼス・ムーディーの後半戦復帰に期待するが、2人の今季デビューはまだ遠く、2月11日のトレード期限前は出場が少ない見通しとされる。",
+      "summaryEn": "Jimmy Butler worked with a trainer and took jumpers before the Clippers game, his first pregame work since tearing his ACL in January. Golden State is counting on Butler and Moses Moody to contribute in the second half, but both season debuts project to be far away, with little game action expected before the Feb. 11 trade deadline."
+    },
+    {
+      "id": "gh-20261226-jaylen-clark-hamstring-wont-return",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジェイレン・クラーク、サンダー戦は右ハムストリングの痛みで後半欠場　11月に1か月離脱した箇所",
+      "headlineEn": "Jaylen Clark ruled out for second half vs. Thunder with sore right hamstring, same one that sidelined him for a month in November",
+      "date": "2026-12-26",
+      "time": "11:44",
+      "ts": "2026-12-26T11:44:06+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jaylen-clark-hamstring-will-not-return-friday",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ジェイレン・クラークはジョナサン・クミンガの足の怪我による欠場を受けて先発に入ったが、右ハムストリングの痛みのためサンダー戦の後半は出場しないことになった。痛めたのは11月に1か月の離脱を強いられたのと同じ箇所で、離脱期間はまだ示されていない。",
+      "summaryEn": "Jaylen Clark was inserted into the starting lineup with Jonathan Kuminga out with a foot injury, but was ruled out for the second half against the Thunder due to a sore right hamstring. It is the same hamstring that kept him out for a month in November, and no timeline has been given yet."
+    },
+    {
+      "id": "gh-20261226-holmgren-return-window-progress-daigneault",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "チェット・ホルムグレン、右膝の復帰見通し8〜10週の開始時期に到達　デイグノルトHCは「順調に進んでいる」",
+      "headlineEn": "Chet Holmgren reaches start of 8-to-10-week return window for right knee; coach Mark Daigneault says rehab is progressing",
+      "date": "2026-12-26",
+      "time": "11:00",
+      "ts": "2026-12-26T11:00:58+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html",
+      "reporter": "Justin Martinez",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのチェット・ホルムグレンは10月下旬に右膝の膝蓋腱を小さく断裂し、回復見通しは8〜10週とされていた。その開始時期に到達し、マーク・デイグノルトHCは26日（土）の試合前に、リハビリは順調に進んでいると説明した。具体的な復帰日は示されていない。",
+      "summaryEn": "Thunder big man Chet Holmgren suffered a small patellar tendon tear in his right knee in late October and was given an eight-to-10-week recovery window. The start of that window has arrived, and coach Mark Daigneault said before Friday's game that Holmgren is making progress in his rehab. No specific return date was given."
+    },
+    {
+      "id": "gh-20261226-garland-out-grizzlies-beal-jackson-miller-out",
+      "level": "official",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場",
+      "headlineEn": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out",
+      "date": "2026-12-26",
+      "time": "10:30",
+      "ts": "2026-12-26T10:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "クリッパーズのダリウス・ガーランドは、米水曜のウォリアーズ戦で左足首を捻挫して途中離脱し、米土曜（日本時間27日日曜）のグリズリーズ戦も欠場する。復帰時期は示されておらず、タイロン・ルーHCは前戦後に見通しはまだ分からないとしていた。ブラッドリー・ビール（右膝の負傷管理、復帰は12月31日頃の見通し・ESPN推定）、アイザイア・ジャクソン（体調不良）、ジョーダン・ミラー（左回旋筋腱板の手術、再評価は2027年3月上旬の見通し）も欠場を続ける。",
+      "summaryEn": "Clippers guard Darius Garland, who left Wednesday's game against the Warriors with a sprained left ankle, will also miss Saturday's game against the Grizzlies (Sunday JST). No return timetable has been given, and coach Tyronn Lue said after the Warriors game that the outlook was still unclear. Bradley Beal (right knee injury management; expected back around Dec. 31 per ESPN estimate), Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery; to be re-evaluated in early March 2027) also remain out.",
+      "roomHeads": {
+        "LAC": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場"
+      },
+      "roomHeadsEn": {
+        "LAC": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out"
+      }
+    },
+    {
+      "id": "gh-20261226-rss-knicks-notes-bench-shamet-towns",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、地元紙ボンディ記者はベンチ補強と先発変更を提言　マイク・ブラウンHCは「同じ5人で先発」と明言",
+      "headlineEn": "Knicks: Bondy urges bench upgrades and a lineup change; Mike Brown says the same five will start",
+      "date": "2026-12-26",
+      "time": "10:01",
+      "ts": "2026-12-26T10:01:20+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html",
+      "reporter": "Stefan Bondy",
+      "category": "分析",
+      "top": false,
+      "summary": "スパーズ戦に敗れて15勝16敗と勝率5割を切ったニックスについて、ニューヨーク・ポストのステファン・ボンディ記者は、2月のトレード期限を待たずに控えセンターとウイング、ボールハンドラーの補強を優先すべきだと提言した。ランドリー・シャメットの先発起用も提案したが、マイク・ブラウンHCは先発変更は検討しておらず「同じ5人で先発する」と明言した。",
+      "summaryEn": "After the Knicks fell to 15-16 with Friday's loss to San Antonio, Stefan Bondy of the New York Post argued the team should prioritize finding a backup center, another wing and a ballhandler as soon as possible rather than waiting for the February trade deadline. Bondy also suggested inserting Landry Shamet into the starting lineup, but coach Mike Brown said that is not a consideration, telling reporters, \"We're starting the same five guys.\""
+    },
+    {
+      "id": "gh-20261226-rss-warriors-christmas-wish-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ウォリアーズ、クリスマスに欲しかった補強は手に入らずとYahooが分析　ステフィン・カリーは再びインジャリーレポート入り",
+      "headlineEn": "Yahoo: Warriors' top Christmas wish is one thing they can't have",
+      "date": "2026-12-26",
+      "time": "09:20",
+      "ts": "2026-12-26T09:20:17+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/warriors-top-christmas-wish-one-002017200.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahooは、ウォリアーズがクリスマスに望んだ補強が届かなかったと分析した。クリスタプス・ポルジンギスは依然として行方知れずの状態で、アンソニー・デイビスをめぐる動きもワシントン側で進んでいるという。ステフィン・カリーは再びインジャリーレポートに名前が載ったが、金曜のナゲッツ戦には自身13度目のクリスマス戦として出場した。",
+      "summaryEn": "Yahoo analyzed that the Warriors did not get the Christmas reinforcement they wished for, with Kristaps Porzingis still lost and the Anthony Davis situation being worked on in Washington. Stephen Curry was again on the injury report but suited up Friday against the Nuggets for his 13th Christmas Day game."
+    },
+    {
       "id": "gh-20261226-rss-towns-surprised-extension-timing-espn",
       "level": "rumor",
       "provisional": true,
