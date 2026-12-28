@@ -3,6 +3,25 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "10:30",
+   "ts": "2026-12-28T10:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_30PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261228-joel-embiid-available-clippers-left-ankle-sprain-bone-bruise",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビード、28日（月）クリッパーズ戦は出場可能へ格上げ　左足首の捻挫・骨挫傷で3試合連続欠場から復帰へ／レブロン・ジェームズは欠場のまま",
+   "headlineEn": "Joel Embiid upgraded from questionable to available Sunday vs. Clippers after missing three straight games with left ankle sprain and bone bruise; LeBron James remains out",
+   "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷）は、米日曜（日本時間28日月曜）のクリッパーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時30分版、試合開始30分前）。エンビードは12月21日に少なくとも1週間離脱し1週間後に再評価と報じられ、ホーネッツ戦、ロケッツ戦、クリスマスのレイカーズ戦の3試合を欠場していた。レブロン・ジェームズ（腰・坐骨神経痛の管理）とアリエル・ハクポーティ（右アキレス腱断裂）は欠場を続ける。",
+   "summaryEn": "Philadelphia 76ers center Joel Embiid (left ankle sprain and bone bruise) has been upgraded from questionable to available for Sunday's game against the Clippers (Monday JST) on the NBA's official injury report (8:30 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Embiid had been reported on Dec. 21 to miss at least one week before being re-evaluated, and sat out three straight games against the Hornets, Rockets and Lakers on Christmas. LeBron James (low back and sciatica management) and Ariel Hukporti (right Achilles tendon rupture) remain out."
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "10:15",
    "ts": "2026-12-28T10:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3993,6 +4012,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T10:20:16+09:00",
+ "updatedAt": "2026-12-28T10:34:28+09:00",
  "version": 1
 };
