@@ -1,6 +1,25 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-draymond-green-admits-awful-play-vows-fix-espn",
+   "level": "reported",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ドレイモンド・グリーン、不振を「最悪」と認め修正を誓う　「直した時に評価も更新してほしい」",
+   "headlineEn": "Draymond Green admits 'awful' play, vows to fix it and urges updated discourse 'when I fix it'",
+   "date": "2026-12-28",
+   "time": "15:37",
+   "ts": "2026-12-28T15:37:19+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "ウォリアーズのドレイモンド・グリーンは、最近の自身のプレーを2度「最悪」と表現したことを認めたうえで、チームのシーズンが崩れる前に修正し、より大きな影響を与えられるようになると誓った。ESPNは、グリーンが自分をめぐる評価について、直した時には見方も更新してほしいと求めたと伝えている。",
+   "summaryEn": "Warriors forward Draymond Green admitted to what he has twice described as 'awful' play recently, and vowed to correct it in time to make a larger impact before his team's season flounders. ESPN reported that Green urged an updated discourse about him 'when I fix it.'"
+  },
+  {
    "id": "gh-20261228-jonathan-kuminga-will-not-return-warriors-right-shoulder",
    "level": "reported",
    "teams": [
@@ -17,7 +36,13 @@ window.NBA_FEED = {
    "category": "怪我",
    "top": false,
    "summary": "ティンバーウルブズのジョナサン・クミンガは米日曜（日本時間28日月曜）のウォリアーズ戦第3クォーターに右肩を痛めて退場し、そのまま試合に戻らないことが決まった。古巣ウォリアーズへの凱旋試合だったが、途中退場となった。離脱期間は未発表。",
-   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and was ruled out for the rest of the game. His return to Golden State was cut short, and no timetable for his absence has been announced."
+   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and was ruled out for the rest of the game. His return to Golden State was cut short, and no timetable for his absence has been announced.",
+   "related": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
+    }
+   ]
   },
   {
    "id": "gh-20261228-donovan-clingan-will-not-return-pistons-right-ankle",
@@ -3491,6 +3516,10 @@ window.NBA_FEED = {
     {
      "label": "RotoWire",
      "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-suffers-knee-hyperextension-545839"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
     }
    ]
   },
@@ -3591,6 +3620,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T15:22:05+09:00",
+ "updatedAt": "2026-12-28T15:54:19+09:00",
  "version": 1
 };
