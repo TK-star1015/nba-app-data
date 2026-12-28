@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261228-rss-keaton-wagler-clippers-rookie-starter-growth-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリッパーズの新人キートン・ワグラー、先発として成長示す　クリスマスの週にキャリア初の先発3試合",
+      "headlineEn": "Clippers rookie Keaton Wagler shows growth as a starter with first three career starts during Christmas week",
+      "date": "2026-12-28",
+      "time": "15:55",
+      "ts": "2026-12-28T15:55:16+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "クリッパーズの新人キートン・ワグラーはクリスマスの週にキャリア初の先発3試合を経験し、先発としての成長を見せているとYahooが伝えた。開幕から27試合はベンチ出場だったが、負傷者とクリス・ダンの移籍を受けて先発に回った。ワグラーは自信を持って自由にプレーできていると語り、タイロン・ルーHCも経験を積むにつれて出場時間が増えると見ている。",
+      "summaryEn": "Clippers rookie Keaton Wagler reached a milestone during Christmas week, logging the first three starts of his career, Yahoo reported. He came off the bench for the first 27 games before stepping in amid injuries and the departure of Kris Dunn. Wagler said he is playing with confidence and freedom, and coach Tyronn Lue expects his minutes to grow as he gains experience."
+    },
+    {
       "id": "gh-20261228-draymond-green-admits-awful-play-vows-fix-espn",
       "level": "reported",
       "teams": [
@@ -18,6 +38,54 @@ window.NBA_FEED = {
       "top": false,
       "summary": "ウォリアーズのドレイモンド・グリーンは、最近の自身のプレーを2度「最悪」と表現したことを認めたうえで、チームのシーズンが崩れる前に修正し、より大きな影響を与えられるようになると誓った。ESPNは、グリーンが自分をめぐる評価について、直した時には見方も更新してほしいと求めたと伝えている。",
       "summaryEn": "Warriors forward Draymond Green admitted to what he has twice described as 'awful' play recently, and vowed to correct it in time to make a larger impact before his team's season flounders. ESPN reported that Green urged an updated discourse about him 'when I fix it.'"
+    },
+    {
+      "id": "gh-20261228-stephen-curry-right-knee-hyperextension-out-suns",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、右膝を過伸展し29日（火）サンズ戦は欠場へ　MRI検査予定とカーHC",
+      "headlineEn": "Stephen Curry hyperextended right knee, ruled out for Monday's game vs. Suns; MRI scheduled",
+      "date": "2026-12-28",
+      "time": "13:22",
+      "ts": "2026-12-28T13:22:19+09:00",
+      "sourceName": "X",
+      "url": "https://x.com/anthonyVslater/status/2137403747714367602",
+      "reporter": "Anthony Slater",
+      "category": "怪我",
+      "top": true,
+      "summary": "ウォリアーズのステフィン・カリーは米日曜（日本時間28日月曜）のティンバーウルブズ戦終盤に右膝を過伸展した。一度ロッカールームへ下がった後に試合へ戻ったが、試合後にスティーブ・カーHCがMRI検査を受ける予定で、29日（火）のサンズ戦には帯同せず欠場すると明かした。離脱期間はMRIの結果待ちとなっている。",
+      "summaryEn": "Golden State Warriors star Stephen Curry hyperextended his right knee late in Sunday's game against the Timberwolves (Monday JST). He briefly went to the locker room before returning to the game, but coach Steve Kerr said afterward that Curry will undergo an MRI and will not travel for Monday's game against the Suns. His timetable depends on the MRI results.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-suffers-knee-hyperextension-545839"
+        },
+        {
+          "label": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261228-jazz-markkanen-not-discouraging-calls-stein",
+      "level": "rumor",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャズ、ラウリ・マルカネンへの問い合わせを積極的に募ってはいないが「止めてもいない」とスタイン記者",
+      "headlineEn": "Jazz not actively soliciting Markkanen offers but 'not exactly discouraging those calls,' per Stein",
+      "date": "2026-12-28",
+      "time": "13:14",
+      "ts": "2026-12-28T13:14:03+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/portland-trail-blazers/lauri-markkanen-trade-update/",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "マーク・スタイン記者によると、ジャズはラウリ・マルカネンへのトレード提示を積極的に募る段階には達していないが、入ってくる問い合わせへの対応は注視に値するという。リーグ関係者は「その電話を止めているわけでもない」と話している。具体的な協議先は報じられていない。マルカネンは今季、右手と手首の負傷を抱えながらプレーし、28日（月）のキングス戦ではチーム最多25得点を記録した。",
+      "summaryEn": "The Jazz have not reached the point of actively soliciting trade offers for Lauri Markkanen, but their approach to incoming inquiries is worth monitoring, according to Marc Stein. League sources say Utah is 'not exactly discouraging those calls, either,' and no specific suitor has been reported. Markkanen has battled right hand and wrist injuries this season and scored a team-high 25 points against the Kings on Monday (JST)."
     },
     {
       "id": "gh-20261228-jonathan-kuminga-will-not-return-warriors-right-shoulder",
@@ -204,6 +272,26 @@ window.NBA_FEED = {
           "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-taylor-jenkins-ready-to-move-on-after-gary-trent-jr-salary-cap-circumvention-scandal-split-was-the-best-decision-001331489.html"
         }
       ]
+    },
+    {
+      "id": "gh-20261228-feature-rui-hachimura-2026-sportiva",
+      "level": "feature",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、激動と成長の2026年を振り返る　ナゲッツへの突然のトレード、日本代表復帰、「ブラックサムライ」への思い",
+      "headlineEn": "Rui Hachimura looks back on a turbulent, growth-filled 2026: the sudden Nuggets trade, Japan national team return and Black Samurai",
+      "date": "2026-12-28",
+      "time": "09:45",
+      "ts": "2026-12-28T09:45:00+09:00",
+      "sourceName": "web Sportiva",
+      "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/basketball/2026/12/28/post_14/",
+      "reporter": "宮地陽子",
+      "category": "話題",
+      "top": false,
+      "minor": false,
+      "summary": "Sportiva連載「八村塁の新たな挑戦 Road to 2028」第3回。2026年はレイカーズで年を明け、夏にクリッパーズと契約し、12月16日にナゲッツへトレードされるという、同じ年に3チームに所属した初めての年になった。八村は移籍について「全然理解できなかった。今でも理解できない」と語りつつ、23日のレイカーズ戦後には「去年よりも成長できたんじゃないか」と1年を振り返った。日本代表への2年ぶりの復帰と、自身が立ち上げた「ブラックサムライ」の発展にも触れている。",
+      "summaryEn": "The third installment of Sportiva's series on Rui Hachimura looks back on his 2026: starting the year with the Lakers, signing with the Clippers in the summer, then being traded to the Nuggets on Dec. 16 — his first year with three teams in one calendar year. Hachimura said of the trade, \"I didn't understand it at all. I still don't,\" but after the Dec. 23 game against the Lakers he reflected that he had grown more than last year. The piece also covers his return to Japan's national team after two years and the growth of his Black Samurai project."
     },
     {
       "level": "official",
@@ -1053,6 +1141,58 @@ window.NBA_FEED = {
       "ts": "2026-12-28T10:30:00+09:00",
       "sourceName": "The Spun",
       "url": "https://thespun.com/sports-media/charles-barkley-refuses-to-change-his-all-time-ranking-for-lebron-james",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-austin-reaves-middle-finger",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "オースティン・リーブス、40得点の夜にロッカールームへ向かう途中でカメラに中指　映像がSNSで拡散",
+      "headlineEn": "Austin Reaves flips off tunnel camera during 40-point night, clip goes viral",
+      "summary": "体調不良を押して40得点を挙げたリーブスは、第3クォーター途中に交代してロッカールームへ向かう際、トンネル外のカメラに中指を立てた。その映像はSNSで急速に拡散した。",
+      "summaryEn": "Reaves, who scored 40 points while dealing with illness, flipped his middle finger at the camera outside the Lakers' tunnel as he headed to the locker room midway through the third quarter. The moment quickly went viral on social media.",
+      "date": "2026-12-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-lendeborg-mocks-kuminga",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "MIN"
+      ],
+      "headline": "ヤクセル・レンデボルグ、古巣凱旋のジョナサン・クミンガのフロップを大げさに真似てからかう　クミンガは笑って応じる",
+      "headlineEn": "Yaxel Lendeborg mocks Jonathan Kuminga's flop on his return to Golden State",
+      "summary": "ウォリアーズの新人レンデボルグは、ファウル判定に納得いかず、目の前のクミンガに向けてフロップを大げさに真似る仕草を見せた。クミンガはエスカレートせず笑顔で応じ、ステフィン・カリーが間に入って場を収めた。",
+      "summaryEn": "Warriors rookie Lendeborg, unhappy with a foul call, exaggerated a flop directly in front of Kuminga. Kuminga responded with a smile rather than escalating, and Stephen Curry stepped in to settle the moment.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T13:29:51+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-golden-state-warriors-rookie-yaxel-lendeborg-mocking-jonathan-kuminga-in-his-return-to-golden-state/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-giannis-referee-exchange",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "CHA"
+      ],
+      "headline": "ヤニス・アデトクンボ、審判の言葉に激高して詰め寄るもテクニカルなし",
+      "headlineEn": "Giannis Antetokounmpo confronts referee, avoids technical foul",
+      "summary": "ホーネッツ戦の第3クォーター序盤、アデトクンボは審判ジャスティン・ヴァン・ダインの言葉に気を悪くし、プレーを無視して歩み寄って言い返した。審判はテクニカルファウルを取らなかった。",
+      "summaryEn": "Early in the third quarter against Charlotte, Antetokounmpo took offense at something official Justin Van Duyne said, ignored play and walked toward him to tell him off. The referee did not call a technical foul.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T12:36:45+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpos-exchange-with-referee-adds-drama-to-heats-loss-against-charlotte",
       "genre": "ドロドロ",
       "top": false
     },
@@ -2080,87 +2220,6 @@ window.NBA_FEED = {
       "summaryEn": "The Celtics routed the Heat 131-85 on Christmas Day for their 11th straight win, with the 46-point margin the second largest in Christmas Day history. Jayson Tatum said he was thrilled to play on Christmas after recovering from an Achilles injury a year ago. Sixers forward Jaylen Brown said the team cannot celebrate its win over the Lakers and must keep building. Nets rookie Ben Saraf, who has played just two NBA games this season, is trying to work his way back after the G League Showcase."
     },
     {
-      "id": "gh-20261226-rss-cooper-flagg-smack-talk-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "DAL"
-      ],
-      "headline": "クーパー・フラッグ、リーグに慣れてトラッシュトークも増えたとYahooが特集",
-      "headlineEn": "Cooper Flagg talking more smack as he settles into the league, Yahoo reports",
-      "date": "2026-12-26",
-      "time": "21:33",
-      "ts": "2026-12-26T21:33:00+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-turning-filter-down-123300372.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、クーパー・フラッグがリーグに慣れてきた一つの兆しとして、コート上でトラッシュトークを口にすることが増えたと特集した。遠慮が減り、発言のフィルターを下げてきているという内容だ。",
-      "summaryEn": "Yahoo Sports featured Cooper Flagg talking more smack as one sign he has settled into the league. The piece describes him turning his filter down and holding back less."
-    },
-    {
-      "id": "gh-20261226-rss-kerr-praises-nuggets-trade-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "GSW",
-        "DEN"
-      ],
-      "headline": "スティーブ・カーHC、ナゲッツのクリス・ダン／デリック・ジョーンズJr.／八村塁獲得を「すごいトレード」と称賛　ウォリアーズにも合った補強とYahoo",
-      "headlineEn": "Steve Kerr praises Nuggets' trade for Dunn, Jones Jr. and Hachimura as a 'hell of a trade' Warriors should have made",
-      "date": "2026-12-26",
-      "time": "12:51",
-      "ts": "2026-12-26T12:51:46+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/steve-kerr-praises-hell-trade-035146588.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ウォリアーズのスティーブ・カーHCが、ナゲッツがクリス・ダン、デリック・ジョーンズJr.、八村塁を獲得したトレードを「すごいトレード」と称賛したとYahoo Sportsが伝えた。同記事は、その補強はウォリアーズにとっても良い獲得になったはずだとしている。",
-      "summaryEn": "Warriors coach Steve Kerr praised the Nuggets' trade for Kris Dunn, Derrick Jones Jr. and Rui Hachimura as a 'hell of a trade,' Yahoo Sports reported. The article notes the same pickup would also have been a great fit for Golden State."
-    },
-    {
-      "id": "gh-20261226-butler-pregame-work-acl-recovery",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ジミー・バトラー、1月のACL断裂以来初めて試合前ワークを実施　復帰はまだ遠く、2月11日のトレード期限前は出場が少ない見通し",
-      "headlineEn": "Jimmy Butler does pregame work for first time since January ACL tear; return still far off",
-      "date": "2026-12-26",
-      "time": "12:01",
-      "ts": "2026-12-26T12:01:12+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-butler-curry-green-podziemski.html",
-      "reporter": "Luca Evans",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ジミー・バトラーがクリッパーズ戦前にトレーナーとワークし、ジャンプシュートも打った。1月にACLを断裂して以来、試合前ワークに参加するのは初めてだという。ウォリアーズはバトラーとモーゼス・ムーディーの後半戦復帰に期待するが、2人の今季デビューはまだ遠く、2月11日のトレード期限前は出場が少ない見通しとされる。",
-      "summaryEn": "Jimmy Butler worked with a trainer and took jumpers before the Clippers game, his first pregame work since tearing his ACL in January. Golden State is counting on Butler and Moses Moody to contribute in the second half, but both season debuts project to be far away, with little game action expected before the Feb. 11 trade deadline."
-    },
-    {
-      "id": "gh-20261226-jaylen-clark-hamstring-wont-return",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジェイレン・クラーク、サンダー戦は右ハムストリングの痛みで後半欠場　11月に1か月離脱した箇所",
-      "headlineEn": "Jaylen Clark ruled out for second half vs. Thunder with sore right hamstring, same one that sidelined him for a month in November",
-      "date": "2026-12-26",
-      "time": "11:44",
-      "ts": "2026-12-26T11:44:06+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jaylen-clark-hamstring-will-not-return-friday",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ジェイレン・クラークはジョナサン・クミンガの足の怪我による欠場を受けて先発に入ったが、右ハムストリングの痛みのためサンダー戦の後半は出場しないことになった。痛めたのは11月に1か月の離脱を強いられたのと同じ箇所で、離脱期間はまだ示されていない。",
-      "summaryEn": "Jaylen Clark was inserted into the starting lineup with Jonathan Kuminga out with a foot injury, but was ruled out for the second half against the Thunder due to a sore right hamstring. It is the same hamstring that kept him out for a month in November, and no timeline has been given yet."
-    },
-    {
       "id": "gh-20261226-curry-green-available-nuggets",
       "level": "official",
       "teams": [
@@ -2184,91 +2243,6 @@ window.NBA_FEED = {
       "roomHeadsEn": {
         "GSW": "Stephen Curry upgraded to available for Christmas Day vs. Nuggets with right elbow injury management; Draymond Green also available"
       }
-    },
-    {
-      "id": "gh-20261226-holmgren-return-window-progress-daigneault",
-      "level": "reported",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "チェット・ホルムグレン、右膝の復帰見通し8〜10週の開始時期に到達　デイグノルトHCは「順調に進んでいる」",
-      "headlineEn": "Chet Holmgren reaches start of 8-to-10-week return window for right knee; coach Mark Daigneault says rehab is progressing",
-      "date": "2026-12-26",
-      "time": "11:00",
-      "ts": "2026-12-26T11:00:58+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html",
-      "reporter": "Justin Martinez",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "サンダーのチェット・ホルムグレンは10月下旬に右膝の膝蓋腱を小さく断裂し、回復見通しは8〜10週とされていた。その開始時期に到達し、マーク・デイグノルトHCは26日（土）の試合前に、リハビリは順調に進んでいると説明した。具体的な復帰日は示されていない。",
-      "summaryEn": "Thunder big man Chet Holmgren suffered a small patellar tendon tear in his right knee in late October and was given an eight-to-10-week recovery window. The start of that window has arrived, and coach Mark Daigneault said before Friday's game that Holmgren is making progress in his rehab. No specific return date was given."
-    },
-    {
-      "id": "gh-20261226-garland-out-grizzlies-beal-jackson-miller-out",
-      "level": "official",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場",
-      "headlineEn": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out",
-      "date": "2026-12-26",
-      "time": "10:30",
-      "ts": "2026-12-26T10:30:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-25_08_30PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "summary": "クリッパーズのダリウス・ガーランドは、米水曜のウォリアーズ戦で左足首を捻挫して途中離脱し、米土曜（日本時間27日日曜）のグリズリーズ戦も欠場する。復帰時期は示されておらず、タイロン・ルーHCは前戦後に見通しはまだ分からないとしていた。ブラッドリー・ビール（右膝の負傷管理、復帰は12月31日頃の見通し・ESPN推定）、アイザイア・ジャクソン（体調不良）、ジョーダン・ミラー（左回旋筋腱板の手術、再評価は2027年3月上旬の見通し）も欠場を続ける。",
-      "summaryEn": "Clippers guard Darius Garland, who left Wednesday's game against the Warriors with a sprained left ankle, will also miss Saturday's game against the Grizzlies (Sunday JST). No return timetable has been given, and coach Tyronn Lue said after the Warriors game that the outlook was still unclear. Bradley Beal (right knee injury management; expected back around Dec. 31 per ESPN estimate), Isaiah Jackson (illness) and Jordan Miller (left rotator cuff surgery; to be re-evaluated in early March 2027) also remain out.",
-      "roomHeads": {
-        "LAC": "ダリウス・ガーランド、27日（日）グリズリーズ戦は欠場へ　左足首捻挫、ブラッドリー・ビール、アイザイア・ジャクソン、ジョーダン・ミラーも欠場"
-      },
-      "roomHeadsEn": {
-        "LAC": "Darius Garland out Saturday vs. Grizzlies with left ankle sprain; Bradley Beal, Isaiah Jackson and Jordan Miller also out"
-      }
-    },
-    {
-      "id": "gh-20261226-rss-knicks-notes-bench-shamet-towns",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス、地元紙ボンディ記者はベンチ補強と先発変更を提言　マイク・ブラウンHCは「同じ5人で先発」と明言",
-      "headlineEn": "Knicks: Bondy urges bench upgrades and a lineup change; Mike Brown says the same five will start",
-      "date": "2026-12-26",
-      "time": "10:01",
-      "ts": "2026-12-26T10:01:20+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-bench-needs-starting-lineup-shamet-towns.html",
-      "reporter": "Stefan Bondy",
-      "category": "分析",
-      "top": false,
-      "summary": "スパーズ戦に敗れて15勝16敗と勝率5割を切ったニックスについて、ニューヨーク・ポストのステファン・ボンディ記者は、2月のトレード期限を待たずに控えセンターとウイング、ボールハンドラーの補強を優先すべきだと提言した。ランドリー・シャメットの先発起用も提案したが、マイク・ブラウンHCは先発変更は検討しておらず「同じ5人で先発する」と明言した。",
-      "summaryEn": "After the Knicks fell to 15-16 with Friday's loss to San Antonio, Stefan Bondy of the New York Post argued the team should prioritize finding a backup center, another wing and a ballhandler as soon as possible rather than waiting for the February trade deadline. Bondy also suggested inserting Landry Shamet into the starting lineup, but coach Mike Brown said that is not a consideration, telling reporters, \"We're starting the same five guys.\""
-    },
-    {
-      "id": "gh-20261226-rss-warriors-christmas-wish-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ウォリアーズ、クリスマスに欲しかった補強は手に入らずとYahooが分析　ステフィン・カリーは再びインジャリーレポート入り",
-      "headlineEn": "Yahoo: Warriors' top Christmas wish is one thing they can't have",
-      "date": "2026-12-26",
-      "time": "09:20",
-      "ts": "2026-12-26T09:20:17+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/warriors-top-christmas-wish-one-002017200.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahooは、ウォリアーズがクリスマスに望んだ補強が届かなかったと分析した。クリスタプス・ポルジンギスは依然として行方知れずの状態で、アンソニー・デイビスをめぐる動きもワシントン側で進んでいるという。ステフィン・カリーは再びインジャリーレポートに名前が載ったが、金曜のナゲッツ戦には自身13度目のクリスマス戦として出場した。",
-      "summaryEn": "Yahoo analyzed that the Warriors did not get the Christmas reinforcement they wished for, with Kristaps Porzingis still lost and the Anthony Davis situation being worked on in Washington. Stephen Curry was again on the injury report but suited up Friday against the Nuggets for his 13th Christmas Day game."
     },
     {
       "id": "gh-20261226-lebron-james-available-lakers-low-back",
@@ -3497,146 +3471,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261228-stephen-curry-right-knee-hyperextension-out-suns",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、右膝を過伸展し29日（火）サンズ戦は欠場へ　MRI検査予定とカーHC",
-      "headlineEn": "Stephen Curry hyperextended right knee, ruled out for Monday's game vs. Suns; MRI scheduled",
-      "date": "2026-12-28",
-      "time": "13:22",
-      "ts": "2026-12-28T13:22:19+09:00",
-      "sourceName": "X",
-      "url": "https://x.com/anthonyVslater/status/2137403747714367602",
-      "reporter": "Anthony Slater",
-      "category": "怪我",
-      "top": true,
-      "summary": "ウォリアーズのステフィン・カリーは米日曜（日本時間28日月曜）のティンバーウルブズ戦終盤に右膝を過伸展した。一度ロッカールームへ下がった後に試合へ戻ったが、試合後にスティーブ・カーHCがMRI検査を受ける予定で、29日（火）のサンズ戦には帯同せず欠場すると明かした。離脱期間はMRIの結果待ちとなっている。",
-      "summaryEn": "Golden State Warriors star Stephen Curry hyperextended his right knee late in Sunday's game against the Timberwolves (Monday JST). He briefly went to the locker room before returning to the game, but coach Steve Kerr said afterward that Curry will undergo an MRI and will not travel for Monday's game against the Suns. His timetable depends on the MRI results.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-suffers-knee-hyperextension-545839"
-        },
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261228-jazz-markkanen-not-discouraging-calls-stein",
-      "level": "rumor",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジャズ、ラウリ・マルカネンへの問い合わせを積極的に募ってはいないが「止めてもいない」とスタイン記者",
-      "headlineEn": "Jazz not actively soliciting Markkanen offers but 'not exactly discouraging those calls,' per Stein",
-      "date": "2026-12-28",
-      "time": "13:14",
-      "ts": "2026-12-28T13:14:03+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/portland-trail-blazers/lauri-markkanen-trade-update/",
-      "reporter": "Marc Stein",
-      "category": "トレード",
-      "top": false,
-      "summary": "マーク・スタイン記者によると、ジャズはラウリ・マルカネンへのトレード提示を積極的に募る段階には達していないが、入ってくる問い合わせへの対応は注視に値するという。リーグ関係者は「その電話を止めているわけでもない」と話している。具体的な協議先は報じられていない。マルカネンは今季、右手と手首の負傷を抱えながらプレーし、28日（月）のキングス戦ではチーム最多25得点を記録した。",
-      "summaryEn": "The Jazz have not reached the point of actively soliciting trade offers for Lauri Markkanen, but their approach to incoming inquiries is worth monitoring, according to Marc Stein. League sources say Utah is 'not exactly discouraging those calls, either,' and no specific suitor has been reported. Markkanen has battled right hand and wrist injuries this season and scored a team-high 25 points against the Kings on Monday (JST)."
-    },
-    {
-      "id": "gh-20261228-feature-rui-hachimura-2026-sportiva",
-      "level": "feature",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、激動と成長の2026年を振り返る　ナゲッツへの突然のトレード、日本代表復帰、「ブラックサムライ」への思い",
-      "headlineEn": "Rui Hachimura looks back on a turbulent, growth-filled 2026: the sudden Nuggets trade, Japan national team return and Black Samurai",
-      "date": "2026-12-28",
-      "time": "09:45",
-      "ts": "2026-12-28T09:45:00+09:00",
-      "sourceName": "web Sportiva",
-      "url": "https://sportiva.shueisha.co.jp/clm/otherballgame/basketball/2026/12/28/post_14/",
-      "reporter": "宮地陽子",
-      "category": "話題",
-      "top": false,
-      "minor": false,
-      "summary": "Sportiva連載「八村塁の新たな挑戦 Road to 2028」第3回。2026年はレイカーズで年を明け、夏にクリッパーズと契約し、12月16日にナゲッツへトレードされるという、同じ年に3チームに所属した初めての年になった。八村は移籍について「全然理解できなかった。今でも理解できない」と語りつつ、23日のレイカーズ戦後には「去年よりも成長できたんじゃないか」と1年を振り返った。日本代表への2年ぶりの復帰と、自身が立ち上げた「ブラックサムライ」の発展にも触れている。",
-      "summaryEn": "The third installment of Sportiva's series on Rui Hachimura looks back on his 2026: starting the year with the Lakers, signing with the Clippers in the summer, then being traded to the Nuggets on Dec. 16 — his first year with three teams in one calendar year. Hachimura said of the trade, \"I didn't understand it at all. I still don't,\" but after the Dec. 23 game against the Lakers he reflected that he had grown more than last year. The piece also covers his return to Japan's national team after two years and the growth of his Black Samurai project."
-    },
-    {
-      "id": "gh-20261228-rss-keaton-wagler-clippers-rookie-starter-growth-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズの新人キートン・ワグラー、先発として成長示す　クリスマスの週にキャリア初の先発3試合",
-      "headlineEn": "Clippers rookie Keaton Wagler shows growth as a starter with first three career starts during Christmas week",
-      "date": "2026-12-28",
-      "time": "15:55",
-      "ts": "2026-12-28T15:55:16+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "クリッパーズの新人キートン・ワグラーはクリスマスの週にキャリア初の先発3試合を経験し、先発としての成長を見せているとYahooが伝えた。開幕から27試合はベンチ出場だったが、負傷者とクリス・ダンの移籍を受けて先発に回った。ワグラーは自信を持って自由にプレーできていると語り、タイロン・ルーHCも経験を積むにつれて出場時間が増えると見ている。",
-      "summaryEn": "Clippers rookie Keaton Wagler reached a milestone during Christmas week, logging the first three starts of his career, Yahoo reported. He came off the bench for the first 27 games before stepping in amid injuries and the departure of Kris Dunn. Wagler said he is playing with confidence and freedom, and coach Tyronn Lue expects his minutes to grow as he gains experience."
-    },
-    {
-      "id": "gh-20261228-gossip-austin-reaves-middle-finger",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "オースティン・リーブス、40得点の夜にロッカールームへ向かう途中でカメラに中指　映像がSNSで拡散",
-      "headlineEn": "Austin Reaves flips off tunnel camera during 40-point night, clip goes viral",
-      "summary": "体調不良を押して40得点を挙げたリーブスは、第3クォーター途中に交代してロッカールームへ向かう際、トンネル外のカメラに中指を立てた。その映像はSNSで急速に拡散した。",
-      "summaryEn": "Reaves, who scored 40 points while dealing with illness, flipped his middle finger at the camera outside the Lakers' tunnel as he headed to the locker room midway through the third quarter. The moment quickly went viral on social media.",
-      "date": "2026-12-28",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261228-gossip-lendeborg-mocks-kuminga",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "MIN"
-      ],
-      "headline": "ヤクセル・レンデボルグ、古巣凱旋のジョナサン・クミンガのフロップを大げさに真似てからかう　クミンガは笑って応じる",
-      "headlineEn": "Yaxel Lendeborg mocks Jonathan Kuminga's flop on his return to Golden State",
-      "summary": "ウォリアーズの新人レンデボルグは、ファウル判定に納得いかず、目の前のクミンガに向けてフロップを大げさに真似る仕草を見せた。クミンガはエスカレートせず笑顔で応じ、ステフィン・カリーが間に入って場を収めた。",
-      "summaryEn": "Warriors rookie Lendeborg, unhappy with a foul call, exaggerated a flop directly in front of Kuminga. Kuminga responded with a smile rather than escalating, and Stephen Curry stepped in to settle the moment.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T13:29:51+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-golden-state-warriors-rookie-yaxel-lendeborg-mocking-jonathan-kuminga-in-his-return-to-golden-state/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261228-gossip-giannis-referee-exchange",
-      "level": "gossip",
-      "teams": [
-        "MIA",
-        "CHA"
-      ],
-      "headline": "ヤニス・アデトクンボ、審判の言葉に激高して詰め寄るもテクニカルなし",
-      "headlineEn": "Giannis Antetokounmpo confronts referee, avoids technical foul",
-      "summary": "ホーネッツ戦の第3クォーター序盤、アデトクンボは審判ジャスティン・ヴァン・ダインの言葉に気を悪くし、プレーを無視して歩み寄って言い返した。審判はテクニカルファウルを取らなかった。",
-      "summaryEn": "Early in the third quarter against Charlotte, Antetokounmpo took offense at something official Justin Van Duyne said, ignored play and walked toward him to tell him off. The referee did not call a technical foul.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T12:36:45+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpos-exchange-with-referee-adds-drama-to-heats-loss-against-charlotte",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
