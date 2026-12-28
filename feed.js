@@ -206,23 +206,26 @@ window.NBA_FEED = {
   },
   {
    "id": "gh-20261229-demar-derozan-nuggets-release-shams",
-   "level": "reported",
+   "level": "official",
    "teams": [
     "DEN"
    ],
-   "headline": "デマー・デローザン、ナゲッツと合意の上で契約解除へ　シャムズ記者",
-   "headlineEn": "DeMar DeRozan and Nuggets mutually agree to part ways, Shams Charania reports",
+   "headline": "デマー・デローザン、ナゲッツが契約解除を公式記録　合意の上で決別",
+   "headlineEn": "Denver Nuggets waive DeMar DeRozan after mutual agreement to part ways",
    "date": "2026-12-29",
    "time": "04:17",
    "ts": "2026-12-29T04:17:00+09:00",
-   "sourceName": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-waive-demar-derozan-after-mutual-decision-to-part-ways-per-report-191700893.html",
-   "reporter": "Shams Charania",
+   "sourceName": "NBA公式",
+   "url": "https://www.nba.com/players/transactions",
    "category": "契約",
    "top": true,
-   "summary": "ナゲッツはデマー・デローザンを契約解除する見通しで、両者は合意の上で袂を分かつとESPNのシャムズ・シャラニア記者が伝えた。デローザンは先週のレイカーズ戦で前半に自らベンチへ下がって以降チームを離れており、双方が決別の落としどころを探っていた。",
-   "summaryEn": "The Denver Nuggets are releasing DeMar DeRozan after the two sides mutually agreed to part ways, ESPN's Shams Charania reports. DeRozan removed himself in the first half of last week's win over the Los Angeles Lakers, and the two sides had been working toward a resolution to part ways.",
+   "summary": "ナゲッツがデマー・デローザンをウェイブしたことが、NBA公式トランザクション記録で確認された（米12月28日付）。両者は合意の上で袂を分かつとESPNのシャムズ・シャラニア記者が伝えており、デローザンは先週のレイカーズ戦で前半に自らベンチへ下がって以降チームを離れていた。",
+   "summaryEn": "The Denver Nuggets waiving DeMar DeRozan has been confirmed in the NBA official transactions record (dated Dec. 28 ET). ESPN's Shams Charania reported the two sides mutually agreed to part ways after DeRozan removed himself in the first half of last week's win over the Los Angeles Lakers and left the team.",
    "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-waive-demar-derozan-after-mutual-decision-to-part-ways-per-report-191700893.html"
+    },
     {
      "label": "theScore",
      "url": "https://www.thescore.com/nba/news/3694771/report-nuggets-releasing-de-rozan"
@@ -3731,6 +3734,7 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T07:20:03+09:00",
+ "updatedAt": "2026-12-29T07:36:18+09:00",
  "version": 1
-};
+}
+;
