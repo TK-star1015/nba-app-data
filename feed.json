@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "id": "gh-20261229-kyrie-irving-out-heat-left-knee-washington-howard-lively-lawal-out-martin-available",
+   "level": "official",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "カイリー・アービング、30日（水）ヒート戦も欠場　左膝の負傷管理で6試合連続／P.J.・ワシントン、ジェット・ハワード、デレック・ライブリー2世、トビ・ラワルも欠場、ケイレブ・マーティンは出場可能",
+   "headlineEn": "Kyrie Irving remains out Tuesday vs. Heat with left knee injury management, sixth straight missed game / P.J. Washington, Jett Howard, Dereck Lively II and Tobi Lawal also out, Caleb Martin available",
+   "date": "2026-12-29",
+   "time": "07:45",
+   "ts": "2026-12-29T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "マーベリックスのカイリー・アービングは左膝の負傷管理のため、米火曜（日本時間30日水曜）のヒート戦も欠場し、6試合連続の欠場となる（NBA公式インジャリーレポート米東部時間12月28日午後5時45分版）。ダスティ・メイHCは動きは良好でデイ・トゥ・デイと説明しているが、具体的な復帰日は示されていない。P.J.・ワシントン（左第4指の捻挫）、ジェット・ハワード（右膝の捻挫）、デレック・ライブリー2世（右足の手術）、トビ・ラワル（右足首のインピンジメント）も欠場し、ケイレブ・マーティン（右親指の副木）は出場可能となっている。",
+   "summaryEn": "Dallas Mavericks guard Kyrie Irving will miss Tuesday's game against the Heat (Wednesday JST) for left knee injury management, his sixth straight missed game, according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 28). Coach Dusty May has said Irving is moving well and considered day-to-day, but no specific return date has been given. P.J. Washington (left fourth finger sprain), Jett Howard (right knee sprain), Dereck Lively II (right foot surgery) and Tobi Lawal (right ankle impingement) are also out, while Caleb Martin (right thumb splint) is available.",
+   "roomHeads": {
+    "DAL": "カイリー・アービング、30日（水）ヒート戦も欠場　左膝の負傷管理で6試合連続／P.J.・ワシントン、ジェット・ハワード、デレック・ライブリー2世、トビ・ラワルも欠場、ケイレブ・マーティンは出場可能"
+   },
+   "roomHeadsEn": {
+    "DAL": "Kyrie Irving remains out Tuesday vs. Heat with left knee injury management, sixth straight missed game / P.J. Washington, Jett Howard, Dereck Lively II and Tobi Lawal also out, Caleb Martin available"
+   }
+  },
+  {
    "id": "gh-20261229-siakam-questionable-clippers-haliburton-jackson-sheppard-out-walker-questionable",
    "level": "official",
    "teams": [
@@ -3734,6 +3759,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T07:36:18+09:00",
+ "updatedAt": "2026-12-29T07:50:45+09:00",
  "version": 1
 }
