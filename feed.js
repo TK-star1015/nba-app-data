@@ -1,6 +1,31 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261229-nate-bittle-probable-pelicans-right-shin-tibia-inflammation",
+   "level": "official",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "ネイト・ビトル、29日（火）ペリカンズ戦は出場見込み　右すね・脛骨の炎症で新たに掲載",
+   "headlineEn": "Nate Bittle probable Monday vs. Pelicans with right shin/tibia inflammation",
+   "date": "2026-12-29",
+   "time": "02:00",
+   "ts": "2026-12-29T02:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_12_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ラプターズのネイト・ビトルは右すね・脛骨の炎症のため、米月曜（日本時間29日火曜）のペリカンズ戦は出場見込み（プロバブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月28日午後0時版）。スコッティ・バーンズ（右膝の肉離れ）、カワイ・レナード（左膝の手術）、トレイス・ジャクソン＝デイビス（左足首の捻挫）は欠場を続け、ジェイミソン・バトル（左足首の捻挫）は出場微妙のままとなっている。レポートにビトルの離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Raptors center Nate Bittle was newly listed as probable for Monday's game against the Pelicans (Tuesday JST) with right shin/tibia inflammation on the NBA's official injury report (12:00 p.m. ET edition, Dec. 28). Scottie Barnes (right knee strain), Kawhi Leonard (left knee surgery) and Trayce Jackson-Davis (left ankle sprain) remain out, and Jamison Battle (left ankle sprain) remains questionable. The report gives no absence period or return outlook for Bittle.",
+   "roomHeads": {
+    "TOR": "ネイト・ビトル、29日（火）ペリカンズ戦は出場見込み　右すね・脛骨の炎症で新たに掲載"
+   },
+   "roomHeadsEn": {
+    "TOR": "Nate Bittle probable Monday vs. Pelicans with right shin/tibia inflammation"
+   }
+  },
+  {
    "id": "gh-20261229-rss-lamelo-ball-liability-timberwolves-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -3667,6 +3692,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T01:40:00+09:00",
+ "updatedAt": "2026-12-29T02:06:46+09:00",
  "version": 1
 };
