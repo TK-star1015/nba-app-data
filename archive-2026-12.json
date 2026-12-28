@@ -2,6 +2,72 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261227-gossip-trey-murphy-fears-celebration",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "NOP"
+      ],
+      "headline": "トレイ・マーフィー、古巣ペリカンズ戦でジェレマイア・フィアーズに銃ポーズの煽り　ファン「ロッカールームは荒れていたのでは」",
+      "headlineEn": "Trey Murphy's gun-gesture celebration at Jeremiah Fears sparks beef talk",
+      "summary": "トレード後初のペリカンズ戦で、トレイ・マーフィーは元同僚ジェレマイア・フィアーズの守備の上から3ポイントを決め、厳しい表情でフィアーズを指さす銃ポーズを見せた。試合中にはフィアーズが言葉をかけてマーフィーが押し返す場面もあり、ファンの間では2人の間に確執があったのではないかという声が上がった。",
+      "summaryEn": "In his first game against the Pelicans since the trade, Trey Murphy hit a three over former teammate Jeremiah Fears and pointed gun gestures at him with a stern look. Murphy also pushed Fears away after Fears talked to him earlier, leading fans to speculate about real beef between the two.",
+      "date": "2026-12-27",
+      "sourceName": "HITC",
+      "url": "https://www.hitc.com/obnoxious-teammate-nba-fans-think-trey-murphy-iii-mocking-jeremiah-fears-is-proof-they-had-beef/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261226-spencer-jones-reaggravated-left-thumb",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "スペンサー・ジョーンズ、左親指の捻挫を再び悪化させてウォリアーズ戦欠場　復帰直後で8試合離脱した箇所",
+      "headlineEn": "Spencer Jones misses Warriors game after reaggravating left thumb sprain that recently sidelined him for eight games",
+      "date": "2026-12-26",
+      "time": "23:53",
+      "ts": "2026-12-26T23:53:29+09:00",
+      "sourceName": "RealGM",
+      "url": "https://basketball.realgm.com/wiretap/289110/Spencer-Jones-Reaggravated-Left-Thumb-Injury",
+      "reporter": "Bennett Durando",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ナゲッツのスペンサー・ジョーンズは、レイカーズ戦で左親指の負傷を再び悪化させ、26日（土）のウォリアーズ戦を欠場した。ジョーンズは左親指の捻挫で8試合を欠場した後、最近復帰したばかりだった。復帰時期の見通しは示されていない。",
+      "summaryEn": "Nuggets forward Spencer Jones missed Friday's Christmas Day game against the Warriors after reaggravating his left thumb injury against the Lakers. Jones had only recently returned after missing eight games with a sprained left thumb. No return timeline was given.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-holmgren-divincenzo-wolves-s-jones.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261226-rss-atlantic-notes-celtics-brown-saraf",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "BOS",
+        "PHI",
+        "NYK",
+        "BKN"
+      ],
+      "headline": "セルティックス、11連勝でクリスマス戦46点差の圧勝／ジェイレン・ブラウンは76ersの立て直しを強調／ベン・サラフはGリーグからネッツ復帰を目指す",
+      "headlineEn": "Celtics extend win streak to 11 with 46-point Christmas rout; Jaylen Brown stresses Sixers must keep building; Ben Saraf aims to work back to Nets from G League",
+      "date": "2026-12-26",
+      "time": "23:40",
+      "ts": "2026-12-26T23:40:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-celtics-win-streak-brown-anunoby-bridges-saraf.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "セルティックスはクリスマス戦でヒートに131-85と圧勝し11連勝、46点差はクリスマス戦史上2番目の大差となった。ジェイソン・テイタムはアキレス腱負傷からの回復中だった昨季と比べ、クリスマス戦に出場できた喜びを語った。76ersのジェイレン・ブラウンはレイカーズ戦勝利後、喜ばずに積み上げを続ける必要があると述べた。ネッツのベン・サラフは今季2試合の出場にとどまり、Gリーグ・ショーケースを経てNBA復帰を目指している。",
+      "summaryEn": "The Celtics routed the Heat 131-85 on Christmas Day for their 11th straight win, with the 46-point margin the second largest in Christmas Day history. Jayson Tatum said he was thrilled to play on Christmas after recovering from an Achilles injury a year ago. Sixers forward Jaylen Brown said the team cannot celebrate its win over the Lakers and must keep building. Nets rookie Ben Saraf, who has played just two NBA games this season, is trying to work his way back after the G League Showcase."
+    },
+    {
       "id": "gh-20261226-rss-cooper-flagg-smack-talk-yahoo",
       "level": "rumor",
       "provisional": true,
