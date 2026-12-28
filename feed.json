@@ -1,6 +1,50 @@
 {
  "articles": [
   {
+   "id": "gh-20261229-demar-derozan-nuggets-release-shams",
+   "level": "reported",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "デマー・デローザン、ナゲッツと合意の上で契約解除へ　シャムズ記者",
+   "headlineEn": "DeMar DeRozan and Nuggets mutually agree to part ways, Shams Charania reports",
+   "date": "2026-12-29",
+   "time": "04:17",
+   "ts": "2026-12-29T04:17:00+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/nuggets-to-waive-demar-derozan-after-mutual-decision-to-part-ways-per-report-191700893.html",
+   "reporter": "Shams Charania",
+   "category": "契約",
+   "top": true,
+   "summary": "ナゲッツはデマー・デローザンを契約解除する見通しで、両者は合意の上で袂を分かつとESPNのシャムズ・シャラニア記者が伝えた。デローザンは先週のレイカーズ戦で前半に自らベンチへ下がって以降チームを離れており、双方が決別の落としどころを探っていた。",
+   "summaryEn": "The Denver Nuggets are releasing DeMar DeRozan after the two sides mutually agreed to part ways, ESPN's Shams Charania reports. DeRozan removed himself in the first half of last week's win over the Los Angeles Lakers, and the two sides had been working toward a resolution to part ways.",
+   "related": [
+    {
+     "label": "theScore",
+     "url": "https://www.thescore.com/nba/news/3694771/report-nuggets-releasing-de-rozan"
+    }
+   ]
+  },
+  {
+   "id": "gh-20261229-scottie-barnes-right-knee-reevaluated-one-week",
+   "level": "reported",
+   "teams": [
+    "TOR"
+   ],
+   "headline": "スコッティ・バーンズ、右膝の肉離れでコート上練習を再開　1週間後に再評価、少なくともあと1週間離脱へ",
+   "headlineEn": "Scottie Barnes resumes on-court activities with right knee strain, to be re-evaluated in one week",
+   "date": "2026-12-29",
+   "time": "04:14",
+   "ts": "2026-12-29T04:14:00+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/scottie-barnes-right-knee-out-at-least-one-more-week.html",
+   "reporter": "Blake Murphy",
+   "category": "怪我",
+   "top": false,
+   "summary": "ラプターズは米月曜（日本時間29日火曜）、スコッティ・バーンズが右膝の肉離れからの復帰過程でコート上練習を再開し、1週間後に経過を再評価すると発表したと、Sportsnet.caのブレイク・マーフィー記者が伝えた。バーンズは今季すでに11試合を欠場しており、今回の更新により少なくともあと4試合、1月3日のレイカーズ戦まで欠場する見通しとなった。",
+   "summaryEn": "The Toronto Raptors said Monday that Scottie Barnes has resumed on-court activities in his recovery from a right knee strain and will be re-evaluated in one week, Blake Murphy of Sportsnet.ca reports. Barnes has already missed 11 games this season and is now likely to miss at least four more, through Jan. 3 against the Lakers."
+  },
+  {
    "id": "gh-20261229-kyrie-irving-day-to-day-left-knee",
    "level": "reported",
    "teams": [
@@ -3784,6 +3828,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T03:51:09+09:00",
+ "updatedAt": "2026-12-29T04:20:58+09:00",
  "version": 1
 }
