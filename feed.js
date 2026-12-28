@@ -78,16 +78,26 @@ window.NBA_FEED = {
    "teams": [
     "NYK"
    ],
-   "headline": "ジェイレン・ブランソン、ネッツ戦第2クォーターにノア・クラウニーと衝突しロッカールームへ　右肩を押さえて退場、復帰可否は未発表",
-   "headlineEn": "Jalen Brunson heads to locker room Sunday vs. Nets after colliding with Noah Clowney, favoring right shoulder",
+   "headline": "ジェイレン・ブランソン、ネッツ戦で右肩を押さえて一時退場も後半開始から復帰　第2クォーターにノア・クラウニーと衝突",
+   "headlineEn": "Jalen Brunson returns to start second half vs. Nets after right-shoulder scare in collision with Noah Clowney",
    "date": "2026-12-28",
    "sourceName": "Heavy",
    "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-jalen-brunson-shoulder-injury-nets/",
    "reporter": "",
    "category": "怪我",
    "top": false,
-   "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。ハーフタイム時点でニックスは負傷の内容も復帰可否も発表していない。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
-   "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). As of halftime, the Knicks had not announced the nature of the injury or whether he would return. Brunson had only recently returned after missing a game last week with left wrist soreness."
+   "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。その後、後半開始からコートに戻り先発として出場した（ニューヨーク・デイリーニューズのC.J.ホームズ報道をRotoWireが伝えた）。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
+   "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). He returned to start the second half, according to C.J. Holmes of the New York Daily News via RotoWire. Brunson had only recently returned after missing a game last week with left wrist soreness.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-star-jalen-brunson-returns-vs-nets-after-injury-scare-in-the-first-half-003828015.html"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+    }
+   ]
   },
   {
    "level": "official",
@@ -3883,6 +3893,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T09:40:05+09:00",
+ "updatedAt": "2026-12-28T09:53:00+09:00",
  "version": 1
 };
