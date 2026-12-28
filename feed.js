@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-28",
+   "time": "09:15",
+   "ts": "2026-12-28T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261228-luka-doncic-out-grizzlies-right-quad-contusion-carr-out",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "ルカ・ドンチッチ、28日（月）グリズリーズ戦は欠場へ格下げ　右大腿四頭筋打撲で2試合連続欠場／キャメロン・カーも右股関節打撲で欠場へ、オースティン・リーブスは体調不良で出場微妙のまま",
+   "headlineEn": "Luka Doncic downgraded from doubtful to out Sunday vs. Grizzlies with right quadriceps contusion, missing a second straight game; Cameron Carr also out with right hip contusion, Austin Reaves remains questionable with illness",
+   "summary": "レイカーズのルカ・ドンチッチ（右大腿四頭筋の打撲）は、米日曜（日本時間28日月曜）のグリズリーズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時15分版、試合開始1時間45分前）。ドンチッチはナゲッツ戦で右大腿四頭筋を打撲して途中退場し、クリスマスの76ers戦に続く2試合連続の欠場となる。キャメロン・カー（右股関節の打撲）も出場困難から欠場へ格下げされ、オースティン・リーブス（体調不良）は出場微妙（クエスチョナブル）のままで、公式レポートにドンチッチの復帰見通しは示されていない。",
+   "summaryEn": "Los Angeles Lakers guard Luka Doncic (right quadriceps contusion) has been downgraded from doubtful to out for Sunday's game against the Grizzlies (Monday JST) on the NBA's official injury report (7:15 p.m. ET edition, Dec. 27, one hour and 45 minutes before tip-off). Doncic left the Nuggets game with the quad contusion and will miss a second straight game after sitting out the Christmas Day game against the 76ers. Cameron Carr (right hip contusion) has also been downgraded from doubtful to out, while Austin Reaves (illness) remains questionable, and the official report gives no return timetable for Doncic.",
+   "roomHeads": {
+    "LAL": "ルカ・ドンチッチ、28日（月）グリズリーズ戦は欠場へ格下げ　右大腿四頭筋打撲で2試合連続欠場／キャメロン・カーも右股関節打撲で欠場へ、オースティン・リーブスは体調不良で出場微妙のまま"
+   },
+   "roomHeadsEn": {
+    "LAL": "Luka Doncic downgraded from doubtful to out Sunday vs. Grizzlies with right quadriceps contusion, missing a second straight game; Cameron Carr also out with right hip contusion, Austin Reaves remains questionable with illness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
    "time": "09:00",
    "ts": "2026-12-28T09:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -573,7 +598,7 @@ window.NBA_FEED = {
    "sourceName": "NBA公式レポート",
    "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_11_45AM.pdf",
    "category": "怪我",
-   "top": true,
+   "top": false,
    "minor": false,
    "summary": "レイカーズのルカ・ドンチッチ（右大腿四頭筋打撲）は、米日曜（日本時間28日月曜）のグリズリーズ戦について出場困難（ダウトフル）とされている（NBA公式インジャリーレポート米東部時間12月27日午前11時45分版）。ドンチッチはナゲッツ戦で右大腿四頭筋を打撲して途中退場し、クリスマスの76ers戦を欠場していた。キャメロン・カー（右股関節の打撲）は出場微妙（クエスチョナブル）で、公式レポートにドンチッチの復帰見通しは示されていない。",
    "summaryEn": "Los Angeles Lakers star Luka Doncic (right quad contusion) is listed as doubtful for Sunday's game against the Grizzlies (Monday JST) on the NBA's official injury report (11:45 a.m. ET edition, Dec. 27). Doncic left the Nuggets game with the injury and missed the Christmas Day game against the 76ers. Cameron Carr (right hip contusion) is questionable, and the official report does not give a return outlook for Doncic.",
@@ -3769,6 +3794,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T09:09:54+09:00",
+ "updatedAt": "2026-12-28T09:19:27+09:00",
  "version": 1
 };
