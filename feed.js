@@ -1,6 +1,53 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261228-rss-josh-hart-hope-stay-knicks-espn",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジョシュ・ハート、ニックス残留希望を改めて表明　「明日延長するかもしれないし、明日トレードされるかもしれない」",
+   "headlineEn": "Josh Hart reiterates hope to stay with Knicks: 'I could get extended tomorrow, I could get traded tomorrow'",
+   "date": "2026-12-28",
+   "time": "09:51",
+   "ts": "2026-12-28T09:51:05+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+   "reporter": "",
+   "category": "契約",
+   "top": false,
+   "summary": "ニックスが先週カール＝アンソニー・タウンズと契約延長したことを受け、ジョシュ・ハートは米日曜（日本時間28日月曜）に自身の契約について語った。ハートはニックスに残りたい希望を改めて示し、「明日延長するかもしれないし、明日トレードされるかもしれない。NBAは面白い場所だから、流れに任せるしかない」と述べた。見出しでは、来季は無料でプレーしているかもしれないと冗談も飛ばしたと伝えている。",
+   "summaryEn": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday on his own contract situation. Hart reiterated his hope to stay in New York, saying, 'I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.' He also joked that he might be playing for free next year."
+  },
+  {
+   "id": "gh-20261228-rss-taylor-jenkins-trent-termination-best-decision-espn",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "MIL",
+    "POR"
+   ],
+   "headline": "テイラー・ジェンキンスHC、ゲイリー・トレントJr.の契約解除は「バックスにとって最善の決断」　マジック戦前に言及",
+   "headlineEn": "Taylor Jenkins says terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
+   "date": "2026-12-28",
+   "time": "09:51",
+   "ts": "2026-12-28T09:51:05+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
+   "reporter": "",
+   "category": "契約",
+   "top": false,
+   "summary": "バックスのテイラー・ジェンキンスHCは、オーランドでのマジック戦を前に、ゲイリー・トレントJr.の契約を解除した球団の判断について語った。ジェンキンスHCは、その決断がチームにとって最善の利益になったとし、バックスとしてトレントJr.の今後の幸運を願っていると述べた。",
+   "summaryEn": "Speaking before the Bucks' game against the Magic in Orlando, Milwaukee coach Taylor Jenkins addressed the organization's decision to terminate Gary Trent Jr.'s contract. Jenkins said the decision was in the best interests of the team and that the Bucks wish Trent all the best.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-taylor-jenkins-ready-to-move-on-after-gary-trent-jr-salary-cap-circumvention-scandal-split-was-the-best-decision-001331489.html"
+    }
+   ]
+  },
+  {
    "level": "official",
    "date": "2026-12-28",
    "time": "09:30",
@@ -3893,6 +3940,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T09:53:00+09:00",
+ "updatedAt": "2026-12-28T10:04:27+09:00",
  "version": 1
 };
