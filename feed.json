@@ -1,6 +1,81 @@
 {
  "articles": [
   {
+   "id": "gh-20261229-siakam-questionable-clippers-haliburton-jackson-sheppard-out-walker-questionable",
+   "level": "official",
+   "teams": [
+    "IND"
+   ],
+   "headline": "パスカル・シアカム、30日（水）クリッパーズ戦は個人的な理由で出場微妙へ格上げ／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続、ジャレース・ウォーカーは体調不良で出場微妙",
+   "headlineEn": "Pascal Siakam upgraded to questionable for Tuesday vs. Clippers for personal reasons / Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out, Jarace Walker questionable with illness",
+   "date": "2026-12-29",
+   "time": "07:15",
+   "ts": "2026-12-29T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ペイサーズのパスカル・シアカムは個人的な理由で前戦を欠場したが、米火曜（日本時間30日水曜）のクリッパーズ戦は出場微妙へ格上げされた（NBA公式インジャリーレポート米東部時間12月28日午後5時15分版）。ジャレース・ウォーカーは体調不良で出場微妙となっている。タイリース・ハリバートン（左ハムストリングの肉離れ）、クエントン・ジャクソン（左第5中足骨骨折）、ベン・シェパード（左膝半月板の手術）は欠場を続ける。",
+   "summaryEn": "Pacers forward Pascal Siakam, who missed the previous game for personal reasons, has been upgraded to questionable for Tuesday's game against the Clippers (Wednesday JST), according to the NBA's official injury report (5:15 p.m. ET edition, Dec. 28). Jarace Walker is questionable with an illness. Tyrese Haliburton (left hamstring strain), Quenton Jackson (left fifth metatarsal fracture) and Ben Sheppard (left meniscus surgery) remain out.",
+   "roomHeads": {
+    "IND": "パスカル・シアカム、30日（水）クリッパーズ戦は個人的な理由で出場微妙へ格上げ／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続、ジャレース・ウォーカーは体調不良で出場微妙"
+   },
+   "roomHeadsEn": {
+    "IND": "Pascal Siakam upgraded to questionable for Tuesday vs. Clippers for personal reasons / Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out, Jarace Walker questionable with illness"
+   }
+  },
+  {
+   "id": "gh-20261229-knueppel-coby-white-out-magic-reid-diabate-probable",
+   "level": "official",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "コン・カニップル、30日（水）マジック戦も欠場　左ハムストリングの肉離れ／コービー・ホワイトも左鼠径部の肉離れで欠場、ナズ・リードとムサ・ディアバテは出場見込み",
+   "headlineEn": "Kon Knueppel remains out Tuesday vs. Magic with left hamstring strain / Coby White also out with left groin strain, Naz Reid and Moussa Diabate probable",
+   "date": "2026-12-29",
+   "time": "07:15",
+   "ts": "2026-12-29T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "summary": "ホーネッツのコン・カニップルは左ハムストリングの肉離れのため、米火曜（日本時間30日水曜）のマジック戦も欠場する（NBA公式インジャリーレポート米東部時間12月28日午後5時15分版）。コービー・ホワイトも左鼠径部の肉離れで欠場する。ナズ・リード（右膝蓋腱障害）とムサ・ディアバテ（脳震盪に似た症状）は出場見込みとなっている。",
+   "summaryEn": "Hornets guard Kon Knueppel will remain out for Tuesday's game against the Magic (Wednesday JST) with a left hamstring strain, according to the NBA's official injury report (5:15 p.m. ET edition, Dec. 28). Coby White is also out with a left groin strain. Naz Reid (right patellar tendinopathy) and Moussa Diabate (concussion-like symptoms) are probable.",
+   "roomHeads": {
+    "CHA": "コン・カニップル、30日（水）マジック戦も欠場　左ハムストリングの肉離れ／コービー・ホワイトも左鼠径部の肉離れで欠場、ナズ・リードとムサ・ディアバテは出場見込み"
+   },
+   "roomHeadsEn": {
+    "CHA": "Kon Knueppel remains out Tuesday vs. Magic with left hamstring strain / Coby White also out with left groin strain, Naz Reid and Moussa Diabate probable"
+   }
+  },
+  {
+   "id": "gh-20261229-jonathan-isaac-out-hornets-left-knee-injury",
+   "level": "official",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ジョナサン・アイザック、30日（水）ホーネッツ戦は欠場　理由表記が左膝の負傷管理から左膝の負傷へ変更",
+   "headlineEn": "Jonathan Isaac remains out Tuesday at Hornets, reason changed from left knee injury management to left knee injury",
+   "date": "2026-12-29",
+   "time": "07:15",
+   "ts": "2026-12-29T07:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_05_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "マジックのジョナサン・アイザックは米火曜（日本時間30日水曜）のホーネッツ戦も欠場する（NBA公式インジャリーレポート米東部時間12月28日午後5時15分版）。欠場理由の表記は「左膝の負傷管理」から「左膝の負傷」へ変更された。",
+   "summaryEn": "Magic forward Jonathan Isaac will remain out for Tuesday's game at the Hornets (Wednesday JST), according to the NBA's official injury report (5:15 p.m. ET edition, Dec. 28). His listed reason changed from left knee injury management to left knee injury.",
+   "roomHeads": {
+    "ORL": "ジョナサン・アイザック、30日（水）ホーネッツ戦は欠場　理由表記が左膝の負傷管理から左膝の負傷へ変更"
+   },
+   "roomHeadsEn": {
+    "ORL": "Jonathan Isaac remains out Tuesday at Hornets, reason changed from left knee injury management to left knee injury"
+   }
+  },
+  {
    "id": "gh-20261229-jalen-johnson-out-bulls-mccollum-kispert-questionable-gueye-wiggins-newell-veesaar-out",
    "level": "official",
    "teams": [
@@ -3656,6 +3731,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T07:10:00+09:00",
+ "updatedAt": "2026-12-29T07:20:03+09:00",
  "version": 1
 }
