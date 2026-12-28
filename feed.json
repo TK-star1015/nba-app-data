@@ -3462,6 +3462,31 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261228-stephen-curry-right-knee-hyperextension-out-suns",
+   "level": "reported",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、右膝を過伸展し29日（火）サンズ戦は欠場へ　MRI検査予定とカーHC",
+   "headlineEn": "Stephen Curry hyperextended right knee, ruled out for Monday's game vs. Suns; MRI scheduled",
+   "date": "2026-12-28",
+   "time": "13:22",
+   "ts": "2026-12-28T13:22:19+09:00",
+   "sourceName": "X",
+   "url": "https://x.com/anthonyVslater/status/2137403747714367602",
+   "reporter": "Anthony Slater",
+   "category": "怪我",
+   "top": true,
+   "summary": "ウォリアーズのステフィン・カリーは米日曜（日本時間28日月曜）のティンバーウルブズ戦終盤に右膝を過伸展した。一度ロッカールームへ下がった後に試合へ戻ったが、試合後にスティーブ・カーHCがMRI検査を受ける予定で、29日（火）のサンズ戦には帯同せず欠場すると明かした。離脱期間はMRIの結果待ちとなっている。",
+   "summaryEn": "Golden State Warriors star Stephen Curry hyperextended his right knee late in Sunday's game against the Timberwolves (Monday JST). He briefly went to the locker room before returning to the game, but coach Steve Kerr said afterward that Curry will undergo an MRI and will not travel for Monday's game against the Suns. His timetable depends on the MRI results.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-suffers-knee-hyperextension-545839"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -3521,6 +3546,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T12:36:25+09:00",
+ "updatedAt": "2026-12-28T13:34:27+09:00",
  "version": 1
 }
