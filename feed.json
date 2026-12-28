@@ -1,6 +1,59 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "09:30",
+   "ts": "2026-12-28T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-joel-embiid-questionable-clippers-left-ankle-baba-miller-out",
+   "teams": [
+    "PHI",
+    "LAC"
+   ],
+   "headline": "ジョエル・エンビード、28日（月）クリッパーズ戦は出場微妙へ格上げ　左足首の捻挫・骨挫傷で3試合連続欠場中／ババ・ミラーは右足の負傷で欠場へ格下げ",
+   "headlineEn": "Joel Embiid upgraded from doubtful to questionable Sunday vs. Clippers with left ankle sprain/bone bruise after missing three straight games; Baba Miller downgraded to out with right foot injury",
+   "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷）は、米日曜（日本時間28日月曜）のクリッパーズ戦について出場困難（ダウトフル）から出場微妙（クエスチョナブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時30分版、試合開始1時間30分前）。エンビードは12月21日に少なくとも1週間離脱し1週間後に再評価と報じられ、ホーネッツ戦、ロケッツ戦、クリスマスのレイカーズ戦の3試合を欠場していた。クリッパーズのババ・ミラー（右足の負傷）は出場微妙から欠場へ格下げされ、76ersのレブロン・ジェームズ（腰・坐骨神経痛の管理）とアリエル・ハクポーティ（右アキレス腱断裂）は欠場を続ける。",
+   "summaryEn": "Philadelphia 76ers center Joel Embiid (left ankle sprain/bone bruise) has been upgraded from doubtful to questionable for Sunday's game against the Clippers (Monday JST) on the NBA's official injury report (7:30 p.m. ET edition, Dec. 27, 90 minutes before tip-off). Embiid was reported on Dec. 21 to miss at least one week before a re-evaluation and has sat out three straight games against Charlotte, Houston and the Lakers on Christmas Day. Clippers forward Baba Miller (right foot injury) has been downgraded from questionable to out, while LeBron James (low back/sciatica management) and Ariel Hukporti (right Achilles tendon rupture) remain out for Philadelphia.",
+   "roomHeads": {
+    "PHI": "ジョエル・エンビード、28日（月）クリッパーズ戦は出場微妙へ格上げ　左足首の捻挫・骨挫傷で3試合連続欠場中",
+    "LAC": "ババ・ミラー、28日（月）76ers戦は右足の負傷で欠場へ格下げ／ジョエル・エンビードは出場微妙へ格上げ"
+   },
+   "roomHeadsEn": {
+    "PHI": "Joel Embiid upgraded from doubtful to questionable Sunday vs. Clippers with left ankle sprain/bone bruise after missing three straight games",
+    "LAC": "Baba Miller downgraded to out Sunday vs. 76ers with right foot injury; Joel Embiid upgraded to questionable"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "09:30",
+   "ts": "2026-12-28T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-stephen-curry-available-timberwolves-right-elbow",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ステフィン・カリー、28日（月）ウルブズ戦は出場可能へ格上げ　右肘の負傷管理、試合開始1時間前の公式レポートで出場可能に",
+   "headlineEn": "Stephen Curry upgraded from probable to available Sunday vs. Timberwolves with right elbow injury management",
+   "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）は、米日曜（日本時間28日月曜）のウルブズ戦について出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時30分版、試合開始1時間前）。カリーはクリスマスのナゲッツ戦に30分出場して23得点を記録し、右肘は「いい方向に向かっている」として治るまで出場を続けると語っていた。公式レポートに新たな離脱期間や復帰見通しは示されていない。",
+   "summaryEn": "Golden State Warriors guard Stephen Curry (right elbow injury management) has been upgraded from probable to available for Sunday's game against the Timberwolves (Monday JST) on the NBA's official injury report (7:30 p.m. ET edition, Dec. 27, one hour before tip-off). Curry played 30 minutes and scored 23 points against Denver on Christmas Day and said his right elbow is headed in the right direction and that he will keep playing through it while it heals. The official report gives no new absence timeline or return outlook.",
+   "roomHeads": {
+    "GSW": "ステフィン・カリー、28日（月）ウルブズ戦は出場可能へ格上げ　右肘の負傷管理、試合開始1時間前の公式レポートで出場可能に"
+   },
+   "roomHeadsEn": {
+    "GSW": "Stephen Curry upgraded from probable to available Sunday vs. Timberwolves with right elbow injury management"
+   }
+  },
+  {
    "id": "gh-20261228-josh-okogie-will-not-return-kings-back",
    "level": "reported",
    "teams": [
@@ -3830,6 +3883,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T09:36:41+09:00",
+ "updatedAt": "2026-12-28T09:40:05+09:00",
  "version": 1
 }
