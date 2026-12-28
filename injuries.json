@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T07:30:00+09:00",
- "edition": "2026-12-28_05_30PM",
+ "updatedAt": "2026-12-29T07:45:00+09:00",
+ "edition": "2026-12-28_05_45PM",
  "teams": {
   "TOR": [
    {
@@ -569,6 +569,52 @@
     "lastSeen": "2026-12-29"
    }
   ],
+  "DAL": [
+   {
+    "name": "デレック・ライブリー2世",
+    "nameEn": "Dereck Lively II",
+    "status": "Out",
+    "reason": "Right Foot Surgery",
+    "reasonJa": "右足の手術",
+    "lastSeen": "2026-12-29",
+    "outlook": "右足の手術からの復帰過程でGリーグ派遣され練習・スクリメージを行い、1月の試合復帰を目指す（12月27日、マーク・スタイン記者）",
+    "outlookEn": "Assigned to the G League for practice and scrimmages as part of his return process from right foot surgery, targeting a January return to game action (Marc Stein, Dec. 27)"
+   },
+   {
+    "name": "ジェット・ハワード",
+    "nameEn": "Jett Howard",
+    "status": "Out",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "カイリー・アービング",
+    "nameEn": "Kyrie Irving",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2026-12-29",
+    "outlook": "左膝の負傷管理でデイ・トゥ・デイ、具体的な復帰日は未定（ダスティ・メイHC、12月28日報道）",
+    "outlookEn": "Day-to-day for left knee injury management with no specific return date set (coach Dusty May, reported Dec. 28)"
+   },
+   {
+    "name": "P.J.・ワシントン",
+    "nameEn": "P.J. Washington",
+    "status": "Out",
+    "reason": "Left Fourth Finger Sprain",
+    "reasonJa": "左薬指の捻挫",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "トビ・ラワル",
+    "nameEn": "Tobi Lawal",
+    "status": "Out",
+    "reason": "Right Ankle Impingement",
+    "reasonJa": "右足首のインピンジメント",
+    "lastSeen": "2026-12-29"
+   }
+  ],
   "MIL": [
    {
     "name": "ハイメ・ハケスJr.",
@@ -1111,50 +1157,6 @@
     "reason": "Low Back Spasms",
     "reasonJa": "腰のけいれん",
     "lastSeen": "2026-12-21"
-   }
-  ],
-  "DAL": [
-   {
-    "name": "デレック・ライブリー2世",
-    "nameEn": "Dereck Lively II",
-    "status": "Out",
-    "reason": "Right Foot Surgery",
-    "reasonJa": "右足の手術",
-    "lastSeen": "2026-12-27",
-    "outlook": "12月21日にフルコンタクト練習・スクリメージへの参加が許可されたが、復帰日は未定（マーベリックス発表）",
-    "outlookEn": "Cleared for full-contact practices and scrimmages on Dec. 21; no return date announced (Mavericks)"
-   },
-   {
-    "name": "ジェット・ハワード",
-    "nameEn": "Jett Howard",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "カイリー・アービング",
-    "nameEn": "Kyrie Irving",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "P.J.・ワシントン",
-    "nameEn": "P.J. Washington",
-    "status": "Out",
-    "reason": "Left Fourth Finger Sprain",
-    "reasonJa": "左薬指の捻挫",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "トビ・ラワル",
-    "nameEn": "Tobi Lawal",
-    "status": "Out",
-    "reason": "Right Ankle Impingement",
-    "reasonJa": "右足首のインピンジメント",
-    "lastSeen": "2026-12-27"
    }
   ]
  }
