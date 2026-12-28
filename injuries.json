@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T10:15:00+09:00",
- "edition": "2026-12-27_08_15PM",
+ "updatedAt": "2026-12-28T10:30:00+09:00",
+ "edition": "2026-12-27_08_30PM",
  "teams": {
   "OKC": [
    {
@@ -905,16 +905,6 @@
     "reason": "Low Back/Sciatica Management",
     "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ジョエル・エンビード",
-    "nameEn": "Joel Embiid",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain/Bone Bruise",
-    "reasonJa": "左足首の捻挫・骨挫傷",
-    "lastSeen": "2026-12-28",
-    "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場中だが、12月27日クリッパーズ戦は出場困難から出場微妙へ格上げ。復帰は12月29日頃の見通し（ESPN推定）",
-    "outlookEn": "Has missed three straight games with a left ankle sprain and bone bruise, but was upgraded from doubtful to questionable for Dec. 27 vs. the Clippers; expected back around Dec. 29 (ESPN estimate)"
    }
   ],
   "LAC": [
