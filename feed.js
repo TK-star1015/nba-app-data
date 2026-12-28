@@ -1,6 +1,44 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261229-feature-nba-europe-owners-front-office-sports",
+      "level": "feature",
+      "teams": [],
+      "headline": "NBA Europeの経済性をめぐりオーナーらが議論　キューバン氏はブランドだけでは欧州ファンを獲得できないと懐疑的",
+      "headlineEn": "Owners debate NBA Europe economics as Cuban doubts brand alone can win over European fans",
+      "date": "2026-12-29",
+      "time": "01:01",
+      "ts": "2026-12-29T01:01:14+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/videos/mark-cuban-ryan-smith-other-owners-discuss-nba-europe/",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": false,
+      "summary": "Front Office Sportsの年末総集編で、マーク・キューバン氏、ライアン・スミス氏、ジョシュ・チルドレス氏、デビッド・アデルマンHC、トレイシー・マグレディ氏がバスケットボールの国際化とビジネス機会を語った。キューバン氏はNBA Europeの経済性に強い懸念を示し、国際的な成長機会は認めつつ、NBAブランドだけでは世界有数の熱心なスポーツファンを引き込めないのではないかと懐疑的だった。プライベートエクイティやフランチャイズ評価額、アリーナ建設、国際ファン文化、Basketball Africa Leagueまでが論点になった。",
+      "summaryEn": "In a Front Office Sports year-end compilation, Mark Cuban, Ryan Smith, Josh Childress, coach David Adelman and Tracy McGrady discussed basketball's globalization and its business opportunities. Cuban voiced serious reservations about NBA Europe's economics, seeing international growth potential but doubting the NBA brand alone can win over some of the world's most loyal sports fans. Topics ranged from private equity and franchise valuations to arena construction, international fan culture and the Basketball Africa League."
+    },
+    {
+      "id": "gh-20261229-joel-embiid-ankle-not-100-back-to-back-management",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジョエル・エンビード、復帰戦後も左足首は「100％ではない」　次の連戦ではレブロン・ジェームズと交互に休む見通し",
+      "headlineEn": "Joel Embiid says left ankle still not 100% after return; he and LeBron James likely to alternate rest on upcoming back-to-back",
+      "date": "2026-12-29",
+      "time": "00:59",
+      "ts": "2026-12-29T00:59:59+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/sixers-notes-maxey-embiid-philon-james.html",
+      "reporter": "Adam Aaronson",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ジョエル・エンビードは左足首の捻挫と骨挫傷で3試合を欠場した後、28日（月）のクリッパーズ戦で復帰したが、試合後に足首がまだ100％治っていないと認めた。The Philly Voiceのアダム・アーロンソン記者によれば、エンビードと同戦を欠場したレブロン・ジェームズは、キングス、サンズとの連戦で交互に休む可能性が高いという。その後は今季初めて全員が健康なロスターになる可能性もあるとされる。",
+      "summaryEn": "Joel Embiid returned Monday against the Clippers after missing three games with a left ankle sprain and bone bruise, but admitted afterward that his ankle still is not 100% healed. According to Adam Aaronson of The Philly Voice, Embiid and LeBron James, who sat out that game, are likely to alternate days off during an upcoming back-to-back in Sacramento and Phoenix. After that, the Sixers could have a fully healthy roster for the first time all season."
+    },
+    {
       "id": "gh-20261229-hawks-mccollum-gueye-recalled-g-league",
       "level": "reported",
       "teams": [
@@ -3609,7 +3647,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-29T00:37:22+09:00",
+  "updatedAt": "2026-12-29T01:12:00+09:00",
   "version": 1
-}
-;
+};
