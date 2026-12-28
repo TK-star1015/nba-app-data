@@ -1,6 +1,59 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "09:00",
+   "ts": "2026-12-28T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-austin-reaves-questionable-grizzlies-illness-carr-doubtful",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良で出場微妙として直前追加／キャメロン・カーは右股関節の打撲で出場困難へ格下げ、ルカ・ドンチッチも出場困難のまま",
+   "headlineEn": "Austin Reaves added as questionable Sunday vs. Grizzlies with illness; Cameron Carr downgraded to doubtful with right hip contusion, Luka Doncic remains doubtful",
+   "summary": "レイカーズのオースティン・リーブス（体調不良）が、米日曜（日本時間28日月曜）のグリズリーズ戦について出場微妙（クエスチョナブル）として公式レポートに直前追加された（NBA公式インジャリーレポート米東部時間12月27日午後7時版、試合開始2時間前）。キャメロン・カー（右股関節の打撲）は出場微妙から出場困難（ダウトフル）へ格下げされた。ルカ・ドンチッチ（右大腿四頭筋の打撲）も出場困難のままで、レイカーズは主力2人の出場可否が不透明なまま試合を迎える。",
+   "summaryEn": "Los Angeles Lakers guard Austin Reaves (illness) has been added to the official injury report as questionable for Sunday's game against the Grizzlies (Monday JST) (NBA official injury report, 7 p.m. ET edition, Dec. 27, two hours before tip-off). Cameron Carr (right hip contusion) has been downgraded from questionable to doubtful. Luka Doncic (right quadriceps contusion) also remains doubtful, leaving the availability of two Lakers starters uncertain heading into the game.",
+   "roomHeads": {
+    "LAL": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良で出場微妙として直前追加／キャメロン・カーは右股関節の打撲で出場困難へ格下げ、ルカ・ドンチッチも出場困難のまま"
+   },
+   "roomHeadsEn": {
+    "LAL": "Austin Reaves added as questionable Sunday vs. Grizzlies with illness; Cameron Carr downgraded to doubtful with right hip contusion, Luka Doncic remains doubtful"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-28",
+   "time": "09:00",
+   "ts": "2026-12-28T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261228-rui-hachimura-out-pacers-illness-mcconnell-available-furphy-out",
+   "teams": [
+    "DEN",
+    "IND"
+   ],
+   "headline": "八村塁、28日（月）ペイサーズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、クリスマスのウォリアーズ戦に続き2試合連続欠場／ペイサーズはT.J.・マコネルが出場可能、ジョニー・ファーフィーは欠場へ",
+   "headlineEn": "Rui Hachimura downgraded from doubtful to out Sunday vs. Pacers with illness, missing a second straight game after Christmas at Golden State; T.J. McConnell available, Johnny Furphy out for Indiana",
+   "summary": "ナゲッツの八村塁（体調不良）は、米日曜（日本時間28日月曜）のペイサーズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時版、試合開始1時間前）。八村はクリスマスのウォリアーズ戦も体調不良で欠場しており、2試合連続の欠場となる。ペイサーズ側はT.J.・マコネル（左ハムストリングの負傷管理）が出場微妙から出場可能へ格上げされ、ジョニー・ファーフィー（右膝の負傷管理）は出場微妙から欠場へ格下げされた。パスカル・シアカム（個人的な理由）とアーロン・ネスミス（右足首の痛み）の欠場は変わらない。",
+   "summaryEn": "Denver Nuggets forward Rui Hachimura (illness) has been downgraded from doubtful to out for Sunday's game against the Pacers (Monday JST) on the NBA's official injury report (7 p.m. ET edition, Dec. 27, one hour before tip-off). Hachimura also missed the Christmas Day game at Golden State with the illness, so this will be his second straight absence. For Indiana, T.J. McConnell (left hamstring injury management) has been upgraded from questionable to available, while Johnny Furphy (right knee injury management) has been downgraded from questionable to out. Pascal Siakam (personal reasons) and Aaron Nesmith (right ankle soreness) remain out.",
+   "roomHeads": {
+    "DEN": "八村塁、28日（月）ペイサーズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、クリスマスのウォリアーズ戦に続き2試合連続欠場",
+    "IND": "T.J.・マコネル、28日（月）ナゲッツ戦は出場可能へ格上げ　左ハムストリングの負傷管理／ジョニー・ファーフィーは右膝の負傷管理で欠場へ格下げ"
+   },
+   "roomHeadsEn": {
+    "DEN": "Rui Hachimura downgraded from doubtful to out Sunday vs. Pacers with illness, missing a second straight game",
+    "IND": "T.J. McConnell upgraded to available Sunday at Nuggets; Johnny Furphy downgraded to out with right knee injury management"
+   }
+  },
+  {
    "id": "gh-20261228-john-collins-ankle-miss-time-bickerstaff",
    "level": "reported",
    "teams": [
@@ -101,7 +154,7 @@
    "time": "07:15",
    "ts": "2026-12-28T07:15:00+09:00",
    "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_15PM.pdf",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
    "category": "怪我",
    "top": false,
    "id": "gh-20261228-tolu-smith-out-trail-blazers-left-knee-sprain",
@@ -109,15 +162,15 @@
     "DET"
    ],
    "minor": true,
-   "headline": "トル・スミス、28日（月）ブレイザーズ戦は左膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に",
-   "headlineEn": "Tolu Smith ruled out Sunday vs. Trail Blazers with left knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins",
-   "summary": "ピストンズのトル・スミス（左膝の捻挫）は、米日曜（日本時間28日月曜）のブレイザーズ戦について出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時15分版）。スミスは前日ブルズ戦で24分出場し8得点・9リバウンドを記録していた。ジェイレン・デューレン（右ハムストリングの負傷管理）、ジョン・コリンズ（左足首の捻挫）、ケイド・カニングハム（右膝の腱障害）、トーリアン・プリンス（右膝の関節鏡手術）も欠場するため、ピストンズで健康なセンターはポール・リードのみとなった。レポートにスミスの離脱期間は示されていない。",
-   "summaryEn": "Detroit Pistons center Tolu Smith (left knee sprain) has been downgraded from questionable to out for Sunday's game against the Trail Blazers (Monday JST) on the NBA's official injury report (5:15 p.m. ET edition, Dec. 27). Smith played 24 minutes and had eight points and nine rebounds against Chicago on Saturday. With Jalen Duren (right hamstring injury management), John Collins (left ankle sprain), Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) also out, Paul Reed is left as Detroit's lone healthy center. The report gives no timetable for Smith's absence.",
+   "headline": "トル・スミス、28日（月）ブレイザーズ戦は右膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に",
+   "headlineEn": "Tolu Smith ruled out Sunday vs. Trail Blazers with right knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins",
+   "summary": "ピストンズのトル・スミス（右膝の捻挫）は、米日曜（日本時間28日月曜）のブレイザーズ戦について出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時15分版）。スミスは前日ブルズ戦で24分出場し8得点・9リバウンドを記録していた。ジェイレン・デューレン（右ハムストリングの負傷管理）、ジョン・コリンズ（左足首の捻挫）、ケイド・カニングハム（右膝の腱障害）、トーリアン・プリンス（右膝の関節鏡手術）も欠場するため、ピストンズで健康なセンターはポール・リードのみとなった。レポートにスミスの離脱期間は示されていない。",
+   "summaryEn": "Detroit Pistons center Tolu Smith (right knee sprain) has been downgraded from questionable to out for Sunday's game against the Trail Blazers (Monday JST) on the NBA's official injury report (5:15 p.m. ET edition, Dec. 27). Smith played 24 minutes and had eight points and nine rebounds against Chicago on Saturday. With Jalen Duren (right hamstring injury management), John Collins (left ankle sprain), Cade Cunningham (right knee tendinopathy) and Taurean Prince (right knee arthroscopy) also out, Paul Reed is left as Detroit's lone healthy center. The report gives no timetable for Smith's absence.",
    "roomHeads": {
-    "DET": "トル・スミス、28日（月）ブレイザーズ戦は左膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に"
+    "DET": "トル・スミス、28日（月）ブレイザーズ戦は右膝の捻挫で欠場へ格下げ　デューレン、コリンズも不在でピストンズのフロントコートはさらに手薄に"
    },
    "roomHeadsEn": {
-    "DET": "Tolu Smith ruled out Sunday vs. Trail Blazers with left knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins"
+    "DET": "Tolu Smith ruled out Sunday vs. Trail Blazers with right knee sprain, further thinning Pistons frontcourt already without Jalen Duren and John Collins"
    }
   },
   {
@@ -3716,6 +3769,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T08:18:31+09:00",
+ "updatedAt": "2026-12-28T09:09:54+09:00",
  "version": 1
 }
