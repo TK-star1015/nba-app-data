@@ -1,6 +1,42 @@
 {
  "articles": [
   {
+   "id": "gh-20261228-josh-okogie-will-not-return-kings-back",
+   "level": "reported",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ジョシュ・オコギー、キングス戦で背中を痛めて途中退場し戻らず",
+   "headlineEn": "Josh Okogie will not return Sunday vs. Kings due to back injury",
+   "date": "2026-12-28",
+   "time": "09:28",
+   "ts": "2026-12-28T09:28:31+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/josh-okogie-back-will-not-return-vs-sacramento",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "summary": "ジャズのジョシュ・オコギーは米日曜（日本時間28日月曜）のキングス戦で背中を痛め、そのまま試合に戻らないことが決まった。前半に9分強プレーし、5得点・4リバウンド・1アシストを記録していた。離脱期間は未発表。",
+   "summaryEn": "Utah Jazz guard Josh Okogie will not return to Sunday's game against the Kings (Monday JST) due to a back injury. Okogie played just over nine minutes in the first half, finishing with five points, four rebounds and one assist. No timetable for his absence has been announced."
+  },
+  {
+   "id": "gh-20261228-jalen-brunson-locker-room-nets-shoulder-collision",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジェイレン・ブランソン、ネッツ戦第2クォーターにノア・クラウニーと衝突しロッカールームへ　右肩を押さえて退場、復帰可否は未発表",
+   "headlineEn": "Jalen Brunson heads to locker room Sunday vs. Nets after colliding with Noah Clowney, favoring right shoulder",
+   "date": "2026-12-28",
+   "sourceName": "Heavy",
+   "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-jalen-brunson-shoulder-injury-nets/",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。ハーフタイム時点でニックスは負傷の内容も復帰可否も発表していない。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
+   "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). As of halftime, the Knicks had not announced the nature of the injury or whether he would return. Brunson had only recently returned after missing a game last week with left wrist soreness."
+  },
+  {
    "level": "official",
    "date": "2026-12-28",
    "time": "09:15",
@@ -3794,6 +3830,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T09:19:27+09:00",
+ "updatedAt": "2026-12-28T09:36:41+09:00",
  "version": 1
 }
