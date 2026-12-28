@@ -1005,6 +1005,20 @@
         "MIL",
         "DEN"
       ]
+    },
+    {
+      "media": "The Stein Line",
+      "reporter": "Marc Stein",
+      "date": "2026-12-28",
+      "kind": "rumor",
+      "titleJa": "ジャズはマルカネンへの提示を積極的に募っていないが、問い合わせを「止めてもいない」",
+      "titleEn": "Jazz not actively soliciting Markkanen offers but not discouraging calls, per Stein",
+      "summaryJa": "マーク・スタイン記者によると、ジャズはラウリ・マルカネンへのトレード提示を積極的に募る段階には達していないが、入ってくる問い合わせへの対応は注視に値するという。リーグ関係者は「その電話を止めているわけでもない」と話しており、具体的な協議先は報じられていない。",
+      "summaryEn": "The Jazz have not reached the point of actively soliciting trade offers for Lauri Markkanen, but their approach to incoming inquiries is worth monitoring, according to Marc Stein. League sources say Utah is 'not exactly discouraging those calls, either,' and no specific suitor has been reported.",
+      "url": "https://heavy.com/sports/nba/portland-trail-blazers/lauri-markkanen-trade-update/",
+      "teams": [
+        "UTA"
+      ]
     }
   ]
 }
