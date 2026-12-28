@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T07:00:00+09:00",
- "edition": "2026-12-28_05_00PM",
+ "updatedAt": "2026-12-29T07:15:00+09:00",
+ "edition": "2026-12-28_05_15PM",
  "teams": {
   "TOR": [
    {
@@ -401,6 +401,62 @@
     "lastSeen": "2026-12-29"
    }
   ],
+  "IND": [
+   {
+    "name": "アーロン・ネスミス",
+    "nameEn": "Aaron Nesmith",
+    "status": "Out",
+    "reason": "Right Ankle Soreness",
+    "reasonJa": "右足首の痛み",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ベン・シェパード",
+    "nameEn": "Ben Sheppard",
+    "status": "Out",
+    "reason": "Left Meniscus Surgery",
+    "reasonJa": "左半月板の手術",
+    "lastSeen": "2026-12-29",
+    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "ジョニー・ファーフィー",
+    "nameEn": "Johnny Furphy",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "クエントン・ジャクソン",
+    "nameEn": "Quenton Jackson",
+    "status": "Out",
+    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
+    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
+    "lastSeen": "2026-12-29",
+    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
+   },
+   {
+    "name": "タイリース・ハリバートン",
+    "nameEn": "Tyrese Haliburton",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-29",
+    "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価、復帰は1月9日頃の見通し（ESPN推定）",
+    "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January, expected back around Jan. 9 (ESPN estimate)"
+   },
+   {
+    "name": "ジャレース・ウォーカー",
+    "nameEn": "Jarace Walker",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-29"
+   }
+  ],
   "ORL": [
    {
     "name": "フランツ・ワグナー",
@@ -436,8 +492,8 @@
     "name": "ジョナサン・アイザック",
     "nameEn": "Jonathan Isaac",
     "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
+    "reason": "Left Knee Injury",
+    "reasonJa": "左膝の負傷",
     "lastSeen": "2026-12-29"
    },
    {
@@ -466,6 +522,50 @@
     "status": "Questionable",
     "reason": "Concussion Protocol",
     "reasonJa": "脳震盪プロトコル",
+    "lastSeen": "2026-12-29"
+   }
+  ],
+  "CHA": [
+   {
+    "name": "コービー・ホワイト",
+    "nameEn": "Coby White",
+    "status": "Out",
+    "reason": "Left Groin Strain",
+    "reasonJa": "左鼠径部の肉離れ",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "グレイソン・アレン",
+    "nameEn": "Grayson Allen",
+    "status": "Out",
+    "reason": "Right Knee Inflammation",
+    "reasonJa": "右膝の炎症",
+    "lastSeen": "2026-12-27"
+   },
+   {
+    "name": "コン・カニップル",
+    "nameEn": "Kon Knueppel",
+    "status": "Out",
+    "reason": "Left Hamstring Strain",
+    "reasonJa": "左ハムストリングの肉離れ",
+    "lastSeen": "2026-12-29",
+    "outlook": "左ハムストリングの肉離れで12月29日のマジック戦も欠場、復帰は12月31日頃の見通し（ESPN推定）",
+    "outlookEn": "Will also miss Dec. 29 vs. Orlando with a left hamstring strain; expected back around Dec. 31 (ESPN estimate)"
+   },
+   {
+    "name": "ムサ・ディアバテ",
+    "nameEn": "Moussa Diabate",
+    "status": "Probable",
+    "reason": "Concussion-like symptoms",
+    "reasonJa": "脳震盪のような症状",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "ナズ・リード",
+    "nameEn": "Naz Reid",
+    "status": "Probable",
+    "reason": "Right Patellar Tendinopathy",
+    "reasonJa": "右膝蓋腱の腱障害",
     "lastSeen": "2026-12-29"
    }
   ],
@@ -648,50 +748,6 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-28"
-   }
-  ],
-  "CHA": [
-   {
-    "name": "コービー・ホワイト",
-    "nameEn": "Coby White",
-    "status": "Out",
-    "reason": "Left Groin Strain",
-    "reasonJa": "左鼠径部の肉離れ",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "グレイソン・アレン",
-    "nameEn": "Grayson Allen",
-    "status": "Out",
-    "reason": "Right Knee Inflammation",
-    "reasonJa": "右膝の炎症",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "コン・カニップル",
-    "nameEn": "Kon Knueppel",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-28",
-    "outlook": "個人練習に移行も復帰時期は未定、復帰は12月29日頃の見通し（ESPN推定）",
-    "outlookEn": "Progressed to individual activity but no return timetable; expected back around Dec. 29 (ESPN estimate)"
-   },
-   {
-    "name": "ムサ・ディアバテ",
-    "nameEn": "Moussa Diabate",
-    "status": "Out",
-    "reason": "Concussion-like symptoms",
-    "reasonJa": "脳震盪のような症状",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ナズ・リード",
-    "nameEn": "Naz Reid",
-    "status": "Out",
-    "reason": "Right Patellar Tendinopathy",
-    "reasonJa": "右膝蓋腱の腱障害",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -941,54 +997,6 @@
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-28"
-   }
-  ],
-  "IND": [
-   {
-    "name": "アーロン・ネスミス",
-    "nameEn": "Aaron Nesmith",
-    "status": "Out",
-    "reason": "Right Ankle Soreness",
-    "reasonJa": "右足首の痛み",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ベン・シェパード",
-    "nameEn": "Ben Sheppard",
-    "status": "Out",
-    "reason": "Left Meniscus Tear",
-    "reasonJa": "左半月板の断裂",
-    "lastSeen": "2026-12-28",
-    "outlook": "左膝半月板の手術で数か月の離脱、復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Out for months after left knee meniscus surgery; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "ジョニー・ファーフィー",
-    "nameEn": "Johnny Furphy",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "クエントン・ジャクソン",
-    "nameEn": "Quenton Jackson",
-    "status": "Out",
-    "reason": "Left 5th Metatarsal Fracture (Jones Fracture)",
-    "reasonJa": "左第5中足骨の骨折（ジョーンズ骨折）",
-    "lastSeen": "2026-12-28",
-    "outlook": "足の負傷で10〜12週間の離脱、復帰は2027年3月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Mar. 2, 2027 after missing 10-12 weeks with a foot injury (ESPN estimate)"
-   },
-   {
-    "name": "タイリース・ハリバートン",
-    "nameEn": "Tyrese Haliburton",
-    "status": "Out",
-    "reason": "Left Hamstring Strain",
-    "reasonJa": "左ハムストリングの肉離れ",
-    "lastSeen": "2026-12-28",
-    "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価、復帰は1月9日頃の見通し（ESPN推定）",
-    "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January, expected back around Jan. 9 (ESPN estimate)"
    }
   ],
   "MEM": [
