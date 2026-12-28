@@ -2,7 +2,7 @@ window.NBA_FEED = {
  "articles": [
   {
    "id": "gh-20261229-jonathan-kuminga-ac-joint-sprain-3-4-weeks-shams",
-   "level": "rumor",
+   "level": "reported",
    "teams": [
     "MIN"
    ],
@@ -11,13 +11,19 @@ window.NBA_FEED = {
    "date": "2026-12-29",
    "time": "06:11",
    "ts": "2026-12-29T06:11:36+09:00",
-   "sourceName": "HoopsHype",
-   "url": "https://www.hoopshype.com/rumors/",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/wolves-kuminga-to-miss-3-4-weeks-with-shoulder-sprain.html",
    "reporter": "Shams Charania",
    "category": "怪我",
    "top": false,
    "summary": "ティンバーウルブズのジョナサン・クミンガは右肩のAC関節捻挫で3〜4週間離脱する見込みだと、ESPNのシャムズ・シャラニア記者が伝えた。クミンガは今季平均14.3得点、5.5リバウンド、2.6アシストを記録しており、離脱が続くウルブズにとって新たな痛手となる。クミンガは米日曜（日本時間28日月曜）のウォリアーズ戦第3クォーターに右肩を痛めて途中退場していた。",
-   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, ESPN's Shams Charania reports. Kuminga has averaged 14.3 points, 5.5 rebounds and 2.6 assists, and his absence is the latest injury blow to the Wolves roster. He injured the shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and did not return."
+   "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga is expected to miss three to four weeks with an AC joint sprain in his right shoulder, ESPN's Shams Charania reports. Kuminga has averaged 14.3 points, 5.5 rebounds and 2.6 assists, and his absence is the latest injury blow to the Wolves roster. He injured the shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and did not return.",
+   "related": [
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain"
+    }
+   ]
   },
   {
    "id": "gh-20261229-flagg-miller-players-of-week",
@@ -3608,6 +3614,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T06:16:10+09:00",
+ "updatedAt": "2026-12-29T06:52:00+09:00",
  "version": 1
 };
