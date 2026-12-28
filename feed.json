@@ -1,6 +1,46 @@
 {
  "articles": [
   {
+   "id": "gh-20261229-kyrie-irving-day-to-day-left-knee",
+   "level": "reported",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "カイリー・アービング、左膝の管理で5試合欠場も動きは良好　ダスティ・メイHC「デイ・トゥ・デイ」",
+   "headlineEn": "Kyrie Irving moving well and considered day-to-day after missing five games for left knee management, coach Dusty May says",
+   "date": "2026-12-29",
+   "time": "03:46",
+   "ts": "2026-12-29T03:46:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/kyrie-irving-injury-still-considered-day-to-day-545934",
+   "reporter": "Ron Harrod Jr.",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "マーベリックスのカイリー・アービングは左膝の負傷管理で直近5試合を欠場している。ダスティ・メイHCは米月曜（日本時間29日火曜）、アービングはよく動けていてデイ・トゥ・デイと見てよいと説明したと、DLLS Sportsのロン・ハロッドJr.記者が伝えた。具体的な復帰日は示されていない。",
+   "summaryEn": "Dallas Mavericks guard Kyrie Irving has missed the last five games for left knee injury management. Coach Dusty May said Monday that Irving is moving well and can be considered day-to-day, Ron Harrod Jr. of DLLS Sports reports. No specific return date was given."
+  },
+  {
+   "id": "gh-20261229-rss-blazers-notes-dundon-avdija-hoopsrumors",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "POR"
+   ],
+   "headline": "ブレイザーズ、移転検討を否定しポートランドでの長期滞在を強調　デニ・アヴディヤは不調の一因に個人的事情",
+   "headlineEn": "Blazers deny ever looking to move, stress long-term Portland future; Deni Avdija cites personal issue amid slump",
+   "date": "2026-12-29",
+   "time": "03:38",
+   "ts": "2026-12-29T03:38:40+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/blazers-notes-dundon-morant-avdija-clingan.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Hoops Rumorsのブレイザーズまとめは、Willamette Weekの特集がオーナーのトム・ダンドン氏によるコスト削減策などを伝えたことを紹介した。球団は声明で、匿名の二次的な主張の多くは誤りだとし、移転を検討したことは一度もなく、ポートランドに何十年も残る長期契約が初日からの目標だと強調した。デニ・アヴディヤは米土曜（日本時間27日日曜）の試合後、最近の不調の一因に個人的な事情があると記者団に明かしたという。",
+   "summaryEn": "Hoops Rumors' Blazers notes roundup highlights a Willamette Week feature detailing owner Tom Dundon's cost-cutting measures. The team said in a statement that many of the anonymous, secondhand claims are wrong, that ownership has never looked to move the Trail Blazers, and that a long-term deal keeping the team in Portland for decades has been the goal from day one. Deni Avdija also told reporters after Saturday's game that a personal issue is partly behind his recent slump."
+  },
+  {
    "id": "gh-20261229-rss-nba-stock-up-down-flagg-mavericks-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -3744,6 +3784,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T02:52:03+09:00",
+ "updatedAt": "2026-12-29T03:51:09+09:00",
  "version": 1
 }
