@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T09:00:00+09:00",
- "edition": "2026-12-27_07_00PM",
+ "updatedAt": "2026-12-28T09:15:00+09:00",
+ "edition": "2026-12-27_07_15PM",
  "teams": {
   "OKC": [
    {
@@ -889,7 +889,7 @@
    {
     "name": "キャメロン・カー",
     "nameEn": "Cameron Carr",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Hip Contusion",
     "reasonJa": "右股関節の打撲",
     "lastSeen": "2026-12-28"
@@ -897,7 +897,7 @@
    {
     "name": "ルカ・ドンチッチ",
     "nameEn": "Luka Doncic",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Quadriceps Contusion",
     "reasonJa": "右大腿四頭筋の打撲",
     "lastSeen": "2026-12-28"
@@ -1059,6 +1059,34 @@
     "lastSeen": "2026-12-28"
    }
   ],
+  "PHX": [
+   {
+    "name": "ディロン・ブルックス",
+    "nameEn": "Dillon Brooks",
+    "status": "Out",
+    "reason": "Left Knee Tendon Strain",
+    "reasonJa": "左膝腱の張り",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "コア・ピート",
+    "nameEn": "Koa Peat",
+    "status": "Out",
+    "reason": "Left Ankle Boney Edema",
+    "reasonJa": "左足首の骨浮腫",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-28",
+    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
+    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   }
+  ],
   "HOU": [
    {
     "name": "スティーブン・アダムズ",
@@ -1085,34 +1113,6 @@
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
-   }
-  ],
-  "PHX": [
-   {
-    "name": "ディロン・ブルックス",
-    "nameEn": "Dillon Brooks",
-    "status": "Out",
-    "reason": "Left Knee Tendon Strain",
-    "reasonJa": "左膝腱の張り",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "コア・ピート",
-    "nameEn": "Koa Peat",
-    "status": "Out",
-    "reason": "Left Ankle Boney Edema",
-    "reasonJa": "左足首の骨浮腫",
-    "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "マーク・ウィリアムズ",
-    "nameEn": "Mark Williams",
-    "status": "Out",
-    "reason": "Left Shoulder Surgery",
-    "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-27",
-    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
-    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    }
   ],
   "DAL": [
