@@ -3991,6 +3991,57 @@
    "top": false,
    "summary": "ウィザーズのウィル・ライリーは米日曜（日本時間28日月曜）のキャバリアーズ戦で偏頭痛のため途中退場し、そのまま試合に戻らないことが決まった。試合前は出場微妙から出場可能へ格上げされベンチから22分プレーしていたが、第3クォーターと第4クォーターの間にウィザーズが残り時間の欠場を発表した。離脱期間は未発表。",
    "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
+  },
+  {
+   "id": "gh-20261228-gossip-jarrett-allen-chuck-taylors",
+   "level": "gossip",
+   "teams": [
+    "CLE"
+   ],
+   "headline": "ジャレット・アレン、ウィザーズ戦でコンバース・チャックテイラーを着用　ファン「足の骨が全部折れる」「カイリー3が尽きたか」",
+   "headlineEn": "Jarrett Allen wears Chuck Taylors vs. Wizards, fans can't believe it",
+   "summary": "ジャレット・アレンはウィザーズ戦で、1970年代までNBAの定番だったコンバース・チャックテイラーを履いてプレーした。長年愛用してきたナイキ・カイリー3が廃盤で最後の1足だと明かしていたこともあり、ファンからは足への負担を心配する声や「カイリー3が尽きたのか」という反応が相次いだ。",
+   "summaryEn": "Jarrett Allen played against the Wizards in Converse Chuck Taylors, the NBA's go-to shoe until the 1970s. With Allen having said he is down to his last pair of his beloved Nike Kyrie 3s, fans worried about his feet and wondered if he had run out.",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:19:25+09:00",
+   "sourceName": "Sportskeeda",
+   "url": "https://www.sportskeeda.com/basketball/news-boy-finna-break-every-bone-feet-bruh-ran-kyrie-3-s-nba-fans-can-t-believe-jarrett-allen-s-wild-shoe-choice-for-wizards-clash",
+   "genre": "キラキラ",
+   "top": false
+  },
+  {
+   "id": "gh-20261227-gossip-trey-murphy-fears-celebration",
+   "level": "gossip",
+   "teams": [
+    "BKN",
+    "NOP"
+   ],
+   "headline": "トレイ・マーフィー、古巣ペリカンズ戦でジェレマイア・フィアーズに銃ポーズの煽り　ファン「ロッカールームは荒れていたのでは」",
+   "headlineEn": "Trey Murphy's gun-gesture celebration at Jeremiah Fears sparks beef talk",
+   "summary": "トレード後初のペリカンズ戦で、トレイ・マーフィーは元同僚ジェレマイア・フィアーズの守備の上から3ポイントを決め、厳しい表情でフィアーズを指さす銃ポーズを見せた。試合中にはフィアーズが言葉をかけてマーフィーが押し返す場面もあり、ファンの間では2人の間に確執があったのではないかという声が上がった。",
+   "summaryEn": "In his first game against the Pelicans since the trade, Trey Murphy hit a three over former teammate Jeremiah Fears and pointed gun gestures at him with a stern look. Murphy also pushed Fears away after Fears talked to him earlier, leading fans to speculate about real beef between the two.",
+   "date": "2026-12-27",
+   "sourceName": "HITC",
+   "url": "https://www.hitc.com/obnoxious-teammate-nba-fans-think-trey-murphy-iii-mocking-jeremiah-fears-is-proof-they-had-beef/",
+   "genre": "ドロドロ",
+   "top": false
+  },
+  {
+   "id": "gh-20261228-gossip-barkley-lebron-no3",
+   "level": "gossip",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "チャールズ・バークリー、レブロン・ジェームズは歴代3位と譲らず　「マイケル、コービー、レブロン。意見は変えない」",
+   "headlineEn": "Charles Barkley won't budge: LeBron James is No. 3 all time",
+   "summary": "チャールズ・バークリーはポッドキャストで、歴代ランキングはマイケル・ジョーダン、コービー・ブライアント、レブロン・ジェームズの順だと改めて主張した。「レブロンは歴代3位。意見は変えない」と言い切り、コービーの下に置く評価にファンからは反発の声が上がっている。",
+   "summaryEn": "Charles Barkley reiterated on a podcast that his all-time ranking goes Michael Jordan, Kobe Bryant, then LeBron James. 'He's No. 3. I'm not going to change my mind,' Barkley said, drawing pushback from fans over placing LeBron behind Kobe.",
+   "date": "2026-12-28",
+   "ts": "2026-12-28T10:30:00+09:00",
+   "sourceName": "The Spun",
+   "url": "https://thespun.com/sports-media/charles-barkley-refuses-to-change-his-all-time-ranking-for-lebron-james",
+   "genre": "ドロドロ",
+   "top": false
   }
  ],
  "retracted": [
@@ -4050,6 +4101,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T11:21:30+09:00",
+ "updatedAt": "2026-12-28T11:21:17+09:00",
  "version": 1
 }
