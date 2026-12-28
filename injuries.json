@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T02:00:00+09:00",
- "edition": "2026-12-28_12_00PM",
+ "updatedAt": "2026-12-29T03:00:00+09:00",
+ "edition": "2026-12-28_01_00PM",
  "teams": {
   "TOR": [
    {
@@ -49,6 +49,28 @@
     "reason": "Right Shin / Tibia Inflammation",
     "reasonJa": "右すね・脛骨の炎症",
     "lastSeen": "2026-12-29"
+   }
+  ],
+  "CLE": [
+   {
+    "name": "ジェイロン・タイソン",
+    "nameEn": "Jaylon Tyson",
+    "status": "Out",
+    "reason": "Right Ankle Injury Management",
+    "reasonJa": "右足首の負傷（経過観察）",
+    "lastSeen": "2026-12-29",
+    "outlook": "右足首の治療とリハビリを続け、少なくとも7〜10日間離脱する見通し（12月23日報道、復帰は12月31日頃、ESPN推定）",
+    "outlookEn": "Expected to miss at least 7-10 days while continuing treatment and rehabilitation of his right ankle (reported Dec. 23; expected back around Dec. 31, ESPN estimate)"
+   },
+   {
+    "name": "ネイクワン・トムリン",
+    "nameEn": "Nae'Qwan Tomlin",
+    "status": "Out",
+    "reason": "Low Back Stress Reaction",
+    "reasonJa": "腰の疲労反応",
+    "lastSeen": "2026-12-29",
+    "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
+    "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
    }
   ],
   "PHX": [
@@ -475,28 +497,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "左股関節の負傷で今季未出場、復帰は12月26日頃の見通し（ESPN推定）",
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
-   }
-  ],
-  "CLE": [
-   {
-    "name": "ジェイロン・タイソン",
-    "nameEn": "Jaylon Tyson",
-    "status": "Out",
-    "reason": "Right Ankle Injury Management",
-    "reasonJa": "右足首の負傷（経過観察）",
-    "lastSeen": "2026-12-28",
-    "outlook": "右足首の治療とリハビリを続け、少なくとも7〜10日間離脱する見通し（12月23日報道、復帰は12月31日頃、ESPN推定）",
-    "outlookEn": "Expected to miss at least 7-10 days while continuing treatment and rehabilitation of his right ankle (reported Dec. 23; expected back around Dec. 31, ESPN estimate)"
-   },
-   {
-    "name": "ネイクワン・トムリン",
-    "nameEn": "Nae'Qwan Tomlin",
-    "status": "Out",
-    "reason": "Low Back Stress Reaction",
-    "reasonJa": "腰の疲労反応",
-    "lastSeen": "2026-12-28",
-    "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
-    "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
    }
   ],
   "ATL": [
