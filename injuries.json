@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T10:00:00+09:00",
- "edition": "2026-12-27_08_00PM",
+ "updatedAt": "2026-12-28T10:15:00+09:00",
+ "edition": "2026-12-27_08_15PM",
  "teams": {
   "OKC": [
    {
@@ -817,6 +817,14 @@
     "outlookEn": "Week-to-week with a right hamstring strain; expected back around Dec. 29 (ESPN estimate)"
    },
    {
+    "name": "クリス・マレー",
+    "nameEn": "Kris Murray",
+    "status": "Out",
+    "reason": "Low Back Soreness",
+    "reasonJa": "腰の痛み",
+    "lastSeen": "2026-12-28"
+   },
+   {
     "name": "クインテン・ポスト",
     "nameEn": "Quinten Post",
     "status": "Out",
@@ -843,22 +851,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 3 (ESPN estimate)"
-   },
-   {
-    "name": "クリス・マレー",
-    "nameEn": "Kris Murray",
-    "status": "Questionable",
-    "reason": "Low Back Soreness",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "スコッティ・ピッペンJr.",
-    "nameEn": "Scotty Pippen Jr.",
-    "status": "Questionable",
-    "reason": "Low Back Soreness",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2026-12-28"
    }
   ],
   "LAL": [
@@ -884,14 +876,6 @@
     "status": "Out",
     "reason": "Right Quadriceps Contusion",
     "reasonJa": "右大腿四頭筋の打撲",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "オースティン・リーブス",
-    "nameEn": "Austin Reaves",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-28"
    }
   ],
