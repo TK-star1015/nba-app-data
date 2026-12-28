@@ -3561,6 +3561,26 @@ window.NBA_FEED = {
    "minor": false,
    "summary": "Sportiva連載「八村塁の新たな挑戦 Road to 2028」第3回。2026年はレイカーズで年を明け、夏にクリッパーズと契約し、12月16日にナゲッツへトレードされるという、同じ年に3チームに所属した初めての年になった。八村は移籍について「全然理解できなかった。今でも理解できない」と語りつつ、23日のレイカーズ戦後には「去年よりも成長できたんじゃないか」と1年を振り返った。日本代表への2年ぶりの復帰と、自身が立ち上げた「ブラックサムライ」の発展にも触れている。",
    "summaryEn": "The third installment of Sportiva's series on Rui Hachimura looks back on his 2026: starting the year with the Lakers, signing with the Clippers in the summer, then being traded to the Nuggets on Dec. 16 — his first year with three teams in one calendar year. Hachimura said of the trade, \"I didn't understand it at all. I still don't,\" but after the Dec. 23 game against the Lakers he reflected that he had grown more than last year. The piece also covers his return to Japan's national team after two years and the growth of his Black Samurai project."
+  },
+  {
+   "id": "gh-20261228-rss-keaton-wagler-clippers-rookie-starter-growth-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAC"
+   ],
+   "headline": "クリッパーズの新人キートン・ワグラー、先発として成長示す　クリスマスの週にキャリア初の先発3試合",
+   "headlineEn": "Clippers rookie Keaton Wagler shows growth as a starter with first three career starts during Christmas week",
+   "date": "2026-12-28",
+   "time": "15:55",
+   "ts": "2026-12-28T15:55:16+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "クリッパーズの新人キートン・ワグラーはクリスマスの週にキャリア初の先発3試合を経験し、先発としての成長を見せているとYahooが伝えた。開幕から27試合はベンチ出場だったが、負傷者とクリス・ダンの移籍を受けて先発に回った。ワグラーは自信を持って自由にプレーできていると語り、タイロン・ルーHCも経験を積むにつれて出場時間が増えると見ている。",
+   "summaryEn": "Clippers rookie Keaton Wagler reached a milestone during Christmas week, logging the first three starts of his career, Yahoo reported. He came off the bench for the first 27 games before stepping in amid injuries and the departure of Kris Dunn. Wagler said he is playing with confidence and freedom, and coach Tyronn Lue expects his minutes to grow as he gains experience."
   }
  ],
  "retracted": [
@@ -3620,6 +3640,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-28T15:54:19+09:00",
+ "updatedAt": "2026-12-28T16:22:00+09:00",
  "version": 1
 };
