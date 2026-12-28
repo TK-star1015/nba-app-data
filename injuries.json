@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T07:15:00+09:00",
- "edition": "2026-12-28_05_15PM",
+ "updatedAt": "2026-12-29T07:30:00+09:00",
+ "edition": "2026-12-28_05_30PM",
  "teams": {
   "TOR": [
    {
@@ -621,6 +621,34 @@
     "lastSeen": "2026-12-24"
    }
   ],
+  "BKN": [
+   {
+    "name": "ミケル・ブラウンJr.",
+    "nameEn": "Mikel Brown Jr.",
+    "status": "Out",
+    "reason": "Back, Injury Management",
+    "reasonJa": "背中の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-29",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "トレイ・マーフィー",
+    "nameEn": "Trey Murphy III",
+    "status": "Out",
+    "reason": "Bilateral Patellar Tendinopathy",
+    "reasonJa": "両膝蓋腱の腱障害",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "OKC": [
    {
     "name": "アジェイ・ミッチェル",
@@ -703,34 +731,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "ミケル・ブラウンJr.",
-    "nameEn": "Mikel Brown Jr.",
-    "status": "Out",
-    "reason": "Back, Injury Management",
-    "reasonJa": "背中の負傷（経過観察）",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-28",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   },
-   {
-    "name": "トレイ・マーフィー",
-    "nameEn": "Trey Murphy III",
-    "status": "Out",
-    "reason": "Bilateral Patellar Tendinopathy",
-    "reasonJa": "両膝蓋腱の腱障害",
-    "lastSeen": "2026-12-22"
    }
   ],
   "NYK": [
