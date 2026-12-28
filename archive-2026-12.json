@@ -2,6 +2,191 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261227-jabari-smith-jr-full-practice-ankle",
+      "level": "reported",
+      "teams": [
+        "HOU"
+      ],
+      "headline": "ジャバリ・スミスJr.、右足首の捻挫からフル練習参加　28日（月）サンダー戦は出場見込みの可能性",
+      "headlineEn": "Jabari Smith Jr. fully practices after right ankle sprain, likely probable Sunday vs. Thunder",
+      "date": "2026-12-27",
+      "time": "03:35",
+      "ts": "2026-12-27T03:35:48+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-26/jabari-smith-jr-ankle-practiced-saturday",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ロケッツのジャバリ・スミスJr.は右足首の捻挫からフル練習に参加したと、イメ・ウードカHCが明かした。練習後に問題がなければ、米日曜（日本時間28日月曜）のサンダー戦は出場見込み（プロバブル）として登録される見通しで、復帰に近づいている。スミスJr.は12月20日のラプターズ戦で右足首を捻挫し、直近の76ers戦を欠場していた。",
+      "summaryEn": "Rockets forward Jabari Smith Jr. fully participated in Saturday's practice after spraining his right ankle, according to head coach Ime Udoka. If the ankle responds well, he is likely to be listed as probable for Sunday's game against the Thunder. Smith Jr. sprained the ankle on Dec. 20 against Toronto and missed Wednesday's win over Philadelphia."
+    },
+    {
+      "id": "gh-20261227-ayton-available-blazers",
+      "level": "official",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ディアンドレ・エイトン、27日（日）ブレイザーズ戦は出場可能へ格上げ　体調不良",
+      "headlineEn": "Deandre Ayton upgraded to available Saturday vs. Trail Blazers after illness",
+      "date": "2026-12-27",
+      "time": "02:30",
+      "ts": "2026-12-27T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "ウィザーズのディアンドレ・エイトンは、体調不良で出場微妙（クエスチョナブル）とされていた米土曜（日本時間27日日曜）のブレイザーズ戦について、出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後12時30分版）。アンソニー・デイビス（背中中部の痛み）とキーショーン・ジョージ（右鼠径部の痛み）は欠場のままである。",
+      "summaryEn": "Wizards center Deandre Ayton, previously questionable with an illness, has been upgraded to available for Saturday's game against the Trail Blazers (Sunday JST) on the NBA's official injury report (12:30 p.m. ET edition, Dec. 26). Anthony Davis (mid back soreness) and Kyshawn George (right groin soreness) remain out for Washington.",
+      "roomHeads": {
+        "WAS": "ディアンドレ・エイトン、27日（日）ブレイザーズ戦は出場可能へ格上げ　体調不良"
+      },
+      "roomHeadsEn": {
+        "WAS": "Deandre Ayton upgraded to available Saturday vs. Trail Blazers after illness"
+      }
+    },
+    {
+      "id": "gh-20261227-mathurin-matkovic-available-nets",
+      "level": "official",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場可能へ格上げ　左足底筋膜炎／左アキレス腱炎",
+      "headlineEn": "Bennedict Mathurin and Karlo Matkovic upgraded to available Saturday at Nets",
+      "date": "2026-12-27",
+      "time": "02:30",
+      "ts": "2026-12-27T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "ペリカンズのベネディクト・マサリン（左足底筋膜炎）とカルロ・マトコビッチ（左アキレス腱炎）は、出場微妙（クエスチョナブル）から米土曜（日本時間27日日曜）のネッツ戦に出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後12時30分版）。2人とも前々戦まで欠場が続いており、直前のレポートで出場微妙へ上がっていた。",
+      "summaryEn": "Pelicans guard Bennedict Mathurin (left plantar fasciitis) and center Karlo Matkovic (left Achilles tendinitis) have been upgraded from questionable to available for Saturday's game at the Nets (Sunday JST) on the NBA's official injury report (12:30 p.m. ET edition, Dec. 26). Both had been out before being raised to questionable on the previous report.",
+      "roomHeads": {
+        "NOP": "ベネディクト・マサリンとカルロ・マトコビッチ、27日（日）ネッツ戦は出場可能へ格上げ　左足底筋膜炎／左アキレス腱炎"
+      },
+      "roomHeadsEn": {
+        "NOP": "Bennedict Mathurin and Karlo Matkovic upgraded to available Saturday at Nets"
+      }
+    },
+    {
+      "id": "gh-20261227-patrick-williams-out-pistons-wilson-essengue-probable",
+      "level": "official",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "パトリック・ウィリアムズ、27日（日）ピストンズ戦は欠場へ格下げ　右ハムストリングの張り・痛み／ケイレブ・ウィルソンとノア・エッセングは出場見込みへ",
+      "headlineEn": "Patrick Williams downgraded to out Saturday vs. Pistons; Caleb Wilson and Noa Essengue upgraded to probable",
+      "date": "2026-12-27",
+      "time": "02:30",
+      "ts": "2026-12-27T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "ブルズのパトリック・ウィリアムズは、右ハムストリングの張り・痛みで米土曜（日本時間27日日曜）のピストンズ戦を欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月26日午後12時30分版）。一方、ケイレブ・ウィルソン（右中手骨の骨折）とノア・エッセング（左股関節の打撲）は出場微妙から出場見込み（プロバブル）へ格上げされ、ジェイレン・スミス（左ふくらはぎの肉離れ）は欠場を続ける。ウィルソンは12月17日のブルズ発表では12月30日頃に再評価の見通しとされていた。",
+      "summaryEn": "Bulls forward Patrick Williams has been downgraded to out for Saturday's game against the Pistons (Sunday JST) with right hamstring tightness and soreness on the NBA's official injury report (12:30 p.m. ET edition, Dec. 26). Caleb Wilson (right metacarpal fracture) and Noa Essengue (left hip contusion) were upgraded from questionable to probable, while Jalen Smith (left calf strain) remains out. Wilson had been slated for re-evaluation around Dec. 30 in the Bulls' Dec. 17 update.",
+      "roomHeads": {
+        "CHI": "パトリック・ウィリアムズ、27日（日）ピストンズ戦は欠場へ格下げ　右ハムストリングの張り・痛み／ケイレブ・ウィルソンとノア・エッセングは出場見込みへ"
+      },
+      "roomHeadsEn": {
+        "CHI": "Patrick Williams downgraded to out Saturday vs. Pistons; Caleb Wilson and Noa Essengue upgraded to probable"
+      }
+    },
+    {
+      "id": "gh-20261227-marshall-biberovic-probable-suns-lawal-doubtful",
+      "level": "official",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "ナジ・マーシャルとタリク・ビベロビッチ、27日（日）サンズ戦は出場見込みへ格上げ　右肩のスティンガー／右かかとの滑液包炎、トビ・ラワルは出場困難へ",
+      "headlineEn": "Naji Marshall and Tarik Biberovic upgraded to probable Saturday vs. Suns; Tobi Lawal downgraded to doubtful",
+      "date": "2026-12-27",
+      "time": "02:30",
+      "ts": "2026-12-27T02:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスのナジ・マーシャル（右肩のスティンガー）とタリク・ビベロビッチ（右かかとの滑液包炎）は、出場微妙（クエスチョナブル）から米土曜（日本時間27日日曜）のサンズ戦に出場見込み（プロバブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月26日午後12時30分版）。トビ・ラワル（右足首のインピンジメント）は出場困難（ダウトフル）へ格下げされ、レポートに3人の離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Mavericks forward Naji Marshall (right shoulder stinger) and Tarik Biberovic (right heel bursitis) have been upgraded from questionable to probable for Saturday's game against the Suns (Sunday JST) on the NBA's official injury report (12:30 p.m. ET edition, Dec. 26). Tobi Lawal (right ankle impingement) was downgraded to doubtful, and the report gives no absence timeline or return outlook for any of the three.",
+      "roomHeads": {
+        "DAL": "ナジ・マーシャルとタリク・ビベロビッチ、27日（日）サンズ戦は出場見込みへ格上げ　右肩のスティンガー／右かかとの滑液包炎、トビ・ラワルは出場困難へ"
+      },
+      "roomHeadsEn": {
+        "DAL": "Naji Marshall and Tarik Biberovic upgraded to probable Saturday vs. Suns; Tobi Lawal downgraded to doubtful"
+      }
+    },
+    {
+      "id": "gh-20261227-rss-espn-christmas-contenders-hope-concern",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPN、クリスマス戦を終えた優勝候補10チームの希望材料と懸念を分析",
+      "headlineEn": "ESPN analyzes reasons for hope and concern for 10 contenders after Christmas games",
+      "date": "2026-12-27",
+      "time": "02:26",
+      "ts": "2026-12-27T02:26:34+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNはクリスマス戦に出場した優勝候補10チームについて、希望材料と懸念材料をそれぞれ分析した。記事は各チームに前向きな要素がある一方で、シーズン後半に向けて残る課題もあると指摘している。",
+      "summaryEn": "ESPN analyzed reasons for hope and concern for the 10 contenders that played on Christmas Day. The piece notes that each team has positives, but also issues remaining heading into the rest of the season."
+    },
+    {
+      "id": "gh-20261226-poeltl-battle-questionable-magic-barnes-kawhi-jackson-davis-out",
+      "level": "official",
+      "teams": [
+        "TOR",
+        "ORL"
+      ],
+      "headline": "ジェイス・リチャードソン、27日（日）ラプターズ戦は欠場へ格下げ　脳震盪プロトコル／ヤコブ・ポエルトルとジェイミソン・バトルは出場微妙、スコッティ・バーンズら3人は欠場継続",
+      "headlineEn": "Jase Richardson downgraded to out Sunday vs. Raptors in concussion protocol; Jakob Poeltl and Jamison Battle questionable, Scottie Barnes and two others remain out",
+      "date": "2026-12-27",
+      "time": "01:45",
+      "ts": "2026-12-27T01:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_11_45AM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "summary": "マジックのジェイス・リチャードソン（脳震盪プロトコル）は、米土曜（日本時間27日日曜）のラプターズ戦について、出場微妙（クエスチョナブル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月26日午前11時45分版）。ラプターズのヤコブ・ポエルトル（右腹斜筋の肉離れ）とジェイミソン・バトル（左足首の捻挫）は出場微妙のままで、スコッティ・バーンズ（右膝の肉離れ、最速12月28日のペリカンズ戦復帰の見通し）、トレイス・ジャクソン＝デイビス（左足首の捻挫、週単位の離脱継続）、カワイ・レナード（左膝の手術、少なくとも2か月離脱）は欠場を続ける。公式レポートにリチャードソン、ポエルトル、バトルの復帰見通しは示されていない。",
+      "summaryEn": "Magic guard Jase Richardson (concussion protocol) has been downgraded from questionable to out for Saturday's game against the Raptors (Sunday JST), per the NBA's official injury report (11:45 a.m. ET edition, Dec. 26). Raptors center Jakob Poeltl (right oblique strain) and forward Jamison Battle (left ankle sprain) remain questionable, while Scottie Barnes (right knee strain; earliest return Dec. 28 vs. the Pelicans), Trayce Jackson-Davis (left ankle sprain; week-to-week) and Kawhi Leonard (left knee surgery; out at least two months) remain out. The official report does not give a return outlook for Richardson, Poeltl or Battle.",
+      "roomHeads": {
+        "TOR": "ヤコブ・ポエルトルとジェイミソン・バトル、27日（日）マジック戦は出場微妙へ格上げ　右腹斜筋の肉離れ／左足首の捻挫、スコッティ・バーンズ（右膝の肉離れに表記変更）ら3人は欠場継続",
+        "ORL": "ジェイス・リチャードソン、27日（日）ラプターズ戦は欠場へ格下げ　脳震盪プロトコル"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jakob Poeltl and Jamison Battle upgraded to questionable Saturday at Magic; Scottie Barnes (right knee now listed as strain) and two others remain out",
+        "ORL": "Jase Richardson downgraded to out Sunday vs. Raptors in concussion protocol"
+      }
+    },
+    {
+      "id": "gh-20261227-fox-keldon-johnson-inactive-next-few-games",
+      "level": "reported",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディアロン・フォックスとケルドン・ジョンソン、右ハムストリングの肉離れで今後数試合も欠場へ　ミッチ・ジョンソンHCは復帰時期を明言せず",
+      "headlineEn": "De'Aaron Fox and Keldon Johnson to remain inactive for next few Spurs games with right hamstring strains; Mitch Johnson uncertain on return timing",
+      "date": "2026-12-27",
+      "time": "01:08",
+      "ts": "2026-12-27T01:08:06+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-wembanyama-fox-johnson-vanvleet.html",
+      "reporter": "Jared Weiss",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "スパーズのディアロン・フォックスとケルドン・ジョンソンは、今後数試合も出場しない見通しだと報じられた。ミッチ・ジョンソンHCは、2人がいつ復帰できるか分からないとしている。2人とも右ハムストリングの肉離れを抱えている。",
+      "summaryEn": "Spurs guard De'Aaron Fox and forward Keldon Johnson will remain inactive for the next few games, according to the report. Head coach Mitch Johnson is uncertain when either player might return. Both are dealing with right hamstring strains."
+    },
+    {
       "id": "gh-20261227-gossip-trey-murphy-fears-celebration",
       "level": "gossip",
       "teams": [
@@ -16,6 +201,180 @@
       "sourceName": "HITC",
       "url": "https://www.hitc.com/obnoxious-teammate-nba-fans-think-trey-murphy-iii-mocking-jeremiah-fears-is-proof-they-had-beef/",
       "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-angel-reese-clapback",
+      "level": "gossip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "エンジェル・リース、批判コメントに「オールスター3回、オールWNBA、DPOY」と実績並べて即反撃",
+      "headlineEn": "Angel Reese claps back at critic: \"3x All-Star, All-WNBA and DPOY\"",
+      "summary": "背番号5の選手を紹介する動画で実力を疑問視されたリースは、自身の実績を並べて反撃し、相手はすぐに撤回した。前日はマジック戦でウェンデル・カーターJr.を応援し、背番号34入りのバッグ姿を投稿していた。",
+      "summaryEn": "Questioned in the comments of a No. 5 jersey video, Reese listed her honors in reply and the critic quickly backtracked. The day before, she had cheered on Wendell Carter Jr. at the Magic game with a sparkling No. 34 handbag.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T15:30:42+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/us/wnba/news-yeah-i-m-super-a-angel-reese-makes-fan-eat-crow-immediately-with-loaded-resume-flex",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-michael-porter-jr-unfried-food",
+      "level": "gossip",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マイケル・ポーターJr.、移籍先ニューオーリンズで「揚げ物じゃない食べ物が見つからない」と本音　ファンから総ツッコミ",
+      "headlineEn": "Michael Porter Jr. says he can't find unfried food in New Orleans, drawing fan backlash",
+      "summary": "シーズン途中のトレードで専属シェフもいなくなり、Uber Eatsで「揚げていない食べ物」を探すのが一番の適応の難しさだと語った。地元ファンからは「一番ダサい言い訳」など厳しい反応が相次いだ。",
+      "summaryEn": "Porter said losing his chef after the midseason trade and hunting for unfried food on Uber Eats has been his hardest adjustment. Fans fired back, calling it the lamest excuse ever.",
+      "date": "2026-12-27",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/nba-fans-torch-michael-porter-jr-complaining-new-orleans-life/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-jalen-williams-bape-tease",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイレン・ウィリアムズ、BAPEコラボスニーカーを前に復帰時期を笑ってはぐらかす　「今年プレーするかツアーか分からないでしょ」",
+      "headlineEn": "Jalen Williams playfully teases fans about his return in front of his BAPE sneakers",
+      "summary": "カスタムBAPEスニーカーを前にした動画で、今季プレーするのかツアーに出るのか周囲が分からないのが面白いと笑った。今季復帰するか直接聞かれても否定はしなかった。",
+      "summaryEn": "In a video behind his custom BAPE sneakers, Williams joked that nobody knows if he means playing this year or going on tour. Asked directly about returning this season, he did not say no.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T11:38:38+09:00",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/oklahoma-city-thunder/thunder-jalen-williams-potential-injury-return/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-ryan-dunn-exits-mavericks-left-ankle",
+      "level": "reported",
+      "teams": [
+        "PHX"
+      ],
+      "headline": "ライアン・ダン、マーベリックス戦で左足首を痛めて一時退場も試合に復帰",
+      "headlineEn": "Ryan Dunn returns to Saturday game vs. Mavericks after exiting with left ankle injury",
+      "date": "2026-12-27",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-news-returns-to-saturdays-game-545665",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンズのライアン・ダンは米土曜（日本時間27日日曜）のマーベリックス戦で左足首を痛めて大きく足を引きずりながらロッカールームへ下がったが、その後試合に復帰したと中継で伝えられた。診断の詳細は未発表。",
+      "summaryEn": "Suns forward Ryan Dunn exited Saturday's game against the Mavericks (Sunday JST) and limped badly to the locker room with a left ankle injury, but later returned to the game, per the broadcast. No diagnosis details have been announced.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/ryan-dunn-injury-injures-ankle-vs-dallas-545659"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261227-gossip-trae-young-beverley-beef",
+      "level": "gossip",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "トレイ・ヤング、ジャ・モラントとの比較を振ったパトリック・ビバリーに「サイドラインから見てろ」と舌戦再燃",
+      "headlineEn": "Trae Young fires back at Patrick Beverley over Ja Morant comparison",
+      "summary": "パトリック・ビバリーがXでトレイ・ヤングとジャ・モラントのどちらを取るか問い、モラントを選ぶと、ヤングは「数千ドル目当てに名前を出し続けるな。サイドラインから見ていろ」と反撃した。ビバリーも「勝利に影響を与えていない。9年で監督6人だ」と言い返し、2025年からの舌戦が再燃した。",
+      "summaryEn": "Patrick Beverley asked on X whether fans would take Trae Young or Ja Morant and picked Morant, prompting Young to tell him to stop using his name for a few thousand dollars and watch from the sidelines. Beverley shot back that Young does not impact winning, reigniting their feud from 2025.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T11:15:40+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-me-brodie-don-t-give-af-this-trae-young-beefs-with-ex-nba-guard-after-being-dragged-into-ja-morant-debate",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-draymond-green-awful-post",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、トレード論じるファンに本音「正直、俺がめちゃくちゃひどい。でも良くなる」",
+      "headlineEn": "Draymond Green admits he's been 'f--king awful' in reply to fan",
+      "summary": "クリスマスのナゲッツ戦に敗れた翌日、ドレイモンド・グリーンはトレードの可能性を示唆したファンに対しThreadsで「間違いなく俺のせいだ。でももっと良くプレーする。真実は真実だ。めちゃくちゃひどかった」と率直に認めた。",
+      "summaryEn": "A day after the Christmas loss to Denver, Draymond Green replied on Threads to a fan suggesting a trade, admitting it had been on him and that he had been 'f--king awful,' while vowing to play better.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T10:41:43+09:00",
+      "sourceName": "NBC Sports Bay Area",
+      "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/draymond-green-awful-post-slump/1990978/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-deaaron-fox-groceries",
+      "level": "gossip",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ディアロン・フォックス、サンアントニオのスーパーで買い物客の食料品3万5000ドル分を肩代わり",
+      "headlineEn": "De'Aaron Fox covers $35,000 in groceries for San Antonio shoppers",
+      "summary": "ディアロン・フォックスは自身の財団とスーパーのH-E-Bと連携し、サンアントニオ東部の店舗で買い物客の食料品計3万5000ドル分を負担した。妻や子どもたちと店を訪れ、自ら袋詰めを手伝い、写真撮影にも応じて家族にメリークリスマスと声をかけた。",
+      "summaryEn": "De'Aaron Fox partnered with his foundation and H-E-B to cover $35,000 in groceries for shoppers at an East Side San Antonio store. He visited with his wife and children, helped bag groceries, posed for photos and wished families a Merry Christmas.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T05:44:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/san-antonio-spurs/deaaron-fox-foundation-35000-san-antonio-groceries",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-jaylen-brown-nike-spy",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジェイレン・ブラウン、ナイキ用品で現れたタッコ・フォールを「ナイキのスパイ」とからかう　ANTAイベントで笑いの応酬",
+      "headlineEn": "Jaylen Brown teases Tacko Fall as a 'Nike spy' at ANTA event",
+      "summary": "ジェイレン・ブラウンはANTAの店舗イベントにナイキ用品を身に着けて現れたチームメートのタッコ・フォールを「ナイキのスパイ」と笑ってからかった。フォールは「ジム用の格好だ」と返し、2人のやり取りは終始和やかなものだったという。",
+      "summaryEn": "Jaylen Brown jokingly called teammate Tacko Fall a 'Nike spy' after Fall showed up at an ANTA event in Nike gear. Fall replied he was wearing gym gear, and the exchange stayed playful.",
+      "date": "2026-12-27",
+      "ts": "2026-12-27T20:30:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-hes-a-spy-for-nike-jaylen-brown-makes-hilarious-accusation-against-philadelphia-sixers-teammate-tacko-fall/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-jokic-derozan-absence",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ニコラ・ヨキッチ、チームを離れたデマー・デローザンに「悲しい。でも彼の決断だ」　まだ話していないと明かす",
+      "headlineEn": "Nikola Jokic on DeMar DeRozan's absence: 'I'm sad, but that's his decision'",
+      "summary": "ニコラ・ヨキッチは、試合途中で退いてチームから離れているデマー・デローザンについて「まだ話していない。悲しいが、彼の決断だ」と語った。復帰については「自分ではなく、彼かフロントが決めること」としつつ、偉大な選手だと称えた。",
+      "summaryEn": "Nikola Jokic said he has not yet spoken with DeMar DeRozan since DeRozan stepped away from the team, adding that he is sad but it is DeRozan's decision. Jokic said a return is up to DeRozan or the front office, while still calling him a great player.",
+      "date": "2026-12-27",
+      "sourceName": "Sports Illustrated",
+      "url": "https://www.si.com/nba/nuggets/onsi/nikola-jokic-addresses-demar-derozan-absence-from-nuggets",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261227-gossip-teague-brown-tunnel-vision",
+      "level": "gossip",
+      "teams": [
+        "BOS",
+        "PHI"
+      ],
+      "headline": "ジェフ・ティーグ、元同僚ジェイレン・ブラウンを本音告白「視野が狭くてパスしない。ジェイソン・テイタムが下がると『俺の番だ』」",
+      "headlineEn": "Jeff Teague on ex-teammate Jaylen Brown: 'Tunnel vision, he doesn't want to pass'",
+      "summary": "ジェフ・ティーグはセルティックス時代の同僚ジェイレン・ブラウンについて、視野が狭くパスしたがらなかったと振り返った。悪いチームメートではなかったとしつつ、ジェイソン・テイタムがベンチに下がると「俺の番だ」という姿勢だったと明かした。",
+      "summaryEn": "Jeff Teague recalled that former Celtics teammate Jaylen Brown had tunnel vision and did not want to pass. Teague stressed Brown was not a bad teammate, but said Brown treated Jayson Tatum's rest minutes as 'my turn.'",
+      "date": "2026-12-27",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/27/jeff-teague-on-playing-with-jaylen-brown-he-just-got-tunnel-vision-bro-doesn-t/93386346007/",
+      "genre": "舞台裏",
       "top": false
     },
     {
