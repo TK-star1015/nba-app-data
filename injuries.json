@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T09:00:00+09:00",
- "edition": "2026-12-28_07_00PM",
+ "updatedAt": "2026-12-29T10:00:00+09:00",
+ "edition": "2026-12-28_08_00PM",
  "teams": {
   "TOR": [
    {
@@ -144,8 +144,8 @@
     "name": "アンソニー・エドワーズ",
     "nameEn": "Anthony Edwards",
     "status": "Out",
-    "reason": "Right Knee",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2026-12-29",
     "outlook": "右膝の負傷から1月中旬〜下旬の復帰見込み（12月17日、Shams Charania記者）、復帰は1月18日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back in mid-to-late January from a knee injury (Shams Charania, Dec. 17); expected back around Jan. 18 (ESPN estimate)"
@@ -456,8 +456,8 @@
     "name": "ゴガ・ビターゼ",
     "nameEn": "Goga Bitadze",
     "status": "Out",
-    "reason": "Left Ruptured pectoral tendon",
-    "reasonJa": "左大胸筋腱断裂",
+    "reason": "Left Ruptured pectoral",
+    "reasonJa": "左大胸筋断裂",
     "lastSeen": "2026-12-29",
     "outlook": "左大胸筋腱断裂で今季残りは欠場の見通し（12月21日、マイケル・スコット記者）",
     "outlookEn": "Expected to miss the rest of the season with a ruptured left pectoral tendon (Michael Scotto, Dec. 21)"
@@ -476,8 +476,8 @@
     "name": "ジョナサン・アイザック",
     "nameEn": "Jonathan Isaac",
     "status": "Out",
-    "reason": "Left Knee Injury",
-    "reasonJa": "左膝の負傷",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
     "lastSeen": "2026-12-29"
    },
    {
@@ -804,8 +804,8 @@
     "name": "GGジャクソン",
     "nameEn": "GG Jackson",
     "status": "Out",
-    "reason": "Left 5th Metatarsal",
-    "reasonJa": "左第5中足骨の負傷",
+    "reason": "Left 5th Metatarsal Fracture",
+    "reasonJa": "左第5中足骨の骨折",
     "lastSeen": "2026-12-29",
     "outlook": "左足の手術で、再評価は約3か月後の2月中旬頃の見通し",
     "outlookEn": "To be re-evaluated in mid-February, about three months after left foot surgery"
@@ -885,6 +885,130 @@
     "lastSeen": "2026-12-22"
    }
   ],
+  "POR": [
+   {
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
+    "status": "Out",
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2026-12-29",
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
+   },
+   {
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
+    "status": "Out",
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2026-12-29",
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
+   },
+   {
+    "name": "デイミアン・リラード",
+    "nameEn": "Damian Lillard",
+    "status": "Questionable",
+    "reason": "Right Calf Injury Management",
+    "reasonJa": "右ふくらはぎの負傷（経過観察）",
+    "lastSeen": "2026-12-29",
+    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
+    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "ドノバン・クリンガン",
+    "nameEn": "Donovan Clingan",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-29"
+   }
+  ],
+  "PHI": [
+   {
+    "name": "アリエル・ハクポーティ",
+    "nameEn": "Ariel Hukporti",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Rupture / Tear",
+    "reasonJa": "右アキレス腱の断裂",
+    "lastSeen": "2026-12-29",
+    "outlook": "右アキレス腱断裂で今季絶望",
+    "outlookEn": "Out for the season with a ruptured right Achilles"
+   },
+   {
+    "name": "ジョエル・エンビード",
+    "nameEn": "Joel Embiid",
+    "status": "Questionable",
+    "reason": "Left Ankle Sprain/Bone Bruise Injury Management",
+    "reasonJa": "左足首の捻挫・骨挫傷（経過観察）",
+    "lastSeen": "2026-12-29",
+    "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場していたが、12月27日クリッパーズ戦は出場微妙から出場可能へ格上げされ復帰へ（NBA公式レポート）",
+    "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
+   },
+   {
+    "name": "レブロン・ジェームズ",
+    "nameEn": "LeBron James",
+    "status": "Questionable",
+    "reason": "Low Back/Sciatica Management",
+    "reasonJa": "腰・坐骨神経痛（経過観察）",
+    "lastSeen": "2026-12-29"
+   }
+  ],
+  "SAC": [
+   {
+    "name": "ベン・シモンズ",
+    "nameEn": "Ben Simmons",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
+    "lastSeen": "2026-12-29",
+    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
+    "outlookEn": "Out for the season after right Achilles surgery"
+   },
+   {
+    "name": "キーガン・マレー",
+    "nameEn": "Keegan Murray",
+    "status": "Out",
+    "reason": "Left Ankle Injury Management",
+    "reasonJa": "左足首の負傷（経過観察）",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "リーキー・ブラック",
+    "nameEn": "Leaky Black",
+    "status": "Out",
+    "reason": "Left Plantar Fasciitis",
+    "reasonJa": "左足底筋膜炎",
+    "lastSeen": "2026-12-29"
+   }
+  ],
+  "LAL": [
+   {
+    "name": "ブロニー・ジェームズ",
+    "nameEn": "Bronny James",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-20"
+   },
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Out",
+    "reason": "Right Hip Contusion",
+    "reasonJa": "右股関節の打撲",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "ルカ・ドンチッチ",
+    "nameEn": "Luka Doncic",
+    "status": "Questionable",
+    "reason": "Right Quadriceps Contusion",
+    "reasonJa": "右大腿四頭筋の打撲",
+    "lastSeen": "2026-12-29"
+   }
+  ],
   "NYK": [
    {
     "name": "マイルズ・マクブライド",
@@ -928,34 +1052,6 @@
     "status": "Out",
     "reason": "Right Foot / Heel Injury Management",
     "reasonJa": "右足／かかとの負傷（経過観察）",
-    "lastSeen": "2026-12-28"
-   }
-  ],
-  "SAC": [
-   {
-    "name": "ベン・シモンズ",
-    "nameEn": "Ben Simmons",
-    "status": "Out",
-    "reason": "Right Achilles Tendon Repair / Surgery",
-    "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2026-12-28",
-    "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
-    "outlookEn": "Out for the season after right Achilles surgery"
-   },
-   {
-    "name": "キーガン・マレー",
-    "nameEn": "Keegan Murray",
-    "status": "Out",
-    "reason": "Left Ankle Injury Management",
-    "reasonJa": "左足首の負傷（経過観察）",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "リーキー・ブラック",
-    "nameEn": "Leaky Black",
-    "status": "Out",
-    "reason": "Left Ankle Soreness",
-    "reasonJa": "左足首の痛み",
     "lastSeen": "2026-12-28"
    }
   ],
@@ -1007,38 +1103,6 @@
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
    }
   ],
-  "POR": [
-   {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Out",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-28",
-    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
-    "name": "シェイドン・シャープ",
-    "nameEn": "Shaedon Sharpe",
-    "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-28",
-    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
-    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
-   },
-   {
-    "name": "ビト・クレイチ",
-    "nameEn": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-28",
-    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
-    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   }
-  ],
   "DET": [
    {
     "name": "ケイド・カニングハム",
@@ -1084,52 +1148,6 @@
     "status": "Out",
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-28"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "ブロニー・ジェームズ",
-    "nameEn": "Bronny James",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-20"
-   },
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Right Hip Contusion",
-    "reasonJa": "右股関節の打撲",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Out",
-    "reason": "Right Quadriceps Contusion",
-    "reasonJa": "右大腿四頭筋の打撲",
-    "lastSeen": "2026-12-28"
-   }
-  ],
-  "PHI": [
-   {
-    "name": "アリエル・ハクポーティ",
-    "nameEn": "Ariel Hukporti",
-    "status": "Out",
-    "reason": "Right Achilles Tendon Rupture / Tear",
-    "reasonJa": "右アキレス腱の断裂",
-    "lastSeen": "2026-12-28",
-    "outlook": "右アキレス腱断裂で今季絶望",
-    "outlookEn": "Out for the season with a ruptured right Achilles"
-   },
-   {
-    "name": "レブロン・ジェームズ",
-    "nameEn": "LeBron James",
-    "status": "Out",
-    "reason": "Low Back/Sciatica Management",
-    "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-28"
    }
   ],
