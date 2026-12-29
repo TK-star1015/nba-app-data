@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "03:00",
+   "ts": "2026-12-30T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-ryan-rollins-out-thunder-lumbar-spine-spasm",
+   "teams": [
+    "MIL"
+   ],
+   "headline": "ライアン・ロリンズ、30日（水）サンダー戦は欠場へ　腰椎のけいれん",
+   "headlineEn": "Ryan Rollins ruled out Tuesday at Thunder with lumbar spine spasm",
+   "summary": "バックスのライアン・ロリンズは腰椎のけいれんのため、米火曜（日本時間30日水曜）のサンダー戦を欠場する（NBA公式インジャリーレポート米東部時間12月29日午後1時版）。最新版で新たに欠場として掲載された。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Milwaukee Bucks guard Ryan Rollins will miss Tuesday's game at the Thunder (Wednesday JST) with a lumbar spine spasm, according to the NBA's official injury report (1:00 p.m. ET edition, Dec. 29). He was newly listed as out in the latest edition, with no return timetable given.",
+   "roomHeads": {
+    "MIL": "ライアン・ロリンズ、30日（水）サンダー戦は欠場へ　腰椎のけいれん"
+   },
+   "roomHeadsEn": {
+    "MIL": "Ryan Rollins ruled out Tuesday at Thunder with lumbar spine spasm"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "03:00",
+   "ts": "2026-12-30T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_01_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-jaylen-brown-questionable-kings-left-hamstring",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウン、30日（水）キングス戦は出場微妙へ　左ハムストリングの負傷管理",
+   "headlineEn": "Jaylen Brown questionable Tuesday at Kings with left hamstring injury management",
+   "summary": "76ersのジェイレン・ブラウンは左ハムストリングの負傷管理のため、米火曜（日本時間30日水曜）のキングス戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月29日午後1時版）。同じ76ersのレブロン・ジェームズは腰・坐骨神経痛で出場微妙のままとなっている。",
+   "summaryEn": "Philadelphia 76ers forward Jaylen Brown has been added as questionable for Tuesday's game at the Kings (Wednesday JST) due to left hamstring injury management, according to the NBA's official injury report (1:00 p.m. ET edition, Dec. 29). LeBron James remains questionable for Philadelphia with low back/sciatica.",
+   "roomHeads": {
+    "PHI": "ジェイレン・ブラウン、30日（水）キングス戦は出場微妙へ　左ハムストリングの負傷管理"
+   },
+   "roomHeadsEn": {
+    "PHI": "Jaylen Brown questionable Tuesday at Kings with left hamstring injury management"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "02:45",
    "ts": "2026-12-30T02:45:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3792,6 +3842,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T02:50:12+09:00",
+ "updatedAt": "2026-12-30T03:10:13+09:00",
  "version": 1
 };
