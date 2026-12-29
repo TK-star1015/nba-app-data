@@ -3884,6 +3884,56 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261229-gossip-jokic-demon-question",
+      "level": "gossip",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "ニコラ・ヨキッチ、試合後に「悪魔に人生を繰り返せと言われたら」と哲学質問　「同じ間違いも含めて、もう一度やる」",
+      "headlineEn": "Nikola Jokic gets a Nietzsche 'demon' question after a game: 'I would do the same thing again, mistakes and all'",
+      "summary": "謎の記者が前日にジャマール・マレーへ「体と魂、強いのはどっち」と聞いて話題になったばかり。翌日はヨキッチにニーチェの永劫回帰をぶつけ、ヨキッチは「質問は何？」と困惑しつつ「同じことをもう一度やる。間違いから学ぶ」と真面目に答えた。",
+      "summaryEn": "A mystery reporter who had just gone viral asking Jamal Murray whether his body or soul was stronger followed up by putting Nietzsche's eternal recurrence to Jokic. After asking what the question was, Jokic answered seriously that he would do it all again and learn from his mistakes.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T21:34:26+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/reporter-shocks-nikola-jokic-with-another-crazy-question",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261229-gossip-shaq-surprise-visit-montana",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、「シャックから届いた」と母が嘘をついた自閉症の少年宅へ本人がサプライズ訪問　少年は5回ハグ",
+      "headlineEn": "Shaquille O'Neal surprises autistic boy whose mom lied that his gift came from Shaq; the boy hugged him five times",
+      "summary": "言葉を話さない自閉症の息子モンタナが言うことを聞くのは「シャックに電話するよ」と言った時だけという母親が、クリスマスのシャックのボールを「本人から届いた」と伝えた動画が拡散。本人が自宅に現れ、母親は「息子はシャックを5回ハグした」と明かした。",
+      "summaryEn": "A mother whose nonverbal autistic son Montana only listens when she threatens to call Shaq told him his Christmas Shaq basketball came from O'Neal himself, and the video spread. O'Neal then showed up at their home, and the mother said Montana hugged him five times.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T20:40:00+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-shaquille-oneal-turns-moms-white-lie-into-reality-with-surprise-visit-to-her-autistic-son-who-adores-him/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261229-gossip-randle-vibe-killer",
+      "level": "gossip",
+      "teams": [
+        "BKN",
+        "LAL"
+      ],
+      "headline": "ジュリアス・ランドルは「ロッカーの雰囲気を壊す男」　レイカーズ担当記者が古巣復帰に強い反対",
+      "headlineEn": "Julius Randle called a 'vibe killer' in the locker room as Lakers reporter strongly opposes a reunion",
+      "summary": "レイカーズ担当のヨヴァン・ブーハ記者は、ランドルが去った後にニックスもティンバーウルブズも良くなったと指摘。「ミネソタではコーチ陣も選手も、ランドルはロッカーの雰囲気を壊す存在だったと暗に伝えている」と語り、復帰案に反対した。",
+      "summaryEn": "Lakers reporter Jovan Buha noted that both the Knicks and Timberwolves improved after Randle left. He said Minnesota's coaches and players have been telegraphing that Randle was a vibe killer in the locker room, and opposed a Lakers reunion.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T22:01:15+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/a_vibe_killer_lakers_get_stern_warning_against_chasing_former_knicks_star_to_help_luka_doncic/s1_17730_44773038",
+      "genre": "舞台裏",
+      "top": false
     }
   ],
   "retracted": [
@@ -3944,6 +3994,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T05:06:06.435587+09:00",
+  "updatedAt": "2026-12-30T05:24:06.702696+09:00",
   "version": 1
 };
