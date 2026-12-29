@@ -417,7 +417,7 @@ window.NBA_FEED = {
    "related": [
     {
      "label": "ESPN",
-     "url": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain"
+     "url": "https://www.espn.com/nba/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain"
     }
    ]
   },
