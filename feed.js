@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261230-wizards-expand-davis-deal-green-porzingis-shams",
+      "level": "rumor",
+      "teams": [
+        "WAS",
+        "GSW"
+      ],
+      "headline": "ウィザーズ、ドレイモンド・グリーン／クリスタプス・ポルジンギスの再移籍も含めデイビス取引の拡大を本格協議へ",
+      "headlineEn": "Wizards expected to hold serious discussions on expanding Anthony Davis deal involving Draymond Green and Kristaps Porzingis",
+      "date": "2026-12-30",
+      "time": "03:43",
+      "ts": "2026-12-30T03:43:46+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/shams-wizards-acquire-draymond-green-in-ad-trade",
+      "reporter": "Shams Charania",
+      "category": "トレード",
+      "top": false,
+      "summary": "アンソニー・デイビスのウォリアーズ移籍合意に伴い、ウィザーズは見返りとして獲得するドレイモンド・グリーンと、満了が近いクリスタプス・ポルジンギスの契約を活用し、取引を拡大する可能性について本格的に協議する見通しだとESPNのShams Charaniaが伝えた。拡大の具体的な相手や条件は示されておらず、合意した話ではない。",
+      "summaryEn": "Following the agreed Anthony Davis trade to Golden State, the Wizards are expected to hold serious discussions about expanding the deal using Draymond Green and Kristaps Porzingis' near-expiring salary, ESPN's Shams Charania reports. No specific partner or terms have been reported, and nothing has been agreed."
+    },
+    {
       "id": "gh-20261230-anthony-davis-traded-warriors-draymond-green-porzingis-moody",
       "level": "reported",
       "teams": [
@@ -17,8 +37,8 @@ window.NBA_FEED = {
       "reporter": "Shams Charania",
       "category": "トレード",
       "top": true,
-      "summary": "ウィザーズとウォリアーズが、アンソニー・デイビスをゴールデンステートへ送る大型トレードで合意したとESPNのShams Charaniaが報じた。見返りとしてドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーの3選手と、無保護の2032年1巡目指名権がワシントンへ移る。公式発表はまだ出ていない。なお、トレード成立前にティンバーウルブズもデイビス獲得の可能性を探っていたとMichael Scotto記者が伝えた。",
-      "summaryEn": "The Wizards and Warriors have agreed on a blockbuster trade sending Anthony Davis to Golden State, ESPN's Shams Charania reports. Washington receives Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. No official announcement has been made yet. Michael Scotto also reported that the Timberwolves had explored trading for Davis before the deal.",
+      "summary": "ウィザーズとウォリアーズが、アンソニー・デイビスをゴールデンステートへ送る大型トレードで合意したとESPNのShams Charaniaが報じた。見返りとしてドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーの3選手と、無保護の2032年1巡目指名権がワシントンへ移る。公式発表はまだ出ていない。なお、トレード成立前にティンバーウルブズもデイビス獲得の可能性を探っていたとMichael Scotto記者が伝えた。ウォリアーズはデイビスと新契約を結ぶ意向だとChris Haynes記者が伝えたが、合意には至っていない。",
+      "summaryEn": "The Wizards and Warriors have agreed on a blockbuster trade sending Anthony Davis to Golden State, ESPN's Shams Charania reports. Washington receives Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. No official announcement has been made yet. Michael Scotto also reported that the Timberwolves had explored trading for Davis before the deal. Chris Haynes reports Golden State intends to work on a new deal with Davis, though no agreement has been reached.",
       "related": [
         {
           "label": "Bluesky",
@@ -3895,6 +3915,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T03:35:56.169254+09:00",
+  "updatedAt": "2026-12-30T04:06:46.173175+09:00",
   "version": 1
 };
