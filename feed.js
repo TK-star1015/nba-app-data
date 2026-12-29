@@ -1,6 +1,31 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261230-coby-white-groin-reevaluated-two-weeks-knueppel-contact",
+      "level": "reported",
+      "teams": [
+        "CHA"
+      ],
+      "headline": "コービー・ホワイト、左鼠径部の肉離れで2週間後に再評価　コン・カニップルは接触を伴う練習を開始",
+      "headlineEn": "Coby White to be re-evaluated in two weeks with left groin strain; Kon Knueppel begins contact work",
+      "date": "2026-12-30",
+      "time": "04:26",
+      "ts": "2026-12-30T04:26:03+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/coby-white-groin-to-miss-two-weeks",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ホーネッツは、コービー・ホワイトが24日（木）のマジック戦で負った左鼠径部の肉離れと診断され、2週間後に再評価を受けると発表した。あわせて、左ハムストリングの肉離れから回復中のコン・カニップルは個人練習の強度を上げ、接触を伴う練習とチーム活動を開始したと伝えた。",
+      "summaryEn": "The Hornets said Coby White has been diagnosed with a left groin strain suffered in Wednesday's win at Orlando and will be re-evaluated in two weeks. Charlotte also said Kon Knueppel, recovering from a left hamstring strain, has increased his individual workout intensity and begun contact and group activity.",
+      "related": [
+        {
+          "label": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/29/kon-knueppel-charlotte-hornets-injury-progressed-rehab-left-hamstring-strain/93413138007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261230-wizards-expand-davis-deal-green-porzingis-shams",
       "level": "rumor",
       "teams": [
@@ -3915,6 +3940,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T04:06:46.173175+09:00",
+  "updatedAt": "2026-12-30T04:50:59.372325+09:00",
   "version": 1
 };
