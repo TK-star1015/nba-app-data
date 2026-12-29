@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "06:00",
+   "ts": "2026-12-30T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261230-damian-lillard-available-nets-right-calf-management",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、30日（水）ネッツ戦は出場可能へ格上げ　右ふくらはぎの負傷管理",
+   "headlineEn": "Damian Lillard upgraded to available Tuesday vs. Nets, right calf injury management",
+   "summary": "ブレイザーズのデイミアン・リラードは右ふくらはぎの負傷管理のため出場微妙（クエスチョナブル）とされていたが、米火曜（日本時間30日水曜）のネッツ戦について出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後4時版）。",
+   "summaryEn": "Portland Trail Blazers guard Damian Lillard, previously questionable with right calf injury management, has been upgraded to available for Tuesday's game against the Nets (Wednesday JST), according to the NBA's official injury report (4:00 p.m. ET edition, Dec. 29).",
+   "roomHeads": {
+    "POR": "デイミアン・リラード、30日（水）ネッツ戦は出場可能へ格上げ　右ふくらはぎの負傷管理"
+   },
+   "roomHeadsEn": {
+    "POR": "Damian Lillard upgraded to available Tuesday vs. Nets, right calf injury management"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "06:00",
+   "ts": "2026-12-30T06:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-jaylen-brown-out-kings-left-hamstring-management",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジェイレン・ブラウン、30日（水）キングス戦は欠場へ格下げ　左ハムストリングの負傷管理",
+   "headlineEn": "Jaylen Brown downgraded to out Tuesday at Kings, left hamstring injury management",
+   "summary": "76ersのジェイレン・ブラウンは左ハムストリングの負傷管理のため、米火曜（日本時間30日水曜）のキングス戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月29日午後4時版）。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Philadelphia 76ers forward Jaylen Brown has been downgraded from questionable to out for Tuesday's game at the Kings (Wednesday JST) due to left hamstring injury management, according to the NBA's official injury report (4:00 p.m. ET edition, Dec. 29). No return timetable was given in the report.",
+   "roomHeads": {
+    "PHI": "ジェイレン・ブラウン、30日（水）キングス戦は欠場へ格下げ　左ハムストリングの負傷管理"
+   },
+   "roomHeadsEn": {
+    "PHI": "Jaylen Brown downgraded to out Tuesday at Kings, left hamstring injury management"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "05:30",
    "ts": "2026-12-30T05:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3764,6 +3814,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T05:35:02+09:00",
+ "updatedAt": "2026-12-30T06:05:59+09:00",
  "version": 1
 };
