@@ -2,6 +2,74 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261227-cooper-flagg-youngest-40-points-15-assists",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、41得点・15アシストでNBA史上最年少の40得点＆15アシスト達成　マーベリックスはサンズに勝利",
+      "headlineEn": "Cooper Flagg becomes youngest in NBA history with 40 points and 15 assists in a game, leading Mavericks past Suns",
+      "date": "2026-12-27",
+      "time": "13:07",
+      "ts": "2026-12-27T13:07:59+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "クーパー・フラッグはサンズ戦で41得点・6リバウンド・15アシストを記録し、1試合で40得点以上と15アシスト以上を同時に達成したNBA史上最年少の選手となった。マーベリックスは117対109でサンズに勝利した。",
+      "summaryEn": "Cooper Flagg recorded 41 points, six rebounds and 15 assists against the Suns, becoming the youngest player in NBA history with at least 40 points and 15 assists in a game. The Mavericks beat the Suns 117-109."
+    },
+    {
+      "id": "gh-20261227-michael-porter-jr-noncommittal-pelicans-fa-future-scotto",
+      "level": "rumor",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "マイケル・ポーターJr.、ペリカンズでのFAの将来は明言せず「一日一日、チームの化学反応を見ながら」",
+      "headlineEn": "Michael Porter Jr. noncommittal on Pelicans free-agency future, taking it day by day",
+      "date": "2026-12-27",
+      "time": "12:10",
+      "ts": "2026-12-27T12:10:01+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5mnmdfl6k2p",
+      "reporter": "Michael Scotto",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "マイケル・ポーターJr.は、ペリカンズでのフリーエージェントとしての将来について明言を避けた。一日一日、グループが化学反応を生めるかを見ながら進めるとし、今はチームの結束を高めることに集中していると語った。",
+      "summaryEn": "Michael Porter Jr. was noncommittal about his free-agency future with the Pelicans. He said the team is taking it day by day to see if the group can develop chemistry, and that the focus right now is on gelling better as a group."
+    },
+    {
+      "id": "gh-20261225-jazz-sign-chucky-hepburn-two-way-scotto",
+      "level": "official",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャズ、チャッキー・ヘップバーンとツーウェイ契約を公式発表　昨季Gリーグで平均12.4得点・8.6アシスト",
+      "headlineEn": "Jazz officially sign Chucky Hepburn to two-way deal",
+      "date": "2026-12-27",
+      "time": "11:58",
+      "ts": "2026-12-27T11:58:52+09:00",
+      "sourceName": "NBA公式",
+      "url": "https://www.nba.com/players/transactions",
+      "category": "契約",
+      "top": false,
+      "minor": true,
+      "summary": "ユタ・ジャズがチャッキー・ヘップバーンとツーウェイ契約を結んだことが、NBA公式トランザクション記録で確認された（米12月26日付）。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録したが、今季はプレシーズンのハムストリング負傷でまだ出場しておらず、復帰が近づいていると報じられている。",
+      "summaryEn": "The Utah Jazz signing Chucky Hepburn to a two-way contract has been confirmed in the NBA official transactions record (dated Dec. 26 ET). Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season, but has yet to play this season after a preseason hamstring injury and is reportedly nearing a return.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html"
+        },
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gxmwhye22m"
+        }
+      ]
+    },
+    {
       "id": "gh-20261227-john-collins-will-not-return-bulls-left-ankle-sprain",
       "level": "reported",
       "teams": [
