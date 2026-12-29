@@ -738,18 +738,18 @@
    "teams": [
     "GSW"
    ],
-   "headline": "ステフィン・カリー、右膝を過伸展し29日（火）サンズ戦は欠場へ　MRI検査予定とカーHC",
-   "headlineEn": "Stephen Curry hyperextended right knee, ruled out for Monday's game vs. Suns; MRI scheduled",
-   "date": "2026-12-28",
-   "time": "13:22",
-   "ts": "2026-12-28T13:22:19+09:00",
+   "headline": "ステフィン・カリー、右膝は骨挫傷でデイ・トゥ・デイ　MRI・CT検査で判明、29日（火）サンズ戦は欠場",
+   "headlineEn": "Stephen Curry diagnosed with right knee bone bruise, listed day-to-day; out Monday vs. Suns",
+   "date": "2026-12-29",
+   "time": "09:35",
+   "ts": "2026-12-29T09:35:41+09:00",
    "sourceName": "X",
    "url": "https://x.com/anthonyVslater/status/2137403747714367602",
    "reporter": "Anthony Slater",
    "category": "怪我",
    "top": true,
-   "summary": "ウォリアーズのステフィン・カリーは米日曜（日本時間28日月曜）のティンバーウルブズ戦終盤に右膝を過伸展した。一度ロッカールームへ下がった後に試合へ戻ったが、試合後にスティーブ・カーHCがMRI検査を受ける予定で、29日（火）のサンズ戦には帯同せず欠場すると明かした。離脱期間はMRIの結果待ちとなっている。その後、公式インジャリーレポートでは右膝の痛みで29日（火）のサンズ戦欠場とされ、Yahoo Sportsはウォリアーズが大きな負傷は避けたと見ていると伝えた。31日（木）のロケッツ戦に出場できるかは未定とされている。",
-   "summaryEn": "Golden State Warriors star Stephen Curry hyperextended his right knee late in Sunday's game against the Timberwolves (Monday JST). He briefly went to the locker room before returning to the game, but coach Steve Kerr said afterward that Curry will undergo an MRI and will not travel for Monday's game against the Suns. His timetable depends on the MRI results. He was later listed out for Tuesday's game against the Suns with right knee soreness on the official injury report, and Yahoo Sports reported the Warriors believe he avoided a major injury. It remains unclear whether he can play Thursday against the Rockets.",
+   "summary": "ウォリアーズのステフィン・カリーは米日曜（日本時間28日月曜）のティンバーウルブズ戦終盤に右膝を過伸展し、29日（火）のサンズ戦を欠場する。ウォリアーズは米月曜、MRIとCT検査の結果、右膝の骨挫傷と診断され、状態はデイ・トゥ・デイ（日々の様子見）だと発表した。大きな負傷は避けられた形で、31日（木）のロケッツ戦に出場できるかは未定とされている。",
+   "summaryEn": "Golden State Warriors star Stephen Curry hyperextended his right knee late in Sunday's game against the Timberwolves (Monday JST) and will miss Monday's game against the Suns. On Monday, the Warriors announced that an MRI and CT scan revealed a bone bruise in his right knee and that he is considered day-to-day. He appears to have avoided a major injury, and it remains unclear whether he can play Wednesday against the Rockets.",
    "related": [
     {
      "label": "RotoWire",
@@ -762,6 +762,14 @@
     {
      "label": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-reportedly-avoids-major-knee-injury-but-will-not-play-monday-vs-suns-203650616.html"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/stephen-curry-to-undergo-mri-on-right-knee.html"
+    },
+    {
+     "label": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/stephen-curry-knee-considered-day-to-day"
     }
    ]
   },
@@ -3915,6 +3923,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T08:25:40+09:00",
+ "updatedAt": "2026-12-29T09:55:00+09:00",
  "version": 1
 }
