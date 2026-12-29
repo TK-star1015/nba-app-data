@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "07:30",
+   "ts": "2026-12-30T07:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-siakam-jarace-walker-available-clippers",
+   "teams": [
+    "IND"
+   ],
+   "headline": "パスカル・シアカムとジャレース・ウォーカー、30日（水）クリッパーズ戦はともに出場可能へ格上げ　個人的な理由／体調不良",
+   "headlineEn": "Pascal Siakam, Jarace Walker upgraded to available Tuesday vs. Clippers",
+   "summary": "ペイサーズのパスカル・シアカム（個人的な理由）とジャレース・ウォーカー（体調不良）は、米火曜（日本時間30日水曜）のクリッパーズ戦について、ともに出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後5時30分版）。",
+   "summaryEn": "Indiana Pacers forward Pascal Siakam (personal reasons) and Jarace Walker (illness) have both been upgraded from questionable to available for Tuesday's game against the Clippers (Wednesday JST), according to the NBA's official injury report (5:30 p.m. ET edition, Dec. 29).",
+   "roomHeads": {
+    "IND": "パスカル・シアカムとジャレース・ウォーカー、30日（水）クリッパーズ戦はともに出場可能へ格上げ　個人的な理由／体調不良"
+   },
+   "roomHeadsEn": {
+    "IND": "Pascal Siakam, Jarace Walker upgraded to available Tuesday vs. Clippers"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "07:15",
    "ts": "2026-12-30T07:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3962,6 +3987,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T07:19:58+09:00",
+ "updatedAt": "2026-12-30T07:35:04+09:00",
  "version": 1
 }
