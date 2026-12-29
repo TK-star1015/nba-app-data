@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "07:45",
+   "ts": "2026-12-30T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-darius-garland-out-pacers-jackson-miller-available",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ダリウス・ガーランド、30日（水）ペイサーズ戦の欠場が確定　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場可能へ",
+   "headlineEn": "Darius Garland ruled out Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller available",
+   "summary": "クリッパーズのダリウス・ガーランド（左足首の捻挫）は、米火曜（日本時間30日水曜）のペイサーズ戦について出場困難（ダウトフル）から欠場（アウト）へ格下げされ、欠場が確定した（NBA公式インジャリーレポート米東部時間12月29日午後5時45分版）。一方、アイザイア・ジャクソン（体調不良）とババ・ミラー（右足の炎症・痛み）は出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた。",
+   "summaryEn": "LA Clippers guard Darius Garland (left ankle sprain) has been downgraded from doubtful to out for Tuesday's game at the Pacers (Wednesday JST), according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 29). Isaiah Jackson (illness) and Baba Miller (right foot inflammation/soreness), meanwhile, have been upgraded from probable to available.",
+   "roomHeads": {
+    "LAC": "ダリウス・ガーランド、30日（水）ペイサーズ戦の欠場が確定　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場可能へ"
+   },
+   "roomHeadsEn": {
+    "LAC": "Darius Garland ruled out Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller available"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "07:45",
+   "ts": "2026-12-30T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-moussa-diabate-naz-reid-available-magic",
+   "teams": [
+    "CHA"
+   ],
+   "headline": "ムサ・ディアバテとナズ・リード、30日（水）マジック戦はともに出場可能へ格上げ　脳震盪に似た症状／右膝蓋腱障害",
+   "headlineEn": "Moussa Diabate, Naz Reid upgraded to available Tuesday vs. Magic",
+   "summary": "ホーネッツのムサ・ディアバテ（脳震盪に似た症状）とナズ・リード（右膝蓋腱障害）は、米火曜（日本時間30日水曜）のマジック戦について、ともに出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後5時45分版）。両選手とも同戦に出場できる見通しとなった。",
+   "summaryEn": "Charlotte Hornets center Moussa Diabate (concussion-like symptoms) and Naz Reid (right patellar tendinopathy) have both been upgraded from probable to available for Tuesday's game against the Magic (Wednesday JST), according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 29). Both are now cleared to play in the game.",
+   "roomHeads": {
+    "CHA": "ムサ・ディアバテとナズ・リード、30日（水）マジック戦はともに出場可能へ格上げ　脳震盪に似た症状／右膝蓋腱障害"
+   },
+   "roomHeadsEn": {
+    "CHA": "Moussa Diabate, Naz Reid upgraded to available Tuesday vs. Magic"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "07:30",
    "ts": "2026-12-30T07:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3987,6 +4037,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T07:35:04+09:00",
+ "updatedAt": "2026-12-30T07:55:21+09:00",
  "version": 1
 };
