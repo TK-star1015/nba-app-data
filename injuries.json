@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T06:00:00+09:00",
- "edition": "2026-12-29_04_00PM",
+ "updatedAt": "2026-12-30T06:30:00+09:00",
+ "edition": "2026-12-29_04_30PM",
  "teams": {
   "CHI": [
    {
@@ -813,6 +813,16 @@
     "lastSeen": "2026-12-30"
    }
   ],
+  "NOP": [
+   {
+    "name": "サディック・ベイ",
+    "nameEn": "Saddiq Bey",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-30"
+   }
+  ],
   "DET": [
    {
     "name": "ケイド・カニングハム",
@@ -868,7 +878,7 @@
     "status": "Out",
     "reason": "Left Knee Surgery",
     "reasonJa": "左膝の手術",
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "outlook": "左膝の関節鏡手術で少なくとも2か月離脱し、オールスターブレイク後に再評価。レギュラーシーズン終了前の復帰見込み",
     "outlookEn": "Out at least two months after arthroscopic left knee surgery; to be re-evaluated after the All-Star break, with a return expected before the end of the regular season"
    },
@@ -878,7 +888,7 @@
     "status": "Out",
     "reason": "Right Knee Strain",
     "reasonJa": "右膝の肉離れ",
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "outlook": "右膝の肉離れからコート上練習を再開し、1週間後に再評価。少なくとも1月3日のレイカーズ戦まで欠場見通し（12月28日発表）",
     "outlookEn": "Has resumed on-court activities in his return from a right knee strain and will be re-evaluated in one week; expected to miss at least through Jan. 3 vs. Lakers (announced Dec. 28)"
    },
@@ -888,9 +898,25 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-29",
+    "lastSeen": "2026-12-30",
     "outlook": "左足首の捻挫で復帰時期は未定、週単位の離脱継続（12月22日報道）",
     "outlookEn": "Without a clear return timetable for a sprained left ankle and considered week-to-week (reported Dec. 22)"
+   },
+   {
+    "name": "イマニュエル・クイックリー",
+    "nameEn": "Immanuel Quickley",
+    "status": "Questionable",
+    "reason": "Right Finger Sprain",
+    "reasonJa": "右指の捻挫",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "ネイト・ビトル",
+    "nameEn": "Nate Bittle",
+    "status": "Questionable",
+    "reason": "Right Shin / Tibia Inflammation",
+    "reasonJa": "右すね・脛骨の炎症",
+    "lastSeen": "2026-12-30"
    }
   ],
   "CLE": [
