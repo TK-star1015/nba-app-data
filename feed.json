@@ -1353,7 +1353,13 @@
       "category": "トレード",
       "top": false,
       "summary": "ESPNのブライアン・ウィンドホースト記者はポッドキャストで、ニックスのレオン・ローズ球団社長が10〜14日ほど前から他球団へ自ら電話をかけ、電話にも出ていると伝えた。通常は最前線の交渉を行わないローズ氏の動きを「異例」とし、チームがトレード交渉で電話をしていることは確かに聞いたという。ティム・マクマホン記者は、オールスター級は対象外だが先発級選手については協議に応じると補足した。",
-      "summaryEn": "ESPN's Brian Windhorst said on a podcast that Knicks president Leon Rose began calling other teams himself about 10 to 14 days ago and has also been returning calls, calling it unusual for Rose, who normally does not handle frontline negotiations. Windhorst said he had definitely heard the Knicks were on the phone. Tim MacMahon added that New York is willing to talk about starters, though not All-Stars."
+      "summaryEn": "ESPN's Brian Windhorst said on a podcast that Knicks president Leon Rose began calling other teams himself about 10 to 14 days ago and has also been returning calls, calling it unusual for Rose, who normally does not handle frontline negotiations. Windhorst said he had definitely heard the Knicks were on the phone. Tim MacMahon added that New York is willing to talk about starters, though not All-Stars.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html"
+        }
+      ]
     },
     {
       "id": "gh-20261229-gossip-shumpert-durant-role-player",
@@ -3834,6 +3840,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T06:07:08+09:00",
+  "updatedAt": "2026-12-30T06:21:12+09:00",
   "version": 1
 }
