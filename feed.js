@@ -1,41 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261229-gossip-gobert-first-three-toe-line",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "DEN"
-      ],
-      "headline": "ルディ・ゴベール、14年目で初の3ポイントかと思いきやつま先がラインに　ファン「空気読んで3点に」",
-      "headlineEn": "Rudy Gobert's would-be first career 3 ruled a 2 for toe on line; fans plead 'read the room'",
-      "summary": "ティンバーウルブズのルディ・ゴベールがナゲッツ戦の第4クォーター、ラメロ・ボールからのインバウンドを受けてウィングからロングショットを沈め、ベンチも客席も沸いた。しかし右足のつま先がラインにかかっており2ポイント判定に。ゴベールはレギュラーシーズン937試合で3ポイント成功がまだなく、ファンからは「空気を読んで3点にして」「つま先がラインなのがゴベールらしい」と同情と笑いの声が上がった。",
-      "summaryEn": "Timberwolves center Rudy Gobert drained a long wing jumper off a LaMelo Ball inbounds pass in the fourth quarter against Denver, sparking celebrations from the bench and crowd, only for his right toe on the line to make it a 2. Gobert still has no made 3 in 937 regular-season games, and fans reacted with sympathy and jokes, pleading for officials to 'read the room' and count it as a 3.",
-      "date": "2026-12-29",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/nba-fans-react-rudy-goberts-1st-career-3-pointer-ruled-2/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-lebron-heckled-jordan-82",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAC"
-      ],
-      "headline": "レブロン・ジェームズ、欠場の夜にクリッパーズファンから野次　「お前はマイクじゃない。マイクは40歳で82試合出た」",
-      "headlineEn": "LeBron James heckled by Clippers fan on rest night: 'Mike played 82 at age 40'",
-      "summary": "76ersがクリッパーズに119-117で勝った試合で、腰の張りのため欠場していたレブロン・ジェームズがベンチに座っていると、バスケット裏のファンが「お前はマイクじゃない。マイクは40歳で82試合出た」と声をかけた。動画はSNSで拡散し、ジェームズは頭を少し動かしたものの直接は反応しなかったという。",
-      "summaryEn": "During Philadelphia's 119-117 win over the Clippers, a fan behind the basket heckled a resting LeBron James, who was sitting out with back stiffness, shouting that he is not Mike and that Jordan played 82 games at age 40. The video went viral; James briefly moved his head but did not directly engage.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T21:04:30+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/played_82_at_age_40_lebron_james_gets_heckled_by_clippers_fan_over_michael_jordans_record/s1_17730_44772848",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
       "id": "gh-20261229-derozan-gave-up-remaining-salary-fischer",
       "level": "reported",
       "teams": [
@@ -53,6 +18,32 @@ window.NBA_FEED = {
       "top": false,
       "summary": "デマー・デローザンは、ナゲッツとの買取合意で最低保証契約の残り全額約232万ドルを返上したと、ジェイク・フィッシャー記者が伝えた。ウェーバーで他チームに拾われなければ、ナゲッツの帳簿に残るデッドマネーは約156万ドルとなり、給与と税金で約380万ドルの節約になる見込み。今季ナゲッツと再契約することはできない。",
       "summaryEn": "DeMar DeRozan gave up the full remaining amount on his minimum-salary contract, about $2.32 million, in his buyout agreement with the Nuggets, Jake Fischer reported. If he goes unclaimed on waivers, Denver will be left with about $1.56 million in dead money and save nearly $3.8 million in salary and projected tax penalties. He will be ineligible to re-sign with the Nuggets this season."
+    },
+    {
+      "id": "gh-20261229-hachimura-hope-return-jan1-jones-severity-unknown",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、1月1日（金）ティンバーウルブズ戦での復帰にアデルマンHCが期待　体調不良で3試合連続欠場／デリック・ジョーンズJr.の重症度は「まだ分からない」",
+      "headlineEn": "David Adelman hopes Rui Hachimura can return Thursday at Timberwolves after missing 3 straight games with illness; Derrick Jones Jr. severity still unknown",
+      "date": "2026-12-29",
+      "time": "15:35",
+      "ts": "2026-12-29T15:35:15+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/vbenedetto.bsky.social/post/3n5rzz5jef22z",
+      "reporter": "Vinny Benedetto",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ナゲッツのデビッド・アデルマンHCはティンバーウルブズ戦（日本時間29日）後、体調不良で3試合連続欠場中の八村塁について、1月1日（金、日本時間）のティンバーウルブズ戦で出場できればと期待を示した。右内転筋を痛めたデリック・ジョーンズJr.については重症度を判断するにはまだ早いとし、トレボン・ブラジールとスペンサー・ジョーンズの復帰は「近い」と述べた。",
+      "summaryEn": "After Monday's game against the Timberwolves, Nuggets head coach David Adelman said he hopes Rui Hachimura, who has missed three straight games with an illness, will be available for Thursday's game at Minnesota. Adelman said it is too early to say on the severity of Derrick Jones Jr.'s injury, and added that Trevon Brazile and Spencer Jones are close to returning.",
+      "related": [
+        {
+          "label": "サンスポ",
+          "url": "https://www.sanspo.com/article/20261229-T6FOLTTQQNO3VKR46SFX7KIBZM/"
+        }
+      ]
     },
     {
       "id": "gh-20261229-derrick-jones-jr-questionable-return-timberwolves-adductor-rotowire",
@@ -919,6 +910,41 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "マーク・スタイン記者によると、バックスは次期ゼネラルマネジャー探しの外部サーチを担う代理店としてThe Team社を選定し、サーチは既に始まっている。ジョン・ホースト氏の後任が決まるまでは、ミルト・ニュートン副GM、デイブ・ディーン編成本部長、サマー・ジャッサー編成戦略・分析ディレクターの3人が委員会形式で職務を担う。",
       "summaryEn": "The Bucks have selected The Team agency to handle the external search for their next general manager, and the search has already begun, according to Marc Stein. Until Jon Horst's replacement is found, assistant GM Milt Newton, VP of basketball operations Dave Dean and director of basketball strategy and analytics Samer Jassar are handling those duties by committee."
+    },
+    {
+      "id": "gh-20261229-gossip-gobert-first-three-toe-line",
+      "level": "gossip",
+      "teams": [
+        "MIN",
+        "DEN"
+      ],
+      "headline": "ルディ・ゴベール、14年目で初の3ポイントかと思いきやつま先がラインに　ファン「空気読んで3点に」",
+      "headlineEn": "Rudy Gobert's would-be first career 3 ruled a 2 for toe on line; fans plead 'read the room'",
+      "summary": "ティンバーウルブズのルディ・ゴベールがナゲッツ戦の第4クォーター、ラメロ・ボールからのインバウンドを受けてウィングからロングショットを沈め、ベンチも客席も沸いた。しかし右足のつま先がラインにかかっており2ポイント判定に。ゴベールはレギュラーシーズン937試合で3ポイント成功がまだなく、ファンからは「空気を読んで3点にして」「つま先がラインなのがゴベールらしい」と同情と笑いの声が上がった。",
+      "summaryEn": "Timberwolves center Rudy Gobert drained a long wing jumper off a LaMelo Ball inbounds pass in the fourth quarter against Denver, sparking celebrations from the bench and crowd, only for his right toe on the line to make it a 2. Gobert still has no made 3 in 937 regular-season games, and fans reacted with sympathy and jokes, pleading for officials to 'read the room' and count it as a 3.",
+      "date": "2026-12-29",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/nba-fans-react-rudy-goberts-1st-career-3-pointer-ruled-2/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261229-gossip-lebron-heckled-jordan-82",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "LAC"
+      ],
+      "headline": "レブロン・ジェームズ、欠場の夜にクリッパーズファンから野次　「お前はマイクじゃない。マイクは40歳で82試合出た」",
+      "headlineEn": "LeBron James heckled by Clippers fan on rest night: 'Mike played 82 at age 40'",
+      "summary": "76ersがクリッパーズに119-117で勝った試合で、腰の張りのため欠場していたレブロン・ジェームズがベンチに座っていると、バスケット裏のファンが「お前はマイクじゃない。マイクは40歳で82試合出た」と声をかけた。動画はSNSで拡散し、ジェームズは頭を少し動かしたものの直接は反応しなかったという。",
+      "summaryEn": "During Philadelphia's 119-117 win over the Clippers, a fan behind the basket heckled a resting LeBron James, who was sitting out with back stiffness, shouting that he is not Mike and that Jordan played 82 games at age 40. The video went viral; James briefly moved his head but did not directly engage.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T21:04:30+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/played_82_at_age_40_lebron_james_gets_heckled_by_clippers_fan_over_michael_jordans_record/s1_17730_44772848",
+      "genre": "ドロドロ",
+      "top": false
     },
     {
       "id": "gh-20261229-gossip-mccain-bedwetting-confession",
@@ -2258,81 +2284,6 @@ window.NBA_FEED = {
       "top": false
     },
     {
-      "id": "gh-20261228-gossip-markieff-morris-luka-playoffs",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "マーキーフ・モリス、ルカ・ドンチッチ中心のレイカーズに辛口　「ジェームズ・ハーデン式。プレーオフでは通用しない」",
-      "headlineEn": "Markieff Morris: Luka Doncic's style won't work for Lakers in playoffs",
-      "summary": "元レイカーズのマーキーフ・モリスは、ルカ・ドンチッチにボールを預けて周りが離れるスタイルについて「レブロン・ジェームズはそのスタイルではプレーできない。ジェームズ・ハーデン式のバスケットで、プレーオフでは通用しないと思う」と語った。クリスマス戦の敗北を受けての発言と報じられている。",
-      "summaryEn": "Former Laker Markieff Morris said Luka Doncic's give-him-the-ball-and-get-out-of-the-way style leaves LeBron James unable to play his game, calling it 'James Harden style of basketball' that won't work in the playoffs. He reportedly said it reacting to the Lakers' Christmas Day loss.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T11:57:19+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/los-angeles-lakers/former-lakers-luka-doncic-fail-playoffs/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261228-gossip-beverley-trae-young-lil-man",
-      "level": "gossip",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "パトリック・ベバリーとトレイ・ヤング、SNSで再び舌戦　ベバリー「小男症候群だ」ファンからは「嫉妬してる」の声",
-      "headlineEn": "Patrick Beverley and Trae Young trade shots again, fans call Beverley jealous",
-      "summary": "パトリック・ベバリーがトレイ・ヤングとジャ・モラントのどちらを選ぶかと問い、モラント派だと明かすと、ヤングは「数千ドルのために俺の名前を出し続けるのはダサくないか。外から見てろ」と反撃した。ベバリーは「小男症候群だ」と返し、ファンからは「嫉妬してる」「リーグにいない理由が分かる」と批判が集まった。",
-      "summaryEn": "Patrick Beverley said he would take Ja Morant over Trae Young, prompting Young to fire back that Beverley keeps mentioning his name for a few thousand dollars and should keep watching from the sidelines. Beverley replied that Young has 'lil man syndrome,' drawing fan backlash calling him jealous and corny.",
-      "date": "2026-12-28",
-      "ts": "2026-12-28T14:01:34+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-you-really-jealous-bro-getting-corny-nba-fans-call-out-pat-beverley-for-saying-trae-young-has-lil-man-syndrome",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261227-rss-southwest-notes-bogdanovic-spurs",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "HOU",
-        "SAS"
-      ],
-      "headline": "ボグダン・ボグダノビッチ、欧州復帰は長く考えてきたと明かすも今はロケッツに集中／スパーズは泥臭い戦い方で連勝中と地元紙",
-      "headlineEn": "Bogdan Bogdanovic has long considered a return to Europe but is focused on Rockets; Spurs embracing grind-it-out approach, local paper reports",
-      "date": "2026-12-27",
-      "time": "23:50",
-      "ts": "2026-12-27T23:50:15+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-mpj-flagg-bogdanovic-spurs.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ロケッツのボグダン・ボグダノビッチは今季、自己最低の平均11.7分の出場にとどまるが、イメ・ウドカHCはベテランガードを高く評価しているという。ボグダノビッチは欧州への復帰を長く考えてきたと明かしつつ、今はロケッツの助けになることに集中し、2027年オフに再びフリーエージェントとなった時点で選択肢を評価すると語った。スパーズは泥臭い戦い方を受け入れて勝ち続けており、直近2勝では94得点と93得点にとどまったが、ミッチ・ジョンソンHCはニックス戦について「本当に醜い勝利だった。褒め言葉として言っている」と語った。",
-      "summaryEn": "Rockets guard Bogdan Bogdanovic is averaging a career-low 11.7 minutes per game this season, but head coach Ime Udoka has nothing but good things to say about the veteran. Bogdanovic acknowledged he has long thought about eventually returning to Europe, but said he is focused on helping Houston right now and will evaluate his options when he hits free agency again in the 2027 offseason. The Spurs have embraced a grind-it-out approach, scoring just 94 and 93 points in their last two victories, with head coach Mitch Johnson calling the Knicks win a really ugly win, meant as a compliment."
-    },
-    {
-      "id": "gh-20261227-stephen-curry-right-elbow-headed-right-direction",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ステフィン・カリー、右肘は「いい方向に向かっている」　治るまで出場を続ける意向",
-      "headlineEn": "Stephen Curry says right elbow is headed in right direction, will keep playing through it while it heals",
-      "date": "2026-12-27",
-      "time": "13:59",
-      "ts": "2026-12-27T13:59:09+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/warriors-notes-curry-green-kerr-davis.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ウォリアーズのステフィン・カリーは、右肘の負傷について「いい方向に向かっている」と語った。回復にどれくらいかかるかは分からないとしつつ、治るまで出場を続けると述べた。カリーは米金曜（日本時間26日土曜）のナゲッツ戦に30分出場して23得点を記録した。",
-      "summaryEn": "Warriors star Stephen Curry said his right elbow injury is headed in the right direction. He said he does not know how long it will take to heal, but that he will keep playing through it while it heals. Curry played 30 minutes and scored 23 points in Friday's game against Denver (Saturday JST)."
-    },
-    {
       "id": "gh-20261227-shai-gilgeous-alexander-out-rockets-right-ankle-sprain",
       "level": "official",
       "teams": [
@@ -3653,32 +3604,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261229-hachimura-hope-return-jan1-jones-severity-unknown",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、1月1日（金）ティンバーウルブズ戦での復帰にアデルマンHCが期待　体調不良で3試合連続欠場／デリック・ジョーンズJr.の重症度は「まだ分からない」",
-      "headlineEn": "David Adelman hopes Rui Hachimura can return Thursday at Timberwolves after missing 3 straight games with illness; Derrick Jones Jr. severity still unknown",
-      "date": "2026-12-29",
-      "time": "15:35",
-      "ts": "2026-12-29T15:35:15+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/vbenedetto.bsky.social/post/3n5rzz5jef22z",
-      "reporter": "Vinny Benedetto",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ナゲッツのデビッド・アデルマンHCはティンバーウルブズ戦（日本時間29日）後、体調不良で3試合連続欠場中の八村塁について、1月1日（金、日本時間）のティンバーウルブズ戦で出場できればと期待を示した。右内転筋を痛めたデリック・ジョーンズJr.については重症度を判断するにはまだ早いとし、トレボン・ブラジールとスペンサー・ジョーンズの復帰は「近い」と述べた。",
-      "summaryEn": "After Monday's game against the Timberwolves, Nuggets head coach David Adelman said he hopes Rui Hachimura, who has missed three straight games with an illness, will be available for Thursday's game at Minnesota. Adelman said it is too early to say on the severity of Derrick Jones Jr.'s injury, and added that Trevon Brazile and Spencer Jones are close to returning.",
-      "related": [
-        {
-          "label": "サンスポ",
-          "url": "https://www.sanspo.com/article/20261229-T6FOLTTQQNO3VKR46SFX7KIBZM/"
-        }
-      ]
     }
   ],
   "retracted": [
