@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-29",
+   "time": "10:00",
+   "ts": "2026-12-29T10:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261229-damian-lillard-donovan-clingan-questionable-nets-sharpe-krejci-out",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続",
+   "headlineEn": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers",
+   "summary": "ブレイザーズのデイミアン・リラード（右ふくらはぎの負傷管理）とドノバン・クリンガン（右足首の捻挫）は、米火曜（日本時間30日水曜）のネッツ戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月28日午後8時版）。リラードは右ふくらはぎの新たな血栓の可能性でNBAの出場可否審査パネルの審査中と報じられ、クリンガンは前戦のピストンズ戦で右足首を痛めて途中退場していた。シェイドン・シャープ（右膝半月板の手術）とビト・クレイチ（左足首の骨折）は欠場継続となる。",
+   "summaryEn": "Trail Blazers guard Damian Lillard (right calf injury management) and center Donovan Clingan (right ankle sprain) are questionable for Tuesday's game against the Nets (Wednesday JST), according to the NBA's official injury report (8 p.m. ET edition, Dec. 28). Lillard had been reported to be under review by the NBA's fitness-to-play panel over a possible new blood clot in his right calf, while Clingan left the previous game against the Pistons with the ankle injury and did not return. Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) remain out.",
+   "roomHeads": {
+    "POR": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続"
+   },
+   "roomHeadsEn": {
+    "POR": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-29",
+   "time": "10:00",
+   "ts": "2026-12-29T10:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261229-joel-embiid-lebron-james-questionable-kings-hukporti-out",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビードとレブロン・ジェームズ、30日（水）キングス戦はともに出場微妙　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理",
+   "headlineEn": "Joel Embiid, LeBron James both questionable Tuesday at Kings; Ariel Hukporti remains out for 76ers",
+   "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷の負傷管理）とレブロン・ジェームズ（腰・坐骨神経痛の管理）は、米火曜（日本時間30日水曜）のキングス戦についてともに出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月28日午後8時版）。エンビードは前戦のクリッパーズ戦で3試合連続欠場から復帰し、ジェームズは同戦を欠場していた。アリエル・ハクポーティ（右アキレス腱断裂）は欠場継続となる。",
+   "summaryEn": "76ers center Joel Embiid (left ankle sprain/bone bruise injury management) and forward LeBron James (low back/sciatica management) are both questionable for Tuesday's game at the Kings (Wednesday JST), according to the NBA's official injury report (8 p.m. ET edition, Dec. 28). Embiid had returned in the previous game against the Clippers after missing three straight, while James sat out that game. Ariel Hukporti (ruptured right Achilles tendon) remains out.",
+   "roomHeads": {
+    "PHI": "ジョエル・エンビードとレブロン・ジェームズ、30日（水）キングス戦はともに出場微妙　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理"
+   },
+   "roomHeadsEn": {
+    "PHI": "Joel Embiid, LeBron James both questionable Tuesday at Kings; Ariel Hukporti remains out for 76ers"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-29",
    "time": "08:15",
    "ts": "2026-12-29T08:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3923,6 +3973,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T09:55:00+09:00",
+ "updatedAt": "2026-12-29T10:10:02+09:00",
  "version": 1
 };
