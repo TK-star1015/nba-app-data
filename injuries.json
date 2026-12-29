@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T07:00:00+09:00",
- "edition": "2026-12-29_05_00PM",
+ "updatedAt": "2026-12-30T07:15:00+09:00",
+ "edition": "2026-12-29_05_15PM",
  "teams": {
   "CHI": [
    {
@@ -21,22 +21,6 @@
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ザック・コリンズ",
-    "nameEn": "Zach Collins",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-30"
-   },
-   {
-    "name": "ニック・クラクストン",
-    "nameEn": "Nic Claxton",
-    "status": "Probable",
-    "reason": "Left Midfoot Sprain",
-    "reasonJa": "左中足部の捻挫",
-    "lastSeen": "2026-12-30"
    }
   ],
   "ATL": [
@@ -89,16 +73,6 @@
     "lastSeen": "2026-12-30",
     "outlook": "左足骨折で、1月11日頃に再評価の見通し（12月28日報道、復帰も1月11日頃、ESPN推定）",
     "outlookEn": "To be re-evaluated around Jan. 11 for a left foot fracture (reported Dec. 28; expected back around Jan. 11, ESPN estimate)"
-   },
-   {
-    "name": "CJ・マッカラム",
-    "nameEn": "CJ McCollum",
-    "status": "Probable",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-30",
-    "outlook": "左ふくらはぎの肉離れから、12月29日ブルズ戦（日本時間30日）は出場見込みへ格上げ（NBA公式レポート）",
-    "outlookEn": "Upgraded to probable for Dec. 29 vs. Bulls (Dec. 30 JST) after a left calf strain (NBA official injury report)"
    }
   ],
   "LAC": [
