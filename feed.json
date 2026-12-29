@@ -1,6 +1,35 @@
 {
  "articles": [
   {
+   "id": "gh-20261230-damian-lillard-cleared-fitness-panel-return-nets-haynes",
+   "level": "reported",
+   "teams": [
+    "POR"
+   ],
+   "headline": "デイミアン・リラード、NBAの出場可否審査をクリア　30日（水）ネッツ戦での復帰を目指すとヘインズ記者",
+   "headlineEn": "Damian Lillard cleared by NBA fitness-to-play panel, aiming to return Tuesday vs. Nets, per Chris Haynes",
+   "date": "2026-12-30",
+   "time": "02:27",
+   "ts": "2026-12-30T02:27:37+09:00",
+   "sourceName": "X",
+   "url": "https://x.com/ChrisBHaynes/status/2137963762607133030",
+   "reporter": "Chris Haynes",
+   "category": "怪我",
+   "top": true,
+   "summary": "ブレイザーズのデイミアン・リラードは、血管専門医との協議を経てNBAの出場可否審査パネルから出場許可が出たと、関係者の話としてクリス・ヘインズ記者が伝えた。右ふくらはぎの負傷管理で1か月以上欠場していたリラードは、米火曜（日本時間30日水曜）のネッツ戦での復帰を目指している。本人もXで、健康と安全を最優先に検討した医師らへ感謝し、「今夜プレーする予定で、みんなのところへ戻るのが楽しみだ」と投稿した。",
+   "summaryEn": "Trail Blazers guard Damian Lillard has been cleared by the NBA's fitness-to-play panel following consultation with vascular specialists, league sources told Chris Haynes. Lillard, who has missed over a month with right calf injury management, is aiming to return Tuesday night against the Nets (Wednesday JST). Lillard also wrote on X that he appreciated the doctors and specialists who put his health and safety first, adding that he is planning on playing tonight and is excited to be back.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/damian-lillard-upgraded-to-questionable-for-tuesday.html"
+    },
+    {
+     "label": "X",
+     "url": "https://x.com/Dame_Lillard/status/2137965019400896560"
+    }
+   ]
+  },
+  {
    "level": "official",
    "date": "2026-12-30",
    "time": "02:00",
@@ -3713,6 +3742,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T02:14:49+09:00",
+ "updatedAt": "2026-12-30T02:36:00+09:00",
  "version": 1
 }
