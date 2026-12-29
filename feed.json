@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "id": "gh-20261230-all-star-voting-first-returns-wembanyama-giannis",
+   "level": "reported",
+   "teams": [
+    "SAS",
+    "MIA"
+   ],
+   "headline": "オールスター投票第1回速報、ウェストはビクター・ウェンバンヤマ、イーストはヤニス・アデトクンボが首位　ともに120万票超",
+   "headlineEn": "Victor Wembanyama, Giannis Antetokounmpo lead conferences in first All-Star fan voting returns, both over 1.2 million votes",
+   "date": "2026-12-30",
+   "time": "03:12",
+   "ts": "2026-12-30T03:12:58+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/nba-all-star-game-victor-wembanyama-giannis-antetokounmpo-lead-the-way-in-first-round-of-fan-voting-181258860",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "NBAが発表した2027年オールスター投票のファン投票第1回速報で、ウェストはビクター・ウェンバンヤマ（1,257,681票）、イーストはヤニス・アデトクンボ（1,232,560票）が首位に立った。イースト2位はジェイソン・テイタム（1,086,735票）、3位はスコッティ・バーンズ（832,018票）。ファン投票は先発選出の50％を占め、選手投票とメディア投票が各25％で、次回速報は1月12日（米火曜）に発表される。",
+   "summaryEn": "Victor Wembanyama (1,257,681 votes) leads the West and Giannis Antetokounmpo (1,232,560) leads the East in the first fan returns of NBA All-Star Voting 2027, the league announced Tuesday. Jayson Tatum is second in the East with 1,086,735 votes, followed by Scottie Barnes with 832,018. Fans account for 50% of the starter vote, with players and a media panel at 25% each; the next fan update is Jan. 12.",
+   "related": [
+    {
+     "label": "Sportsnet",
+     "url": "https://www.sportsnet.ca/nba/article/raptors-scottie-barnes-third-in-eastern-conference-all-star-fan-voting/"
+    }
+   ]
+  },
+  {
    "level": "official",
    "date": "2026-12-30",
    "time": "03:00",
@@ -3842,6 +3868,6 @@
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T03:10:13+09:00",
+ "updatedAt": "2026-12-30T03:20:44+09:00",
  "version": 1
 }
