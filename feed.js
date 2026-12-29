@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261230-anthony-davis-traded-warriors-draymond-green-porzingis-moody",
+   "level": "reported",
+   "teams": [
+    "GSW",
+    "WAS"
+   ],
+   "headline": "アンソニー・デイビス、ウォリアーズへ移籍合意　見返りはドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーと2032年1巡目指名権（無保護）",
+   "headlineEn": "Anthony Davis traded to Warriors for Draymond Green, Kristaps Porzingis, Moses Moody and unprotected 2032 first-round pick",
+   "date": "2026-12-30",
+   "time": "03:23",
+   "ts": "2026-12-30T03:23:18+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": true,
+   "summary": "ウィザーズとウォリアーズが、アンソニー・デイビスをゴールデンステートへ送る大型トレードで合意したとESPNのShams Charaniaが報じた。見返りとしてドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーの3選手と、無保護の2032年1巡目指名権がワシントンへ移る。公式発表はまだ出ていない。",
+   "summaryEn": "The Wizards and Warriors have agreed on a blockbuster trade sending Anthony Davis to Golden State, ESPN's Shams Charania reports. Washington receives Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick. No official announcement has been made yet."
+  },
+  {
    "id": "gh-20261230-all-star-voting-first-returns-wembanyama-giannis",
    "level": "reported",
    "teams": [
@@ -3868,6 +3888,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T03:20:44+09:00",
+ "updatedAt": "2026-12-30T03:34:27.460921+09:00",
  "version": 1
 };
