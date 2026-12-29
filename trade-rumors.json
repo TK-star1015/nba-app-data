@@ -3,21 +3,6 @@
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-30",
-      "kind": "rumor",
-      "titleJa": "ウィザーズ、グリーン／ポルジンギスの再移籍も含めデイビス取引の拡大を本格協議へ",
-      "titleEn": "Wizards expected to hold serious discussions on expanding Davis deal involving Green and Porzingis",
-      "summaryJa": "アンソニー・デイビスのウォリアーズ移籍合意に伴い、ウィザーズは見返りのドレイモンド・グリーンと、満了が近いクリスタプス・ポルジンギスの契約を活用して取引を拡大する可能性を本格的に協議する見通しだとShams Charania記者が伝えた。具体的な相手や条件は示されておらず、合意した話ではない。",
-      "summaryEn": "Following the agreed Anthony Davis trade to Golden State, the Wizards are expected to hold serious discussions about expanding the deal using Draymond Green and Kristaps Porzingis' near-expiring salary, Shams Charania reports. No specific partner or terms have been reported, and nothing has been agreed.",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/shams-wizards-acquire-draymond-green-in-ad-trade",
-      "teams": [
-        "WAS",
-        "GSW"
-      ]
-    },
-    {
       "media": "The Stein Line",
       "reporter": "Marc Stein",
       "date": "2026-12-28",
@@ -922,6 +907,21 @@
       "url": "https://ftw.usatoday.com/story/sports/nba/2026/12/28/knicks-trade-rumors-take-turn-latest-report-leon-rose/93399912007/",
       "teams": [
         "NYK"
+      ]
+    },
+    {
+      "media": "ESPN",
+      "reporter": "Shams Charania",
+      "date": "2026-12-30",
+      "kind": "rumor",
+      "titleJa": "ウィザーズ、グリーン／ポルジンギスの再移籍も含めデイビス取引の拡大を本格協議へ",
+      "titleEn": "Wizards expected to hold serious discussions on expanding Davis deal involving Green and Porzingis",
+      "summaryJa": "アンソニー・デイビスのウォリアーズ移籍合意に伴い、ウィザーズは見返りのドレイモンド・グリーンと、満了が近いクリスタプス・ポルジンギスの契約を活用して取引を拡大する可能性を本格的に協議する見通しだとShams Charania記者が伝えた。具体的な相手や条件は示されておらず、合意した話ではない。",
+      "summaryEn": "Following the agreed Anthony Davis trade to Golden State, the Wizards are expected to hold serious discussions about expanding the deal using Draymond Green and Kristaps Porzingis' near-expiring salary, Shams Charania reports. No specific partner or terms have been reported, and nothing has been agreed.",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/shams-wizards-acquire-draymond-green-in-ad-trade",
+      "teams": [
+        "WAS",
+        "GSW"
       ]
     }
   ]
