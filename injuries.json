@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T05:30:00+09:00",
- "edition": "2026-12-29_03_30PM",
+ "updatedAt": "2026-12-30T06:00:00+09:00",
+ "edition": "2026-12-29_04_00PM",
  "teams": {
   "CHI": [
    {
@@ -693,16 +693,6 @@
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    },
    {
-    "name": "デイミアン・リラード",
-    "nameEn": "Damian Lillard",
-    "status": "Questionable",
-    "reason": "Right Calf Injury Management",
-    "reasonJa": "右ふくらはぎの負傷（経過観察）",
-    "lastSeen": "2026-12-30",
-    "outlook": "右ふくらはぎの血栓の可能性でNBA出場可否審査パネルの審査中、クリアランス待ち。復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "Under review by the NBA fitness-to-play panel for a possible new blood clot in his right calf and awaiting clearance; expected back around Jan. 2 (ESPN estimate)"
-   },
-   {
     "name": "ドノバン・クリンガン",
     "nameEn": "Donovan Clingan",
     "status": "Questionable",
@@ -725,7 +715,7 @@
    {
     "name": "ジェイレン・ブラウン",
     "nameEn": "Jaylen Brown",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left Hamstring Injury Management",
     "reasonJa": "左ハムストリングの負傷（経過観察）",
     "lastSeen": "2026-12-30"
@@ -744,8 +734,8 @@
     "name": "レブロン・ジェームズ",
     "nameEn": "LeBron James",
     "status": "Questionable",
-    "reason": "Low Back/Sciatica",
-    "reasonJa": "腰・坐骨神経痛",
+    "reason": "Low Back/Sciatica Management",
+    "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-30"
    }
   ],
@@ -820,6 +810,54 @@
     "status": "Questionable",
     "reason": "Right Quadriceps Contusion",
     "reasonJa": "右大腿四頭筋の打撲",
+    "lastSeen": "2026-12-30"
+   }
+  ],
+  "DET": [
+   {
+    "name": "ケイド・カニングハム",
+    "nameEn": "Cade Cunningham",
+    "status": "Out",
+    "reason": "Right Knee Tendinopathy",
+    "reasonJa": "右膝の腱障害",
+    "lastSeen": "2026-12-30",
+    "outlook": "右膝の腱障害からコート上練習を再開し2週間後に再評価、復帰は1月10日頃の見通し（ESPN推定）",
+    "outlookEn": "Progressed to on-court activity in his recovery from right knee tendinopathy and will be re-evaluated in two weeks; expected back around Jan. 10 (ESPN estimate)"
+   },
+   {
+    "name": "ジョン・コリンズ",
+    "nameEn": "John Collins",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "トーリアン・プリンス",
+    "nameEn": "Taurean Prince",
+    "status": "Out",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
+    "lastSeen": "2026-12-30",
+    "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
+   },
+   {
+    "name": "ジェイレン・デューレン",
+    "nameEn": "Jalen Duren",
+    "status": "Questionable",
+    "reason": "Right Hamstring Injury Management",
+    "reasonJa": "右ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-30",
+    "outlook": "右ハムストリングの負傷でデイ・トゥ・デイ、復帰は12月30日頃の見通し（ESPN推定）",
+    "outlookEn": "Day-to-day with a right hamstring injury; expected back around Dec. 30 (ESPN estimate)"
+   },
+   {
+    "name": "トル・スミス",
+    "nameEn": "Tolu Smith",
+    "status": "Questionable",
+    "reason": "Right Knee Sprain",
+    "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-30"
    }
   ],
@@ -1141,54 +1179,6 @@
     "lastSeen": "2026-12-28",
     "outlook": "左股関節の負傷で今季未出場、復帰は12月26日頃の見通し（ESPN推定）",
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Dec. 26 (ESPN estimate)"
-   }
-  ],
-  "DET": [
-   {
-    "name": "ケイド・カニングハム",
-    "nameEn": "Cade Cunningham",
-    "status": "Out",
-    "reason": "Right Knee Tendinopathy",
-    "reasonJa": "右膝の腱障害",
-    "lastSeen": "2026-12-28",
-    "outlook": "右膝の腱障害からコート上練習を再開し2週間後に再評価、復帰は1月10日頃の見通し（ESPN推定）",
-    "outlookEn": "Progressed to on-court activity in his recovery from right knee tendinopathy and will be re-evaluated in two weeks; expected back around Jan. 10 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Out",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-28",
-    "outlook": "右ハムストリングの負傷でデイ・トゥ・デイ、復帰は12月30日頃の見通し（ESPN推定）",
-    "outlookEn": "Day-to-day with a right hamstring injury; expected back around Dec. 30 (ESPN estimate)"
-   },
-   {
-    "name": "ジョン・コリンズ",
-    "nameEn": "John Collins",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "トーリアン・プリンス",
-    "nameEn": "Taurean Prince",
-    "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
-    "lastSeen": "2026-12-28",
-    "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
-   },
-   {
-    "name": "トル・スミス",
-    "nameEn": "Tolu Smith",
-    "status": "Out",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-28"
    }
   ]
  }
