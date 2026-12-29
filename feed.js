@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-29",
+   "time": "10:45",
+   "ts": "2026-12-29T10:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "id": "gh-20261229-rui-hachimura-out-timberwolves-illness",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ",
+   "headlineEn": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game",
+   "summary": "ナゲッツの八村塁（体調不良）は、米月曜（日本時間29日火曜）のティンバーウルブズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月28日午後8時45分版）。八村はクリスマスのウォリアーズ戦と前戦のペイサーズ戦も体調不良で欠場しており、3試合連続の欠場となる。",
+   "summaryEn": "Denver Nuggets forward Rui Hachimura (illness) has been downgraded from doubtful to out for Monday's game against the Timberwolves (Tuesday JST), according to the NBA's official injury report (8:45 p.m. ET edition, Dec. 28). Hachimura also missed the Christmas Day game at Golden State and the previous game against the Pacers with the illness, so this will be his third straight absence.",
+   "roomHeads": {
+    "DEN": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ"
+   },
+   "roomHeadsEn": {
+    "DEN": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-29",
    "time": "10:00",
    "ts": "2026-12-29T10:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3973,6 +3998,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-29T10:10:02+09:00",
+ "updatedAt": "2026-12-29T10:54:41+09:00",
  "version": 1
 };
