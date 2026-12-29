@@ -2,6 +2,29 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261228-rss-southeast-notes-lavine-heat",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAC",
+        "MIA",
+        "WAS",
+        "CHA"
+      ],
+      "headline": "ザック・ラビーン、バイアウトならヒート希望とされるも「お金は1円も返さない」と周囲　約1100万〜1300万ドルの返上が必要か",
+      "headlineEn": "Zach LaVine reportedly wants Heat if bought out but won't give up money, with roughly $11-13M giveback needed",
+      "date": "2026-12-28",
+      "time": "01:14",
+      "ts": "2026-12-28T01:14:17+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-lavine-heat-ukomadu-steinbach-kpj.html",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "summary": "キングスとバイアウトで合意した場合の希望先としてヒートが挙がるザック・ラビーンについて、Five Reasons Sports Networkのイーサン・スコルニック氏は、ラビーンを知るメディア関係者から「彼はお金を一切返さない」と繰り返し聞いていると語った。ヒートには提示できる金額が少なく、4900万ドルのサラリーからかなりの額を返上する必要があり、プレーオフ出場資格を保てる3月1日近くでも約1100万〜1300万ドルの返上が見込まれるため、今季の実現は難しい可能性があるという。ウィザーズのジョン・ウコマドゥはブレイザーズ戦で17分に出場し7得点6リバウンド2ブロック、ホーネッツのハネス・シュタインバッハはGリーグで好成績もローテーション入りには課題が残るとチャールズ・リーHCが語った。",
+      "summaryEn": "Zach LaVine has been linked to the Heat if he reaches a buyout with the Kings, but Ethan J. Skolnick of Five Reasons Sports Network said media friends who know LaVine keep telling him LaVine is not giving up any money. Miami does not have much to offer, and LaVine would likely have to give back a significant portion of his $49 million salary, roughly $11-13 million even close to March 1 to remain playoff-eligible, making a move this season unlikely. Wizards forward John Ukomadu had seven points, six rebounds and two blocks in 17 minutes against Portland, while Hornets coach Charles Lee praised rookie Hannes Steinbach's G League progress but noted he still has work to do to earn regular minutes."
+    },
+    {
       "id": "gh-20261228-gossip-markieff-morris-luka-playoffs",
       "level": "gossip",
       "teams": [
@@ -33,6 +56,238 @@
       "sourceName": "Sportskeeda",
       "url": "https://www.sportskeeda.com/basketball/news-you-really-jealous-bro-getting-corny-nba-fans-call-out-pat-beverley-for-saying-trae-young-has-lil-man-syndrome",
       "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-draymond-green-bench-offer",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、ベンチ降格を何度も申し出ていた　スティーブ・カーHCは「先発から外さない」と拒否",
+      "headlineEn": "Draymond Green repeatedly offered to move to bench, Steve Kerr refused",
+      "summary": "ドレイモンド・グリーンは不振を理由に、スティーブ・カーHCへ複数回ベンチ降格を申し出ていたと明かした。カーHCは「みんな苦しんでいる。ドレイモンドを先発から外さない」と拒否し、グリーンはその判断を受け入れている。",
+      "summaryEn": "Draymond Green said he had offered multiple times to move to the bench amid his slump. Steve Kerr refused, saying he would not take Green out of the starting lineup, and Green accepted the decision.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T20:56:07+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/ive_been_helping_us_lose_draymond_green_gets_brutally_honest_after_repeatedly_asking_steve_kerr_to_bench_him/s1_17730_44768256",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-tyrese-maxey-edgecombe-fight",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "タイリース・マクシー、VJエッジコムとの喧嘩説を笑い飛ばす　「何の意味もない。大事なのはチームメイトの気持ち」",
+      "headlineEn": "Tyrese Maxey laughs off VJ Edgecombe fight rumors: 'That means nothing to me'",
+      "summary": "タイリース・マクシーは、VJエッジコムと喧嘩したという噂について「何の意味もない」と笑い飛ばした。外の声よりチームメイトやコーチ、チームの気持ちが大事だと話している。",
+      "summaryEn": "Tyrese Maxey laughed off rumors of a fight with VJ Edgecombe, saying they mean nothing to him. He said what matters is how his teammates, coaches and organization feel.",
+      "date": "2026-12-28",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/28/tyrese-maxey-laughs-off-rumors-of-fight-with-vj-edgecombe-that-means-nothing-to/93394933007/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-jalen-brunson-locker-room-nets-shoulder-collision",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジェイレン・ブランソン、ネッツ戦で右肩を押さえて一時退場も後半開始から復帰　第2クォーターにノア・クラウニーと衝突",
+      "headlineEn": "Jalen Brunson returns to start second half vs. Nets after right-shoulder scare in collision with Noah Clowney",
+      "date": "2026-12-28",
+      "sourceName": "Heavy",
+      "url": "https://heavy.com/sports/nba/new-york-knicks/knicks-jalen-brunson-shoulder-injury-nets/",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ニックスのジェイレン・ブランソンは米日曜（日本時間28日月曜）のネッツ戦第2クォーター残り2分44秒、ノア・クラウニーと衝突して右肩を押さえながらロッカールームへ下がった。その後、後半開始からコートに戻り先発として出場した（ニューヨーク・デイリーニューズのC.J.ホームズ報道をRotoWireが伝えた）。ブランソンは左手首の痛みで先週1試合を欠場し、復帰したばかりだった。",
+      "summaryEn": "Knicks guard Jalen Brunson headed to the locker room favoring his right shoulder after colliding with Noah Clowney with 2:44 left in the second quarter of Sunday's game against the Nets (Monday JST). He returned to start the second half, according to C.J. Holmes of the New York Daily News via RotoWire. Brunson had only recently returned after missing a game last week with left wrist soreness.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/knicks-star-jalen-brunson-returns-vs-nets-after-injury-scare-in-the-first-half-003828015.html"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com//basketball/player/jalen-brunson-4405"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261228-gossip-jaylen-brown-miss-tatum",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "BOS"
+      ],
+      "headline": "ジェイレン・ブラウン、「ジェイソン・テイタムとプレーするのが恋しい？」に「そうは言わない。でも幸運を祈る」　ファン真っ二つ",
+      "headlineEn": "Jaylen Brown on missing Jayson Tatum: \"I wouldn't say that, but I wish him well\"",
+      "summary": "ANTAのイベントでファンに聞かれたブラウンは、短くそう答えた。映像が日曜に広がると、未練と見る声と当然の答えと見る声にファンの反応は分かれた。",
+      "summaryEn": "Asked by a fan at an ANTA event, Brown gave that brief answer. When the clip spread Sunday, fans split between seeing lingering resentment and a straightforward reply.",
+      "date": "2026-12-28",
+      "sourceName": "Pro Football Network",
+      "url": "https://www.profootballnetwork.com/nba/jaylen-brown-jayson-tatum-fans-react-2/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-flagg-kyrie-celebration",
+      "level": "gossip",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、リバースレイアップ後の仕草をNBA公式がカイリー・アービングのセレブレーションと並べて投稿",
+      "headlineEn": "NBA pairs Cooper Flagg's reverse-layup gesture with Kyrie Irving's celebration",
+      "summary": "フラッグはサンズ戦の第3クォーターにリバースレイアップを決め、右手を口元へ持っていった。NBA公式は翌朝、アービングの映像と並べた編集を投稿した。",
+      "summaryEn": "Flagg brought his right hand to his mouth after a third-quarter reverse layup against Phoenix. The next morning, the NBA posted the play beside a clip of Irving's celebration.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T02:16:00+09:00",
+      "sourceName": "Dallas Sports Journal",
+      "url": "https://dallassportsjournal.com/cooper-flagg-reverse-layup-kyrie-irving-celebration-mavericks-suns/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-lively-gleague-rehab",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "デレック・ライブリー2世、復帰過程でGリーグ派遣し練習へ 1月復帰目指す",
+      "headlineEn": "Dereck Lively II assigned to G League for practice in return process, targeting January comeback",
+      "date": "2026-12-28",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/27/moussa-cisse-dereck-lively-injury-dallas-mavericks-announced-today-assigned/93388868007/",
+      "reporter": "Marc Stein",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "マーベリックスはデレック・ライブリー2世をムーサ・シセ、セルヒオ・デ・ラレアとともにGリーグのテキサス・レジェンズへ派遣し、3人はリコール前に練習とスクリメージを行うと発表した。ライブリー2世については復帰プロトコルの一環で、マーク・スタイン記者によればダラスは複数回の足の手術を経て1月の試合復帰を期待している。",
+      "summaryEn": "The Mavericks announced they assigned Dereck Lively II, Moussa Cisse and Sergio De Larrea to the G League's Texas Legends, where all three will practice and scrimmage before being recalled. For Lively II, the assignment is part of his return-to-play protocol, and Marc Stein reports Dallas hopes he can return to game action in January after multiple foot surgeries."
+    },
+    {
+      "id": "gh-20261228-gossip-jarrett-allen-chuck-taylors",
+      "level": "gossip",
+      "teams": [
+        "CLE"
+      ],
+      "headline": "ジャレット・アレン、ウィザーズ戦でコンバース・チャックテイラーを着用　ファン「足の骨が全部折れる」「カイリー3が尽きたか」",
+      "headlineEn": "Jarrett Allen wears Chuck Taylors vs. Wizards, fans can't believe it",
+      "summary": "ジャレット・アレンはウィザーズ戦で、1970年代までNBAの定番だったコンバース・チャックテイラーを履いてプレーした。長年愛用してきたナイキ・カイリー3が廃盤で最後の1足だと明かしていたこともあり、ファンからは足への負担を心配する声や「カイリー3が尽きたのか」という反応が相次いだ。",
+      "summaryEn": "Jarrett Allen played against the Wizards in Converse Chuck Taylors, the NBA's go-to shoe until the 1970s. With Allen having said he is down to his last pair of his beloved Nike Kyrie 3s, fans worried about his feet and wondered if he had run out.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T10:19:25+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-boy-finna-break-every-bone-feet-bruh-ran-kyrie-3-s-nba-fans-can-t-believe-jarrett-allen-s-wild-shoe-choice-for-wizards-clash",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-barkley-lebron-no3",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "チャールズ・バークリー、レブロン・ジェームズは歴代3位と譲らず　「マイケル、コービー、レブロン。意見は変えない」",
+      "headlineEn": "Charles Barkley won't budge: LeBron James is No. 3 all time",
+      "summary": "チャールズ・バークリーはポッドキャストで、歴代ランキングはマイケル・ジョーダン、コービー・ブライアント、レブロン・ジェームズの順だと改めて主張した。「レブロンは歴代3位。意見は変えない」と言い切り、コービーの下に置く評価にファンからは反発の声が上がっている。",
+      "summaryEn": "Charles Barkley reiterated on a podcast that his all-time ranking goes Michael Jordan, Kobe Bryant, then LeBron James. 'He's No. 3. I'm not going to change my mind,' Barkley said, drawing pushback from fans over placing LeBron behind Kobe.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T10:30:00+09:00",
+      "sourceName": "The Spun",
+      "url": "https://thespun.com/sports-media/charles-barkley-refuses-to-change-his-all-time-ranking-for-lebron-james",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-austin-reaves-middle-finger",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "オースティン・リーブス、40得点の夜にロッカールームへ向かう途中でカメラに中指　映像がSNSで拡散",
+      "headlineEn": "Austin Reaves flips off tunnel camera during 40-point night, clip goes viral",
+      "summary": "体調不良を押して40得点を挙げたリーブスは、第3クォーター途中に交代してロッカールームへ向かう際、トンネル外のカメラに中指を立てた。その映像はSNSで急速に拡散した。",
+      "summaryEn": "Reaves, who scored 40 points while dealing with illness, flipped his middle finger at the camera outside the Lakers' tunnel as he headed to the locker room midway through the third quarter. The moment quickly went viral on social media.",
+      "date": "2026-12-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/28/sports/austin-reaves-leads-luka-less-lakers-to-win-over-grizzlies/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-lendeborg-mocks-kuminga",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "MIN"
+      ],
+      "headline": "ヤクセル・レンデボルグ、古巣凱旋のジョナサン・クミンガのフロップを大げさに真似てからかう　クミンガは笑って応じる",
+      "headlineEn": "Yaxel Lendeborg mocks Jonathan Kuminga's flop on his return to Golden State",
+      "summary": "ウォリアーズの新人レンデボルグは、ファウル判定に納得いかず、目の前のクミンガに向けてフロップを大げさに真似る仕草を見せた。クミンガはエスカレートせず笑顔で応じ、ステフィン・カリーが間に入って場を収めた。",
+      "summaryEn": "Warriors rookie Lendeborg, unhappy with a foul call, exaggerated a flop directly in front of Kuminga. Kuminga responded with a smile rather than escalating, and Stephen Curry stepped in to settle the moment.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T13:29:51+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-cameras-catch-golden-state-warriors-rookie-yaxel-lendeborg-mocking-jonathan-kuminga-in-his-return-to-golden-state/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-giannis-referee-exchange",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "CHA"
+      ],
+      "headline": "ヤニス・アデトクンボ、審判の言葉に激高して詰め寄るもテクニカルなし",
+      "headlineEn": "Giannis Antetokounmpo confronts referee, avoids technical foul",
+      "summary": "ホーネッツ戦の第3クォーター序盤、アデトクンボは審判ジャスティン・ヴァン・ダインの言葉に気を悪くし、プレーを無視して歩み寄って言い返した。審判はテクニカルファウルを取らなかった。",
+      "summaryEn": "Early in the third quarter against Charlotte, Antetokounmpo took offense at something official Justin Van Duyne said, ignored play and walked toward him to tell him off. The referee did not call a technical foul.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T12:36:45+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/giannis-antetokounmpos-exchange-with-referee-adds-drama-to-heats-loss-against-charlotte",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-sean-elliott-towns-closeouts",
+      "level": "gossip",
+      "teams": [
+        "SAS",
+        "NYK"
+      ],
+      "headline": "ショーン・エリオット、カール＝アンソニー・タウンズのクローズアウトに激怒　「信じられないほど無謀で、意図的に見えた」",
+      "headlineEn": "Sean Elliott rips Karl-Anthony Towns' closeouts on Wembanyama as 'incredibly reckless'",
+      "summary": "スパーズ解説者のショーン・エリオットは、クリスマス戦でビクター・ウェンバンヤマの着地スペースに入ったカール＝アンソニー・タウンズのクローズアウトについて「信じられないほど無謀で、意図的に見えた。選手のキャリアを台無しにするな」と放送で批判した。「最後の2回はひどすぎて、退場にならなかったのが衝撃だった」とも語った。",
+      "summaryEn": "Spurs broadcaster Sean Elliott ripped Karl-Anthony Towns' Christmas Day closeouts into Victor Wembanyama's landing space as 'incredibly reckless' and said they felt intentional. 'Those last two were so egregious, I was shocked that he wasn't thrown out of the game,' Elliott said.",
+      "date": "2026-12-28",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/27/sports/sean-elliott-goes-off-on-karl-anthony-towns-wemby-closeouts/",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261228-gossip-jontay-porter-own-ticket",
+      "level": "gossip",
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ジョンテイ・ポーター、兄マイケル・ポーターJr.から無料チケットも禁止　「NBAに自分の金で買えと言われた」開幕戦は最上段席",
+      "headlineEn": "Jontay Porter says NBA won't let Michael Porter Jr. give him free tickets",
+      "summary": "永久追放処分を受けたジョンテイ・ポーターはポッドキャストで、兄マイケル・ポーターJr.から招待チケットをもらうこともNBAに禁じられ、観戦するなら自分の金で買うよう言われたと明かした。今季ブルックリンの開幕戦で追放後初めてNBAの試合を観戦したが、座席は最上段の安い席だったという。",
+      "summaryEn": "Banned forward Jontay Porter said on a podcast that the NBA prohibits his brother Michael Porter Jr. from giving him complimentary tickets and told him to buy his own. He attended Brooklyn's opening night, his first NBA game since the ban, from the nosebleed seats.",
+      "date": "2026-12-28",
+      "ts": "2026-12-28T10:44:20+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/nba-active-basketball-news-jontay-porter-reveals-nba-wont-even-let-michael-porter-jr-give-him-free-tickets-after-lifetime-ban/",
+      "genre": "舞台裏",
       "top": false
     },
     {
