@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261229-rss-knicks-road-trip-breakthrough-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、10日間で6都市6試合の遠征へ　対戦相手は比較的組みやすく浮上の好機とYahoo分析",
+      "headlineEn": "Knicks face six games in six cities over 10 days, a road trip Yahoo sees as a chance for a breakthrough",
+      "date": "2026-12-29",
+      "time": "11:06",
+      "ts": "2026-12-29T11:06:23+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-upcoming-road-trip-could-020623112.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスは水曜（日本時間木曜）のユタ戦から、10日間で6都市を回る6試合の遠征に入る。移動日程は過酷だが対戦相手は比較的組みやすく、Yahooは長く待たれた今季の浮上のきっかけになり得ると分析している。",
+      "summaryEn": "The Knicks begin a stretch of six games in six cities over 10 days, starting Wednesday in Utah. Yahoo notes that while the travel is daunting, the opponents are not, making the trip a possible spark for a long-awaited breakthrough."
+    },
+    {
       "id": "gh-20261229-rss-joe-dumars-pelicans-queen-fears-zion-hoopsrumors",
       "level": "rumor",
       "provisional": true,
@@ -4018,6 +4038,6 @@
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-29T11:05:51+09:00",
+  "updatedAt": "2026-12-29T11:21:23+09:00",
   "version": 1
 }
