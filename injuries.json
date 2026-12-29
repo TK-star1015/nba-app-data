@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-29T10:00:00+09:00",
- "edition": "2026-12-28_08_00PM",
+ "updatedAt": "2026-12-29T10:45:00+09:00",
+ "edition": "2026-12-28_08_45PM",
  "teams": {
   "TOR": [
    {
@@ -203,6 +203,14 @@
   ],
   "DEN": [
    {
+    "name": "八村塁",
+    "nameEn": "Rui Hachimura",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-29"
+   },
+   {
     "name": "スペンサー・ジョーンズ",
     "nameEn": "Spencer Jones",
     "status": "Out",
@@ -216,14 +224,6 @@
     "status": "Out",
     "reason": "Right Thumb Sprain",
     "reasonJa": "右親指の捻挫",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "八村塁",
-    "nameEn": "Rui Hachimura",
-    "status": "Doubtful",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2026-12-29"
    }
   ],
