@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "07:00",
+   "ts": "2026-12-30T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-kyshawn-george-will-riley-questionable-raptors",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "キーショーン・ジョージ、31日（木）ラプターズ戦は出場微妙へ格上げ　右鼠径部の痛み／ウィル・ライリーも偏頭痛で出場微妙",
+   "headlineEn": "Kyshawn George upgraded to questionable Thursday at Raptors with right groin soreness; Will Riley also questionable with migraine",
+   "summary": "ウィザーズのキーショーン・ジョージは右鼠径部の痛みで欠場が続いていたが、米水曜（日本時間31日木曜）のラプターズ戦は出場微妙（クエスチョナブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後5時版）。ウィル・ライリーも偏頭痛のため出場微妙として掲載された。ジャスティン・シャンパニー（右足の手術）、トリスタン・ブクチェビッチ（左股関節インピンジメント）、ジャミール・ワトキンス（左前十字靱帯の修復手術）は欠場を続け、アンソニー・デイビスはチームに同行せず欠場と掲載された。",
+   "summaryEn": "Washington Wizards forward Kyshawn George, who had been out with right groin soreness, has been upgraded to questionable for Wednesday's game at the Raptors (Thursday JST), according to the NBA's official injury report (5 p.m. ET edition, Dec. 29). Will Riley is also listed as questionable due to a migraine. Justin Champagnie (right foot surgery), Tristan Vukcevic (left hip impingement) and Jamir Watkins (left ACL repair surgery) remain out, and Anthony Davis is listed as out while not with the team.",
+   "roomHeads": {
+    "WAS": "キーショーン・ジョージ、31日（木）ラプターズ戦は出場微妙へ格上げ　右鼠径部の痛み／ウィル・ライリーも偏頭痛で出場微妙"
+   },
+   "roomHeadsEn": {
+    "WAS": "Kyshawn George upgraded to questionable Thursday at Raptors with right groin soreness; Will Riley also questionable with migraine"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "06:30",
    "ts": "2026-12-30T06:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3865,6 +3890,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T06:35:20+09:00",
+ "updatedAt": "2026-12-30T07:05:13+09:00",
  "version": 1
 }
