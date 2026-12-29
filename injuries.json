@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T01:15:00+09:00",
- "edition": "2026-12-29_11_15AM",
+ "updatedAt": "2026-12-30T02:00:00+09:00",
+ "edition": "2026-12-29_12_00PM",
  "teams": {
   "CHI": [
    {
@@ -47,8 +47,8 @@
     "reason": "Left Achilles Tendinitis / Tendinopathy",
     "reasonJa": "左アキレス腱の腱炎・腱障害",
     "lastSeen": "2026-12-30",
-    "outlook": "左アキレス腱炎で、12月29日〜1月2日頃に再評価の見通し（復帰は1月10日頃、ESPN推定）",
-    "outlookEn": "To be re-evaluated around Dec. 29-Jan. 2 for left Achilles tendinitis, with a return around Jan. 10 (ESPN estimate)"
+    "outlook": "左アキレス腱炎のリハビリが進み、1月4〜7日頃に再評価の見通し（12月28日報道、復帰は1月7日頃、ESPN推定）",
+    "outlookEn": "Progressing in rehabilitation for left Achilles tendinitis and will be re-evaluated around Jan. 4-7 (reported Dec. 28; expected back around Jan. 7, ESPN estimate)"
    },
    {
     "name": "エイサ・ニューウェル",
@@ -77,8 +77,8 @@
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
     "lastSeen": "2026-12-30",
-    "outlook": "左足首捻挫で約10〜14日後に再評価とされ、最速復帰とされた12月29日のブルズ戦も欠場。新たな復帰見通しは示されていない",
-    "outlookEn": "To be re-evaluated in approximately 10-14 days for a sprained left ankle; will also miss Dec. 29 vs. Bulls, his earliest estimated return game, with no new timetable given"
+    "outlook": "左足首捻挫からコート上での活動を再開し、1月4〜7日頃に再評価の見通し（12月28日報道、復帰は1月7日頃、ESPN推定）",
+    "outlookEn": "Has progressed to on-court activities after a left ankle sprain and will be re-evaluated around Jan. 4-7 (reported Dec. 28; expected back around Jan. 7, ESPN estimate)"
    },
    {
     "name": "ムハメド・ゲイェ",
@@ -87,18 +87,18 @@
     "reason": "Left Foot Fracture",
     "reasonJa": "左足の骨折",
     "lastSeen": "2026-12-30",
-    "outlook": "約3〜4週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
-    "outlookEn": "To be re-evaluated in approximately three-to-four weeks; expected back around Jan. 7 (ESPN estimate)"
+    "outlook": "左足骨折で、1月11日頃に再評価の見通し（12月28日報道、復帰も1月11日頃、ESPN推定）",
+    "outlookEn": "To be re-evaluated around Jan. 11 for a left foot fracture (reported Dec. 28; expected back around Jan. 11, ESPN estimate)"
    },
    {
     "name": "CJ・マッカラム",
     "nameEn": "CJ McCollum",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
     "lastSeen": "2026-12-30",
-    "outlook": "バスケットボール活動を再開し、12月26〜30日頃に再評価の見通し（復帰は12月29日頃、ESPN推定）",
-    "outlookEn": "Has progressed to basketball activities; to be re-evaluated around Dec. 26-30, with a return around Dec. 29 (ESPN estimate)"
+    "outlook": "左ふくらはぎの肉離れから、12月29日ブルズ戦（日本時間30日）は出場見込みへ格上げ（NBA公式レポート）",
+    "outlookEn": "Upgraded to probable for Dec. 29 vs. Bulls (Dec. 30 JST) after a left calf strain (NBA official injury report)"
    }
   ],
   "LAC": [
@@ -984,7 +984,9 @@
     "status": "Out",
     "reason": "Right Shoulder Sprain",
     "reasonJa": "右肩の捻挫",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-29",
+    "outlook": "右肩AC関節捻挫で3〜4週間離脱し、復帰は1月27日頃の見通し（12月28日、ESPN推定）",
+    "outlookEn": "Expected to miss three to four weeks with a right shoulder AC joint sprain; expected back around Jan. 27 (Dec. 28, ESPN estimate)"
    },
    {
     "name": "テレンス・シャノンJr.",
