@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T03:00:00+09:00",
- "edition": "2026-12-29_01_00PM",
+ "updatedAt": "2026-12-30T05:30:00+09:00",
+ "edition": "2026-12-29_03_30PM",
  "teams": {
   "CHI": [
    {
@@ -779,6 +779,24 @@
     "lastSeen": "2026-12-30"
    }
   ],
+  "HOU": [
+   {
+    "name": "スティーブン・アダムズ",
+    "nameEn": "Steven Adams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "タリ・イーソン",
+    "nameEn": "Tari Eason",
+    "status": "Questionable",
+    "reason": "Left IT Band Tightness",
+    "reasonJa": "左腸脛靭帯の張り",
+    "lastSeen": "2026-12-30"
+   }
+  ],
   "LAL": [
    {
     "name": "ブロニー・ジェームズ",
@@ -1171,16 +1189,6 @@
     "reason": "Right Knee Sprain",
     "reasonJa": "右膝の捻挫",
     "lastSeen": "2026-12-28"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "スティーブン・アダムズ",
-    "nameEn": "Steven Adams",
-    "status": "Out",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-21"
    }
   ]
  }
