@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
@@ -28,38 +28,6 @@
       "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html",
       "teams": [
         "LAC"
-      ]
-    },
-    {
-      "media": "ESPN",
-      "reporter": "NBA Insiders",
-      "date": "2026-12-28",
-      "kind": "idea",
-      "titleJa": "ESPN、アンソニー・デイビスのトレード案5件を提示（76ers／ウォリアーズ／ホークスなど）",
-      "titleEn": "ESPN proposes five Anthony Davis trades involving the 76ers, Warriors and Hawks",
-      "summaryJa": "ESPNは、アンソニー・デイビスのトレードは「起きるかどうかではなく、いつ起きるか」の問題だとして、リスクと見返りを整理し、ウィザーズが検討し得る大型トレード案5件を提示した。76ers、ウォリアーズ、ホークスなどが関わる案が含まれる。これはメディアの提案・予測であり、取材報道や協議の成立を示すものではない。",
-      "summaryEn": "ESPN framed an Anthony Davis trade as a matter of when, not if, weighed the risks and rewards, and proposed five blockbuster deals the Wizards could consider. The proposals involve teams including the 76ers, Warriors and Hawks. This is a media proposal and prediction, not reporting of talks or an agreement.",
-      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-      "teams": [
-        "WAS",
-        "PHI",
-        "GSW",
-        "ATL"
-      ]
-    },
-    {
-      "media": "HoopsHype / SiriusXM NBA Radio",
-      "reporter": "Michael Scotto",
-      "date": "2026-12-25",
-      "kind": "rumor",
-      "titleJa": "マジック、シーズン前にアンソニー・デイビスの獲得可否を問い合わせていた",
-      "titleEn": "Magic checked in on Anthony Davis' availability before the season",
-      "summaryJa": "マジックは2026年オフシーズン、シーズン開幕前にアンソニー・デイビスの獲得可否をウィザーズへ問い合わせていたと、マイケル・スコット記者がSiriusXM NBA Radioの番組で明かした。マジックは第1タックスエプロンを大きく上回り第2エプロンの直下にいるため、今季5846万ドルのデイビスを獲得するには少なくとも同額のサラリーを送り出す必要がある。スコット記者は、理論上のパッケージがパオロ・バンケロを軸に組まれる可能性にも触れたが、具体的な協議の進展は報じられていない。",
-      "summaryEn": "The Magic checked in with the Wizards on Anthony Davis' availability during the 2026 offseason, before the season began, Michael Scotto reported on SiriusXM NBA Radio. Operating well over the first tax apron and just below the second, Orlando would need to send out at least Davis' $58.46 million salary to acquire him. Scotto wondered whether a theoretical package might be built around Paolo Banchero, but no progress in talks was reported.",
-      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-ad-magic-lavine-dort-wiggins-k-george.html",
-      "teams": [
-        "ORL",
-        "WAS"
       ]
     },
     {
@@ -247,20 +215,6 @@
       "reporter": "Marc Stein",
       "date": "2026-12-15",
       "kind": "rumor",
-      "titleJa": "76ersがアンソニー・デイビス市場で注視すべきチームになる",
-      "titleEn": "76ers a team to watch for Anthony Davis",
-      "url": "https://www.hoopsrumors.com/2026/12/sixers-among-teams-to-watch-for-anthony-davis.html",
-      "teams": [
-        "PHI"
-      ],
-      "summaryJa": "76ersはアンソニー・デイビス獲得を注視すべきチームに加わったが、5850万ドルのデイビスを取るには5800万ドルのジョエル・エンビードを出す必要がほぼ避けられないという。ウィザーズはエンビードの契約を引き受ける対価として少なくとも1巡目2本を求めるとみられる一方、76ersが動かせる1巡目はステピエン・ルール上2033年分だけだ。デイビス本人は来季6280万ドルのプレーヤーオプションを新たな複数年延長に置き換えることを望んでいるとされる。",
-      "summaryEn": "The 76ers have joined the teams to watch for Anthony Davis, but acquiring his $58.5 million cap hit would likely require sending out Joel Embiid at $58 million. Washington is believed to want at least two first-round picks to take on Embiid's contract, while Philadelphia can currently move only its 2033 first-rounder under the Stepien rule. Davis reportedly prefers replacing his $62.8 million player option for next season with a new multiyear extension."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Marc Stein",
-      "date": "2026-12-15",
-      "kind": "rumor",
       "titleJa": "キングスがアーロン・ゴードンに関心を登録する",
       "titleEn": "Kings register interest in Aaron Gordon",
       "url": "https://www.hoopsrumors.com/2026/12/kings-have-registered-interest-in-aaron-gordon.html",
@@ -270,22 +224,6 @@
       ],
       "summaryJa": "キングスはパワーフォワード補強の一環として、ナゲッツのアーロン・ゴードンに関心を示したチームの一つだという。ただしデンバーが長年先発を務めるゴードンを放出するかは不明で、第2エプロン超過下ではドマンタス・サボニスの4550万ドルを引き取る可能性も低いとみられる。ナゲッツは2月11日の期限前に何らかの動きをすると見られているが、ゴードンら先発級の放出ではなく、第2エプロン回避と税負担軽減のための小規模な取引にとどまる可能性もある。",
       "summaryEn": "The Kings are among the teams that have expressed interest in Nuggets forward Aaron Gordon as Sacramento looks to upgrade at power forward. It is unclear how open Denver is to moving its longtime starter, and operating above the second apron makes taking on Domantas Sabonis' $45.5 million cap hit unlikely. The Nuggets are expected to make a move before the February 11 deadline, but it could be a smaller deal to get below the second apron and cut their tax bill rather than trading a starter like Gordon."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-11-25",
-      "kind": "rumor",
-      "titleJa": "ラプターズ／ウォリアーズ／ホークスがデイビスが市場に出れば動く",
-      "titleEn": "Raptors, Warriors and Hawks would move if Davis hits the market",
-      "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-will-anthony-davis-get-traded-clippers-as-sellers",
-      "teams": [
-        "TOR",
-        "GSW",
-        "ATL"
-      ],
-      "summaryJa": "アンソニー・デイビスは移籍を推し進めておらず、ウィザーズがプレーオフ圏を争えるようなら放出に動かない可能性もあるという。デイビスが市場に出る場合に注目すべきチームとして、ラプターズ、ウォリアーズ、ホークスが挙げられている。話し合いの本格化は期限直前になるとみられ、現時点では市場入り自体が確定していない段階だ。",
-      "summaryEn": "Anthony Davis is not pushing for a move, and the Wizards may not look to deal him if they look like a playoff team. If Davis does become available, the Raptors, Warriors and Hawks are the teams to keep an eye on. The conversation is expected to happen close to the trade deadline, so his availability is not yet settled."
     },
     {
       "media": "The Stein Line",
@@ -388,24 +326,6 @@
       ],
       "summaryJa": "レイカーズのロブ・ペリンカは、2月11日のトレード期限前に補強へ「積極的に動く」と明言し、14勝3敗の好スタートでも現戦力で満足していない姿勢を示した。チームは第1エプロンでハードキャップ下にあり、残る指名権資産も1巡目スワップと2巡目3本に限られる中、記事はドンチッチ、リーブス、ケスラーを補う影響力のあるフォワードの獲得が狙いになり得るとみている。",
       "summaryEn": "Lakers president Rob Pelinka said the team will be \"active\" before the Feb. 11 trade deadline, signaling that even a 14-3 start has not satisfied him with the current roster. Los Angeles is hard-capped at the first apron with limited remaining draft assets — a first-round pick swap and three second-rounders — and the article suggests an impactful forward to complement Luka Doncic, Austin Reaves and Walker Kessler could be the target."
-    },
-    {
-      "media": "NBC Sports",
-      "reporter": "Kurt Helin",
-      "date": "2026-12-11",
-      "kind": "rumor",
-      "titleJa": "ホークス／ウォリアーズ／ラプターズ／ブレイザーズ／ピストンズがデイビスに関心",
-      "titleEn": "Hawks, Warriors, Raptors, Blazers and Pistons interested in Davis",
-      "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-anthony-davis-headlines-a-flood-of-trade-rumors",
-      "teams": [
-        "ATL",
-        "GSW",
-        "TOR",
-        "POR",
-        "DET"
-      ],
-      "summaryJa": "ワシントンがアンソニー・デイビスの放出を表明したわけでも、本人が移籍を求めたわけでもないが、ホークス、ウォリアーズ、ラプターズ、ブレイザーズが関心を示すチームとして挙がり、ピストンズも関心を持つとSNYのイアン・ベグリーが伝えた。今季5850万ドル、来季6280万ドルの選手オプションという高額契約に加え、次期契約の年数と金額が取引の最大の論点になるとみられている。",
-      "summaryEn": "Washington has not said it wants to trade Anthony Davis and Davis has not asked to be moved, but Atlanta, Golden State, Toronto and Portland have been linked with interest, and SNY's Ian Begley reported Detroit would also be interested. Beyond his $58.5 million salary this season and $62.8 million player option next season, the length and value of his next contract are seen as the central issue in any deal."
     },
     {
       "media": "Sports Illustrated",
@@ -569,18 +489,6 @@
       "summaryEn": "Max Strus, Brook Lopez and Gradey Dick remain among the Clippers available in trade talks, with veteran center Lopez drawing significant interest, according to ESPN's Tim MacMahon. Rival executives say the Clippers have told teams they want first-round picks for all of their available players, and that taking on salary may be the only way to secure that return."
     },
     {
-      "media": "Yahoo Sports",
-      "reporter": "Harrison Hamm",
-      "date": "2026-12-19",
-      "kind": "idea",
-      "titleJa": "ウィザーズがアンソニー・デイビス放出で得るべき対価をYahooが分析",
-      "titleEn": "What the Wizards need in an Anthony Davis trade",
-      "url": "https://sports.yahoo.com/nba/articles/wizards-anthony-davis-trade-114209146.html",
-      "teams": [
-        "WAS"
-      ]
-    },
-    {
       "media": "NBA on Prime",
       "reporter": "Chris Haynes",
       "date": "2026-12-20",
@@ -629,21 +537,6 @@
       "reporter": "Jake Fischer",
       "date": "2026-12-20",
       "kind": "rumor",
-      "titleJa": "ウィザーズがデイビスを巡る新たな問い合わせを受ける、協議は初期段階で2月まで長引く可能性／セルティックスも関心",
-      "titleEn": "Wizards field new Anthony Davis trade calls, talks preliminary and could stretch into February; Celtics also interested",
-      "url": "https://fastbreakjournal.com/washington-wizards-anthony-davis-new-trade-calls-february-return/",
-      "teams": [
-        "WAS",
-        "BOS"
-      ],
-      "summaryJa": "ウィザーズは今週、アンソニー・デイビスに関する新たなトレード問い合わせを複数受けたが、協議はいずれも初期段階で、2月のトレード期限近くまで長引く可能性があるとジェイク・フィッシャーが報じた。ウィザーズはルーキーのAJディバンツァの成長を助ける人格面で信頼できるベテランを優先し、必要な指名権は引き受ける将来サラリー次第とされ、デイビスの意向や次の契約に応じる勝てるチームへの移籍を代理人のリッチ・ポールと連携して探る構えだという。",
-      "summaryEn": "The Wizards fielded a new wave of Anthony Davis trade calls this week, but all of the conversations remain preliminary and the process could stretch into February, Jake Fischer reported. Washington is prioritizing high-character veterans who can help rookie AJ Dybantsa grow, with the draft compensation depending on the future money it would take on, and it wants to work with Davis' agent Rich Paul to place him with a winning team open to his next contract."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-20",
-      "kind": "rumor",
       "titleJa": "バックスがライアン・ロリンズへのかなりのトレード関心を受け続ける、2027-28の400万ドル・プレーヤーオプションは破棄見込み",
       "titleEn": "Bucks continue to receive considerable trade interest in Ryan Rollins; $4M player option for 2027-28 expected to be declined",
       "url": "https://fastbreakjournal.com/milwaukee-bucks-ryan-rollins-trade-interest-player-option/",
@@ -652,25 +545,6 @@
       ],
       "summaryJa": "バックスのライアン・ロリンズにはリーグ内でかなりのトレード関心が寄せ続けられ、2月11日の期限前に長期保有を狙うチームが獲得を試みるとジェイク・フィッシャーが見ている。ロリンズは2027-28の400万ドル・プレーヤーオプションを破棄する見込みで、その場合は6月30日に無制限FAとなるため、バックスは見返りなく失うことを避けたい考えだとされる。",
       "summaryEn": "Bucks guard Ryan Rollins continues to draw considerable trade interest, and teams are expected to try to acquire him before the Feb. 11 deadline with an eye toward keeping him long term, according to Jake Fischer. Rollins is expected to decline his $4 million player option for 2027-28, which would make him an unrestricted free agent on June 30, and Milwaukee would not want to lose him for nothing."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-20",
-      "kind": "rumor",
-      "titleJa": "ウォリアーズの理想は来夏にデイビス／ヨキッチ／タウンズ級のスター・ビッグ獲得、ポルジンギス保持の可能性も／ホークスはデイビス陣営に強い魅力、ラプターズはレナード手術で後退か",
-      "titleEn": "Warriors' dream is adding a star big like Davis, Jokic or Towns next summer, possibly retaining Porzingis; Hawks hold strong appeal to Davis' camp, Raptors unlikely after Leonard surgery",
-      "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-ad-jokic-warriors-d-jones-embiid-rollins.html",
-      "teams": [
-        "GSW",
-        "WAS",
-        "DEN",
-        "NYK",
-        "ATL",
-        "TOR"
-      ],
-      "summaryJa": "ウォリアーズの理想は来夏にアンソニー・デイビス、ニコラ・ヨキッチ、カール＝アンソニー・タウンズ級のスター・ビッグを加えてジミー・バトラーとドレイモンド・グリーンを再契約することで、そのためサラリー合わせ用にクリスタプス・ポルジンギスをオフシーズンまで保持する可能性もあるとジェイク・フィッシャーが報じた。デイビス陣営にとってホークスとウォリアーズは強い魅力がある一方、かつて有力候補とみられたラプターズはカワイ・レナードの左膝手術を受けて獲得に動く可能性が低くなったという。",
-      "summaryEn": "The Warriors' dream scenario is adding a star big man next summer — Anthony Davis, Nikola Jokic or Karl-Anthony Towns — and then re-signing Jimmy Butler and Draymond Green, which might require retaining Kristaps Porzingis until the offseason for salary-matching purposes, Jake Fischer reported. Atlanta and Golden State hold strong appeal to Davis' camp, while Toronto, once considered perhaps the leading suitor, is now unlikely to pursue him after Kawhi Leonard's left knee surgery."
     },
     {
       "media": "ESPN",
@@ -713,20 +587,6 @@
       ],
       "summaryJa": "ザック・ロウ記者によると、他球団関係者はジェイレン・スミスが本当に放出可能かどうかますます悲観的になっており、ブルズは残留させ、延長契約を結ぶ可能性もあるという。今季940万ドルで2027年にFAとなるスミスは延長資格があり、平均12.8得点・7.5リバウンド・2.4アシストとキャリア最高の数字を残している。",
       "summaryEn": "According to Zach Lowe, rival teams are increasingly pessimistic that Jalen Smith will truly be available, believing the Bulls may hang on to him and may even extend him. Smith, who is extension-eligible and making $9.4 million ahead of 2027 free agency, is posting career-best numbers of 12.8 points, 7.5 rebounds and 2.4 assists per game."
-    },
-    {
-      "media": "NBA on Prime Video / Heavy",
-      "reporter": "Chris Haynes / Sean Deveney",
-      "date": "2026-12-21",
-      "kind": "rumor",
-      "titleJa": "デイビスは期限までにトレードされなければ6270万ドルのオプションを破棄しFAへ、初期の話し合いは物足りない内容",
-      "titleEn": "Anthony Davis expected to decline $62.7M option and enter free agency if not traded by deadline; initial talks underwhelming",
-      "url": "https://hoopswire.com/anthony-davis-expected-to-opt-out-of-contract-if-wizards-dont-trade-him/",
-      "teams": [
-        "WAS"
-      ],
-      "summaryJa": "クリス・ヘインズ記者によると、アンソニー・デイビスは2月11日の期限までにトレードされなければ、6270万ドルの選手オプションを破棄して今夏FA市場に出る見通しで、その場合ウィザーズは見返りなしで失う可能性があるという。今季5840万ドルのデイビス獲得は、ロスターを大きく崩さずサラリーを合わせる難しさや、次期契約への本人の期待が協議を複雑にし得る点が課題とされている。",
-      "summaryEn": "According to Chris Haynes, Anthony Davis is expected to decline his $62.7 million player option and enter free agency this summer if Washington does not trade him by the Feb. 11 deadline, which could leave the Wizards losing him for nothing. Davis is earning $58.4 million this season, and making the money work without gutting a roster — along with his expectations for his next contract — could complicate trade discussions."
     },
     {
       "media": "The Stein Line",
@@ -864,23 +724,6 @@
       "reporter": "Jake Fischer",
       "date": "2026-12-23",
       "kind": "rumor",
-      "titleJa": "アンソニー・デイビスへの大型長期延長に前向きな幹部は乏しく短期契約なら関心か、ホークスは期限前獲得に慎重、ウルブズ／キャバリアーズは内部協議も見送り",
-      "titleEn": "Execs wary of lucrative long-term Anthony Davis extension, more open to short-term deal; Hawks cautious, Timberwolves and Cavaliers discussed Davis but passed",
-      "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
-      "teams": [
-        "WAS",
-        "ATL",
-        "MIN",
-        "CLE"
-      ],
-      "summaryJa": "Gリーグ・ウィンターショーケースで聞いた話としてフィッシャーは、アンソニー・デイビスに大型の長期延長契約を与えることに前向きな他球団幹部はほとんどおらず、短期契約なら応じやすいという声が多かったと伝えた。デイビス側が好ましい移籍先とみるホークスも延長コストを警戒して2月11日の期限前の獲得に慎重とされ、ウルブズは既存の高額契約との兼ね合いで、キャバリアーズは放出資産の大きさから、それぞれ内部協議の末に見送ったという。",
-      "summaryEn": "Jake Fischer was hard-pressed to find an executive at the G League Winter Showcase who liked signing Anthony Davis to a lucrative long-term extension, though many would be more amenable to a short-term deal. Davis' camp views Atlanta as a favorable landing spot, but the Hawks are wary of the extension cost before the February 11 deadline, while the Timberwolves passed after internal talks due to existing commitments and the Cavaliers passed because of what they would have to give up."
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-23",
-      "kind": "rumor",
       "titleJa": "キャバリアーズはミッチェル／モーブリー放出の意向なしと他球団はみる、ジャレット・アレンの市場は以前ほど活発でない可能性",
       "titleEn": "Rivals believe Cavaliers have no intention of moving Mitchell or Mobley; Jarrett Allen market may not be as robust as before",
       "url": "https://www.hoopsrumors.com/2026/12/fischers-latest-davis-cavs-allen-a-mitchell-h-jones-nets.html",
@@ -989,21 +832,6 @@
       "url": "https://www.hoopsrumors.com/2026/12/eastern-notes-j-smith-bucks-raptors-ejiofor.html",
       "teams": [
         "CHI"
-      ]
-    },
-    {
-      "media": "Yahoo Sports / Heavy",
-      "reporter": "Kevin O'Connor",
-      "date": "2026-12-25",
-      "kind": "idea",
-      "titleJa": "ウォリアーズのデイビス獲得案、ドレイモンド＋ポルジンギス＋ムーディ＋指名権1〜2本とオコナー氏が提案",
-      "titleEn": "Kevin O'Connor proposes Warriors package for Anthony Davis: Draymond Green, Porzingis, Moody and one or two picks",
-      "summaryJa": "ケビン・オコナー氏は、ウォリアーズがアンソニー・デイビスを狙うならドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディと将来の指名権1〜2本を出す案が、ステフィン・カリーとの再優勝を目指す合理的な賭けになると述べた。3人のサラリー合計は約6020万ドルで、デイビスの5850万ドルと釣り合う。これは実際の協議の報道ではなく、同氏の提案・見解である。",
-      "summaryEn": "Kevin O'Connor said a Warriors package of Draymond Green, Kristaps Porzingis, Moses Moody and one or two future draft picks for Anthony Davis would be a reasonable bet to maximize Golden State's chances of winning another title with Stephen Curry. The three salaries total roughly $60.2 million, matching Davis' $58.5 million. This is O'Connor's proposal and opinion, not reporting of actual talks.",
-      "url": "https://heavy.com/sports/nba/golden-state-warriors/potential-trade-package-for-anthony-davis/",
-      "teams": [
-        "GSW",
-        "WAS"
       ]
     },
     {
