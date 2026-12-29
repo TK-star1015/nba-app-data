@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T02:45:00+09:00",
- "edition": "2026-12-29_12_45PM",
+ "updatedAt": "2026-12-30T03:00:00+09:00",
+ "edition": "2026-12-29_01_00PM",
  "teams": {
   "CHI": [
    {
@@ -421,6 +421,14 @@
     "lastSeen": "2026-12-28"
    },
    {
+    "name": "ライアン・ロリンズ",
+    "nameEn": "Ryan Rollins",
+    "status": "Out",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-30"
+   },
+   {
     "name": "タイラー・ヒーロー",
     "nameEn": "Tyler Herro",
     "status": "Out",
@@ -715,6 +723,14 @@
     "outlookEn": "Out for the season with a ruptured right Achilles"
    },
    {
+    "name": "ジェイレン・ブラウン",
+    "nameEn": "Jaylen Brown",
+    "status": "Questionable",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-30"
+   },
+   {
     "name": "ジョエル・エンビード",
     "nameEn": "Joel Embiid",
     "status": "Questionable",
@@ -728,8 +744,8 @@
     "name": "レブロン・ジェームズ",
     "nameEn": "LeBron James",
     "status": "Questionable",
-    "reason": "Low Back/Sciatica Management",
-    "reasonJa": "腰・坐骨神経痛（経過観察）",
+    "reason": "Low Back/Sciatica",
+    "reasonJa": "腰・坐骨神経痛",
     "lastSeen": "2026-12-30"
    }
   ],
