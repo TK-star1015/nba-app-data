@@ -1,6 +1,56 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "02:45",
+   "ts": "2026-12-30T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-darius-garland-doubtful-pacers-jackson-miller-probable",
+   "teams": [
+    "LAC"
+   ],
+   "headline": "ダリウス・ガーランド、30日（水）ペイサーズ戦は出場困難へ格下げ　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場見込みへ",
+   "headlineEn": "Darius Garland downgraded to doubtful Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller upgraded to probable",
+   "summary": "クリッパーズのダリウス・ガーランド（左足首の捻挫）は、米火曜（日本時間30日水曜）のペイサーズ戦について出場微妙（クエスチョナブル）から出場困難（ダウトフル）へ格下げされた（NBA公式インジャリーレポート米東部時間12月29日午後0時45分版）。一方、アイザイア・ジャクソン（体調不良）とババ・ミラー（右足の炎症・痛み）は出場微妙から出場見込み（プロバブル）へ格上げされた。",
+   "summaryEn": "LA Clippers guard Darius Garland (left ankle sprain) has been downgraded from questionable to doubtful for Tuesday's game at the Pacers (Wednesday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 29). Isaiah Jackson (illness) and Baba Miller (right foot inflammation/soreness), meanwhile, have been upgraded from questionable to probable.",
+   "roomHeads": {
+    "LAC": "ダリウス・ガーランド、30日（水）ペイサーズ戦は出場困難へ格下げ　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場見込みへ"
+   },
+   "roomHeadsEn": {
+    "LAC": "Darius Garland downgraded to doubtful Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller upgraded to probable"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "02:45",
+   "ts": "2026-12-30T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-jase-richardson-available-hornets-concussion-protocol",
+   "teams": [
+    "ORL"
+   ],
+   "headline": "ジェイス・リチャードソン、30日（水）ホーネッツ戦は出場可能へ格上げ　脳震盪プロトコル",
+   "headlineEn": "Jase Richardson upgraded to available Tuesday at Hornets after concussion protocol",
+   "summary": "マジックのジェイス・リチャードソン（脳震盪プロトコル）は、米火曜（日本時間30日水曜）のホーネッツ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後0時45分版）。脳震盪プロトコルで欠場が続いていたが、最新版で出場可能となった。",
+   "summaryEn": "Orlando Magic guard Jase Richardson (concussion protocol) has been upgraded from questionable to available for Tuesday's game at the Hornets (Wednesday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 29). He had been sidelined under the concussion protocol.",
+   "roomHeads": {
+    "ORL": "ジェイス・リチャードソン、30日（水）ホーネッツ戦は出場可能へ格上げ　脳震盪プロトコル"
+   },
+   "roomHeadsEn": {
+    "ORL": "Jase Richardson upgraded to available Tuesday at Hornets after concussion protocol"
+   }
+  },
+  {
    "id": "gh-20261230-damian-lillard-cleared-fitness-panel-return-nets-haynes",
    "level": "reported",
    "teams": [
@@ -3742,6 +3792,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T02:36:00+09:00",
+ "updatedAt": "2026-12-30T02:50:12+09:00",
  "version": 1
 };
