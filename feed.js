@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "02:00",
+   "ts": "2026-12-30T02:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-cj-mccollum-probable-bulls-left-calf-strain",
+   "teams": [
+    "ATL"
+   ],
+   "headline": "CJ・マッカラム、30日（水）ブルズ戦は出場見込みへ格上げ　左ふくらはぎの肉離れ",
+   "headlineEn": "CJ McCollum upgraded to probable Tuesday vs. Bulls with left calf strain",
+   "summary": "ホークスのCJ・マッカラム（左ふくらはぎの肉離れ）は、米火曜（日本時間30日水曜）のブルズ戦について出場微妙から出場見込みへ格上げされた（NBA公式インジャリーレポート米東部時間12月29日正午版）。欠場が続いていたマッカラムは、最新版で復帰に一歩近づいた。",
+   "summaryEn": "Atlanta Hawks guard CJ McCollum (left calf strain) has been upgraded from questionable to probable for Tuesday's game against the Bulls (Wednesday JST), according to the NBA's official injury report (12:00 p.m. ET edition, Dec. 29). McCollum has been sidelined with the injury and is now a step closer to returning.",
+   "roomHeads": {
+    "ATL": "CJ・マッカラム、30日（水）ブルズ戦は出場見込みへ格上げ　左ふくらはぎの肉離れ"
+   },
+   "roomHeadsEn": {
+    "ATL": "CJ McCollum upgraded to probable Tuesday vs. Bulls with left calf strain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "01:15",
    "ts": "2026-12-30T01:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3688,6 +3713,6 @@ window.NBA_FEED = {
   "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
  ],
- "updatedAt": "2026-12-30T01:20:56+09:00",
+ "updatedAt": "2026-12-30T02:14:49+09:00",
  "version": 1
 };
