@@ -1,6 +1,23 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261229-gossip-mccain-bedwetting-confession",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジャレッド・マケイン、「13、14歳までおねしょしてた」告白がバズる　「熟睡タイプなんだ。同じ境遇のみんな、くじけるな」",
+      "headlineEn": "Jared McCain goes viral confessing he wet the bed until 13 or 14: 'I'm a deep sleeper'",
+      "summary": "サンダーのジャレッド・マケインがクリスマス当日の様子を記録した動画で、13、14歳まで夜におねしょをし、トレーニングパンツをはいて過ごしていたと明かした。ESPNのNBA公式Instagramが28日に取り上げると話題になり、マケイン本人も「コントロールできなかった。熟睡タイプなんだ。同じ境遇のみんな、くじけるな」とコメントした。",
+      "summaryEn": "Thunder guard Jared McCain revealed in a Christmas Day vlog that he wet the bed and wore Pull-Ups until he was 13 or 14. After ESPN's NBA Instagram shared the clip on Dec. 28, McCain commented that he 'couldn't control it' because he is a deep sleeper, adding a shoutout to fellow bed-wetters to never be discouraged.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T13:04:30+09:00",
+      "sourceName": "Parade",
+      "url": "https://parade.com/news/nba-player-jared-mccain-22-goes-viral-after-brave-bed-wetting-confession",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261229-derrick-jones-jr-questionable-return-timberwolves-adductor-rotowire",
       "level": "reported",
       "teams": [
@@ -3709,6 +3726,6 @@ window.NBA_FEED = {
     "gh-20261225-clarkson-questionable-spurs-mcbride-shamet-diawara-out",
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out"
   ],
-  "updatedAt": "2026-12-29T13:50:54+09:00",
+  "updatedAt": "2026-12-29T17:24:01+09:00",
   "version": 1
 };
