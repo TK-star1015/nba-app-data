@@ -1,23 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261229-gossip-mccain-bedwetting-confession",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジャレッド・マケイン、「13、14歳までおねしょしてた」告白がバズる　「熟睡タイプなんだ。同じ境遇のみんな、くじけるな」",
-      "headlineEn": "Jared McCain goes viral confessing he wet the bed until 13 or 14: 'I'm a deep sleeper'",
-      "summary": "サンダーのジャレッド・マケインがクリスマス当日の様子を記録した動画で、13、14歳まで夜におねしょをし、トレーニングパンツをはいて過ごしていたと明かした。ESPNのNBA公式Instagramが28日に取り上げると話題になり、マケイン本人も「コントロールできなかった。熟睡タイプなんだ。同じ境遇のみんな、くじけるな」とコメントした。",
-      "summaryEn": "Thunder guard Jared McCain revealed in a Christmas Day vlog that he wet the bed and wore Pull-Ups until he was 13 or 14. After ESPN's NBA Instagram shared the clip on Dec. 28, McCain commented that he 'couldn't control it' because he is a deep sleeper, adding a shoutout to fellow bed-wetters to never be discouraged.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T13:04:30+09:00",
-      "sourceName": "Parade",
-      "url": "https://parade.com/news/nba-player-jared-mccain-22-goes-viral-after-brave-bed-wetting-confession",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
       "id": "gh-20261229-derrick-jones-jr-questionable-return-timberwolves-adductor-rotowire",
       "level": "reported",
       "teams": [
@@ -882,6 +865,23 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "マーク・スタイン記者によると、バックスは次期ゼネラルマネジャー探しの外部サーチを担う代理店としてThe Team社を選定し、サーチは既に始まっている。ジョン・ホースト氏の後任が決まるまでは、ミルト・ニュートン副GM、デイブ・ディーン編成本部長、サマー・ジャッサー編成戦略・分析ディレクターの3人が委員会形式で職務を担う。",
       "summaryEn": "The Bucks have selected The Team agency to handle the external search for their next general manager, and the search has already begun, according to Marc Stein. Until Jon Horst's replacement is found, assistant GM Milt Newton, VP of basketball operations Dave Dean and director of basketball strategy and analytics Samer Jassar are handling those duties by committee."
+    },
+    {
+      "id": "gh-20261229-gossip-mccain-bedwetting-confession",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジャレッド・マケイン、「13、14歳までおねしょしてた」告白がバズる　「熟睡タイプなんだ。同じ境遇のみんな、くじけるな」",
+      "headlineEn": "Jared McCain goes viral confessing he wet the bed until 13 or 14: 'I'm a deep sleeper'",
+      "summary": "サンダーのジャレッド・マケインがクリスマス当日の様子を記録した動画で、13、14歳まで夜におねしょをし、トレーニングパンツをはいて過ごしていたと明かした。ESPNのNBA公式Instagramが28日に取り上げると話題になり、マケイン本人も「コントロールできなかった。熟睡タイプなんだ。同じ境遇のみんな、くじけるな」とコメントした。",
+      "summaryEn": "Thunder guard Jared McCain revealed in a Christmas Day vlog that he wet the bed and wore Pull-Ups until he was 13 or 14. After ESPN's NBA Instagram shared the clip on Dec. 28, McCain commented that he 'couldn't control it' because he is a deep sleeper, adding a shoutout to fellow bed-wetters to never be discouraged.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T13:04:30+09:00",
+      "sourceName": "Parade",
+      "url": "https://parade.com/news/nba-player-jared-mccain-22-goes-viral-after-brave-bed-wetting-confession",
+      "genre": "舞台裏",
+      "top": false
     },
     {
       "id": "gh-20261229-knicks-leon-rose-calling-teams-windhorst",
@@ -2277,74 +2277,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "ウォリアーズのステフィン・カリーは、右肘の負傷について「いい方向に向かっている」と語った。回復にどれくらいかかるかは分からないとしつつ、治るまで出場を続けると述べた。カリーは米金曜（日本時間26日土曜）のナゲッツ戦に30分出場して23得点を記録した。",
       "summaryEn": "Warriors star Stephen Curry said his right elbow injury is headed in the right direction. He said he does not know how long it will take to heal, but that he will keep playing through it while it heals. Curry played 30 minutes and scored 23 points in Friday's game against Denver (Saturday JST)."
-    },
-    {
-      "id": "gh-20261227-cooper-flagg-youngest-40-points-15-assists",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "クーパー・フラッグ、41得点・15アシストでNBA史上最年少の40得点＆15アシスト達成　マーベリックスはサンズに勝利",
-      "headlineEn": "Cooper Flagg becomes youngest in NBA history with 40 points and 15 assists in a game, leading Mavericks past Suns",
-      "date": "2026-12-27",
-      "time": "13:07",
-      "ts": "2026-12-27T13:07:59+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "summary": "クーパー・フラッグはサンズ戦で41得点・6リバウンド・15アシストを記録し、1試合で40得点以上と15アシスト以上を同時に達成したNBA史上最年少の選手となった。マーベリックスは117対109でサンズに勝利した。",
-      "summaryEn": "Cooper Flagg recorded 41 points, six rebounds and 15 assists against the Suns, becoming the youngest player in NBA history with at least 40 points and 15 assists in a game. The Mavericks beat the Suns 117-109."
-    },
-    {
-      "id": "gh-20261227-michael-porter-jr-noncommittal-pelicans-fa-future-scotto",
-      "level": "rumor",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "マイケル・ポーターJr.、ペリカンズでのFAの将来は明言せず「一日一日、チームの化学反応を見ながら」",
-      "headlineEn": "Michael Porter Jr. noncommittal on Pelicans free-agency future, taking it day by day",
-      "date": "2026-12-27",
-      "time": "12:10",
-      "ts": "2026-12-27T12:10:01+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5mnmdfl6k2p",
-      "reporter": "Michael Scotto",
-      "category": "契約",
-      "top": false,
-      "minor": true,
-      "summary": "マイケル・ポーターJr.は、ペリカンズでのフリーエージェントとしての将来について明言を避けた。一日一日、グループが化学反応を生めるかを見ながら進めるとし、今はチームの結束を高めることに集中していると語った。",
-      "summaryEn": "Michael Porter Jr. was noncommittal about his free-agency future with the Pelicans. He said the team is taking it day by day to see if the group can develop chemistry, and that the focus right now is on gelling better as a group."
-    },
-    {
-      "id": "gh-20261225-jazz-sign-chucky-hepburn-two-way-scotto",
-      "level": "official",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジャズ、チャッキー・ヘップバーンとツーウェイ契約を公式発表　昨季Gリーグで平均12.4得点・8.6アシスト",
-      "headlineEn": "Jazz officially sign Chucky Hepburn to two-way deal",
-      "date": "2026-12-27",
-      "time": "11:58",
-      "ts": "2026-12-27T11:58:52+09:00",
-      "sourceName": "NBA公式",
-      "url": "https://www.nba.com/players/transactions",
-      "category": "契約",
-      "top": false,
-      "minor": true,
-      "summary": "ユタ・ジャズがチャッキー・ヘップバーンとツーウェイ契約を結んだことが、NBA公式トランザクション記録で確認された（米12月26日付）。ヘップバーンは昨季、Gリーグのラプターズ905で平均12.4得点・8.6アシスト・2.4スティールを記録したが、今季はプレシーズンのハムストリング負傷でまだ出場しておらず、復帰が近づいていると報じられている。",
-      "summaryEn": "The Utah Jazz signing Chucky Hepburn to a two-way contract has been confirmed in the NBA official transactions record (dated Dec. 26 ET). Hepburn averaged 12.4 points, 8.6 assists and 2.4 steals per game with the Raptors 905 in the G League last season, but has yet to play this season after a preseason hamstring injury and is reportedly nearing a return.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/jazz-to-sign-chucky-hepburn-to-two-way-contract.html"
-        },
-        {
-          "label": "Bluesky",
-          "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n5gxmwhye22m"
-        }
-      ]
     },
     {
       "id": "gh-20261227-shai-gilgeous-alexander-out-rockets-right-ankle-sprain",
