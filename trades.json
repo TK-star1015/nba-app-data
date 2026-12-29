@@ -7,6 +7,142 @@
  },
  "trades": [
   {
+   "id": "trade-20261230-davis-warriors",
+   "feedId": "gh-20261230-anthony-davis-traded-warriors-draymond-green-porzingis-moody",
+   "date": "2026-12-30",
+   "asOf": "2026-12-30",
+   "title": "アンソニー・デイビスのウォリアーズ移籍トレード成立（報道）",
+   "titleEn": "Anthony Davis traded to Warriors (reported)",
+   "summary": "ウォリアーズがアンソニー・デイビスを獲得し、ドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーと無保護の2032年1巡目指名権をウィザーズへ送る。サラリーと指名権の内訳をまとめました。",
+   "summaryEn": "Golden State acquires Anthony Davis, sending Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick to Washington. Salary and pick breakdown inside.",
+   "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づくアプリ内サラリーデータ（v220）による。エプロン総額はムーディーの未達成見込みボーナス$500,000を含む。デイビスの15%トレードボーナスは過去の移籍時に放棄済みで発動しない。指名権はShams Charania報道（Hoops Rumors経由）の無保護2032年1巡目。公式発表はまだ出ていない。",
+   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) figures in the app's salary data (v220). Apron totals include Moses Moody's $500,000 unlikely bonus. Davis's 15% trade bonus was waived in a prior trade and does not trigger. The pick is the unprotected 2032 first-rounder per Shams Charania via Hoops Rumors. No official announcement has been made yet.",
+   "teams": [
+    {
+     "team": "GSW",
+     "in": [
+      {
+       "name": "アンソニー・デイビス",
+       "nameEn": "Anthony Davis",
+       "salary": 58456566,
+       "pos": "PF/C",
+       "age": 33,
+       "yearsLeft": 1,
+       "note": "来季 $62.8M（プレーヤーオプション）",
+       "noteEn": "2027-28 $62.8M (player option)"
+      }
+     ],
+     "out": [
+      {
+       "name": "ドレイモンド・グリーン",
+       "nameEn": "Draymond Green",
+       "salary": 27678571,
+       "pos": "PF/C",
+       "age": 36,
+       "yearsLeft": 0,
+       "note": "最終年",
+       "noteEn": "Expiring"
+      },
+      {
+       "name": "クリスタプス・ポルジンギス",
+       "nameEn": "Kristaps Porzingis",
+       "salary": 20000000,
+       "pos": "C",
+       "age": 31,
+       "yearsLeft": 1,
+       "note": "来季 $20.0M（プレーヤーオプション）",
+       "noteEn": "2027-28 $20.0M (player option)"
+      },
+      {
+       "name": "モーゼス・ムーディー",
+       "nameEn": "Moses Moody",
+       "salary": 12500000,
+       "pos": "SG",
+       "age": 24,
+       "yearsLeft": 1,
+       "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
+       "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
+      }
+     ],
+     "picksIn": [],
+     "picksInEn": [],
+     "picksOut": [
+      "2032年1巡目（無保護）"
+     ],
+     "picksOutEn": [
+      "2032 First Round (unprotected)"
+     ],
+     "capNote": "チームサラリーは$220,838,432から$219,116,427へ、$1,722,005減った（グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を放出し、デイビス$58,456,566を獲得）。ムーディーの未達成見込みボーナス$500,000も外れるため、エプロン総額は$221,338,432から$219,116,427へ$2,222,005減り、第2エプロンまで$2,569,573の余裕ができた。現金の授受は報じられていない。デイビスのトレードボーナスは放棄済みで発動しない。",
+     "capNoteEn": "Team salary fell from $220,838,432 to $219,116,427, down $1,722,005 (Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 out; Davis $58,456,566 in). Moody's $500,000 unlikely bonus also leaves, so the apron total falls $2,222,005, from $221,338,432 to $219,116,427, leaving $2,569,573 below the second apron. No cash has been reported, and Davis's trade bonus was previously waived and does not trigger.",
+     "salaryBefore": 220838432,
+     "salaryAfter": 219116427,
+     "apronBefore": 221338432,
+     "apronAfter": 219116427
+    },
+    {
+     "team": "WAS",
+     "in": [
+      {
+       "name": "ドレイモンド・グリーン",
+       "nameEn": "Draymond Green",
+       "salary": 27678571,
+       "pos": "PF/C",
+       "age": 36,
+       "yearsLeft": 0,
+       "note": "最終年",
+       "noteEn": "Expiring"
+      },
+      {
+       "name": "クリスタプス・ポルジンギス",
+       "nameEn": "Kristaps Porzingis",
+       "salary": 20000000,
+       "pos": "C",
+       "age": 31,
+       "yearsLeft": 1,
+       "note": "来季 $20.0M（プレーヤーオプション）",
+       "noteEn": "2027-28 $20.0M (player option)"
+      },
+      {
+       "name": "モーゼス・ムーディー",
+       "nameEn": "Moses Moody",
+       "salary": 12500000,
+       "pos": "SG",
+       "age": 24,
+       "yearsLeft": 1,
+       "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
+       "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
+      }
+     ],
+     "out": [
+      {
+       "name": "アンソニー・デイビス",
+       "nameEn": "Anthony Davis",
+       "salary": 58456566,
+       "pos": "PF/C",
+       "age": 33,
+       "yearsLeft": 1,
+       "note": "来季 $62.8M（プレーヤーオプション）",
+       "noteEn": "2027-28 $62.8M (player option)"
+      }
+     ],
+     "picksIn": [
+      "2032年1巡目（無保護）"
+     ],
+     "picksInEn": [
+      "2032 First Round (unprotected)"
+     ],
+     "picksOut": [],
+     "picksOutEn": [],
+     "capNote": "チームサラリーは$194,462,525から$196,184,530へ、$1,722,005増えた（デイビス$58,456,566を放出し、グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を獲得）。ムーディーの未達成見込みボーナス$500,000がエプロン計算に算入されるため、エプロン総額は$194,462,525から$196,684,530へ$2,222,005増えるが、第1エプロンまで$12,330,470の余裕がある。現金の授受は報じられていない。",
+     "capNoteEn": "Team salary rose from $194,462,525 to $196,184,530, up $1,722,005 (Davis $58,456,566 out; Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 in). Moody's $500,000 unlikely bonus counts toward the apron, so the apron total rises $2,222,005, from $194,462,525 to $196,684,530, still $12,330,470 below the first apron. No cash has been reported.",
+     "salaryBefore": 194462525,
+     "salaryAfter": 196184530,
+     "apronBefore": 194462525,
+     "apronAfter": 196684530
+    }
+   ]
+  },
+  {
    "id": "trade-20261217-hachimura-gordon",
    "feedId": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
    "date": "2026-12-17",
@@ -423,5 +559,5 @@
    "asOf": "2026-12-03"
   }
  ],
- "updatedAt": "2026-12-18"
+ "updatedAt": "2026-12-30T03:34:27.460921+09:00"
 }
