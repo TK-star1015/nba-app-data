@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T08:00:00+09:00",
- "edition": "2026-12-29_06_00PM",
+ "updatedAt": "2026-12-30T08:45:00+09:00",
+ "edition": "2026-12-29_06_45PM",
  "teams": {
   "CHI": [
    {
@@ -501,14 +501,6 @@
     "reason": "Left Calf Injury Management",
     "reasonJa": "左ふくらはぎの負傷（経過観察）",
     "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ジョーダン・マクラフリン",
-    "nameEn": "Jordan McLaughlin",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-30"
    },
    {
     "name": "ビクター・ウェンバンヤマ",
