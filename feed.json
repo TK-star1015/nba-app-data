@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261230-draymond-green-unlikely-stay-wizards-flip-buyout-shams",
+   "level": "rumor",
+   "teams": [
+    "WAS",
+    "GSW"
+   ],
+   "headline": "ドレイモンド・グリーン、ウィザーズに残る可能性は低いとシャムズ記者　再移籍か買取の見通し",
+   "headlineEn": "Draymond Green very likely won't end up with Wizards, could be flipped or bought out, per Shams Charania",
+   "date": "2026-12-30",
+   "time": "07:00",
+   "ts": "2026-12-30T07:00:07+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/more-on-ad-blockbuster-green-reactions-grades.html",
+   "reporter": "Shams Charania",
+   "category": "トレード",
+   "top": false,
+   "summary": "ESPNのShams Charaniaは「The Pat McAfee Show」で、アンソニー・デイビス取引でウィザーズへ向かうドレイモンド・グリーンについて、ウィザーズに残らない可能性が非常に高いとの見通しを示したとHoops Rumorsが伝えた。取引拡大による再移籍、別取引での移籍、買取のいずれかになる可能性があるという。",
+   "summaryEn": "ESPN's Shams Charania said on The Pat McAfee Show that there is a very good chance Draymond Green, headed to Washington in the Anthony Davis trade, won't end up with the Wizards, Hoops Rumors reports. Green could be flipped in an expanded deal, dealt separately, or negotiate a buyout."
+  },
+  {
    "level": "official",
    "date": "2026-12-30",
    "time": "07:00",
@@ -3890,6 +3910,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T07:05:13+09:00",
+ "updatedAt": "2026-12-30T07:05:24+09:00",
  "version": 1
 }
