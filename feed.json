@@ -1,6 +1,34 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-30",
+   "time": "09:15",
+   "ts": "2026-12-30T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261230-victor-wembanyama-available-grizzlies-kris-murray-out",
+   "teams": [
+    "SAS",
+    "MEM"
+   ],
+   "headline": "ビクター・ウェンバンヤマ、30日（水）グリズリーズ戦は出場可能へ格上げ　左足首捻挫で前戦欠場から復帰へ／クリス・マレーは腰の痛みで欠場へ格下げ",
+   "headlineEn": "Victor Wembanyama upgraded to available Tuesday at Grizzlies after missing previous game with left ankle sprain; Kris Murray downgraded to out with low back soreness",
+   "summary": "スパーズのビクター・ウェンバンヤマは、米火曜（日本時間30日水曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後7時15分版）。ウェンバンヤマは左足首の捻挫で前戦のホークス戦を欠場しており、同戦で復帰できる見通しとなった。一方、グリズリーズのクリス・マレー（腰の痛み）は同戦について出場微妙から欠場（アウト）へ格下げされた。",
+   "summaryEn": "San Antonio Spurs center Victor Wembanyama has been upgraded from questionable to available for Tuesday's game at the Grizzlies (Wednesday JST), according to the NBA's official injury report (7:15 p.m. ET edition, Dec. 29). Wembanyama missed the previous game against the Hawks with a left ankle sprain and is now cleared to return. Grizzlies forward Kris Murray (low back soreness) has been downgraded from questionable to out for the same game.",
+   "roomHeads": {
+    "SAS": "ビクター・ウェンバンヤマ、30日（水）グリズリーズ戦は出場可能へ格上げ　左足首捻挫で前戦欠場から復帰へ",
+    "MEM": "クリス・マレー、30日（水）スパーズ戦は腰の痛みで欠場へ格下げ／ビクター・ウェンバンヤマは出場可能へ"
+   },
+   "roomHeadsEn": {
+    "SAS": "Victor Wembanyama upgraded to available Tuesday at Grizzlies after missing previous game with left ankle sprain",
+    "MEM": "Kris Murray downgraded to out Tuesday vs. Spurs with low back soreness; Victor Wembanyama upgraded to available"
+   }
+  },
+  {
    "id": "gh-20261230-draymond-green-buyout-sixers-lakers-celtics-shams",
    "level": "rumor",
    "teams": [
@@ -4143,6 +4171,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T09:06:51+09:00",
+ "updatedAt": "2026-12-30T09:21:03+09:00",
  "version": 1
 }
