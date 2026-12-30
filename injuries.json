@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T10:15:00+09:00",
- "edition": "2026-12-29_08_15PM",
+ "updatedAt": "2026-12-30T11:30:00+09:00",
+ "edition": "2026-12-29_09_30PM",
  "teams": {
   "CHI": [
    {
@@ -628,24 +628,6 @@
     "status": "Out",
     "reason": "Left Hamstring Injury Management",
     "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-30"
-   },
-   {
-    "name": "ジョエル・エンビード",
-    "nameEn": "Joel Embiid",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain/Bone Bruise Injury Management",
-    "reasonJa": "左足首の捻挫・骨挫傷（経過観察）",
-    "lastSeen": "2026-12-30",
-    "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場していたが、12月27日クリッパーズ戦は出場微妙から出場可能へ格上げされ復帰へ（NBA公式レポート）",
-    "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
-   },
-   {
-    "name": "レブロン・ジェームズ",
-    "nameEn": "LeBron James",
-    "status": "Questionable",
-    "reason": "Low Back/Sciatica Management",
-    "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-30"
    }
   ],
