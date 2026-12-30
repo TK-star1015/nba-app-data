@@ -201,6 +201,26 @@ window.NBA_FEED = {
       "summaryEn": "The Rockets recalled rookie guard Bruce Thornton from the G League's Rio Grande Valley Vipers. He is back with the parent club ahead of Wednesday's game at Golden State, though he is not guaranteed to play. Thornton is averaging 24.7 points, 5.4 rebounds, 5.2 assists and 1.1 steals across nine G League games this season."
     },
     {
+      "id": "gh-20261231-rss-pelicans-dumars-worst-moves-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ペリカンズ、ジョー・デュマーズ体制の「最悪の5手」をYahooが検証　接戦の勝ち方以前に根深い問題と指摘",
+      "headlineEn": "Yahoo ranks the Pelicans' five worst moves of the Joe Dumars era, arguing the problems run deeper than close games",
+      "date": "2026-12-31",
+      "time": "02:05",
+      "ts": "2026-12-31T02:05:45+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/the-pelicans-5-worst-moves-of-the-joe-dumars-era--and-what-might-be-their-greatest-sin-170627129.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsは、ジョー・デュマーズ体制下のペリカンズについて「最悪の5手」を挙げて検証する分析記事を掲載した。デュマーズは接戦の勝ち方を学ぶ必要があると語るが、記事はチームの問題はそれよりはるかに根深いと指摘している。",
+      "summaryEn": "Yahoo Sports published an analysis ranking the five worst moves of the Pelicans' Joe Dumars era. Dumars says New Orleans just needs to learn to win close games, but the article argues the real issues run much deeper."
+    },
+    {
       "level": "official",
       "date": "2026-12-31",
       "time": "02:00",
@@ -246,6 +266,46 @@ window.NBA_FEED = {
       "summaryEn": "The Timberwolves have not issued a formal update since announcing about two weeks ago that Joan Beringer's left knee posterior capsule sprain would be reevaluated in seven to 10 days. Team and league sources say Beringer is getting close to returning and could be back as soon as Thursday against Denver. Because it is the first real injury of the 20-year-old's NBA career, the team wants to avoid setting an exact target date."
     },
     {
+      "id": "gh-20261231-feature-nba-private-capital-front-office-sports",
+      "level": "feature",
+      "teams": [
+        "LAL",
+        "MIN",
+        "POR",
+        "GSW",
+        "SAC"
+      ],
+      "headline": "NBAに集まる民間資本　2025年以降の球団売却6件で総額約390億ドル、少数株主争いも加速",
+      "headlineEn": "Private capital floods into the NBA as team sales and minority stakes surge",
+      "date": "2026-12-31",
+      "time": "01:02",
+      "ts": "2026-12-31T01:02:37+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/nba-becoming-playground-private-capital/",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Front Office Sportsの特集によると、NBAでは2025年以降に支配権の移る球団売却が6件あり、合計評価額は約390億ドルに達した。大型売却のペースが続くかは不透明でも、少数株主への競争は強まっており、プライベートエクイティやファミリーオフィスが資金と不動産開発などの知見を持ち込んでいる。球団経営がコート外の収益源やファン体験まで含む事業へ変わる中、評価額がどこまで上がるかが焦点になっている。",
+      "summaryEn": "Front Office Sports reports that six change-of-control NBA team sales since 2025 have carried a combined value of nearly $39 billion. Even if blockbuster sales slow, competition for minority stakes is intensifying, with private equity firms and family offices bringing capital and expertise in areas such as real estate development. As running a team increasingly means building revenue streams and fan experiences off the court, the question is how much higher valuations can go."
+    },
+    {
+      "id": "gh-20261231-malik-beasley-sued-unpaid-debt-espn",
+      "level": "reported",
+      "teams": [],
+      "headline": "マリック・ビーズリー、未払い債務約170万ドルで提訴される　スポーツ金融会社がマイアミの民事裁判所に訴え",
+      "headlineEn": "Malik Beasley sued for nearly $1.7 million over unpaid debt",
+      "date": "2026-12-31",
+      "time": "00:55",
+      "ts": "2026-12-31T00:55:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
+      "reporter": "David Purdum",
+      "category": "話題",
+      "top": false,
+      "summary": "スポーツ金融会社アリヤ・スポーツ・ファイナンス・ファンドが、未払い債務約170万ドルの支払いを求めてマリック・ビーズリーをマイアミの民事裁判所に提訴したとESPNが報じた。訴状によるとビーズリーは2022年に310万ドル、2024年に26万3000ドルを借り入れ、2025年の満期時に約169万8462ドルが未払いのままだったという。ビーズリーは12月に賭博関連事件で有罪を認めており、量刑は10月に予定されている。",
+      "summaryEn": "ESPN reported that Aliya Sports Finance Fund sued Malik Beasley in Miami civil court seeking nearly $1.7 million in unpaid debt. According to the suit, Beasley borrowed $3.1 million in 2022 and another $263,000 in 2024, leaving about $1,698,462 unpaid when the loans matured in 2025. Beasley pleaded guilty in December in a gambling-related case and is scheduled to be sentenced in October."
+    },
+    {
       "id": "gh-20261231-lebron-draymond-green-front-office",
       "level": "reported",
       "teams": [
@@ -264,6 +324,22 @@ window.NBA_FEED = {
       "top": false,
       "summary": "76ersのレブロン・ジェームズはキングス戦後の取材で、ドレイモンド・グリーンが買取でフリーエージェントになった場合に一緒にプレーしたいかという質問を予期し、「私はフロントではない。チームに合うか判断するのはフロントの仕事」と明言を避けた。そのうえで、優勝を狙うチームにとってグリーンは力になる存在で、「信じられないほどの競争者」だと評価した。グリーンをウィザーズへ送る取引はまだ公式発表されておらず、第三のチームへの再移籍や買取の可能性も残っている。",
       "summaryEn": "After the 76ers' win over Sacramento, LeBron James anticipated the question of whether he would want to play with Draymond Green if Green is bought out, and deflected it: \"I'm not in the front office. That is the front office's job to see if it's good for our team.\" He added that Green adds value to any team striving to win a championship and called him a great ultra competitor. The trade sending Green to Washington is not yet official, and a flip to a third team or a buyout remains possible."
+    },
+    {
+      "id": "gh-20261231-gossip-luka-thumbs-up-reaves",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ルカ・ドンチッチ、オースティン・リーブスの「中指」カメラにサムズアップで応答　リーブス「もっと期待してたのに」",
+      "headlineEn": "Luka Doncic answers Austin Reaves' viral middle finger with a thumbs up",
+      "summary": "レイカーズのルカ・ドンチッチはロケッツ戦の第3クォーター、トンネルのカメラに向かって笑顔でサムズアップした。日曜のグリズリーズ戦でオースティン・リーブスが同じカメラに中指を立ててバズった直後で、リーブスは「もっと期待してた。彼はいい奴だ」と冗談を言った。",
+      "summaryEn": "Lakers star Luka Doncic smiled and gave a thumbs up to the tunnel camera in the third quarter against the Rockets, days after Austin Reaves went viral for flipping off the same camera against the Grizzlies. Reaves joked that he had expected better from Doncic, calling him a good guy.",
+      "date": "2026-12-31",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/30/sports/lakers-luka-doncic-responds-to-austin-reaves-viral-middle-finger-with-tunnel-gesture/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20261230-karim-lopez-hamstring-surgery",
@@ -1324,6 +1400,42 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261230-gossip-lebron-rolling-floor-roast",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "SAC"
+      ],
+      "headline": "レブロン・ジェームズ、軽い接触で床を転がりファンから総ツッコミ　「ジョーダンがこんなことする想像ができない」",
+      "headlineEn": "Fans roast LeBron James for rolling on floor after minor foul: 'Jordan would never'",
+      "summary": "76ersのレブロン・ジェームズはキングス戦の最初のポゼッションでザック・ラビーンに後頭部を触れられ、床に倒れて転がった。リプレーでは接触が軽く見えたため、映像が拡散し「ジョーダンがこんなことをする想像ができない」とファンからからかわれた。",
+      "summaryEn": "76ers forward LeBron James fell and rolled on the floor after Zach LaVine appeared to hit the back of his head on the first possession against the Kings. The replay made the contact look light, the clip went viral, and fans joked that Michael Jordan would never do that.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T19:02:48+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/fans-roast-lebron-james-for-rolling-around-the-floor-after-a-minor-foul",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-woodson-blasts-kings-starters",
+      "level": "gossip",
+      "teams": [
+        "SAC",
+        "PHI"
+      ],
+      "headline": "マイク・ウッドソン監督、43点差大敗で先発陣を公然批判　「先発はひどかった。本当にひどかった」",
+      "headlineEn": "Mike Woodson blasts Kings starters after 43-point loss: 'They were just awful'",
+      "summary": "キングスのマイク・ウッドソン監督は76ersに85-128で敗れた後、「先発は休んだようなものだった」「先発はひどかった。本当にひどかった」と公然と批判した。先発5人は合計35得点、FG11/45に終わり、ベンチの方がエネルギーがあると評した。",
+      "summaryEn": "Kings coach Mike Woodson ripped his starters after a 128-85 loss to the 76ers, saying they took the night off and were just awful. The starting five combined for 35 points on 11-of-45 shooting, while Woodson credited the bench for playing with more energy.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T17:25:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/mike-woodson-blasts-kings-starters-after-embarrassing-43-point-loss",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
       "id": "gh-20261229-derozan-gave-up-remaining-salary-fischer",
       "level": "reported",
       "teams": [
@@ -2237,318 +2349,6 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "マーク・スタイン記者によると、バックスは次期ゼネラルマネジャー探しの外部サーチを担う代理店としてThe Team社を選定し、サーチは既に始まっている。ジョン・ホースト氏の後任が決まるまでは、ミルト・ニュートン副GM、デイブ・ディーン編成本部長、サマー・ジャッサー編成戦略・分析ディレクターの3人が委員会形式で職務を担う。",
       "summaryEn": "The Bucks have selected The Team agency to handle the external search for their next general manager, and the search has already begun, according to Marc Stein. Until Jon Horst's replacement is found, assistant GM Milt Newton, VP of basketball operations Dave Dean and director of basketball strategy and analytics Samer Jassar are handling those duties by committee."
-    },
-    {
-      "id": "gh-20261229-gossip-jokic-groin-foul-lamelo",
-      "level": "gossip",
-      "teams": [
-        "DEN",
-        "MIN"
-      ],
-      "headline": "ニコラ・ヨキッチ、味方に股間を打たれたのにファウルはラメロ・ボールに　ファン「八百長しようとして負けた」",
-      "headlineEn": "Nikola Jokic hit in groin by teammate, but foul stays on LaMelo Ball; fans joke 'tried rigging it and still lost'",
-      "summary": "ナゲッツ対ティンバーウルブズ戦で、ニコラ・ヨキッチはラメロ・ボールをかわそうとした味方と接触して股間を打たれたが、ファウルはボールのまま残った。スロー映像で味方の接触と分かりファンは審判をからかったが、試合はティンバーウルブズが113-101で勝った。",
-      "summaryEn": "In Denver's game against Minnesota, Nikola Jokic was accidentally struck in the groin by a teammate trying to get past LaMelo Ball, yet the foul remained on Ball. Slow-motion replays showed the teammate made contact, prompting fan jokes about the officiating, and Minnesota still won 113-101.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T16:56:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-tried-rigging-the-game-still-lost-nba-fans-hilariously-react-nikola-jokic-getting-hit-groin-by-teammate-but-refs-penalizing-lamelo-ball",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-gobert-first-three-toe-line",
-      "level": "gossip",
-      "teams": [
-        "MIN",
-        "DEN"
-      ],
-      "headline": "ルディ・ゴベール、14年目で初の3ポイントかと思いきやつま先がラインに　ファン「空気読んで3点に」",
-      "headlineEn": "Rudy Gobert's would-be first career 3 ruled a 2 for toe on line; fans plead 'read the room'",
-      "summary": "ティンバーウルブズのルディ・ゴベールがナゲッツ戦の第4クォーター、ラメロ・ボールからのインバウンドを受けてウィングからロングショットを沈め、ベンチも客席も沸いた。しかし右足のつま先がラインにかかっており2ポイント判定に。ゴベールはレギュラーシーズン937試合で3ポイント成功がまだなく、ファンからは「空気を読んで3点にして」「つま先がラインなのがゴベールらしい」と同情と笑いの声が上がった。",
-      "summaryEn": "Timberwolves center Rudy Gobert drained a long wing jumper off a LaMelo Ball inbounds pass in the fourth quarter against Denver, sparking celebrations from the bench and crowd, only for his right toe on the line to make it a 2. Gobert still has no made 3 in 937 regular-season games, and fans reacted with sympathy and jokes, pleading for officials to 'read the room' and count it as a 3.",
-      "date": "2026-12-29",
-      "sourceName": "Pro Football Network",
-      "url": "https://www.profootballnetwork.com/nba/nba-fans-react-rudy-goberts-1st-career-3-pointer-ruled-2/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-lebron-heckled-jordan-82",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "LAC"
-      ],
-      "headline": "レブロン・ジェームズ、欠場の夜にクリッパーズファンから野次　「お前はマイクじゃない。マイクは40歳で82試合出た」",
-      "headlineEn": "LeBron James heckled by Clippers fan on rest night: 'Mike played 82 at age 40'",
-      "summary": "76ersがクリッパーズに119-117で勝った試合で、腰の張りのため欠場していたレブロン・ジェームズがベンチに座っていると、バスケット裏のファンが「お前はマイクじゃない。マイクは40歳で82試合出た」と声をかけた。動画はSNSで拡散し、ジェームズは頭を少し動かしたものの直接は反応しなかったという。",
-      "summaryEn": "During Philadelphia's 119-117 win over the Clippers, a fan behind the basket heckled a resting LeBron James, who was sitting out with back stiffness, shouting that he is not Mike and that Jordan played 82 games at age 40. The video went viral; James briefly moved his head but did not directly engage.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T21:04:30+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/played_82_at_age_40_lebron_james_gets_heckled_by_clippers_fan_over_michael_jordans_record/s1_17730_44772848",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-mccain-bedwetting-confession",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジャレッド・マケイン、「13、14歳までおねしょしてた」告白がバズる　「熟睡タイプなんだ。同じ境遇のみんな、くじけるな」",
-      "headlineEn": "Jared McCain goes viral confessing he wet the bed until 13 or 14: 'I'm a deep sleeper'",
-      "summary": "サンダーのジャレッド・マケインがクリスマス当日の様子を記録した動画で、13、14歳まで夜におねしょをし、トレーニングパンツをはいて過ごしていたと明かした。ESPNのNBA公式Instagramが28日に取り上げると話題になり、マケイン本人も「コントロールできなかった。熟睡タイプなんだ。同じ境遇のみんな、くじけるな」とコメントした。",
-      "summaryEn": "Thunder guard Jared McCain revealed in a Christmas Day vlog that he wet the bed and wore Pull-Ups until he was 13 or 14. After ESPN's NBA Instagram shared the clip on Dec. 28, McCain commented that he 'couldn't control it' because he is a deep sleeper, adding a shoutout to fellow bed-wetters to never be discouraged.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T13:04:30+09:00",
-      "sourceName": "Parade",
-      "url": "https://parade.com/news/nba-player-jared-mccain-22-goes-viral-after-brave-bed-wetting-confession",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-knicks-leon-rose-calling-teams-windhorst",
-      "level": "rumor",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス、レオン・ローズ球団社長自ら他球団へ電話とウィンドホースト記者　通常は行わない動きで先発級の放出も協議対象か",
-      "headlineEn": "Knicks president Leon Rose has been calling teams himself, Windhorst says, an unusual move with starters open to discussion",
-      "date": "2026-12-29",
-      "sourceName": "For The Win",
-      "url": "https://ftw.usatoday.com/story/sports/nba/2026/12/28/knicks-trade-rumors-take-turn-latest-report-leon-rose/93399912007/",
-      "reporter": "Brian Windhorst",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNのブライアン・ウィンドホースト記者はポッドキャストで、ニックスのレオン・ローズ球団社長が10〜14日ほど前から他球団へ自ら電話をかけ、電話にも出ていると伝えた。通常は最前線の交渉を行わないローズ氏の動きを「異例」とし、チームがトレード交渉で電話をしていることは確かに聞いたという。ティム・マクマホン記者は、オールスター級は対象外だが先発級選手については協議に応じると補足した。",
-      "summaryEn": "ESPN's Brian Windhorst said on a podcast that Knicks president Leon Rose began calling other teams himself about 10 to 14 days ago and has also been returning calls, calling it unusual for Rose, who normally does not handle frontline negotiations. Windhorst said he had definitely heard the Knicks were on the phone. Tim MacMahon added that New York is willing to talk about starters, though not All-Stars.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/knicks-notes-trade-talks-bridges-shamet-clarkson.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261229-gossip-shumpert-durant-role-player",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "イマン・シャンパート、ケビン・デュラントに反撃　「史上最高のロールプレーヤー。おめでとう」ウォリアーズ移籍を再び批判",
-      "headlineEn": "Iman Shumpert fires back at Kevin Durant: 'Greatest role player ever'",
-      "summary": "ケビン・デュラントが12月24日に「ケビン・ラブ、J.R.スミス、イマン・シャンパート、リチャード・ジェファーソンが嫌いだった」と投稿したことに対し、シャンパートは自身のポッドキャストで反撃した。2016年にサンダーからウォリアーズへ移籍したデュラントについて「史上最高のロールプレーヤーだ。おめでとう」と皮肉り、「ラッセル・ウェストブルックを置いて逃げた」と批判した。",
-      "summaryEn": "After Kevin Durant posted on Dec. 24 that he never liked Kevin Love, J.R. Smith, Iman Shumpert or Richard Jefferson, Shumpert fired back on his podcast. He called Durant the 'greatest role player ever' for leaving Oklahoma City for Golden State in 2016 and accused him of running out on Russell Westbrook.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T07:07:19+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-i-called-h-e-s-t-iman-shumpert-goes-ballistic-on-kevin-durant-with-bad-b-ch-remark-over-warriors-move",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-portnoy-lebron-bubble-title",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "デイブ・ポートノイ、レブロン・ジェームズのバブル優勝を再び否定　「ミッキーマウス優勝。数に入らない」",
-      "headlineEn": "Dave Portnoy dismisses LeBron James' bubble title as 'Mickey Mouse' championship",
-      "summary": "レブロン・ジェームズが2020年のバブル優勝について「人々はあのチームの強さを忘れている。リーグ最強のチームだった」と語ったことを受け、バーストール・スポーツ創設者のデイブ・ポートノイは月曜日に反論した。「ミッキーマウス優勝だ。数に入らない。プレーオフの良さはアウェー戦や観客にあるのに、あれには何もなかった」と語った。",
-      "summaryEn": "After LeBron James defended the 2020 bubble championship by saying people forget how great that Lakers team was, Barstool Sports founder Dave Portnoy dismissed it on Monday as a 'Mickey Mouse title' that does not count. Portnoy argued the bubble lacked the road games and crowds that make the playoffs great.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T10:38:28+09:00",
-      "sourceName": "The Comeback",
-      "url": "https://thecomeback.com/nba/dave-portnoy-rejects-los-angeles-lakes-lebron-james-bubble-championship.html",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-jokic-demon-question",
-      "level": "gossip",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "ニコラ・ヨキッチ、試合後に「悪魔に人生を繰り返せと言われたら」と哲学質問　「同じ間違いも含めて、もう一度やる」",
-      "headlineEn": "Nikola Jokic gets a Nietzsche 'demon' question after a game: 'I would do the same thing again, mistakes and all'",
-      "summary": "謎の記者が前日にジャマール・マレーへ「体と魂、強いのはどっち」と聞いて話題になったばかり。翌日はヨキッチにニーチェの永劫回帰をぶつけ、ヨキッチは「質問は何？」と困惑しつつ「同じことをもう一度やる。間違いから学ぶ」と真面目に答えた。",
-      "summaryEn": "A mystery reporter who had just gone viral asking Jamal Murray whether his body or soul was stronger followed up by putting Nietzsche's eternal recurrence to Jokic. After asking what the question was, Jokic answered seriously that he would do it all again and learn from his mistakes.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T21:34:26+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/reporter-shocks-nikola-jokic-with-another-crazy-question",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-shaq-surprise-visit-montana",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、「シャックから届いた」と母が嘘をついた自閉症の少年宅へ本人がサプライズ訪問　少年は5回ハグ",
-      "headlineEn": "Shaquille O'Neal surprises autistic boy whose mom lied that his gift came from Shaq; the boy hugged him five times",
-      "summary": "言葉を話さない自閉症の息子モンタナが言うことを聞くのは「シャックに電話するよ」と言った時だけという母親が、クリスマスのシャックのボールを「本人から届いた」と伝えた動画が拡散。本人が自宅に現れ、母親は「息子はシャックを5回ハグした」と明かした。",
-      "summaryEn": "A mother whose nonverbal autistic son Montana only listens when she threatens to call Shaq told him his Christmas Shaq basketball came from O'Neal himself, and the video spread. O'Neal then showed up at their home, and the mother said Montana hugged him five times.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T20:40:00+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/nba-legends-basketball-news-shaquille-oneal-turns-moms-white-lie-into-reality-with-surprise-visit-to-her-autistic-son-who-adores-him/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-gossip-randle-vibe-killer",
-      "level": "gossip",
-      "teams": [
-        "BKN",
-        "LAL"
-      ],
-      "headline": "ジュリアス・ランドルは「ロッカーの雰囲気を壊す男」　レイカーズ担当記者が古巣復帰に強い反対",
-      "headlineEn": "Julius Randle called a 'vibe killer' in the locker room as Lakers reporter strongly opposes a reunion",
-      "summary": "レイカーズ担当のヨヴァン・ブーハ記者は、ランドルが去った後にニックスもティンバーウルブズも良くなったと指摘。「ミネソタではコーチ陣も選手も、ランドルはロッカーの雰囲気を壊す存在だったと暗に伝えている」と語り、復帰案に反対した。",
-      "summaryEn": "Lakers reporter Jovan Buha noted that both the Knicks and Timberwolves improved after Randle left. He said Minnesota's coaches and players have been telegraphing that Randle was a vibe killer in the locker room, and opposed a Lakers reunion.",
-      "date": "2026-12-29",
-      "ts": "2026-12-29T22:01:15+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/a_vibe_killer_lakers_get_stern_warning_against_chasing_former_knicks_star_to_help_luka_doncic/s1_17730_44773038",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261228-rss-anthony-davis-trade-guide-espn",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "WAS",
-        "PHI",
-        "GSW",
-        "ATL"
-      ],
-      "headline": "ESPN、アンソニー・デイビスのトレード案5件を提示　76ers／ウォリアーズ／ホークスなど、ウィザーズが検討し得る大型案",
-      "headlineEn": "ESPN lays out five Anthony Davis trade proposals involving the 76ers, Warriors and Hawks",
-      "date": "2026-12-28",
-      "time": "23:36",
-      "ts": "2026-12-28T23:36:09+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
-      "reporter": "NBA Insiders",
-      "category": "トレード",
-      "top": false,
-      "summary": "ESPNは、アンソニー・デイビスのトレードは「起きるかどうかではなく、いつ起きるか」の問題だとして、リスクと見返りを整理したガイドを公開した。ウィザーズが検討し得る大型トレード案5件を提示する内容で、76ers、ウォリアーズ、ホークスなどが関わる案が含まれる。これはメディアの提案・分析であり、協議の成立や合意を報じるものではない。",
-      "summaryEn": "ESPN published a guide framing an Anthony Davis trade as a matter of when, not if, and laying out the risks and rewards. It presents five blockbuster proposals the Wizards could consider, involving teams including the 76ers, Warriors and Hawks. This is media proposal and analysis, not a report of agreed or completed talks."
-    },
-    {
-      "id": "gh-20261228-rss-keaton-wagler-clippers-rookie-starter-growth-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリッパーズの新人キートン・ワグラー、先発として成長示す　クリスマスの週にキャリア初の先発3試合",
-      "headlineEn": "Clippers rookie Keaton Wagler shows growth as a starter with first three career starts during Christmas week",
-      "date": "2026-12-28",
-      "time": "15:55",
-      "ts": "2026-12-28T15:55:16+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/la-clippers-rookie-keaton-wagler-065516622.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "クリッパーズの新人キートン・ワグラーはクリスマスの週にキャリア初の先発3試合を経験し、先発としての成長を見せているとYahooが伝えた。開幕から27試合はベンチ出場だったが、負傷者とクリス・ダンの移籍を受けて先発に回った。ワグラーは自信を持って自由にプレーできていると語り、タイロン・ルーHCも経験を積むにつれて出場時間が増えると見ている。",
-      "summaryEn": "Clippers rookie Keaton Wagler reached a milestone during Christmas week, logging the first three starts of his career, Yahoo reported. He came off the bench for the first 27 games before stepping in amid injuries and the departure of Kris Dunn. Wagler said he is playing with confidence and freedom, and coach Tyronn Lue expects his minutes to grow as he gains experience."
-    },
-    {
-      "id": "gh-20261228-draymond-green-admits-awful-play-vows-fix-espn",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ドレイモンド・グリーン、不振を「最悪」と認め修正を誓う　「直した時に評価も更新してほしい」",
-      "headlineEn": "Draymond Green admits 'awful' play, vows to fix it and urges updated discourse 'when I fix it'",
-      "date": "2026-12-28",
-      "time": "15:37",
-      "ts": "2026-12-28T15:37:19+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50898395/warriors-draymond-green-admits-awful-play-urges-updated-discourse-fix-it",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "summary": "ウォリアーズのドレイモンド・グリーンは、最近の自身のプレーを2度「最悪」と表現したことを認めたうえで、チームのシーズンが崩れる前に修正し、より大きな影響を与えられるようになると誓った。ESPNは、グリーンが自分をめぐる評価について、直した時には見方も更新してほしいと求めたと伝えている。",
-      "summaryEn": "Warriors forward Draymond Green admitted to what he has twice described as 'awful' play recently, and vowed to correct it in time to make a larger impact before his team's season flounders. ESPN reported that Green urged an updated discourse about him 'when I fix it.'"
-    },
-    {
-      "id": "gh-20261228-jazz-markkanen-not-discouraging-calls-stein",
-      "level": "rumor",
-      "teams": [
-        "UTA"
-      ],
-      "headline": "ジャズ、ラウリ・マルカネンへの問い合わせを積極的に募ってはいないが「止めてもいない」とスタイン記者",
-      "headlineEn": "Jazz not actively soliciting Markkanen offers but 'not exactly discouraging those calls,' per Stein",
-      "date": "2026-12-28",
-      "time": "13:14",
-      "ts": "2026-12-28T13:14:03+09:00",
-      "sourceName": "Heavy",
-      "url": "https://heavy.com/sports/nba/portland-trail-blazers/lauri-markkanen-trade-update/",
-      "reporter": "Marc Stein",
-      "category": "トレード",
-      "top": false,
-      "summary": "マーク・スタイン記者によると、ジャズはラウリ・マルカネンへのトレード提示を積極的に募る段階には達していないが、入ってくる問い合わせへの対応は注視に値するという。リーグ関係者は「その電話を止めているわけでもない」と話している。具体的な協議先は報じられていない。マルカネンは今季、右手と手首の負傷を抱えながらプレーし、28日（月）のキングス戦ではチーム最多25得点を記録した。",
-      "summaryEn": "The Jazz have not reached the point of actively soliciting trade offers for Lauri Markkanen, but their approach to incoming inquiries is worth monitoring, according to Marc Stein. League sources say Utah is 'not exactly discouraging those calls, either,' and no specific suitor has been reported. Markkanen has battled right hand and wrist injuries this season and scored a team-high 25 points against the Kings on Monday (JST).",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261228-jonathan-kuminga-will-not-return-warriors-right-shoulder",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョナサン・クミンガ、ウォリアーズ戦で右肩を痛めて途中退場し戻らず",
-      "headlineEn": "Jonathan Kuminga ruled out for rest of Sunday's game vs. Warriors with right shoulder injury",
-      "date": "2026-12-28",
-      "time": "12:25",
-      "ts": "2026-12-28T12:25:06+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/timberwolves-jonathan-kuminga-exits-game-vs-warriors-later-ruled-out-with-shoulder-injury-032506602.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ティンバーウルブズのジョナサン・クミンガは米日曜（日本時間28日月曜）のウォリアーズ戦第3クォーターに右肩を痛めて退場し、そのまま試合に戻らないことが決まった。古巣ウォリアーズへの凱旋試合だったが、途中退場となった。試合後は腕を吊った状態で、米月曜（日本時間29日火曜）にMRI検査を受ける予定だと本人がAndscapeのマーク・J・スピアーズ記者に明かした。離脱期間は未発表。",
-      "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game against the Warriors (Monday JST) and was ruled out for the rest of the game. His return to Golden State was cut short. He had his arm in a sling after the game and told Andscape's Marc J. Spears he will undergo an MRI on Monday. No timetable for his absence has been announced.",
-      "related": [
-        {
-          "label": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury"
-        },
-        {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/jonathan-kuminga-shoulder-to-undergo-mri-monday"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261228-donovan-clingan-will-not-return-pistons-right-ankle",
-      "level": "reported",
-      "teams": [
-        "POR"
-      ],
-      "headline": "ドノバン・クリンガン、ピストンズ戦で右足首を痛めて途中退場し戻らず",
-      "headlineEn": "Donovan Clingan will not return Sunday vs. Pistons due to right ankle injury",
-      "date": "2026-12-28",
-      "time": "11:16",
-      "ts": "2026-12-28T11:16:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com//basketball/player/donovan-clingan-6254",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ブレイザーズのドノバン・クリンガンは米日曜（日本時間28日月曜）のピストンズ戦で右足首を痛め、そのまま試合に戻らないことが決まった。離脱期間は未発表。",
-      "summaryEn": "Portland Trail Blazers center Donovan Clingan will not return to Sunday's game against the Pistons (Monday JST) due to a right ankle injury. No timetable for his absence has been announced."
     },
     {
       "level": "official",
@@ -4010,118 +3810,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261231-malik-beasley-sued-unpaid-debt-espn",
-      "level": "reported",
-      "teams": [],
-      "headline": "マリック・ビーズリー、未払い債務約170万ドルで提訴される　スポーツ金融会社がマイアミの民事裁判所に訴え",
-      "headlineEn": "Malik Beasley sued for nearly $1.7 million over unpaid debt",
-      "date": "2026-12-31",
-      "time": "00:55",
-      "ts": "2026-12-31T00:55:00+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
-      "reporter": "David Purdum",
-      "category": "話題",
-      "top": false,
-      "summary": "スポーツ金融会社アリヤ・スポーツ・ファイナンス・ファンドが、未払い債務約170万ドルの支払いを求めてマリック・ビーズリーをマイアミの民事裁判所に提訴したとESPNが報じた。訴状によるとビーズリーは2022年に310万ドル、2024年に26万3000ドルを借り入れ、2025年の満期時に約169万8462ドルが未払いのままだったという。ビーズリーは12月に賭博関連事件で有罪を認めており、量刑は10月に予定されている。",
-      "summaryEn": "ESPN reported that Aliya Sports Finance Fund sued Malik Beasley in Miami civil court seeking nearly $1.7 million in unpaid debt. According to the suit, Beasley borrowed $3.1 million in 2022 and another $263,000 in 2024, leaving about $1,698,462 unpaid when the loans matured in 2025. Beasley pleaded guilty in December in a gambling-related case and is scheduled to be sentenced in October."
-    },
-    {
-      "id": "gh-20261231-feature-nba-private-capital-front-office-sports",
-      "level": "feature",
-      "teams": [
-        "LAL",
-        "MIN",
-        "POR",
-        "GSW",
-        "SAC"
-      ],
-      "headline": "NBAに集まる民間資本　2025年以降の球団売却6件で総額約390億ドル、少数株主争いも加速",
-      "headlineEn": "Private capital floods into the NBA as team sales and minority stakes surge",
-      "date": "2026-12-31",
-      "time": "01:02",
-      "ts": "2026-12-31T01:02:37+09:00",
-      "sourceName": "Front Office Sports",
-      "url": "https://frontofficesports.com/article/nba-becoming-playground-private-capital/",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Front Office Sportsの特集によると、NBAでは2025年以降に支配権の移る球団売却が6件あり、合計評価額は約390億ドルに達した。大型売却のペースが続くかは不透明でも、少数株主への競争は強まっており、プライベートエクイティやファミリーオフィスが資金と不動産開発などの知見を持ち込んでいる。球団経営がコート外の収益源やファン体験まで含む事業へ変わる中、評価額がどこまで上がるかが焦点になっている。",
-      "summaryEn": "Front Office Sports reports that six change-of-control NBA team sales since 2025 have carried a combined value of nearly $39 billion. Even if blockbuster sales slow, competition for minority stakes is intensifying, with private equity firms and family offices bringing capital and expertise in areas such as real estate development. As running a team increasingly means building revenue streams and fan experiences off the court, the question is how much higher valuations can go."
-    },
-    {
-      "id": "gh-20261231-rss-pelicans-dumars-worst-moves-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ペリカンズ、ジョー・デュマーズ体制の「最悪の5手」をYahooが検証　接戦の勝ち方以前に根深い問題と指摘",
-      "headlineEn": "Yahoo ranks the Pelicans' five worst moves of the Joe Dumars era, arguing the problems run deeper than close games",
-      "date": "2026-12-31",
-      "time": "02:05",
-      "ts": "2026-12-31T02:05:45+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/the-pelicans-5-worst-moves-of-the-joe-dumars-era--and-what-might-be-their-greatest-sin-170627129.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、ジョー・デュマーズ体制下のペリカンズについて「最悪の5手」を挙げて検証する分析記事を掲載した。デュマーズは接戦の勝ち方を学ぶ必要があると語るが、記事はチームの問題はそれよりはるかに根深いと指摘している。",
-      "summaryEn": "Yahoo Sports published an analysis ranking the five worst moves of the Pelicans' Joe Dumars era. Dumars says New Orleans just needs to learn to win close games, but the article argues the real issues run much deeper."
-    },
-    {
-      "id": "gh-20261231-gossip-luka-thumbs-up-reaves",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、オースティン・リーブスの「中指」カメラにサムズアップで応答　リーブス「もっと期待してたのに」",
-      "headlineEn": "Luka Doncic answers Austin Reaves' viral middle finger with a thumbs up",
-      "summary": "レイカーズのルカ・ドンチッチはロケッツ戦の第3クォーター、トンネルのカメラに向かって笑顔でサムズアップした。日曜のグリズリーズ戦でオースティン・リーブスが同じカメラに中指を立ててバズった直後で、リーブスは「もっと期待してた。彼はいい奴だ」と冗談を言った。",
-      "summaryEn": "Lakers star Luka Doncic smiled and gave a thumbs up to the tunnel camera in the third quarter against the Rockets, days after Austin Reaves went viral for flipping off the same camera against the Grizzlies. Reaves joked that he had expected better from Doncic, calling him a good guy.",
-      "date": "2026-12-31",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/lakers-luka-doncic-responds-to-austin-reaves-viral-middle-finger-with-tunnel-gesture/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-lebron-rolling-floor-roast",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "SAC"
-      ],
-      "headline": "レブロン・ジェームズ、軽い接触で床を転がりファンから総ツッコミ　「ジョーダンがこんなことする想像ができない」",
-      "headlineEn": "Fans roast LeBron James for rolling on floor after minor foul: 'Jordan would never'",
-      "summary": "76ersのレブロン・ジェームズはキングス戦の最初のポゼッションでザック・ラビーンに後頭部を触れられ、床に倒れて転がった。リプレーでは接触が軽く見えたため、映像が拡散し「ジョーダンがこんなことをする想像ができない」とファンからからかわれた。",
-      "summaryEn": "76ers forward LeBron James fell and rolled on the floor after Zach LaVine appeared to hit the back of his head on the first possession against the Kings. The replay made the contact look light, the clip went viral, and fans joked that Michael Jordan would never do that.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:02:48+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/fans-roast-lebron-james-for-rolling-around-the-floor-after-a-minor-foul",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-woodson-blasts-kings-starters",
-      "level": "gossip",
-      "teams": [
-        "SAC",
-        "PHI"
-      ],
-      "headline": "マイク・ウッドソン監督、43点差大敗で先発陣を公然批判　「先発はひどかった。本当にひどかった」",
-      "headlineEn": "Mike Woodson blasts Kings starters after 43-point loss: 'They were just awful'",
-      "summary": "キングスのマイク・ウッドソン監督は76ersに85-128で敗れた後、「先発は休んだようなものだった」「先発はひどかった。本当にひどかった」と公然と批判した。先発5人は合計35得点、FG11/45に終わり、ベンチの方がエネルギーがあると評した。",
-      "summaryEn": "Kings coach Mike Woodson ripped his starters after a 128-85 loss to the 76ers, saying they took the night off and were just awful. The starting five combined for 35 points on 11-of-45 shooting, while Woodson credited the bench for playing with more energy.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T17:25:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/mike-woodson-blasts-kings-starters-after-embarrassing-43-point-loss",
-      "genre": "舞台裏",
-      "top": false
     }
   ],
   "retracted": [
@@ -4184,5 +3872,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-31T05:22:34+09:00",
   "version": 1
-}
-;
+};
