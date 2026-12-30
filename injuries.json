@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T07:15:00+09:00",
- "edition": "2026-12-30_05_15PM",
+ "updatedAt": "2026-12-31T07:45:00+09:00",
+ "edition": "2026-12-30_05_45PM",
  "teams": {
   "NOP": [
    {
@@ -201,22 +201,6 @@
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
-   },
-   {
-    "name": "ニック・クラクストン",
-    "nameEn": "Nic Claxton",
-    "status": "Probable",
-    "reason": "Left Midfoot Sprain",
-    "reasonJa": "左中足部の捻挫",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "ザック・コリンズ",
-    "nameEn": "Zach Collins",
-    "status": "Probable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-31"
    }
   ],
   "NYK": [
@@ -833,6 +817,40 @@
     "lastSeen": "2026-12-31"
    }
   ],
+  "DEN": [
+   {
+    "name": "デリック・ジョーンズJr.",
+    "nameEn": "Derrick Jones Jr.",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "八村塁",
+    "nameEn": "Rui Hachimura",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "トレボン・ブラジール",
+    "nameEn": "Trevon Brazile",
+    "status": "Out",
+    "reason": "Right Thumb Sprain",
+    "reasonJa": "右親指の捻挫",
+    "lastSeen": "2026-12-31"
+   }
+  ],
   "MIN": [
    {
     "name": "アンソニー・エドワーズ",
@@ -1173,32 +1191,6 @@
     "reason": "Right Hip Contusion",
     "reasonJa": "右股関節の打撲",
     "lastSeen": "2026-12-30"
-   }
-  ],
-  "DEN": [
-   {
-    "name": "八村塁",
-    "nameEn": "Rui Hachimura",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "スペンサー・ジョーンズ",
-    "nameEn": "Spencer Jones",
-    "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "トレボン・ブラジール",
-    "nameEn": "Trevon Brazile",
-    "status": "Out",
-    "reason": "Right Thumb Sprain",
-    "reasonJa": "右親指の捻挫",
-    "lastSeen": "2026-12-29"
    }
   ]
  }
