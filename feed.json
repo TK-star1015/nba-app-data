@@ -1,6 +1,56 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "07:00",
+   "ts": "2026-12-31T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "NOP"
+   ],
+   "id": "gh-20261231-michael-porter-jr-out-pistons-illness-bey-out",
+   "headline": "マイケル・ポーターJr.、31日（木）ピストンズ戦は体調不良で欠場確定へ格下げ／サディック・ベイも欠場",
+   "headlineEn": "Michael Porter Jr. downgraded to out Wednesday at Pistons with illness; Saddiq Bey also out",
+   "summary": "ペリカンズのマイケル・ポーターJr.は、体調不良のため米水曜（日本時間31日木曜）のピストンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後5時版）。同じく体調不良のサディック・ベイも同戦を欠場する。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "New Orleans Pelicans forward Michael Porter Jr. has been downgraded from questionable to out for Wednesday's game at the Pistons (Thursday JST) due to illness, according to the NBA's official injury report (5 p.m. ET edition, Dec. 30). Saddiq Bey is also out for the same game with an illness. No return timetable was given in the report.",
+   "roomHeads": {
+    "NOP": "マイケル・ポーターJr.、31日（木）ピストンズ戦は体調不良で欠場確定へ格下げ／サディック・ベイも欠場"
+   },
+   "roomHeadsEn": {
+    "NOP": "Michael Porter Jr. downgraded to out Wednesday at Pistons with illness; Saddiq Bey also out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "07:00",
+   "ts": "2026-12-31T07:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "IND"
+   ],
+   "id": "gh-20261231-tj-mcconnell-questionable-magic-hamstring-haliburton-jackson-sheppard-out",
+   "headline": "T.J.・マコネル、1日（金）マジック戦は左ハムストリングの負傷管理で出場微妙／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続",
+   "headlineEn": "T.J. McConnell questionable Thursday vs. Magic for left hamstring injury management; Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out",
+   "summary": "ペイサーズのT.J.・マコネルは、左ハムストリングの負傷管理のため米木曜（日本時間1月1日金曜）のマジック戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後5時版）。タイリース・ハリバートン（左ハムストリングの肉離れ）、クエントン・ジャクソン（左第5中足骨骨折）、ベン・シェパード（左半月板手術）は同戦も欠場継続となる。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Indiana Pacers guard T.J. McConnell has been newly listed as questionable for Thursday's game against the Magic (Friday JST) for left hamstring injury management, according to the NBA's official injury report (5 p.m. ET edition, Dec. 30). Tyrese Haliburton (left hamstring strain), Quenton Jackson (left fifth metatarsal fracture) and Ben Sheppard (left meniscus surgery) remain out for the same game. No return timetable was given in the report.",
+   "roomHeads": {
+    "IND": "T.J.・マコネル、1日（金）マジック戦は左ハムストリングの負傷管理で出場微妙／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続"
+   },
+   "roomHeadsEn": {
+    "IND": "T.J. McConnell questionable Thursday vs. Magic for left hamstring injury management; Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out"
+   }
+  },
+  {
    "id": "gh-20261231-rss-espn-power-rankings-entering-2027",
    "level": "rumor",
    "provisional": true,
@@ -3938,6 +3988,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T06:36:02+09:00",
+ "updatedAt": "2026-12-31T07:09:25+09:00",
  "version": 1
 }
