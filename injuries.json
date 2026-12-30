@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T07:45:00+09:00",
- "edition": "2026-12-30_05_45PM",
+ "updatedAt": "2026-12-31T08:00:00+09:00",
+ "edition": "2026-12-30_06_00PM",
  "teams": {
   "NOP": [
    {
@@ -159,7 +159,7 @@
    {
     "name": "イマニュエル・クイックリー",
     "nameEn": "Immanuel Quickley",
-    "status": "Questionable",
+    "status": "Doubtful",
     "reason": "Right Finger Sprain",
     "reasonJa": "右指の捻挫",
     "lastSeen": "2026-12-31"
@@ -167,7 +167,7 @@
    {
     "name": "ネイト・ビトル",
     "nameEn": "Nate Bittle",
-    "status": "Questionable",
+    "status": "Probable",
     "reason": "Right Shin / Tibia Inflammation",
     "reasonJa": "右すね・脛骨の炎症",
     "lastSeen": "2026-12-31"
@@ -915,6 +915,16 @@
     "lastSeen": "2026-12-31"
    }
   ],
+  "LAL": [
+   {
+    "name": "キャメロン・カー",
+    "nameEn": "Cameron Carr",
+    "status": "Probable",
+    "reason": "Right Hip Contusion",
+    "reasonJa": "右股関節の打撲",
+    "lastSeen": "2026-12-31"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -1180,16 +1190,6 @@
     "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-30"
-   }
-  ],
-  "LAL": [
-   {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Out",
-    "reason": "Right Hip Contusion",
-    "reasonJa": "右股関節の打撲",
     "lastSeen": "2026-12-30"
    }
   ]
