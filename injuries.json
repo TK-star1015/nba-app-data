@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T09:00:00+09:00",
- "edition": "2026-12-29_07_00PM",
+ "updatedAt": "2026-12-30T09:15:00+09:00",
+ "edition": "2026-12-29_07_15PM",
  "teams": {
   "CHI": [
    {
@@ -501,14 +501,6 @@
     "reason": "Left Calf Injury Management",
     "reasonJa": "左ふくらはぎの負傷（経過観察）",
     "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "ビクター・ウェンバンヤマ",
-    "nameEn": "Victor Wembanyama",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-30"
    }
   ],
   "MEM": [
@@ -531,6 +523,14 @@
     "lastSeen": "2026-12-30",
     "outlook": "右ハムストリングの肉離れで週単位の離脱、復帰は1月2日頃の見通し（ESPN推定）",
     "outlookEn": "Week-to-week with a right hamstring strain; expected back around Jan. 2 (ESPN estimate)"
+   },
+   {
+    "name": "クリス・マレー",
+    "nameEn": "Kris Murray",
+    "status": "Out",
+    "reason": "Low Back Soreness",
+    "reasonJa": "腰の痛み",
+    "lastSeen": "2026-12-30"
    },
    {
     "name": "クインテン・ポスト",
@@ -559,14 +559,6 @@
     "lastSeen": "2026-12-30",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 5 (ESPN estimate)"
-   },
-   {
-    "name": "クリス・マレー",
-    "nameEn": "Kris Murray",
-    "status": "Questionable",
-    "reason": "Low Back Soreness",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2026-12-30"
    }
   ],
   "BKN": [
@@ -650,8 +642,8 @@
     "name": "ジョエル・エンビード",
     "nameEn": "Joel Embiid",
     "status": "Questionable",
-    "reason": "Left Ankle Sprain/Bone Bruise Injury",
-    "reasonJa": "左足首の捻挫・骨挫傷",
+    "reason": "Left Ankle Sprain/Bone Bruise Injury Management",
+    "reasonJa": "左足首の捻挫・骨挫傷（経過観察）",
     "lastSeen": "2026-12-30",
     "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場していたが、12月27日クリッパーズ戦は出場微妙から出場可能へ格上げされ復帰へ（NBA公式レポート）",
     "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
@@ -810,7 +802,7 @@
     "name": "ジャミール・ワトキンス",
     "nameEn": "Jamir Watkins",
     "status": "Out",
-    "reason": "Left ACL Repair / Surgery",
+    "reason": "Left ACL Repair /",
     "reasonJa": "左前十字靭帯の修復手術",
     "lastSeen": "2026-12-30",
     "outlook": "左前十字靭帯断裂の手術で今季絶望の見通し",
@@ -970,9 +962,11 @@
     "name": "ディロン・ブルックス",
     "nameEn": "Dillon Brooks",
     "status": "Out",
-    "reason": "Left Knee Tendon",
-    "reasonJa": "左膝腱の負傷",
-    "lastSeen": "2026-12-30"
+    "reason": "Left Knee Tendon Strain",
+    "reasonJa": "左膝腱の張り",
+    "lastSeen": "2026-12-30",
+    "outlook": "左膝腱の肉離れで週単位の離脱継続、明確な復帰時期は未定（12月29日、ジョーダン・オットHC）",
+    "outlookEn": "Week-to-week with a left knee tendon strain and no clear timetable to return (coach Jordan Ott, Dec. 29)"
    },
    {
     "name": "コア・ピート",
