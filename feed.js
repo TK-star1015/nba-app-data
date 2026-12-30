@@ -1,6 +1,24 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261231-rss-espn-power-rankings-entering-2027",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [],
+   "headline": "ESPNパワーランキング、2027年入り時点の全30チーム順位を発表　デイビスとグリーンの大型トレード後",
+   "headlineEn": "ESPN Power Rankings: where all 30 teams stand entering 2027 after the Davis-Green blockbuster",
+   "date": "2026-12-31",
+   "time": "06:31",
+   "ts": "2026-12-31T06:31:57+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "ESPNは、2027年入り時点の全30チームのパワーランキングを発表した。アンソニー・デイビスとドレイモンド・グリーンの大型トレードの余波が落ち着きつつある中で、今週の各チームの位置づけをまとめている。",
+   "summaryEn": "ESPN published its Power Rankings of all 30 teams entering 2027. With the dust settling on the Anthony Davis-Draymond Green blockbuster trade, it lays out where every team stacks up this week."
+  },
+  {
    "level": "official",
    "date": "2026-12-31",
    "time": "06:15",
@@ -3920,6 +3938,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T06:24:04+09:00",
+ "updatedAt": "2026-12-31T06:36:02+09:00",
  "version": 1
 };
