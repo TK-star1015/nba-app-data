@@ -1,26 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20261230-feature-rui-hachimura-number-jersey8-dunn",
-      "level": "feature",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、念願の背番号8はクリス・ダンが譲った　電撃トレードの夜を共に過ごした2人の秘話",
-      "headlineEn": "Rui Hachimura got his coveted No. 8 thanks to Kris Dunn, who shared the night of their sudden trade",
-      "date": "2026-12-30",
-      "time": "11:01",
-      "ts": "2026-12-30T11:01:00+09:00",
-      "sourceName": "Number Web",
-      "url": "https://number.bunshun.jp/articles/-/873277",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "minor": false,
-      "summary": "Number Webの前編特集。12月16日のホーネッツ戦後、八村塁はクリッパーズからナゲッツへの電撃トレードを通告され、同時に移籍するクリス・ダンと車でホテルへ戻りながら気持ちを切り替えていったという。背番号については、クリッパーズで「8」をつけていたダンが、ナゲッツでは名前にも入る数字を希望する八村に「今回は彼に譲った」と明かした。",
-      "summaryEn": "The first part of a Number Web feature. After the Dec. 16 game against the Hornets, Rui Hachimura was told of his sudden trade from the Clippers to the Nuggets and rode back to the hotel with Kris Dunn, who was traded with him, as he began to reset. On jersey numbers, Dunn, who wore No. 8 with the Clippers, said he gave it up this time for Hachimura, who wanted the number that is also part of his name in Denver."
-    },
-    {
       "id": "gh-20261230-karim-lopez-hamstring-surgery",
       "level": "reported",
       "teams": [
@@ -65,8 +45,8 @@
       "teams": [
         "DAL"
       ],
-      "headline": "クーパー・フラッグ、ヒート戦で右腕負傷もX線は陰性　打撲の見込みで重傷回避、39得点トリプルダブルの直後",
-      "headlineEn": "Cooper Flagg avoids serious right-arm injury vs. Heat; X-rays negative, likely a contusion after 39-point triple-double",
+      "headline": "クーパー・フラッグ、ヒート戦終盤に右腕を負傷してロッカールームへ　39得点11リバウンド10アシストのトリプルダブル直後、診断は未発表",
+      "headlineEn": "Cooper Flagg injures right arm late vs. Heat, heads to locker room after 39-point triple-double; no diagnosis yet",
       "date": "2026-12-30",
       "time": "12:51",
       "ts": "2026-12-30T12:51:48+09:00",
@@ -75,16 +55,12 @@
       "reporter": "",
       "category": "怪我",
       "top": false,
-      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んでデイビオン・ミッチェルと衝突し右腕を負傷してロッカールームへ下がった。試合後のX線検査は陰性で、本人は打撲のようなものだと説明し、重傷は避けられたとみられる。フラッグはこの試合で39得点11リバウンド10アシストを記録していた。",
-      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and colliding with Davion Mitchell, then headed to the locker room. Post-game X-rays came back negative, and Flagg described it as likely a contusion, suggesting he avoided a significant injury. He finished with 39 points, 11 rebounds and 10 assists.",
+      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んだ際にデイビオン・ミッチェルに右前腕付近を誤って蹴られ、右腕を負傷した。一度はプレーを続けたが痛みで腕を押さえ、ベンチで評価を受けた後、残り約1分を待たずにロッカールームへ下がった。診断や離脱期間はまだ発表されていない。",
+      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and being inadvertently kicked near his right forearm by Davion Mitchell. He briefly stayed in, then grimaced while grabbing his arm, was evaluated on the bench and headed to the locker room for the final minute. No diagnosis or timeline has been announced yet.",
       "related": [
         {
           "label": "USA TODAY",
           "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/29/cooper-flagg-injury-update-mavericks-heat/93419211007/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-klay-coward-pelicans-eason.html"
         }
       ]
     },
@@ -234,6 +210,26 @@
       "minor": true,
       "summary": "マーベリックスのデレック・ライブリー2世は右足手術からの回復で日々前進しており、練習の3対3でダスティ・メイHCを感心させたと報じられた。傘下Gリーグのテキサス・レジェンズでワークアウトを済ませ、チーム復帰前にあと1〜2回のワークアウトが見込まれるという。具体的な復帰日は示されていない。",
       "summaryEn": "Mavericks center Dereck Lively II continues to make daily progress recovering from right foot surgery and impressed coach Dusty May in 3-on-3 practice work, according to the report. He has worked out with the G League Texas Legends and is expected to get one or two more workouts there before returning to the team. No specific return date was given."
+    },
+    {
+      "id": "gh-20261230-feature-rui-hachimura-number-jersey8-dunn",
+      "level": "feature",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、念願の背番号8はクリス・ダンが譲った　電撃トレードの夜を共に過ごした2人の秘話",
+      "headlineEn": "Rui Hachimura got his coveted No. 8 thanks to Kris Dunn, who shared the night of their sudden trade",
+      "date": "2026-12-30",
+      "time": "11:01",
+      "ts": "2026-12-30T11:01:00+09:00",
+      "sourceName": "Number Web",
+      "url": "https://number.bunshun.jp/articles/-/873277",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": false,
+      "summary": "Number Webの前編特集。12月16日のホーネッツ戦後、八村塁はクリッパーズからナゲッツへの電撃トレードを通告され、同時に移籍するクリス・ダンと車でホテルへ戻りながら気持ちを切り替えていったという。背番号については、クリッパーズで「8」をつけていたダンが、ナゲッツでは名前にも入る数字を希望する八村に「今回は彼に譲った」と明かした。",
+      "summaryEn": "The first part of a Number Web feature. After the Dec. 16 game against the Hornets, Rui Hachimura was told of his sudden trade from the Clippers to the Nuggets and rode back to the hotel with Kris Dunn, who was traded with him, as he began to reset. On jersey numbers, Dunn, who wore No. 8 with the Clippers, said he gave it up this time for Hachimura, who wanted the number that is also part of his name in Denver."
     },
     {
       "level": "official",
@@ -2323,31 +2319,6 @@
       "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
     },
     {
-      "level": "official",
-      "date": "2026-12-28",
-      "time": "10:00",
-      "ts": "2026-12-28T10:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261228-jonathan-kuminga-available-warriors-right-foot-heel",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ",
-      "headlineEn": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game",
-      "summary": "ティンバーウルブズのジョナサン・クミンガ（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時版、試合開始30分前）。クミンガはクリスマスのサンダー戦を欠場しており、1試合の欠場を経て復帰することになる。ドンテ・ディビンチェンゾ（右アキレス腱の負傷管理）、ジェイレン・クラーク（右ハムストリングの肉離れ）、アンソニー・エドワーズ（右膝の関節鏡手術）らウルブズの欠場者はそのまま欠場を続ける。",
-      "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga (right foot/heel injury management) has been upgraded from questionable to available for Sunday's game against the Warriors (Monday JST) on the NBA's official injury report (8:00 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Kuminga missed the Christmas Day game against Oklahoma City and is set to return after a one-game absence. Donte DiVincenzo (right Achilles injury management), Jaylen Clark (right hamstring strain), Anthony Edwards (right knee arthroscopy) and Minnesota's other absentees remain out.",
-      "roomHeads": {
-        "MIN": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ"
-      },
-      "roomHeadsEn": {
-        "MIN": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game"
-      }
-    },
-    {
       "id": "gh-20261228-feature-rui-hachimura-2026-sportiva",
       "level": "feature",
       "teams": [
@@ -3848,6 +3819,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T23:24:00+09:00",
+  "updatedAt": "2026-12-30T21:08:24+09:00",
   "version": 1
 }
