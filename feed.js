@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "09:00",
+   "ts": "2026-12-30T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_00PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-darryn-peterson-josh-green-jusuf-nurkic-out-knicks",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ダリン・ピーターソンら3人、31日（木）ニックス戦も欠場　ジョシュ・グリーンとユスフ・ヌルキッチも継続",
+   "headlineEn": "Darryn Peterson, Josh Green and Jusuf Nurkic remain out Wednesday vs. Knicks",
+   "summary": "ジャズのダリン・ピーターソン（右内転筋の肉離れ）、ジョシュ・グリーン（右足首の捻挫）、ユスフ・ヌルキッチ（右足／かかとの負傷管理）は、米水曜（日本時間31日木曜）のニックス戦も欠場するとして掲載された（NBA公式インジャリーレポート米東部時間12月29日午後7時版）。3人は前戦のキングス戦も同じ理由で欠場しており、ピーターソンは少なくともあと1週間欠場し1週間後に再評価される見通しが報じられていた。レポート自体に3人の新たな復帰見通しは示されていない。",
+   "summaryEn": "Jazz players Darryn Peterson (right adductor strain), Josh Green (right ankle sprain) and Jusuf Nurkic (right foot/heel injury management) are listed as out for Wednesday's game against the Knicks (Thursday JST) on the NBA's official injury report (7:00 p.m. ET edition, Dec. 29). All three also missed the previous game against the Kings for the same reasons, and Peterson has been reported to miss at least one more week before being re-evaluated. The report itself gives no new return outlook for the three.",
+   "roomHeads": {
+    "UTA": "ダリン・ピーターソンら3人、31日（木）ニックス戦も欠場　ジョシュ・グリーンとユスフ・ヌルキッチも継続"
+   },
+   "roomHeadsEn": {
+    "UTA": "Darryn Peterson, Josh Green and Jusuf Nurkic remain out Wednesday vs. Knicks"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "08:45",
    "ts": "2026-12-30T08:45:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4088,6 +4113,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T08:50:04+09:00",
+ "updatedAt": "2026-12-30T09:04:54+09:00",
  "version": 1
 };
