@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "07:45",
+   "ts": "2026-12-31T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "CHI"
+   ],
+   "id": "gh-20261231-nic-claxton-zach-collins-available-celtics",
+   "headline": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場可能へ格上げ　左中足部の捻挫／体調不良",
+   "headlineEn": "Nic Claxton, Zach Collins upgraded to available Wednesday vs. Celtics",
+   "summary": "ブルズのニック・クラクストン（左中足部の捻挫）とザック・コリンズは、米水曜（日本時間31日木曜）のセルティックス戦について出場見込み（プロバブル）からともに出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後5時45分版）。コリンズは体調不良で出場見込みとされていた。",
+   "summaryEn": "Chicago Bulls center Nic Claxton (left midfoot sprain) and Zach Collins have both been upgraded from probable to available for Wednesday's game against the Celtics (Thursday JST), according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 30). Collins had been listed as probable with an illness.",
+   "roomHeads": {
+    "CHI": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場可能へ格上げ　左中足部の捻挫／体調不良"
+   },
+   "roomHeadsEn": {
+    "CHI": "Nic Claxton, Zach Collins upgraded to available Wednesday vs. Celtics"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "07:45",
+   "ts": "2026-12-31T07:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "DEN"
+   ],
+   "id": "gh-20261231-rui-hachimura-out-timberwolves-illness-jones-jr-brazile-spencer-jones-out",
+   "headline": "八村塁、1月1日（金）ティンバーウルブズ戦も体調不良で欠場　4試合連続欠場へ／デリック・ジョーンズJr.、トレボン・ブラジール、スペンサー・ジョーンズも欠場",
+   "headlineEn": "Rui Hachimura out Thursday at Timberwolves with illness, to miss 4th straight game; Derrick Jones Jr., Trevon Brazile and Spencer Jones also out",
+   "summary": "ナゲッツの八村塁は、体調不良のため米木曜（日本時間1月1日金曜）のティンバーウルブズ戦も欠場（アウト）と掲載された（NBA公式インジャリーレポート米東部時間12月30日午後5時45分版）。アデルマンHCが復帰に期待を示していた同戦を欠場し、4試合連続欠場となる。デリック・ジョーンズJr.（右内転筋の肉離れ）、トレボン・ブラジール（右親指の捻挫）、スペンサー・ジョーンズ（左親指の捻挫）も同戦を欠場する。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Denver Nuggets forward Rui Hachimura has been listed as out for Thursday's game at the Timberwolves (Friday JST) due to illness, according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 30). He will miss a fourth straight game after head coach David Adelman had hoped he could return for this game. Derrick Jones Jr. (right adductor strain), Trevon Brazile (right thumb sprain) and Spencer Jones (left thumb sprain) are also out. No return timetable was given in the report.",
+   "roomHeads": {
+    "DEN": "八村塁、1月1日（金）ティンバーウルブズ戦も体調不良で欠場　4試合連続欠場へ／デリック・ジョーンズJr.、トレボン・ブラジール、スペンサー・ジョーンズも欠場"
+   },
+   "roomHeadsEn": {
+    "DEN": "Rui Hachimura out Thursday at Timberwolves with illness, to miss 4th straight game; Derrick Jones Jr., Trevon Brazile and Spencer Jones also out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "07:00",
    "ts": "2026-12-31T07:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3988,6 +4038,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T07:09:25+09:00",
+ "updatedAt": "2026-12-31T07:50:57+09:00",
  "version": 1
 };
