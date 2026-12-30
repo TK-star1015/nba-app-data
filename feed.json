@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "02:45",
+   "ts": "2026-12-31T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261231-kyshawn-george-will-riley-out-raptors",
+   "teams": [
+    "WAS"
+   ],
+   "headline": "キーショーン・ジョージとウィル・ライリー、31日（木）ラプターズ戦は欠場へ格下げ　右鼠径部の肉離れ／偏頭痛",
+   "headlineEn": "Kyshawn George and Will Riley downgraded to out Thursday at Raptors with right groin strain and migraine",
+   "summary": "ウィザーズのキーショーン・ジョージ（右鼠径部の肉離れ）とウィル・ライリー（偏頭痛）は、米水曜（日本時間31日木曜）のラプターズ戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後12時45分版）。両選手とも同戦を欠場する。",
+   "summaryEn": "Washington Wizards forward Kyshawn George (right groin strain) and Will Riley (migraine) have been downgraded from questionable to out for Wednesday's game at the Raptors (Thursday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 30). Both will miss the game.",
+   "roomHeads": {
+    "WAS": "キーショーン・ジョージとウィル・ライリー、31日（木）ラプターズ戦は欠場へ格下げ　右鼠径部の肉離れ／偏頭痛"
+   },
+   "roomHeadsEn": {
+    "WAS": "Kyshawn George and Will Riley downgraded to out Thursday at Raptors with right groin strain and migraine"
+   }
+  },
+  {
    "id": "gh-20261231-mavericks-lively-biberovic-cisse-g-league-practice",
    "level": "reported",
    "teams": [
@@ -4005,6 +4030,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T02:51:27+09:00",
+ "updatedAt": "2026-12-31T02:53:55+09:00",
  "version": 1
 }
