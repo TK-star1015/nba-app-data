@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20261231-joan-beringer-close-return-nuggets",
+      "level": "reported",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョアン・ベリンガー、復帰接近　最速で1月1日（金）ナゲッツ戦の可能性、左膝の後方関節包捻挫",
+      "headlineEn": "Joan Beringer close to returning, could be back as soon as Thursday vs Nuggets from left knee posterior capsule sprain",
+      "date": "2026-12-31",
+      "time": "01:31",
+      "ts": "2026-12-31T01:31:22+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-lillard-nuggets-beringer-alexander.html",
+      "reporter": "Jon Krawczynski",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ティンバーウルブズは左膝の後方関節包捻挫について、約2週間前に7〜10日後の再評価を発表して以降、正式な更新を出していない。チーム・リーグ関係者の話ではジョアン・ベリンガーは復帰に近づいており、最速で1月1日（金、日本時間）のナゲッツ戦で戻る可能性がある。20歳にとってNBAで初めての本格的な負傷のため、球団は正確な復帰日を定めることを避けているという。",
+      "summaryEn": "The Timberwolves have not issued a formal update since announcing about two weeks ago that Joan Beringer's left knee posterior capsule sprain would be reevaluated in seven to 10 days. Team and league sources say Beringer is getting close to returning and could be back as soon as Thursday against Denver. Because it is the first real injury of the 20-year-old's NBA career, the team wants to avoid setting an exact target date."
+    },
+    {
       "id": "gh-20261231-lebron-draymond-green-front-office",
       "level": "reported",
       "teams": [
@@ -1139,12 +1159,16 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "ナゲッツのデビッド・アデルマンHCはティンバーウルブズ戦（日本時間29日）後、体調不良で3試合連続欠場中の八村塁について、1月1日（金、日本時間）のティンバーウルブズ戦で出場できればと期待を示した。右内転筋を痛めたデリック・ジョーンズJr.については重症度を判断するにはまだ早いとし、トレボン・ブラジールとスペンサー・ジョーンズの復帰は「近い」と述べた。",
-      "summaryEn": "After Monday's game against the Timberwolves, Nuggets head coach David Adelman said he hopes Rui Hachimura, who has missed three straight games with an illness, will be available for Thursday's game at Minnesota. Adelman said it is too early to say on the severity of Derrick Jones Jr.'s injury, and added that Trevon Brazile and Spencer Jones are close to returning.",
+      "summary": "ナゲッツのデビッド・アデルマンHCはティンバーウルブズ戦（日本時間29日）後、体調不良で3試合連続欠場中の八村塁について、1月1日（金、日本時間）のティンバーウルブズ戦で出場できればと期待を示した。右内転筋を痛めたデリック・ジョーンズJr.については重症度を判断するにはまだ早いとし、トレボン・ブラジールとスペンサー・ジョーンズの復帰は「近い」と述べた。その後の報道では、アデルマンHCはジョーンズJr.が一定期間欠場する可能性も示唆したとされる。",
+      "summaryEn": "After Monday's game against the Timberwolves, Nuggets head coach David Adelman said he hopes Rui Hachimura, who has missed three straight games with an illness, will be available for Thursday's game at Minnesota. Adelman said it is too early to say on the severity of Derrick Jones Jr.'s injury, and added that Trevon Brazile and Spencer Jones are close to returning. Adelman later hinted Jones may miss some time.",
       "related": [
         {
           "label": "サンスポ",
           "url": "https://www.sanspo.com/article/20261229-T6FOLTTQQNO3VKR46SFX7KIBZM/"
+        },
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-lillard-nuggets-beringer-alexander.html"
         }
       ]
     },
@@ -3886,6 +3910,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T01:06:31+09:00",
+  "updatedAt": "2026-12-31T01:36:31+09:00",
   "version": 1
 }
