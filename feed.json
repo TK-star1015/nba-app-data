@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "06:15",
+   "ts": "2026-12-31T06:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261231-kevin-durant-out-rest-warriors-sengun-eason-questionable-vanvleet-out",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ケビン・デュラント、31日（木）ウォリアーズ戦は休養で欠場へ／アルペレン・シェングンは右手捻挫、タリ・イーソンは左腸脛靭帯の張りでともに出場微妙、フレッド・バンブリートは欠場継続",
+   "headlineEn": "Kevin Durant out Wednesday at Warriors for rest; Alperen Sengun (right hand sprain) and Tari Eason (left IT band tightness) questionable, Fred VanVleet remains out",
+   "summary": "ロケッツのケビン・デュラントは、米水曜（日本時間31日木曜）のウォリアーズ戦について、休養のため欠場（アウト）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後4時15分版）。アルペレン・シェングン（右手捻挫）とタリ・イーソン（左腸脛靭帯の張り）はともに出場微妙（クエスチョナブル）で、イーソンは前戦のレイカーズ戦欠場からの復帰可能性が残る形となった。フレッド・バンブリート（右膝の負傷管理）は欠場継続となる。",
+   "summaryEn": "Houston Rockets forward Kevin Durant has been newly listed as out for Wednesday's game at the Warriors (Thursday JST) for rest, according to the NBA's official injury report (4:15 p.m. ET edition, Dec. 30). Alperen Sengun (right hand sprain) and Tari Eason (left IT band tightness) are both questionable, with Eason having a chance to return after sitting out the previous game at the Lakers. Fred VanVleet (right knee injury management) remains out.",
+   "roomHeads": {
+    "HOU": "ケビン・デュラント、31日（木）ウォリアーズ戦は休養で欠場へ／アルペレン・シェングンは右手捻挫、タリ・イーソンは左腸脛靭帯の張りでともに出場微妙、フレッド・バンブリートは欠場継続"
+   },
+   "roomHeadsEn": {
+    "HOU": "Kevin Durant out Wednesday at Warriors for rest; Alperen Sengun (right hand sprain) and Tari Eason (left IT band tightness) questionable, Fred VanVleet remains out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "05:30",
    "ts": "2026-12-31T05:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -3895,6 +3920,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T05:35:07+09:00",
+ "updatedAt": "2026-12-31T06:24:04+09:00",
  "version": 1
 }
