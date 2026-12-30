@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20261231-lebron-draymond-green-front-office",
+      "level": "reported",
+      "teams": [
+        "PHI",
+        "WAS"
+      ],
+      "headline": "レブロン・ジェームズ、ドレイモンド・グリーン獲得は「フロントの仕事」と明言避ける　優勝を狙うチームの力になると評価",
+      "headlineEn": "LeBron James deflects Draymond Green question to 76ers front office, calls Green an asset to any contender",
+      "date": "2026-12-31",
+      "time": "00:20",
+      "ts": "2026-12-31T00:20:49+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "summary": "76ersのレブロン・ジェームズはキングス戦後の取材で、ドレイモンド・グリーンが買取でフリーエージェントになった場合に一緒にプレーしたいかという質問を予期し、「私はフロントではない。チームに合うか判断するのはフロントの仕事」と明言を避けた。そのうえで、優勝を狙うチームにとってグリーンは力になる存在で、「信じられないほどの競争者」だと評価した。グリーンをウィザーズへ送る取引はまだ公式発表されておらず、第三のチームへの再移籍や買取の可能性も残っている。",
+      "summaryEn": "After the 76ers' win over Sacramento, LeBron James anticipated the question of whether he would want to play with Draymond Green if Green is bought out, and deflected it: \"I'm not in the front office. That is the front office's job to see if it's good for our team.\" He added that Green adds value to any team striving to win a championship and called him a great ultra competitor. The trade sending Green to Washington is not yet official, and a flip to a third team or a buyout remains possible."
+    },
+    {
       "id": "gh-20261230-karim-lopez-hamstring-surgery",
       "level": "reported",
       "teams": [
@@ -3826,6 +3846,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T23:23:53+09:00",
+  "updatedAt": "2026-12-31T00:36:44+09:00",
   "version": 1
 };
