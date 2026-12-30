@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T05:30:00+09:00",
- "edition": "2026-12-30_03_30PM",
+ "updatedAt": "2026-12-31T06:15:00+09:00",
+ "edition": "2026-12-30_04_15PM",
  "teams": {
   "NOP": [
    {
@@ -339,6 +339,40 @@
     "lastSeen": "2026-12-31",
     "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   }
+  ],
+  "HOU": [
+   {
+    "name": "フレッド・バンブリート",
+    "nameEn": "Fred VanVleet",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "スティーブン・アダムズ",
+    "nameEn": "Steven Adams",
+    "status": "Out",
+    "reason": "Low Back Spasms",
+    "reasonJa": "腰のけいれん",
+    "lastSeen": "2026-12-21"
+   },
+   {
+    "name": "アルペレン・シェングン",
+    "nameEn": "Alperen Sengun",
+    "status": "Questionable",
+    "reason": "Right Hand Sprain",
+    "reasonJa": "右手の捻挫",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "タリ・イーソン",
+    "nameEn": "Tari Eason",
+    "status": "Questionable",
+    "reason": "Left IT Band Tightness",
+    "reasonJa": "左腸脛靭帯の張り",
+    "lastSeen": "2026-12-31"
    }
   ],
   "GSW": [
@@ -1026,24 +1060,6 @@
     "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2026-12-30"
-   }
-  ],
-  "HOU": [
-   {
-    "name": "スティーブン・アダムズ",
-    "nameEn": "Steven Adams",
-    "status": "Out",
-    "reason": "Low Back Spasms",
-    "reasonJa": "腰のけいれん",
-    "lastSeen": "2026-12-21"
-   },
-   {
-    "name": "タリ・イーソン",
-    "nameEn": "Tari Eason",
-    "status": "Out",
-    "reason": "Left IT Band Tightness",
-    "reasonJa": "左腸脛靭帯の張り",
     "lastSeen": "2026-12-30"
    }
   ],
