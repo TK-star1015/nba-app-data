@@ -4092,6 +4092,23 @@
    "ts": "2026-11-17T01:02:14+09:00",
    "url": "https://boardroom.tv/jayson-tatum-cover-story/",
    "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+  },
+  {
+   "id": "gh-20261231-feature-nba-christmas-viewership-front-office-sports",
+   "level": "feature",
+   "teams": [],
+   "headline": "NBAクリスマス戦、平均視聴者数520万人で前年比6%減　スパーズ対ニックスは700万人で正午開始の史上最多",
+   "headlineEn": "NBA Christmas Day averages 5.2M viewers, down 6% year over year; Spurs-Knicks draws 7M, a noon-tip record",
+   "date": "2026-12-31",
+   "time": "08:43",
+   "ts": "2026-12-31T08:43:27+09:00",
+   "sourceName": "Front Office Sports",
+   "url": "https://frontofficesports.com/article/nba-christmas-day-averages-5-2m-viewers-amid-stiff-nfl-competition/",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "NBAのクリスマス5試合はABC／ESPNで平均視聴者数520万人となり、ニールセン集計で前年の550万人（15年ぶりの高水準）から6%減った。大差の試合が多かった一方、スパーズ対ニックスは700万人を集め、正午開始のクリスマス戦としては史上最多となった。同じ日にNFLの3試合は平均3060万人で、ホリデーを分け合う構図が続いている。",
+   "summaryEn": "The NBA's five-game Christmas Day slate averaged 5.2 million viewers on ABC and ESPN, down 6% from last year's 5.5 million, a 15-year high, according to Nielsen data. Several blowouts weighed on the number, but Spurs-Knicks drew 7 million viewers, the most ever for a Christmas game with a noon tip-off. The NFL's three-game slate the same day averaged 30.6 million viewers."
   }
  ],
  "retracted": [
@@ -4152,6 +4169,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T08:44:43+09:00",
+ "updatedAt": "2026-12-31T08:51:22+09:00",
  "version": 1
 }
