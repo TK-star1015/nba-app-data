@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T11:30:00+09:00",
- "edition": "2026-12-29_09_30PM",
+ "updatedAt": "2026-12-30T11:45:00+09:00",
+ "edition": "2026-12-29_09_45PM",
  "teams": {
   "CHI": [
    {
@@ -673,7 +673,7 @@
    {
     "name": "タリ・イーソン",
     "nameEn": "Tari Eason",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Left IT Band Tightness",
     "reasonJa": "左腸脛靭帯の張り",
     "lastSeen": "2026-12-30"
@@ -694,14 +694,6 @@
     "status": "Out",
     "reason": "Right Hip Contusion",
     "reasonJa": "右股関節の打撲",
-    "lastSeen": "2026-12-30"
-   },
-   {
-    "name": "ルカ・ドンチッチ",
-    "nameEn": "Luka Doncic",
-    "status": "Questionable",
-    "reason": "Right Quadriceps Contusion",
-    "reasonJa": "右大腿四頭筋の打撲",
     "lastSeen": "2026-12-30"
    }
   ],
