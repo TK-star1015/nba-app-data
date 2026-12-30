@@ -26,6 +26,26 @@
    }
   },
   {
+   "id": "gh-20261231-bruce-thornton-recalled-g-league-rockets",
+   "level": "reported",
+   "teams": [
+    "HOU"
+   ],
+   "headline": "ブルース・ソーントン、Gリーグからロケッツへリコール",
+   "headlineEn": "Bruce Thornton recalled from G League by Rockets",
+   "date": "2026-12-31",
+   "time": "02:13",
+   "ts": "2026-12-31T02:13:31+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/bruce-thornton-news-recalled-from-g-league-546293",
+   "reporter": "Varun Shankar",
+   "category": "話題",
+   "top": false,
+   "minor": true,
+   "summary": "ロケッツは新人ガードのブルース・ソーントンをGリーグのリオグランデバレー・バイパーズからリコールした。ウォリアーズ戦（日本時間木曜）を前にチームへ戻るが、出場は保証されていない。今季Gリーグ9試合で平均24.7得点、5.4リバウンド、5.2アシスト、1.1スティールを記録している。",
+   "summaryEn": "The Rockets recalled rookie guard Bruce Thornton from the G League's Rio Grande Valley Vipers. He is back with the parent club ahead of Wednesday's game at Golden State, though he is not guaranteed to play. Thornton is averaging 24.7 points, 5.4 rebounds, 5.2 assists and 1.1 steals across nine G League games this season."
+  },
+  {
    "level": "official",
    "date": "2026-12-31",
    "time": "02:00",
@@ -3955,6 +3975,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T02:25:19+09:00",
+ "updatedAt": "2026-12-31T02:36:22+09:00",
  "version": 1
 }
