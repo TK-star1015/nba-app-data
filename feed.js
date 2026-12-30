@@ -1,26 +1,6 @@
 window.NBA_FEED = {
   "articles": [
     {
-      "id": "gh-20261230-feature-rui-hachimura-number-jersey8-dunn",
-      "level": "feature",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、念願の背番号8はクリス・ダンが譲った　電撃トレードの夜を共に過ごした2人の秘話",
-      "headlineEn": "Rui Hachimura got his coveted No. 8 thanks to Kris Dunn, who shared the night of their sudden trade",
-      "date": "2026-12-30",
-      "time": "11:01",
-      "ts": "2026-12-30T11:01:00+09:00",
-      "sourceName": "Number Web",
-      "url": "https://number.bunshun.jp/articles/-/873277",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "minor": false,
-      "summary": "Number Webの前編特集。12月16日のホーネッツ戦後、八村塁はクリッパーズからナゲッツへの電撃トレードを通告され、同時に移籍するクリス・ダンと車でホテルへ戻りながら気持ちを切り替えていったという。背番号については、クリッパーズで「8」をつけていたダンが、ナゲッツでは名前にも入る数字を希望する八村に「今回は彼に譲った」と明かした。",
-      "summaryEn": "The first part of a Number Web feature. After the Dec. 16 game against the Hornets, Rui Hachimura was told of his sudden trade from the Clippers to the Nuggets and rode back to the hotel with Kris Dunn, who was traded with him, as he began to reset. On jersey numbers, Dunn, who wore No. 8 with the Clippers, said he gave it up this time for Hachimura, who wanted the number that is also part of his name in Denver."
-    },
-    {
       "id": "gh-20261230-karim-lopez-hamstring-surgery",
       "level": "reported",
       "teams": [
@@ -65,8 +45,8 @@ window.NBA_FEED = {
       "teams": [
         "DAL"
       ],
-      "headline": "クーパー・フラッグ、ヒート戦で右腕負傷もX線は陰性　打撲の見込みで重傷回避、39得点トリプルダブルの直後",
-      "headlineEn": "Cooper Flagg avoids serious right-arm injury vs. Heat; X-rays negative, likely a contusion after 39-point triple-double",
+      "headline": "クーパー・フラッグ、ヒート戦終盤に右腕を負傷してロッカールームへ　39得点11リバウンド10アシストのトリプルダブル直後、診断は未発表",
+      "headlineEn": "Cooper Flagg injures right arm late vs. Heat, heads to locker room after 39-point triple-double; no diagnosis yet",
       "date": "2026-12-30",
       "time": "12:51",
       "ts": "2026-12-30T12:51:48+09:00",
@@ -75,16 +55,12 @@ window.NBA_FEED = {
       "reporter": "",
       "category": "怪我",
       "top": false,
-      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んでデイビオン・ミッチェルと衝突し右腕を負傷してロッカールームへ下がった。試合後のX線検査は陰性で、本人は打撲のようなものだと説明し、重傷は避けられたとみられる。フラッグはこの試合で39得点11リバウンド10アシストを記録していた。",
-      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and colliding with Davion Mitchell, then headed to the locker room. Post-game X-rays came back negative, and Flagg described it as likely a contusion, suggesting he avoided a significant injury. He finished with 39 points, 11 rebounds and 10 assists.",
+      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んだ際にデイビオン・ミッチェルに右前腕付近を誤って蹴られ、右腕を負傷した。一度はプレーを続けたが痛みで腕を押さえ、ベンチで評価を受けた後、残り約1分を待たずにロッカールームへ下がった。診断や離脱期間はまだ発表されていない。",
+      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and being inadvertently kicked near his right forearm by Davion Mitchell. He briefly stayed in, then grimaced while grabbing his arm, was evaluated on the bench and headed to the locker room for the final minute. No diagnosis or timeline has been announced yet.",
       "related": [
         {
           "label": "USA TODAY",
           "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/29/cooper-flagg-injury-update-mavericks-heat/93419211007/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-klay-coward-pelicans-eason.html"
         }
       ]
     },
@@ -234,6 +210,26 @@ window.NBA_FEED = {
       "minor": true,
       "summary": "マーベリックスのデレック・ライブリー2世は右足手術からの回復で日々前進しており、練習の3対3でダスティ・メイHCを感心させたと報じられた。傘下Gリーグのテキサス・レジェンズでワークアウトを済ませ、チーム復帰前にあと1〜2回のワークアウトが見込まれるという。具体的な復帰日は示されていない。",
       "summaryEn": "Mavericks center Dereck Lively II continues to make daily progress recovering from right foot surgery and impressed coach Dusty May in 3-on-3 practice work, according to the report. He has worked out with the G League Texas Legends and is expected to get one or two more workouts there before returning to the team. No specific return date was given."
+    },
+    {
+      "id": "gh-20261230-feature-rui-hachimura-number-jersey8-dunn",
+      "level": "feature",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、念願の背番号8はクリス・ダンが譲った　電撃トレードの夜を共に過ごした2人の秘話",
+      "headlineEn": "Rui Hachimura got his coveted No. 8 thanks to Kris Dunn, who shared the night of their sudden trade",
+      "date": "2026-12-30",
+      "time": "11:01",
+      "ts": "2026-12-30T11:01:00+09:00",
+      "sourceName": "Number Web",
+      "url": "https://number.bunshun.jp/articles/-/873277",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "minor": false,
+      "summary": "Number Webの前編特集。12月16日のホーネッツ戦後、八村塁はクリッパーズからナゲッツへの電撃トレードを通告され、同時に移籍するクリス・ダンと車でホテルへ戻りながら気持ちを切り替えていったという。背番号については、クリッパーズで「8」をつけていたダンが、ナゲッツでは名前にも入る数字を希望する八村に「今回は彼に譲った」と明かした。",
+      "summaryEn": "The first part of a Number Web feature. After the Dec. 16 game against the Hornets, Rui Hachimura was told of his sudden trade from the Clippers to the Nuggets and rode back to the hotel with Kris Dunn, who was traded with him, as he began to reset. On jersey numbers, Dunn, who wore No. 8 with the Clippers, said he gave it up this time for Hachimura, who wanted the number that is also part of his name in Denver."
     },
     {
       "level": "official",
@@ -2323,31 +2319,6 @@ window.NBA_FEED = {
       "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
     },
     {
-      "level": "official",
-      "date": "2026-12-28",
-      "time": "10:00",
-      "ts": "2026-12-28T10:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261228-jonathan-kuminga-available-warriors-right-foot-heel",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ",
-      "headlineEn": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game",
-      "summary": "ティンバーウルブズのジョナサン・クミンガ（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時版、試合開始30分前）。クミンガはクリスマスのサンダー戦を欠場しており、1試合の欠場を経て復帰することになる。ドンテ・ディビンチェンゾ（右アキレス腱の負傷管理）、ジェイレン・クラーク（右ハムストリングの肉離れ）、アンソニー・エドワーズ（右膝の関節鏡手術）らウルブズの欠場者はそのまま欠場を続ける。",
-      "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga (right foot/heel injury management) has been upgraded from questionable to available for Sunday's game against the Warriors (Monday JST) on the NBA's official injury report (8:00 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Kuminga missed the Christmas Day game against Oklahoma City and is set to return after a one-game absence. Donte DiVincenzo (right Achilles injury management), Jaylen Clark (right hamstring strain), Anthony Edwards (right knee arthroscopy) and Minnesota's other absentees remain out.",
-      "roomHeads": {
-        "MIN": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ"
-      },
-      "roomHeadsEn": {
-        "MIN": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game"
-      }
-    },
-    {
       "id": "gh-20261228-feature-rui-hachimura-2026-sportiva",
       "level": "feature",
       "teams": [
@@ -3788,6 +3759,60 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "LAL"
+      ],
+      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
+      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
+      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
+      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T21:02:02+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "GSW"
+      ],
+      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
+      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
+      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
+      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T20:36:00+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-giannis-postgame-lifting",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "DAL"
+      ],
+      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
+      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
+      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
+      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T19:10:16+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
+      "genre": "キラキラ",
+      "top": false
     }
   ],
   "retracted": [
@@ -3848,6 +3873,7 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T23:24:00+09:00",
+  "updatedAt": "2026-12-30T23:23:53+09:00",
   "version": 1
-};
+}
+;
