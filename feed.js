@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "03:15",
+   "ts": "2026-12-31T03:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261231-devin-carter-out-bulls-right-wrist-sprain",
+   "teams": [
+    "BOS"
+   ],
+   "headline": "デビン・カーター、31日（木）ブルズ戦は欠場へ格下げ　右手首の捻挫",
+   "headlineEn": "Devin Carter downgraded to out Wednesday at Bulls with right wrist sprain",
+   "summary": "セルティックスのデビン・カーターは、米水曜（日本時間31日木曜）のブルズ戦について、右手首の捻挫で出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後1時15分版）。同戦を欠場する。",
+   "summaryEn": "Boston Celtics guard Devin Carter has been downgraded from questionable to out for Wednesday's game at the Bulls (Thursday JST) with a right wrist sprain, according to the NBA's official injury report (1:15 p.m. ET edition, Dec. 30). He will miss the game.",
+   "roomHeads": {
+    "BOS": "デビン・カーター、31日（木）ブルズ戦は欠場へ格下げ　右手首の捻挫"
+   },
+   "roomHeadsEn": {
+    "BOS": "Devin Carter downgraded to out Wednesday at Bulls with right wrist sprain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "02:45",
    "ts": "2026-12-31T02:45:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4030,6 +4055,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T02:53:55+09:00",
+ "updatedAt": "2026-12-31T03:23:58+09:00",
  "version": 1
 };
