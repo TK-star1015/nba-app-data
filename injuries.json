@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T02:00:00+09:00",
- "edition": "2026-12-30_12_00PM",
+ "updatedAt": "2026-12-31T02:15:00+09:00",
+ "edition": "2026-12-30_12_15PM",
  "teams": {
   "NOP": [
    {
@@ -198,14 +198,6 @@
     "status": "Out",
     "reason": "Left Calf Strain",
     "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "ランドリー・シャメット",
-    "nameEn": "Landry Shamet",
-    "status": "Probable",
-    "reason": "Right Calf Strain",
-    "reasonJa": "右ふくらはぎの肉離れ",
     "lastSeen": "2026-12-31"
    }
   ],
