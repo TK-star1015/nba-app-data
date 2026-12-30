@@ -1,6 +1,36 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20261231-mavericks-lively-biberovic-cisse-g-league-practice",
+   "level": "reported",
+   "teams": [
+    "DAL"
+   ],
+   "headline": "デレック・ライブリー2世、タリク・ビベロビッチ、ムーサ・シセがGリーグ練習へ派遣　ライブリーは4日間で2度目、右足手術からの復帰接近",
+   "headlineEn": "Dereck Lively II, Tarik Biberovic and Moussa Cisse assigned to G League for practice; Lively's second session in four days as return nears",
+   "date": "2026-12-31",
+   "time": "02:43",
+   "ts": "2026-12-31T02:43:01+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/tarik-biberovic-news-joining-legends-for-practice-546301",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "マーベリックスはデレック・ライブリー2世、タリク・ビベロビッチ、ムーサ・シセを傘下Gリーグのテキサス・レジェンズへ派遣し、練習とスクリメージに参加させる。右足手術からの復帰が近づくライブリーにとっては4日間で2度目のGリーグ練習となり、3人とも練習後にチームへ戻る見込み。ビベロビッチは今季まだマーベリックスでの出場がない。",
+   "summaryEn": "The Mavericks assigned Dereck Lively II, Tarik Biberovic and Moussa Cisse to the G League's Texas Legends for practice and scrimmage work. For Lively, who is inching closer to a return from right foot surgery, it is his second G League practice session in four days, and all three are expected to rejoin the parent club afterward. Biberovic has yet to make his season debut for Dallas.",
+   "related": [
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/dereck-lively-injury-practicing-in-g-league-546300"
+    },
+    {
+     "label": "RotoWire",
+     "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-assigned-to-g-league-for-practice-546298"
+    }
+   ]
+  },
+  {
    "level": "official",
    "date": "2026-12-31",
    "time": "02:15",
@@ -3975,6 +4005,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T02:36:22+09:00",
+ "updatedAt": "2026-12-31T02:51:27+09:00",
  "version": 1
 };
