@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20261230-feature-rui-hachimura-number-adelman-reeves",
+   "level": "feature",
+   "teams": [
+    "DEN"
+   ],
+   "headline": "八村塁はよくしゃべる？　元同僚リーブスが明かす素顔と、アデルマンHCが先発に据えた理由",
+   "headlineEn": "Does Rui Hachimura talk a lot? Austin Reaves on his true personality and why David Adelman made him a starter",
+   "date": "2026-12-30",
+   "time": "11:02",
+   "ts": "2026-12-30T11:02:00+09:00",
+   "sourceName": "Number Web",
+   "url": "https://number.bunshun.jp/articles/-/873278",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "minor": false,
+   "summary": "Number Webの後編特集。ナゲッツ移籍後3試合（12月28日時点）で先発に定着した八村塁について、デイビッド・アデルマンHCは先発ユニットに「とてもうまくはまる」と評価し、シュート力に加えボールを持っていないときのカッターとしての能力や多用途性を挙げた。元同僚のオースティン・リーブスらが語る素顔とあわせ、新天地での現在地を追っている。",
+   "summaryEn": "The second part of a Number Web feature. Rui Hachimura became a starter within three games of joining Denver (as of Dec. 28), and head coach David Adelman said he fits the starting unit very well, citing his shooting, his cutting without the ball and his versatility. The piece also looks at his personality through former teammate Austin Reaves and others."
+  },
+  {
    "level": "official",
    "date": "2026-12-31",
    "time": "08:00",
@@ -4063,6 +4083,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T08:04:24+09:00",
+ "updatedAt": "2026-12-31T08:06:57+09:00",
  "version": 1
 }
