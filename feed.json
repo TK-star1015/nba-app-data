@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "id": "gh-20261230-gossip-pierce-draymond-they-didnt-love-u",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "WAS"
+      ],
+      "headline": "ポール・ピアース、ドレイモンド・グリーンの移籍報道に10年越しの仕返し　「お前も愛されてなかったな」",
+      "headlineEn": "Paul Pierce gets decade-later revenge on Draymond Green after trade report: 'They didn't love u like that'",
+      "summary": "ウォリアーズがドレイモンド・グリーンをウィザーズへ送るトレードが報じられると、ポール・ピアースはXで「お前も愛されてなかったな」と投稿した。2017年にグリーンから引退ツアーをめぐって「誰もお前を愛してない」と煽られた名場面を、ほぼ10年越しにそのまま返した形だ。",
+      "summaryEn": "After reports that Golden State was sending Draymond Green to Washington, Paul Pierce posted on X, 'they didn't love u like that.' It was a near decade-later callback to Green's famous 2017 taunt questioning whether Pierce deserved a farewell tour.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T09:41:32+09:00",
+      "sourceName": "NESN",
+      "url": "https://nesn.com/boston-celtics/news/warriors-wizards-trade-gives-paul-pierce-perfect-chance-get-revenge-draymond-green/9825b7ace8bea30ddf2cb425",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261229-gossip-jokic-groin-foul-lamelo",
+      "level": "gossip",
+      "teams": [
+        "DEN",
+        "MIN"
+      ],
+      "headline": "ニコラ・ヨキッチ、味方に股間を打たれたのにファウルはラメロ・ボールに　ファン「八百長しようとして負けた」",
+      "headlineEn": "Nikola Jokic hit in groin by teammate, but foul stays on LaMelo Ball; fans joke 'tried rigging it and still lost'",
+      "summary": "ナゲッツ対ティンバーウルブズ戦で、ニコラ・ヨキッチはラメロ・ボールをかわそうとした味方と接触して股間を打たれたが、ファウルはボールのまま残った。スロー映像で味方の接触と分かりファンは審判をからかったが、試合はティンバーウルブズが113-101で勝った。",
+      "summaryEn": "In Denver's game against Minnesota, Nikola Jokic was accidentally struck in the groin by a teammate trying to get past LaMelo Ball, yet the foul remained on Ball. Slow-motion replays showed the teammate made contact, prompting fan jokes about the officiating, and Minnesota still won 113-101.",
+      "date": "2026-12-29",
+      "ts": "2026-12-29T16:56:29+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-tried-rigging-the-game-still-lost-nba-fans-hilariously-react-nikola-jokic-getting-hit-groin-by-teammate-but-refs-penalizing-lamelo-ball",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "level": "official",
       "date": "2026-12-30",
       "time": "10:15",
@@ -4216,6 +4252,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T11:06:00+09:00",
+  "updatedAt": "2026-12-30T11:23:13+09:00",
   "version": 1
 }
