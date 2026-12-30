@@ -4,27 +4,49 @@
     {
       "level": "official",
       "date": "2026-12-28",
-      "time": "10:00",
-      "ts": "2026-12-28T10:00:00+09:00",
+      "time": "10:15",
+      "ts": "2026-12-28T10:15:00+09:00",
       "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_15PM.pdf",
       "category": "怪我",
       "top": false,
       "minor": false,
-      "id": "gh-20261228-jonathan-kuminga-available-warriors-right-foot-heel",
+      "id": "gh-20261228-austin-reaves-available-grizzlies-illness-kris-murray-out-pippen-available",
       "teams": [
-        "MIN"
+        "LAL",
+        "MEM"
       ],
-      "headline": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ",
-      "headlineEn": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game",
-      "summary": "ティンバーウルブズのジョナサン・クミンガ（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時版、試合開始30分前）。クミンガはクリスマスのサンダー戦を欠場しており、1試合の欠場を経て復帰することになる。ドンテ・ディビンチェンゾ（右アキレス腱の負傷管理）、ジェイレン・クラーク（右ハムストリングの肉離れ）、アンソニー・エドワーズ（右膝の関節鏡手術）らウルブズの欠場者はそのまま欠場を続ける。",
-      "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga (right foot/heel injury management) has been upgraded from questionable to available for Sunday's game against the Warriors (Monday JST) on the NBA's official injury report (8:00 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Kuminga missed the Christmas Day game against Oklahoma City and is set to return after a one-game absence. Donte DiVincenzo (right Achilles injury management), Jaylen Clark (right hamstring strain), Anthony Edwards (right knee arthroscopy) and Minnesota's other absentees remain out.",
+      "headline": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま／グリズリーズはクリス・マレーが腰の痛みで欠場へ、スコッティ・ピッペンJr.は出場可能",
+      "headlineEn": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out; Kris Murray downgraded to out with low back soreness, Scotty Pippen Jr. available",
+      "summary": "レイカーズのオースティン・リーブス（体調不良）は、米日曜（日本時間28日月曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時15分版、試合開始45分前）。ルカ・ドンチッチ（右大腿四頭筋の打撲）とキャメロン・カー（右股関節の打撲）は欠場のままで、公式レポートにドンチッチの復帰見通しは示されていない。グリズリーズではクリス・マレー（腰の痛み）が出場微妙から欠場へ格下げされ、スコッティ・ピッペンJr.（腰の痛み）は出場可能へ格上げされたほか、タイ・ジェローム、GGジャクソン、カリム・ロペス、クインテン・ポスト、リッチー・ソーンダースは欠場を続ける。",
+      "summaryEn": "Los Angeles Lakers guard Austin Reaves (illness) has been upgraded from questionable to available for Sunday's game against the Grizzlies (Monday JST) on the NBA's official injury report (8:15 p.m. ET edition, Dec. 27, 45 minutes before tip-off). Luka Doncic (right quadriceps contusion) and Cameron Carr (right hip contusion) remain out, and the official report gives no return timetable for Doncic. For Memphis, Kris Murray (low back soreness) has been downgraded from questionable to out and Scotty Pippen Jr. (low back soreness) upgraded to available, while Ty Jerome, GG Jackson, Karim Lopez, Quinten Post and Richie Saunders remain out.",
       "roomHeads": {
-        "MIN": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ"
+        "LAL": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま",
+        "MEM": "クリス・マレー、28日（月）レイカーズ戦は腰の痛みで欠場へ格下げ／スコッティ・ピッペンJr.は腰の痛みから出場可能へ格上げ"
       },
       "roomHeadsEn": {
-        "MIN": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game"
+        "LAL": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out",
+        "MEM": "Kris Murray downgraded from questionable to out Sunday vs. Lakers with low back soreness; Scotty Pippen Jr. upgraded to available"
       }
+    },
+    {
+      "id": "gh-20261228-will-riley-will-not-return-cavaliers-migraine",
+      "level": "reported",
+      "teams": [
+        "WAS"
+      ],
+      "headline": "ウィル・ライリー、キャバリアーズ戦で偏頭痛のため途中退場し戻らず",
+      "headlineEn": "Will Riley will not return Sunday vs. Cavaliers due to migraine",
+      "date": "2026-12-28",
+      "time": "10:01",
+      "ts": "2026-12-28T10:01:01+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/will-riley-migraine-will-not-return-vs-cavs",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウィザーズのウィル・ライリーは米日曜（日本時間28日月曜）のキャバリアーズ戦で偏頭痛のため途中退場し、そのまま試合に戻らないことが決まった。試合前は出場微妙から出場可能へ格上げされベンチから22分プレーしていたが、第3クォーターと第4クォーターの間にウィザーズが残り時間の欠場を発表した。離脱期間は未発表。",
+      "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
     },
     {
       "id": "gh-20261228-rss-josh-hart-hope-stay-knicks-espn",
