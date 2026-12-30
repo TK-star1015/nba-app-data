@@ -2,6 +2,228 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261228-rss-josh-hart-hope-stay-knicks-espn",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ジョシュ・ハート、ニックス残留希望を改めて表明　「明日延長するかもしれないし、明日トレードされるかもしれない」",
+      "headlineEn": "Josh Hart reiterates hope to stay with Knicks: 'I could get extended tomorrow, I could get traded tomorrow'",
+      "date": "2026-12-28",
+      "time": "09:51",
+      "ts": "2026-12-28T09:51:05+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50895707/knicks-josh-hart-reflects-own-contract-hopes-karl-anthony-towns-extension",
+      "reporter": "",
+      "category": "契約",
+      "top": false,
+      "summary": "ニックスが先週カール＝アンソニー・タウンズと契約延長したことを受け、ジョシュ・ハートは米日曜（日本時間28日月曜）に自身の契約について語った。ハートはニックスに残りたい希望を改めて示し、「明日延長するかもしれないし、明日トレードされるかもしれない。NBAは面白い場所だから、流れに任せるしかない」と述べた。見出しでは、来季は無料でプレーしているかもしれないと冗談も飛ばしたと伝えている。",
+      "summaryEn": "After the Knicks signed Karl-Anthony Towns to an extension last week, Josh Hart reflected Sunday on his own contract situation. Hart reiterated his hope to stay in New York, saying, 'I could get extended tomorrow, I could get traded tomorrow. The NBA is an interesting place, so you go with it.' He also joked that he might be playing for free next year."
+    },
+    {
+      "id": "gh-20261228-rss-taylor-jenkins-trent-termination-best-decision-espn",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIL",
+        "POR"
+      ],
+      "headline": "テイラー・ジェンキンスHC、ゲイリー・トレントJr.の契約解除は「バックスにとって最善の決断」　マジック戦前に言及",
+      "headlineEn": "Taylor Jenkins says terminating Gary Trent Jr.'s contract was 'best decision' for Bucks",
+      "date": "2026-12-28",
+      "time": "09:51",
+      "ts": "2026-12-28T09:51:05+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50895377/releasing-trent-best-interests-bucks-jenkins-says",
+      "reporter": "",
+      "category": "契約",
+      "top": false,
+      "summary": "バックスのテイラー・ジェンキンスHCは、オーランドでのマジック戦を前に、ゲイリー・トレントJr.の契約を解除した球団の判断について語った。ジェンキンスHCは、その決断がチームにとって最善の利益になったとし、バックスとしてトレントJr.の今後の幸運を願っていると述べた。",
+      "summaryEn": "Speaking before the Bucks' game against the Magic in Orlando, Milwaukee coach Taylor Jenkins addressed the organization's decision to terminate Gary Trent Jr.'s contract. Jenkins said the decision was in the best interests of the team and that the Bucks wish Trent all the best.",
+      "related": [
+        {
+          "label": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/bucks-taylor-jenkins-ready-to-move-on-after-gary-trent-jr-salary-cap-circumvention-scandal-split-was-the-best-decision-001331489.html"
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "09:30",
+      "ts": "2026-12-28T09:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-joel-embiid-questionable-clippers-left-ankle-baba-miller-out",
+      "teams": [
+        "PHI",
+        "LAC"
+      ],
+      "headline": "ジョエル・エンビード、28日（月）クリッパーズ戦は出場微妙へ格上げ　左足首の捻挫・骨挫傷で3試合連続欠場中／ババ・ミラーは右足の負傷で欠場へ格下げ",
+      "headlineEn": "Joel Embiid upgraded from doubtful to questionable Sunday vs. Clippers with left ankle sprain/bone bruise after missing three straight games; Baba Miller downgraded to out with right foot injury",
+      "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷）は、米日曜（日本時間28日月曜）のクリッパーズ戦について出場困難（ダウトフル）から出場微妙（クエスチョナブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時30分版、試合開始1時間30分前）。エンビードは12月21日に少なくとも1週間離脱し1週間後に再評価と報じられ、ホーネッツ戦、ロケッツ戦、クリスマスのレイカーズ戦の3試合を欠場していた。クリッパーズのババ・ミラー（右足の負傷）は出場微妙から欠場へ格下げされ、76ersのレブロン・ジェームズ（腰・坐骨神経痛の管理）とアリエル・ハクポーティ（右アキレス腱断裂）は欠場を続ける。",
+      "summaryEn": "Philadelphia 76ers center Joel Embiid (left ankle sprain/bone bruise) has been upgraded from doubtful to questionable for Sunday's game against the Clippers (Monday JST) on the NBA's official injury report (7:30 p.m. ET edition, Dec. 27, 90 minutes before tip-off). Embiid was reported on Dec. 21 to miss at least one week before a re-evaluation and has sat out three straight games against Charlotte, Houston and the Lakers on Christmas Day. Clippers forward Baba Miller (right foot injury) has been downgraded from questionable to out, while LeBron James (low back/sciatica management) and Ariel Hukporti (right Achilles tendon rupture) remain out for Philadelphia.",
+      "roomHeads": {
+        "PHI": "ジョエル・エンビード、28日（月）クリッパーズ戦は出場微妙へ格上げ　左足首の捻挫・骨挫傷で3試合連続欠場中",
+        "LAC": "ババ・ミラー、28日（月）76ers戦は右足の負傷で欠場へ格下げ／ジョエル・エンビードは出場微妙へ格上げ"
+      },
+      "roomHeadsEn": {
+        "PHI": "Joel Embiid upgraded from doubtful to questionable Sunday vs. Clippers with left ankle sprain/bone bruise after missing three straight games",
+        "LAC": "Baba Miller downgraded to out Sunday vs. 76ers with right foot injury; Joel Embiid upgraded to questionable"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "09:30",
+      "ts": "2026-12-28T09:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-stephen-curry-available-timberwolves-right-elbow",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ステフィン・カリー、28日（月）ウルブズ戦は出場可能へ格上げ　右肘の負傷管理、試合開始1時間前の公式レポートで出場可能に",
+      "headlineEn": "Stephen Curry upgraded from probable to available Sunday vs. Timberwolves with right elbow injury management",
+      "summary": "ウォリアーズのステフィン・カリー（右肘の負傷管理）は、米日曜（日本時間28日月曜）のウルブズ戦について出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時30分版、試合開始1時間前）。カリーはクリスマスのナゲッツ戦に30分出場して23得点を記録し、右肘は「いい方向に向かっている」として治るまで出場を続けると語っていた。公式レポートに新たな離脱期間や復帰見通しは示されていない。",
+      "summaryEn": "Golden State Warriors guard Stephen Curry (right elbow injury management) has been upgraded from probable to available for Sunday's game against the Timberwolves (Monday JST) on the NBA's official injury report (7:30 p.m. ET edition, Dec. 27, one hour before tip-off). Curry played 30 minutes and scored 23 points against Denver on Christmas Day and said his right elbow is headed in the right direction and that he will keep playing through it while it heals. The official report gives no new absence timeline or return outlook.",
+      "roomHeads": {
+        "GSW": "ステフィン・カリー、28日（月）ウルブズ戦は出場可能へ格上げ　右肘の負傷管理、試合開始1時間前の公式レポートで出場可能に"
+      },
+      "roomHeadsEn": {
+        "GSW": "Stephen Curry upgraded from probable to available Sunday vs. Timberwolves with right elbow injury management"
+      }
+    },
+    {
+      "id": "gh-20261228-josh-okogie-will-not-return-kings-back",
+      "level": "reported",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジョシュ・オコギー、キングス戦で背中を痛めて途中退場し戻らず",
+      "headlineEn": "Josh Okogie will not return Sunday vs. Kings due to back injury",
+      "date": "2026-12-28",
+      "time": "09:28",
+      "ts": "2026-12-28T09:28:31+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/josh-okogie-back-will-not-return-vs-sacramento",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "ジャズのジョシュ・オコギーは米日曜（日本時間28日月曜）のキングス戦で背中を痛め、そのまま試合に戻らないことが決まった。前半に9分強プレーし、5得点・4リバウンド・1アシストを記録していた。離脱期間は未発表。",
+      "summaryEn": "Utah Jazz guard Josh Okogie will not return to Sunday's game against the Kings (Monday JST) due to a back injury. Okogie played just over nine minutes in the first half, finishing with five points, four rebounds and one assist. No timetable for his absence has been announced."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "09:00",
+      "ts": "2026-12-28T09:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-austin-reaves-questionable-grizzlies-illness-carr-doubtful",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良で出場微妙として直前追加／キャメロン・カーは右股関節の打撲で出場困難へ格下げ、ルカ・ドンチッチも出場困難のまま",
+      "headlineEn": "Austin Reaves added as questionable Sunday vs. Grizzlies with illness; Cameron Carr downgraded to doubtful with right hip contusion, Luka Doncic remains doubtful",
+      "summary": "レイカーズのオースティン・リーブス（体調不良）が、米日曜（日本時間28日月曜）のグリズリーズ戦について出場微妙（クエスチョナブル）として公式レポートに直前追加された（NBA公式インジャリーレポート米東部時間12月27日午後7時版、試合開始2時間前）。キャメロン・カー（右股関節の打撲）は出場微妙から出場困難（ダウトフル）へ格下げされた。ルカ・ドンチッチ（右大腿四頭筋の打撲）も出場困難のままで、レイカーズは主力2人の出場可否が不透明なまま試合を迎える。",
+      "summaryEn": "Los Angeles Lakers guard Austin Reaves (illness) has been added to the official injury report as questionable for Sunday's game against the Grizzlies (Monday JST) (NBA official injury report, 7 p.m. ET edition, Dec. 27, two hours before tip-off). Cameron Carr (right hip contusion) has been downgraded from questionable to doubtful. Luka Doncic (right quadriceps contusion) also remains doubtful, leaving the availability of two Lakers starters uncertain heading into the game.",
+      "roomHeads": {
+        "LAL": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良で出場微妙として直前追加／キャメロン・カーは右股関節の打撲で出場困難へ格下げ、ルカ・ドンチッチも出場困難のまま"
+      },
+      "roomHeadsEn": {
+        "LAL": "Austin Reaves added as questionable Sunday vs. Grizzlies with illness; Cameron Carr downgraded to doubtful with right hip contusion, Luka Doncic remains doubtful"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "09:00",
+      "ts": "2026-12-28T09:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-rui-hachimura-out-pacers-illness-mcconnell-available-furphy-out",
+      "teams": [
+        "DEN",
+        "IND"
+      ],
+      "headline": "八村塁、28日（月）ペイサーズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、クリスマスのウォリアーズ戦に続き2試合連続欠場／ペイサーズはT.J.・マコネルが出場可能、ジョニー・ファーフィーは欠場へ",
+      "headlineEn": "Rui Hachimura downgraded from doubtful to out Sunday vs. Pacers with illness, missing a second straight game after Christmas at Golden State; T.J. McConnell available, Johnny Furphy out for Indiana",
+      "summary": "ナゲッツの八村塁（体調不良）は、米日曜（日本時間28日月曜）のペイサーズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月27日午後7時版、試合開始1時間前）。八村はクリスマスのウォリアーズ戦も体調不良で欠場しており、2試合連続の欠場となる。ペイサーズ側はT.J.・マコネル（左ハムストリングの負傷管理）が出場微妙から出場可能へ格上げされ、ジョニー・ファーフィー（右膝の負傷管理）は出場微妙から欠場へ格下げされた。パスカル・シアカム（個人的な理由）とアーロン・ネスミス（右足首の痛み）の欠場は変わらない。",
+      "summaryEn": "Denver Nuggets forward Rui Hachimura (illness) has been downgraded from doubtful to out for Sunday's game against the Pacers (Monday JST) on the NBA's official injury report (7 p.m. ET edition, Dec. 27, one hour before tip-off). Hachimura also missed the Christmas Day game at Golden State with the illness, so this will be his second straight absence. For Indiana, T.J. McConnell (left hamstring injury management) has been upgraded from questionable to available, while Johnny Furphy (right knee injury management) has been downgraded from questionable to out. Pascal Siakam (personal reasons) and Aaron Nesmith (right ankle soreness) remain out.",
+      "roomHeads": {
+        "DEN": "八村塁、28日（月）ペイサーズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、クリスマスのウォリアーズ戦に続き2試合連続欠場",
+        "IND": "T.J.・マコネル、28日（月）ナゲッツ戦は出場可能へ格上げ　左ハムストリングの負傷管理／ジョニー・ファーフィーは右膝の負傷管理で欠場へ格下げ"
+      },
+      "roomHeadsEn": {
+        "DEN": "Rui Hachimura downgraded from doubtful to out Sunday vs. Pacers with illness, missing a second straight game",
+        "IND": "T.J. McConnell upgraded to available Sunday at Nuggets; Johnny Furphy downgraded to out with right knee injury management"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "08:00",
+      "ts": "2026-12-28T08:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_06_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-stephon-castle-available-hawks-right-biceps",
+      "teams": [
+        "SAS"
+      ],
+      "headline": "ステフォン・キャッスル、28日（月）ホークス戦は出場可能へ格上げ　右上腕二頭筋の打撲、試合開始1時間前の公式レポートで出場可能に／ビクター・ウェンバンヤマ、ディアロン・フォックスらは欠場継続",
+      "headlineEn": "Stephon Castle upgraded to available Sunday vs. Hawks one hour before tip after late addition as questionable with right biceps contusion; Victor Wembanyama and De'Aaron Fox remain out",
+      "summary": "スパーズのステフォン・キャッスル（右上腕二頭筋の打撲）は、米日曜（日本時間28日月曜）のホークス戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後6時版、試合開始1時間前）。キャッスルは同日午後に右上腕二頭筋の打撲で出場微妙として直前追加されていた。ビクター・ウェンバンヤマ（左足首捻挫）、ディアロン・フォックスとケルドン・ジョンソン（ともに右ハムストリングの肉離れ）、ジョーダン・マクラフリン（体調不良）は欠場を続けるため、キャッスルの出場可否が注目されていた。",
+      "summaryEn": "San Antonio Spurs guard Stephon Castle (right biceps contusion) has been upgraded from questionable to available for Sunday's game against the Hawks (Monday JST) on the NBA's official injury report (6 p.m. ET edition, Dec. 27, one hour before tip-off). Castle had been a late addition to the report that afternoon as questionable with the contusion. His availability had been in focus with Victor Wembanyama (left ankle sprain), De'Aaron Fox and Keldon Johnson (both right hamstring strains) and Jordan McLaughlin (illness) all remaining out.",
+      "roomHeads": {
+        "SAS": "ステフォン・キャッスル、28日（月）ホークス戦は出場可能へ格上げ　右上腕二頭筋の打撲、試合開始1時間前の公式レポートで出場可能に／ビクター・ウェンバンヤマ、ディアロン・フォックスらは欠場継続"
+      },
+      "roomHeadsEn": {
+        "SAS": "Stephon Castle upgraded to available Sunday vs. Hawks one hour before tip after late addition as questionable with right biceps contusion; Victor Wembanyama and De'Aaron Fox remain out"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "07:30",
+      "ts": "2026-12-28T07:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_05_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261228-kevin-porter-jr-available-bucks-right-hip",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "ケビン・ポーターJr.、28日（月）バックス戦は出場可能へ格上げ　前戦で右股関節を痛めて途中退場も、試合開始30分前の公式レポートで出場可能に",
+      "headlineEn": "Kevin Porter Jr. upgraded to available Sunday vs. Bucks 30 minutes before tip after exiting previous game with right hip soreness",
+      "summary": "マジックのケビン・ポーターJr.（右股関節の痛み）は、米日曜（日本時間28日月曜）のバックス戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後5時30分版、試合開始30分前）。ポーターJr.は前日ラプターズ戦で前半5分強プレーした後に右股関節の痛みで退場し、そのまま戻らなかった。マジックはパオロ・バンケロ（右足首の高位捻挫）とフランツ・ワグナー（左足首の捻挫）ら7人が欠場を続けるため、ポーターJr.の出場可否が注目されていた。",
+      "summaryEn": "Orlando Magic guard Kevin Porter Jr. (right hip soreness) has been upgraded from questionable to available for Sunday's game against the Bucks (Monday JST) on the NBA's official injury report (5:30 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Porter Jr. played just over five minutes in the first half against the Raptors on Saturday before exiting with a sore right hip and not returning. His availability had been in focus with Orlando still without seven players, including Paolo Banchero (high right ankle sprain) and Franz Wagner (left ankle sprain).",
+      "roomHeads": {
+        "ORL": "ケビン・ポーターJr.、28日（月）バックス戦は出場可能へ格上げ　前戦で右股関節を痛めて途中退場も、試合開始30分前の公式レポートで出場可能に"
+      },
+      "roomHeadsEn": {
+        "ORL": "Kevin Porter Jr. upgraded to available Sunday vs. Bucks 30 minutes before tip after exiting previous game with right hip soreness"
+      }
+    },
+    {
       "id": "gh-20261228-john-collins-ankle-miss-time-bickerstaff",
       "level": "reported",
       "teams": [
