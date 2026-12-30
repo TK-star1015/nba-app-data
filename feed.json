@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261230-cooper-flagg-right-arm-injury-heat",
+      "level": "reported",
+      "teams": [
+        "DAL"
+      ],
+      "headline": "クーパー・フラッグ、ヒート戦終盤に右腕を負傷してロッカールームへ　39得点11リバウンド10アシストのトリプルダブル直後、診断は未発表",
+      "headlineEn": "Cooper Flagg injures right arm late vs. Heat, heads to locker room after 39-point triple-double; no diagnosis yet",
+      "date": "2026-12-30",
+      "time": "12:51",
+      "ts": "2026-12-30T12:51:48+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-injured-dallas-mavericks-035148005.html",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んだ際にデイビオン・ミッチェルに右前腕付近を誤って蹴られ、右腕を負傷した。一度はプレーを続けたが痛みで腕を押さえ、ベンチで評価を受けた後、残り約1分を待たずにロッカールームへ下がった。診断や離脱期間はまだ発表されていない。",
+      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and being inadvertently kicked near his right forearm by Davion Mitchell. He briefly stayed in, then grimaced while grabbing his arm, was evaluated on the bench and headed to the locker room for the final minute. No diagnosis or timeline has been announced yet.",
+      "related": [
+        {
+          "label": "USA TODAY",
+          "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/29/cooper-flagg-injury-update-mavericks-heat/93419211007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261230-wizards-hope-keep-draymond-green-fischer",
       "level": "rumor",
       "teams": [
@@ -3927,6 +3952,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T12:40:00+09:00",
+  "updatedAt": "2026-12-30T13:07:09+09:00",
   "version": 1
 }
