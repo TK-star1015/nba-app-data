@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "05:00",
+   "ts": "2026-12-31T05:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_00PM.pdf",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "id": "gh-20261231-joel-embiid-lebron-james-out-suns-hukporti-out",
+   "teams": [
+    "PHI"
+   ],
+   "headline": "ジョエル・エンビードとレブロン・ジェームズ、31日（木）サンズ戦はともに欠場へ　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理、アリエル・ハクポーティも欠場継続",
+   "headlineEn": "Joel Embiid and LeBron James both out Wednesday at Suns; Ariel Hukporti remains out",
+   "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷の負傷管理）とレブロン・ジェームズ（腰・坐骨神経痛の管理）は、米水曜（日本時間31日木曜）のサンズ戦について、ともに欠場（アウト）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後3時版）。両者は前戦のキングス戦ではともに出場可能へ格上げされていたが、連戦の2戦目はそろって欠場となる。アリエル・ハクポーティ（右アキレス腱断裂）も欠場継続となる。",
+   "summaryEn": "Philadelphia 76ers stars Joel Embiid (left ankle sprain/bone bruise injury management) and LeBron James (low back/sciatica management) have both been newly listed as out for Wednesday's game at the Suns (Thursday JST), according to the NBA's official injury report (3 p.m. ET edition, Dec. 30). Both had been upgraded to available for the previous game at the Kings, but will sit out the second game of the back-to-back. Ariel Hukporti (ruptured right Achilles tendon) also remains out.",
+   "roomHeads": {
+    "PHI": "ジョエル・エンビードとレブロン・ジェームズ、31日（木）サンズ戦はともに欠場へ　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理、アリエル・ハクポーティも欠場継続"
+   },
+   "roomHeadsEn": {
+    "PHI": "Joel Embiid and LeBron James both out Wednesday at Suns; Ariel Hukporti remains out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "03:30",
    "ts": "2026-12-31T03:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4105,6 +4130,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T03:36:15+09:00",
+ "updatedAt": "2026-12-31T05:04:02+09:00",
  "version": 1
 };
