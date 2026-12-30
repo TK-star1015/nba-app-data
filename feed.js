@@ -3,6 +3,31 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-30",
+   "time": "10:15",
+   "ts": "2026-12-30T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261230-donovan-clingan-available-nets",
+   "teams": [
+    "POR"
+   ],
+   "headline": "ドノバン・クリンガン、30日（水）ネッツ戦は出場可能へ格上げ　右足首の捻挫",
+   "headlineEn": "Donovan Clingan upgraded to available Tuesday vs. Nets",
+   "summary": "ブレイザーズのドノバン・クリンガンは、米火曜（日本時間30日水曜）のネッツ戦について、右足首の捻挫による出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後8時15分版）。同戦に出場できる見通しとなった。",
+   "summaryEn": "Portland Trail Blazers center Donovan Clingan has been upgraded from questionable to available for Tuesday's game against the Nets (Wednesday JST) after a right ankle sprain, according to the NBA's official injury report (8:15 p.m. ET edition, Dec. 29). He is now cleared to play in the game.",
+   "roomHeads": {
+    "POR": "ドノバン・クリンガン、30日（水）ネッツ戦は出場可能へ格上げ　右足首の捻挫"
+   },
+   "roomHeadsEn": {
+    "POR": "Donovan Clingan upgraded to available Tuesday vs. Nets"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-30",
    "time": "09:15",
    "ts": "2026-12-30T09:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4171,6 +4196,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-30T09:21:03+09:00",
+ "updatedAt": "2026-12-30T10:21:27+09:00",
  "version": 1
 };
