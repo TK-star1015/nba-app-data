@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "08:45",
+   "ts": "2026-12-31T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "GSW"
+   ],
+   "id": "gh-20261231-gary-payton-ii-out-rockets-left-knee-effusion",
+   "headline": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は欠場へ　左膝の腫れで出場微妙から格下げ",
+   "headlineEn": "Gary Payton II downgraded to out Wednesday vs. Rockets with left knee effusion/swelling",
+   "summary": "ウォリアーズのゲイリー・ペイトン2世（左膝の腫れ）は、米水曜（日本時間31日木曜）のロケッツ戦について出場可否未定（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時45分版）。復帰時期の見通しはレポートに示されていない。",
+   "summaryEn": "Golden State Warriors guard Gary Payton II (left knee effusion/swelling) has been downgraded from questionable to out for Wednesday's game against the Rockets (Thursday JST), according to the NBA's official injury report (6:45 p.m. ET edition, Dec. 30). No return timetable is given in the report.",
+   "roomHeads": {
+    "GSW": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は欠場へ　左膝の腫れで出場微妙から格下げ"
+   },
+   "roomHeadsEn": {
+    "GSW": "Gary Payton II downgraded to out Wednesday vs. Rockets with left knee effusion/swelling"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "08:30",
    "ts": "2026-12-31T08:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4169,6 +4194,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T08:51:22+09:00",
+ "updatedAt": "2026-12-31T08:54:40+09:00",
  "version": 1
 }
