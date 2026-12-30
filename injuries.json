@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T08:15:00+09:00",
- "edition": "2026-12-30_06_15PM",
+ "updatedAt": "2026-12-31T08:30:00+09:00",
+ "edition": "2026-12-30_06_30PM",
  "teams": {
   "NOP": [
    {
@@ -38,7 +38,9 @@
     "status": "Out",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2026-12-31"
+    "lastSeen": "2026-12-31",
+    "outlook": "左足首の捻挫で、復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Jan. 5 with a left ankle sprain (ESPN estimate)"
    },
    {
     "name": "トーリアン・プリンス",
@@ -49,24 +51,6 @@
     "lastSeen": "2026-12-31",
     "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
-   },
-   {
-    "name": "ジェイレン・デューレン",
-    "nameEn": "Jalen Duren",
-    "status": "Questionable",
-    "reason": "Right Hamstring Injury Management",
-    "reasonJa": "右ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-31",
-    "outlook": "右ハムストリングの負傷でデイ・トゥ・デイ、復帰は12月30日頃の見通し（ESPN推定）",
-    "outlookEn": "Day-to-day with a right hamstring injury; expected back around Dec. 30 (ESPN estimate)"
-   },
-   {
-    "name": "トル・スミス",
-    "nameEn": "Tolu Smith",
-    "status": "Questionable",
-    "reason": "Right Knee Sprain",
-    "reasonJa": "右膝の捻挫",
-    "lastSeen": "2026-12-31"
    }
   ],
   "WAS": [
