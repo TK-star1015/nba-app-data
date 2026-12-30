@@ -3,6 +3,56 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "03:30",
+   "ts": "2026-12-31T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261231-claxton-collins-probable-smith-out-celtics",
+   "teams": [
+    "CHI"
+   ],
+   "headline": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場見込み　左中足部の捻挫／体調不良、ジェイレン・スミスは左ふくらはぎの張りで欠場",
+   "headlineEn": "Nic Claxton, Zach Collins probable Wednesday vs. Celtics; Jalen Smith out with left calf strain",
+   "summary": "ブルズのニック・クラクストン（左中足部の捻挫）とザック・コリンズ（体調不良）は、米水曜（日本時間31日木曜）のセルティックス戦についてともに出場見込み（プロバブル）で新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後1時30分版）。一方、ジェイレン・スミスは左ふくらはぎの張りで欠場（アウト）と掲載され、同戦を欠場する。",
+   "summaryEn": "Chicago Bulls center Nic Claxton (left midfoot sprain) and Zach Collins (illness) have both been newly listed as probable for Wednesday's game against the Celtics (Thursday JST), according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 30). Jalen Smith, meanwhile, is listed as out with a left calf strain and will miss the game.",
+   "roomHeads": {
+    "CHI": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場見込み　左中足部の捻挫／体調不良、ジェイレン・スミスは左ふくらはぎの張りで欠場"
+   },
+   "roomHeadsEn": {
+    "CHI": "Nic Claxton, Zach Collins probable Wednesday vs. Celtics; Jalen Smith out with left calf strain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "03:30",
+   "ts": "2026-12-31T03:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_30PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "id": "gh-20261231-jaxson-hayes-questionable-knicks-left-knee-tendinitis",
+   "teams": [
+    "UTA"
+   ],
+   "headline": "ジャクソン・ヘイズ、31日（木）ニックス戦は出場微妙　左膝の腱炎",
+   "headlineEn": "Jaxson Hayes questionable Wednesday vs. Knicks with left knee tendinitis",
+   "summary": "ジャズのジャクソン・ヘイズは、米水曜（日本時間31日木曜）のニックス戦について、左膝の腱炎で出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後1時30分版）。出場可否は試合当日の判断となる見通しだ。",
+   "summaryEn": "Utah Jazz center Jaxson Hayes has been newly listed as questionable for Wednesday's game against the Knicks (Thursday JST) with left knee tendinitis, according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 30). His availability will be decided closer to game time.",
+   "roomHeads": {
+    "UTA": "ジャクソン・ヘイズ、31日（木）ニックス戦は出場微妙　左膝の腱炎"
+   },
+   "roomHeadsEn": {
+    "UTA": "Jaxson Hayes questionable Wednesday vs. Knicks with left knee tendinitis"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "03:15",
    "ts": "2026-12-31T03:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4055,6 +4105,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T03:23:58+09:00",
+ "updatedAt": "2026-12-31T03:36:15+09:00",
  "version": 1
 };
