@@ -1,6 +1,31 @@
 {
  "articles": [
   {
+   "level": "official",
+   "date": "2026-12-31",
+   "time": "08:15",
+   "ts": "2026-12-31T08:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "TOR"
+   ],
+   "id": "gh-20261231-immanuel-quickley-out-wizards-right-finger-sprain-nate-bittle-available",
+   "headline": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は欠場へ　右指の捻挫／ネイト・ビトルは出場可能へ",
+   "headlineEn": "Immanuel Quickley ruled out Wednesday vs. Wizards with right finger sprain; Nate Bittle available",
+   "summary": "ラプターズのイマニュエル・クイックリー（右指の捻挫）は、米水曜（日本時間31日木曜）のウィザーズ戦について出場困難（ダウトフル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時15分版）。一方、ネイト・ビトル（右すね・脛骨の炎症）は出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Toronto Raptors guard Immanuel Quickley (right finger sprain) has been downgraded from doubtful to out for Wednesday's game against the Wizards (Thursday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 30). Nate Bittle (right shin/tibia inflammation) has been upgraded from probable to available. No return timetable was given in the report.",
+   "roomHeads": {
+    "TOR": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は欠場へ　右指の捻挫／ネイト・ビトルは出場可能へ"
+   },
+   "roomHeadsEn": {
+    "TOR": "Immanuel Quickley ruled out Wednesday vs. Wizards with right finger sprain; Nate Bittle available"
+   }
+  },
+  {
    "id": "gh-20261230-feature-rui-hachimura-number-adelman-reeves",
    "level": "feature",
    "teams": [
@@ -4083,6 +4108,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T08:06:57+09:00",
+ "updatedAt": "2026-12-31T08:19:10+09:00",
  "version": 1
 }
