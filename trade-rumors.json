@@ -3,6 +3,20 @@
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
+      "media": "SI.com",
+      "reporter": "David Grubb",
+      "date": "2026-12-30",
+      "kind": "idea",
+      "titleJa": "ペリカンズは期限前にマイケル・ポーターJr.を再び放出すべきとSIコラム",
+      "titleEn": "SI column argues Pelicans should trade Michael Porter Jr. again before deadline",
+      "summaryJa": "SI.comのデビッド・グラブ記者はコラムで、ペリカンズはトレード期限前にマイケル・ポーターJr.を再び放出することが最善だと主張した。これは報道ではなく記者の提案で、ポーターの延長契約が高額になること、優勝争いに近くないチームは長期的な柔軟性を優先すべきことが理由に挙げられている。",
+      "summaryEn": "In an SI.com column, David Grubb argued that trading Michael Porter Jr. again before the trade deadline would be in the Pelicans' best interest. This is a columnist's proposal, not reporting; he cited the price of a new extension for Porter and said New Orleans should prioritize long-term flexibility since it is not close to contention.",
+      "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-klay-coward-pelicans-eason.html",
+      "teams": [
+        "NOP"
+      ]
+    },
+    {
       "media": "The Stein Line",
       "reporter": "Jake Fischer",
       "date": "2026-12-30",
