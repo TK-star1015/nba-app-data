@@ -2,6 +2,31 @@
   "version": 1,
   "articles": [
     {
+      "level": "official",
+      "date": "2026-12-28",
+      "time": "10:00",
+      "ts": "2026-12-28T10:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261228-jonathan-kuminga-available-warriors-right-foot-heel",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ",
+      "headlineEn": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game",
+      "summary": "ティンバーウルブズのジョナサン・クミンガ（右足／かかとの負傷管理）は、米日曜（日本時間28日月曜）のウォリアーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時版、試合開始30分前）。クミンガはクリスマスのサンダー戦を欠場しており、1試合の欠場を経て復帰することになる。ドンテ・ディビンチェンゾ（右アキレス腱の負傷管理）、ジェイレン・クラーク（右ハムストリングの肉離れ）、アンソニー・エドワーズ（右膝の関節鏡手術）らウルブズの欠場者はそのまま欠場を続ける。",
+      "summaryEn": "Minnesota Timberwolves forward Jonathan Kuminga (right foot/heel injury management) has been upgraded from questionable to available for Sunday's game against the Warriors (Monday JST) on the NBA's official injury report (8:00 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Kuminga missed the Christmas Day game against Oklahoma City and is set to return after a one-game absence. Donte DiVincenzo (right Achilles injury management), Jaylen Clark (right hamstring strain), Anthony Edwards (right knee arthroscopy) and Minnesota's other absentees remain out.",
+      "roomHeads": {
+        "MIN": "ジョナサン・クミンガ、28日（月）ウォリアーズ戦は出場可能へ格上げ　右足／かかとの負傷管理、前戦欠場から復帰へ"
+      },
+      "roomHeadsEn": {
+        "MIN": "Jonathan Kuminga upgraded from questionable to available Sunday vs. Warriors with right foot/heel injury management after missing previous game"
+      }
+    },
+    {
       "id": "gh-20261228-rss-josh-hart-hope-stay-knicks-espn",
       "level": "rumor",
       "provisional": true,
