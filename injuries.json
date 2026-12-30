@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-30T08:45:00+09:00",
- "edition": "2026-12-29_06_45PM",
+ "updatedAt": "2026-12-30T09:00:00+09:00",
+ "edition": "2026-12-29_07_00PM",
  "teams": {
   "CHI": [
    {
@@ -650,8 +650,8 @@
     "name": "ジョエル・エンビード",
     "nameEn": "Joel Embiid",
     "status": "Questionable",
-    "reason": "Left Ankle Sprain/Bone Bruise Injury Management",
-    "reasonJa": "左足首の捻挫・骨挫傷（経過観察）",
+    "reason": "Left Ankle Sprain/Bone Bruise Injury",
+    "reasonJa": "左足首の捻挫・骨挫傷",
     "lastSeen": "2026-12-30",
     "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場していたが、12月27日クリッパーズ戦は出場微妙から出場可能へ格上げされ復帰へ（NBA公式レポート）",
     "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
@@ -937,6 +937,62 @@
     "lastSeen": "2026-12-30"
    }
   ],
+  "UTA": [
+   {
+    "name": "ダリン・ピーターソン",
+    "nameEn": "Darryn Peterson",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2026-12-30",
+    "outlook": "右内転筋の肉離れで少なくともあと1週間欠場し、1週間後に再評価の見通し（12月27日報道）",
+    "outlookEn": "Out at least one more week with a right adductor strain; to be re-evaluated in one week (reported Dec. 27)"
+   },
+   {
+    "name": "ジョシュ・グリーン",
+    "nameEn": "Josh Green",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "ユスフ・ヌルキッチ",
+    "nameEn": "Jusuf Nurkic",
+    "status": "Out",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
+    "lastSeen": "2026-12-30"
+   }
+  ],
+  "PHX": [
+   {
+    "name": "ディロン・ブルックス",
+    "nameEn": "Dillon Brooks",
+    "status": "Out",
+    "reason": "Left Knee Tendon",
+    "reasonJa": "左膝腱の負傷",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "コア・ピート",
+    "nameEn": "Koa Peat",
+    "status": "Out",
+    "reason": "Left Ankle Boney Edema",
+    "reasonJa": "左足首の骨浮腫",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "マーク・ウィリアムズ",
+    "nameEn": "Mark Williams",
+    "status": "Out",
+    "reason": "Left Shoulder Surgery",
+    "reasonJa": "左肩の手術",
+    "lastSeen": "2026-12-30",
+    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
+    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
+   }
+  ],
   "CLE": [
    {
     "name": "ジェイロン・タイソン",
@@ -1011,34 +1067,6 @@
     "reason": "Right Knee Soreness",
     "reasonJa": "右膝の痛み",
     "lastSeen": "2026-12-29"
-   }
-  ],
-  "PHX": [
-   {
-    "name": "ディロン・ブルックス",
-    "nameEn": "Dillon Brooks",
-    "status": "Out",
-    "reason": "Left Knee Tendon Strain",
-    "reasonJa": "左膝腱の張り",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "コア・ピート",
-    "nameEn": "Koa Peat",
-    "status": "Out",
-    "reason": "Left Ankle Boney Edema",
-    "reasonJa": "左足首の骨浮腫",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "マーク・ウィリアムズ",
-    "nameEn": "Mark Williams",
-    "status": "Out",
-    "reason": "Left Shoulder Surgery",
-    "reasonJa": "左肩の手術",
-    "lastSeen": "2026-12-29",
-    "outlook": "左肩の手術で長期離脱、復帰は2月上旬の見通し（ESPN推定）",
-    "outlookEn": "Out long-term after left shoulder surgery; expected back in early February (ESPN estimate)"
    }
   ],
   "MIN": [
@@ -1129,34 +1157,6 @@
     "reason": "Right Thumb Sprain",
     "reasonJa": "右親指の捻挫",
     "lastSeen": "2026-12-29"
-   }
-  ],
-  "UTA": [
-   {
-    "name": "ダリン・ピーターソン",
-    "nameEn": "Darryn Peterson",
-    "status": "Out",
-    "reason": "Right Adductor Strain",
-    "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2026-12-28",
-    "outlook": "右内転筋の肉離れで少なくともあと1週間欠場し、1週間後に再評価の見通し（12月27日報道）",
-    "outlookEn": "Out at least one more week with a right adductor strain; to be re-evaluated in one week (reported Dec. 27)"
-   },
-   {
-    "name": "ジョシュ・グリーン",
-    "nameEn": "Josh Green",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ユスフ・ヌルキッチ",
-    "nameEn": "Jusuf Nurkic",
-    "status": "Out",
-    "reason": "Right Foot / Heel Injury Management",
-    "reasonJa": "右足／かかとの負傷（経過観察）",
-    "lastSeen": "2026-12-28"
    }
   ]
  }
