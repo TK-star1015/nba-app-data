@@ -3786,6 +3786,46 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261231-malik-beasley-sued-unpaid-debt-espn",
+      "level": "reported",
+      "teams": [],
+      "headline": "マリック・ビーズリー、未払い債務約170万ドルで提訴される　スポーツ金融会社がマイアミの民事裁判所に訴え",
+      "headlineEn": "Malik Beasley sued for nearly $1.7 million over unpaid debt",
+      "date": "2026-12-31",
+      "time": "00:55",
+      "ts": "2026-12-31T00:55:00+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
+      "reporter": "David Purdum",
+      "category": "話題",
+      "top": false,
+      "summary": "スポーツ金融会社アリヤ・スポーツ・ファイナンス・ファンドが、未払い債務約170万ドルの支払いを求めてマリック・ビーズリーをマイアミの民事裁判所に提訴したとESPNが報じた。訴状によるとビーズリーは2022年に310万ドル、2024年に26万3000ドルを借り入れ、2025年の満期時に約169万8462ドルが未払いのままだったという。ビーズリーは12月に賭博関連事件で有罪を認めており、量刑は10月に予定されている。",
+      "summaryEn": "ESPN reported that Aliya Sports Finance Fund sued Malik Beasley in Miami civil court seeking nearly $1.7 million in unpaid debt. According to the suit, Beasley borrowed $3.1 million in 2022 and another $263,000 in 2024, leaving about $1,698,462 unpaid when the loans matured in 2025. Beasley pleaded guilty in December in a gambling-related case and is scheduled to be sentenced in October."
+    },
+    {
+      "id": "gh-20261231-feature-nba-private-capital-front-office-sports",
+      "level": "feature",
+      "teams": [
+        "LAL",
+        "MIN",
+        "POR",
+        "GSW",
+        "SAC"
+      ],
+      "headline": "NBAに集まる民間資本　2025年以降の球団売却6件で総額約390億ドル、少数株主争いも加速",
+      "headlineEn": "Private capital floods into the NBA as team sales and minority stakes surge",
+      "date": "2026-12-31",
+      "time": "01:02",
+      "ts": "2026-12-31T01:02:37+09:00",
+      "sourceName": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/nba-becoming-playground-private-capital/",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Front Office Sportsの特集によると、NBAでは2025年以降に支配権の移る球団売却が6件あり、合計評価額は約390億ドルに達した。大型売却のペースが続くかは不透明でも、少数株主への競争は強まっており、プライベートエクイティやファミリーオフィスが資金と不動産開発などの知見を持ち込んでいる。球団経営がコート外の収益源やファン体験まで含む事業へ変わる中、評価額がどこまで上がるかが焦点になっている。",
+      "summaryEn": "Front Office Sports reports that six change-of-control NBA team sales since 2025 have carried a combined value of nearly $39 billion. Even if blockbuster sales slow, competition for minority stakes is intensifying, with private equity firms and family offices bringing capital and expertise in areas such as real estate development. As running a team increasingly means building revenue streams and fan experiences off the court, the question is how much higher valuations can go."
     }
   ],
   "retracted": [
@@ -3846,6 +3886,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T00:36:44+09:00",
+  "updatedAt": "2026-12-31T01:06:31+09:00",
   "version": 1
 }
