@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T03:30:00+09:00",
- "edition": "2026-12-30_01_30PM",
+ "updatedAt": "2026-12-31T05:00:00+09:00",
+ "edition": "2026-12-30_03_00PM",
  "teams": {
   "NOP": [
    {
@@ -270,6 +270,44 @@
     "status": "Questionable",
     "reason": "Left Knee Tendinitis",
     "reasonJa": "左膝の腱炎",
+    "lastSeen": "2026-12-31"
+   }
+  ],
+  "PHI": [
+   {
+    "name": "アリエル・ハクポーティ",
+    "nameEn": "Ariel Hukporti",
+    "status": "Out",
+    "reason": "Right Achilles Tendon Rupture / Tear",
+    "reasonJa": "右アキレス腱の断裂",
+    "lastSeen": "2026-12-31",
+    "outlook": "右アキレス腱断裂で今季絶望",
+    "outlookEn": "Out for the season with a ruptured right Achilles"
+   },
+   {
+    "name": "ジェイレン・ブラウン",
+    "nameEn": "Jaylen Brown",
+    "status": "Out",
+    "reason": "Left Hamstring Injury Management",
+    "reasonJa": "左ハムストリングの負傷（経過観察）",
+    "lastSeen": "2026-12-30"
+   },
+   {
+    "name": "ジョエル・エンビード",
+    "nameEn": "Joel Embiid",
+    "status": "Out",
+    "reason": "Left Ankle Sprain/Bone Bruise Injury Management",
+    "reasonJa": "左足首の捻挫・骨挫傷（経過観察）",
+    "lastSeen": "2026-12-31",
+    "outlook": "左足首の捻挫と骨挫傷で3試合連続欠場していたが、12月27日クリッパーズ戦は出場微妙から出場可能へ格上げされ復帰へ（NBA公式レポート）",
+    "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
+   },
+   {
+    "name": "レブロン・ジェームズ",
+    "nameEn": "LeBron James",
+    "status": "Out",
+    "reason": "Low Back/Sciatica Management",
+    "reasonJa": "腰・坐骨神経痛（経過観察）",
     "lastSeen": "2026-12-31"
    }
   ],
@@ -951,26 +989,6 @@
     "lastSeen": "2026-12-30",
     "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
     "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
-   }
-  ],
-  "PHI": [
-   {
-    "name": "アリエル・ハクポーティ",
-    "nameEn": "Ariel Hukporti",
-    "status": "Out",
-    "reason": "Right Achilles Tendon Rupture / Tear",
-    "reasonJa": "右アキレス腱の断裂",
-    "lastSeen": "2026-12-30",
-    "outlook": "右アキレス腱断裂で今季絶望",
-    "outlookEn": "Out for the season with a ruptured right Achilles"
-   },
-   {
-    "name": "ジェイレン・ブラウン",
-    "nameEn": "Jaylen Brown",
-    "status": "Out",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2026-12-30"
    }
   ],
   "SAC": [
