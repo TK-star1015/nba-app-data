@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
@@ -869,6 +869,21 @@
       "teams": [
         "DET",
         "WAS"
+      ]
+    },
+    {
+      "media": "Los Angeles Times",
+      "reporter": "Mirjam Swanson",
+      "date": "2026-12-31",
+      "kind": "idea",
+      "titleJa": "レイカーズの控えセンター問題、ジャズのジャクソン・ヘイズを候補に挙げる提案",
+      "titleEn": "Lakers' backup center issue: Jaxson Hayes of the Jazz floated as a possible trade target",
+      "summaryJa": "これは実際の協議の報道ではなく、Los Angeles TimesのMirjam Swanson記者による提案である。レイカーズはウォーカー・ケスラーの控えセンター問題を解決すべきで、現在の選択肢ではツーウェイ契約のカーソン・クーパーが消去法で最有力になっていると指摘した。そのうえで、現在ジャズにいるジャクソン・ヘイズをトレード候補として挙げ、クリッパーズがブルック・ロペスを同地区のライバルへ出す可能性には懐疑的だとした。",
+      "summaryEn": "This is a suggestion by Mirjam Swanson of the Los Angeles Times, not reporting of actual talks. She argues the Lakers must solve their backup center issue behind Walker Kessler, with two-way player Carson Cooper currently the best option by default. She floats Jaxson Hayes, now with the Jazz, as a potential trade target, while doubting the Clippers would deal Brook Lopez to their crosstown rival.",
+      "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-doncic-western-dominance-green-backup-center.html",
+      "teams": [
+        "LAL",
+        "UTA"
       ]
     }
   ]
