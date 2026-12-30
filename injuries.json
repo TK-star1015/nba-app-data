@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T03:15:00+09:00",
- "edition": "2026-12-30_01_15PM",
+ "updatedAt": "2026-12-31T03:30:00+09:00",
+ "edition": "2026-12-30_01_30PM",
  "teams": {
   "NOP": [
    {
@@ -183,6 +183,42 @@
     "lastSeen": "2026-12-31"
    }
   ],
+  "CHI": [
+   {
+    "name": "ジェイレン・スミス",
+    "nameEn": "Jalen Smith",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2026-12-31",
+    "outlook": "左ふくらはぎの肉離れで1週間後に再評価の見通し（12月26日報道、復帰は1月4日頃、ESPN推定）",
+    "outlookEn": "To be re-evaluated in one week for a left calf strain (reported Dec. 26; expected back around Jan. 4, ESPN estimate)"
+   },
+   {
+    "name": "パトリック・ウィリアムズ",
+    "nameEn": "Patrick Williams",
+    "status": "Out",
+    "reason": "Right Hamstring Tightness / Soreness",
+    "reasonJa": "右ハムストリングの張り・痛み",
+    "lastSeen": "2026-12-27"
+   },
+   {
+    "name": "ニック・クラクストン",
+    "nameEn": "Nic Claxton",
+    "status": "Probable",
+    "reason": "Left Midfoot Sprain",
+    "reasonJa": "左中足部の捻挫",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "ザック・コリンズ",
+    "nameEn": "Zach Collins",
+    "status": "Probable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2026-12-31"
+   }
+  ],
   "NYK": [
    {
     "name": "マイルズ・マクブライド",
@@ -226,6 +262,14 @@
     "status": "Out",
     "reason": "Right Foot / Heel Injury Management",
     "reasonJa": "右足／かかとの負傷（経過観察）",
+    "lastSeen": "2026-12-31"
+   },
+   {
+    "name": "ジャクソン・ヘイズ",
+    "nameEn": "Jaxson Hayes",
+    "status": "Questionable",
+    "reason": "Left Knee Tendinitis",
+    "reasonJa": "左膝の腱炎",
     "lastSeen": "2026-12-31"
    }
   ],
@@ -319,26 +363,6 @@
     "reason": "Left Low Back Soreness",
     "reasonJa": "左腰の痛み",
     "lastSeen": "2026-12-31"
-   }
-  ],
-  "CHI": [
-   {
-    "name": "ジェイレン・スミス",
-    "nameEn": "Jalen Smith",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2026-12-30",
-    "outlook": "左ふくらはぎの肉離れで1週間後に再評価の見通し（12月26日報道、復帰は1月4日頃、ESPN推定）",
-    "outlookEn": "To be re-evaluated in one week for a left calf strain (reported Dec. 26; expected back around Jan. 4, ESPN estimate)"
-   },
-   {
-    "name": "パトリック・ウィリアムズ",
-    "nameEn": "Patrick Williams",
-    "status": "Out",
-    "reason": "Right Hamstring Tightness / Soreness",
-    "reasonJa": "右ハムストリングの張り・痛み",
-    "lastSeen": "2026-12-27"
    }
   ],
   "ATL": [
