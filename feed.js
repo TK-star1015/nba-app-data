@@ -1030,6 +1030,60 @@ window.NBA_FEED = {
       "top": false
     },
     {
+      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "LAL"
+      ],
+      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
+      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
+      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
+      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T21:02:02+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "GSW"
+      ],
+      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
+      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
+      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
+      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T20:36:00+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-giannis-postgame-lifting",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "DAL"
+      ],
+      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
+      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
+      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
+      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T19:10:16+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261229-derozan-gave-up-remaining-salary-fischer",
       "level": "reported",
       "teams": [
@@ -2270,53 +2324,6 @@ window.NBA_FEED = {
       "headlineEn": "Joel Embiid upgraded from questionable to available Sunday vs. Clippers after missing three straight games with left ankle sprain and bone bruise; LeBron James remains out",
       "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷）は、米日曜（日本時間28日月曜）のクリッパーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時30分版、試合開始30分前）。エンビードは12月21日に少なくとも1週間離脱し1週間後に再評価と報じられ、ホーネッツ戦、ロケッツ戦、クリスマスのレイカーズ戦の3試合を欠場していた。レブロン・ジェームズ（腰・坐骨神経痛の管理）とアリエル・ハクポーティ（右アキレス腱断裂）は欠場を続ける。",
       "summaryEn": "Philadelphia 76ers center Joel Embiid (left ankle sprain and bone bruise) has been upgraded from questionable to available for Sunday's game against the Clippers (Monday JST) on the NBA's official injury report (8:30 p.m. ET edition, Dec. 27, 30 minutes before tip-off). Embiid had been reported on Dec. 21 to miss at least one week before being re-evaluated, and sat out three straight games against the Hornets, Rockets and Lakers on Christmas. LeBron James (low back and sciatica management) and Ariel Hukporti (right Achilles tendon rupture) remain out."
-    },
-    {
-      "level": "official",
-      "date": "2026-12-28",
-      "time": "10:15",
-      "ts": "2026-12-28T10:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261228-austin-reaves-available-grizzlies-illness-kris-murray-out-pippen-available",
-      "teams": [
-        "LAL",
-        "MEM"
-      ],
-      "headline": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま／グリズリーズはクリス・マレーが腰の痛みで欠場へ、スコッティ・ピッペンJr.は出場可能",
-      "headlineEn": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out; Kris Murray downgraded to out with low back soreness, Scotty Pippen Jr. available",
-      "summary": "レイカーズのオースティン・リーブス（体調不良）は、米日曜（日本時間28日月曜）のグリズリーズ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月27日午後8時15分版、試合開始45分前）。ルカ・ドンチッチ（右大腿四頭筋の打撲）とキャメロン・カー（右股関節の打撲）は欠場のままで、公式レポートにドンチッチの復帰見通しは示されていない。グリズリーズではクリス・マレー（腰の痛み）が出場微妙から欠場へ格下げされ、スコッティ・ピッペンJr.（腰の痛み）は出場可能へ格上げされたほか、タイ・ジェローム、GGジャクソン、カリム・ロペス、クインテン・ポスト、リッチー・ソーンダースは欠場を続ける。",
-      "summaryEn": "Los Angeles Lakers guard Austin Reaves (illness) has been upgraded from questionable to available for Sunday's game against the Grizzlies (Monday JST) on the NBA's official injury report (8:15 p.m. ET edition, Dec. 27, 45 minutes before tip-off). Luka Doncic (right quadriceps contusion) and Cameron Carr (right hip contusion) remain out, and the official report gives no return timetable for Doncic. For Memphis, Kris Murray (low back soreness) has been downgraded from questionable to out and Scotty Pippen Jr. (low back soreness) upgraded to available, while Ty Jerome, GG Jackson, Karim Lopez, Quinten Post and Richie Saunders remain out.",
-      "roomHeads": {
-        "LAL": "オースティン・リーブス、28日（月）グリズリーズ戦は体調不良から出場可能へ格上げ　ルカ・ドンチッチは欠場のまま",
-        "MEM": "クリス・マレー、28日（月）レイカーズ戦は腰の痛みで欠場へ格下げ／スコッティ・ピッペンJr.は腰の痛みから出場可能へ格上げ"
-      },
-      "roomHeadsEn": {
-        "LAL": "Austin Reaves upgraded from questionable to available Sunday vs. Grizzlies after illness, with Luka Doncic still out",
-        "MEM": "Kris Murray downgraded from questionable to out Sunday vs. Lakers with low back soreness; Scotty Pippen Jr. upgraded to available"
-      }
-    },
-    {
-      "id": "gh-20261228-will-riley-will-not-return-cavaliers-migraine",
-      "level": "reported",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "ウィル・ライリー、キャバリアーズ戦で偏頭痛のため途中退場し戻らず",
-      "headlineEn": "Will Riley will not return Sunday vs. Cavaliers due to migraine",
-      "date": "2026-12-28",
-      "time": "10:01",
-      "ts": "2026-12-28T10:01:01+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/will-riley-migraine-will-not-return-vs-cavs",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "ウィザーズのウィル・ライリーは米日曜（日本時間28日月曜）のキャバリアーズ戦で偏頭痛のため途中退場し、そのまま試合に戻らないことが決まった。試合前は出場微妙から出場可能へ格上げされベンチから22分プレーしていたが、第3クォーターと第4クォーターの間にウィザーズが残り時間の欠場を発表した。離脱期間は未発表。",
-      "summaryEn": "Washington Wizards forward Will Riley will not return to Sunday's game against the Cavaliers (Monday JST) due to a migraine. Riley was upgraded from questionable to available before the game and played 22 minutes off the bench before the Wizards announced between the third and fourth quarters that he would miss the rest of the game. No timetable for his absence has been announced."
     },
     {
       "id": "gh-20261228-feature-rui-hachimura-2026-sportiva",
@@ -3759,60 +3766,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "LAL"
-      ],
-      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
-      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
-      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
-      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T21:02:02+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "GSW"
-      ],
-      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
-      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
-      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
-      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T20:36:00+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-giannis-postgame-lifting",
-      "level": "gossip",
-      "teams": [
-        "MIA",
-        "DAL"
-      ],
-      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
-      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
-      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
-      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:10:16+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
@@ -3875,5 +3828,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-30T23:23:53+09:00",
   "version": 1
-}
-;
+};
