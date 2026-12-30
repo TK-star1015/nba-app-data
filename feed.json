@@ -1,6 +1,55 @@
 {
   "articles": [
     {
+      "id": "gh-20261230-gossip-lebron-family-photo-defends-family",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、家族写真でネットの憶測に反撃　「家族以外が私たちを決めるな。愛の方が強い」",
+      "headlineEn": "LeBron James fires back at online speculation with family photo: 'No one outside this family gets to decide who we are'",
+      "summary": "レブロン・ジェームズは妻サバンナと子ども3人との家族写真をInstagramに投稿し、「家族以外が私たちを決めるな。無知はうるさいが、私たちの愛の方が強い」と書いた。クリスマス戦で妻の表情を切り取った動画などが拡散し、夫婦をめぐる憶測が広がっていた。",
+      "summaryEn": "LeBron James posted an Instagram family photo with wife Savannah and their three children, writing that no one outside the family gets to decide who they are and that their love is stronger than the ignorance. Speculation about the couple had spread after clips of Savannah at the Christmas Day game went viral.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T12:30:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/lebron-james-fires-back-at-family-rumors-in-cryptic-post",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-shaq-daughter-mearah-career-high-27",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、末娘ミアラの自己最多27得点をコートサイドで観戦　ケンタッキーは開幕14連勝",
+      "headlineEn": "Shaquille O'Neal watches courtside as youngest daughter Me'Arah scores career-high 27; Kentucky starts 14-0",
+      "summary": "シャキール・オニールがケンタッキー大の試合をコートサイドで観戦し、末娘ミアラ・オニールが自己最多27得点を挙げてケントステート大に81-42で勝った。ケンタッキー大は開幕14連勝で、チーム史上最高のスタートとなった。",
+      "summaryEn": "Shaquille O'Neal sat courtside at Kentucky's game as his youngest daughter Me'Arah O'Neal scored a career-high 27 points in an 81-42 win over Kent State. Kentucky improved to 14-0, the best start in team history.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T04:05:55+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-basketball-news0shaquille-oneal-watches-courtside-as-daughter-mearah-oneal-drops-career-high-twenty-seven-points-to-keep-no-five-kentucky-unbeaten/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-jayden-daniels-draymond-reaction",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "GSW"
+      ],
+      "headline": "NFLのジェイデン・ダニエルズ、ドレイモンド・グリーンの移籍報道に一言「ドレイモンド」　会見前に大笑い",
+      "headlineEn": "NFL's Jayden Daniels reacts to Draymond Green trade report with one word, 'Draymond,' and a big laugh",
+      "summary": "レイカーズファンでウィザーズ戦にもよく足を運ぶワシントン・コマンダーズのQBジェイデン・ダニエルズは、会見前の雑談でドレイモンド・グリーンの移籍報道に触れ、「ドレイモンド」と一言だけ言って大笑いした。普段は会見であまり笑わないという。",
+      "summaryEn": "Washington Commanders QB Jayden Daniels, a Lakers fan who also often attends Wizards games, reacted to the Draymond Green trade report during pre-press-conference small talk by saying just one word, 'Draymond,' then bursting out laughing, something he rarely does with reporters.",
+      "date": "2026-12-30",
+      "sourceName": "Commanders Wire",
+      "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/30/commanders-jayden-daniels-draymond-green-trade/93419961007/",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
       "id": "gh-20261230-karim-lopez-hamstring-surgery",
       "level": "reported",
       "teams": [
@@ -3997,6 +4046,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-30T15:38:18+09:00",
+  "updatedAt": "2026-12-30T17:23:54+09:00",
   "version": 1
 }
