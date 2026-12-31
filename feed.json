@@ -363,23 +363,6 @@
       }
     },
     {
-      "id": "gh-20261231-gossip-sidney-kimmel-dies-98",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヒート共同オーナーのシドニー・キンメル氏が98歳で死去　生涯の慈善寄付は8億5000万ドル超",
-      "headlineEn": "Heat part-owner Sidney Kimmel dies at 98 after giving over $850M to charity",
-      "summary": "アパレル大手ジョーンズ・アパレル・グループ創業者でヒート共同オーナーのシドニー・キンメル氏が、火曜にカリフォルニア州ビバリーヒルズで死去し、水曜に広報担当が発表した。映画プロデューサーとしても知られ、がん研究への5億5000万ドル超を含め生涯で8億5000万ドル超を寄付し、遺産からの拠出を含めると10億ドルを超える見込みだという。",
-      "summaryEn": "Sidney Kimmel, founder of Jones Apparel Group and a part-owner of the Miami Heat, died Tuesday in Beverly Hills, his spokesperson said Wednesday. Also known as a film producer, he donated more than $850 million during his lifetime, including over $550 million for cancer research, with estate commitments expected to push the total past $1 billion.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T09:56:29+09:00",
-      "sourceName": "Bastille Post",
-      "url": "https://www.bastillepost.com/global/article/6496410-sidney-kimmel-fashion-mogul-hollywood-producer-and-philanthropist-dies-at-98",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261231-rss-southeast-notes-spoelstra-thompson-daniels-hoopsrumors",
       "level": "rumor",
       "provisional": true,
@@ -535,23 +518,6 @@
       "roomHeadsEn": {
         "TOR": "Immanuel Quickley downgraded to doubtful Wednesday vs. Wizards with right finger sprain; Nate Bittle upgraded to probable"
       }
-    },
-    {
-      "id": "gh-20261231-gossip-dominique-wilkins-divorce-170k",
-      "level": "gossip",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ドミニク・ウィルキンス、離婚係争で妻と17万ドル巡り対立　妻側は「共同口座」と反論",
-      "headlineEn": "Dominique Wilkins divorce turns messy over alleged $170K withdrawal",
-      "summary": "殿堂入り選手ドミニク・ウィルキンスは離婚手続きの中で、別居中の妻が個人口座から17万ドルを引き出したと主張し返還を求めた。妻側は不正を否定し、口座は共同のものだったと反論している。",
-      "summaryEn": "Hall of Famer Dominique Wilkins claims in divorce filings that his estranged wife withdrew $170,000 from his personal bank account and wants it returned. She denies wrongdoing and says the account was jointly owned.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T07:45:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-dominique-wilkins-accuses-fourth-wife-jedidia-draining-170k-hard-earned-funds-amid-messy-divorce-battle",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "level": "official",
@@ -720,23 +686,6 @@
       "roomHeadsEn": {
         "GSW": "Gary Payton II questionable Wednesday vs. Rockets with left knee effusion/swelling"
       }
-    },
-    {
-      "id": "gh-20261231-gossip-lebron-zhuri-shoes",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、42歳誕生日前夜に娘ズーリの名前入りシューズ着用　舌の裏に名前刺繍",
-      "headlineEn": "LeBron James wears daughter Zhuri tribute shoes night before turning 42",
-      "summary": "76ersのレブロン・ジェームズは42歳の誕生日前夜のキングス戦で、娘ズーリの名前が舌の裏に刺繍されたナイキ・レブロン24「ズーリ」を着用した。青とピンクのグラデーションで、一般発売は未発表となっている。",
-      "summaryEn": "76ers star LeBron James wore the Nike LeBron 24 'Zhuri' against the Kings the night before his 42nd birthday, honoring his daughter with her name embroidered inside the tongue. The blue-and-pink pair has no announced public release.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T05:09:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/the-night-before-his-42nd-birthday-lebron-james-wore-a-tribute-to-his-daughter",
-      "genre": "ほのぼの",
-      "top": false
     },
     {
       "level": "official",
@@ -1064,6 +1013,57 @@
       "summaryEn": "After the 76ers' win over Sacramento, LeBron James anticipated the question of whether he would want to play with Draymond Green if Green is bought out, and deflected it: \"I'm not in the front office. That is the front office's job to see if it's good for our team.\" He added that Green adds value to any team striving to win a championship and called him a great ultra competitor. The trade sending Green to Washington is not yet official, and a flip to a third team or a buyout remains possible."
     },
     {
+      "id": "gh-20261231-gossip-sidney-kimmel-dies-98",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート共同オーナーのシドニー・キンメル氏が98歳で死去　生涯の慈善寄付は8億5000万ドル超",
+      "headlineEn": "Heat part-owner Sidney Kimmel dies at 98 after giving over $850M to charity",
+      "summary": "アパレル大手ジョーンズ・アパレル・グループ創業者でヒート共同オーナーのシドニー・キンメル氏が、火曜にカリフォルニア州ビバリーヒルズで死去し、水曜に広報担当が発表した。映画プロデューサーとしても知られ、がん研究への5億5000万ドル超を含め生涯で8億5000万ドル超を寄付し、遺産からの拠出を含めると10億ドルを超える見込みだという。",
+      "summaryEn": "Sidney Kimmel, founder of Jones Apparel Group and a part-owner of the Miami Heat, died Tuesday in Beverly Hills, his spokesperson said Wednesday. Also known as a film producer, he donated more than $850 million during his lifetime, including over $550 million for cancer research, with estate commitments expected to push the total past $1 billion.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T09:56:29+09:00",
+      "sourceName": "Bastille Post",
+      "url": "https://www.bastillepost.com/global/article/6496410-sidney-kimmel-fashion-mogul-hollywood-producer-and-philanthropist-dies-at-98",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20261231-gossip-dominique-wilkins-divorce-170k",
+      "level": "gossip",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ドミニク・ウィルキンス、離婚係争で妻と17万ドル巡り対立　妻側は「共同口座」と反論",
+      "headlineEn": "Dominique Wilkins divorce turns messy over alleged $170K withdrawal",
+      "summary": "殿堂入り選手ドミニク・ウィルキンスは離婚手続きの中で、別居中の妻が個人口座から17万ドルを引き出したと主張し返還を求めた。妻側は不正を否定し、口座は共同のものだったと反論している。",
+      "summaryEn": "Hall of Famer Dominique Wilkins claims in divorce filings that his estranged wife withdrew $170,000 from his personal bank account and wants it returned. She denies wrongdoing and says the account was jointly owned.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T07:45:29+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-dominique-wilkins-accuses-fourth-wife-jedidia-draining-170k-hard-earned-funds-amid-messy-divorce-battle",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261231-gossip-lebron-zhuri-shoes",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、42歳誕生日前夜に娘ズーリの名前入りシューズ着用　舌の裏に名前刺繍",
+      "headlineEn": "LeBron James wears daughter Zhuri tribute shoes night before turning 42",
+      "summary": "76ersのレブロン・ジェームズは42歳の誕生日前夜のキングス戦で、娘ズーリの名前が舌の裏に刺繍されたナイキ・レブロン24「ズーリ」を着用した。青とピンクのグラデーションで、一般発売は未発表となっている。",
+      "summaryEn": "76ers star LeBron James wore the Nike LeBron 24 'Zhuri' against the Kings the night before his 42nd birthday, honoring his daughter with her name embroidered inside the tongue. The blue-and-pink pair has no announced public release.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T05:09:00+09:00",
+      "sourceName": "Athlon Sports",
+      "url": "https://athlonsports.com/nba/the-night-before-his-42nd-birthday-lebron-james-wore-a-tribute-to-his-daughter",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261231-gossip-luka-thumbs-up-reaves",
       "level": "gossip",
       "teams": [
@@ -1080,93 +1080,54 @@
       "top": false
     },
     {
-      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
+      "id": "gh-20261231-gossip-mike-brown-ejection-dpog",
       "level": "gossip",
       "teams": [
-        "HOU",
+        "NYK"
+      ],
+      "headline": "マイク・ブラウン監督、ニックス初退場の夜に選手から「守備最優秀選手」表彰　ジョシュ・ハート「今日一番フィジカルだった」",
+      "headlineEn": "Mike Brown ejected for first time as Knicks coach, then named Defensive Player of the Game by players",
+      "summary": "マイク・ブラウン監督はジャズ戦115-111の第3クォーター、審判ブランドン・アデアへの抗議でテクニカル2回を受け、ニックス監督として初退場となった。ブラウンは「ヘッドコーチ人生でこんなに無礼な扱いは初めて」と語ったが、試合後は選手たちからチームの「守備最優秀選手」に選ばれ、ジョシュ・ハートは「今日一番フィジカルだったのは彼」と冗談を飛ばした。",
+      "summaryEn": "Mike Brown was ejected for the first time as Knicks head coach in the third quarter of the 115-111 win over the Jazz after two technicals for arguing with referee Brandon Adair. Brown said he had never been disrespected like that as a head coach, but players later named him Defensive Player of the Game, with Josh Hart joking he was their most physical player that day.",
+      "date": "2026-12-31",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/30/sports/mike-brown-completely-loses-it-in-first-ejection-as-knicks-head-coach/",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261231-gossip-glen-davis-lakers-car",
+      "level": "gossip",
+      "teams": [
+        "BOS",
         "LAL"
       ],
-      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
-      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
-      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
-      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T21:02:02+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
+      "headline": "元セルティックスのグレン・デイビス、レイカーズカラーのロールス・ロイスに「唾を吐きたい。レイカーズは我慢できない」",
+      "headlineEn": "Ex-Celtics big man Glen Davis rips Lakers-themed Rolls-Royce: 'I wanna spit on it'",
+      "summary": "NBAコートを離れて11年になる元セルティックスのグレン・デイビスが、ロサンゼルスを歩く動画でレイカーズカラーにラッピングされたロールス・ロイスを見つけ、「この車が好きか分からない。唾を吐きたい」「レイカーズは我慢できない」とまくし立てた。動画の終盤にはショッピングプラザの周囲の人々に車の持ち主を尋ね回った。",
+      "summaryEn": "Glen Davis, 11 years removed from an NBA court, posted a video walking around Los Angeles where he found a Rolls-Royce wrapped in Lakers colors and said he wanted to spit on it, adding he can't stand the Lakers. Near the end he asked spectators in a shopping plaza whose car it was.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T12:52:58+09:00",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/30/sports/glen-big-baby-davis-social-media-video-lakers-fan-car/",
       "genre": "ドロドロ",
       "top": false
     },
     {
-      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
+      "id": "gh-20261231-gossip-tony-durant-shumpert-beef",
       "level": "gossip",
       "teams": [
-        "LAL",
-        "GSW"
+        "HOU"
       ],
-      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
-      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
-      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
-      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T20:36:00+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-giannis-postgame-lifting",
-      "level": "gossip",
-      "teams": [
-        "MIA",
-        "DAL"
-      ],
-      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
-      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
-      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
-      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:10:16+09:00",
+      "headline": "ケビン・デュラントの兄トニー、イマン・シャンパートの批判に反撃　「こいつら金が欲しいのか」",
+      "headlineEn": "Kevin Durant's brother Tony claps back at Iman Shumpert amid feud over Warriors move",
+      "summary": "イマン・シャンパートが自身のポッドキャストで、ケビン・デュラントの2016年ウォリアーズ移籍を改めて批判し「お前の指輪を尊敬していない」と言い放った。これにデュラントの兄トニーがインスタグラムで反応し、シャンパートらを「金が欲しいのか」と挑発、舌戦は家族を巻き込む形に広がっている。",
+      "summaryEn": "Iman Shumpert again blasted Kevin Durant's 2016 move to the Warriors on his podcast, saying he doesn't respect Durant's ring. Durant's brother Tony responded on Instagram, suggesting Shumpert and others need money, widening the feud to family.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T08:59:45+09:00",
       "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-lebron-rolling-floor-roast",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "SAC"
-      ],
-      "headline": "レブロン・ジェームズ、軽い接触で床を転がりファンから総ツッコミ　「ジョーダンがこんなことする想像ができない」",
-      "headlineEn": "Fans roast LeBron James for rolling on floor after minor foul: 'Jordan would never'",
-      "summary": "76ersのレブロン・ジェームズはキングス戦の最初のポゼッションでザック・ラビーンに後頭部を触れられ、床に倒れて転がった。リプレーでは接触が軽く見えたため、映像が拡散し「ジョーダンがこんなことをする想像ができない」とファンからからかわれた。",
-      "summaryEn": "76ers forward LeBron James fell and rolled on the floor after Zach LaVine appeared to hit the back of his head on the first possession against the Kings. The replay made the contact look light, the clip went viral, and fans joked that Michael Jordan would never do that.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:02:48+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/fans-roast-lebron-james-for-rolling-around-the-floor-after-a-minor-foul",
+      "url": "https://www.sportskeeda.com/basketball/news-these-ni-az-need-paper-something-kevin-durant-s-brother-isn-t-holding-back-after-iman-shumpert-s-latest-beef-sparks-controversy",
       "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-woodson-blasts-kings-starters",
-      "level": "gossip",
-      "teams": [
-        "SAC",
-        "PHI"
-      ],
-      "headline": "マイク・ウッドソン監督、43点差大敗で先発陣を公然批判　「先発はひどかった。本当にひどかった」",
-      "headlineEn": "Mike Woodson blasts Kings starters after 43-point loss: 'They were just awful'",
-      "summary": "キングスのマイク・ウッドソン監督は76ersに85-128で敗れた後、「先発は休んだようなものだった」「先発はひどかった。本当にひどかった」と公然と批判した。先発5人は合計35得点、FG11/45に終わり、ベンチの方がエネルギーがあると評した。",
-      "summaryEn": "Kings coach Mike Woodson ripped his starters after a 128-85 loss to the 76ers, saying they took the night off and were just awful. The starting five combined for 35 points on 11-of-45 shooting, while Woodson credited the bench for playing with more energy.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T17:25:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/mike-woodson-blasts-kings-starters-after-embarrassing-43-point-loss",
-      "genre": "舞台裏",
       "top": false
     },
     {
@@ -1258,23 +1219,6 @@
           "url": "https://www.hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261230-gossip-lebron-family-photo-defends-family",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、家族写真でネットの憶測に反撃　「家族以外が私たちを決めるな。愛の方が強い」",
-      "headlineEn": "LeBron James fires back at online speculation with family photo: 'No one outside this family gets to decide who we are'",
-      "summary": "レブロン・ジェームズは妻サバンナと子ども3人との家族写真をInstagramに投稿し、「家族以外が私たちを決めるな。無知はうるさいが、私たちの愛の方が強い」と書いた。クリスマス戦で妻の表情を切り取った動画などが拡散し、夫婦をめぐる憶測が広がっていた。",
-      "summaryEn": "LeBron James posted an Instagram family photo with wife Savannah and their three children, writing that no one outside the family gets to decide who they are and that their love is stronger than the ignorance. Speculation about the couple had spread after clips of Savannah at the Christmas Day game went viral.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T12:30:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/lebron-james-fires-back-at-family-rumors-in-cryptic-post",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "id": "gh-20261230-rss-atlantic-notes-maxey-queta-raptors-hoopsrumors",
@@ -1461,24 +1405,6 @@
       "roomHeadsEn": {
         "POR": "Donovan Clingan upgraded to available Tuesday vs. Nets"
       }
-    },
-    {
-      "id": "gh-20261230-gossip-pierce-draymond-they-didnt-love-u",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "WAS"
-      ],
-      "headline": "ポール・ピアース、ドレイモンド・グリーンの移籍報道に10年越しの仕返し　「お前も愛されてなかったな」",
-      "headlineEn": "Paul Pierce gets decade-later revenge on Draymond Green after trade report: 'They didn't love u like that'",
-      "summary": "ウォリアーズがドレイモンド・グリーンをウィザーズへ送るトレードが報じられると、ポール・ピアースはXで「お前も愛されてなかったな」と投稿した。2017年にグリーンから引退ツアーをめぐって「誰もお前を愛してない」と煽られた名場面を、ほぼ10年越しにそのまま返した形だ。",
-      "summaryEn": "After reports that Golden State was sending Draymond Green to Washington, Paul Pierce posted on X, 'they didn't love u like that.' It was a near decade-later callback to Green's famous 2017 taunt questioning whether Pierce deserved a farewell tour.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T09:41:32+09:00",
-      "sourceName": "NESN",
-      "url": "https://nesn.com/boston-celtics/news/warriors-wizards-trade-gives-paul-pierce-perfect-chance-get-revenge-draymond-green/9825b7ace8bea30ddf2cb425",
-      "genre": "ドロドロ",
-      "top": false
     },
     {
       "level": "official",
@@ -1889,21 +1815,6 @@
       ]
     },
     {
-      "id": "gh-20261230-gossip-shaq-daughter-mearah-career-high-27",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、末娘ミアラの自己最多27得点をコートサイドで観戦　ケンタッキーは開幕14連勝",
-      "headlineEn": "Shaquille O'Neal watches courtside as youngest daughter Me'Arah scores career-high 27; Kentucky starts 14-0",
-      "summary": "シャキール・オニールがケンタッキー大の試合をコートサイドで観戦し、末娘ミアラ・オニールが自己最多27得点を挙げてケントステート大に81-42で勝った。ケンタッキー大は開幕14連勝で、チーム史上最高のスタートとなった。",
-      "summaryEn": "Shaquille O'Neal sat courtside at Kentucky's game as his youngest daughter Me'Arah O'Neal scored a career-high 27 points in an 81-42 win over Kent State. Kentucky improved to 14-0, the best start in team history.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T04:05:55+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/ncaa-college-basketball-news0shaquille-oneal-watches-courtside-as-daughter-mearah-oneal-drops-career-high-twenty-seven-points-to-keep-no-five-kentucky-unbeaten/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20261230-wizards-expand-davis-deal-green-porzingis-shams",
       "level": "rumor",
       "teams": [
@@ -2185,6 +2096,146 @@
       }
     },
     {
+      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
+      "level": "gossip",
+      "teams": [
+        "HOU",
+        "LAL"
+      ],
+      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
+      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
+      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
+      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T21:02:02+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "GSW"
+      ],
+      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
+      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
+      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
+      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T20:36:00+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-giannis-postgame-lifting",
+      "level": "gossip",
+      "teams": [
+        "MIA",
+        "DAL"
+      ],
+      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
+      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
+      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
+      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T19:10:16+09:00",
+      "sourceName": "Sportskeeda",
+      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-lebron-rolling-floor-roast",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "SAC"
+      ],
+      "headline": "レブロン・ジェームズ、軽い接触で床を転がりファンから総ツッコミ　「ジョーダンがこんなことする想像ができない」",
+      "headlineEn": "Fans roast LeBron James for rolling on floor after minor foul: 'Jordan would never'",
+      "summary": "76ersのレブロン・ジェームズはキングス戦の最初のポゼッションでザック・ラビーンに後頭部を触れられ、床に倒れて転がった。リプレーでは接触が軽く見えたため、映像が拡散し「ジョーダンがこんなことをする想像ができない」とファンからからかわれた。",
+      "summaryEn": "76ers forward LeBron James fell and rolled on the floor after Zach LaVine appeared to hit the back of his head on the first possession against the Kings. The replay made the contact look light, the clip went viral, and fans joked that Michael Jordan would never do that.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T19:02:48+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/fans-roast-lebron-james-for-rolling-around-the-floor-after-a-minor-foul",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-woodson-blasts-kings-starters",
+      "level": "gossip",
+      "teams": [
+        "SAC",
+        "PHI"
+      ],
+      "headline": "マイク・ウッドソン監督、43点差大敗で先発陣を公然批判　「先発はひどかった。本当にひどかった」",
+      "headlineEn": "Mike Woodson blasts Kings starters after 43-point loss: 'They were just awful'",
+      "summary": "キングスのマイク・ウッドソン監督は76ersに85-128で敗れた後、「先発は休んだようなものだった」「先発はひどかった。本当にひどかった」と公然と批判した。先発5人は合計35得点、FG11/45に終わり、ベンチの方がエネルギーがあると評した。",
+      "summaryEn": "Kings coach Mike Woodson ripped his starters after a 128-85 loss to the 76ers, saying they took the night off and were just awful. The starting five combined for 35 points on 11-of-45 shooting, while Woodson credited the bench for playing with more energy.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T17:25:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/latest-news/mike-woodson-blasts-kings-starters-after-embarrassing-43-point-loss",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-lebron-family-photo-defends-family",
+      "level": "gossip",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "レブロン・ジェームズ、家族写真でネットの憶測に反撃　「家族以外が私たちを決めるな。愛の方が強い」",
+      "headlineEn": "LeBron James fires back at online speculation with family photo: 'No one outside this family gets to decide who we are'",
+      "summary": "レブロン・ジェームズは妻サバンナと子ども3人との家族写真をInstagramに投稿し、「家族以外が私たちを決めるな。無知はうるさいが、私たちの愛の方が強い」と書いた。クリスマス戦で妻の表情を切り取った動画などが拡散し、夫婦をめぐる憶測が広がっていた。",
+      "summaryEn": "LeBron James posted an Instagram family photo with wife Savannah and their three children, writing that no one outside the family gets to decide who they are and that their love is stronger than the ignorance. Speculation about the couple had spread after clips of Savannah at the Christmas Day game went viral.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T12:30:00+09:00",
+      "sourceName": "Basketball Network",
+      "url": "https://www.basketballnetwork.net/off-the-court/lebron-james-fires-back-at-family-rumors-in-cryptic-post",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-pierce-draymond-they-didnt-love-u",
+      "level": "gossip",
+      "teams": [
+        "GSW",
+        "WAS"
+      ],
+      "headline": "ポール・ピアース、ドレイモンド・グリーンの移籍報道に10年越しの仕返し　「お前も愛されてなかったな」",
+      "headlineEn": "Paul Pierce gets decade-later revenge on Draymond Green after trade report: 'They didn't love u like that'",
+      "summary": "ウォリアーズがドレイモンド・グリーンをウィザーズへ送るトレードが報じられると、ポール・ピアースはXで「お前も愛されてなかったな」と投稿した。2017年にグリーンから引退ツアーをめぐって「誰もお前を愛してない」と煽られた名場面を、ほぼ10年越しにそのまま返した形だ。",
+      "summaryEn": "After reports that Golden State was sending Draymond Green to Washington, Paul Pierce posted on X, 'they didn't love u like that.' It was a near decade-later callback to Green's famous 2017 taunt questioning whether Pierce deserved a farewell tour.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T09:41:32+09:00",
+      "sourceName": "NESN",
+      "url": "https://nesn.com/boston-celtics/news/warriors-wizards-trade-gives-paul-pierce-perfect-chance-get-revenge-draymond-green/9825b7ace8bea30ddf2cb425",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20261230-gossip-shaq-daughter-mearah-career-high-27",
+      "level": "gossip",
+      "teams": [],
+      "headline": "シャキール・オニール、末娘ミアラの自己最多27得点をコートサイドで観戦　ケンタッキーは開幕14連勝",
+      "headlineEn": "Shaquille O'Neal watches courtside as youngest daughter Me'Arah scores career-high 27; Kentucky starts 14-0",
+      "summary": "シャキール・オニールがケンタッキー大の試合をコートサイドで観戦し、末娘ミアラ・オニールが自己最多27得点を挙げてケントステート大に81-42で勝った。ケンタッキー大は開幕14連勝で、チーム史上最高のスタートとなった。",
+      "summaryEn": "Shaquille O'Neal sat courtside at Kentucky's game as his youngest daughter Me'Arah O'Neal scored a career-high 27 points in an 81-42 win over Kent State. Kentucky improved to 14-0, the best start in team history.",
+      "date": "2026-12-30",
+      "ts": "2026-12-30T04:05:55+09:00",
+      "sourceName": "EssentiallySports",
+      "url": "https://www.essentiallysports.com/ncaa-college-basketball-news0shaquille-oneal-watches-courtside-as-daughter-mearah-oneal-drops-career-high-twenty-seven-points-to-keep-no-five-kentucky-unbeaten/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
       "id": "gh-20261230-gossip-jayden-daniels-draymond-reaction",
       "level": "gossip",
       "teams": [
@@ -2249,136 +2300,6 @@
           "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-lillard-nuggets-beringer-alexander.html"
         }
       ]
-    },
-    {
-      "id": "gh-20261229-derrick-jones-jr-questionable-return-timberwolves-adductor-rotowire",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "デリック・ジョーンズJr.、右内転筋の肉離れでティンバーウルブズ戦の復帰微妙",
-      "headlineEn": "Derrick Jones Jr. questionable to return Monday vs. Timberwolves with right adductor strain",
-      "date": "2026-12-29",
-      "time": "13:43",
-      "ts": "2026-12-29T13:43:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/derrick-jones-4083",
-      "reporter": "Brendan Vogt",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ナゲッツのデリック・ジョーンズJr.は、ティンバーウルブズ戦（日本時間29日）で右内転筋の肉離れのため試合への復帰が微妙と、TheDNVR.comのブレンダン・フォクト記者が報じたとRotoWireが伝えた。離脱期間や復帰の見通しは現時点で報じられていない。",
-      "summaryEn": "Nuggets forward Derrick Jones Jr. is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, according to Brendan Vogt of TheDNVR.com via RotoWire. No absence timeline or return outlook has been reported yet."
-    },
-    {
-      "id": "gh-20261229-will-richard-wont-return-suns-back-rotowire",
-      "level": "reported",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ウィル・リチャード、腰の痛みでサンズ戦に復帰せず途中退場",
-      "headlineEn": "Will Richard won't return Monday vs. Suns due to lower back soreness",
-      "date": "2026-12-29",
-      "time": "12:54",
-      "ts": "2026-12-29T12:54:00+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/player/will-richard-6625",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ウォリアーズのウィル・リチャードは、サンズ戦（日本時間29日）で腰の痛みのため試合に復帰しないとRotoWireが伝えた。離脱期間や復帰の見通しは現時点で報じられていない。",
-      "summaryEn": "Warriors guard Will Richard won't return to Monday's game against the Suns due to lower back soreness, according to RotoWire. No absence timeline or return outlook has been reported yet."
-    },
-    {
-      "id": "gh-20261229-rss-knicks-road-trip-breakthrough-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ニックス、10日間で6都市6試合の遠征へ　対戦相手は比較的組みやすく浮上の好機とYahoo分析",
-      "headlineEn": "Knicks face six games in six cities over 10 days, a road trip Yahoo sees as a chance for a breakthrough",
-      "date": "2026-12-29",
-      "time": "11:06",
-      "ts": "2026-12-29T11:06:23+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/knicks-upcoming-road-trip-could-020623112.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ニックスは水曜（日本時間木曜）のユタ戦から、10日間で6都市を回る6試合の遠征に入る。移動日程は過酷だが対戦相手は比較的組みやすく、Yahooは長く待たれた今季の浮上のきっかけになり得ると分析している。",
-      "summaryEn": "The Knicks begin a stretch of six games in six cities over 10 days, starting Wednesday in Utah. Yahoo notes that while the travel is daunting, the opponents are not, making the trip a possible spark for a long-awaited breakthrough."
-    },
-    {
-      "id": "gh-20261229-rss-joe-dumars-pelicans-queen-fears-zion-hoopsrumors",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ペリカンズのジョー・デュマーズ副社長、8勝25敗でも「44分間はリーグ屈指」と主張　ザイオン・ウィリアムソンの生活面の安定も評価",
-      "headlineEn": "Pelicans' Joe Dumars says team is among league's best for 44 minutes despite 8-25 start; praises Zion Williamson's off-court consistency",
-      "date": "2026-12-29",
-      "time": "11:03",
-      "ts": "2026-12-29T11:03:39+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/joe-dumars-discusses-pelicans-season-queen-fears-zion-more.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ペリカンズのジョー・デュマーズ副社長は9月のメディアデー以来初めて公の場でチームについて語り、7連敗中で8勝25敗の現状でも「44分間はリーグで最も良いチームの一つ」とし、勝ち切る力を身につけることが課題だと述べた。若手のデリック・クイーンとジェレマイア・フィアーズの育成は組織にとって非常に重要だと強調した。ザイオン・ウィリアムソンについては食事やコンディションなどコート外の安定を高く評価した。",
-      "summaryEn": "Pelicans executive vice president Joe Dumars, speaking publicly about the team for the first time since media day in September, said that despite a seven-game skid and an 8-25 record, New Orleans is one of the league's best teams for 44 minutes and must learn how to close out games. He stressed that developing young players Derik Queen and Jeremiah Fears is very important to the organization. On Zion Williamson, Dumars praised his off-court consistency with his diet and conditioning."
-    },
-    {
-      "level": "official",
-      "date": "2026-12-29",
-      "time": "10:45",
-      "ts": "2026-12-29T10:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": false,
-      "id": "gh-20261229-rui-hachimura-out-timberwolves-illness",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ",
-      "headlineEn": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game",
-      "summary": "ナゲッツの八村塁（体調不良）は、米月曜（日本時間29日火曜）のティンバーウルブズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月28日午後8時45分版）。八村はクリスマスのウォリアーズ戦と前戦のペイサーズ戦も体調不良で欠場しており、3試合連続の欠場となる。",
-      "summaryEn": "Denver Nuggets forward Rui Hachimura (illness) has been downgraded from doubtful to out for Monday's game against the Timberwolves (Tuesday JST), according to the NBA's official injury report (8:45 p.m. ET edition, Dec. 28). Hachimura also missed the Christmas Day game at Golden State and the previous game against the Pacers with the illness, so this will be his third straight absence.",
-      "roomHeads": {
-        "DEN": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ"
-      },
-      "roomHeadsEn": {
-        "DEN": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-29",
-      "time": "10:00",
-      "ts": "2026-12-29T10:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261229-damian-lillard-donovan-clingan-questionable-nets-sharpe-krejci-out",
-      "teams": [
-        "POR"
-      ],
-      "headline": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続",
-      "headlineEn": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers",
-      "summary": "ブレイザーズのデイミアン・リラード（右ふくらはぎの負傷管理）とドノバン・クリンガン（右足首の捻挫）は、米火曜（日本時間30日水曜）のネッツ戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月28日午後8時版）。リラードは右ふくらはぎの新たな血栓の可能性でNBAの出場可否審査パネルの審査中と報じられ、クリンガンは前戦のピストンズ戦で右足首を痛めて途中退場していた。シェイドン・シャープ（右膝半月板の手術）とビト・クレイチ（左足首の骨折）は欠場継続となる。",
-      "summaryEn": "Trail Blazers guard Damian Lillard (right calf injury management) and center Donovan Clingan (right ankle sprain) are questionable for Tuesday's game against the Nets (Wednesday JST), according to the NBA's official injury report (8 p.m. ET edition, Dec. 28). Lillard had been reported to be under review by the NBA's fitness-to-play panel over a possible new blood clot in his right calf, while Clingan left the previous game against the Pistons with the ankle injury and did not return. Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) remain out.",
-      "roomHeads": {
-        "POR": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続"
-      },
-      "roomHeadsEn": {
-        "POR": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers"
-      }
     },
     {
       "id": "gh-20261228-stephen-curry-right-knee-hyperextension-out-suns",
@@ -3931,57 +3852,6 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20261231-gossip-mike-brown-ejection-dpog",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "マイク・ブラウン監督、ニックス初退場の夜に選手から「守備最優秀選手」表彰　ジョシュ・ハート「今日一番フィジカルだった」",
-      "headlineEn": "Mike Brown ejected for first time as Knicks coach, then named Defensive Player of the Game by players",
-      "summary": "マイク・ブラウン監督はジャズ戦115-111の第3クォーター、審判ブランドン・アデアへの抗議でテクニカル2回を受け、ニックス監督として初退場となった。ブラウンは「ヘッドコーチ人生でこんなに無礼な扱いは初めて」と語ったが、試合後は選手たちからチームの「守備最優秀選手」に選ばれ、ジョシュ・ハートは「今日一番フィジカルだったのは彼」と冗談を飛ばした。",
-      "summaryEn": "Mike Brown was ejected for the first time as Knicks head coach in the third quarter of the 115-111 win over the Jazz after two technicals for arguing with referee Brandon Adair. Brown said he had never been disrespected like that as a head coach, but players later named him Defensive Player of the Game, with Josh Hart joking he was their most physical player that day.",
-      "date": "2026-12-31",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/mike-brown-completely-loses-it-in-first-ejection-as-knicks-head-coach/",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-glen-davis-lakers-car",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "LAL"
-      ],
-      "headline": "元セルティックスのグレン・デイビス、レイカーズカラーのロールス・ロイスに「唾を吐きたい。レイカーズは我慢できない」",
-      "headlineEn": "Ex-Celtics big man Glen Davis rips Lakers-themed Rolls-Royce: 'I wanna spit on it'",
-      "summary": "NBAコートを離れて11年になる元セルティックスのグレン・デイビスが、ロサンゼルスを歩く動画でレイカーズカラーにラッピングされたロールス・ロイスを見つけ、「この車が好きか分からない。唾を吐きたい」「レイカーズは我慢できない」とまくし立てた。動画の終盤にはショッピングプラザの周囲の人々に車の持ち主を尋ね回った。",
-      "summaryEn": "Glen Davis, 11 years removed from an NBA court, posted a video walking around Los Angeles where he found a Rolls-Royce wrapped in Lakers colors and said he wanted to spit on it, adding he can't stand the Lakers. Near the end he asked spectators in a shopping plaza whose car it was.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T12:52:58+09:00",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/glen-big-baby-davis-social-media-video-lakers-fan-car/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-tony-durant-shumpert-beef",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラントの兄トニー、イマン・シャンパートの批判に反撃　「こいつら金が欲しいのか」",
-      "headlineEn": "Kevin Durant's brother Tony claps back at Iman Shumpert amid feud over Warriors move",
-      "summary": "イマン・シャンパートが自身のポッドキャストで、ケビン・デュラントの2016年ウォリアーズ移籍を改めて批判し「お前の指輪を尊敬していない」と言い放った。これにデュラントの兄トニーがインスタグラムで反応し、シャンパートらを「金が欲しいのか」と挑発、舌戦は家族を巻き込む形に広がっている。",
-      "summaryEn": "Iman Shumpert again blasted Kevin Durant's 2016 move to the Warriors on his podcast, saying he doesn't respect Durant's ring. Durant's brother Tony responded on Instagram, suggesting Shumpert and others need money, widening the feud to family.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T08:59:45+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-these-ni-az-need-paper-something-kevin-durant-s-brother-isn-t-holding-back-after-iman-shumpert-s-latest-beef-sparks-controversy",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
