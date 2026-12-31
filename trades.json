@@ -1,563 +1,563 @@
 {
- "lines": {
-  "apron1": 209015000,
-  "apron2": 221686000,
-  "cap": 164961000,
-  "tax": 200428000
- },
- "trades": [
-  {
-   "id": "trade-20261230-davis-warriors",
-   "feedId": "gh-20261230-anthony-davis-traded-warriors-draymond-green-porzingis-moody",
-   "date": "2026-12-30",
-   "asOf": "2026-12-30",
-   "title": "アンソニー・デイビスのウォリアーズ移籍トレード成立（報道）",
-   "titleEn": "Anthony Davis traded to Warriors (reported)",
-   "summary": "ウォリアーズがアンソニー・デイビスを獲得し、ドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーと無保護の2032年1巡目指名権をウィザーズへ送る。サラリーと指名権の内訳をまとめました。",
-   "summaryEn": "Golden State acquires Anthony Davis, sending Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick to Washington. Salary and pick breakdown inside.",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づくアプリ内サラリーデータ（v220）による。エプロン総額はムーディーの未達成見込みボーナス$500,000を含む。デイビスの15%トレードボーナスは過去の移籍時に放棄済みで発動しない。指名権はShams Charania報道（Hoops Rumors経由）の無保護2032年1巡目。公式発表はまだ出ていない。",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) figures in the app's salary data (v220). Apron totals include Moses Moody's $500,000 unlikely bonus. Davis's 15% trade bonus was waived in a prior trade and does not trigger. The pick is the unprotected 2032 first-rounder per Shams Charania via Hoops Rumors. No official announcement has been made yet.",
-   "teams": [
-    {
-     "team": "GSW",
-     "in": [
-      {
-       "name": "アンソニー・デイビス",
-       "nameEn": "Anthony Davis",
-       "salary": 58456566,
-       "pos": "PF/C",
-       "age": 33,
-       "yearsLeft": 1,
-       "note": "来季 $62.8M（プレーヤーオプション）",
-       "noteEn": "2027-28 $62.8M (player option)"
-      }
-     ],
-     "out": [
-      {
-       "name": "ドレイモンド・グリーン",
-       "nameEn": "Draymond Green",
-       "salary": 27678571,
-       "pos": "PF/C",
-       "age": 36,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      },
-      {
-       "name": "クリスタプス・ポルジンギス",
-       "nameEn": "Kristaps Porzingis",
-       "salary": 20000000,
-       "pos": "C",
-       "age": 31,
-       "yearsLeft": 1,
-       "note": "来季 $20.0M（プレーヤーオプション）",
-       "noteEn": "2027-28 $20.0M (player option)"
-      },
-      {
-       "name": "モーゼス・ムーディー",
-       "nameEn": "Moses Moody",
-       "salary": 12500000,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
-       "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
-      }
-     ],
-     "picksIn": [],
-     "picksInEn": [],
-     "picksOut": [
-      "2032年1巡目（無保護）"
-     ],
-     "picksOutEn": [
-      "2032 First Round (unprotected)"
-     ],
-     "capNote": "チームサラリーは$220,838,432から$219,116,427へ、$1,722,005減った（グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を放出し、デイビス$58,456,566を獲得）。ムーディーの未達成見込みボーナス$500,000も外れるため、エプロン総額は$221,338,432から$219,116,427へ$2,222,005減り、第2エプロンまで$2,569,573の余裕ができた。現金の授受は報じられていない。デイビスのトレードボーナスは放棄済みで発動しない。",
-     "capNoteEn": "Team salary fell from $220,838,432 to $219,116,427, down $1,722,005 (Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 out; Davis $58,456,566 in). Moody's $500,000 unlikely bonus also leaves, so the apron total falls $2,222,005, from $221,338,432 to $219,116,427, leaving $2,569,573 below the second apron. No cash has been reported, and Davis's trade bonus was previously waived and does not trigger.",
-     "salaryBefore": 220838432,
-     "salaryAfter": 219116427,
-     "apronBefore": 221338432,
-     "apronAfter": 219116427
-    },
-    {
-     "team": "WAS",
-     "in": [
-      {
-       "name": "ドレイモンド・グリーン",
-       "nameEn": "Draymond Green",
-       "salary": 27678571,
-       "pos": "PF/C",
-       "age": 36,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      },
-      {
-       "name": "クリスタプス・ポルジンギス",
-       "nameEn": "Kristaps Porzingis",
-       "salary": 20000000,
-       "pos": "C",
-       "age": 31,
-       "yearsLeft": 1,
-       "note": "来季 $20.0M（プレーヤーオプション）",
-       "noteEn": "2027-28 $20.0M (player option)"
-      },
-      {
-       "name": "モーゼス・ムーディー",
-       "nameEn": "Moses Moody",
-       "salary": 12500000,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
-       "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
-      }
-     ],
-     "out": [
-      {
-       "name": "アンソニー・デイビス",
-       "nameEn": "Anthony Davis",
-       "salary": 58456566,
-       "pos": "PF/C",
-       "age": 33,
-       "yearsLeft": 1,
-       "note": "来季 $62.8M（プレーヤーオプション）",
-       "noteEn": "2027-28 $62.8M (player option)"
-      }
-     ],
-     "picksIn": [
-      "2032年1巡目（無保護）"
-     ],
-     "picksInEn": [
-      "2032 First Round (unprotected)"
-     ],
-     "picksOut": [],
-     "picksOutEn": [],
-     "capNote": "チームサラリーは$194,462,525から$196,184,530へ、$1,722,005増えた（デイビス$58,456,566を放出し、グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を獲得）。ムーディーの未達成見込みボーナス$500,000がエプロン計算に算入されるため、エプロン総額は$194,462,525から$196,684,530へ$2,222,005増えるが、第1エプロンまで$12,330,470の余裕がある。現金の授受は報じられていない。",
-     "capNoteEn": "Team salary rose from $194,462,525 to $196,184,530, up $1,722,005 (Davis $58,456,566 out; Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 in). Moody's $500,000 unlikely bonus counts toward the apron, so the apron total rises $2,222,005, from $194,462,525 to $196,684,530, still $12,330,470 below the first apron. No cash has been reported.",
-     "salaryBefore": 194462525,
-     "salaryAfter": 196184530,
-     "apronBefore": 194462525,
-     "apronAfter": 196684530
-    }
-   ]
+  "lines": {
+    "apron1": 209015000,
+    "apron2": 221686000,
+    "cap": 164961000,
+    "tax": 200428000
   },
-  {
-   "id": "trade-20261217-hachimura-gordon",
-   "feedId": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
-   "date": "2026-12-17",
-   "asOf": "2026-12-18",
-   "title": "八村塁がナゲッツへ、アーロン・ゴードンがクリッパーズへ",
-   "titleEn": "Rui Hachimura to Denver, Aaron Gordon to the Clippers",
-   "summary": "ナゲッツがアーロン・ゴードン、ジーク・ナジと指名権2本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得。サラリーと指名権の内訳をまとめました。",
-   "summaryEn": "Denver sends Aaron Gordon, Zeke Nnaji and two draft picks to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. Salary and pick breakdown inside.",
-   "sourceNote": "選手サラリーとチーム総額はSpotrac／Third Apron（Capsheets）等で照合。トレードボーナスは未払い残額（オプション年除く、今季分は残日数で日割り）に対する率で、現金は放出側が払い、キャップ算入は受入側に上乗せされる。ゴードン3%は総額$1,681,162で保証残り2季へ各$840,581按分（今季算入$32,818,618、現金はDEN払い）。ジョーンズJr.5%は最終年のため全額今季算入$352,217（今季算入$10,828,407、現金はLAC払い）。ゴードンの未達成見込みボーナス$1,680,000はエプロン計算のみ算入。八村・ダン・ナジにボーナス条項なし。税額$75.3M→$29MはESPNボビー・マークス報道値で、ボーナス算入後の推定は約$30.5M。2巡目が2032年キングス分であることはJake Fischer報道（Hoops Rumors経由）。",
-   "sourceNoteEn": "Player salaries and team totals cross-checked via Spotrac and Third Apron (Capsheets). Trade bonuses are a percentage of remaining unpaid base salary (option years excluded; this season prorated by days remaining); cash is paid by the sending team and the cap charge lands on the receiving team. Gordon's 3% totals $1,681,162, split $840,581 over each of his two guaranteed seasons (2026-27 cap hit $32,818,618; cash paid by Denver). Jones Jr.'s 5% falls entirely this season as an expiring deal: $352,217 (cap hit $10,828,407; cash paid by the Clippers). Gordon's $1,680,000 in unlikely bonuses counts toward the apron only. Hachimura, Dunn and Nnaji have no bonus clauses. The $75.3M-to-$29M tax figures are ESPN Bobby Marks' reported values; including the bonus, the estimate is about $30.5M. The second-rounder being Sacramento's 2032 pick is per Jake Fischer via Hoops Rumors.",
-   "teams": [
+  "trades": [
     {
-     "team": "DEN",
-     "in": [
-      {
-       "name": "八村塁",
-       "nameEn": "Rui Hachimura",
-       "salary": 14000000,
-       "pos": "PF",
-       "age": 28,
-       "yearsLeft": 1,
-       "note": "来季 $14.0M TO",
-       "noteEn": "2027-28 $14.0M TO"
-      },
-      {
-       "name": "デリック・ジョーンズJr.",
-       "nameEn": "Derrick Jones Jr.",
-       "salary": 10828407,
-       "pos": "SF",
-       "age": 29,
-       "yearsLeft": 0,
-       "note": "最終年・基本$10,476,190＋トレードボーナス5%分$352,217（現金はLAC払い）",
-       "noteEn": "Expiring; $10,476,190 base + $352,217 trade-bonus charge (cash paid by LAC)"
-      },
-      {
-       "name": "クリス・ダン",
-       "nameEn": "Kris Dunn",
-       "salary": 5684800,
-       "pos": "PG",
-       "age": 32,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      }
-     ],
-     "out": [
-      {
-       "name": "アーロン・ゴードン",
-       "nameEn": "Aaron Gordon",
-       "salary": 31978037,
-       "pos": "PF",
-       "age": 31,
-       "yearsLeft": 2,
-       "note": "来季 $34.5M／2028-29 $37.1M PO・トレードボーナス3%総額$1,681,162はDENが現金払い（算入はLAC）・未達成見込みボーナス$1.68M",
-       "noteEn": "2027-28 $34.5M / 2028-29 $37.1M PO; 3% trade bonus $1,681,162 paid in cash by DEN (cap charge to LAC); $1.68M unlikely bonuses"
-      },
-      {
-       "name": "ジーク・ナジ",
-       "nameEn": "Zeke Nnaji",
-       "salary": 7466667,
-       "pos": "PF",
-       "age": 25,
-       "yearsLeft": 1,
-       "note": "来季 $7.5M PO",
-       "noteEn": "2027-28 $7.5M PO",
-       "finalPO": true
-      }
-     ],
-     "picksIn": [],
-     "picksInEn": [],
-     "picksOut": [
-      "2031年1巡目指名権（クリーブランド由来、無保護）",
-      "2032年2巡目指名権（キングス由来）"
-     ],
-     "picksOutEn": [
-      "2031 First Round (via Cleveland, unprotected)",
-      "2032 Second Round (via Kings)"
-     ],
-     "salaryBefore": 218127179,
-     "salaryAfter": 209195682,
-     "apronBefore": 224836337,
-     "apronAfter": 214224840,
-     "capNote": "チームサラリーは$218,127,179から$209,195,682へ、$8,931,497減った（ゴードン$31,978,037とナジ$7,466,667を放出し、八村$14,000,000、ジョーンズJr.$10,828,407、ダン$5,684,800を獲得）。ジョーンズJr.の算入額にはトレードボーナス5%分$352,217が含まれる（現金はクリッパーズ払い）。ゴードンの未達成見込みボーナス$1,680,000も抜けるため、エプロン総額は$224,836,337から$214,224,840へ$10,611,497減り、第2エプロンを$3,150,337超過していた状態から$7,461,160下回る。リーグ唯一の第2エプロン超過チームから脱出した。予想税額はESPNボビー・マークス報道で$75.3Mから$29Mへ縮小とされるが、ジョーンズJr.のボーナス算入後の推定は約$30.5M。ゴードンのトレードボーナス総額$1,681,162はナゲッツが現金で払うが、キャップ算入はクリッパーズ側。現金（トレード対価）の授受は報じられていない。",
-     "capNoteEn": "Team salary fell from $218,127,179 to $209,195,682, down $8,931,497 (Gordon $31,978,037 and Nnaji $7,466,667 out; Hachimura $14,000,000, Jones Jr. $10,828,407 and Dunn $5,684,800 in). Jones Jr.'s figure includes his $352,217 trade-bonus charge (cash paid by the Clippers). With Gordon's $1,680,000 in unlikely bonuses also leaving, the apron total drops $10,611,497, from $224,836,337 to $214,224,840, moving Denver from $3,150,337 over the second apron to $7,461,160 under it. The Nuggets are no longer the league's only second-apron team. ESPN's Bobby Marks reported the projected tax bill shrinking from $75.3M to $29M; including Jones Jr.'s bonus, the estimate is about $30.5M. Denver pays Gordon's $1,681,162 trade bonus in cash, but the cap charge goes to the Clippers. No cash considerations have been reported."
+      "id": "trade-20261230-davis-warriors",
+      "feedId": "gh-20261230-anthony-davis-traded-warriors-draymond-green-porzingis-moody",
+      "date": "2026-12-30",
+      "asOf": "2027-01-01",
+      "title": "アンソニー・デイビスのウォリアーズ移籍トレード成立（公式）",
+      "titleEn": "Anthony Davis traded to Warriors (official)",
+      "summary": "ウォリアーズがアンソニー・デイビスを獲得し、ドレイモンド・グリーン、クリスタプス・ポルジンギス、モーゼス・ムーディーと無保護の2032年1巡目指名権をウィザーズへ送る。サラリーと指名権の内訳をまとめました。",
+      "summaryEn": "Golden State acquires Anthony Davis, sending Draymond Green, Kristaps Porzingis, Moses Moody and an unprotected 2032 first-round pick to Washington. Salary and pick breakdown inside.",
+      "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づくアプリ内サラリーデータ（v220）による。エプロン総額はムーディーの未達成見込みボーナス$500,000を含む。デイビスの15%トレードボーナスは過去の移籍時に放棄済みで発動しない。指名権はShams Charania報道（Hoops Rumors経由）の無保護2032年1巡目。2027年1月1日（日本時間）にウォリアーズ／ウィザーズの公式発表で成立が確認された。ウィザーズは確定に伴いアンソニー・ギルとトリスタン・ヴクチェヴィッチをウェイブした。",
+      "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) figures in the app's salary data (v220). Apron totals include Moses Moody's $500,000 unlikely bonus. Davis's 15% trade bonus was waived in a prior trade and does not trigger. The pick is the unprotected 2032 first-rounder per Shams Charania via Hoops Rumors. The trade was officially announced by the Warriors and Wizards on Jan. 1, 2027 (JST). Washington waived Anthony Gill and Tristan Vukcevic to finalize it.",
+      "teams": [
+        {
+          "team": "GSW",
+          "in": [
+            {
+              "name": "アンソニー・デイビス",
+              "nameEn": "Anthony Davis",
+              "salary": 58456566,
+              "pos": "PF/C",
+              "age": 33,
+              "yearsLeft": 1,
+              "note": "来季 $62.8M（プレーヤーオプション）",
+              "noteEn": "2027-28 $62.8M (player option)"
+            }
+          ],
+          "out": [
+            {
+              "name": "ドレイモンド・グリーン",
+              "nameEn": "Draymond Green",
+              "salary": 27678571,
+              "pos": "PF/C",
+              "age": 36,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            },
+            {
+              "name": "クリスタプス・ポルジンギス",
+              "nameEn": "Kristaps Porzingis",
+              "salary": 20000000,
+              "pos": "C",
+              "age": 31,
+              "yearsLeft": 1,
+              "note": "来季 $20.0M（プレーヤーオプション）",
+              "noteEn": "2027-28 $20.0M (player option)"
+            },
+            {
+              "name": "モーゼス・ムーディー",
+              "nameEn": "Moses Moody",
+              "salary": 12500000,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
+              "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "2032年1巡目（無保護）"
+          ],
+          "picksOutEn": [
+            "2032 First Round (unprotected)"
+          ],
+          "capNote": "チームサラリーは$220,838,432から$219,116,427へ、$1,722,005減った（グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を放出し、デイビス$58,456,566を獲得）。ムーディーの未達成見込みボーナス$500,000も外れるため、エプロン総額は$221,338,432から$219,116,427へ$2,222,005減り、第2エプロンまで$2,569,573の余裕ができた。現金の授受は報じられていない。デイビスのトレードボーナスは放棄済みで発動しない。",
+          "capNoteEn": "Team salary fell from $220,838,432 to $219,116,427, down $1,722,005 (Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 out; Davis $58,456,566 in). Moody's $500,000 unlikely bonus also leaves, so the apron total falls $2,222,005, from $221,338,432 to $219,116,427, leaving $2,569,573 below the second apron. No cash has been reported, and Davis's trade bonus was previously waived and does not trigger.",
+          "salaryBefore": 220838432,
+          "salaryAfter": 219116427,
+          "apronBefore": 221338432,
+          "apronAfter": 219116427
+        },
+        {
+          "team": "WAS",
+          "in": [
+            {
+              "name": "ドレイモンド・グリーン",
+              "nameEn": "Draymond Green",
+              "salary": 27678571,
+              "pos": "PF/C",
+              "age": 36,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            },
+            {
+              "name": "クリスタプス・ポルジンギス",
+              "nameEn": "Kristaps Porzingis",
+              "salary": 20000000,
+              "pos": "C",
+              "age": 31,
+              "yearsLeft": 1,
+              "note": "来季 $20.0M（プレーヤーオプション）",
+              "noteEn": "2027-28 $20.0M (player option)"
+            },
+            {
+              "name": "モーゼス・ムーディー",
+              "nameEn": "Moses Moody",
+              "salary": 12500000,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "note": "来季 $13.4M／未達成見込みボーナス$500,000（エプロン計算に算入）",
+              "noteEn": "2027-28 $13.4M / $500,000 unlikely bonus (counts toward apron)"
+            }
+          ],
+          "out": [
+            {
+              "name": "アンソニー・デイビス",
+              "nameEn": "Anthony Davis",
+              "salary": 58456566,
+              "pos": "PF/C",
+              "age": 33,
+              "yearsLeft": 1,
+              "note": "来季 $62.8M（プレーヤーオプション）",
+              "noteEn": "2027-28 $62.8M (player option)"
+            }
+          ],
+          "picksIn": [
+            "2032年1巡目（無保護）"
+          ],
+          "picksInEn": [
+            "2032 First Round (unprotected)"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "capNote": "チームサラリーは$194,462,525から$196,184,530へ、$1,722,005増えた（デイビス$58,456,566を放出し、グリーン$27,678,571、ポルジンギス$20,000,000、ムーディー$12,500,000を獲得）。ムーディーの未達成見込みボーナス$500,000がエプロン計算に算入されるため、エプロン総額は$194,462,525から$196,684,530へ$2,222,005増えるが、第1エプロンまで$12,330,470の余裕がある。現金の授受は報じられていない。",
+          "capNoteEn": "Team salary rose from $194,462,525 to $196,184,530, up $1,722,005 (Davis $58,456,566 out; Green $27,678,571, Porzingis $20,000,000 and Moody $12,500,000 in). Moody's $500,000 unlikely bonus counts toward the apron, so the apron total rises $2,222,005, from $194,462,525 to $196,684,530, still $12,330,470 below the first apron. No cash has been reported.",
+          "salaryBefore": 194462525,
+          "salaryAfter": 196184530,
+          "apronBefore": 194462525,
+          "apronAfter": 196684530
+        }
+      ]
     },
     {
-     "team": "LAC",
-     "in": [
-      {
-       "name": "アーロン・ゴードン",
-       "nameEn": "Aaron Gordon",
-       "salary": 32818618,
-       "pos": "PF",
-       "age": 31,
-       "yearsLeft": 2,
-       "note": "基本$31,978,037＋トレードボーナス3%按分$840,581（総額$1,681,162、現金はDEN払い）・来季 $35,376,861／2028-29 $37.1M PO・未達成見込みボーナス$1.68M（エプロン計算のみ）",
-       "noteEn": "$31,978,037 base + $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by DEN); 2027-28 $35,376,861 / 2028-29 $37.1M PO; $1.68M unlikely bonuses (apron only)"
-      },
-      {
-       "name": "ジーク・ナジ",
-       "nameEn": "Zeke Nnaji",
-       "salary": 7466667,
-       "pos": "PF",
-       "age": 25,
-       "yearsLeft": 1,
-       "note": "来季 $7.5M PO",
-       "noteEn": "2027-28 $7.5M PO",
-       "finalPO": true
-      }
-     ],
-     "out": [
-      {
-       "name": "八村塁",
-       "nameEn": "Rui Hachimura",
-       "salary": 14000000,
-       "pos": "PF",
-       "age": 28,
-       "yearsLeft": 1,
-       "note": "来季 $14.0M TO",
-       "noteEn": "2027-28 $14.0M TO"
-      },
-      {
-       "name": "デリック・ジョーンズJr.",
-       "nameEn": "Derrick Jones Jr.",
-       "salary": 10476190,
-       "pos": "SF",
-       "age": 29,
-       "yearsLeft": 0,
-       "note": "最終年・トレードボーナス5%分$352,217はLACが現金払い（算入はDEN）",
-       "noteEn": "Expiring; $352,217 trade bonus paid in cash by LAC (cap charge to DEN)"
-      },
-      {
-       "name": "クリス・ダン",
-       "nameEn": "Kris Dunn",
-       "salary": 5684800,
-       "pos": "PG",
-       "age": 32,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      }
-     ],
-     "picksIn": [
-      "2031年1巡目指名権（クリーブランド由来、無保護）",
-      "2032年2巡目指名権（キングス由来）"
-     ],
-     "picksInEn": [
-      "2031 First Round (via Cleveland, unprotected)",
-      "2032 Second Round (via Kings)"
-     ],
-     "picksOut": [],
-     "picksOutEn": [],
-     "salaryBefore": 183298323,
-     "salaryAfter": 193422618,
-     "apronBefore": 183467497,
-     "apronAfter": 195102618,
-     "capNote": "チームサラリーは$183,298,323から$193,422,618へ、$10,124,295増えた（八村$14,000,000、ジョーンズJr.$10,476,190、ダン$5,684,800を放出し、ゴードン$32,818,618とナジ$7,466,667を獲得）。ゴードンの算入額にはトレードボーナス3%の今季按分$840,581が含まれる（総額$1,681,162、現金はナゲッツ払い、来季も同額按分）。未達成見込みボーナス$1,680,000がエプロン計算に算入されるため、エプロン総額は$183,467,497から$195,102,618へ$11,635,121増えるが、第1エプロン（ハードキャップ）まで$13,912,382の余裕がある。税ラインまでは$7,005,382の余裕。ジョーンズJr.のトレードボーナス$352,217はクリッパーズが現金で払うが、キャップ算入はナゲッツ側。現金（トレード対価）の授受は報じられていない。",
-     "capNoteEn": "Team salary rose from $183,298,323 to $193,422,618, up $10,124,295 (Hachimura $14,000,000, Jones Jr. $10,476,190 and Dunn $5,684,800 out; Gordon $32,818,618 and Nnaji $7,466,667 in). Gordon's figure includes this season's $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by Denver, same allocation next season). His $1,680,000 in unlikely bonuses counts toward the apron, so the apron total rises $11,635,121, from $183,467,497 to $195,102,618, still $13,912,382 below the first-apron hard cap. Room under the tax line is $7,005,382. The Clippers pay Jones Jr.'s $352,217 trade bonus in cash, but the cap charge goes to Denver. No cash considerations have been reported."
-    }
-   ]
-  },
-  {
-   "id": "trade-20261211-porter-murphy",
-   "feedId": "gh-20261211-nets-pelicans-porter-murphy-trade",
-   "date": "2026-12-11",
-   "asOf": "2026-12-12",
-   "title": "マイケル・ポーターJr.とトレイ・マーフィーのトレード成立",
-   "titleEn": "Michael Porter Jr.-for-Trey Murphy III trade completed",
-   "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4本（1巡目2本・2巡目2本）をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリーと指名権の内訳をまとめました。",
-   "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks (two firsts, two seconds) to New Orleans for Trey Murphy III and Jordan Poole. Salary and pick breakdown inside.",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づく。エプロン総額は未達成見込みボーナス（プール$4,250,000）を含む。2巡目は2027年レイカーズ分と2028年ネッツ自身分（ESPN報道）。トレードボーナスの記載・報道は確認できていない。 2027年ニックス分1巡目の代替条件（保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目）はShamit Dua報道（Hoops Rumors経由、2026-12-12）。",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) cap sheets. Apron totals include unlikely bonuses (Poole: $4,250,000). The second-rounders are the 2027 Lakers pick and Brooklyn's own 2028 pick, per ESPN. No trade bonus has been reported or found in contract listings. The fallback for the 2027 Knicks first-rounder (Memphis 2029 second and Brooklyn 2031 second if protected) is per Shamit Dua via Hoops Rumors, Dec. 12, 2026.",
-   "teams": [
-    {
-     "team": "BKN",
-     "in": [
-      {
-       "name": "トレイ・マーフィー",
-       "nameEn": "Trey Murphy III",
-       "salary": 27000000,
-       "pos": "SF",
-       "age": 26,
-       "yearsLeft": 2,
-       "note": "来季 $29.0M／2028-29 $31.0M",
-       "noteEn": "2027-28 $29.0M / 2028-29 $31.0M"
-      },
-      {
-       "name": "ジョーダン・プール",
-       "nameEn": "Jordan Poole",
-       "salary": 34044642,
-       "pos": "SG",
-       "age": 27,
-       "yearsLeft": 0,
-       "note": "最終年／未達成見込みボーナス$4.25M（エプロン計算に算入）",
-       "noteEn": "Expiring / $4.25M unlikely bonuses (count toward apron)"
-      }
-     ],
-     "out": [
-      {
-       "name": "マイケル・ポーターJr.",
-       "nameEn": "Michael Porter Jr.",
-       "salary": 40806150,
-       "pos": "SF",
-       "age": 28,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      },
-      {
-       "name": "テレンス・マン",
-       "nameEn": "Terance Mann",
-       "salary": 15500000,
-       "pos": "SG",
-       "age": 30,
-       "yearsLeft": 1,
-       "note": "来季 $16.0M",
-       "noteEn": "2027-28 $16.0M"
-      }
-     ],
-     "picksIn": [],
-     "picksInEn": [],
-     "picksOut": [
-      "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
-      "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
-      "2027年2巡目（レイカーズ由来）",
-      "2028年2巡目（ネッツ自身）"
-     ],
-     "picksOutEn": [
-      "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
-      "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
-      "2027 Second Round (via Lakers)",
-      "2028 Second Round (Nets' own)"
-     ],
-     "capNote": "チームサラリーは$160,056,358から$164,794,850へ、$4,738,492増えた（ポーターJr.$40,806,150とマン$15,500,000を放出し、マーフィー$27,000,000とプール$34,044,642を獲得）。プールの未達成見込みボーナス$4,250,000がエプロン計算に算入されるため、エプロン総額は$160,316,531から$169,305,023へ$8,988,492増えるが、第1エプロンまで$39,709,977の余裕がある。現金の授受は報じられていない。トレードボーナスの記載・報道は確認できていない。",
-     "capNoteEn": "Team salary rose from $160,056,358 to $164,794,850, up $4,738,492 (Porter Jr. $40,806,150 and Mann $15,500,000 out; Murphy $27,000,000 and Poole $34,044,642 in). Poole's $4,250,000 in unlikely bonuses counts toward the apron, so the apron total rises $8,988,492, from $160,316,531 to $169,305,023, still $39,709,977 below the first apron. No cash has been reported, and no trade bonus has been reported or found in contract listings.",
-     "salaryBefore": 160056358,
-     "salaryAfter": 164794850,
-     "apronBefore": 160316531,
-     "apronAfter": 169305023
+      "id": "trade-20261217-hachimura-gordon",
+      "feedId": "gh-20261217-hachimura-traded-nuggets-gordon-clippers",
+      "date": "2026-12-17",
+      "asOf": "2026-12-18",
+      "title": "八村塁がナゲッツへ、アーロン・ゴードンがクリッパーズへ",
+      "titleEn": "Rui Hachimura to Denver, Aaron Gordon to the Clippers",
+      "summary": "ナゲッツがアーロン・ゴードン、ジーク・ナジと指名権2本をクリッパーズへ送り、八村塁、デリック・ジョーンズJr.、クリス・ダンを獲得。サラリーと指名権の内訳をまとめました。",
+      "summaryEn": "Denver sends Aaron Gordon, Zeke Nnaji and two draft picks to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn. Salary and pick breakdown inside.",
+      "sourceNote": "選手サラリーとチーム総額はSpotrac／Third Apron（Capsheets）等で照合。トレードボーナスは未払い残額（オプション年除く、今季分は残日数で日割り）に対する率で、現金は放出側が払い、キャップ算入は受入側に上乗せされる。ゴードン3%は総額$1,681,162で保証残り2季へ各$840,581按分（今季算入$32,818,618、現金はDEN払い）。ジョーンズJr.5%は最終年のため全額今季算入$352,217（今季算入$10,828,407、現金はLAC払い）。ゴードンの未達成見込みボーナス$1,680,000はエプロン計算のみ算入。八村・ダン・ナジにボーナス条項なし。税額$75.3M→$29MはESPNボビー・マークス報道値で、ボーナス算入後の推定は約$30.5M。2巡目が2032年キングス分であることはJake Fischer報道（Hoops Rumors経由）。",
+      "sourceNoteEn": "Player salaries and team totals cross-checked via Spotrac and Third Apron (Capsheets). Trade bonuses are a percentage of remaining unpaid base salary (option years excluded; this season prorated by days remaining); cash is paid by the sending team and the cap charge lands on the receiving team. Gordon's 3% totals $1,681,162, split $840,581 over each of his two guaranteed seasons (2026-27 cap hit $32,818,618; cash paid by Denver). Jones Jr.'s 5% falls entirely this season as an expiring deal: $352,217 (cap hit $10,828,407; cash paid by the Clippers). Gordon's $1,680,000 in unlikely bonuses counts toward the apron only. Hachimura, Dunn and Nnaji have no bonus clauses. The $75.3M-to-$29M tax figures are ESPN Bobby Marks' reported values; including the bonus, the estimate is about $30.5M. The second-rounder being Sacramento's 2032 pick is per Jake Fischer via Hoops Rumors.",
+      "teams": [
+        {
+          "team": "DEN",
+          "in": [
+            {
+              "name": "八村塁",
+              "nameEn": "Rui Hachimura",
+              "salary": 14000000,
+              "pos": "PF",
+              "age": 28,
+              "yearsLeft": 1,
+              "note": "来季 $14.0M TO",
+              "noteEn": "2027-28 $14.0M TO"
+            },
+            {
+              "name": "デリック・ジョーンズJr.",
+              "nameEn": "Derrick Jones Jr.",
+              "salary": 10828407,
+              "pos": "SF",
+              "age": 29,
+              "yearsLeft": 0,
+              "note": "最終年・基本$10,476,190＋トレードボーナス5%分$352,217（現金はLAC払い）",
+              "noteEn": "Expiring; $10,476,190 base + $352,217 trade-bonus charge (cash paid by LAC)"
+            },
+            {
+              "name": "クリス・ダン",
+              "nameEn": "Kris Dunn",
+              "salary": 5684800,
+              "pos": "PG",
+              "age": 32,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            }
+          ],
+          "out": [
+            {
+              "name": "アーロン・ゴードン",
+              "nameEn": "Aaron Gordon",
+              "salary": 31978037,
+              "pos": "PF",
+              "age": 31,
+              "yearsLeft": 2,
+              "note": "来季 $34.5M／2028-29 $37.1M PO・トレードボーナス3%総額$1,681,162はDENが現金払い（算入はLAC）・未達成見込みボーナス$1.68M",
+              "noteEn": "2027-28 $34.5M / 2028-29 $37.1M PO; 3% trade bonus $1,681,162 paid in cash by DEN (cap charge to LAC); $1.68M unlikely bonuses"
+            },
+            {
+              "name": "ジーク・ナジ",
+              "nameEn": "Zeke Nnaji",
+              "salary": 7466667,
+              "pos": "PF",
+              "age": 25,
+              "yearsLeft": 1,
+              "note": "来季 $7.5M PO",
+              "noteEn": "2027-28 $7.5M PO",
+              "finalPO": true
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "2031年1巡目指名権（クリーブランド由来、無保護）",
+            "2032年2巡目指名権（キングス由来）"
+          ],
+          "picksOutEn": [
+            "2031 First Round (via Cleveland, unprotected)",
+            "2032 Second Round (via Kings)"
+          ],
+          "salaryBefore": 218127179,
+          "salaryAfter": 209195682,
+          "apronBefore": 224836337,
+          "apronAfter": 214224840,
+          "capNote": "チームサラリーは$218,127,179から$209,195,682へ、$8,931,497減った（ゴードン$31,978,037とナジ$7,466,667を放出し、八村$14,000,000、ジョーンズJr.$10,828,407、ダン$5,684,800を獲得）。ジョーンズJr.の算入額にはトレードボーナス5%分$352,217が含まれる（現金はクリッパーズ払い）。ゴードンの未達成見込みボーナス$1,680,000も抜けるため、エプロン総額は$224,836,337から$214,224,840へ$10,611,497減り、第2エプロンを$3,150,337超過していた状態から$7,461,160下回る。リーグ唯一の第2エプロン超過チームから脱出した。予想税額はESPNボビー・マークス報道で$75.3Mから$29Mへ縮小とされるが、ジョーンズJr.のボーナス算入後の推定は約$30.5M。ゴードンのトレードボーナス総額$1,681,162はナゲッツが現金で払うが、キャップ算入はクリッパーズ側。現金（トレード対価）の授受は報じられていない。",
+          "capNoteEn": "Team salary fell from $218,127,179 to $209,195,682, down $8,931,497 (Gordon $31,978,037 and Nnaji $7,466,667 out; Hachimura $14,000,000, Jones Jr. $10,828,407 and Dunn $5,684,800 in). Jones Jr.'s figure includes his $352,217 trade-bonus charge (cash paid by the Clippers). With Gordon's $1,680,000 in unlikely bonuses also leaving, the apron total drops $10,611,497, from $224,836,337 to $214,224,840, moving Denver from $3,150,337 over the second apron to $7,461,160 under it. The Nuggets are no longer the league's only second-apron team. ESPN's Bobby Marks reported the projected tax bill shrinking from $75.3M to $29M; including Jones Jr.'s bonus, the estimate is about $30.5M. Denver pays Gordon's $1,681,162 trade bonus in cash, but the cap charge goes to the Clippers. No cash considerations have been reported."
+        },
+        {
+          "team": "LAC",
+          "in": [
+            {
+              "name": "アーロン・ゴードン",
+              "nameEn": "Aaron Gordon",
+              "salary": 32818618,
+              "pos": "PF",
+              "age": 31,
+              "yearsLeft": 2,
+              "note": "基本$31,978,037＋トレードボーナス3%按分$840,581（総額$1,681,162、現金はDEN払い）・来季 $35,376,861／2028-29 $37.1M PO・未達成見込みボーナス$1.68M（エプロン計算のみ）",
+              "noteEn": "$31,978,037 base + $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by DEN); 2027-28 $35,376,861 / 2028-29 $37.1M PO; $1.68M unlikely bonuses (apron only)"
+            },
+            {
+              "name": "ジーク・ナジ",
+              "nameEn": "Zeke Nnaji",
+              "salary": 7466667,
+              "pos": "PF",
+              "age": 25,
+              "yearsLeft": 1,
+              "note": "来季 $7.5M PO",
+              "noteEn": "2027-28 $7.5M PO",
+              "finalPO": true
+            }
+          ],
+          "out": [
+            {
+              "name": "八村塁",
+              "nameEn": "Rui Hachimura",
+              "salary": 14000000,
+              "pos": "PF",
+              "age": 28,
+              "yearsLeft": 1,
+              "note": "来季 $14.0M TO",
+              "noteEn": "2027-28 $14.0M TO"
+            },
+            {
+              "name": "デリック・ジョーンズJr.",
+              "nameEn": "Derrick Jones Jr.",
+              "salary": 10476190,
+              "pos": "SF",
+              "age": 29,
+              "yearsLeft": 0,
+              "note": "最終年・トレードボーナス5%分$352,217はLACが現金払い（算入はDEN）",
+              "noteEn": "Expiring; $352,217 trade bonus paid in cash by LAC (cap charge to DEN)"
+            },
+            {
+              "name": "クリス・ダン",
+              "nameEn": "Kris Dunn",
+              "salary": 5684800,
+              "pos": "PG",
+              "age": 32,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            }
+          ],
+          "picksIn": [
+            "2031年1巡目指名権（クリーブランド由来、無保護）",
+            "2032年2巡目指名権（キングス由来）"
+          ],
+          "picksInEn": [
+            "2031 First Round (via Cleveland, unprotected)",
+            "2032 Second Round (via Kings)"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "salaryBefore": 183298323,
+          "salaryAfter": 193422618,
+          "apronBefore": 183467497,
+          "apronAfter": 195102618,
+          "capNote": "チームサラリーは$183,298,323から$193,422,618へ、$10,124,295増えた（八村$14,000,000、ジョーンズJr.$10,476,190、ダン$5,684,800を放出し、ゴードン$32,818,618とナジ$7,466,667を獲得）。ゴードンの算入額にはトレードボーナス3%の今季按分$840,581が含まれる（総額$1,681,162、現金はナゲッツ払い、来季も同額按分）。未達成見込みボーナス$1,680,000がエプロン計算に算入されるため、エプロン総額は$183,467,497から$195,102,618へ$11,635,121増えるが、第1エプロン（ハードキャップ）まで$13,912,382の余裕がある。税ラインまでは$7,005,382の余裕。ジョーンズJr.のトレードボーナス$352,217はクリッパーズが現金で払うが、キャップ算入はナゲッツ側。現金（トレード対価）の授受は報じられていない。",
+          "capNoteEn": "Team salary rose from $183,298,323 to $193,422,618, up $10,124,295 (Hachimura $14,000,000, Jones Jr. $10,476,190 and Dunn $5,684,800 out; Gordon $32,818,618 and Nnaji $7,466,667 in). Gordon's figure includes this season's $840,581 trade-bonus allocation (3%, $1,681,162 total; cash paid by Denver, same allocation next season). His $1,680,000 in unlikely bonuses counts toward the apron, so the apron total rises $11,635,121, from $183,467,497 to $195,102,618, still $13,912,382 below the first-apron hard cap. Room under the tax line is $7,005,382. The Clippers pay Jones Jr.'s $352,217 trade bonus in cash, but the cap charge goes to Denver. No cash considerations have been reported."
+        }
+      ]
     },
     {
-     "team": "NOP",
-     "in": [
-      {
-       "name": "マイケル・ポーターJr.",
-       "nameEn": "Michael Porter Jr.",
-       "salary": 40806150,
-       "pos": "SF",
-       "age": 28,
-       "yearsLeft": 0,
-       "note": "最終年",
-       "noteEn": "Expiring"
-      },
-      {
-       "name": "テレンス・マン",
-       "nameEn": "Terance Mann",
-       "salary": 15500000,
-       "pos": "SG",
-       "age": 30,
-       "yearsLeft": 1,
-       "note": "来季 $16.0M",
-       "noteEn": "2027-28 $16.0M"
-      }
-     ],
-     "out": [
-      {
-       "name": "トレイ・マーフィー",
-       "nameEn": "Trey Murphy III",
-       "salary": 27000000,
-       "pos": "SF",
-       "age": 26,
-       "yearsLeft": 2,
-       "note": "来季 $29.0M／2028-29 $31.0M",
-       "noteEn": "2027-28 $29.0M / 2028-29 $31.0M"
-      },
-      {
-       "name": "ジョーダン・プール",
-       "nameEn": "Jordan Poole",
-       "salary": 34044642,
-       "pos": "SG",
-       "age": 27,
-       "yearsLeft": 0,
-       "note": "最終年／未達成見込みボーナス$4.25M（エプロン計算に算入）",
-       "noteEn": "Expiring / $4.25M unlikely bonuses (count toward apron)"
-      }
-     ],
-     "picksIn": [
-      "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
-      "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
-      "2027年2巡目（レイカーズ由来）",
-      "2028年2巡目（ネッツ自身）"
-     ],
-     "picksInEn": [
-      "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
-      "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
-      "2027 Second Round (via Lakers)",
-      "2028 Second Round (Nets' own)"
-     ],
-     "picksOut": [],
-     "picksOutEn": [],
-     "capNote": "チームサラリーは$199,835,972から$195,097,480へ、$4,738,492減った（マーフィー$27,000,000とプール$34,044,642を放出し、ポーターJr.$40,806,150とマン$15,500,000を獲得）。プールの未達成見込みボーナス$4,250,000も抜けるため、エプロン総額は$204,318,776から$195,330,284へ$8,988,492減り、第1エプロン（ハードキャップ）までの余裕は$4,696,224から$13,684,716へ広がった。税ラインまでの余裕も$592,028から$5,330,520になった。現金の授受は報じられていない。トレードボーナスの記載・報道は確認できていない。",
-     "capNoteEn": "Team salary fell from $199,835,972 to $195,097,480, down $4,738,492 (Murphy $27,000,000 and Poole $34,044,642 out; Porter Jr. $40,806,150 and Mann $15,500,000 in). With Poole's $4,250,000 in unlikely bonuses also leaving, the apron total drops $8,988,492, from $204,318,776 to $195,330,284, widening the room under the first-apron hard cap from $4,696,224 to $13,684,716. Room under the tax line grows from $592,028 to $5,330,520. No cash has been reported, and no trade bonus has been reported or found in contract listings.",
-     "salaryBefore": 199835972,
-     "salaryAfter": 195097480,
-     "apronBefore": 204318776,
-     "apronAfter": 195330284
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "feedId": "gh-20261203-green-murray-trade",
-   "id": "trade-20261203-green-murray",
-   "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac系キャップシート（Capsheets）とHoops Rumors等の報道に基づく。エプロンまでの距離は、未達成見込みボーナスを含むエプロン計算上の総額で算出",
-   "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac-derived cap sheets (Capsheets) and reporting by outlets such as Hoops Rumors. Apron distances use apron team salary, which includes unlikely bonuses.",
-   "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと指名権2件を獲得。両チームのサラリー内訳をまとめました。",
-   "summaryEn": "Phoenix sends Jalen Green to New Orleans for Dejounte Murray plus two second-round draft assets. Full salary breakdown inside.",
-   "teams": [
-    {
-     "in": [
-      {
-       "name": "デジョンテ・マレー",
-       "nameEn": "Dejounte Murray",
-       "note": "来季 $30.75M PO",
-       "noteEn": "2027-28 $30.75M PO",
-       "salary": 32785071,
-       "pos": "PG",
-       "age": 30,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "out": [
-      {
-       "name": "ジェイレン・グリーン",
-       "nameEn": "Jalen Green",
-       "note": "来季 $36.0M PO",
-       "noteEn": "2027-28 $36.0M PO",
-       "salary": 36251166,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "picksIn": [
-      "2033年 2巡目指名権",
-      "2032年 2巡目指名権の交換権"
-     ],
-     "picksInEn": [
-      "2033 2nd Round",
-      "2032 2nd Round Swap"
-     ],
-     "picksOut": [],
-     "picksOutEn": [],
-     "salaryAfter": 210309989,
-     "salaryBefore": 213776084,
-     "team": "PHX",
-     "cashOut": 3000000,
-     "apronBefore": 213776084,
-     "apronAfter": 212745986,
-     "capNote": "チームサラリーは$213,776,084から$210,309,989へ、$3,466,095減った（グリーン$36,251,166を放出し、マレー$32,785,071を獲得）。ただしマレーの未達成見込みボーナス$2,435,997がエプロン計算に全額算入されるため、エプロン総額は$213,776,084から$212,745,986へ、$1,030,098の減少にとどまる。現金$3,000,000はペリカンズへ送った。マレーのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
-     "capNoteEn": "Team salary fell from $213,776,084 to $210,309,989, down $3,466,095 (Green's $36,251,166 out, Murray's $32,785,071 in). Murray's $2,435,997 in unlikely bonuses counts in full toward the apron, however, so the apron total improves only from $213,776,084 to $212,745,986, down $1,030,098. Phoenix also sent $3,000,000 in cash to New Orleans. Murray's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+      "id": "trade-20261211-porter-murphy",
+      "feedId": "gh-20261211-nets-pelicans-porter-murphy-trade",
+      "date": "2026-12-11",
+      "asOf": "2026-12-12",
+      "title": "マイケル・ポーターJr.とトレイ・マーフィーのトレード成立",
+      "titleEn": "Michael Porter Jr.-for-Trey Murphy III trade completed",
+      "summary": "ネッツがマイケル・ポーターJr.、テレンス・マンと指名権4本（1巡目2本・2巡目2本）をペリカンズへ送り、トレイ・マーフィーとジョーダン・プールを獲得。サラリーと指名権の内訳をまとめました。",
+      "summaryEn": "Brooklyn sends Michael Porter Jr., Terance Mann and four draft picks (two firsts, two seconds) to New Orleans for Trey Murphy III and Jordan Poole. Salary and pick breakdown inside.",
+      "sourceNote": "選手サラリーとチーム総額は、トレード直前のCapsheets（Spotrac系キャップシート）に基づく。エプロン総額は未達成見込みボーナス（プール$4,250,000）を含む。2巡目は2027年レイカーズ分と2028年ネッツ自身分（ESPN報道）。トレードボーナスの記載・報道は確認できていない。 2027年ニックス分1巡目の代替条件（保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目）はShamit Dua報道（Hoops Rumors経由、2026-12-12）。",
+      "sourceNoteEn": "Player salaries and team totals are based on pre-trade Capsheets (Spotrac-derived) cap sheets. Apron totals include unlikely bonuses (Poole: $4,250,000). The second-rounders are the 2027 Lakers pick and Brooklyn's own 2028 pick, per ESPN. No trade bonus has been reported or found in contract listings. The fallback for the 2027 Knicks first-rounder (Memphis 2029 second and Brooklyn 2031 second if protected) is per Shamit Dua via Hoops Rumors, Dec. 12, 2026.",
+      "teams": [
+        {
+          "team": "BKN",
+          "in": [
+            {
+              "name": "トレイ・マーフィー",
+              "nameEn": "Trey Murphy III",
+              "salary": 27000000,
+              "pos": "SF",
+              "age": 26,
+              "yearsLeft": 2,
+              "note": "来季 $29.0M／2028-29 $31.0M",
+              "noteEn": "2027-28 $29.0M / 2028-29 $31.0M"
+            },
+            {
+              "name": "ジョーダン・プール",
+              "nameEn": "Jordan Poole",
+              "salary": 34044642,
+              "pos": "SG",
+              "age": 27,
+              "yearsLeft": 0,
+              "note": "最終年／未達成見込みボーナス$4.25M（エプロン計算に算入）",
+              "noteEn": "Expiring / $4.25M unlikely bonuses (count toward apron)"
+            }
+          ],
+          "out": [
+            {
+              "name": "マイケル・ポーターJr.",
+              "nameEn": "Michael Porter Jr.",
+              "salary": 40806150,
+              "pos": "SF",
+              "age": 28,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            },
+            {
+              "name": "テレンス・マン",
+              "nameEn": "Terance Mann",
+              "salary": 15500000,
+              "pos": "SG",
+              "age": 30,
+              "yearsLeft": 1,
+              "note": "来季 $16.0M",
+              "noteEn": "2027-28 $16.0M"
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
+            "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
+            "2027年2巡目（レイカーズ由来）",
+            "2028年2巡目（ネッツ自身）"
+          ],
+          "picksOutEn": [
+            "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
+            "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
+            "2027 Second Round (via Lakers)",
+            "2028 Second Round (Nets' own)"
+          ],
+          "capNote": "チームサラリーは$160,056,358から$164,794,850へ、$4,738,492増えた（ポーターJr.$40,806,150とマン$15,500,000を放出し、マーフィー$27,000,000とプール$34,044,642を獲得）。プールの未達成見込みボーナス$4,250,000がエプロン計算に算入されるため、エプロン総額は$160,316,531から$169,305,023へ$8,988,492増えるが、第1エプロンまで$39,709,977の余裕がある。現金の授受は報じられていない。トレードボーナスの記載・報道は確認できていない。",
+          "capNoteEn": "Team salary rose from $160,056,358 to $164,794,850, up $4,738,492 (Porter Jr. $40,806,150 and Mann $15,500,000 out; Murphy $27,000,000 and Poole $34,044,642 in). Poole's $4,250,000 in unlikely bonuses counts toward the apron, so the apron total rises $8,988,492, from $160,316,531 to $169,305,023, still $39,709,977 below the first apron. No cash has been reported, and no trade bonus has been reported or found in contract listings.",
+          "salaryBefore": 160056358,
+          "salaryAfter": 164794850,
+          "apronBefore": 160316531,
+          "apronAfter": 169305023
+        },
+        {
+          "team": "NOP",
+          "in": [
+            {
+              "name": "マイケル・ポーターJr.",
+              "nameEn": "Michael Porter Jr.",
+              "salary": 40806150,
+              "pos": "SF",
+              "age": 28,
+              "yearsLeft": 0,
+              "note": "最終年",
+              "noteEn": "Expiring"
+            },
+            {
+              "name": "テレンス・マン",
+              "nameEn": "Terance Mann",
+              "salary": 15500000,
+              "pos": "SG",
+              "age": 30,
+              "yearsLeft": 1,
+              "note": "来季 $16.0M",
+              "noteEn": "2027-28 $16.0M"
+            }
+          ],
+          "out": [
+            {
+              "name": "トレイ・マーフィー",
+              "nameEn": "Trey Murphy III",
+              "salary": 27000000,
+              "pos": "SF",
+              "age": 26,
+              "yearsLeft": 2,
+              "note": "来季 $29.0M／2028-29 $31.0M",
+              "noteEn": "2027-28 $29.0M / 2028-29 $31.0M"
+            },
+            {
+              "name": "ジョーダン・プール",
+              "nameEn": "Jordan Poole",
+              "salary": 34044642,
+              "pos": "SG",
+              "age": 27,
+              "yearsLeft": 0,
+              "note": "最終年／未達成見込みボーナス$4.25M（エプロン計算に算入）",
+              "noteEn": "Expiring / $4.25M unlikely bonuses (count toward apron)"
+            }
+          ],
+          "picksIn": [
+            "2027年1巡目（ニックス由来、16位以内保護。保護内なら2029年グリズリーズ2巡目＋2031年ネッツ2巡目に代替）",
+            "2029年1巡目（ロケッツ／サンズ／マーベリックスのうち最も順位が低いもの）",
+            "2027年2巡目（レイカーズ由来）",
+            "2028年2巡目（ネッツ自身）"
+          ],
+          "picksInEn": [
+            "2027 First Round (via Knicks, top-16 protected; if it does not convey, converts to Memphis 2029 second-rounder and Brooklyn 2031 second-rounder)",
+            "2029 First Round (least favorable of Rockets/Suns/Mavericks)",
+            "2027 Second Round (via Lakers)",
+            "2028 Second Round (Nets' own)"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "capNote": "チームサラリーは$199,835,972から$195,097,480へ、$4,738,492減った（マーフィー$27,000,000とプール$34,044,642を放出し、ポーターJr.$40,806,150とマン$15,500,000を獲得）。プールの未達成見込みボーナス$4,250,000も抜けるため、エプロン総額は$204,318,776から$195,330,284へ$8,988,492減り、第1エプロン（ハードキャップ）までの余裕は$4,696,224から$13,684,716へ広がった。税ラインまでの余裕も$592,028から$5,330,520になった。現金の授受は報じられていない。トレードボーナスの記載・報道は確認できていない。",
+          "capNoteEn": "Team salary fell from $199,835,972 to $195,097,480, down $4,738,492 (Murphy $27,000,000 and Poole $34,044,642 out; Porter Jr. $40,806,150 and Mann $15,500,000 in). With Poole's $4,250,000 in unlikely bonuses also leaving, the apron total drops $8,988,492, from $204,318,776 to $195,330,284, widening the room under the first-apron hard cap from $4,696,224 to $13,684,716. Room under the tax line grows from $592,028 to $5,330,520. No cash has been reported, and no trade bonus has been reported or found in contract listings.",
+          "salaryBefore": 199835972,
+          "salaryAfter": 195097480,
+          "apronBefore": 204318776,
+          "apronAfter": 195330284
+        }
+      ]
     },
     {
-     "in": [
-      {
-       "name": "ジェイレン・グリーン",
-       "nameEn": "Jalen Green",
-       "note": "来季 $36.0M PO",
-       "noteEn": "2027-28 $36.0M PO",
-       "salary": 36251166,
-       "pos": "SG",
-       "age": 24,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "out": [
-      {
-       "name": "デジョンテ・マレー",
-       "nameEn": "Dejounte Murray",
-       "note": "来季 $30.75M PO",
-       "noteEn": "2027-28 $30.75M PO",
-       "salary": 32785071,
-       "pos": "PG",
-       "age": 30,
-       "yearsLeft": 1,
-       "finalPO": true
-      }
-     ],
-     "picksIn": [],
-     "picksInEn": [],
-     "picksOut": [
-      "2033年 2巡目指名権",
-      "2032年 2巡目指名権の交換権"
-     ],
-     "picksOutEn": [
-      "2033 2nd Round",
-      "2032 2nd Round Swap"
-     ],
-     "salaryAfter": 199835972,
-     "salaryBefore": 196369877,
-     "team": "NOP",
-     "cashIn": 3000000,
-     "apronBefore": 198805874,
-     "apronAfter": 199835972,
-     "capNote": "チームサラリーは$196,369,877から$199,835,972へ、$3,466,095増えた（マレー$32,785,071を放出し、グリーン$36,251,166を獲得）。マレーの未達成見込みボーナス$2,435,997が抜けるため、エプロン総額は$198,805,874から$199,835,972へ、$1,030,098の増加にとどまり、第1エプロンまで$9,179,028の余裕を保っている。現金$3,000,000はサンズから受け取った。グリーンのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
-     "capNoteEn": "Team salary rose from $196,369,877 to $199,835,972, up $3,466,095 (Murray's $32,785,071 out, Green's $36,251,166 in). With Murray's $2,435,997 in unlikely bonuses leaving too, the apron total rises from $198,805,874 to $199,835,972, an increase of only $1,030,098, keeping New Orleans $9,179,028 below the first apron. The Pelicans also received $3,000,000 in cash from Phoenix. Green's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+      "date": "2026-12-03",
+      "feedId": "gh-20261203-green-murray-trade",
+      "id": "trade-20261203-green-murray",
+      "sourceNote": "選手サラリーとチーム総額は、トレード直前のSpotrac系キャップシート（Capsheets）とHoops Rumors等の報道に基づく。エプロンまでの距離は、未達成見込みボーナスを含むエプロン計算上の総額で算出",
+      "sourceNoteEn": "Player salaries and team totals are based on pre-trade Spotrac-derived cap sheets (Capsheets) and reporting by outlets such as Hoops Rumors. Apron distances use apron team salary, which includes unlikely bonuses.",
+      "summary": "サンズがジェイレン・グリーンをペリカンズへ放出し、デジョンテ・マレーと指名権2件を獲得。両チームのサラリー内訳をまとめました。",
+      "summaryEn": "Phoenix sends Jalen Green to New Orleans for Dejounte Murray plus two second-round draft assets. Full salary breakdown inside.",
+      "teams": [
+        {
+          "in": [
+            {
+              "name": "デジョンテ・マレー",
+              "nameEn": "Dejounte Murray",
+              "note": "来季 $30.75M PO",
+              "noteEn": "2027-28 $30.75M PO",
+              "salary": 32785071,
+              "pos": "PG",
+              "age": 30,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "out": [
+            {
+              "name": "ジェイレン・グリーン",
+              "nameEn": "Jalen Green",
+              "note": "来季 $36.0M PO",
+              "noteEn": "2027-28 $36.0M PO",
+              "salary": 36251166,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "picksIn": [
+            "2033年 2巡目指名権",
+            "2032年 2巡目指名権の交換権"
+          ],
+          "picksInEn": [
+            "2033 2nd Round",
+            "2032 2nd Round Swap"
+          ],
+          "picksOut": [],
+          "picksOutEn": [],
+          "salaryAfter": 210309989,
+          "salaryBefore": 213776084,
+          "team": "PHX",
+          "cashOut": 3000000,
+          "apronBefore": 213776084,
+          "apronAfter": 212745986,
+          "capNote": "チームサラリーは$213,776,084から$210,309,989へ、$3,466,095減った（グリーン$36,251,166を放出し、マレー$32,785,071を獲得）。ただしマレーの未達成見込みボーナス$2,435,997がエプロン計算に全額算入されるため、エプロン総額は$213,776,084から$212,745,986へ、$1,030,098の減少にとどまる。現金$3,000,000はペリカンズへ送った。マレーのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+          "capNoteEn": "Team salary fell from $213,776,084 to $210,309,989, down $3,466,095 (Green's $36,251,166 out, Murray's $32,785,071 in). Murray's $2,435,997 in unlikely bonuses counts in full toward the apron, however, so the apron total improves only from $213,776,084 to $212,745,986, down $1,030,098. Phoenix also sent $3,000,000 in cash to New Orleans. Murray's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+        },
+        {
+          "in": [
+            {
+              "name": "ジェイレン・グリーン",
+              "nameEn": "Jalen Green",
+              "note": "来季 $36.0M PO",
+              "noteEn": "2027-28 $36.0M PO",
+              "salary": 36251166,
+              "pos": "SG",
+              "age": 24,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "out": [
+            {
+              "name": "デジョンテ・マレー",
+              "nameEn": "Dejounte Murray",
+              "note": "来季 $30.75M PO",
+              "noteEn": "2027-28 $30.75M PO",
+              "salary": 32785071,
+              "pos": "PG",
+              "age": 30,
+              "yearsLeft": 1,
+              "finalPO": true
+            }
+          ],
+          "picksIn": [],
+          "picksInEn": [],
+          "picksOut": [
+            "2033年 2巡目指名権",
+            "2032年 2巡目指名権の交換権"
+          ],
+          "picksOutEn": [
+            "2033 2nd Round",
+            "2032 2nd Round Swap"
+          ],
+          "salaryAfter": 199835972,
+          "salaryBefore": 196369877,
+          "team": "NOP",
+          "cashIn": 3000000,
+          "apronBefore": 198805874,
+          "apronAfter": 199835972,
+          "capNote": "チームサラリーは$196,369,877から$199,835,972へ、$3,466,095増えた（マレー$32,785,071を放出し、グリーン$36,251,166を獲得）。マレーの未達成見込みボーナス$2,435,997が抜けるため、エプロン総額は$198,805,874から$199,835,972へ、$1,030,098の増加にとどまり、第1エプロンまで$9,179,028の余裕を保っている。現金$3,000,000はサンズから受け取った。グリーンのトレードボーナスは前回の移籍で発動済みのため、新たなボーナスは発生しない。",
+          "capNoteEn": "Team salary rose from $196,369,877 to $199,835,972, up $3,466,095 (Murray's $32,785,071 out, Green's $36,251,166 in). With Murray's $2,435,997 in unlikely bonuses leaving too, the apron total rises from $198,805,874 to $199,835,972, an increase of only $1,030,098, keeping New Orleans $9,179,028 below the first apron. The Pelicans also received $3,000,000 in cash from Phoenix. Green's trade bonus already triggered on his previous move, so this trade creates no new bonus."
+        }
+      ],
+      "title": "ジェイレン・グリーンとデジョンテ・マレーのトレード成立",
+      "titleEn": "Jalen Green-for-Dejounte Murray trade completed",
+      "asOf": "2026-12-03"
     }
-   ],
-   "title": "ジェイレン・グリーンとデジョンテ・マレーのトレード成立",
-   "titleEn": "Jalen Green-for-Dejounte Murray trade completed",
-   "asOf": "2026-12-03"
-  }
- ],
- "updatedAt": "2026-12-30T03:34:27.460921+09:00"
+  ],
+  "updatedAt": "2027-01-01T08:30:00+09:00"
 }
