@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20270101-brandin-podziemski-oblique-strain-two-weeks",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ブランディン・ポジェムスキー、腹斜筋損傷で最低2週間離脱へ",
+      "headlineEn": "Brandin Podziemski expected to miss at least two weeks with oblique strain",
+      "date": "2027-01-01",
+      "time": "06:29",
+      "ts": "2027-01-01T06:29:32+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/brandin-podziemski-to-undergo-mri-on-hip.html",
+      "reporter": "Shams Charania",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのブランディン・ポジェムスキーは腹斜筋損傷と診断され、最低2週間離脱する見通しとなった（ESPNのShams CharaniaとAnthony Slater）。今季は平均17.0得点、3.9アシスト、FG成功率47.6%、3ポイント成功率40.7%と、いずれもキャリアハイの数字を残している。",
+      "summaryEn": "Golden State Warriors guard Brandin Podziemski has been diagnosed with an oblique strain and is expected to miss at least two weeks, according to ESPN's Shams Charania and Anthony Slater. Podziemski is in the midst of a breakout season, averaging career highs of 17 points and 3.9 assists while shooting 47.6% from the field and 40.7% on 3s."
+    },
+    {
       "id": "gh-20270101-rss-nba-dates-deadlines-january-hoopsrumors",
       "level": "rumor",
       "provisional": true,
@@ -4019,6 +4038,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T06:37:01+09:00",
+  "updatedAt": "2027-01-01T06:44:57+09:00",
   "version": 1
 }
