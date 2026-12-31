@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T03:15:00+09:00",
- "edition": "2026-12-31_01_15PM",
+ "updatedAt": "2027-01-01T04:00:00+09:00",
+ "edition": "2026-12-31_02_00PM",
  "teams": {
   "SAS": [
    {
@@ -73,6 +73,14 @@
   ],
   "LAC": [
    {
+    "name": "ババ・ミラー",
+    "nameEn": "Baba Miller",
+    "status": "Out",
+    "reason": "Right Foot Injury Management",
+    "reasonJa": "右足の負傷（経過観察）",
+    "lastSeen": "2027-01-01"
+   },
+   {
     "name": "ブラッドリー・ビール",
     "nameEn": "Bradley Beal",
     "status": "Out",
@@ -101,27 +109,11 @@
     "outlookEn": "Recovering ahead of schedule from left shoulder surgery and has begun on-court work, with his season debut approaching (reported Dec. 27)"
    },
    {
-    "name": "ババ・ミラー",
-    "nameEn": "Baba Miller",
-    "status": "Questionable",
-    "reason": "Right Foot Injury Management",
-    "reasonJa": "右足の負傷（経過観察）",
-    "lastSeen": "2027-01-01"
-   },
-   {
     "name": "ダリウス・ガーランド",
     "nameEn": "Darius Garland",
     "status": "Questionable",
     "reason": "Left Ankle Sprain",
     "reasonJa": "左足首の捻挫",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "キートン・ワグラー",
-    "nameEn": "Keaton Wagler",
-    "status": "Questionable",
-    "reason": "Left Shoulder",
-    "reasonJa": "左肩の負傷",
     "lastSeen": "2027-01-01"
    }
   ],
@@ -249,6 +241,14 @@
     "outlookEn": "Has progressed to on-court activities after a left ankle sprain and will be re-evaluated around Jan. 4-7 (reported Dec. 28; expected back around Jan. 7, ESPN estimate)"
    },
    {
+    "name": "ジョック・ランデール",
+    "nameEn": "Jock Landale",
+    "status": "Out",
+    "reason": "Left Knee Inflammation",
+    "reasonJa": "左膝の炎症",
+    "lastSeen": "2027-01-01"
+   },
+   {
     "name": "ムハメド・ゲイェ",
     "nameEn": "Mouhamed Gueye",
     "status": "Out",
@@ -365,14 +365,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "左ハムストリングの肉離れ再発で少なくとも3週間離脱し、1月上旬に再評価、復帰は1月9日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks after re-straining his left hamstring; to be re-evaluated in early January, expected back around Jan. 9 (ESPN estimate)"
-   },
-   {
-    "name": "T.J.・マコネル",
-    "nameEn": "T.J. McConnell",
-    "status": "Questionable",
-    "reason": "Left Hamstring Injury Management",
-    "reasonJa": "左ハムストリングの負傷（経過観察）",
-    "lastSeen": "2027-01-01"
    }
   ],
   "DEN": [
@@ -506,8 +498,8 @@
     "name": "ベン・シモンズ",
     "nameEn": "Ben Simmons",
     "status": "Out",
-    "reason": "Right Achilles Tendon",
-    "reasonJa": "右アキレス腱の負傷",
+    "reason": "Right Achilles Tendon Repair / Surgery",
+    "reasonJa": "右アキレス腱の修復手術",
     "lastSeen": "2027-01-01",
     "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after right Achilles surgery"
@@ -544,6 +536,40 @@
     "status": "Probable",
     "reason": "Right Hip Contusion",
     "reasonJa": "右股関節の打撲",
+    "lastSeen": "2027-01-01"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ザイオン・ウィリアムソン",
+    "nameEn": "Zion Williamson",
+    "status": "Out",
+    "reason": "Lower Back Pain",
+    "reasonJa": "腰の痛み",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "ハーバート・ジョーンズ",
+    "nameEn": "Herbert Jones",
+    "status": "Questionable",
+    "reason": "Right Ankle Soreness",
+    "reasonJa": "右足首の痛み",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "マイケル・ポーターJr.",
+    "nameEn": "Michael Porter Jr.",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "サディック・ベイ",
+    "nameEn": "Saddiq Bey",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2027-01-01"
    }
   ],
@@ -639,24 +665,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "復帰は1月31日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "マイケル・ポーターJr.",
-    "nameEn": "Michael Porter Jr.",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "サディック・ベイ",
-    "nameEn": "Saddiq Bey",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2026-12-31"
    }
   ],
   "DET": [
