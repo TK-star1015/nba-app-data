@@ -4027,7 +4027,13 @@ window.NBA_FEED = {
       "category": "怪我",
       "top": false,
       "summary": "インディアナポリス・スターのダスティン・ドピラク記者によると、左足のジョーンズ骨折で12月4日から離脱中のクエントン・ジャクソンが、同じ側のふくらはぎに血栓を発症した。もともと数か月の離脱が見込まれており、カーライルHCは専門家と相談して最善の対応を決めているという。復帰時期はさらに延びる見通しだが、具体的な期間はペイサーズの続報待ちとなっている。",
-      "summaryEn": "Quenton Jackson, sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports. Jackson was already expected to miss several months, and head coach Rick Carlisle said he is consulting with experts to determine the best course of action. His recovery time will be extended, though the exact timeframe remains unknown pending more information from Indiana."
+      "summaryEn": "Quenton Jackson, sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports. Jackson was already expected to miss several months, and head coach Rick Carlisle said he is consulting with experts to determine the best course of action. His recovery time will be extended, though the exact timeframe remains unknown pending more information from Indiana.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html"
+        }
+      ]
     }
   ],
   "retracted": [
@@ -4088,6 +4094,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T03:51:09.307548+09:00",
+  "updatedAt": "2027-01-01T04:05:30.193197+09:00",
   "version": 1
 };
