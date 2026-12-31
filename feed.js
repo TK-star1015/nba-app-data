@@ -1,6 +1,25 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270101-anthony-edwards-early-february-return-haynes",
+      "level": "rumor",
+      "teams": [
+        "MIN"
+      ],
+      "headline": "アンソニー・エドワーズ、右膝手術からの復帰目標は2月上旬とヘインズ記者　1月中旬〜下旬見込みから後ろ倒しの可能性",
+      "headlineEn": "Anthony Edwards targeting early February return from right knee surgery, per Chris Haynes",
+      "date": "2027-01-01",
+      "time": "07:26",
+      "ts": "2027-01-01T07:26:59+09:00",
+      "sourceName": "Sportsnaut",
+      "url": "https://sportsnaut.com/nba/minnesota-timberwolves/anthony-edwards-return-timeline-update-early-february",
+      "reporter": "Chris Haynes",
+      "category": "怪我",
+      "top": false,
+      "summary": "クリス・ヘインズ記者は大晦日のNBA on Primeで、エドワーズに近い関係者の話として、右膝の関節鏡手術からの回復は順調ながら復帰目標は2月上旬だと伝えた。ティンバーウルブズが西地区4位につけているため、リハビリに慎重でいられるという。従来は1月中旬〜下旬の復帰見込みと報じられており、裏付けが取れるまでは噂として扱う。",
+      "summaryEn": "Chris Haynes reported on the New Year's Eve edition of NBA on Prime that sources close to Anthony Edwards say his recovery from right knee arthroscopic surgery is going well, but they are targeting an early February return. Minnesota's top-four standing in the West allows the team to be extra cautious with his rehabilitation. He had previously been reported to be targeting a mid-to-late January return."
+    },
+    {
       "id": "gh-20270101-wizards-no-buyout-plan-draymond-green-robbins",
       "level": "rumor",
       "teams": [
@@ -4076,6 +4095,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T07:06:21+09:00",
+  "updatedAt": "2027-01-01T07:35:51+09:00",
   "version": 1
 };
