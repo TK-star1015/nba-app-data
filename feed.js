@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270101-rss-yahoo-new-year-resolutions-2027",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "Yahoo、全30チームの2027年の目標を1つずつ提示　新年の立て直しポイントを検証",
+      "headlineEn": "NBA New Year's resolutions: 1 goal for every team in 2027",
+      "date": "2027-01-01",
+      "time": "00:33",
+      "ts": "2027-01-01T00:33:54+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/article/nba-new-years-resolutions-1-goal-for-every-team-in-2027-153354380.html",
+      "reporter": "Steve Jones",
+      "category": "分析",
+      "top": false,
+      "summary": "Yahoo Sportsのスティーブ・ジョーンズ記者は、2027年入りを前に全30チームについて新年に必要な目標を1つずつ挙げ、リーグ全体を見渡した。分析記事のため仮分類で掲載する。",
+      "summaryEn": "Yahoo Sports' Steve Jones looked around the league ahead of 2027, naming one New Year's goal for every team. It is listed as provisional because it is an analysis piece."
+    },
+    {
       "level": "official",
       "date": "2026-12-31",
       "time": "23:45",
@@ -3941,6 +3959,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T23:51:37+09:00",
+  "updatedAt": "2027-01-01T00:36:48+09:00",
   "version": 1
 };
