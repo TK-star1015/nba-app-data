@@ -4035,6 +4035,26 @@
       "top": false,
       "summary": "クリス・ヘインズ記者はNBA on Primeで、デマー・デローザンの市場では1月10日が重要な節目になると伝えた。各チームが非保証契約を整理してロスター枠を空けられるようになるためだ。デローザンはプレーオフ出場圏のチームへの加入を目標としており、候補として古巣スパーズと、今夏に交渉していたヒートが挙げられた。",
       "summaryEn": "Chris Haynes said on NBA on Prime that Jan. 10 will be an important date in DeMar DeRozan's market, as teams can open roster spots by cutting non-guaranteed contracts. DeRozan's goal is to join a playoff contender, with his former team, the Spurs, and the Heat, whom he spoke with this summer, mentioned as potential landing spots."
+    },
+    {
+      "id": "gh-20270101-yang-hansen-assigned-remix-g-league",
+      "level": "rumor",
+      "teams": [
+        "POR"
+      ],
+      "headline": "ヤン・ハンセン、Gリーグのリップシティ・リミックスへ派遣　1日（金）正午開始の試合に出場へ",
+      "headlineEn": "Yang Hansen assigned to G League's Rip City Remix for Friday noon game",
+      "date": "2027-01-01",
+      "time": "02:16",
+      "ts": "2027-01-01T02:16:31+09:00",
+      "sourceName": "Bluesky",
+      "url": "https://bsky.app/profile/highkin.bsky.social/post/3n5y6rocmvc2f",
+      "reporter": "Sean Highkin",
+      "category": "話題",
+      "top": false,
+      "minor": true,
+      "summary": "ブレイザーズはヤン・ハンセンを傘下Gリーグのリップシティ・リミックスへ派遣した。米大晦日の正午（日本時間1月1日未明）にチャイルズ・センターで始まるリミックスの試合に出場する予定と、地元記者のショーン・ハイキン氏が伝えた。",
+      "summaryEn": "The Trail Blazers assigned Yang Hansen to their G League affiliate, the Rip City Remix. He is set to play in the Remix game tipping off at noon on New Year's Eve at Chiles Center, according to local reporter Sean Highkin."
     }
   ],
   "retracted": [
@@ -4095,6 +4115,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T07:35:51+09:00",
+  "updatedAt": "2027-01-01T08:07:22+09:00",
   "version": 1
 }
