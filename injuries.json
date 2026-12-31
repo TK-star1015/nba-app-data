@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T08:15:00+09:00",
- "edition": "2026-12-31_06_15PM",
+ "updatedAt": "2027-01-01T08:30:00+09:00",
+ "edition": "2026-12-31_06_30PM",
  "teams": {
   "SAS": [
    {
@@ -569,7 +569,7 @@
    {
     "name": "ティム・ハーダウェイJr.",
     "nameEn": "Tim Hardaway Jr.",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Head illness",
     "reasonJa": "頭部の不調",
     "lastSeen": "2027-01-01"
