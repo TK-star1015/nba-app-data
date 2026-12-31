@@ -1,6 +1,38 @@
 {
  "articles": [
   {
+   "id": "gh-20261231-rss-atlantic-notes-mcbride-raptors-bona-hoopsrumors",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "NYK",
+    "TOR",
+    "PHI"
+   ],
+   "headline": "マイルズ・マクブライド、遠征に帯同せず復帰はさらに先　ラプターズは次のトレード対象を慎重に選定、アデム・ボナへの評価も",
+   "headlineEn": "Miles McBride stays back from road trip with return still further away; Raptors selective on next trade target, Adem Bona praised",
+   "date": "2026-12-31",
+   "time": "12:04",
+   "ts": "2026-12-31T12:04:05+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-mcbride-raptors-trade-plans-clarkson-bona.html",
+   "reporter": "",
+   "category": "トレード",
+   "top": false,
+   "roomHeads": {
+    "NYK": "マイルズ・マクブライド、遠征に帯同せず復帰はさらに先",
+    "TOR": "ラプターズは次のトレード対象を慎重に選定",
+    "PHI": "アデム・ボナへの評価"
+   },
+   "roomHeadsEn": {
+    "NYK": "Miles McBride stays back from road trip, return still further away",
+    "TOR": "Raptors selective on next trade target",
+    "PHI": "Adem Bona praised"
+   },
+   "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの不快感が続き、5連戦の遠征に帯同せずニューヨークに残った。ジョーダン・クラークソンは足底筋膜炎で約1か月欠場した後に復帰し、直近2試合に出場している。ラプターズは出せる1巡目指名権が限られるため次の対象を慎重に選んでおり、RJ・バレットらと指名権をまとめてスターを狙う道と、指名権を付けて戦力の厚みを増す道が考えられるとTSNのジョシュ・ルエンベルグ記者が伝えた。76ersではニック・ナースHCがアデム・ボナの近況を評価した。",
+   "summaryEn": "Knicks guard Miles McBride, still dealing with sports-hernia discomfort, stayed in New York rather than joining the five-game road trip. Jordan Clarkson has returned after missing nearly a month with plantar fasciitis and played the last two games. TSN's Josh Lewenberg reported the Raptors, limited in first-round picks they can send out, are being selective about their next target, weighing packaging a pick with a player such as RJ Barrett for a star against attaching a pick to improve depth. In Philadelphia, coach Nick Nurse praised Adem Bona's recent play."
+  },
+  {
    "level": "official",
    "date": "2026-12-31",
    "time": "11:30",
@@ -3934,6 +3966,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T12:12:55+09:00",
+ "updatedAt": "2026-12-31T12:25:00+09:00",
  "version": 1
 }
