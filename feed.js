@@ -1,6 +1,24 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270101-rss-nba-dates-deadlines-january-hoopsrumors",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "Hoops Rumors、1月に注目すべきNBAの日程と期限を整理　ロスター関連の節目を検証",
+      "headlineEn": "NBA dates and deadlines to watch in January",
+      "date": "2027-01-01",
+      "time": "05:59",
+      "ts": "2027-01-01T05:59:19+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/nba-dates-deadlines-to-watch-in-january-8.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "Hoops Rumorsは、2026-27シーズン開幕時に挙げたNBAカレンダーの節目の中から、1月に注目すべきロスター関連の日程と期限を改めて整理した。展望・整理記事のため仮分類で掲載する。",
+      "summaryEn": "Hoops Rumors took a closer look at the key roster-related dates and deadlines to watch in January, following up on the season calendar highlights it identified at the start of the 2026/27 campaign. It is listed as provisional because it is a calendar outlook piece."
+    },
+    {
       "level": "official",
       "date": "2027-01-01",
       "time": "04:45",
@@ -3961,6 +3979,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T05:22:53+09:00",
+  "updatedAt": "2027-01-01T06:06:25+09:00",
   "version": 1
 };
