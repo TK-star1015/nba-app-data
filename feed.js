@@ -3966,6 +3966,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T12:25:00+09:00",
+ "updatedAt": "2026-12-31T12:22:00+09:00",
  "version": 1
 };
