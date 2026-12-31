@@ -33,22 +33,6 @@
       ]
     },
     {
-      "media": "Hoops Rumors",
-      "reporter": "Marc Stein",
-      "date": "2026-12-31",
-      "kind": "rumor",
-      "titleJa": "デイビス取引、グリーン再移籍先なければ米木曜に2チーム間で完了へ　サンズはグリーン獲得に注力せず",
-      "titleEn": "Davis deal to close Thursday as two-team trade if no Green re-route; Suns not focused on Green",
-      "summaryJa": "Marc Stein記者によると、ウィザーズがドレイモンド・グリーンの再移籍先を見つけられなければ、アンソニー・デイビスのウォリアーズ移籍取引は米木曜に2チーム間の取引として完了する見通しだという。AZ CentralのDuane Rankin記者は、サンズはグリーン獲得に注力しておらず、フェニックスが次の行き先になることはない見通しだと伝えた。",
-      "summaryEn": "Marc Stein reports that if Washington cannot find a team to re-route Draymond Green to, the Anthony Davis trade will be completed Thursday as a simple two-team deal. Duane Rankin of AZ Central reports the Suns are not focused on adding Green and Phoenix is not expected to be his next destination.",
-      "url": "https://www.hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html",
-      "teams": [
-        "GSW",
-        "WAS",
-        "PHX"
-      ]
-    },
-    {
       "media": "SI.com",
       "reporter": "David Grubb",
       "date": "2026-12-30",
@@ -60,21 +44,6 @@
       "url": "https://www.hoopsrumors.com/2026/12/southwest-notes-flagg-klay-coward-pelicans-eason.html",
       "teams": [
         "NOP"
-      ]
-    },
-    {
-      "media": "The Stein Line",
-      "reporter": "Jake Fischer",
-      "date": "2026-12-30",
-      "kind": "rumor",
-      "titleJa": "ウィザーズ、複数チーム取引がまとまらなければドレイモンド・グリーンの残留を希望",
-      "titleEn": "Wizards hope to keep Draymond Green if multi-team trade doesn't materialize",
-      "summaryJa": "The Stein LineのJake Fischer記者は、今後1日程度でウィザーズにより大きな価値をもたらす複数チーム取引がまとまらなければ、ウィザーズは実際にはドレイモンド・グリーンをワシントンに残すことを希望していると聞いていると伝えた。最終的な行き先はまだ決まっておらず、これは取引拡大が成立しなかった場合の方針として報じられたものである。Hoops Rumorsによると、ウィザーズはアレックス・サー、ビラル・クリバリー、キーショーン・ジョージら若手にとってグリーンが良いメンターになると考えているという。",
-      "summaryEn": "Jake Fischer of The Stein Line reports he is told that if a multi-team trade netting greater value for the Wizards does not materialize over the next day or so, Washington actually hopes to keep Draymond Green in the nation's capital. Green's final destination remains undecided, and this is reported as Washington's preference if an expanded deal does not come together. Hoops Rumors adds that Washington believes Green could be a helpful mentor to its young core, including Alex Sarr, Bilal Coulibaly and Kyshawn George.",
-      "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n5uaewl47k2r",
-      "teams": [
-        "WAS",
-        "GSW"
       ]
     },
     {
@@ -839,21 +808,6 @@
       ]
     },
     {
-      "media": "ESPN",
-      "reporter": "Shams Charania",
-      "date": "2026-12-30",
-      "kind": "rumor",
-      "titleJa": "ウィザーズ、グリーン／ポルジンギスの再移籍も含めデイビス取引の拡大を本格協議へ",
-      "titleEn": "Wizards expected to hold serious discussions on expanding Davis deal involving Green and Porzingis",
-      "summaryJa": "アンソニー・デイビスのウォリアーズ移籍合意に伴い、ウィザーズは見返りのドレイモンド・グリーンと、満了が近いクリスタプス・ポルジンギスの契約を活用して取引を拡大する可能性を本格的に協議する見通しだとShams Charania記者が伝えた。具体的な相手や条件は示されておらず、合意した話ではない。Hoops Rumorsによると、ウィザーズはアレックス・サー、ビラル・クリバリー、キーショーン・ジョージら若手にとってグリーンが良いメンターになると考えているという。",
-      "summaryEn": "Following the agreed Anthony Davis trade to Golden State, the Wizards are expected to hold serious discussions about expanding the deal using Draymond Green and Kristaps Porzingis' near-expiring salary, Shams Charania reports. No specific partner or terms have been reported, and nothing has been agreed. Hoops Rumors adds that Washington believes Green could be a helpful mentor to its young core, including Alex Sarr, Bilal Coulibaly and Kyshawn George.",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/shams-wizards-acquire-draymond-green-in-ad-trade",
-      "teams": [
-        "WAS",
-        "GSW"
-      ]
-    },
-    {
       "media": "NBC Sports Bay Area",
       "reporter": "Shams Charania",
       "date": "2026-12-31",
@@ -875,18 +829,17 @@
       ]
     },
     {
-      "media": "Hoops Rumors",
-      "reporter": "",
-      "date": "2026-12-30",
+      "media": "RotoWire",
+      "reporter": "Shams Charania",
+      "date": "2027-01-01",
       "kind": "rumor",
-      "titleJa": "ポルジンギスはウィザーズで有力な買取候補、健康問題で引退検討との報道も",
-      "titleEn": "Porzingis a strong buyout candidate in Washington amid reported retirement consideration",
-      "summaryJa": "健康問題で引退も検討していると報じられるクリスタプス・ポルジンギスは、新天地ウィザーズで有力な買取候補になるとHoops Rumorsが伝えた。今季2000万ドルで、来季は2000万ドルの選手オプションを持つが、保証額は300万ドルにとどまる。買取が決まった話ではなく、デイビス取引拡大の協議対象にもなっている。",
-      "summaryEn": "Kristaps Porzingis, who is reportedly considering retirement due to health issues, will be a strong buyout candidate for his new team, the Wizards, according to Hoops Rumors. He is earning $20 million this season and holds a $20 million player option for 2027/28, but only $3 million of next year's salary is guaranteed. No buyout has been agreed, and he could also be moved if the Davis deal is expanded.",
-      "url": "https://www.hoopsrumors.com/2026/12/wizards-to-trade-anthony-davis-to-warriors.html",
+      "titleJa": "ポルジンギス、ウィザーズとの買取を数日中に確定する見通し",
+      "titleEn": "Porzingis expected to finalize buyout with Wizards in coming days",
+      "summaryJa": "ESPNのシャムズ・シャラニア記者によると、クリスタプス・ポルジンギスとウィザーズは契約買取に向けて協議しており、数日中に確定する見通しだという。ポルジンギスは今季2000万ドルで、来季は2000万ドルの選手オプションを持つが、保証額は300万ドルにとどまる。買取が成立した話ではない。",
+      "summaryEn": "According to ESPN's Shams Charania, Kristaps Porzingis and the Wizards are working on a contract buyout expected to be finalized in the coming days. Porzingis is earning $20 million this season and holds a $20 million player option for 2027/28, with only $3 million guaranteed. No buyout has been completed yet.",
+      "url": "https://www.rotowire.com/basketball/headlines/kristaps-porzingis-injury-expected-to-be-bought-out-by-wizards-546530",
       "teams": [
-        "WAS",
-        "GSW"
+        "WAS"
       ]
     },
     {
