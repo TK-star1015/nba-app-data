@@ -1243,10 +1243,12 @@ window.NBA_FEED = {
         "WAS",
         "PHI",
         "LAL",
-        "BOS"
+        "BOS",
+        "SAS",
+        "HOU"
       ],
-      "headline": "ドレイモンド・グリーン、買取なら76ers・レイカーズ・セルティックスが有力とシャムズ記者",
-      "headlineEn": "Sixers, Lakers, Celtics seen as leading buyout suitors for Draymond Green if Wizards can't find trade partner, per Shams Charania",
+      "headline": "ドレイモンド・グリーン、買取なら76ers・スパーズ・セルティックス・レイカーズ・ロケッツが有力とシャムズ記者",
+      "headlineEn": "Draymond Green: Sixers, Spurs, Celtics, Lakers and Rockets among leaders if bought out, per Shams Charania",
       "date": "2026-12-30",
       "time": "09:01",
       "ts": "2026-12-30T09:01:14+09:00",
@@ -1255,8 +1257,14 @@ window.NBA_FEED = {
       "reporter": "Shams Charania",
       "category": "トレード",
       "top": false,
-      "summary": "ESPNのShams Charaniaは、アンソニー・デイビス取引でウィザーズへ向かうドレイモンド・グリーンについて、ウィザーズがトレード先を見つけられなかった場合、買取市場では76ers、レイカーズ、セルティックスが獲得レースをリードしていると見られていると伝えたとHoops Rumorsが報じた。グリーンの最終的な行き先はまだ決まっておらず、これは買取となった場合の見通しである。",
-      "summaryEn": "ESPN's Shams Charania reported that if the Wizards can't find a trade partner for Draymond Green, who is headed to Washington in the Anthony Davis deal, the 76ers, Lakers and Celtics are seen as the teams leading the race to add him on the buyout market, Hoops Rumors reports. Green's final destination remains undecided, and this is an outlook for a possible buyout scenario."
+      "summary": "ESPNのShams Charaniaは、アンソニー・デイビス取引でウィザーズへ向かうドレイモンド・グリーンについて、ウィザーズがトレード先を見つけられなかった場合、買取市場では76ers、レイカーズ、セルティックスが獲得レースをリードしていると見られていると伝えたとHoops Rumorsが報じた。グリーンの最終的な行き先はまだ決まっておらず、これは買取となった場合の見通しである。その後Charania記者は米水曜朝（日本時間30日夜）のESPN「Get Up」で、買取となった場合の有力先として76ers、スパーズ、セルティックス、レイカーズ、ロケッツの5チームを挙げ、スパーズとロケッツが新たに加わったとNBC Sports Bay Areaが伝えた。",
+      "summaryEn": "ESPN's Shams Charania reported that if the Wizards can't find a trade partner for Draymond Green, who is headed to Washington in the Anthony Davis deal, the 76ers, Lakers and Celtics are seen as the teams leading the race to add him on the buyout market, Hoops Rumors reports. Green's final destination remains undecided, and this is an outlook for a possible buyout scenario. Charania later said on ESPN's \"Get Up\" on Wednesday morning (Wednesday night JST) that the Sixers, Spurs, Celtics, Lakers and Rockets are among the leaders to potentially sign Green if he is bought out, adding the Spurs and Rockets, NBC Sports Bay Area reported.",
+      "related": [
+        {
+          "label": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/draymond-green-suitors-trade-report/1991908/"
+        }
+      ]
     },
     {
       "level": "official",
@@ -3966,7 +3974,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T12:55:43+09:00",
+  "updatedAt": "2026-12-31T13:06:30+09:00",
   "version": 1
-}
-;
+};
