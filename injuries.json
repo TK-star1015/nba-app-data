@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T10:30:00+09:00",
- "edition": "2026-12-30_08_30PM",
+ "updatedAt": "2026-12-31T10:45:00+09:00",
+ "edition": "2026-12-30_08_45PM",
  "teams": {
   "NOP": [
    {
@@ -319,19 +319,19 @@
     "lastSeen": "2026-12-21"
    },
    {
+    "name": "タリ・イーソン",
+    "nameEn": "Tari Eason",
+    "status": "Out",
+    "reason": "Left IT Band Tightness",
+    "reasonJa": "左腸脛靭帯の張り",
+    "lastSeen": "2026-12-31"
+   },
+   {
     "name": "アルペレン・シェングン",
     "nameEn": "Alperen Sengun",
     "status": "Questionable",
     "reason": "Right Hand Sprain",
     "reasonJa": "右手の捻挫",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "タリ・イーソン",
-    "nameEn": "Tari Eason",
-    "status": "Questionable",
-    "reason": "Left IT Band Tightness",
-    "reasonJa": "左腸脛靭帯の張り",
     "lastSeen": "2026-12-31"
    }
   ],
