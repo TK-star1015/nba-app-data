@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2027-01-01",
+   "time": "04:45",
+   "ts": "2027-01-01T04:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_02_45PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "LAC"
+   ],
+   "id": "gh-20270101-darius-garland-available-cavaliers-left-ankle-sprain",
+   "headline": "ダリウス・ガーランド、1日（金）キャバリアーズ戦は左足首の捻挫から出場可能へ格上げ",
+   "headlineEn": "Darius Garland upgraded to available Thursday vs. Cavaliers after left ankle sprain",
+   "summary": "クリッパーズのダリウス・ガーランドは、左足首の捻挫について米木曜（日本時間1日金曜）のキャバリアーズ戦で出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月31日午後2時45分版）。ガーランドは12月30日（水）のペイサーズ戦を同じ左足首の捻挫で欠場していた。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "LA Clippers guard Darius Garland was upgraded from questionable to available for Thursday's game against the Cavaliers (Friday JST) after a left ankle sprain, according to the NBA's official injury report (2:45 p.m. ET edition, Dec. 31). Garland had missed Wednesday's game against the Pacers (JST) with the same left ankle sprain. No return outlook was given in the report.",
+   "roomHeads": {
+    "LAC": "ダリウス・ガーランド、1日（金）キャバリアーズ戦は左足首の捻挫から出場可能へ格上げ"
+   },
+   "roomHeadsEn": {
+    "LAC": "Darius Garland upgraded to available Thursday vs. Cavaliers after left ankle sprain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
    "time": "04:15",
    "ts": "2027-01-01T04:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4219,6 +4244,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T04:20:25+09:00",
+ "updatedAt": "2027-01-01T04:50:42+09:00",
  "version": 1
 }
