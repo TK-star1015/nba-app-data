@@ -144,7 +144,7 @@ window.NBA_FEED = {
       "category": "分析",
       "top": false,
       "summary": "ヒートのエリック・スポエルストラHCはマーベリックス戦の後半大半、アンドリュー・ウィギンズ、ボビー・ポーティス、ライアン・コンウェルをベンチに置き、エネルギーを変えるための判断だったと説明した。スポエルストラHCはクレイ・トンプソンについて、優勝経験による安定感と攻撃面への影響を称賛した。ホークスではキングストン・フレミングスがダイソン・ダニエルズをリーグ屈指のディフェンダーと評した。",
-      "summaryEn": "Heat coach Erik Spoelstra benched Andrew Wiggins, Bobby Portis and Ryan Conwell for much of the second half against Dallas, saying he was trying to change the game's energy. Spoelstra also praised Klay Thompson for his championship-level steadiness and impact on Miami's offense. In Atlanta, Kingston Flemings called Dyson Daniels one of the league's top defenders."
+      "summaryEn": "Heat coach Erik Spoelstra benched Andrew Wiggins, Bobby Portis and Ryan Conwell for much of the second half against Dallas, saying he was trying to change the game's energy. Spoelstra also praised Klay Thompson for his championship-level steadiness and impact on Dallas's offense. In Atlanta, Kingston Flemings called Dyson Daniels one of the league's top defenders."
     },
     {
       "level": "official",
@@ -4326,10 +4326,6 @@ window.NBA_FEED = {
           "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-could-play-saturday-546384"
         },
         {
-          "label": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news"
-        },
-        {
           "label": "X（Anthony Slater）",
           "url": "https://x.com/anthonyVslater/status/2138433574424678428"
         }
@@ -4447,5 +4443,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2026-12-31T11:23:08+09:00",
   "version": 1
-}
-;
+};
