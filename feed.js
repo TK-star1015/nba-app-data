@@ -3939,6 +3939,26 @@ window.NBA_FEED = {
       "top": false,
       "summary": "キャバリアーズのケニー・アトキンソンHCは新年の目標として、守備をさらに良くすることとリバウンドを挙げた。Yahoo Sportsがその発言を紹介する記事で、展望・発言紹介のため仮分類で掲載する。",
       "summaryEn": "Cavaliers head coach Kenny Atkinson named playing better defense and rebounding as his simple New Year's resolutions for the Cavs, according to Yahoo Sports. It is listed as provisional because it is a comments/outlook piece."
+    },
+    {
+      "id": "gh-20270101-derozan-market-jan10-spurs-heat-haynes",
+      "level": "rumor",
+      "teams": [
+        "SAS",
+        "MIA"
+      ],
+      "headline": "デマー・デローザンの市場は1月10日が節目、プレーオフ出場圏のチームを希望　スパーズとヒートが候補とヘインズ記者",
+      "headlineEn": "DeRozan's market hinges on Jan. 10 as he seeks a playoff contender; Spurs and Heat mentioned, per Haynes",
+      "date": "2027-01-01",
+      "time": "06:28",
+      "ts": "2027-01-01T06:28:09+09:00",
+      "sourceName": "Sportsnaut",
+      "url": "https://sportsnaut.com/nba/new-york-knicks-demar-derozan-speculation-free-agent-market-update",
+      "reporter": "Chris Haynes",
+      "category": "契約",
+      "top": false,
+      "summary": "クリス・ヘインズ記者はNBA on Primeで、デマー・デローザンの市場では1月10日が重要な節目になると伝えた。各チームが非保証契約を整理してロスター枠を空けられるようになるためだ。デローザンはプレーオフ出場圏のチームへの加入を目標としており、候補として古巣スパーズと、今夏に交渉していたヒートが挙げられた。",
+      "summaryEn": "Chris Haynes said on NBA on Prime that Jan. 10 will be an important date in DeMar DeRozan's market, as teams can open roster spots by cutting non-guaranteed contracts. DeRozan's goal is to join a playoff contender, with his former team, the Spurs, and the Heat, whom he spoke with this summer, mentioned as potential landing spots."
     }
   ],
   "retracted": [
@@ -3999,6 +4019,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T06:21:12+09:00",
+  "updatedAt": "2027-01-01T06:37:01+09:00",
   "version": 1
 };
