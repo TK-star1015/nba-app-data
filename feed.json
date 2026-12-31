@@ -16,8 +16,14 @@
       "reporter": "Anthony Slater",
       "category": "怪我",
       "top": false,
-      "summary": "ウォリアーズのブランディン・ポジェムスキーはロケッツ戦の試合中、股関節付近を気にする様子でゆっくりとロッカールームへ下がった。ESPNのアンソニー・スレイター記者の報道をRotoWireが伝えており、試合への復帰可否や診断、離脱期間はまだ発表されていない。",
-      "summaryEn": "Warriors guard Brandin Podziemski slowly limped to the locker room during the game against the Rockets after favoring his hip area. RotoWire cited ESPN's Anthony Slater, and his return status, diagnosis and any absence period have not yet been announced."
+      "summary": "ウォリアーズのブランディン・ポジェムスキーはロケッツ戦の試合中、股関節付近を気にする様子でゆっくりとロッカールームへ下がった。ESPNのアンソニー・スレイター記者の報道をRotoWireが伝えた。その後、股関節の問題で今夜MRI検査を受ける予定だとNBC Sports Bay AreaのMonte Poole記者が伝えた。診断や離脱期間はまだ発表されていない。",
+      "summaryEn": "Warriors guard Brandin Podziemski slowly limped to the locker room during the game against the Rockets after favoring his hip area, RotoWire reported citing ESPN's Anthony Slater. He will undergo an MRI exam tonight for the hip problem, Monte Poole of NBC Sports Bay Area reported. His diagnosis and any absence period have not yet been announced.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/montepoole.bsky.social/post/3n5wydbg24k25"
+        }
+      ]
     },
     {
       "id": "gh-20261231-davis-deal-thursday-two-team-stein-suns-green",
@@ -57,8 +63,14 @@
       "category": "怪我",
       "top": false,
       "minor": true,
-      "summary": "76ersのVJ・エッジコムはサンズ戦の第4クォーター、頭から着地する形で倒れて途中退場し、試合には戻らなかった。放送で伝えられた内容としてRotoWireが報じており、診断や復帰可否、離脱期間はまだ発表されていない。",
-      "summaryEn": "76ers guard VJ Edgecombe exited Wednesday's game against the Suns in the fourth quarter after landing on his head, according to the broadcast via RotoWire, and did not return. No diagnosis, return status or absence timeline has been announced yet."
+      "summary": "76ersのVJ・エッジコムはサンズ戦の第4クォーター、頭から着地する形で倒れて途中退場し、試合には戻らなかった。放送で伝えられた内容としてRotoWireが報じた。その後ニック・ナースHCは、背中のX線検査の結果は陰性だったと説明したとThe Philadelphia InquirerのGina Mizell記者が伝えた。復帰可否や離脱期間はまだ発表されていない。",
+      "summaryEn": "76ers guard VJ Edgecombe exited Wednesday's game against the Suns in the fourth quarter after landing on his head, according to the broadcast via RotoWire, and did not return. Head coach Nick Nurse later said an X-ray on Edgecombe's back came back negative, Gina Mizell of The Philadelphia Inquirer reported. His return status and any absence timeline have not yet been announced.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n5wwf527cc2w"
+        }
+      ]
     },
     {
       "id": "gh-20261231-rss-atlantic-notes-mcbride-raptors-bona-hoopsrumors",
@@ -4034,6 +4046,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T14:22:26+09:00",
+  "updatedAt": "2026-12-31T15:21:02+09:00",
   "version": 1
 }
