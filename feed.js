@@ -3986,6 +3986,23 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20261231-gossip-sidney-kimmel-dies-98",
+      "level": "gossip",
+      "teams": [
+        "MIA"
+      ],
+      "headline": "ヒート共同オーナーのシドニー・キンメル氏が98歳で死去　生涯の慈善寄付は8億5000万ドル超",
+      "headlineEn": "Heat part-owner Sidney Kimmel dies at 98 after giving over $850M to charity",
+      "summary": "アパレル大手ジョーンズ・アパレル・グループ創業者でヒート共同オーナーのシドニー・キンメル氏が、火曜にカリフォルニア州ビバリーヒルズで死去し、水曜に広報担当が発表した。映画プロデューサーとしても知られ、がん研究への5億5000万ドル超を含め生涯で8億5000万ドル超を寄付し、遺産からの拠出を含めると10億ドルを超える見込みだという。",
+      "summaryEn": "Sidney Kimmel, founder of Jones Apparel Group and a part-owner of the Miami Heat, died Tuesday in Beverly Hills, his spokesperson said Wednesday. Also known as a film producer, he donated more than $850 million during his lifetime, including over $550 million for cancer research, with estate commitments expected to push the total past $1 billion.",
+      "date": "2026-12-31",
+      "ts": "2026-12-31T09:56:29+09:00",
+      "sourceName": "Bastille Post",
+      "url": "https://www.bastillepost.com/global/article/6496410-sidney-kimmel-fashion-mogul-hollywood-producer-and-philanthropist-dies-at-98",
+      "genre": "ほのぼの",
+      "top": false
     }
   ],
   "retracted": [
@@ -4046,6 +4063,7 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T15:21:02+09:00",
+  "updatedAt": "2026-12-31T17:23:20+09:00",
   "version": 1
-};
+}
+;
