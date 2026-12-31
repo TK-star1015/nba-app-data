@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T04:00:00+09:00",
- "edition": "2026-12-31_02_00PM",
+ "updatedAt": "2027-01-01T04:15:00+09:00",
+ "edition": "2026-12-31_02_15PM",
  "teams": {
   "SAS": [
    {
@@ -531,11 +531,11 @@
   ],
   "LAL": [
    {
-    "name": "キャメロン・カー",
-    "nameEn": "Cameron Carr",
-    "status": "Probable",
-    "reason": "Right Hip Contusion",
-    "reasonJa": "右股関節の打撲",
+    "name": "ウォーカー・ケスラー",
+    "nameEn": "Walker Kessler",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
     "lastSeen": "2027-01-01"
    }
   ],
