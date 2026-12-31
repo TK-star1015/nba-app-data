@@ -2,6 +2,136 @@
   "version": 1,
   "articles": [
     {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "ts": "2026-12-29T10:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261229-joel-embiid-lebron-james-questionable-kings-hukporti-out",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "ジョエル・エンビードとレブロン・ジェームズ、30日（水）キングス戦はともに出場微妙　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理",
+      "headlineEn": "Joel Embiid, LeBron James both questionable Tuesday at Kings; Ariel Hukporti remains out for 76ers",
+      "summary": "76ersのジョエル・エンビード（左足首の捻挫・骨挫傷の負傷管理）とレブロン・ジェームズ（腰・坐骨神経痛の管理）は、米火曜（日本時間30日水曜）のキングス戦についてともに出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月28日午後8時版）。エンビードは前戦のクリッパーズ戦で3試合連続欠場から復帰し、ジェームズは同戦を欠場していた。アリエル・ハクポーティ（右アキレス腱断裂）は欠場継続となる。",
+      "summaryEn": "76ers center Joel Embiid (left ankle sprain/bone bruise injury management) and forward LeBron James (low back/sciatica management) are both questionable for Tuesday's game at the Kings (Wednesday JST), according to the NBA's official injury report (8 p.m. ET edition, Dec. 28). Embiid had returned in the previous game against the Clippers after missing three straight, while James sat out that game. Ariel Hukporti (ruptured right Achilles tendon) remains out.",
+      "roomHeads": {
+        "PHI": "ジョエル・エンビードとレブロン・ジェームズ、30日（水）キングス戦はともに出場微妙　左足首の捻挫・骨挫傷の管理／腰・坐骨神経痛の管理"
+      },
+      "roomHeadsEn": {
+        "PHI": "Joel Embiid, LeBron James both questionable Tuesday at Kings; Ariel Hukporti remains out for 76ers"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "08:15",
+      "ts": "2026-12-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261229-jamison-battle-available-pelicans-left-ankle",
+      "teams": [
+        "TOR"
+      ],
+      "headline": "ジェイミソン・バトル、29日（火）ペリカンズ戦は出場可能へ格上げ　左足首の捻挫",
+      "headlineEn": "Jamison Battle upgraded to available Monday vs. Pelicans with left ankle sprain",
+      "summary": "ラプターズのジェイミソン・バトル（左足首の捻挫）は、米月曜（日本時間29日火曜）のペリカンズ戦について出場見込み（プロバブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月28日午後6時15分版）。前日に出場微妙から出場見込みへ上がっており、復帰が確定した。",
+      "summaryEn": "Raptors forward Jamison Battle (left ankle sprain) has been upgraded from probable to available for Monday's game against the Pelicans (Tuesday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 28). He had been upgraded from questionable to probable a day earlier.",
+      "roomHeads": {
+        "TOR": "ジェイミソン・バトル、29日（火）ペリカンズ戦は出場可能へ格上げ　左足首の捻挫"
+      },
+      "roomHeadsEn": {
+        "TOR": "Jamison Battle upgraded to available Monday vs. Pelicans with left ankle sprain"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "08:15",
+      "ts": "2026-12-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261229-holmgren-jalen-williams-out-bucks-thunder-six-out",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "チェット・ホルムグレンとジェイレン・ウィリアムズ、30日（水）バックス戦も欠場　右膝の回復中／左足首の手術、アジェイ・ミッチェルらも欠場継続",
+      "headlineEn": "Chet Holmgren, Jalen Williams remain out Tuesday vs. Bucks; Ajay Mitchell and three others also out for Thunder",
+      "summary": "サンダーは米火曜（日本時間30日水曜）のバックス戦で、チェット・ホルムグレン（右膝の負傷からの回復中）とジェイレン・ウィリアムズ（左足首の手術）が欠場継続となる（NBA公式インジャリーレポート米東部時間12月28日午後6時15分版）。アジェイ・ミッチェル（左膝の前十字靱帯・内側側副靱帯断裂）、ケイソン・ウォレス（左肩の手術）、トーマス・ソーバー（右膝の手術）、ジェイリン・ウィリアムズ（体調不良からのコンディション回復中）も欠場とされた。",
+      "summaryEn": "The Thunder will remain without Chet Holmgren (right knee injury recovery) and Jalen Williams (left ankle surgery) for Tuesday's game against the Bucks (Wednesday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 28). Ajay Mitchell (torn ACL and MCL in left knee), Cason Wallace (left shoulder surgery), Thomas Sorber (right knee surgery) and Jaylin Williams (illness/reconditioning) are also listed out.",
+      "roomHeads": {
+        "OKC": "チェット・ホルムグレンとジェイレン・ウィリアムズ、30日（水）バックス戦も欠場　右膝の回復中／左足首の手術、アジェイ・ミッチェルらも欠場継続"
+      },
+      "roomHeadsEn": {
+        "OKC": "Chet Holmgren, Jalen Williams remain out Tuesday vs. Bucks; Ajay Mitchell and three others also out for Thunder"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "08:15",
+      "ts": "2026-12-29T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261229-kris-murray-questionable-spurs-jerome-jackson-out-grizzlies",
+      "teams": [
+        "MEM"
+      ],
+      "headline": "クリス・マレー、30日（水）スパーズ戦は腰の痛みで出場微妙へ格上げ／タイ・ジェロームら5人は欠場継続",
+      "headlineEn": "Kris Murray upgraded to questionable Tuesday vs. Spurs with low back soreness; Ty Jerome and four others remain out for Grizzlies",
+      "summary": "グリズリーズのクリス・マレー（腰の痛み）は、米火曜（日本時間30日水曜）のスパーズ戦について前戦の欠場から出場微妙（クエスチョナブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月28日午後6時15分版）。タイ・ジェローム（右ハムストリングの肉離れ）、GGジャクソン（左第5中足骨）、カリム・ロペス（右ハムストリングの肉離れ）、クインテン・ポスト（左足首の捻挫）、リッチー・ソーンダース（右膝の手術）は欠場継続となる。",
+      "summaryEn": "Grizzlies forward Kris Murray (low back soreness) has been upgraded from out to questionable for Tuesday's game against the Spurs (Wednesday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 28). Ty Jerome (right hamstring strain), GG Jackson (left fifth metatarsal), Karim Lopez (right hamstring strain), Quinten Post (left ankle sprain) and Richie Saunders (right knee surgery) remain out.",
+      "roomHeads": {
+        "MEM": "クリス・マレー、30日（水）スパーズ戦は腰の痛みで出場微妙へ格上げ／タイ・ジェロームら5人は欠場継続"
+      },
+      "roomHeadsEn": {
+        "MEM": "Kris Murray upgraded to questionable Tuesday vs. Spurs with low back soreness; Ty Jerome and four others remain out for Grizzlies"
+      }
+    },
+    {
+      "id": "gh-20261229-hawks-johnson-gueye-wiggins-reevaluation-timelines",
+      "level": "reported",
+      "teams": [
+        "ATL"
+      ],
+      "headline": "ジェイレン・ジョンソン、コート上練習へ進み7〜10日後に再評価　左足首捻挫／ムハメド・ゲイェは約2週間後、アーロン・ウィギンズは7〜10日後に再評価",
+      "headlineEn": "Jalen Johnson progresses to on-court work, to be re-evaluated in 7-10 days; Mouhamed Gueye in about two weeks, Aaron Wiggins in 7-10 days",
+      "date": "2026-12-29",
+      "time": "08:11",
+      "ts": "2026-12-29T08:11:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/jalen-johnson-injury-will-be-re-evaluated-in-7-10-days-545991",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/mouhamed-gueye-injury-to-be-re-evaluated-in-two-weeks-545993"
+        },
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/aaron-wiggins-injury-progressing-in-rehab-545992"
+        }
+      ],
+      "reporter": "Brad Rowland",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ホークスのジェイレン・ジョンソン（左足首捻挫）はコート上での練習に進み、7〜10日後に再評価を受ける見通しとなった。左足骨折のムハメド・ゲイェは約2週間後、左アキレス腱炎のリハビリが進んでいるアーロン・ウィギンズは約7〜10日後にそれぞれ再評価される予定で、いずれも復帰日はまだ示されていない。",
+      "summaryEn": "Hawks forward Jalen Johnson (left ankle sprain) has progressed to on-court activities and will be re-evaluated in 7-10 days. Mouhamed Gueye (left foot fracture) will be re-evaluated in approximately two weeks, and Aaron Wiggins, who is progressing in rehab from left Achilles tendinitis, in approximately seven to 10 days, with no return dates given yet."
+    },
+    {
       "id": "gh-20261229-jamison-battle-probable-nate-bittle-available-pelicans",
       "level": "official",
       "teams": [
