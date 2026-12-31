@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2027-01-01",
+   "time": "04:15",
+   "ts": "2027-01-01T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_02_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "LAL"
+   ],
+   "id": "gh-20270101-walker-kessler-questionable-pelicans-illness-carr-available",
+   "headline": "ウォーカー・ケスラー、1日（金）ペリカンズ戦は体調不良で出場微妙に／キャメロン・カーは右股関節打撲から出場可能へ格上げ",
+   "headlineEn": "Walker Kessler questionable Thursday vs. Pelicans with illness; Cameron Carr upgraded to available after right hip contusion",
+   "summary": "レイカーズのウォーカー・ケスラーは、体調不良のため米木曜（日本時間1日金曜）のペリカンズ戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月31日午後2時15分版）。一方、キャメロン・カーは右股関節打撲について出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Los Angeles Lakers center Walker Kessler was newly listed as questionable for Thursday's game against the Pelicans (Friday JST) with an illness, according to the NBA's official injury report (2:15 p.m. ET edition, Dec. 31). Cameron Carr was upgraded from probable to available after a right hip contusion. No return outlook was given in the report.",
+   "roomHeads": {
+    "LAL": "ウォーカー・ケスラー、1日（金）ペリカンズ戦は体調不良で出場微妙に／キャメロン・カーは右股関節打撲から出場可能へ格上げ"
+   },
+   "roomHeadsEn": {
+    "LAL": "Walker Kessler questionable Thursday vs. Pelicans with illness; Cameron Carr upgraded to available after right hip contusion"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
    "time": "04:00",
    "ts": "2027-01-01T04:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4194,6 +4219,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T04:11:32+09:00",
+ "updatedAt": "2027-01-01T04:20:25+09:00",
  "version": 1
 }
