@@ -40,12 +40,20 @@
    "reporter": "Shams Charania",
    "category": "トレード",
    "top": false,
-   "summary": "クリスタプス・ポルジンギスとウィザーズは契約買取に向けて協議しており、数日中に確定する見通しだとESPNのシャムズ・シャラニア記者が伝えた。ポルジンギスは今季2000万ドルで、来季は2000万ドルの選手オプションを持つが、保証額は300万ドルにとどまる。ドレイモンド・グリーンは、満了が近い契約を使った再移籍を両者が探る間、チームを離れたままでいる許可を得たという。",
-   "summaryEn": "Kristaps Porzingis and the Wizards are working on a contract buyout expected to be finalized in the coming days, ESPN's Shams Charania reports. Porzingis is earning $20 million this season and holds a $20 million player option for next season, with only $3 million guaranteed. Draymond Green has received permission to remain away from the team while the sides explore a trade using his expiring deal.",
+   "summary": "クリスタプス・ポルジンギスとウィザーズは契約買取を数日中に確定する見通しで、ポルジンギスは今季2000万ドルの年俸のほぼ全額を放棄する見込みだとESPNのシャムズ・シャラニア記者が伝えた。来季の部分保証300万ドルの扱いも買取の中で調整されているという。ドレイモンド・グリーンは、満了が近い契約を使った再移籍を両者が探る間、チームを離れたままでいる許可を得た。",
+   "summaryEn": "Kristaps Porzingis and the Wizards are expected to finalize a contract buyout in the coming days, with Porzingis giving back nearly all of his $20 million salary for this season, ESPN's Shams Charania reports. The sides are also working to resolve the $3 million partial guarantee on his contract for next season as part of the buyout. Draymond Green has received permission to remain away from the team while the sides explore a trade using his expiring deal.",
    "related": [
     {
      "label": "Roundtable",
      "url": "https://roundtable.io/sports/nba/wizards/news/washington-wizards-golden-state-warriors-finalize-anthony-davis-trade"
+    },
+    {
+     "label": "ESPN",
+     "url": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards"
+    },
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/wizards-to-buy-out-porzingis-green-away-from-team.html"
     }
    ]
   },
@@ -4132,6 +4140,43 @@
    "minor": true,
    "summary": "ブレイザーズはヤン・ハンセンを傘下Gリーグのリップシティ・リミックスへ派遣した。米大晦日の正午（日本時間1月1日未明）にチャイルズ・センターで始まるリミックスの試合に出場する予定と、地元記者のショーン・ハイキン氏が伝えた。",
    "summaryEn": "The Trail Blazers assigned Yang Hansen to their G League affiliate, the Rip City Remix. He is set to play in the Remix game tipping off at noon on New Year's Eve at Chiles Center, according to local reporter Sean Highkin."
+  },
+  {
+   "id": "gh-20270101-warriors-plan-retire-draymond-green-no23-espn",
+   "level": "reported",
+   "teams": [
+    "GSW"
+   ],
+   "headline": "ウォリアーズ、ドレイモンド・グリーンの背番号23を永久欠番にする方針　レイコブ共同オーナーが表明",
+   "headlineEn": "Warriors plan to retire Draymond Green's No. 23 jersey, owner Joe Lacob says",
+   "date": "2027-01-01",
+   "time": "08:39",
+   "ts": "2027-01-01T08:39:28+09:00",
+   "sourceName": "ESPN",
+   "url": "https://www.espn.com/nba/story/_/id/50933236/warriors-plan-retire-draymond-green-no-23-jersey",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "ウォリアーズのジョー・レイコブ共同オーナーは、アンソニー・デイビスとのトレード成立直後の声明で、ドレイモンド・グリーンの背番号23をいずれチェイス・センターの天井に掲げる日を楽しみにしていると述べた。グリーンはウォリアーズで15シーズンを過ごし、優勝4回を経験した。スティーブ・カーHCも、グリーンは史上最高のディフェンダーの一人として記憶されると語った。",
+   "summaryEn": "Warriors majority owner Joe Lacob said in a statement minutes after the Anthony Davis trade that the team looks forward to the day Draymond Green's No. 23 is raised to the rafters at Chase Center. Green spent 15 seasons with Golden State and won four championships. Coach Steve Kerr said Green will be remembered as one of the greatest defenders in the history of the sport."
+  },
+  {
+   "id": "gh-20270101-devin-booker-flagrant-upgraded-flagrant2-haynes",
+   "level": "reported",
+   "teams": [
+    "PHX",
+    "PHI"
+   ],
+   "headline": "デビン・ブッカー、VJ・エッジコムへのハードファウルがフラグラント2へ格上げへとヘインズ記者",
+   "headlineEn": "Devin Booker's hard foul on VJ Edgecombe to be upgraded to Flagrant 2, per Chris Haynes",
+   "date": "2027-01-01",
+   "sourceName": "HoopsHype",
+   "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/31/devin-booker-s-foul-on-vj-edgecome-upgraded-to-a-flagrant-2/93442832007/",
+   "reporter": "Chris Haynes",
+   "category": "話題",
+   "top": false,
+   "summary": "サンズのデビン・ブッカーが76ersのVJ・エッジコムに犯したハードファウルは、フラグラント1からフラグラント2へ格上げされると、クリス・ヘインズ記者がリーグ関係者の話として伝えた。エッジコムはそのプレーで背中から落下して途中退場し、背中のX線検査は陰性だった。",
+   "summaryEn": "The hard foul Phoenix Suns star Devin Booker committed on Philadelphia 76ers guard VJ Edgecombe will be upgraded from a Flagrant 1 to a Flagrant 2, Chris Haynes reports, citing league sources. Edgecombe landed hard on his back on the play and left the game; X-rays on his back came back negative."
   }
  ],
  "retracted": [
@@ -4192,6 +4237,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T08:34:38+09:00",
+ "updatedAt": "2027-01-01T08:55:00+09:00",
  "version": 1
 }
