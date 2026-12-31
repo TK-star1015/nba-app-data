@@ -3,6 +3,31 @@
   {
    "level": "official",
    "date": "2026-12-31",
+   "time": "10:15",
+   "ts": "2026-12-31T10:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_15PM.pdf",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "GSW"
+   ],
+   "id": "gh-20261231-will-richard-available-rockets-left-low-back-soreness",
+   "headline": "ウィル・リチャード、31日（木）ロケッツ戦は出場可能へ　左腰の痛みで出場微妙から格上げ",
+   "headlineEn": "Will Richard upgraded to available Wednesday vs. Rockets with left low back soreness",
+   "summary": "ウォリアーズのウィル・リチャード（左腰の痛み）は、米水曜（日本時間31日木曜）のロケッツ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後8時15分版）。リチャードは29日のサンズ戦で腰の痛みのため途中退場していた。",
+   "summaryEn": "Golden State Warriors guard Will Richard (left low back soreness) has been upgraded from questionable to available for Wednesday's game against the Rockets (Thursday JST), according to the NBA's official injury report (8:15 p.m. ET edition, Dec. 30). Richard had exited Monday's game against the Suns with back soreness.",
+   "roomHeads": {
+    "GSW": "ウィル・リチャード、31日（木）ロケッツ戦は出場可能へ　左腰の痛みで出場微妙から格上げ"
+   },
+   "roomHeadsEn": {
+    "GSW": "Will Richard upgraded to available Wednesday vs. Rockets with left low back soreness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2026-12-31",
    "time": "10:00",
    "ts": "2026-12-31T10:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4240,6 +4265,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2026-12-31T10:04:07+09:00",
+ "updatedAt": "2026-12-31T10:18:59+09:00",
  "version": 1
 }
