@@ -2,6 +2,111 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261229-derrick-jones-jr-questionable-return-timberwolves-adductor-rotowire",
+      "level": "reported",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "デリック・ジョーンズJr.、右内転筋の肉離れでティンバーウルブズ戦の復帰微妙",
+      "headlineEn": "Derrick Jones Jr. questionable to return Monday vs. Timberwolves with right adductor strain",
+      "date": "2026-12-29",
+      "time": "13:43",
+      "ts": "2026-12-29T13:43:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/derrick-jones-4083",
+      "reporter": "Brendan Vogt",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ナゲッツのデリック・ジョーンズJr.は、ティンバーウルブズ戦（日本時間29日）で右内転筋の肉離れのため試合への復帰が微妙と、TheDNVR.comのブレンダン・フォクト記者が報じたとRotoWireが伝えた。離脱期間や復帰の見通しは現時点で報じられていない。",
+      "summaryEn": "Nuggets forward Derrick Jones Jr. is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, according to Brendan Vogt of TheDNVR.com via RotoWire. No absence timeline or return outlook has been reported yet."
+    },
+    {
+      "id": "gh-20261229-will-richard-wont-return-suns-back-rotowire",
+      "level": "reported",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ウィル・リチャード、腰の痛みでサンズ戦に復帰せず途中退場",
+      "headlineEn": "Will Richard won't return Monday vs. Suns due to lower back soreness",
+      "date": "2026-12-29",
+      "time": "12:54",
+      "ts": "2026-12-29T12:54:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/player/will-richard-6625",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "ウォリアーズのウィル・リチャードは、サンズ戦（日本時間29日）で腰の痛みのため試合に復帰しないとRotoWireが伝えた。離脱期間や復帰の見通しは現時点で報じられていない。",
+      "summaryEn": "Warriors guard Will Richard won't return to Monday's game against the Suns due to lower back soreness, according to RotoWire. No absence timeline or return outlook has been reported yet."
+    },
+    {
+      "id": "gh-20261229-rss-knicks-road-trip-breakthrough-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK"
+      ],
+      "headline": "ニックス、10日間で6都市6試合の遠征へ　対戦相手は比較的組みやすく浮上の好機とYahoo分析",
+      "headlineEn": "Knicks face six games in six cities over 10 days, a road trip Yahoo sees as a chance for a breakthrough",
+      "date": "2026-12-29",
+      "time": "11:06",
+      "ts": "2026-12-29T11:06:23+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/knicks-upcoming-road-trip-could-020623112.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ニックスは水曜（日本時間木曜）のユタ戦から、10日間で6都市を回る6試合の遠征に入る。移動日程は過酷だが対戦相手は比較的組みやすく、Yahooは長く待たれた今季の浮上のきっかけになり得ると分析している。",
+      "summaryEn": "The Knicks begin a stretch of six games in six cities over 10 days, starting Wednesday in Utah. Yahoo notes that while the travel is daunting, the opponents are not, making the trip a possible spark for a long-awaited breakthrough."
+    },
+    {
+      "id": "gh-20261229-rss-joe-dumars-pelicans-queen-fears-zion-hoopsrumors",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NOP"
+      ],
+      "headline": "ペリカンズのジョー・デュマーズ副社長、8勝25敗でも「44分間はリーグ屈指」と主張　ザイオン・ウィリアムソンの生活面の安定も評価",
+      "headlineEn": "Pelicans' Joe Dumars says team is among league's best for 44 minutes despite 8-25 start; praises Zion Williamson's off-court consistency",
+      "date": "2026-12-29",
+      "time": "11:03",
+      "ts": "2026-12-29T11:03:39+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/joe-dumars-discusses-pelicans-season-queen-fears-zion-more.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ペリカンズのジョー・デュマーズ副社長は9月のメディアデー以来初めて公の場でチームについて語り、7連敗中で8勝25敗の現状でも「44分間はリーグで最も良いチームの一つ」とし、勝ち切る力を身につけることが課題だと述べた。若手のデリック・クイーンとジェレマイア・フィアーズの育成は組織にとって非常に重要だと強調した。ザイオン・ウィリアムソンについては食事やコンディションなどコート外の安定を高く評価した。",
+      "summaryEn": "Pelicans executive vice president Joe Dumars, speaking publicly about the team for the first time since media day in September, said that despite a seven-game skid and an 8-25 record, New Orleans is one of the league's best teams for 44 minutes and must learn how to close out games. He stressed that developing young players Derik Queen and Jeremiah Fears is very important to the organization. On Zion Williamson, Dumars praised his off-court consistency with his diet and conditioning."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "10:45",
+      "ts": "2026-12-29T10:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": false,
+      "id": "gh-20261229-rui-hachimura-out-timberwolves-illness",
+      "teams": [
+        "DEN"
+      ],
+      "headline": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ",
+      "headlineEn": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game",
+      "summary": "ナゲッツの八村塁（体調不良）は、米月曜（日本時間29日火曜）のティンバーウルブズ戦について出場困難（ダウトフル）から欠場へ格下げされた（NBA公式インジャリーレポート米東部時間12月28日午後8時45分版）。八村はクリスマスのウォリアーズ戦と前戦のペイサーズ戦も体調不良で欠場しており、3試合連続の欠場となる。",
+      "summaryEn": "Denver Nuggets forward Rui Hachimura (illness) has been downgraded from doubtful to out for Monday's game against the Timberwolves (Tuesday JST), according to the NBA's official injury report (8:45 p.m. ET edition, Dec. 28). Hachimura also missed the Christmas Day game at Golden State and the previous game against the Pacers with the illness, so this will be his third straight absence.",
+      "roomHeads": {
+        "DEN": "八村塁、29日（火）ティンバーウルブズ戦は体調不良で欠場へ格下げ　出場困難から欠場確定、3試合連続欠場へ"
+      },
+      "roomHeadsEn": {
+        "DEN": "Rui Hachimura downgraded from doubtful to out Monday vs. Timberwolves with illness, missing third straight game"
+      }
+    },
+    {
       "level": "official",
       "date": "2026-12-29",
       "time": "10:00",
@@ -24,6 +129,31 @@
       },
       "roomHeadsEn": {
         "PHI": "Joel Embiid, LeBron James both questionable Tuesday at Kings; Ariel Hukporti remains out for 76ers"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "ts": "2026-12-29T10:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_08_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261229-damian-lillard-donovan-clingan-questionable-nets-sharpe-krejci-out",
+      "teams": [
+        "POR"
+      ],
+      "headline": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続",
+      "headlineEn": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers",
+      "summary": "ブレイザーズのデイミアン・リラード（右ふくらはぎの負傷管理）とドノバン・クリンガン（右足首の捻挫）は、米火曜（日本時間30日水曜）のネッツ戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間12月28日午後8時版）。リラードは右ふくらはぎの新たな血栓の可能性でNBAの出場可否審査パネルの審査中と報じられ、クリンガンは前戦のピストンズ戦で右足首を痛めて途中退場していた。シェイドン・シャープ（右膝半月板の手術）とビト・クレイチ（左足首の骨折）は欠場継続となる。",
+      "summaryEn": "Trail Blazers guard Damian Lillard (right calf injury management) and center Donovan Clingan (right ankle sprain) are questionable for Tuesday's game against the Nets (Wednesday JST), according to the NBA's official injury report (8 p.m. ET edition, Dec. 28). Lillard had been reported to be under review by the NBA's fitness-to-play panel over a possible new blood clot in his right calf, while Clingan left the previous game against the Pistons with the ankle injury and did not return. Shaedon Sharpe (right meniscus surgery) and Vit Krejci (left ankle fracture) remain out.",
+      "roomHeads": {
+        "POR": "デイミアン・リラードとドノバン・クリンガン、30日（水）ネッツ戦は出場微妙　右ふくらはぎの負傷管理／右足首の捻挫、シェイドン・シャープとビト・クレイチは欠場継続"
+      },
+      "roomHeadsEn": {
+        "POR": "Damian Lillard, Donovan Clingan questionable Tuesday vs. Nets; Shaedon Sharpe, Vit Krejci remain out for Blazers"
       }
     },
     {
