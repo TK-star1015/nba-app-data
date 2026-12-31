@@ -151,6 +151,50 @@ window.NBA_FEED = {
       }
     },
     {
+      "id": "gh-20270101-quenton-jackson-blood-clot-calf",
+      "level": "reported",
+      "teams": [
+        "IND"
+      ],
+      "headline": "クエントン・ジャクソン、左ふくらはぎに血栓　ジョーンズ骨折で離脱中、復帰時期はさらに延びる見通し",
+      "headlineEn": "Quenton Jackson develops blood clot in left calf while sidelined with Jones fracture; recovery expected to be extended",
+      "date": "2027-01-01",
+      "time": "03:35",
+      "ts": "2027-01-01T03:35:29+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/quenton-jackson-injury-diagnosed-with-blood-clot-in-calf-546482",
+      "reporter": "Dustin Dopirak",
+      "category": "怪我",
+      "top": false,
+      "summary": "インディアナポリス・スターのダスティン・ドピラク記者によると、左足のジョーンズ骨折で12月4日から離脱中のクエントン・ジャクソンが、同じ側のふくらはぎに血栓を発症した。もともと数か月の離脱が見込まれており、カーライルHCは専門家と相談して最善の対応を決めているという。復帰時期はさらに延びる見通しだが、具体的な期間はペイサーズの続報待ちとなっている。",
+      "summaryEn": "Quenton Jackson, sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports. Jackson was already expected to miss several months, and head coach Rick Carlisle said he is consulting with experts to determine the best course of action. His recovery time will be extended, though the exact timeframe remains unknown pending more information from Indiana.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html"
+        }
+      ]
+    },
+    {
+      "id": "gh-20270101-kushner-iger-lakers-purchase-agreement-espn",
+      "level": "reported",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ジョシュ・クシュナーとボブ・アイガー、レイカーズ買収の正式契約に署名　総額125億ドル、理事会承認投票は2027年初めの見通し",
+      "headlineEn": "Josh Kushner and Bob Iger sign definitive $12.5 billion Lakers purchase agreement; board vote expected in early 2027",
+      "date": "2027-01-01",
+      "time": "03:32",
+      "ts": "2027-01-01T03:32:32+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "ESPNによると、ジョシュ・クシュナーとボブ・アイガーは現オーナーのマーク・ウォルターとレイカーズ買収の正式契約に署名した。金額は8月に口頭合意していた総額125億ドルで、放送パートナーとの紛争の影響は受けていないという。NBAの諮問・財務小委員会が新オーナー陣の審査を進めており、理事会の承認投票は2027年初めに行われる見通し。クシュナーがガバナー、アイガーが副ガバナーとして日常運営を担う予定とされる。",
+      "summaryEn": "Josh Kushner and Bob Iger have signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN. The deal is for the full $12.5 billion the sides verbally agreed to in August and was not affected by the dispute with broadcast partner Spectrum SportsNet. The NBA's advisory and finance subcommittee is conducting due diligence on the incoming ownership group, and the Board of Governors is expected to vote on formal approval in early 2027. Kushner will serve as governor, with Iger as alternate governor leading day-to-day operations."
+    },
+    {
       "level": "official",
       "date": "2027-01-01",
       "time": "03:15",
@@ -258,6 +302,54 @@ window.NBA_FEED = {
       "top": false,
       "summary": "Yahoo Sportsのスティーブ・ジョーンズ記者は、2027年入りを前に全30チームについて新年に必要な目標を1つずつ挙げ、リーグ全体を見渡した。分析記事のため仮分類で掲載する。",
       "summaryEn": "Yahoo Sports' Steve Jones looked around the league ahead of 2027, naming one New Year's goal for every team. It is listed as provisional because it is an analysis piece."
+    },
+    {
+      "id": "gh-20270101-gossip-hoult-sons-luka-gifts",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "ニコラス・ホルトの息子たち、ルカ・ドンチッチから試合前にホリデーギフト　レイカーズ公式が写真公開",
+      "headlineEn": "Nicholas Hoult's sons get holiday gifts from Luka Doncic before Lakers game",
+      "summary": "俳優ニコラス・ホルトが7歳と4歳の息子を連れて訪れた12月29日のロケッツ戦で、ルカ・ドンチッチが試合前に2人へホリデーギフトを手渡した。レイカーズ公式アカウントが「ルカがニコラス・ホルトと息子たちを試合前にホリデーギフトで驚かせた」と写真を公開した。",
+      "summaryEn": "Actor Nicholas Hoult brought his 7- and 4-year-old sons to the Lakers' Dec. 29 home game against the Rockets, where Luka Doncic surprised the boys with holiday gifts before tip-off. The Lakers' official account shared photos captioned that Luka surprised Hoult and his sons with holiday gifts pregame.",
+      "date": "2027-01-01",
+      "sourceName": "People",
+      "url": "https://people.com/nicholas-hoult-sons-surprised-by-luka-doncic-rare-photo-12434340",
+      "genre": "キラキラ",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-jalen-williams-fan-mail-thanks",
+      "level": "gossip",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "ジェイレン・ウィリアムズ、ファンレターを手に感謝の動画　「本当に意味がある。みんな最高だ」",
+      "headlineEn": "Jalen Williams thanks Thunder fans in fan-mail video: 'You guys are literally awesome'",
+      "summary": "サンダーのジェイレン・ウィリアムズはインスタグラムに約2分の動画を投稿し、腓骨と足首の負傷で離脱する間も届いたファンレターを紹介して感謝を伝えた。「本当に意味がある。みんな最高だ」と語り、「もうすぐコートで会おう」と締めた。",
+      "summaryEn": "Thunder star Jalen Williams posted a nearly two-minute Instagram video sharing fan mail he received while sidelined by fibula and ankle injuries. He thanked supporters, saying it means a lot and calling them literally awesome, and closed by saying he will see them on the court shortly.",
+      "date": "2027-01-01",
+      "sourceName": "The Oklahoman",
+      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/31/okc-thunder-fans-jalen-williams-injury-update/93436085007/",
+      "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-chris-paul-blake-griffin-lob-city",
+      "level": "gossip",
+      "teams": [
+        "LAC"
+      ],
+      "headline": "クリス・ポールとブレイク・グリフィン、大晦日の試合前番組で「ロブ・シティ」再会",
+      "headlineEn": "Chris Paul and Blake Griffin reunite for 'Lob City' moment on Prime pregame show",
+      "summary": "マーク・スタイン記者によると、大晦日のNBA on Prime試合前番組でクリス・ポールがゲスト出演し、クリッパーズ時代のチームメートだったブレイク・グリフィンと並んだ。スタインはこれを「ロブ・シティ再会」と伝えた。",
+      "summaryEn": "Marc Stein reported a Lob City reunion on the NBA on Prime pregame show on New Year's Eve, with Chris Paul guesting alongside former Clippers teammate Blake Griffin.",
+      "date": "2027-01-01",
+      "sourceName": "HoopsHype",
+      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/31/chris-paul-blake-griffin-guests-alongside-former-clippers-teammate/93436556007/",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "level": "official",
@@ -2230,81 +2322,6 @@ window.NBA_FEED = {
       }
     },
     {
-      "level": "official",
-      "date": "2026-12-30",
-      "time": "03:00",
-      "ts": "2026-12-30T03:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_01_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-jaylen-brown-questionable-kings-left-hamstring",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "ジェイレン・ブラウン、30日（水）キングス戦は出場微妙へ　左ハムストリングの負傷管理",
-      "headlineEn": "Jaylen Brown questionable Tuesday at Kings with left hamstring injury management",
-      "summary": "76ersのジェイレン・ブラウンは左ハムストリングの負傷管理のため、米火曜（日本時間30日水曜）のキングス戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月29日午後1時版）。同じ76ersのレブロン・ジェームズは腰・坐骨神経痛で出場微妙のままとなっている。",
-      "summaryEn": "Philadelphia 76ers forward Jaylen Brown has been added as questionable for Tuesday's game at the Kings (Wednesday JST) due to left hamstring injury management, according to the NBA's official injury report (1:00 p.m. ET edition, Dec. 29). LeBron James remains questionable for Philadelphia with low back/sciatica.",
-      "roomHeads": {
-        "PHI": "ジェイレン・ブラウン、30日（水）キングス戦は出場微妙へ　左ハムストリングの負傷管理"
-      },
-      "roomHeadsEn": {
-        "PHI": "Jaylen Brown questionable Tuesday at Kings with left hamstring injury management"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-30",
-      "time": "02:45",
-      "ts": "2026-12-30T02:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-darius-garland-doubtful-pacers-jackson-miller-probable",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "ダリウス・ガーランド、30日（水）ペイサーズ戦は出場困難へ格下げ　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場見込みへ",
-      "headlineEn": "Darius Garland downgraded to doubtful Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller upgraded to probable",
-      "summary": "クリッパーズのダリウス・ガーランド（左足首の捻挫）は、米火曜（日本時間30日水曜）のペイサーズ戦について出場微妙（クエスチョナブル）から出場困難（ダウトフル）へ格下げされた（NBA公式インジャリーレポート米東部時間12月29日午後0時45分版）。一方、アイザイア・ジャクソン（体調不良）とババ・ミラー（右足の炎症・痛み）は出場微妙から出場見込み（プロバブル）へ格上げされた。",
-      "summaryEn": "LA Clippers guard Darius Garland (left ankle sprain) has been downgraded from questionable to doubtful for Tuesday's game at the Pacers (Wednesday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 29). Isaiah Jackson (illness) and Baba Miller (right foot inflammation/soreness), meanwhile, have been upgraded from questionable to probable.",
-      "roomHeads": {
-        "LAC": "ダリウス・ガーランド、30日（水）ペイサーズ戦は出場困難へ格下げ　左足首の捻挫／アイザイア・ジャクソンとババ・ミラーは出場見込みへ"
-      },
-      "roomHeadsEn": {
-        "LAC": "Darius Garland downgraded to doubtful Tuesday at Pacers with left ankle sprain; Isaiah Jackson, Baba Miller upgraded to probable"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-30",
-      "time": "02:45",
-      "ts": "2026-12-30T02:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-jase-richardson-available-hornets-concussion-protocol",
-      "teams": [
-        "ORL"
-      ],
-      "headline": "ジェイス・リチャードソン、30日（水）ホーネッツ戦は出場可能へ格上げ　脳震盪プロトコル",
-      "headlineEn": "Jase Richardson upgraded to available Tuesday at Hornets after concussion protocol",
-      "summary": "マジックのジェイス・リチャードソン（脳震盪プロトコル）は、米火曜（日本時間30日水曜）のホーネッツ戦について出場微妙（クエスチョナブル）から出場可能へ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午後0時45分版）。脳震盪プロトコルで欠場が続いていたが、最新版で出場可能となった。",
-      "summaryEn": "Orlando Magic guard Jase Richardson (concussion protocol) has been upgraded from questionable to available for Tuesday's game at the Hornets (Wednesday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 29). He had been sidelined under the concussion protocol.",
-      "roomHeads": {
-        "ORL": "ジェイス・リチャードソン、30日（水）ホーネッツ戦は出場可能へ格上げ　脳震盪プロトコル"
-      },
-      "roomHeadsEn": {
-        "ORL": "Jase Richardson upgraded to available Tuesday at Hornets after concussion protocol"
-      }
-    },
-    {
       "id": "gh-20261230-damian-lillard-cleared-fitness-panel-return-nets-haynes",
       "level": "reported",
       "teams": [
@@ -2330,262 +2347,6 @@ window.NBA_FEED = {
         {
           "label": "X",
           "url": "https://x.com/Dame_Lillard/status/2137965019400896560"
-        }
-      ]
-    },
-    {
-      "level": "official",
-      "date": "2026-12-30",
-      "time": "02:00",
-      "ts": "2026-12-30T02:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_12_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-cj-mccollum-probable-bulls-left-calf-strain",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "CJ・マッカラム、30日（水）ブルズ戦は出場見込みへ格上げ　左ふくらはぎの肉離れ",
-      "headlineEn": "CJ McCollum upgraded to probable Tuesday vs. Bulls with left calf strain",
-      "summary": "ホークスのCJ・マッカラム（左ふくらはぎの肉離れ）は、米火曜（日本時間30日水曜）のブルズ戦について出場微妙から出場見込みへ格上げされた（NBA公式インジャリーレポート米東部時間12月29日正午版）。欠場が続いていたマッカラムは、最新版で復帰に一歩近づいた。",
-      "summaryEn": "Atlanta Hawks guard CJ McCollum (left calf strain) has been upgraded from questionable to probable for Tuesday's game against the Bulls (Wednesday JST), according to the NBA's official injury report (12:00 p.m. ET edition, Dec. 29). McCollum has been sidelined with the injury and is now a step closer to returning.",
-      "roomHeads": {
-        "ATL": "CJ・マッカラム、30日（水）ブルズ戦は出場見込みへ格上げ　左ふくらはぎの肉離れ"
-      },
-      "roomHeadsEn": {
-        "ATL": "CJ McCollum upgraded to probable Tuesday vs. Bulls with left calf strain"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-30",
-      "time": "01:15",
-      "ts": "2026-12-30T01:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_11_15AM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-nic-claxton-probable-zach-collins-questionable-hawks",
-      "teams": [
-        "CHI"
-      ],
-      "headline": "ニック・クラクストン、30日（水）ホークス戦は出場見込みへ格上げ　左中足部の捻挫／ザック・コリンズは体調不良で出場微妙",
-      "headlineEn": "Nic Claxton upgraded to probable Tuesday at Hawks with left midfoot sprain; Zach Collins questionable with illness",
-      "summary": "ブルズのニック・クラクストン（左中足部の捻挫）は、米火曜（日本時間30日水曜）のホークス戦について出場微妙から出場見込みへ格上げされた（NBA公式インジャリーレポート米東部時間12月29日午前11時15分版）。一方、ザック・コリンズは体調不良で新たに掲載され、同戦は出場微妙となっている。",
-      "summaryEn": "Chicago Bulls center Nic Claxton (left midfoot sprain) has been upgraded from questionable to probable for Tuesday's game at the Hawks (Wednesday JST), according to the NBA's official injury report (11:15 a.m. ET edition, Dec. 29). Zach Collins, meanwhile, has been newly listed as questionable for the same game with an illness.",
-      "roomHeads": {
-        "CHI": "ニック・クラクストン、30日（水）ホークス戦は出場見込みへ格上げ　左中足部の捻挫／ザック・コリンズは体調不良で出場微妙"
-      },
-      "roomHeadsEn": {
-        "CHI": "Nic Claxton upgraded to probable Tuesday at Hawks with left midfoot sprain; Zach Collins questionable with illness"
-      }
-    },
-    {
-      "id": "gh-20261230-gossip-marcus-smart-i-played-here",
-      "level": "gossip",
-      "teams": [
-        "HOU",
-        "LAL"
-      ],
-      "headline": "マーカス・スマート、古巣レイカーズ戦で判定に皮肉　「ここでプレーしてたから、どうなるか分かってる」",
-      "headlineEn": "Marcus Smart needles refs in Lakers return: 'I played here, I know how this goes'",
-      "summary": "ロケッツのマーカス・スマートはレイカーズ戦の第1クォーター、ルカ・ドンチッチへの守備で3つ目のファウルを取られ、記録員席へ向かう途中で「ここでプレーしてたから、どうなるか分かってる」と放送マイクに拾われた。昨季レイカーズに在籍したスマートの発言は、レイカーズ寄りの判定への皮肉と受け止められている。",
-      "summaryEn": "Rockets guard Marcus Smart picked up his third foul defending Luka Doncic in the first quarter against the Lakers and was caught on a broadcast mic saying, 'I played here, I know how this goes.' The remark from the former Laker was read as a jab at a favorable whistle in Los Angeles.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T21:02:02+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/i_played_here_marcus_smart_seemingly_accuses_refs_of_favoring_luka_doncic_in_lakers_reunion/s1_17730_44777295",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-walker-kessler-learns-ad-trade",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "GSW"
-      ],
-      "headline": "ウォーカー・ケスラー、アンソニー・デイビス移籍を記者から知らされ絶句　「え、本当に？　今聞いたばかりで分からない」",
-      "headlineEn": "Walker Kessler learns of Anthony Davis trade from reporters: 'Wow, really?'",
-      "summary": "レイカーズのウォーカー・ケスラーはシュートアラウンドの後、ウォリアーズのアンソニー・デイビス獲得報道を記者から知らされ、「え、本当に？」と驚いた。意味を考えようとして「今聞いたばかりで分からない。すごい話だ」と言葉を失った。",
-      "summaryEn": "Lakers center Walker Kessler was told by reporters after shootaround about the Warriors' reported trade for Anthony Davis and reacted with surprise: 'Wow, really?' He added that he had just been told and did not know what to make of it yet.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T20:36:00+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/watch_walker_kessler_learns_of_anthony_davis_trade_from_reporters/s1_17668_44777253",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-giannis-postgame-lifting",
-      "level": "gossip",
-      "teams": [
-        "MIA",
-        "DAL"
-      ],
-      "headline": "ヤニス・アデトクンボ、12得点の敗戦直後にダンベル特訓　ファン「4/15を直すのは筋トレか」",
-      "headlineEn": "Giannis Antetokounmpo lifts right after 12-point loss, fans joke: 'Lifting to fix 4/15?'",
-      "summary": "ヒートのヤニス・アデトクンボはマーベリックス戦で12得点（FG4/15）に終わり、試合直後にダンベルで胸を鍛える動画が拡散した。ファンからは「フリースローを練習しろ」などとツッコミが相次いだ。",
-      "summaryEn": "Heat star Giannis Antetokounmpo scored 12 points on 4-of-15 shooting against the Mavericks, and a clip of him pressing heavy dumbbells right after the game spread online. Fans joked that he should be working on his free throws instead.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:10:16+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-lifting-fix-4-15-fg-nba-fans-troll-giannis-antetokounmpo-over-workout-clip-after-underwhelming-night-vs-mavericks",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-lebron-rolling-floor-roast",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "SAC"
-      ],
-      "headline": "レブロン・ジェームズ、軽い接触で床を転がりファンから総ツッコミ　「ジョーダンがこんなことする想像ができない」",
-      "headlineEn": "Fans roast LeBron James for rolling on floor after minor foul: 'Jordan would never'",
-      "summary": "76ersのレブロン・ジェームズはキングス戦の最初のポゼッションでザック・ラビーンに後頭部を触れられ、床に倒れて転がった。リプレーでは接触が軽く見えたため、映像が拡散し「ジョーダンがこんなことをする想像ができない」とファンからからかわれた。",
-      "summaryEn": "76ers forward LeBron James fell and rolled on the floor after Zach LaVine appeared to hit the back of his head on the first possession against the Kings. The replay made the contact look light, the clip went viral, and fans joked that Michael Jordan would never do that.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T19:02:48+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/fans-roast-lebron-james-for-rolling-around-the-floor-after-a-minor-foul",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-woodson-blasts-kings-starters",
-      "level": "gossip",
-      "teams": [
-        "SAC",
-        "PHI"
-      ],
-      "headline": "マイク・ウッドソン監督、43点差大敗で先発陣を公然批判　「先発はひどかった。本当にひどかった」",
-      "headlineEn": "Mike Woodson blasts Kings starters after 43-point loss: 'They were just awful'",
-      "summary": "キングスのマイク・ウッドソン監督は76ersに85-128で敗れた後、「先発は休んだようなものだった」「先発はひどかった。本当にひどかった」と公然と批判した。先発5人は合計35得点、FG11/45に終わり、ベンチの方がエネルギーがあると評した。",
-      "summaryEn": "Kings coach Mike Woodson ripped his starters after a 128-85 loss to the 76ers, saying they took the night off and were just awful. The starting five combined for 35 points on 11-of-45 shooting, while Woodson credited the bench for playing with more energy.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T17:25:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/latest-news/mike-woodson-blasts-kings-starters-after-embarrassing-43-point-loss",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-lebron-family-photo-defends-family",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、家族写真でネットの憶測に反撃　「家族以外が私たちを決めるな。愛の方が強い」",
-      "headlineEn": "LeBron James fires back at online speculation with family photo: 'No one outside this family gets to decide who we are'",
-      "summary": "レブロン・ジェームズは妻サバンナと子ども3人との家族写真をInstagramに投稿し、「家族以外が私たちを決めるな。無知はうるさいが、私たちの愛の方が強い」と書いた。クリスマス戦で妻の表情を切り取った動画などが拡散し、夫婦をめぐる憶測が広がっていた。",
-      "summaryEn": "LeBron James posted an Instagram family photo with wife Savannah and their three children, writing that no one outside the family gets to decide who they are and that their love is stronger than the ignorance. Speculation about the couple had spread after clips of Savannah at the Christmas Day game went viral.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T12:30:00+09:00",
-      "sourceName": "Basketball Network",
-      "url": "https://www.basketballnetwork.net/off-the-court/lebron-james-fires-back-at-family-rumors-in-cryptic-post",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-pierce-draymond-they-didnt-love-u",
-      "level": "gossip",
-      "teams": [
-        "GSW",
-        "WAS"
-      ],
-      "headline": "ポール・ピアース、ドレイモンド・グリーンの移籍報道に10年越しの仕返し　「お前も愛されてなかったな」",
-      "headlineEn": "Paul Pierce gets decade-later revenge on Draymond Green after trade report: 'They didn't love u like that'",
-      "summary": "ウォリアーズがドレイモンド・グリーンをウィザーズへ送るトレードが報じられると、ポール・ピアースはXで「お前も愛されてなかったな」と投稿した。2017年にグリーンから引退ツアーをめぐって「誰もお前を愛してない」と煽られた名場面を、ほぼ10年越しにそのまま返した形だ。",
-      "summaryEn": "After reports that Golden State was sending Draymond Green to Washington, Paul Pierce posted on X, 'they didn't love u like that.' It was a near decade-later callback to Green's famous 2017 taunt questioning whether Pierce deserved a farewell tour.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T09:41:32+09:00",
-      "sourceName": "NESN",
-      "url": "https://nesn.com/boston-celtics/news/warriors-wizards-trade-gives-paul-pierce-perfect-chance-get-revenge-draymond-green/9825b7ace8bea30ddf2cb425",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-shaq-daughter-mearah-career-high-27",
-      "level": "gossip",
-      "teams": [],
-      "headline": "シャキール・オニール、末娘ミアラの自己最多27得点をコートサイドで観戦　ケンタッキーは開幕14連勝",
-      "headlineEn": "Shaquille O'Neal watches courtside as youngest daughter Me'Arah scores career-high 27; Kentucky starts 14-0",
-      "summary": "シャキール・オニールがケンタッキー大の試合をコートサイドで観戦し、末娘ミアラ・オニールが自己最多27得点を挙げてケントステート大に81-42で勝った。ケンタッキー大は開幕14連勝で、チーム史上最高のスタートとなった。",
-      "summaryEn": "Shaquille O'Neal sat courtside at Kentucky's game as his youngest daughter Me'Arah O'Neal scored a career-high 27 points in an 81-42 win over Kent State. Kentucky improved to 14-0, the best start in team history.",
-      "date": "2026-12-30",
-      "ts": "2026-12-30T04:05:55+09:00",
-      "sourceName": "EssentiallySports",
-      "url": "https://www.essentiallysports.com/ncaa-college-basketball-news0shaquille-oneal-watches-courtside-as-daughter-mearah-oneal-drops-career-high-twenty-seven-points-to-keep-no-five-kentucky-unbeaten/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-gossip-jayden-daniels-draymond-reaction",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "GSW"
-      ],
-      "headline": "NFLのジェイデン・ダニエルズ、ドレイモンド・グリーンの移籍報道に一言「ドレイモンド」　会見前に大笑い",
-      "headlineEn": "NFL's Jayden Daniels reacts to Draymond Green trade report with one word, 'Draymond,' and a big laugh",
-      "summary": "レイカーズファンでウィザーズ戦にもよく足を運ぶワシントン・コマンダーズのQBジェイデン・ダニエルズは、会見前の雑談でドレイモンド・グリーンの移籍報道に触れ、「ドレイモンド」と一言だけ言って大笑いした。普段は会見であまり笑わないという。",
-      "summaryEn": "Washington Commanders QB Jayden Daniels, a Lakers fan who also often attends Wizards games, reacted to the Draymond Green trade report during pre-press-conference small talk by saying just one word, 'Draymond,' then bursting out laughing, something he rarely does with reporters.",
-      "date": "2026-12-30",
-      "sourceName": "Commanders Wire",
-      "url": "https://commanderswire.usatoday.com/story/sports/nfl/commanders/2026/12/30/commanders-jayden-daniels-draymond-green-trade/93419961007/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261229-derozan-gave-up-remaining-salary-fischer",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "デマー・デローザン、残り給与約227万ドルを返上してナゲッツと買取合意",
-      "headlineEn": "DeMar DeRozan gave up remaining $2.27M salary in Nuggets buyout",
-      "date": "2026-12-29",
-      "time": "22:41",
-      "ts": "2026-12-29T22:41:13+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/derozan-reportedly-gave-up-remaining-salary-to-secure-release-from-nuggets.html",
-      "reporter": "Jake Fischer",
-      "category": "契約",
-      "top": false,
-      "summary": "デマー・デローザンは、ナゲッツとの買取合意で最低保証契約の残り全額約227万ドルを返上したと、ジェイク・フィッシャー記者が伝えた。ウェーバーを通過したため、ナゲッツの帳簿に残るデッドマネーは約160万ドルとなり、給与と税金で約360万ドルの節約になる見込み。今季ナゲッツと再契約することはできない。",
-      "summaryEn": "DeMar DeRozan gave up the full remaining amount on his minimum-salary contract, about $2.27 million, in his buyout agreement with the Nuggets, Jake Fischer reported. After clearing waivers, Denver will be left with about $1.60 million in dead money and save nearly $3.6 million in salary and projected tax penalties. He will be ineligible to re-sign with the Nuggets this season."
-    },
-    {
-      "id": "gh-20261229-hachimura-hope-return-jan1-jones-severity-unknown",
-      "level": "reported",
-      "teams": [
-        "DEN"
-      ],
-      "headline": "八村塁、1月1日（金）ティンバーウルブズ戦での復帰にアデルマンHCが期待　体調不良で3試合連続欠場／デリック・ジョーンズJr.の重症度は「まだ分からない」",
-      "headlineEn": "David Adelman hopes Rui Hachimura can return Thursday at Timberwolves after missing 3 straight games with illness; Derrick Jones Jr. severity still unknown",
-      "date": "2026-12-29",
-      "time": "15:35",
-      "ts": "2026-12-29T15:35:15+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/vbenedetto.bsky.social/post/3n5rzz5jef22z",
-      "reporter": "Vinny Benedetto",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ナゲッツのデビッド・アデルマンHCはティンバーウルブズ戦（日本時間29日）後、体調不良で3試合連続欠場中の八村塁について、1月1日（金、日本時間）のティンバーウルブズ戦で出場できればと期待を示した。右内転筋を痛めたデリック・ジョーンズJr.については重症度を判断するにはまだ早いとし、トレボン・ブラジールとスペンサー・ジョーンズの復帰は「近い」と述べた。その後の報道では、アデルマンHCはジョーンズJr.が一定期間欠場する可能性も示唆したとされる。",
-      "summaryEn": "After Monday's game against the Timberwolves, Nuggets head coach David Adelman said he hopes Rui Hachimura, who has missed three straight games with an illness, will be available for Thursday's game at Minnesota. Adelman said it is too early to say on the severity of Derrick Jones Jr.'s injury, and added that Trevon Brazile and Spencer Jones are close to returning. Adelman later hinted Jones may miss some time.",
-      "related": [
-        {
-          "label": "サンスポ",
-          "url": "https://www.sanspo.com/article/20261229-T6FOLTTQQNO3VKR46SFX7KIBZM/"
-        },
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-lillard-nuggets-beringer-alexander.html"
         }
       ]
     },
@@ -4140,98 +3901,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20270101-kushner-iger-lakers-purchase-agreement-espn",
-      "level": "reported",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ジョシュ・クシュナーとボブ・アイガー、レイカーズ買収の正式契約に署名　総額125億ドル、理事会承認投票は2027年初めの見通し",
-      "headlineEn": "Josh Kushner and Bob Iger sign definitive $12.5 billion Lakers purchase agreement; board vote expected in early 2027",
-      "date": "2027-01-01",
-      "time": "03:32",
-      "ts": "2027-01-01T03:32:32+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50930925/kushner-iger-sign-purchase-agreement-lakers",
-      "reporter": "",
-      "category": "話題",
-      "top": false,
-      "summary": "ESPNによると、ジョシュ・クシュナーとボブ・アイガーは現オーナーのマーク・ウォルターとレイカーズ買収の正式契約に署名した。金額は8月に口頭合意していた総額125億ドルで、放送パートナーとの紛争の影響は受けていないという。NBAの諮問・財務小委員会が新オーナー陣の審査を進めており、理事会の承認投票は2027年初めに行われる見通し。クシュナーがガバナー、アイガーが副ガバナーとして日常運営を担う予定とされる。",
-      "summaryEn": "Josh Kushner and Bob Iger have signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN. The deal is for the full $12.5 billion the sides verbally agreed to in August and was not affected by the dispute with broadcast partner Spectrum SportsNet. The NBA's advisory and finance subcommittee is conducting due diligence on the incoming ownership group, and the Board of Governors is expected to vote on formal approval in early 2027. Kushner will serve as governor, with Iger as alternate governor leading day-to-day operations."
-    },
-    {
-      "id": "gh-20270101-quenton-jackson-blood-clot-calf",
-      "level": "reported",
-      "teams": [
-        "IND"
-      ],
-      "headline": "クエントン・ジャクソン、左ふくらはぎに血栓　ジョーンズ骨折で離脱中、復帰時期はさらに延びる見通し",
-      "headlineEn": "Quenton Jackson develops blood clot in left calf while sidelined with Jones fracture; recovery expected to be extended",
-      "date": "2027-01-01",
-      "time": "03:35",
-      "ts": "2027-01-01T03:35:29+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/quenton-jackson-injury-diagnosed-with-blood-clot-in-calf-546482",
-      "reporter": "Dustin Dopirak",
-      "category": "怪我",
-      "top": false,
-      "summary": "インディアナポリス・スターのダスティン・ドピラク記者によると、左足のジョーンズ骨折で12月4日から離脱中のクエントン・ジャクソンが、同じ側のふくらはぎに血栓を発症した。もともと数か月の離脱が見込まれており、カーライルHCは専門家と相談して最善の対応を決めているという。復帰時期はさらに延びる見通しだが、具体的な期間はペイサーズの続報待ちとなっている。",
-      "summaryEn": "Quenton Jackson, sidelined since Dec. 4 with a Jones fracture in his left foot, has developed a blood clot in the same calf, Dustin Dopirak of The Indianapolis Star reports. Jackson was already expected to miss several months, and head coach Rick Carlisle said he is consulting with experts to determine the best course of action. His recovery time will be extended, though the exact timeframe remains unknown pending more information from Indiana.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/pacers-quenton-jackson-has-blood-clot-in-calf.html"
-        }
-      ]
-    },
-    {
-      "id": "gh-20270101-gossip-hoult-sons-luka-gifts",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ニコラス・ホルトの息子たち、ルカ・ドンチッチから試合前にホリデーギフト　レイカーズ公式が写真公開",
-      "headlineEn": "Nicholas Hoult's sons get holiday gifts from Luka Doncic before Lakers game",
-      "summary": "俳優ニコラス・ホルトが7歳と4歳の息子を連れて訪れた12月29日のロケッツ戦で、ルカ・ドンチッチが試合前に2人へホリデーギフトを手渡した。レイカーズ公式アカウントが「ルカがニコラス・ホルトと息子たちを試合前にホリデーギフトで驚かせた」と写真を公開した。",
-      "summaryEn": "Actor Nicholas Hoult brought his 7- and 4-year-old sons to the Lakers' Dec. 29 home game against the Rockets, where Luka Doncic surprised the boys with holiday gifts before tip-off. The Lakers' official account shared photos captioned that Luka surprised Hoult and his sons with holiday gifts pregame.",
-      "date": "2027-01-01",
-      "sourceName": "People",
-      "url": "https://people.com/nicholas-hoult-sons-surprised-by-luka-doncic-rare-photo-12434340",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-jalen-williams-fan-mail-thanks",
-      "level": "gossip",
-      "teams": [
-        "OKC"
-      ],
-      "headline": "ジェイレン・ウィリアムズ、ファンレターを手に感謝の動画　「本当に意味がある。みんな最高だ」",
-      "headlineEn": "Jalen Williams thanks Thunder fans in fan-mail video: 'You guys are literally awesome'",
-      "summary": "サンダーのジェイレン・ウィリアムズはインスタグラムに約2分の動画を投稿し、腓骨と足首の負傷で離脱する間も届いたファンレターを紹介して感謝を伝えた。「本当に意味がある。みんな最高だ」と語り、「もうすぐコートで会おう」と締めた。",
-      "summaryEn": "Thunder star Jalen Williams posted a nearly two-minute Instagram video sharing fan mail he received while sidelined by fibula and ankle injuries. He thanked supporters, saying it means a lot and calling them literally awesome, and closed by saying he will see them on the court shortly.",
-      "date": "2027-01-01",
-      "sourceName": "The Oklahoman",
-      "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/31/okc-thunder-fans-jalen-williams-injury-update/93436085007/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-chris-paul-blake-griffin-lob-city",
-      "level": "gossip",
-      "teams": [
-        "LAC"
-      ],
-      "headline": "クリス・ポールとブレイク・グリフィン、大晦日の試合前番組で「ロブ・シティ」再会",
-      "headlineEn": "Chris Paul and Blake Griffin reunite for 'Lob City' moment on Prime pregame show",
-      "summary": "マーク・スタイン記者によると、大晦日のNBA on Prime試合前番組でクリス・ポールがゲスト出演し、クリッパーズ時代のチームメートだったブレイク・グリフィンと並んだ。スタインはこれを「ロブ・シティ再会」と伝えた。",
-      "summaryEn": "Marc Stein reported a Lob City reunion on the NBA on Prime pregame show on New Year's Eve, with Chris Paul guesting alongside former Clippers teammate Blake Griffin.",
-      "date": "2027-01-01",
-      "sourceName": "HoopsHype",
-      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/31/chris-paul-blake-griffin-guests-alongside-former-clippers-teammate/93436556007/",
-      "genre": "キラキラ",
-      "top": false
     }
   ],
   "retracted": [
@@ -4294,5 +3963,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2027-01-01T05:22:53+09:00",
   "version": 1
-}
-;
+};
