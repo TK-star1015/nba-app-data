@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T04:15:00+09:00",
- "edition": "2026-12-31_02_15PM",
+ "updatedAt": "2027-01-01T04:45:00+09:00",
+ "edition": "2026-12-31_02_45PM",
  "teams": {
   "SAS": [
    {
@@ -107,14 +107,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "左肩の回復は予定より早く進みコート上での練習を開始、今季中の復帰デビューが近づく（12月27日報道）",
     "outlookEn": "Recovering ahead of schedule from left shoulder surgery and has begun on-court work, with his season debut approaching (reported Dec. 27)"
-   },
-   {
-    "name": "ダリウス・ガーランド",
-    "nameEn": "Darius Garland",
-    "status": "Questionable",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2027-01-01"
    }
   ],
   "CLE": [
