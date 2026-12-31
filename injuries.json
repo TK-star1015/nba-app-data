@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31T10:15:00+09:00",
- "edition": "2026-12-30_08_15PM",
+ "updatedAt": "2026-12-31T10:30:00+09:00",
+ "edition": "2026-12-30_08_30PM",
  "teams": {
   "NOP": [
    {
@@ -883,6 +883,34 @@
     "lastSeen": "2026-12-31"
    }
   ],
+  "BKN": [
+   {
+    "name": "ミケル・ブラウンJr.",
+    "nameEn": "Mikel Brown Jr.",
+    "status": "Out",
+    "reason": "Back, Injury Management",
+    "reasonJa": "背中の負傷（経過観察）",
+    "lastSeen": "2026-12-22"
+   },
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2026-12-31",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   },
+   {
+    "name": "トレイ・マーフィー",
+    "nameEn": "Trey Murphy III",
+    "status": "Out",
+    "reason": "Bilateral Patellar Tendinopathy",
+    "reasonJa": "両膝蓋腱の腱障害",
+    "lastSeen": "2026-12-22"
+   }
+  ],
   "SAC": [
    {
     "name": "ベン・シモンズ",
@@ -972,8 +1000,8 @@
     "name": "チェット・ホルムグレン",
     "nameEn": "Chet Holmgren",
     "status": "Out",
-    "reason": "Right Knee/ Injury Recovery",
-    "reasonJa": "右膝の負傷（回復中）",
+    "reason": "Right Knee/ Injury",
+    "reasonJa": "右膝の負傷",
     "lastSeen": "2026-12-31",
     "outlook": "少なくとも8〜10週間の離脱で、復帰は1月2日頃以降の見通し",
     "outlookEn": "Out at least 8-10 weeks; expected back around Jan. 2 or later"
@@ -1125,34 +1153,6 @@
     "lastSeen": "2026-12-30",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 5 (ESPN estimate)"
-   }
-  ],
-  "BKN": [
-   {
-    "name": "ミケル・ブラウンJr.",
-    "nameEn": "Mikel Brown Jr.",
-    "status": "Out",
-    "reason": "Back, Injury Management",
-    "reasonJa": "背中の負傷（経過観察）",
-    "lastSeen": "2026-12-22"
-   },
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2026-12-30",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   },
-   {
-    "name": "トレイ・マーフィー",
-    "nameEn": "Trey Murphy III",
-    "status": "Out",
-    "reason": "Bilateral Patellar Tendinopathy",
-    "reasonJa": "両膝蓋腱の腱障害",
-    "lastSeen": "2026-12-22"
    }
   ],
   "POR": [
