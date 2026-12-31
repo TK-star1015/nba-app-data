@@ -3919,6 +3919,26 @@
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
+    },
+    {
+      "id": "gh-20270101-rss-atkinson-cavs-new-year-resolutions-yahoo",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "CLE"
+      ],
+      "headline": "キャブスのケニー・アトキンソンHC、新年の目標は守備とリバウンドの改善",
+      "headlineEn": "Cavs coach Kenny Atkinson's New Year's resolutions: better defense and rebounding",
+      "date": "2027-01-01",
+      "time": "06:00",
+      "ts": "2027-01-01T06:00:00+09:00",
+      "sourceName": "Yahoo Sports",
+      "url": "https://sports.yahoo.com/nba/articles/kenny-atkinson-two-simple-resolutions-210000205.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "キャバリアーズのケニー・アトキンソンHCは新年の目標として、守備をさらに良くすることとリバウンドを挙げた。Yahoo Sportsがその発言を紹介する記事で、展望・発言紹介のため仮分類で掲載する。",
+      "summaryEn": "Cavaliers head coach Kenny Atkinson named playing better defense and rebounding as his simple New Year's resolutions for the Cavs, according to Yahoo Sports. It is listed as provisional because it is a comments/outlook piece."
     }
   ],
   "retracted": [
@@ -3979,6 +3999,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T06:06:25+09:00",
+  "updatedAt": "2027-01-01T06:21:12+09:00",
   "version": 1
 }
