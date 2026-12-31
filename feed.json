@@ -1,6 +1,31 @@
 {
   "articles": [
     {
+      "id": "gh-20261231-miles-mcbride-miss-entire-road-trip-sports-hernia",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイルズ・マクブライド、6連戦の遠征全てを欠場へ　スポーツヘルニアから回復中でニューヨークでリハビリ、復帰はさらに先の見通し",
+      "headlineEn": "Miles McBride to miss Knicks' entire six-game road trip, and likely more, while recovering from sports hernia",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "ts": "2026-12-31T10:00:29+09:00",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/30/sports/knicks-miles-mcbride-will-miss-entire-road-trip-and-likely-more/",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "マイク・ブラウンHCによると、マクブライドはスポーツヘルニアからの回復のためニューヨークに残ってリハビリし、ジャズ戦を含む6連戦の遠征には同行しない。12月10日のホーネッツ戦以来出場しておらず、少なくとも次の5試合、実際にはそれ以上の欠場が見込まれる。",
+      "summaryEn": "Coach Mike Brown said McBride will rehab in New York while recovering from a sports hernia and will not join the Knicks for their entire six-game road trip. He has not played since Dec. 10 at Charlotte and is expected to miss at least the next five games, and probably longer.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/miles-mcbride-groin-to-miss-entire-road-trip"
+        }
+      ]
+    },
+    {
       "level": "official",
       "date": "2026-12-31",
       "time": "10:30",
@@ -4344,6 +4369,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2026-12-31T10:37:33+09:00",
+  "updatedAt": "2026-12-31T10:51:31+09:00",
   "version": 1
 }
