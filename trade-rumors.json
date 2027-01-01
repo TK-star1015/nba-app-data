@@ -3,6 +3,21 @@
   "note": "Trade rumors and proposals by originating media. kind=rumor is reporting, kind=idea is a proposal (not reporting). The Athletic (paid), Bleacher Report, ClutchPoints and Evan Sidery are excluded. teams = related team abbreviations for filtering.",
   "items": [
     {
+      "media": "New York Post",
+      "reporter": "Brian Lewis",
+      "date": "2027-01-01",
+      "kind": "rumor",
+      "titleJa": "ネッツ、サボニスについてキングスと協議なし",
+      "titleEn": "Nets have had no dialogue with Kings about Sabonis",
+      "summaryJa": "ニューヨーク・ポストのブライアン・ルイス記者によると、キングスがドマンタス・サボニスとジュリアス・ランドルの交換に関心を示しているとの報道がある一方、ネッツはサボニスについてキングスと一切協議していないという。サボニスの契約は来季4860万ドルが残っている。",
+      "summaryEn": "The Nets have had no dialogue with the Kings about Domantas Sabonis, according to Brian Lewis of the New York Post, despite reports that Sacramento is interested in swapping Sabonis for Julius Randle. Sabonis has one more season at $48.6 million remaining on his contract.",
+      "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
+      "teams": [
+        "BKN",
+        "SAC"
+      ]
+    },
+    {
       "media": "Hoops Rumors",
       "reporter": "Josh Robbins",
       "date": "2027-01-01",
