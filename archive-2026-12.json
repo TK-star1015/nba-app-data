@@ -2,6 +2,54 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261230-rss-atlantic-notes-maxey-queta-raptors-hoopsrumors",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "PHI",
+        "BOS",
+        "TOR"
+      ],
+      "headline": "タイリース・マクシー、今季最多39得点の背景にハンレンとエンビードの挑戦　ケタの台頭とラプターズの3ポイント不振も",
+      "headlineEn": "Tyrese Maxey's season-high 39 followed challenges from Hanlen and Embiid; Queta's rise and Raptors' shooting woes also noted",
+      "date": "2026-12-30",
+      "time": "12:02",
+      "ts": "2026-12-30T12:02:00+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-maxey-brown-queta-raptors-shooting.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "76ersのタイリース・マクシーはクリッパーズ戦で今季最多39得点、3ポイント7本成功を記録した。トレーナーのドリュー・ハンレンから15本、ジョエル・エンビードから12本の3ポイント試投を挑戦として課されていたという。セルティックスでは先発センターのニーミアス・ケタの台頭が成功の一因とされ、ラプターズは31試合で3ポイント成功数・成功率とも29位とシュート不振が続いている。",
+      "summaryEn": "Sixers star Tyrese Maxey scored a season-high 39 points with seven made threes against the Clippers after trainer Drew Hanlen challenged him to attempt 15 threes and Joel Embiid set a target of 12. In Boston, starting center Neemias Queta's emergence is credited as a factor in the Celtics' success, while the Raptors rank 29th in both three-point makes and percentage through 31 games."
+    },
+    {
+      "id": "gh-20261230-alex-caruso-exits-locker-room-bucks",
+      "level": "reported",
+      "teams": [
+        "OKC"
+      ],
+      "headline": "アレックス・カルーソ、バックス戦第3クォーターに途中退場も第4クォーター残り9分14秒に復帰　状態は未発表",
+      "headlineEn": "Alex Caruso exits to locker room in third quarter vs. Bucks, returns with 9:14 left in fourth; status undisclosed",
+      "date": "2026-12-30",
+      "time": "11:43",
+      "ts": "2026-12-30T11:43:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/alex-caruso-injury-exits-to-locker-room-546176",
+      "reporter": "Steve McGehee",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "サンダーのアレックス・カルーソは30日（水）のバックス戦第3クォーター、タイラー・ヒーローとの衝突の後に交代してロッカールームへ下がったが、第4クォーター残り9分14秒に試合へ復帰したと放送で伝えられた。左足首の痛みで前戦を欠場し、この試合で復帰したばかりで、退場までに21分出場し7得点などを記録していた。状態の詳細は発表されていない。",
+      "summaryEn": "Thunder guard Alex Caruso checked out and headed to the locker room in the third quarter of Wednesday's game against the Bucks (Tuesday in the U.S.) after a collision with Tyler Herro, but returned with 9:14 remaining in the fourth quarter, per the broadcast. Caruso had just returned after missing the previous game with left ankle soreness and had seven points in 21 minutes before exiting. Details of his status have not been disclosed.",
+      "related": [
+        {
+          "label": "The Oklahoman",
+          "url": "https://www.oklahoman.com/story/sports/nba/thunder/2026/12/29/alex-caruso-injury-update-okc-thunder-vs-milwaukee-bucks/93418494007/"
+        }
+      ]
+    },
+    {
       "id": "gh-20261230-dereck-lively-progress-3on3-gleague-workouts",
       "level": "reported",
       "teams": [
