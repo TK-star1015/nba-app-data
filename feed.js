@@ -1,6 +1,84 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "level": "official",
+   "date": "2027-01-01",
+   "time": "09:15",
+   "ts": "2027-01-01T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "teams": [
+    "BOS"
+   ],
+   "id": "gh-20270101-jayson-tatum-questionable-jazz-rest-robinson-carter",
+   "headline": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で出場微妙に／ミッチェル・ロビンソンも休養で出場微妙、デビン・カーターは右手首捻挫で出場困難",
+   "headlineEn": "Jayson Tatum questionable Friday at Jazz for rest; Mitchell Robinson also questionable for rest, Devin Carter doubtful with right wrist sprain",
+   "summary": "セルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米金曜（日本時間2日土曜）のジャズ戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月31日午後7時15分版）。デビン・カーターは右手首の捻挫で出場困難（ダウトフル）として掲載された。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Boston Celtics forward Jayson Tatum and center Mitchell Robinson were newly listed as questionable for Friday's game at the Jazz (Saturday JST) for rest, according to the NBA's official injury report (7:15 p.m. ET edition, Dec. 31). Devin Carter was listed as doubtful with a right wrist sprain. No return outlook was given in the report.",
+   "roomHeads": {
+    "BOS": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で出場微妙に／ミッチェル・ロビンソンも休養で出場微妙、デビン・カーターは右手首捻挫で出場困難"
+   },
+   "roomHeadsEn": {
+    "BOS": "Jayson Tatum questionable Friday at Jazz for rest; Mitchell Robinson also questionable for rest, Devin Carter doubtful with right wrist sprain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
+   "time": "09:15",
+   "ts": "2027-01-01T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "NOP"
+   ],
+   "id": "gh-20270101-michael-porter-jr-herbert-jones-out-lakers-illness-ankle",
+   "headline": "マイケル・ポーターJr.とハーブ・ジョーンズ、1日（金）レイカーズ戦は欠場へ格下げ　体調不良／右足首の痛み",
+   "headlineEn": "Michael Porter Jr. and Herbert Jones downgraded to out Thursday vs. Lakers; Porter Jr. illness, Jones right ankle soreness",
+   "summary": "ペリカンズのマイケル・ポーターJr.（体調不良）とハーブ・ジョーンズ（右足首の痛み）は、米木曜（日本時間1日金曜）のレイカーズ戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月31日午後7時15分版）。同日早い版ではともに同戦の出場微妙とされていた。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "New Orleans Pelicans forward Michael Porter Jr. (illness) and forward Herbert Jones (right ankle soreness) were downgraded from questionable to out for Thursday's game against the Lakers (Friday JST), according to the NBA's official injury report (7:15 p.m. ET edition, Dec. 31). Both had been listed as questionable earlier in the day. No return outlook was given in the report.",
+   "roomHeads": {
+    "NOP": "マイケル・ポーターJr.とハーブ・ジョーンズ、1日（金）レイカーズ戦は欠場へ格下げ　体調不良／右足首の痛み"
+   },
+   "roomHeadsEn": {
+    "NOP": "Michael Porter Jr. and Herbert Jones downgraded to out Thursday vs. Lakers; Porter Jr. illness, Jones right ankle soreness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
+   "time": "09:15",
+   "ts": "2027-01-01T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "PHX"
+   ],
+   "id": "gh-20270101-dejounte-murray-questionable-knicks-illness",
+   "headline": "デジョンテ・マレー、1日（金）ニックス戦は体調不良で出場微妙に",
+   "headlineEn": "Dejounte Murray questionable Thursday vs. Knicks with illness",
+   "summary": "サンズのデジョンテ・マレーは、体調不良のため米木曜（日本時間1日金曜）のニックス戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月31日午後7時15分版）。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Phoenix Suns guard Dejounte Murray was newly listed as questionable for Thursday's game against the Knicks (Friday JST) with an illness, according to the NBA's official injury report (7:15 p.m. ET edition, Dec. 31). No return outlook was given in the report.",
+   "roomHeads": {
+    "PHX": "デジョンテ・マレー、1日（金）ニックス戦は体調不良で出場微妙に"
+   },
+   "roomHeadsEn": {
+    "PHX": "Dejounte Murray questionable Thursday vs. Knicks with illness"
+   }
+  },
+  {
    "id": "gh-20270101-rss-max-strus-cavs-gave-up-yahoo",
    "level": "rumor",
    "provisional": true,
@@ -4296,6 +4374,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T09:21:29+09:00",
+ "updatedAt": "2027-01-01T09:25:46+09:00",
  "version": 1
 };
