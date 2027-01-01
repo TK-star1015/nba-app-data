@@ -584,7 +584,9 @@
     "status": "Out",
     "reason": "Left Groin Strain",
     "reasonJa": "左鼠径部の肉離れ",
-    "lastSeen": "2027-01-02"
+    "lastSeen": "2027-01-02",
+    "outlook": "左鼠径部の肉離れで、12月29日報道では2週間後に再評価、復帰は1月7日頃の見通し（ESPN推定）",
+    "outlookEn": "Out with a left groin strain; to be re-evaluated in two weeks per Dec. 29 reporting, expected back around Jan. 7 (ESPN estimate)"
    },
    {
     "name": "グレイソン・アレン",
@@ -601,8 +603,8 @@
     "reason": "Left Hamstring Strain",
     "reasonJa": "左ハムストリングの肉離れ",
     "lastSeen": "2027-01-02",
-    "outlook": "左ハムストリングの肉離れで12月29日のマジック戦も欠場、復帰は12月31日頃の見通し（ESPN推定）",
-    "outlookEn": "Will also miss Dec. 29 vs. Orlando with a left hamstring strain; expected back around Dec. 31 (ESPN estimate)"
+    "outlook": "左ハムストリングの肉離れから個人練習を経てチーム練習に参加する段階まで進み、復帰は1月7日頃の見通し（ESPN推定、12月29日報道）",
+    "outlookEn": "Has progressed from individual work to practicing with the Hornets while recovering from a left hamstring strain; expected back around Jan. 7 (ESPN estimate, reported Dec. 29)"
    }
   ],
   "MIN": [
