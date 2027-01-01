@@ -518,8 +518,14 @@ window.NBA_FEED = {
    "reporter": "",
    "category": "話題",
    "top": false,
-   "summary": "ESPNによると、ジョシュ・クシュナーとボブ・アイガーは現オーナーのマーク・ウォルターとレイカーズ買収の正式契約に署名した。金額は8月に口頭合意していた総額125億ドルで、放送パートナーとの紛争の影響は受けていないという。NBAの諮問・財務小委員会が新オーナー陣の審査を進めており、理事会の承認投票は2027年初めに行われる見通し。クシュナーがガバナー、アイガーが副ガバナーとして日常運営を担う予定とされる。",
-   "summaryEn": "Josh Kushner and Bob Iger have signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN. The deal is for the full $12.5 billion the sides verbally agreed to in August and was not affected by the dispute with broadcast partner Spectrum SportsNet. The NBA's advisory and finance subcommittee is conducting due diligence on the incoming ownership group, and the Board of Governors is expected to vote on formal approval in early 2027. Kushner will serve as governor, with Iger as alternate governor leading day-to-day operations."
+   "summary": "ESPNによると、ジョシュ・クシュナーとボブ・アイガーは現オーナーのマーク・ウォルターとレイカーズ買収の正式契約に署名した。金額は8月に口頭合意していた総額125億ドルで、放送パートナーとの紛争の影響は受けていないという。NBAの諮問・財務小委員会が新オーナー陣の審査を進めており、理事会の承認投票は2027年初めに行われる見通し。クシュナーがガバナー、アイガーが副ガバナーとして日常運営を担う予定とされる。バス・ファミリー・トラストが保有する17.8％の持ち分も新オーナー陣へ売却される見通しで、ジーニー・バスは少数株主として買い戻す形になる。ジーニー以外の5兄弟は声明で売却の進展を歓迎し、ジム・バスはジーニーへの感謝も表明した。兄弟間の訴訟は、NBA承認と売却の最終完了に合わせて取り下げられる見通し。",
+   "summaryEn": "Josh Kushner and Bob Iger have signed a definitive purchase agreement for the Lakers with outgoing owner Mark Walter, sources told ESPN. The deal is for the full $12.5 billion the sides verbally agreed to in August and was not affected by the dispute with broadcast partner Spectrum SportsNet. The NBA's advisory and finance subcommittee is conducting due diligence on the incoming ownership group, and the Board of Governors is expected to vote on formal approval in early 2027. Kushner will serve as governor, with Iger as alternate governor leading day-to-day operations. The Buss Family Trust is also expected to sell its remaining 17.8% stake to the incoming group, with Jeanie Buss buying back in as a minority owner. The five other Buss siblings issued a statement welcoming the resolution, and Jim Buss added a personal message of thanks to Jeanie. Litigation between the siblings will be dropped concurrent with NBA approval and the final closing of the sale.",
+   "related": [
+    {
+     "label": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/sports-business/articles/jim-sends-direct-message-jeanie-005221912.html"
+    }
+   ]
   },
   {
    "level": "official",
@@ -4340,6 +4346,26 @@ window.NBA_FEED = {
      "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/31/devin-booker-phoenix-suns-suspension-two-points-added-season-count-player/93442822007/"
     }
    ]
+  },
+  {
+   "id": "gh-20270101-domantas-sabonis-exits-nets-face-locker-room",
+   "level": "reported",
+   "teams": [
+    "SAC"
+   ],
+   "headline": "ドマンタス・サボニス、ネッツ戦で顔に打撃を受けロッカールームへ途中退場　復帰可否・診断は未発表",
+   "headlineEn": "Domantas Sabonis heads to locker room vs. Nets after taking shot to face; return status and diagnosis not yet announced",
+   "date": "2027-01-01",
+   "time": "09:56",
+   "ts": "2027-01-01T09:56:00+09:00",
+   "sourceName": "RotoWire",
+   "url": "https://www.rotowire.com/basketball/headlines/domantas-sabonis-injury-heads-to-locker-room-thursday-546560",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "キングスのドマンタス・サボニスは1日（金）ネッツ戦の試合中、顔に打撃を受けてロッカールームへ下がったと、サクラメントのKCRA NewsのDarius Joshua記者が伝えた内容をRotoWireが報じた。試合への復帰可否や診断、離脱期間はまだ発表されていない。",
+   "summaryEn": "Kings center Domantas Sabonis exited to the locker room during Thursday's game against Brooklyn after taking a shot to the face, per Darius Joshua of KCRA News in Sacramento via RotoWire. His return status, diagnosis and any absence timeline have not yet been announced."
   }
  ],
  "retracted": [
@@ -4400,6 +4426,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T09:48:50+09:00",
+ "updatedAt": "2027-01-01T10:07:08+09:00",
  "version": 1
 };
