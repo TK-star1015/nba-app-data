@@ -1,6 +1,32 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "level": "official",
+   "date": "2027-01-02",
+   "time": "04:15",
+   "ts": "2027-01-02T04:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_02_15PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "teams": [
+    "BOS"
+   ],
+   "id": "gh-20270101-jayson-tatum-questionable-jazz-rest-robinson-carter",
+   "headline": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で欠場へ／ミッチェル・ロビンソンも休養で欠場、デビン・カーターは右手首捻挫で欠場",
+   "headlineEn": "Jayson Tatum out Friday at Jazz for rest; Mitchell Robinson also out for rest, Devin Carter out with right wrist sprain",
+   "summary": "セルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米金曜（日本時間2日土曜）のジャズ戦を欠場することが確定した（NBA公式インジャリーレポート米東部時間1月1日午後2時15分版）。両選手は当初、出場微妙（クエスチョナブル）として掲載されていた。デビン・カーターも右手首の捻挫で出場困難（ダウトフル）から欠場へ格下げされた。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Boston Celtics forward Jayson Tatum and center Mitchell Robinson were ruled out for Friday's game at the Jazz (Saturday JST) for rest, according to the NBA's official injury report (2:15 p.m. ET edition, Jan. 1). Both had initially been listed as questionable. Devin Carter was also downgraded from doubtful to out with a right wrist sprain. No return outlook was given in the report.",
+   "roomHeads": {
+    "BOS": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で欠場へ／ミッチェル・ロビンソンも休養で欠場、デビン・カーターは右手首捻挫で欠場"
+   },
+   "roomHeadsEn": {
+    "BOS": "Jayson Tatum out Friday at Jazz for rest; Mitchell Robinson also out for rest, Devin Carter out with right wrist sprain"
+   }
+  },
+  {
    "id": "gh-20270102-rss-suns-notes-booker-bouyea-murray-hoopsrumors",
    "level": "rumor",
    "provisional": true,
@@ -437,32 +463,6 @@ window.NBA_FEED = {
    "minor": true,
    "summary": "ナゲッツの八村塁は体調不良のため1日（金）ティンバーウルブズ戦も欠場し、欠場は4試合連続となった。AP通信は試合記事で、八村が週末に復帰する見込みだと伝えた。ナゲッツの次の試合は米土曜（日本時間3日日曜）の本拠地ニックス戦で、具体的な復帰戦は示されていない。",
    "summaryEn": "Denver Nuggets forward Rui Hachimura missed Thursday's game against the Timberwolves (Friday JST) with an illness, his fourth straight absence. The Associated Press reported in its game story that Hachimura is expected back this weekend. Denver next hosts the Knicks on Saturday (Sunday JST), and no specific return game was given."
-  },
-  {
-   "level": "official",
-   "date": "2027-01-01",
-   "time": "09:15",
-   "ts": "2027-01-01T09:15:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf",
-   "reporter": "",
-   "category": "怪我",
-   "top": true,
-   "minor": false,
-   "teams": [
-    "BOS"
-   ],
-   "id": "gh-20270101-jayson-tatum-questionable-jazz-rest-robinson-carter",
-   "headline": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で出場微妙に／ミッチェル・ロビンソンも休養で出場微妙、デビン・カーターは右手首捻挫で出場困難",
-   "headlineEn": "Jayson Tatum questionable Friday at Jazz for rest; Mitchell Robinson also questionable for rest, Devin Carter doubtful with right wrist sprain",
-   "summary": "セルティックスのジェイソン・テイタムとミッチェル・ロビンソンは、休養のため米金曜（日本時間2日土曜）のジャズ戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月31日午後7時15分版）。デビン・カーターは右手首の捻挫で出場困難（ダウトフル）として掲載された。復帰の見通しはレポートに示されていない。",
-   "summaryEn": "Boston Celtics forward Jayson Tatum and center Mitchell Robinson were newly listed as questionable for Friday's game at the Jazz (Saturday JST) for rest, according to the NBA's official injury report (7:15 p.m. ET edition, Dec. 31). Devin Carter was listed as doubtful with a right wrist sprain. No return outlook was given in the report.",
-   "roomHeads": {
-    "BOS": "ジェイソン・テイタム、2日（土）ジャズ戦は休養で出場微妙に／ミッチェル・ロビンソンも休養で出場微妙、デビン・カーターは右手首捻挫で出場困難"
-   },
-   "roomHeadsEn": {
-    "BOS": "Jayson Tatum questionable Friday at Jazz for rest; Mitchell Robinson also questionable for rest, Devin Carter doubtful with right wrist sprain"
-   }
   },
   {
    "level": "official",
@@ -4287,6 +4287,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T04:05:55+09:00",
+ "updatedAt": "2027-01-02T04:24:01+09:00",
  "version": 1
 };
