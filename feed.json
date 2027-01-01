@@ -1,6 +1,26 @@
 {
  "articles": [
   {
+   "id": "gh-20270102-rss-suns-notes-booker-bouyea-murray-hoopsrumors",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "PHX"
+   ],
+   "headline": "デビン・ブッカー、12月平均30.7点で月間MVP候補に　ジャマリー・ブーイェアの起用とデジョンテ・マレーの適応も",
+   "headlineEn": "Devin Booker a Player of the Month candidate after averaging 30.7 in December; Bouyea's role and Dejounte Murray's adjustment also noted",
+   "date": "2027-01-02",
+   "time": "04:00",
+   "ts": "2027-01-02T04:00:25+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2027/01/suns-notes-booker-bouyea-flagrant-foul-murray.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "デビン・ブッカーは12月に平均30.7点を記録し、直近10試合で8勝のサンズを牽引して西カンファレンス月間MVPの有力候補となっている。今季全34試合に出場し平均27.4点・5.1アシスト。ジャマリー・ブーイェアはニックス戦で19分16点とベンチから活躍し、ジョーダン・オットHCは出場時間が不安定でも準備を続ける姿勢を評価した。先月ペリカンズから加入したデジョンテ・マレーは最初の11試合で苦戦しており、新しいチームへの適応は過程だと語った。",
+   "summaryEn": "Devin Booker averaged 30.7 points in December while leading Phoenix to eight wins in its last 10 games, making him a strong Western Conference Player of the Month candidate. He has played all 34 games this season, averaging 27.4 points and 5.1 assists. Jamaree Bouyea scored 16 points in 19 minutes off the bench against New York, with coach Jordan Ott praising his readiness despite inconsistent minutes. Dejounte Murray, acquired from New Orleans last month, has struggled in his first 11 games and said adjusting to his new team is a process."
+  },
+  {
    "level": "official",
    "date": "2027-01-02",
    "time": "04:00",
@@ -4267,6 +4287,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T04:04:04+09:00",
+ "updatedAt": "2027-01-02T04:05:55+09:00",
  "version": 1
 }
