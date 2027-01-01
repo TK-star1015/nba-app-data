@@ -1,6 +1,25 @@
 {
   "articles": [
     {
+      "id": "gh-20270102-banchero-wagner-expected-return-next-week",
+      "level": "reported",
+      "teams": [
+        "ORL"
+      ],
+      "headline": "パオロ・バンケロとフランツ・ワグナー、来週のホーム3連戦のどこかで復帰見込み",
+      "headlineEn": "Paolo Banchero and Franz Wagner expected to return sometime during next week’s three-game homestand",
+      "date": "2027-01-02",
+      "time": "07:19",
+      "ts": "2027-01-02T07:19:04+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2027/01/magics-banchero-wagner-reportedly-expected-to-return-next-week.html",
+      "reporter": "Chris Denari",
+      "category": "怪我",
+      "top": false,
+      "summary": "マジックのパオロ・バンケロとフランツ・ワグナーは、来週のホーム3連戦（日本時間4日グリズリーズ戦、6日クリッパーズ戦、8日キャバリアーズ戦）のどこかで復帰が見込まれると、ペイサーズの実況アナウンサー、クリス・デナーリ氏がマジック対ペイサーズ戦前に伝えた。バンケロは右足首の高位捻挫で10月下旬から、ワグナーは左足首の捻挫で12月中旬から離脱している。",
+      "summaryEn": "Magic forwards Paolo Banchero and Franz Wagner are expected to return at some point during next week’s three-game homestand against Memphis (Jan. 3), the Clippers (Jan. 5) and Cleveland (Jan. 7), Pacers play-by-play announcer Chris Denari said before Thursday’s Magic-Pacers game. Banchero has been sidelined since late October with a high right ankle sprain, while Wagner has been out since mid-December with a left ankle sprain."
+    },
+    {
       "level": "official",
       "date": "2027-01-02",
       "time": "07:00",
@@ -4165,6 +4184,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-02T07:06:19+09:00",
+  "updatedAt": "2027-01-02T07:26:05+09:00",
   "version": 1
 }
