@@ -4201,8 +4201,14 @@
    "reporter": "Chris Haynes",
    "category": "話題",
    "top": false,
-   "summary": "サンズのデビン・ブッカーが76ersのVJ・エッジコムに犯したハードファウルは、フラグラント1からフラグラント2へ格上げされると、クリス・ヘインズ記者がリーグ関係者の話として伝えた。エッジコムはそのプレーで背中から落下して途中退場し、背中のX線検査は陰性だった。",
-   "summaryEn": "The hard foul Phoenix Suns star Devin Booker committed on Philadelphia 76ers guard VJ Edgecombe will be upgraded from a Flagrant 1 to a Flagrant 2, Chris Haynes reports, citing league sources. Edgecombe landed hard on his back on the play and left the game; X-rays on his back came back negative."
+   "summary": "サンズのデビン・ブッカーが76ersのVJ・エッジコムに犯したハードファウルは、フラグラント1からフラグラント2へ格上げされると、クリス・ヘインズ記者がリーグ関係者の話として伝えた。エッジコムはそのプレーで背中から落下して途中退場し、背中のX線検査は陰性だった。ブッカーへの出場停止処分はなく、今季のフラグラント・ポイントに2点が加算される（6点到達で出場停止）とヘインズ記者が続報した。",
+   "summaryEn": "The hard foul Phoenix Suns star Devin Booker committed on Philadelphia 76ers guard VJ Edgecombe will be upgraded from a Flagrant 1 to a Flagrant 2, Chris Haynes reports, citing league sources. Edgecombe landed hard on his back on the play and left the game; X-rays on his back came back negative. Booker will not be suspended, but two points will be added to his season flagrant-point total, with players suspended upon reaching six points, Haynes added.",
+   "related": [
+    {
+     "label": "HoopsHype",
+     "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/31/devin-booker-phoenix-suns-suspension-two-points-added-season-count-player/93442822007/"
+    }
+   ]
   }
  ],
  "retracted": [
@@ -4263,6 +4269,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T09:03:55+09:00",
+ "updatedAt": "2027-01-01T09:12:00+09:00",
  "version": 1
 }
