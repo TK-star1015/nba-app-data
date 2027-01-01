@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-01",
+   "time": "09:00",
+   "ts": "2027-01-01T09:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_00PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": true,
+   "minor": false,
+   "teams": [
+    "NYK"
+   ],
+   "id": "gh-20270101-jalen-brunson-available-suns-right-cervical-compression",
+   "headline": "ジェイレン・ブランソン、1日（金）サンズ戦は出場可能へ格上げ　右頸部の圧迫",
+   "headlineEn": "Jalen Brunson upgraded to available Thursday at Suns with right cervical compression",
+   "summary": "ニックスのジェイレン・ブランソンは、右頸部の圧迫のため米木曜（日本時間1日金曜）のサンズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月31日午後7時版）。これによりブランソンは同戦に出場できる見通しとなった。",
+   "summaryEn": "New York Knicks guard Jalen Brunson was upgraded from questionable to available for Thursday's game at the Suns (Friday JST) with right cervical compression, according to the NBA's official injury report (7 p.m. ET edition, Dec. 31). Brunson is now cleared to play in the game.",
+   "roomHeads": {
+    "NYK": "ジェイレン・ブランソン、1日（金）サンズ戦は出場可能へ格上げ　右頸部の圧迫"
+   },
+   "roomHeadsEn": {
+    "NYK": "Jalen Brunson upgraded to available Thursday at Suns with right cervical compression"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
    "time": "08:30",
    "ts": "2027-01-01T08:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4237,6 +4263,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T08:55:00+09:00",
+ "updatedAt": "2027-01-01T09:03:55+09:00",
  "version": 1
 }
