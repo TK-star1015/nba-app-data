@@ -1,6 +1,29 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270101-rss-espn-seven-questions-2027",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "SAS",
+        "DAL",
+        "PHI",
+        "BOS"
+      ],
+      "headline": "2027年のNBAを左右する7つの疑問　ウェンバンヤマの頂点到達とフラッグの追走、セルティックスの壁",
+      "headlineEn": "Seven big questions that will shape the NBA season in 2027",
+      "date": "2027-01-01",
+      "time": "22:11",
+      "ts": "2027-01-01T22:11:58+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNは2027年のNBAシーズンを左右する7つの疑問を挙げた。ビクター・ウェンバンヤマのリーグ頂点への到達はほぼ完了しつつある一方、クーパー・フラッグが急速に迫っているとし、ボストン・セルティックスがその前に立ちはだかるかも焦点に挙げた。展望・分析記事のため仮分類で掲載する。",
+      "summaryEn": "ESPN lists seven big questions that will shape the NBA season in 2027. Victor Wembanyama's rise to the top of the league is nearly complete, but Cooper Flagg is coming up fast, and whether the Boston Celtics will stand in the way is also in focus. This is an outlook and analysis piece, carried as provisional."
+    },
+    {
       "id": "gh-20270101-rss-cooper-flagg-skeptics-yahoo",
       "level": "rumor",
       "provisional": true,
@@ -1042,6 +1065,59 @@ window.NBA_FEED = {
       "sourceName": "New York Post",
       "url": "https://nypost.com/2026/12/31/sports/luka-doncic-new-years-hype-video-send-chills-lakers-fans-spines/",
       "genre": "ほのぼの",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-maxey-booker-laugh-explain",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "PHX"
+      ],
+      "headline": "タイリース・マキシー、VJ・エッジコムへの悪質ファウル直後にデビン・ブッカーと談笑して炎上　「リアルタイムでは悪いファウルだと思わなかった」",
+      "headlineEn": "Tyrese Maxey explains laughing with Devin Booker after hard foul on VJ Edgecombe: 'In real time I didn't think the foul was bad'",
+      "summary": "サンズ戦でVJ・エッジコムがデビン・ブッカーのハードファウル（後にフラグラント2へ格上げ）で倒れた直後、タイリース・マキシーがブッカーと笑いながら話す姿がファンの反発を招いた。マキシーはXで「リアルタイムでは悪いファウルだと思わなかった。VJが倒れたことに反応しただけ。意図的だと分かっていたら同じように守っていた」と弁明した。",
+      "summaryEn": "Fans were upset to see Tyrese Maxey chatting and laughing with Devin Booker right after Booker committed a hard foul on VJ Edgecombe, later upgraded to a Flagrant 2. Maxey explained on X that in real time he did not think the foul was bad and was reacting to Edgecombe falling, adding he would have stood up for his teammate had he thought it was intentional.",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T19:59:50+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/tyrese_maxey_explains_laughing_with_devin_booker_after_foul_on_vj_edgecombe/s1_17664_44785375",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-dinwiddie-kuzma-not-serious",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "MIL"
+      ],
+      "headline": "スペンサー・ディンウィディー、元同僚カイル・クーズマを再び酷評　「真剣な選手じゃない。自分の数字と金のためだけにやっていた」",
+      "headlineEn": "Spencer Dinwiddie takes fresh shots at Kyle Kuzma: 'He's not a serious player'",
+      "summary": "スペンサー・ディンウィディーはポッドキャストで、ウィザーズ時代の同僚カイル・クーズマとの確執を蒸し返し、クーズマがチームより自分の数字と次の契約を優先していたと主張した。「監督に、もっとシュートを打たせてくれと言いに行っていた。真剣な選手じゃない。チームのためではなく、シュートを打って金を稼ぐためだけにやっていた」と語った。",
+      "summaryEn": "Spencer Dinwiddie revisited his long-running beef with former Wizards teammate Kyle Kuzma on a podcast, accusing Kuzma of prioritizing his own numbers and next contract over the team. 'He's not a serious player,' Dinwiddie said. 'He's not really trying to do this for the sake of the unit. He's doing it just so he can get some shots off and get his money.'",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T06:10:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/spencer_dinwiddie_takes_fresh_shots_at_kyle_kuzma_hes_not_a_serious_player/s1_17038_44783881",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-pierce-draymond-revenge",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ポール・ピアース、約10年越しにドレイモンド・グリーンへ仕返し　「おいドレイモンド、そんなに愛されてなかったな」",
+      "headlineEn": "Paul Pierce gets revenge on Draymond Green after nearly 10 years: 'Hey Draymond, they didn't love you like that'",
+      "summary": "アンソニー・デイビス獲得に伴うドレイモンド・グリーンの放出報道を受け、ポール・ピアースがXで「おいドレイモンド、そんなに愛されてなかったな」と投稿した。2017年にグリーンから「お前はそんなに愛されてない。引退ツアーなんてない」と挑発された一言を、約10年越しにそのまま返した形で、その後ピアースは「バイアウトしてセルティックスに来い」と勧誘までしている。",
+      "summaryEn": "After reports of Draymond Green being moved in the Anthony Davis deal, Paul Pierce posted on X: 'Hey Draymond, they didn't love you like that' — turning Green's own 2017 trash talk ('They don't love you like that. You ain't getting no farewell tour') back on him nearly ten years later. Pierce later added: 'Get a buyout and come to the Celtics.'",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T02:23:50+09:00",
+      "sourceName": "Dunkest",
+      "url": "https://www.dunkest.com/en/nba/news/253398/paul-pierce-gets-his-sweet-revenge-on-draymond-green/amp",
+      "genre": "ドロドロ",
       "top": false
     },
     {
@@ -2167,131 +2243,6 @@ window.NBA_FEED = {
       "url": "https://nypost.com/2026/12/30/sports/mike-brown-completely-loses-it-in-first-ejection-as-knicks-head-coach/",
       "genre": "舞台裏",
       "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-glen-davis-lakers-car",
-      "level": "gossip",
-      "teams": [
-        "BOS",
-        "LAL"
-      ],
-      "headline": "元セルティックスのグレン・デイビス、レイカーズカラーのロールス・ロイスに「唾を吐きたい。レイカーズは我慢できない」",
-      "headlineEn": "Ex-Celtics big man Glen Davis rips Lakers-themed Rolls-Royce: 'I wanna spit on it'",
-      "summary": "NBAコートを離れて11年になる元セルティックスのグレン・デイビスが、ロサンゼルスを歩く動画でレイカーズカラーにラッピングされたロールス・ロイスを見つけ、「この車が好きか分からない。唾を吐きたい」「レイカーズは我慢できない」とまくし立てた。動画の終盤にはショッピングプラザの周囲の人々に車の持ち主を尋ね回った。",
-      "summaryEn": "Glen Davis, 11 years removed from an NBA court, posted a video walking around Los Angeles where he found a Rolls-Royce wrapped in Lakers colors and said he wanted to spit on it, adding he can't stand the Lakers. Near the end he asked spectators in a shopping plaza whose car it was.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T12:52:58+09:00",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/glen-big-baby-davis-social-media-video-lakers-fan-car/",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-tony-durant-shumpert-beef",
-      "level": "gossip",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ケビン・デュラントの兄トニー、イマン・シャンパートの批判に反撃　「こいつら金が欲しいのか」",
-      "headlineEn": "Kevin Durant's brother Tony claps back at Iman Shumpert amid feud over Warriors move",
-      "summary": "イマン・シャンパートが自身のポッドキャストで、ケビン・デュラントの2016年ウォリアーズ移籍を改めて批判し「お前の指輪を尊敬していない」と言い放った。これにデュラントの兄トニーがインスタグラムで反応し、シャンパートらを「金が欲しいのか」と挑発、舌戦は家族を巻き込む形に広がっている。",
-      "summaryEn": "Iman Shumpert again blasted Kevin Durant's 2016 move to the Warriors on his podcast, saying he doesn't respect Durant's ring. Durant's brother Tony responded on Instagram, suggesting Shumpert and others need money, widening the feud to family.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T08:59:45+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-these-ni-az-need-paper-something-kevin-durant-s-brother-isn-t-holding-back-after-iman-shumpert-s-latest-beef-sparks-controversy",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261230-karim-lopez-hamstring-surgery",
-      "level": "reported",
-      "teams": [
-        "MEM"
-      ],
-      "headline": "カリム・ロペス、ハムストリング手術へ　復帰時期未定、Gリーグ戦で重度の損傷",
-      "headlineEn": "Karim Lopez to undergo hamstring surgery, out indefinitely after high-grade injury in G League game",
-      "date": "2026-12-30",
-      "time": "15:13",
-      "ts": "2026-12-30T15:13:59+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/karim-lopez-to-undergo-hamstring-surgery.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "グリズリーズの新人カリム・ロペスは12月9日のGリーグ傘下メンフィス・ハッスルの試合で重度のハムストリング損傷を負い、2週間の経過観察を経て手術を受けることになったとチームが発表した。復帰時期は未定。2026年ドラフト21位指名の19歳で、今季グリズリーズでは21分出場し、ハッスルでは8試合で平均16.6得点8.6リバウンドを記録している。",
-      "summaryEn": "Grizzlies rookie Karim Lopez sustained a high-grade hamstring injury in a December 9 game with Memphis' G League affiliate, the Memphis Hustle, and after a two-week observation period he and the team decided on surgery, the team announced. He is out indefinitely. The 19-year-old, the No. 21 pick in the 2026 draft, has played 21 minutes for Memphis this season and averaged 16.6 points and 8.6 rebounds in eight games for the Hustle."
-    },
-    {
-      "id": "gh-20261230-gabe-vincent-knee-will-not-return-76ers",
-      "level": "reported",
-      "teams": [
-        "SAC"
-      ],
-      "headline": "ゲイブ・ビンセント、膝の負傷で76ers戦に戻らず　前半7分出場で途中退場、診断は未発表",
-      "headlineEn": "Gabe Vincent will not return vs. 76ers with knee injury after exiting in first half; diagnosis not yet announced",
-      "date": "2026-12-30",
-      "time": "13:13",
-      "ts": "2026-12-30T13:13:32+09:00",
-      "sourceName": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/gabe-vincent-knee-will-not-return-vs-76ers",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "キングスのゲイブ・ビンセントは膝の負傷により、76ers戦に戻らないとNBC Sportsが伝えた。ビンセントは前半に7分出場した後、早々に退場した。診断や離脱期間は発表されていない。",
-      "summaryEn": "Kings guard Gabe Vincent will not return to Tuesday's game against the 76ers due to a knee injury, NBC Sports reports. Vincent played seven minutes in the first half before his early exit. No diagnosis or absence timeline has been announced."
-    },
-    {
-      "id": "gh-20261230-cooper-flagg-right-arm-injury-heat",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "クーパー・フラッグ、ヒート戦終盤に右腕を負傷してロッカールームへ　39得点11リバウンド10アシストのトリプルダブル直後、診断は未発表",
-      "headlineEn": "Cooper Flagg injures right arm late vs. Heat, heads to locker room after 39-point triple-double; no diagnosis yet",
-      "date": "2026-12-30",
-      "time": "12:51",
-      "ts": "2026-12-30T12:51:48+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-injured-dallas-mavericks-035148005.html",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "summary": "クーパー・フラッグは30日（水）のヒート戦第4クォーター終盤、ルーズボールに飛び込んだ際にデイビオン・ミッチェルに右前腕付近を誤って蹴られ、右腕を負傷した。一度はプレーを続けたが痛みで腕を押さえ、ベンチで評価を受けた後、残り約1分を待たずにロッカールームへ下がった。診断や離脱期間はまだ発表されていない。",
-      "summaryEn": "Cooper Flagg injured his right arm late in the fourth quarter against Miami on Wednesday after diving for a loose ball and being inadvertently kicked near his right forearm by Davion Mitchell. He briefly stayed in, then grimaced while grabbing his arm, was evaluated on the bench and headed to the locker room for the final minute. No diagnosis or timeline has been announced yet.",
-      "related": [
-        {
-          "label": "USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nba/mavericks/2026/12/29/cooper-flagg-injury-update-mavericks-heat/93419211007/"
-        }
-      ]
-    },
-    {
-      "id": "gh-20261230-wizards-hope-keep-draymond-green-fischer",
-      "level": "rumor",
-      "teams": [
-        "WAS",
-        "GSW"
-      ],
-      "headline": "ウィザーズ、複数チーム取引がまとまらなければドレイモンド・グリーンの残留を希望とフィッシャー記者",
-      "headlineEn": "Wizards hope to keep Draymond Green if multi-team trade doesn't materialize, per Jake Fischer",
-      "date": "2026-12-30",
-      "time": "12:34",
-      "ts": "2026-12-30T12:34:32+09:00",
-      "sourceName": "Bluesky",
-      "url": "https://bsky.app/profile/jakelfischer.bsky.social/post/3n5uaewl47k2r",
-      "reporter": "Jake Fischer",
-      "category": "トレード",
-      "top": false,
-      "summary": "The Stein LineのJake Fischer記者は、アンソニー・デイビス取引でウィザーズへ向かうドレイモンド・グリーンについて、今後1日程度でウィザーズにより大きな価値をもたらす複数チーム取引がまとまらなければ、ウィザーズは実際にはグリーンをワシントンに残すことを希望していると聞いていると伝えた。最終的な行き先はまだ決まっておらず、これは取引拡大が成立しなかった場合の方針として報じられたものである。Hoops Rumorsによると、ウィザーズはアレックス・サー、ビラル・クリバリー、キーショーン・ジョージら若手の守備の有望株にとってグリーンが良いメンターになると考えているという。",
-      "summaryEn": "Jake Fischer of The Stein Line reports he is told that if a multi-team trade netting greater value for the Wizards does not materialize over the next day or so, Washington actually hopes to keep Draymond Green, who is headed to the Wizards in the Anthony Davis deal, in the nation's capital. Green's final destination remains undecided, and this is reported as Washington's preference if an expanded deal does not come together. Hoops Rumors adds that Washington believes Green could be a helpful mentor to its young core, including defensive prospects Alex Sarr, Bilal Coulibaly and Kyshawn George.",
-      "related": [
-        {
-          "label": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/wizards-could-retain-draymond-green-if-no-trade-emerges.html"
-        }
-      ]
     },
     {
       "level": "official",
@@ -4019,82 +3970,6 @@ window.NBA_FEED = {
       "ts": "2026-11-17T01:02:14+09:00",
       "url": "https://boardroom.tv/jayson-tatum-cover-story/",
       "video": "https://www.youtube.com/watch?v=FgZUNAN1zRQ"
-    },
-    {
-      "id": "gh-20270101-rss-espn-seven-questions-2027",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "SAS",
-        "DAL",
-        "PHI",
-        "BOS"
-      ],
-      "headline": "2027年のNBAを左右する7つの疑問　ウェンバンヤマの頂点到達とフラッグの追走、セルティックスの壁",
-      "headlineEn": "Seven big questions that will shape the NBA season in 2027",
-      "date": "2027-01-01",
-      "time": "22:11",
-      "ts": "2027-01-01T22:11:58+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "ESPNは2027年のNBAシーズンを左右する7つの疑問を挙げた。ビクター・ウェンバンヤマのリーグ頂点への到達はほぼ完了しつつある一方、クーパー・フラッグが急速に迫っているとし、ボストン・セルティックスがその前に立ちはだかるかも焦点に挙げた。展望・分析記事のため仮分類で掲載する。",
-      "summaryEn": "ESPN lists seven big questions that will shape the NBA season in 2027. Victor Wembanyama's rise to the top of the league is nearly complete, but Cooper Flagg is coming up fast, and whether the Boston Celtics will stand in the way is also in focus. This is an outlook and analysis piece, carried as provisional."
-    },
-    {
-      "id": "gh-20270101-gossip-maxey-booker-laugh-explain",
-      "level": "gossip",
-      "teams": [
-        "PHI",
-        "PHX"
-      ],
-      "headline": "タイリース・マキシー、VJ・エッジコムへの悪質ファウル直後にデビン・ブッカーと談笑して炎上　「リアルタイムでは悪いファウルだと思わなかった」",
-      "headlineEn": "Tyrese Maxey explains laughing with Devin Booker after hard foul on VJ Edgecombe: 'In real time I didn't think the foul was bad'",
-      "summary": "サンズ戦でVJ・エッジコムがデビン・ブッカーのハードファウル（後にフラグラント2へ格上げ）で倒れた直後、タイリース・マキシーがブッカーと笑いながら話す姿がファンの反発を招いた。マキシーはXで「リアルタイムでは悪いファウルだと思わなかった。VJが倒れたことに反応しただけ。意図的だと分かっていたら同じように守っていた」と弁明した。",
-      "summaryEn": "Fans were upset to see Tyrese Maxey chatting and laughing with Devin Booker right after Booker committed a hard foul on VJ Edgecombe, later upgraded to a Flagrant 2. Maxey explained on X that in real time he did not think the foul was bad and was reacting to Edgecombe falling, adding he would have stood up for his teammate had he thought it was intentional.",
-      "date": "2027-01-01",
-      "ts": "2027-01-01T19:59:50+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/tyrese_maxey_explains_laughing_with_devin_booker_after_foul_on_vj_edgecombe/s1_17664_44785375",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-dinwiddie-kuzma-not-serious",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "MIL"
-      ],
-      "headline": "スペンサー・ディンウィディー、元同僚カイル・クーズマを再び酷評　「真剣な選手じゃない。自分の数字と金のためだけにやっていた」",
-      "headlineEn": "Spencer Dinwiddie takes fresh shots at Kyle Kuzma: 'He's not a serious player'",
-      "summary": "スペンサー・ディンウィディーはポッドキャストで、ウィザーズ時代の同僚カイル・クーズマとの確執を蒸し返し、クーズマがチームより自分の数字と次の契約を優先していたと主張した。「監督に、もっとシュートを打たせてくれと言いに行っていた。真剣な選手じゃない。チームのためではなく、シュートを打って金を稼ぐためだけにやっていた」と語った。",
-      "summaryEn": "Spencer Dinwiddie revisited his long-running beef with former Wizards teammate Kyle Kuzma on a podcast, accusing Kuzma of prioritizing his own numbers and next contract over the team. 'He's not a serious player,' Dinwiddie said. 'He's not really trying to do this for the sake of the unit. He's doing it just so he can get some shots off and get his money.'",
-      "date": "2027-01-01",
-      "ts": "2027-01-01T06:10:09+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/spencer_dinwiddie_takes_fresh_shots_at_kyle_kuzma_hes_not_a_serious_player/s1_17038_44783881",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-pierce-draymond-revenge",
-      "level": "gossip",
-      "teams": [
-        "GSW"
-      ],
-      "headline": "ポール・ピアース、約10年越しにドレイモンド・グリーンへ仕返し　「おいドレイモンド、そんなに愛されてなかったな」",
-      "headlineEn": "Paul Pierce gets revenge on Draymond Green after nearly 10 years: 'Hey Draymond, they didn't love you like that'",
-      "summary": "アンソニー・デイビス獲得に伴うドレイモンド・グリーンの放出報道を受け、ポール・ピアースがXで「おいドレイモンド、そんなに愛されてなかったな」と投稿した。2017年にグリーンから「お前はそんなに愛されてない。引退ツアーなんてない」と挑発された一言を、約10年越しにそのまま返した形で、その後ピアースは「バイアウトしてセルティックスに来い」と勧誘までしている。",
-      "summaryEn": "After reports of Draymond Green being moved in the Anthony Davis deal, Paul Pierce posted on X: 'Hey Draymond, they didn't love you like that' — turning Green's own 2017 trash talk ('They don't love you like that. You ain't getting no farewell tour') back on him nearly ten years later. Pierce later added: 'Get a buyout and come to the Celtics.'",
-      "date": "2027-01-01",
-      "ts": "2027-01-01T02:23:50+09:00",
-      "sourceName": "Dunkest",
-      "url": "https://www.dunkest.com/en/nba/news/253398/paul-pierce-gets-his-sweet-revenge-on-draymond-green/amp",
-      "genre": "ドロドロ",
-      "top": false
     }
   ],
   "retracted": [
@@ -4157,5 +4032,4 @@ window.NBA_FEED = {
   ],
   "updatedAt": "2027-01-01T23:23:02+09:00",
   "version": 1
-}
-;
+};
