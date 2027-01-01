@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T04:15:00+09:00",
- "edition": "2027-01-01_02_15PM",
+ "updatedAt": "2027-01-02T06:00:00+09:00",
+ "edition": "2027-01-01_04_00PM",
  "teams": {
   "SAS": [
    {
@@ -83,17 +83,9 @@
     "outlookEn": "Yet to play this season with a left hip injury; expected back around Jan. 5 (ESPN estimate)"
    },
    {
-    "name": "アレックス・サール",
-    "nameEn": "Alex Sarr",
-    "status": "Questionable",
-    "reason": "Right Thumb Sprain",
-    "reasonJa": "右親指の捻挫",
-    "lastSeen": "2027-01-02"
-   },
-   {
     "name": "ウィル・ライリー",
     "nameEn": "Will Riley",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Migraine",
     "reasonJa": "偏頭痛",
     "lastSeen": "2027-01-02"
