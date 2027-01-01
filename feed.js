@@ -3,6 +3,32 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "04:00",
+   "ts": "2027-01-02T04:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_02_00PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "MIL"
+   ],
+   "id": "gh-20270102-rollins-questionable-76ers-jaquez-kuzma-turner-out",
+   "headline": "ライアン・ロリンズ、2日（土）76ers戦は腰椎のけいれんで出場微妙　前戦欠場から格上げ、ハケスJr.／クーズマ／ターナーは欠場継続",
+   "headlineEn": "Ryan Rollins questionable Friday vs. 76ers with lumbar spine spasm after missing previous game; Jaquez Jr., Kuzma and Turner remain out",
+   "summary": "バックスのライアン・ロリンズは腰椎のけいれんのため、米金曜（日本時間2日土曜）の76ers戦について出場微妙（クエスチョナブル）として掲載された（NBA公式インジャリーレポート米東部時間1月1日午後2時版）。ロリンズは前戦のホークス戦を同じ症状で欠場しており、次戦に向けて格上げされた。ハイメ・ハケスJr.（左足首の滑膜炎）、カイル・クーズマ（右外腹斜筋の肉離れ）、マイルズ・ターナー（右内側側副靭帯の捻挫）は同戦も欠場として掲載された。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Milwaukee Bucks guard Ryan Rollins was listed as questionable for Friday's game against the 76ers (Saturday JST) with a lumbar spine spasm, according to the NBA's official injury report (2:00 p.m. ET edition, Jan. 1). Rollins missed the previous game against the Hawks with the same issue and was upgraded for the next game. Jaime Jaquez Jr. (left ankle synovitis), Kyle Kuzma (right external oblique muscle strain) and Myles Turner (right MCL sprain) were also listed out. No return outlook was given in the report.",
+   "roomHeads": {
+    "MIL": "ライアン・ロリンズ、2日（土）76ers戦は腰椎のけいれんで出場微妙　前戦欠場から格上げ、ハケスJr.／クーズマ／ターナーは欠場継続"
+   },
+   "roomHeadsEn": {
+    "MIL": "Ryan Rollins questionable Friday vs. 76ers with lumbar spine spasm after missing previous game; Jaquez Jr., Kuzma and Turner remain out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "03:00",
    "ts": "2027-01-02T03:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4241,6 +4267,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T03:09:01+09:00",
+ "updatedAt": "2027-01-02T04:04:04+09:00",
  "version": 1
 };
