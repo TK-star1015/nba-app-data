@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T08:30:00+09:00",
- "edition": "2027-01-01_06_30PM",
+ "updatedAt": "2027-01-02T08:45:00+09:00",
+ "edition": "2027-01-01_06_45PM",
  "teams": {
   "SAS": [
    {
@@ -599,6 +599,48 @@
     "outlookEn": "Has progressed from individual work to practicing with the Hornets while recovering from a left hamstring strain; expected back around Jan. 7 (ESPN estimate, reported Dec. 29)"
    }
   ],
+  "NYK": [
+   {
+    "name": "ジョーダン・クラークソン",
+    "nameEn": "Jordan Clarkson",
+    "status": "Out",
+    "reason": "Right Foot Soreness",
+    "reasonJa": "右足の痛み",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "マイルズ・マクブライド",
+    "nameEn": "Miles McBride",
+    "status": "Out",
+    "reason": "Left Athletic Pubalgia",
+    "reasonJa": "左運動性恥骨痛",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "モハメド・ディアワラ",
+    "nameEn": "Mohamed Diawara",
+    "status": "Out",
+    "reason": "Left Calf Strain",
+    "reasonJa": "左ふくらはぎの肉離れ",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ランドリー・シャメット",
+    "nameEn": "Landry Shamet",
+    "status": "Doubtful",
+    "reason": "Right Shoulder Soreness",
+    "reasonJa": "右肩の痛み",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "OG・アヌノビー",
+    "nameEn": "OG Anunoby",
+    "status": "Questionable",
+    "reason": "Left Toe Sprain",
+    "reasonJa": "左つま先の捻挫",
+    "lastSeen": "2027-01-02"
+   }
+  ],
   "DEN": [
    {
     "name": "デリック・ジョーンズJr.",
@@ -1024,40 +1066,6 @@
     "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2027-01-01"
-   }
-  ],
-  "NYK": [
-   {
-    "name": "ランドリー・シャメット",
-    "nameEn": "Landry Shamet",
-    "status": "Out",
-    "reason": "Right Calf Injury Recovery",
-    "reasonJa": "右ふくらはぎの負傷（回復中）",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "マイルズ・マクブライド",
-    "nameEn": "Miles McBride",
-    "status": "Out",
-    "reason": "Left Athletic Pubalgia",
-    "reasonJa": "左運動性恥骨痛",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "モハメド・ディアワラ",
-    "nameEn": "Mohamed Diawara",
-    "status": "Out",
-    "reason": "Left Calf Strain",
-    "reasonJa": "左ふくらはぎの肉離れ",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "OG・アヌノビー",
-    "nameEn": "OG Anunoby",
-    "status": "Out",
-    "reason": "Left Toe Sprain",
-    "reasonJa": "左つま先の捻挫",
     "lastSeen": "2027-01-01"
    }
   ],
