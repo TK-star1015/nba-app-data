@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20270101-rss-cooper-flagg-skeptics-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "DAL"
+   ],
+   "headline": "クーパー・フラッグへの評価が一変　ティーグ「最高のアメリカ人選手かも」、シモンズは「リーグ上位3人」と称賛",
+   "headlineEn": "Cooper Flagg skeptics changing their minds as Teague and Simmons praise him as elite",
+   "date": "2027-01-01",
+   "time": "20:29",
+   "ts": "2027-01-01T20:29:00+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/twitter-gold-flagg-skeptics-changing-112900089.html",
+   "reporter": "",
+   "category": "分析",
+   "top": false,
+   "summary": "Yahoo Sports掲載のSB Nation記事は、ドラフト時にクーパー・フラッグを過小評価していた識者の見方が変わっていると伝えた。ジェフ・ティーグは「最高のアメリカ人選手かもしれない」と前言を撤回し、ビル・シモンズは既にリーグ上位3人の選手だと評したという。評価の変化を扱う分析記事のため仮分類で掲載する。",
+   "summaryEn": "An SB Nation piece carried by Yahoo Sports says skeptics who doubted Cooper Flagg at draft time are changing their minds. Jeff Teague reversed himself, saying Flagg might be the best American player, while Bill Simmons now rates him as already a top-three player in the NBA. It is listed as provisional because it is an analysis piece about changing evaluations."
+  },
+  {
    "id": "gh-20270101-jordan-clarkson-wont-return-suns-foot",
    "level": "reported",
    "teams": [
@@ -4059,6 +4079,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T19:24:23+09:00",
+ "updatedAt": "2027-01-01T20:45:47+09:00",
  "version": 1
 };
