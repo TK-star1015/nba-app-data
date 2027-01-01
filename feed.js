@@ -1,6 +1,27 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20270101-rss-max-strus-cavs-gave-up-yahoo",
+   "level": "rumor",
+   "provisional": true,
+   "teams": [
+    "LAC",
+    "CLE"
+   ],
+   "headline": "マックス・ストラス、キャバリアーズ放出に「見捨てられたような気分」　クリーブランド復帰戦で心境",
+   "headlineEn": "Max Strus feels Cavs 'gave up' on him after trade to Clippers",
+   "date": "2027-01-01",
+   "time": "09:04",
+   "ts": "2027-01-01T09:04:58+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/articles/max-strus-feels-cavs-gave-000458754.html",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "クリッパーズのマックス・ストラスは、クリーブランドでの古巣戦後に、夏のトレードでキャバリアーズを離れた心境を語った。組織に全てを捧げたのに「見捨てられたような気分」だとし、3年間プレーオフで積み上げてきたチーム作りが途中で終わったことへの悔しさを示した。心境を伝える記事のため仮分類で掲載する。",
+   "summaryEn": "Clippers forward Max Strus reflected on being traded away from Cleveland after returning to face his former team. He said giving his all to the organization made it feel like the Cavaliers gave up on him and on the team they had been building over three playoff runs. It is listed as provisional because it is a player-reflection piece."
+  },
+  {
    "level": "official",
    "date": "2027-01-01",
    "time": "09:00",
@@ -4184,7 +4205,13 @@ window.NBA_FEED = {
    "category": "話題",
    "top": false,
    "summary": "ウォリアーズのジョー・レイコブ共同オーナーは、アンソニー・デイビスとのトレード成立直後の声明で、ドレイモンド・グリーンの背番号23をいずれチェイス・センターの天井に掲げる日を楽しみにしていると述べた。グリーンはウォリアーズで15シーズンを過ごし、優勝4回を経験した。スティーブ・カーHCも、グリーンは史上最高のディフェンダーの一人として記憶されると語った。",
-   "summaryEn": "Warriors majority owner Joe Lacob said in a statement minutes after the Anthony Davis trade that the team looks forward to the day Draymond Green's No. 23 is raised to the rafters at Chase Center. Green spent 15 seasons with Golden State and won four championships. Coach Steve Kerr said Green will be remembered as one of the greatest defenders in the history of the sport."
+   "summaryEn": "Warriors majority owner Joe Lacob said in a statement minutes after the Anthony Davis trade that the team looks forward to the day Draymond Green's No. 23 is raised to the rafters at Chase Center. Green spent 15 seasons with Golden State and won four championships. Coach Steve Kerr said Green will be remembered as one of the greatest defenders in the history of the sport.",
+   "related": [
+    {
+     "label": "Hoops Rumors",
+     "url": "https://www.hoopsrumors.com/2026/12/warriors-to-retire-draymond-greens-no-23-jersey.html"
+    }
+   ]
   },
   {
    "id": "gh-20270101-devin-booker-flagrant-upgraded-flagrant2-haynes",
@@ -4269,6 +4296,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T09:12:00+09:00",
+ "updatedAt": "2027-01-01T09:21:29+09:00",
  "version": 1
 };
