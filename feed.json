@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "02:30",
+   "ts": "2027-01-02T02:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_12_30PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "HOU"
+   ],
+   "id": "gh-20270102-marcus-smart-questionable-mavericks-illness",
+   "headline": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で出場微妙",
+   "headlineEn": "Marcus Smart questionable Friday vs. Mavericks with illness",
+   "summary": "ロケッツのマーカス・スマートは、体調不良のため米金曜（日本時間2日土曜）のマーベリックス戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間1月1日午後12時30分版）。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Houston Rockets guard Marcus Smart was newly listed as questionable for Friday's game against the Mavericks (Saturday JST) with an illness, according to the NBA's official injury report (12:30 p.m. ET edition, Jan. 1). The report gives no return outlook.",
+   "roomHeads": {
+    "HOU": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で出場微妙"
+   },
+   "roomHeadsEn": {
+    "HOU": "Marcus Smart questionable Friday vs. Mavericks with illness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "02:15",
    "ts": "2027-01-02T02:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4163,6 +4189,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T02:25:28+09:00",
+ "updatedAt": "2027-01-02T02:39:09+09:00",
  "version": 1
 }
