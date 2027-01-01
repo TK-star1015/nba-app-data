@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T04:00:00+09:00",
- "edition": "2027-01-01_02_00PM",
+ "updatedAt": "2027-01-02T04:15:00+09:00",
+ "edition": "2027-01-01_02_15PM",
  "teams": {
   "SAS": [
    {
@@ -503,7 +503,7 @@
    {
     "name": "デビン・カーター",
     "nameEn": "Devin Carter",
-    "status": "Doubtful",
+    "status": "Out",
     "reason": "Right Wrist Sprain",
     "reasonJa": "右手首の捻挫",
     "lastSeen": "2027-01-02"
