@@ -3,6 +3,32 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "08:45",
+   "ts": "2027-01-02T08:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_45PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "NYK"
+   ],
+   "id": "gh-20270102-anunoby-questionable-nuggets-toe-clarkson-out",
+   "headline": "OG・アヌノビー、3日（日）ナゲッツ戦は左足指捻挫で出場微妙／ジョーダン・クラークソンら3人は欠場、ランドリー・シャメットは出場困難",
+   "headlineEn": "OG Anunoby questionable Sunday at Nuggets with left toe sprain; Jordan Clarkson among three Knicks out, Landry Shamet doubtful",
+   "summary": "ニックスのOG・アヌノビーは、左足指の捻挫のため米土曜（日本時間3日日曜）のナゲッツ戦について出場微妙（クエスチョナブル）とされた（NBA公式インジャリーレポート米東部時間1月1日午後6時45分版）。ジョーダン・クラークソン（右足の痛み）、モハメド・ディアワラ（左ふくらはぎの肉離れ）、マイルズ・マクブライド（左側のスポーツヘルニア）は同戦を欠場し、ランドリー・シャメットは右肩の痛みで出場困難（ダウトフル）とされている。クラークソンは前戦のサンズ戦で足の不調により途中退場しており、各選手の復帰の見通しはレポートに示されていない。",
+   "summaryEn": "New York Knicks forward OG Anunoby is questionable for Saturday's game at the Nuggets (Sunday JST) with a left toe sprain, according to the NBA's official injury report (6:45 p.m. ET edition, Jan. 1). Jordan Clarkson (right foot soreness), Mohamed Diawara (left calf strain) and Miles McBride (left athletic pubalgia) are out, while Landry Shamet is doubtful with right shoulder soreness. Clarkson had exited the previous game against the Suns with a foot issue, and no return outlook for the players was given in the report.",
+   "roomHeads": {
+    "NYK": "OG・アヌノビー、3日（日）ナゲッツ戦は左足指捻挫で出場微妙／ジョーダン・クラークソンら3人は欠場、ランドリー・シャメットは出場困難"
+   },
+   "roomHeadsEn": {
+    "NYK": "OG Anunoby questionable Sunday at Nuggets with left toe sprain; Jordan Clarkson among three Knicks out, Landry Shamet doubtful"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "08:30",
    "ts": "2027-01-02T08:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4354,6 +4380,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T08:35:15+09:00",
+ "updatedAt": "2027-01-02T08:50:32+09:00",
  "version": 1
 };
