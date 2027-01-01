@@ -3,6 +3,32 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "03:00",
+   "ts": "2027-01-02T03:00:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_01_00PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "LAC"
+   ],
+   "id": "gh-20270102-beal-garland-out-raptors-clippers-four-out",
+   "headline": "ブラッドリー・ビールとダリウス・ガーランド、2日（土）ラプターズ戦は欠場へ　右膝／左足首の負傷管理、クリッパーズは計4人欠場",
+   "headlineEn": "Bradley Beal and Darius Garland out Friday at Raptors for knee/ankle injury management; four Clippers sidelined",
+   "summary": "クリッパーズのブラッドリー・ビール（右膝の負傷管理）とダリウス・ガーランド（左足首の負傷管理）は、米金曜（日本時間2日土曜）のラプターズ戦を欠場として新たに掲載された（NBA公式インジャリーレポート米東部時間1月1日午後1時版）。ガーランドは前戦のキャバリアーズ戦では左足首の捻挫から出場可能へ格上げされていたが、次戦は欠場となった。ババ・ミラー（体調不良）とジョーダン・ミラー（左回旋腱板手術）も同戦の欠場として掲載され、クリッパーズは計4人が欠場となった。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "LA Clippers guards Bradley Beal (right knee injury management) and Darius Garland (left ankle injury management) were newly listed as out for Friday's game at the Raptors (Saturday JST), according to the NBA's official injury report (1:00 p.m. ET edition, Jan. 1). Garland had been upgraded to available for the previous game against the Cavaliers after a left ankle sprain, but will sit out the next game. Baba Miller (illness) and Jordan Miller (left rotator cuff surgery) were also listed out, leaving four Clippers players sidelined. No return outlook was given in the report.",
+   "roomHeads": {
+    "LAC": "ブラッドリー・ビールとダリウス・ガーランド、2日（土）ラプターズ戦は欠場へ　右膝／左足首の負傷管理、クリッパーズは計4人欠場"
+   },
+   "roomHeadsEn": {
+    "LAC": "Bradley Beal and Darius Garland out Friday at Raptors for knee/ankle injury management; four Clippers sidelined"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "02:45",
    "ts": "2027-01-02T02:45:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4215,6 +4241,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T02:54:52+09:00",
+ "updatedAt": "2027-01-02T03:09:01+09:00",
  "version": 1
 };
