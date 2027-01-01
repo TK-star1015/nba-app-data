@@ -1,6 +1,26 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270101-keegan-murray-ankle-frustrated-doctors",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "キーガン・マレー、左足首の不調にいら立ち　復帰戦後に複数の医師へ相談、シーズンを通した管理が必要かは「分からない」",
+      "headlineEn": "Keegan Murray frustrated by left ankle issue, has consulted multiple doctors; unsure if he must manage it all season",
+      "date": "2027-01-01",
+      "time": "12:34",
+      "ts": "2027-01-01T12:34:33+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/kings-keegan-murray-frustrated-by-ankle-issue.html",
+      "reporter": "James Ham",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "キングスのキーガン・マレーは左足首の関節包炎で6試合を欠場した後、米木曜（日本時間1日金曜）の試合に復帰し、30分で6得点4リバウンド2ブロックを記録した。マイク・ウッドソン暫定HCは出場時間の制限はなかったと述べたが、マレーは試合後、根本原因を探るため執刀医を含む複数の医師に相談していると明かし、シーズンを通して管理が必要かどうかは「分からない」と語った。",
+      "summaryEn": "Sacramento Kings forward Keegan Murray returned Thursday (Friday JST) after missing six games with left ankle capsulitis, recording six points, four rebounds and two blocks in 30 minutes. Interim head coach Mike Woodson said Murray was not on a minutes restriction, but Murray said afterward that he has consulted multiple doctors, including his surgeon, to find the root cause and is unsure whether he will have to manage the issue throughout the season."
+    },
+    {
       "level": "official",
       "date": "2027-01-01",
       "time": "10:15",
@@ -4013,6 +4033,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T11:23:24+09:00",
+  "updatedAt": "2027-01-01T13:05:57+09:00",
   "version": 1
 };
