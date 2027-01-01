@@ -4042,6 +4042,59 @@
       "top": false,
       "summary": "ESPNは2027年のNBAシーズンを左右する7つの疑問を挙げた。ビクター・ウェンバンヤマのリーグ頂点への到達はほぼ完了しつつある一方、クーパー・フラッグが急速に迫っているとし、ボストン・セルティックスがその前に立ちはだかるかも焦点に挙げた。展望・分析記事のため仮分類で掲載する。",
       "summaryEn": "ESPN lists seven big questions that will shape the NBA season in 2027. Victor Wembanyama's rise to the top of the league is nearly complete, but Cooper Flagg is coming up fast, and whether the Boston Celtics will stand in the way is also in focus. This is an outlook and analysis piece, carried as provisional."
+    },
+    {
+      "id": "gh-20270101-gossip-maxey-booker-laugh-explain",
+      "level": "gossip",
+      "teams": [
+        "PHI",
+        "PHX"
+      ],
+      "headline": "タイリース・マキシー、VJ・エッジコムへの悪質ファウル直後にデビン・ブッカーと談笑して炎上　「リアルタイムでは悪いファウルだと思わなかった」",
+      "headlineEn": "Tyrese Maxey explains laughing with Devin Booker after hard foul on VJ Edgecombe: 'In real time I didn't think the foul was bad'",
+      "summary": "サンズ戦でVJ・エッジコムがデビン・ブッカーのハードファウル（後にフラグラント2へ格上げ）で倒れた直後、タイリース・マキシーがブッカーと笑いながら話す姿がファンの反発を招いた。マキシーはXで「リアルタイムでは悪いファウルだと思わなかった。VJが倒れたことに反応しただけ。意図的だと分かっていたら同じように守っていた」と弁明した。",
+      "summaryEn": "Fans were upset to see Tyrese Maxey chatting and laughing with Devin Booker right after Booker committed a hard foul on VJ Edgecombe, later upgraded to a Flagrant 2. Maxey explained on X that in real time he did not think the foul was bad and was reacting to Edgecombe falling, adding he would have stood up for his teammate had he thought it was intentional.",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T19:59:50+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/tyrese_maxey_explains_laughing_with_devin_booker_after_foul_on_vj_edgecombe/s1_17664_44785375",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-dinwiddie-kuzma-not-serious",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "MIL"
+      ],
+      "headline": "スペンサー・ディンウィディー、元同僚カイル・クーズマを再び酷評　「真剣な選手じゃない。自分の数字と金のためだけにやっていた」",
+      "headlineEn": "Spencer Dinwiddie takes fresh shots at Kyle Kuzma: 'He's not a serious player'",
+      "summary": "スペンサー・ディンウィディーはポッドキャストで、ウィザーズ時代の同僚カイル・クーズマとの確執を蒸し返し、クーズマがチームより自分の数字と次の契約を優先していたと主張した。「監督に、もっとシュートを打たせてくれと言いに行っていた。真剣な選手じゃない。チームのためではなく、シュートを打って金を稼ぐためだけにやっていた」と語った。",
+      "summaryEn": "Spencer Dinwiddie revisited his long-running beef with former Wizards teammate Kyle Kuzma on a podcast, accusing Kuzma of prioritizing his own numbers and next contract over the team. 'He's not a serious player,' Dinwiddie said. 'He's not really trying to do this for the sake of the unit. He's doing it just so he can get some shots off and get his money.'",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T06:10:09+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/spencer_dinwiddie_takes_fresh_shots_at_kyle_kuzma_hes_not_a_serious_player/s1_17038_44783881",
+      "genre": "ドロドロ",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-pierce-draymond-revenge",
+      "level": "gossip",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ポール・ピアース、約10年越しにドレイモンド・グリーンへ仕返し　「おいドレイモンド、そんなに愛されてなかったな」",
+      "headlineEn": "Paul Pierce gets revenge on Draymond Green after nearly 10 years: 'Hey Draymond, they didn't love you like that'",
+      "summary": "アンソニー・デイビス獲得に伴うドレイモンド・グリーンの放出報道を受け、ポール・ピアースがXで「おいドレイモンド、そんなに愛されてなかったな」と投稿した。2017年にグリーンから「お前はそんなに愛されてない。引退ツアーなんてない」と挑発された一言を、約10年越しにそのまま返した形で、その後ピアースは「バイアウトしてセルティックスに来い」と勧誘までしている。",
+      "summaryEn": "After reports of Draymond Green being moved in the Anthony Davis deal, Paul Pierce posted on X: 'Hey Draymond, they didn't love you like that' — turning Green's own 2017 trash talk ('They don't love you like that. You ain't getting no farewell tour') back on him nearly ten years later. Pierce later added: 'Get a buyout and come to the Celtics.'",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T02:23:50+09:00",
+      "sourceName": "Dunkest",
+      "url": "https://www.dunkest.com/en/nba/news/253398/paul-pierce-gets-his-sweet-revenge-on-draymond-green/amp",
+      "genre": "ドロドロ",
+      "top": false
     }
   ],
   "retracted": [
@@ -4102,6 +4155,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T22:26:00+09:00",
+  "updatedAt": "2027-01-01T23:23:02+09:00",
   "version": 1
 }
