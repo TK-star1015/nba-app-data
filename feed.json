@@ -17,7 +17,13 @@
       "category": "怪我",
       "top": false,
       "summary": "グリズリーズのルーキーフォワード、カリム・ロペスは重度の右ハムストリング筋腱損傷の修復手術を成功裏に終え、2026-27シーズンのレギュラーシーズン残りを全休する。2027年サマーリーグ前には完全回復が見込まれている。",
-      "summaryEn": "Grizzlies rookie forward Karim Lopez will miss the rest of the 2026-27 regular season after successful surgery to repair a high-grade musculotendinous right hamstring injury. He is expected to make a full recovery ahead of the 2027 Summer League."
+      "summaryEn": "Grizzlies rookie forward Karim Lopez will miss the rest of the 2026-27 regular season after successful surgery to repair a high-grade musculotendinous right hamstring injury. He is expected to make a full recovery ahead of the 2027 Summer League.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/karim-lopez-to-undergo-hamstring-surgery.html"
+        }
+      ]
     },
     {
       "level": "official",
@@ -4114,6 +4120,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-02T06:25:49+09:00",
+  "updatedAt": "2027-01-02T06:45:57+09:00",
   "version": 1
 }
