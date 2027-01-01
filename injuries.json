@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T09:45:00+09:00",
- "edition": "2026-12-31_07_45PM",
+ "updatedAt": "2027-01-01T10:15:00+09:00",
+ "edition": "2026-12-31_08_15PM",
  "teams": {
   "SAS": [
    {
@@ -687,6 +687,14 @@
   ],
   "PHX": [
    {
+    "name": "デジョンテ・マレー",
+    "nameEn": "Dejounte Murray",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-01"
+   },
+   {
     "name": "ディロン・ブルックス",
     "nameEn": "Dillon Brooks",
     "status": "Out",
@@ -715,14 +723,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "左肩の手術で長期離脱、復帰は2月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back around Feb. 3 (ESPN estimate)"
-   },
-   {
-    "name": "デジョンテ・マレー",
-    "nameEn": "Dejounte Murray",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2027-01-01"
    }
   ],
   "WAS": [
