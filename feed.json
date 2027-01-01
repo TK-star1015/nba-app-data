@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-01",
+   "time": "09:45",
+   "ts": "2027-01-01T09:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_45PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "NOP"
+   ],
+   "id": "gh-20270101-saddiq-bey-available-lakers-illness",
+   "headline": "サディック・ベイ、1日（金）レイカーズ戦は体調不良から出場可能へ格上げ",
+   "headlineEn": "Saddiq Bey upgraded to available Thursday vs. Lakers after illness",
+   "summary": "ペリカンズのサディック・ベイは、体調不良のため米木曜（日本時間1日金曜）のレイカーズ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月31日午後7時45分版）。ベイは前戦を体調不良で欠場し、同日早い版でも同戦の出場微妙とされていた。",
+   "summaryEn": "New Orleans Pelicans forward Saddiq Bey was upgraded from questionable to available for Thursday's game against the Lakers (Friday JST) after an illness, according to the NBA's official injury report (7:45 p.m. ET edition, Dec. 31). Bey had missed the previous game with illness and was still listed as questionable earlier in the day.",
+   "roomHeads": {
+    "NOP": "サディック・ベイ、1日（金）レイカーズ戦は体調不良から出場可能へ格上げ"
+   },
+   "roomHeadsEn": {
+    "NOP": "Saddiq Bey upgraded to available Thursday vs. Lakers after illness"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-01",
    "time": "09:15",
    "ts": "2027-01-01T09:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4374,6 +4400,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-01T09:25:46+09:00",
+ "updatedAt": "2027-01-01T09:48:50+09:00",
  "version": 1
 }
