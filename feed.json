@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "02:45",
+   "ts": "2027-01-02T02:45:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_12_45PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "ORL"
+   ],
+   "id": "gh-20270102-banchero-wagner-out-pistons-magic-six-out",
+   "headline": "パオロ・バンケロとフランツ・ワグナー、2日（土）ピストンズ戦も欠場　マジックは計6人欠場へ",
+   "headlineEn": "Paolo Banchero and Franz Wagner still out Friday at Pistons; six Magic players sidelined",
+   "summary": "マジックのパオロ・バンケロ（右足首の高位捻挫）とフランツ・ワグナー（左足首の捻挫）は、米金曜（日本時間2日土曜）のピストンズ戦を欠場として新たに掲載された（NBA公式インジャリーレポート米東部時間1月1日午後12時45分版）。ゴガ・ビターゼ（左大胸筋腱断裂）、ジョナサン・アイザック（左膝の負傷管理）、イザイヤ・ネルソン（左足首の負傷からの回復中）、ノア・ペンダ（右ハムストリングの部分断裂）も同戦の欠場として掲載され、マジックは計6人が欠場となった。復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Orlando Magic forwards Paolo Banchero (right high ankle sprain) and Franz Wagner (left ankle sprain) were newly listed as out for Friday's game at the Pistons (Saturday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Jan. 1). Goga Bitadze (ruptured left pectoral tendon), Jonathan Isaac (left knee injury management), Izaiyah Nelson (left ankle injury recovery) and Noah Penda (partially torn right hamstring) were also listed out, leaving six Magic players sidelined. No return outlook was given in the report.",
+   "roomHeads": {
+    "ORL": "パオロ・バンケロとフランツ・ワグナー、2日（土）ピストンズ戦も欠場　マジックは計6人欠場へ"
+   },
+   "roomHeadsEn": {
+    "ORL": "Paolo Banchero and Franz Wagner still out Friday at Pistons; six Magic players sidelined"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "02:30",
    "ts": "2027-01-02T02:30:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4189,6 +4215,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T02:39:09+09:00",
+ "updatedAt": "2027-01-02T02:54:52+09:00",
  "version": 1
 }
