@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T08:30:00+09:00",
- "edition": "2026-12-31_06_30PM",
+ "updatedAt": "2027-01-01T09:00:00+09:00",
+ "edition": "2026-12-31_07_00PM",
  "teams": {
   "SAS": [
    {
@@ -691,14 +691,6 @@
     "reason": "Left Toe Sprain",
     "reasonJa": "左つま先の捻挫",
     "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "ジェイレン・ブランソン",
-    "nameEn": "Jalen Brunson",
-    "status": "Questionable",
-    "reason": "Right Cervical Compression",
-    "reasonJa": "右頸部の圧迫",
-    "lastSeen": "2027-01-01"
    }
   ],
   "PHX": [
@@ -1019,6 +1011,50 @@
     "lastSeen": "2027-01-01"
    }
   ],
+  "UTA": [
+   {
+    "name": "エース・ベイリー",
+    "nameEn": "Ace Bailey",
+    "status": "Out",
+    "reason": "Right Hip Soreness / Tightness",
+    "reasonJa": "右股関節の痛み・張り",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "ダリン・ピーターソン",
+    "nameEn": "Darryn Peterson",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2027-01-01",
+    "outlook": "右内転筋の肉離れで少なくともあと1週間欠場し、1週間後に再評価の見通し（12月27日報道）",
+    "outlookEn": "Out at least one more week with a right adductor strain; to be re-evaluated in one week (reported Dec. 27)"
+   },
+   {
+    "name": "ジャクソン・ヘイズ",
+    "nameEn": "Jaxson Hayes",
+    "status": "Out",
+    "reason": "Left Knee Tendinitis",
+    "reasonJa": "左膝の腱炎",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "ジョシュ・グリーン",
+    "nameEn": "Josh Green",
+    "status": "Out",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "ユスフ・ヌルキッチ",
+    "nameEn": "Jusuf Nurkic",
+    "status": "Out",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
+    "lastSeen": "2027-01-01"
+   }
+  ],
   "BOS": [
    {
     "name": "デビン・カーター",
@@ -1047,42 +1083,6 @@
     "reason": "Right Hamstring Tightness / Soreness",
     "reasonJa": "右ハムストリングの張り・痛み",
     "lastSeen": "2026-12-27"
-   }
-  ],
-  "UTA": [
-   {
-    "name": "ダリン・ピーターソン",
-    "nameEn": "Darryn Peterson",
-    "status": "Out",
-    "reason": "Right Adductor Strain",
-    "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2026-12-31",
-    "outlook": "右内転筋の肉離れで少なくともあと1週間欠場し、1週間後に再評価の見通し（12月27日報道）",
-    "outlookEn": "Out at least one more week with a right adductor strain; to be re-evaluated in one week (reported Dec. 27)"
-   },
-   {
-    "name": "ジャクソン・ヘイズ",
-    "nameEn": "Jaxson Hayes",
-    "status": "Out",
-    "reason": "Left Knee Tendinitis",
-    "reasonJa": "左膝の腱炎",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "ジョシュ・グリーン",
-    "nameEn": "Josh Green",
-    "status": "Out",
-    "reason": "Right Ankle Sprain",
-    "reasonJa": "右足首の捻挫",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "ユスフ・ヌルキッチ",
-    "nameEn": "Jusuf Nurkic",
-    "status": "Out",
-    "reason": "Right Foot / Heel Injury Management",
-    "reasonJa": "右足／かかとの負傷（経過観察）",
-    "lastSeen": "2026-12-31"
    }
   ],
   "GSW": [
