@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T07:00:00+09:00",
- "edition": "2027-01-01_05_00PM",
+ "updatedAt": "2027-01-02T07:45:00+09:00",
+ "edition": "2027-01-01_05_45PM",
  "teams": {
   "SAS": [
    {
@@ -607,6 +607,74 @@
     "outlookEn": "Has progressed from individual work to practicing with the Hornets while recovering from a left hamstring strain; expected back around Jan. 7 (ESPN estimate, reported Dec. 29)"
    }
   ],
+  "DEN": [
+   {
+    "name": "デリック・ジョーンズJr.",
+    "nameEn": "Derrick Jones Jr.",
+    "status": "Out",
+    "reason": "Right Adductor Strain",
+    "reasonJa": "右内転筋の肉離れ",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "八村塁",
+    "nameEn": "Rui Hachimura",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "スペンサー・ジョーンズ",
+    "nameEn": "Spencer Jones",
+    "status": "Out",
+    "reason": "Left Thumb Sprain",
+    "reasonJa": "左親指の捻挫",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "トレボン・ブラジール",
+    "nameEn": "Trevon Brazile",
+    "status": "Out",
+    "reason": "Right Thumb Sprain",
+    "reasonJa": "右親指の捻挫",
+    "lastSeen": "2027-01-01"
+   }
+  ],
+  "NOP": [
+   {
+    "name": "ハーブ・ジョーンズ",
+    "nameEn": "Herbert Jones",
+    "status": "Questionable",
+    "reason": "Right Ankle Sprain",
+    "reasonJa": "右足首の捻挫",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "マイケル・ポーターJr.",
+    "nameEn": "Michael Porter Jr.",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "サディック・ベイ",
+    "nameEn": "Saddiq Bey",
+    "status": "Probable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ザイオン・ウィリアムソン",
+    "nameEn": "Zion Williamson",
+    "status": "Probable",
+    "reason": "Lower Back Pain",
+    "reasonJa": "腰の痛み",
+    "lastSeen": "2027-01-02"
+   }
+  ],
   "MIN": [
    {
     "name": "アンソニー・エドワーズ",
@@ -744,7 +812,7 @@
     "name": "ヘンリ・ヴェーサル",
     "nameEn": "Henri Veesaar",
     "status": "Out",
-    "reason": "Right ACL Repair /",
+    "reason": "Right ACL Repair / Surgery",
     "reasonJa": "右前十字靭帯の修復手術",
     "lastSeen": "2027-01-02",
     "outlook": "右前十字靭帯断裂で今季絶望",
@@ -807,40 +875,6 @@
     "lastSeen": "2027-01-02"
    }
   ],
-  "DEN": [
-   {
-    "name": "デリック・ジョーンズJr.",
-    "nameEn": "Derrick Jones Jr.",
-    "status": "Out",
-    "reason": "Right Adductor Strain",
-    "reasonJa": "右内転筋の肉離れ",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "八村塁",
-    "nameEn": "Rui Hachimura",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "スペンサー・ジョーンズ",
-    "nameEn": "Spencer Jones",
-    "status": "Out",
-    "reason": "Left Thumb Sprain",
-    "reasonJa": "左親指の捻挫",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "トレボン・ブラジール",
-    "nameEn": "Trevon Brazile",
-    "status": "Out",
-    "reason": "Right Thumb Sprain",
-    "reasonJa": "右親指の捻挫",
-    "lastSeen": "2027-01-01"
-   }
-  ],
   "BKN": [
    {
     "name": "ノーラン・トラオレ",
@@ -896,32 +930,6 @@
     "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2027-01-01"
-   }
-  ],
-  "NOP": [
-   {
-    "name": "ハーブ・ジョーンズ",
-    "nameEn": "Herbert Jones",
-    "status": "Out",
-    "reason": "Right Ankle Soreness",
-    "reasonJa": "右足首の痛み",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "マイケル・ポーターJr.",
-    "nameEn": "Michael Porter Jr.",
-    "status": "Out",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "ザイオン・ウィリアムソン",
-    "nameEn": "Zion Williamson",
-    "status": "Out",
-    "reason": "Lower Back Pain",
-    "reasonJa": "腰の痛み",
     "lastSeen": "2027-01-01"
    }
   ],
