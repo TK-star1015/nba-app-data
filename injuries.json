@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T03:15:00+09:00",
- "edition": "2027-01-01_01_15PM",
+ "updatedAt": "2027-01-02T04:00:00+09:00",
+ "edition": "2027-01-01_02_00PM",
  "teams": {
   "SAS": [
    {
@@ -341,6 +341,68 @@
     "lastSeen": "2027-01-02"
    }
   ],
+  "MIL": [
+   {
+    "name": "ハイメ・ハケスJr.",
+    "nameEn": "Jaime Jaquez Jr.",
+    "status": "Out",
+    "reason": "Left Ankle Synovitis",
+    "reasonJa": "左足首の滑膜炎",
+    "lastSeen": "2027-01-02",
+    "outlook": "左足首の滑膜炎で12月12日以降欠場が続き、復帰時期は未定で週単位の経過観察。復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Has not played since Dec. 12 with left ankle synovitis and remains without a clear timetable, considered week-to-week; expected back around Jan. 5 (ESPN estimate)"
+   },
+   {
+    "name": "カイル・クーズマ",
+    "nameEn": "Kyle Kuzma",
+    "status": "Out",
+    "reason": "Right External Oblique Muscle Strain",
+    "reasonJa": "右外腹斜筋の肉離れ",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "マイルズ・ターナー",
+    "nameEn": "Myles Turner",
+    "status": "Out",
+    "reason": "Right MCL Sprain",
+    "reasonJa": "右内側側副靭帯の捻挫",
+    "lastSeen": "2027-01-02",
+    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
+    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
+   },
+   {
+    "name": "ネイト・エイメント",
+    "nameEn": "Nate Ament",
+    "status": "Out",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-24"
+   },
+   {
+    "name": "ウスマン・ジェン",
+    "nameEn": "Ousmane Dieng",
+    "status": "Out",
+    "reason": "Left Finger Fracture Injury Management",
+    "reasonJa": "左指の骨折（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "タイラー・ヒーロー",
+    "nameEn": "Tyler Herro",
+    "status": "Out",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2026-12-24"
+   },
+   {
+    "name": "ライアン・ロリンズ",
+    "nameEn": "Ryan Rollins",
+    "status": "Questionable",
+    "reason": "Lumbar Spine Spasm",
+    "reasonJa": "腰椎のけいれん",
+    "lastSeen": "2027-01-02"
+   }
+  ],
   "DAL": [
    {
     "name": "デレック・ライブリー2世",
@@ -541,66 +603,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "腰の疲労反応で今季未出場。12月14日の再評価で顕著な改善は見られず、復帰時期は未定で週単位の離脱継続（12月14日報道）",
     "outlookEn": "Yet to play this season with a low back stress reaction; a Dec. 14 re-evaluation showed no significant improvement, with no return timetable and a week-to-week absence (reported Dec. 14)"
-   }
-  ],
-  "MIL": [
-   {
-    "name": "ハイメ・ハケスJr.",
-    "nameEn": "Jaime Jaquez Jr.",
-    "status": "Out",
-    "reason": "Left Ankle Synovitis",
-    "reasonJa": "左足首の滑膜炎",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "カイル・クーズマ",
-    "nameEn": "Kyle Kuzma",
-    "status": "Out",
-    "reason": "Right External oblique muscle strain",
-    "reasonJa": "右外腹斜筋の肉離れ",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "マイルズ・ターナー",
-    "nameEn": "Myles Turner",
-    "status": "Out",
-    "reason": "Right MCL Sprain",
-    "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2027-01-01",
-    "outlook": "少なくとも6週間離脱し、1月12日頃に再評価",
-    "outlookEn": "Out at least six weeks; to be re-evaluated around Jan. 12"
-   },
-   {
-    "name": "ネイト・エイメント",
-    "nameEn": "Nate Ament",
-    "status": "Out",
-    "reason": "Lumbar Spine Spasm",
-    "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-24"
-   },
-   {
-    "name": "ウスマン・ジェン",
-    "nameEn": "Ousmane Dieng",
-    "status": "Out",
-    "reason": "Left Finger Fracture Injury Management",
-    "reasonJa": "左指の骨折（経過観察）",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ライアン・ロリンズ",
-    "nameEn": "Ryan Rollins",
-    "status": "Out",
-    "reason": "Lumbar spine spasm",
-    "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "タイラー・ヒーロー",
-    "nameEn": "Tyler Herro",
-    "status": "Out",
-    "reason": "Lumbar Spine Spasm",
-    "reasonJa": "腰椎のけいれん",
-    "lastSeen": "2026-12-24"
    }
   ],
   "ATL": [
