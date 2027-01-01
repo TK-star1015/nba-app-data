@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T02:45:00+09:00",
- "edition": "2027-01-01_12_45PM",
+ "updatedAt": "2027-01-02T03:00:00+09:00",
+ "edition": "2027-01-01_01_00PM",
  "teams": {
   "SAS": [
    {
@@ -97,6 +97,52 @@
     "reason": "Migraine",
     "reasonJa": "偏頭痛",
     "lastSeen": "2027-01-02"
+   }
+  ],
+  "LAC": [
+   {
+    "name": "ババ・ミラー",
+    "nameEn": "Baba Miller",
+    "status": "Out",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ブラッドリー・ビール",
+    "nameEn": "Bradley Beal",
+    "status": "Out",
+    "reason": "Right Knee Injury Management",
+    "reasonJa": "右膝の負傷（経過観察）",
+    "lastSeen": "2027-01-02",
+    "outlook": "復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected back around Jan. 5 (ESPN estimate)"
+   },
+   {
+    "name": "ブランドン・イングラム",
+    "nameEn": "Brandon Ingram",
+    "status": "Out",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
+    "lastSeen": "2026-12-28"
+   },
+   {
+    "name": "ダリウス・ガーランド",
+    "nameEn": "Darius Garland",
+    "status": "Out",
+    "reason": "Left Ankle Injury Management",
+    "reasonJa": "左足首の負傷（経過観察）",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ジョーダン・ミラー",
+    "nameEn": "Jordan Miller",
+    "status": "Out",
+    "reason": "Left Rotator Cuff Surgery",
+    "reasonJa": "左回旋筋腱板の手術",
+    "lastSeen": "2027-01-02",
+    "outlook": "左肩の回復は予定より早く進みコート上での練習を開始、今季中の復帰デビューが近づく（12月27日報道）",
+    "outlookEn": "Recovering ahead of schedule from left shoulder surgery and has begun on-court work, with his season debut approaching (reported Dec. 27)"
    }
   ],
   "TOR": [
@@ -234,8 +280,8 @@
     "name": "トーリアン・プリンス",
     "nameEn": "Taurean Prince",
     "status": "Out",
-    "reason": "Right Knee",
-    "reasonJa": "右膝の負傷",
+    "reason": "Right Knee Arthroscopy",
+    "reasonJa": "右膝の関節鏡手術",
     "lastSeen": "2027-01-02",
     "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
@@ -471,44 +517,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "左ハムストリングの肉離れで12月29日のマジック戦も欠場、復帰は12月31日頃の見通し（ESPN推定）",
     "outlookEn": "Will also miss Dec. 29 vs. Orlando with a left hamstring strain; expected back around Dec. 31 (ESPN estimate)"
-   }
-  ],
-  "LAC": [
-   {
-    "name": "ババ・ミラー",
-    "nameEn": "Baba Miller",
-    "status": "Out",
-    "reason": "Right Foot Injury Management",
-    "reasonJa": "右足の負傷（経過観察）",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "ブラッドリー・ビール",
-    "nameEn": "Bradley Beal",
-    "status": "Out",
-    "reason": "Right Knee Injury Management",
-    "reasonJa": "右膝の負傷（経過観察）",
-    "lastSeen": "2027-01-01",
-    "outlook": "復帰は12月31日頃の見通し（ESPN推定）",
-    "outlookEn": "Expected back around Dec. 31 (ESPN estimate)"
-   },
-   {
-    "name": "ブランドン・イングラム",
-    "nameEn": "Brandon Ingram",
-    "status": "Out",
-    "reason": "Right Foot / Heel Injury Management",
-    "reasonJa": "右足／かかとの負傷（経過観察）",
-    "lastSeen": "2026-12-28"
-   },
-   {
-    "name": "ジョーダン・ミラー",
-    "nameEn": "Jordan Miller",
-    "status": "Out",
-    "reason": "Left Rotator Cuff Surgery",
-    "reasonJa": "左回旋筋腱板の手術",
-    "lastSeen": "2027-01-01",
-    "outlook": "左肩の回復は予定より早く進みコート上での練習を開始、今季中の復帰デビューが近づく（12月27日報道）",
-    "outlookEn": "Recovering ahead of schedule from left shoulder surgery and has begun on-court work, with his season debut approaching (reported Dec. 27)"
    }
   ],
   "CLE": [
