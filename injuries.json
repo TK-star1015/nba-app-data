@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T09:00:00+09:00",
- "edition": "2026-12-31_07_00PM",
+ "updatedAt": "2027-01-01T09:15:00+09:00",
+ "edition": "2026-12-31_07_15PM",
  "teams": {
   "SAS": [
    {
@@ -533,17 +533,9 @@
   ],
   "NOP": [
    {
-    "name": "ザイオン・ウィリアムソン",
-    "nameEn": "Zion Williamson",
-    "status": "Out",
-    "reason": "Lower Back Pain",
-    "reasonJa": "腰の痛み",
-    "lastSeen": "2027-01-01"
-   },
-   {
     "name": "ハーバート・ジョーンズ",
     "nameEn": "Herbert Jones",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Right Ankle Soreness",
     "reasonJa": "右足首の痛み",
     "lastSeen": "2027-01-01"
@@ -551,9 +543,17 @@
    {
     "name": "マイケル・ポーターJr.",
     "nameEn": "Michael Porter Jr.",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
+    "lastSeen": "2027-01-01"
+   },
+   {
+    "name": "ザイオン・ウィリアムソン",
+    "nameEn": "Zion Williamson",
+    "status": "Out",
+    "reason": "Lower Back Pain",
+    "reasonJa": "腰の痛み",
     "lastSeen": "2027-01-01"
    },
    {
@@ -723,6 +723,14 @@
     "lastSeen": "2027-01-01",
     "outlook": "左肩の手術で長期離脱、復帰は2月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back around Feb. 3 (ESPN estimate)"
+   },
+   {
+    "name": "デジョンテ・マレー",
+    "nameEn": "Dejounte Murray",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-01"
    }
   ],
   "WAS": [
@@ -918,8 +926,8 @@
     "name": "VJ・エッジコム",
     "nameEn": "VJ Edgecombe",
     "status": "Questionable",
-    "reason": "Lumbar Spine",
-    "reasonJa": "腰椎の負傷",
+    "reason": "Lumbar Spine Contusion",
+    "reasonJa": "腰椎の打撲",
     "lastSeen": "2027-01-01"
    }
   ],
@@ -1011,6 +1019,16 @@
     "lastSeen": "2027-01-01"
    }
   ],
+  "BOS": [
+   {
+    "name": "デビン・カーター",
+    "nameEn": "Devin Carter",
+    "status": "Doubtful",
+    "reason": "Right Wrist Sprain",
+    "reasonJa": "右手首の捻挫",
+    "lastSeen": "2027-01-01"
+   }
+  ],
   "UTA": [
    {
     "name": "エース・ベイリー",
@@ -1053,16 +1071,6 @@
     "reason": "Right Foot / Heel Injury Management",
     "reasonJa": "右足／かかとの負傷（経過観察）",
     "lastSeen": "2027-01-01"
-   }
-  ],
-  "BOS": [
-   {
-    "name": "デビン・カーター",
-    "nameEn": "Devin Carter",
-    "status": "Out",
-    "reason": "Right Wrist Sprain",
-    "reasonJa": "右手首の捻挫",
-    "lastSeen": "2026-12-31"
    }
   ],
   "CHI": [
