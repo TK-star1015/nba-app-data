@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T03:00:00+09:00",
- "edition": "2027-01-01_01_00PM",
+ "updatedAt": "2027-01-02T03:15:00+09:00",
+ "edition": "2027-01-01_01_15PM",
  "teams": {
   "SAS": [
    {
@@ -480,7 +480,9 @@
     "status": "Out",
     "reason": "Right Ankle Sprain",
     "reasonJa": "右足首の捻挫",
-    "lastSeen": "2027-01-02"
+    "lastSeen": "2027-01-02",
+    "outlook": "右足首の捻挫で12月1日以降欠場が続き、復帰は1月4日頃の見通し（ESPN推定）",
+    "outlookEn": "Sidelined since Dec. 1 with a right ankle sprain; expected back around Jan. 4 (ESPN estimate)"
    },
    {
     "name": "ユスフ・ヌルキッチ",
