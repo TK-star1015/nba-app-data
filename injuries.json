@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-01T09:15:00+09:00",
- "edition": "2026-12-31_07_15PM",
+ "updatedAt": "2027-01-01T09:45:00+09:00",
+ "edition": "2026-12-31_07_45PM",
  "teams": {
   "SAS": [
    {
@@ -554,14 +554,6 @@
     "status": "Out",
     "reason": "Lower Back Pain",
     "reasonJa": "腰の痛み",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "サディック・ベイ",
-    "nameEn": "Saddiq Bey",
-    "status": "Questionable",
-    "reason": "Illness",
-    "reasonJa": "体調不良",
     "lastSeen": "2027-01-01"
    }
   ],
