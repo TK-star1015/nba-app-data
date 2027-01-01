@@ -3,6 +3,32 @@ window.NBA_FEED = {
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "08:30",
+   "ts": "2027-01-02T08:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_30PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "PHI"
+   ],
+   "id": "gh-20270102-edgecombe-caldwell-pope-out-bucks-lumbar-toe",
+   "headline": "VJ・エッジコム、2日（土）バックス戦は腰椎打撲で欠場へ格下げ／ケンタビアス・コールドウェル＝ポープも左足指捻挫で欠場",
+   "headlineEn": "VJ Edgecombe downgraded to out Friday at Bucks with lumbar spine contusion; Kentavious Caldwell-Pope also out with left toe sprain",
+   "summary": "76ersのVJ・エッジコムは、腰椎の打撲のため米金曜（日本時間2日土曜）のバックス戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間1月1日午後6時30分版）。エッジコムは前戦のサンズ戦で背中から落下して途中退場し、背中のX線検査は陰性とされていた。ケンタビアス・コールドウェル＝ポープも左足指の捻挫で同戦は欠場へ格下げされ、両選手の復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Philadelphia 76ers guard VJ Edgecombe was downgraded from questionable to out for Friday's game at the Bucks (Saturday JST) with a lumbar spine contusion, according to the NBA's official injury report (6:30 p.m. ET edition, Jan. 1). Edgecombe had exited the previous game against the Suns after landing on his back, with an X-ray on his back reported as negative. Kentavious Caldwell-Pope was also downgraded to out with a left toe sprain, and no return outlook for either player was given in the report.",
+   "roomHeads": {
+    "PHI": "VJ・エッジコム、2日（土）バックス戦は腰椎打撲で欠場へ格下げ／ケンタビアス・コールドウェル＝ポープも左足指捻挫で欠場"
+   },
+   "roomHeadsEn": {
+    "PHI": "VJ Edgecombe downgraded to out Friday at Bucks with lumbar spine contusion; Kentavious Caldwell-Pope also out with left toe sprain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "08:00",
    "ts": "2027-01-02T08:00:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4328,6 +4354,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T08:08:13+09:00",
+ "updatedAt": "2027-01-02T08:35:15+09:00",
  "version": 1
 };
