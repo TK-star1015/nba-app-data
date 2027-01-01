@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T02:30:00+09:00",
- "edition": "2027-01-01_12_30PM",
+ "updatedAt": "2027-01-02T02:45:00+09:00",
+ "edition": "2027-01-01_12_45PM",
  "teams": {
   "SAS": [
    {
@@ -147,6 +147,68 @@
     "lastSeen": "2027-01-02"
    }
   ],
+  "ORL": [
+   {
+    "name": "フランツ・ワグナー",
+    "nameEn": "Franz Wagner",
+    "status": "Out",
+    "reason": "Left Ankle Sprain",
+    "reasonJa": "左足首の捻挫",
+    "lastSeen": "2027-01-02",
+    "outlook": "左足首の捻挫で欠場が続き、復帰は1月3日頃の見通し（ESPN推定）",
+    "outlookEn": "Still sidelined with a left ankle sprain; expected back around Jan. 3 (ESPN estimate)"
+   },
+   {
+    "name": "ゴガ・ビターゼ",
+    "nameEn": "Goga Bitadze",
+    "status": "Out",
+    "reason": "Left ruptured pectoral tendon",
+    "reasonJa": "左大胸筋腱断裂",
+    "lastSeen": "2027-01-02",
+    "outlook": "左大胸筋腱断裂で今季残りは欠場の見通し（12月21日、マイケル・スコット記者）",
+    "outlookEn": "Expected to miss the rest of the season with a ruptured left pectoral tendon (Michael Scotto, Dec. 21)"
+   },
+   {
+    "name": "イザイヤ・ネルソン",
+    "nameEn": "Izaiyah Nelson",
+    "status": "Out",
+    "reason": "Left ankle injury recovery",
+    "reasonJa": "左足首の負傷（回復中）",
+    "lastSeen": "2027-01-02",
+    "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 5 (ESPN estimate)"
+   },
+   {
+    "name": "ジョナサン・アイザック",
+    "nameEn": "Jonathan Isaac",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2027-01-02",
+    "outlook": "左膝の負傷管理で欠場が続き、今季初出場のめどは立っていない。復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Held out for left knee injury management with his season debut not imminent; expected back around Jan. 5 (ESPN estimate)"
+   },
+   {
+    "name": "ノア・ペンダ",
+    "nameEn": "Noah Penda",
+    "status": "Out",
+    "reason": "Right partially torn hamstring",
+    "reasonJa": "右ハムストリングの部分断裂",
+    "lastSeen": "2027-01-02",
+    "outlook": "右ハムストリング部分断裂で週単位の離脱継続、復帰は2027年1月6日頃の見通し（ESPN推定）",
+    "outlookEn": "Week-to-week with a partially torn right hamstring; expected back around Jan. 6, 2027 (ESPN estimate)"
+   },
+   {
+    "name": "パオロ・バンケロ",
+    "nameEn": "Paolo Banchero",
+    "status": "Out",
+    "reason": "Right High Ankle Sprain",
+    "reasonJa": "右足首の高位捻挫",
+    "lastSeen": "2027-01-02",
+    "outlook": "右足首の高位捻挫で10月23日以降欠場が続き、復帰時期は未定で週単位の経過観察。復帰は1月5日頃の見通し（ESPN推定）",
+    "outlookEn": "Has not played since Oct. 23 with a right high ankle sprain and remains without a clear timetable, considered week-to-week; expected back around Jan. 5 (ESPN estimate)"
+   }
+  ],
   "DET": [
    {
     "name": "ケイド・カニングハム",
@@ -172,8 +234,8 @@
     "name": "トーリアン・プリンス",
     "nameEn": "Taurean Prince",
     "status": "Out",
-    "reason": "Right Knee Arthroscopy",
-    "reasonJa": "右膝の関節鏡手術",
+    "reason": "Right Knee",
+    "reasonJa": "右膝の負傷",
     "lastSeen": "2027-01-02",
     "outlook": "右膝関節鏡手術（11月18日）後、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Expected back around Jan. 5 after right knee arthroscopy on Nov. 18 (ESPN estimate)"
@@ -589,66 +651,6 @@
     "lastSeen": "2027-01-01",
     "outlook": "左足骨折で、1月11日頃に再評価の見通し（12月28日報道、復帰も1月11日頃、ESPN推定）",
     "outlookEn": "To be re-evaluated around Jan. 11 for a left foot fracture (reported Dec. 28; expected back around Jan. 11, ESPN estimate)"
-   }
-  ],
-  "ORL": [
-   {
-    "name": "フランツ・ワグナー",
-    "nameEn": "Franz Wagner",
-    "status": "Out",
-    "reason": "Left Ankle Sprain",
-    "reasonJa": "左足首の捻挫",
-    "lastSeen": "2027-01-01",
-    "outlook": "左足首捻挫から回復が進み、12月28日の週に練習参加の見通し。復帰は12月29日頃の見通し（推定）",
-    "outlookEn": "Progressing in recovery from a left ankle sprain and expected to practice during the week of Dec. 28; expected back around Dec. 29 (estimate)"
-   },
-   {
-    "name": "ゴガ・ビターゼ",
-    "nameEn": "Goga Bitadze",
-    "status": "Out",
-    "reason": "Left ruptured pectoral tendon",
-    "reasonJa": "左大胸筋腱断裂",
-    "lastSeen": "2027-01-01",
-    "outlook": "左大胸筋腱断裂で今季残りは欠場の見通し（12月21日、マイケル・スコット記者）",
-    "outlookEn": "Expected to miss the rest of the season with a ruptured left pectoral tendon (Michael Scotto, Dec. 21)"
-   },
-   {
-    "name": "イザイヤ・ネルソン",
-    "nameEn": "Izaiyah Nelson",
-    "status": "Out",
-    "reason": "Left ankle injury recovery",
-    "reasonJa": "左足首の負傷（回復中）",
-    "lastSeen": "2027-01-01",
-    "outlook": "左足首の2度目の手術を受け復帰時期は未定、復帰は1月5日頃の見通し（ESPN推定）",
-    "outlookEn": "Without a return timetable after a second left ankle surgery; expected back around Jan. 5 (ESPN estimate)"
-   },
-   {
-    "name": "ジョナサン・アイザック",
-    "nameEn": "Jonathan Isaac",
-    "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2027-01-01"
-   },
-   {
-    "name": "ノア・ペンダ",
-    "nameEn": "Noah Penda",
-    "status": "Out",
-    "reason": "Right partially torn hamstring",
-    "reasonJa": "右ハムストリングの部分断裂",
-    "lastSeen": "2027-01-01",
-    "outlook": "右ハムストリング部分断裂で週単位の離脱継続、復帰は2027年1月6日頃の見通し（ESPN推定）",
-    "outlookEn": "Week-to-week with a partially torn right hamstring; expected back around Jan. 6, 2027 (ESPN estimate)"
-   },
-   {
-    "name": "パオロ・バンケロ",
-    "nameEn": "Paolo Banchero",
-    "status": "Out",
-    "reason": "Right High Ankle Sprain",
-    "reasonJa": "右足首の高位捻挫",
-    "lastSeen": "2027-01-01",
-    "outlook": "復帰時期は未定で週単位の経過観察。本人は12月22日に数週間以内の復帰見通し、復帰は1月2日頃の見通し（ESPN推定）",
-    "outlookEn": "No timetable to return and considered week-to-week; he said Dec. 22 he expects to return within a couple of weeks, expected back around Jan. 2 (ESPN estimate)"
    }
   ],
   "IND": [
