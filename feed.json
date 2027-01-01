@@ -1,58 +1,6 @@
 {
   "articles": [
     {
-      "id": "gh-20270102-gossip-draymond-wizards-roster-video",
-      "level": "gossip",
-      "teams": [
-        "WAS",
-        "GSW"
-      ],
-      "headline": "ドレイモンド・グリーン、ウィザーズ選手を1人も挙げられなかった2023年の動画が再拡散　移籍直後で「今は自分がその1人」",
-      "headlineEn": "Draymond Green's 2023 video struggling to name a Wizards player resurfaces after trade",
-      "summary": "ドレイモンド・グリーンが2023年夏の企画でウィザーズの選手を思い出せず「ウィザーズには誰が残ってる？」と笑った動画が、アンソニー・デイビスとのトレードでウィザーズへ移った直後に再び拡散した。当時は結局カイル・クーズマを選んでおり、ファンの間ではタイミングの妙が話題になっている。",
-      "summaryEn": "A 2023 clip of Draymond Green laughing and asking who was still on the Wizards while struggling to name a player has resurfaced days after he was traded to Washington in the Anthony Davis deal. He eventually picked Kyle Kuzma in the roster-builder challenge, and fans have seized on the timing.",
-      "date": "2027-01-02",
-      "ts": "2027-01-02T03:16:47+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/popular_viral_video_of_wizards_draymond_green_resurfaces/s1_17812_44786670",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-redick-defense-joke-luka-reaves",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "JJ・レディックHC、レイカーズの守備を「ジョークだ」と激怒　ルカ・ドンチッチとオースティン・リーブスは反論せず「勝てたことが大事」",
-      "headlineEn": "JJ Redick calls Lakers' defense 'a joke' as Luka Doncic and Austin Reaves accept blame",
-      "summary": "大晦日のペリカンズ戦でJJ・レディックHCはハーフタイムに「守備をしなければ。あれはジョークだ」と怒りをあらわにし、試合後も守備の原則を強く批判した。ルカ・ドンチッチは「ベストな試合ではなかったが、勝てたことが一番大事」と受け止め、オースティン・リーブスも選手同士で責任を持ち合うべきだと語った。",
-      "summaryEn": "JJ Redick angrily called the Lakers' first-half defense 'a joke' at halftime against the Pelicans on New Year's Eve and doubled down after the game. Luka Doncic said winning mattered most, while Austin Reaves said the players had to hold each other accountable.",
-      "date": "2027-01-01",
-      "ts": "2027-01-01T22:23:58+09:00",
-      "sourceName": "Yardbarker",
-      "url": "https://www.yardbarker.com/nba/articles/we_got_a_win_luka_doncic_austin_reaves_respond_to_jj_redicks_scathing_remarks_on_lakers_defense/s1_17730_44785714",
-      "genre": "舞台裏",
-      "top": false
-    },
-    {
-      "id": "gh-20270101-gossip-carson-cooper-wrong-photo",
-      "level": "gossip",
-      "teams": [
-        "LAL",
-        "NOP"
-      ],
-      "headline": "カーソン・クーパー、初先発の選手紹介で別人の写真が表示される珍事　「僕の写真を見つけてほしい」",
-      "headlineEn": "Carson Cooper introduced with wrong photo in first NBA start: 'Hopefully they find a picture of me'",
-      "summary": "レイカーズの新人カーソン・クーパーは大晦日のペリカンズ戦でNBA初先発したが、選手紹介の大型ビジョンにはクーパーの名前の上にトレイ・アレクサンダーの写真が表示された。試合後に知ったクーパーは「ネットのどこかで僕の写真を見つけて使ってほしい。あれはクレイジーだった」と笑った。",
-      "summaryEn": "Lakers rookie Carson Cooper made his first NBA start against the Pelicans on New Year's Eve, but the Jumbotron showed Trey Alexander's photo above Cooper's name during introductions. Cooper learned of it after the game and laughed, hoping they find a picture of him online to use.",
-      "date": "2027-01-01",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2027/01/01/sports/lakers-carson-cooper-on-pelicans-messing-up-his-photo/",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
       "id": "gh-20270102-rui-hachimura-quarantined-illness-adelman",
       "level": "reported",
       "teams": [
@@ -354,6 +302,24 @@
       "roomHeadsEn": {
         "WAS": "Draymond Green, Kristaps Porzingis and Moses Moody out Friday vs. Spurs with trade pending in first game since joining Wizards"
       }
+    },
+    {
+      "id": "gh-20270102-gossip-draymond-wizards-roster-video",
+      "level": "gossip",
+      "teams": [
+        "WAS",
+        "GSW"
+      ],
+      "headline": "ドレイモンド・グリーン、ウィザーズ選手を1人も挙げられなかった2023年の動画が再拡散　移籍直後で「今は自分がその1人」",
+      "headlineEn": "Draymond Green's 2023 video struggling to name a Wizards player resurfaces after trade",
+      "summary": "ドレイモンド・グリーンが2023年夏の企画でウィザーズの選手を思い出せず「ウィザーズには誰が残ってる？」と笑った動画が、アンソニー・デイビスとのトレードでウィザーズへ移った直後に再び拡散した。当時は結局カイル・クーズマを選んでおり、ファンの間ではタイミングの妙が話題になっている。",
+      "summaryEn": "A 2023 clip of Draymond Green laughing and asking who was still on the Wizards while struggling to name a player has resurfaced days after he was traded to Washington in the Anthony Davis deal. He eventually picked Kyle Kuzma in the roster-builder challenge, and fans have seized on the timing.",
+      "date": "2027-01-02",
+      "ts": "2027-01-02T03:16:47+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/popular_viral_video_of_wizards_draymond_green_resurfaces/s1_17812_44786670",
+      "genre": "キラキラ",
+      "top": false
     },
     {
       "id": "gh-20270101-nets-no-dialogue-sabonis-kings-lewis",
@@ -1208,6 +1174,40 @@
       "top": false,
       "summary": "Yahoo Sportsのスティーブ・ジョーンズ記者は、2027年入りを前に全30チームについて新年に必要な目標を1つずつ挙げ、リーグ全体を見渡した。分析記事のため仮分類で掲載する。",
       "summaryEn": "Yahoo Sports' Steve Jones looked around the league ahead of 2027, naming one New Year's goal for every team. It is listed as provisional because it is an analysis piece."
+    },
+    {
+      "id": "gh-20270101-gossip-redick-defense-joke-luka-reaves",
+      "level": "gossip",
+      "teams": [
+        "LAL"
+      ],
+      "headline": "JJ・レディックHC、レイカーズの守備を「ジョークだ」と激怒　ルカ・ドンチッチとオースティン・リーブスは反論せず「勝てたことが大事」",
+      "headlineEn": "JJ Redick calls Lakers' defense 'a joke' as Luka Doncic and Austin Reaves accept blame",
+      "summary": "大晦日のペリカンズ戦でJJ・レディックHCはハーフタイムに「守備をしなければ。あれはジョークだ」と怒りをあらわにし、試合後も守備の原則を強く批判した。ルカ・ドンチッチは「ベストな試合ではなかったが、勝てたことが一番大事」と受け止め、オースティン・リーブスも選手同士で責任を持ち合うべきだと語った。",
+      "summaryEn": "JJ Redick angrily called the Lakers' first-half defense 'a joke' at halftime against the Pelicans on New Year's Eve and doubled down after the game. Luka Doncic said winning mattered most, while Austin Reaves said the players had to hold each other accountable.",
+      "date": "2027-01-01",
+      "ts": "2027-01-01T22:23:58+09:00",
+      "sourceName": "Yardbarker",
+      "url": "https://www.yardbarker.com/nba/articles/we_got_a_win_luka_doncic_austin_reaves_respond_to_jj_redicks_scathing_remarks_on_lakers_defense/s1_17730_44785714",
+      "genre": "舞台裏",
+      "top": false
+    },
+    {
+      "id": "gh-20270101-gossip-carson-cooper-wrong-photo",
+      "level": "gossip",
+      "teams": [
+        "LAL",
+        "NOP"
+      ],
+      "headline": "カーソン・クーパー、初先発の選手紹介で別人の写真が表示される珍事　「僕の写真を見つけてほしい」",
+      "headlineEn": "Carson Cooper introduced with wrong photo in first NBA start: 'Hopefully they find a picture of me'",
+      "summary": "レイカーズの新人カーソン・クーパーは大晦日のペリカンズ戦でNBA初先発したが、選手紹介の大型ビジョンにはクーパーの名前の上にトレイ・アレクサンダーの写真が表示された。試合後に知ったクーパーは「ネットのどこかで僕の写真を見つけて使ってほしい。あれはクレイジーだった」と笑った。",
+      "summaryEn": "Lakers rookie Carson Cooper made his first NBA start against the Pelicans on New Year's Eve, but the Jumbotron showed Trey Alexander's photo above Cooper's name during introductions. Cooper learned of it after the game and laughed, hoping they find a picture of him online to use.",
+      "date": "2027-01-01",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2027/01/01/sports/lakers-carson-cooper-on-pelicans-messing-up-his-photo/",
+      "genre": "ほのぼの",
+      "top": false
     },
     {
       "id": "gh-20270101-porzingis-buyout-green-remain-away-wizards-shams",
@@ -2261,196 +2261,6 @@
       }
     },
     {
-      "level": "official",
-      "date": "2026-12-31",
-      "time": "03:15",
-      "ts": "2026-12-31T03:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261231-devin-carter-out-bulls-right-wrist-sprain",
-      "teams": [
-        "BOS"
-      ],
-      "headline": "デビン・カーター、31日（木）ブルズ戦は欠場へ格下げ　右手首の捻挫",
-      "headlineEn": "Devin Carter downgraded to out Wednesday at Bulls with right wrist sprain",
-      "summary": "セルティックスのデビン・カーターは、米水曜（日本時間31日木曜）のブルズ戦について、右手首の捻挫で出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後1時15分版）。同戦を欠場する。",
-      "summaryEn": "Boston Celtics guard Devin Carter has been downgraded from questionable to out for Wednesday's game at the Bulls (Thursday JST) with a right wrist sprain, according to the NBA's official injury report (1:15 p.m. ET edition, Dec. 30). He will miss the game.",
-      "roomHeads": {
-        "BOS": "デビン・カーター、31日（木）ブルズ戦は欠場へ格下げ　右手首の捻挫"
-      },
-      "roomHeadsEn": {
-        "BOS": "Devin Carter downgraded to out Wednesday at Bulls with right wrist sprain"
-      }
-    },
-    {
-      "level": "official",
-      "date": "2026-12-31",
-      "time": "02:45",
-      "ts": "2026-12-31T02:45:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_45PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261231-kyshawn-george-will-riley-out-raptors",
-      "teams": [
-        "WAS"
-      ],
-      "headline": "キーショーン・ジョージとウィル・ライリー、31日（木）ラプターズ戦は欠場へ格下げ　右鼠径部の肉離れ／偏頭痛",
-      "headlineEn": "Kyshawn George and Will Riley downgraded to out Thursday at Raptors with right groin strain and migraine",
-      "summary": "ウィザーズのキーショーン・ジョージ（右鼠径部の肉離れ）とウィル・ライリー（偏頭痛）は、米水曜（日本時間31日木曜）のラプターズ戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後12時45分版）。両選手とも同戦を欠場する。",
-      "summaryEn": "Washington Wizards forward Kyshawn George (right groin strain) and Will Riley (migraine) have been downgraded from questionable to out for Wednesday's game at the Raptors (Thursday JST), according to the NBA's official injury report (12:45 p.m. ET edition, Dec. 30). Both will miss the game.",
-      "roomHeads": {
-        "WAS": "キーショーン・ジョージとウィル・ライリー、31日（木）ラプターズ戦は欠場へ格下げ　右鼠径部の肉離れ／偏頭痛"
-      },
-      "roomHeadsEn": {
-        "WAS": "Kyshawn George and Will Riley downgraded to out Thursday at Raptors with right groin strain and migraine"
-      }
-    },
-    {
-      "id": "gh-20261231-mavericks-lively-biberovic-cisse-g-league-practice",
-      "level": "reported",
-      "teams": [
-        "DAL"
-      ],
-      "headline": "デレック・ライブリー2世、タリク・ビベロビッチ、ムーサ・シセがGリーグ練習へ派遣　ライブリーは4日間で2度目、右足手術からの復帰接近",
-      "headlineEn": "Dereck Lively II, Tarik Biberovic and Moussa Cisse assigned to G League for practice; Lively's second session in four days as return nears",
-      "date": "2026-12-31",
-      "time": "02:43",
-      "ts": "2026-12-31T02:43:01+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/tarik-biberovic-news-joining-legends-for-practice-546301",
-      "reporter": "",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "マーベリックスはデレック・ライブリー2世、タリク・ビベロビッチ、ムーサ・シセを傘下Gリーグのテキサス・レジェンズへ派遣し、練習とスクリメージに参加させる。右足手術からの復帰が近づくライブリーにとっては4日間で2度目のGリーグ練習となり、3人とも練習後にチームへ戻る見込み。ビベロビッチは今季まだマーベリックスでの出場がない。",
-      "summaryEn": "The Mavericks assigned Dereck Lively II, Tarik Biberovic and Moussa Cisse to the G League's Texas Legends for practice and scrimmage work. For Lively, who is inching closer to a return from right foot surgery, it is his second G League practice session in four days, and all three are expected to rejoin the parent club afterward. Biberovic has yet to make his season debut for Dallas.",
-      "related": [
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/dereck-lively-injury-practicing-in-g-league-546300"
-        },
-        {
-          "label": "RotoWire",
-          "url": "https://www.rotowire.com/basketball/headlines/moussa-cisse-news-assigned-to-g-league-for-practice-546298"
-        }
-      ]
-    },
-    {
-      "level": "official",
-      "date": "2026-12-31",
-      "time": "02:15",
-      "ts": "2026-12-31T02:15:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_15PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261231-landry-shamet-available-jazz-right-calf-strain",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "ランドリー・シャメット、31日（木）ジャズ戦は出場可能へ格上げ　右ふくらはぎの肉離れ",
-      "headlineEn": "Landry Shamet upgraded to available Wednesday at Jazz with right calf strain",
-      "summary": "ニックスのランドリー・シャメットは、米水曜（日本時間31日木曜）のジャズ戦について、右ふくらはぎの肉離れによる出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後12時15分版）。同戦に出場できる見通しとなった。",
-      "summaryEn": "New York Knicks guard Landry Shamet has been upgraded from probable to available for Wednesday's game at the Jazz (Thursday JST) after a right calf strain, according to the NBA's official injury report (12:15 p.m. ET edition, Dec. 30). He is now cleared to play in the game.",
-      "roomHeads": {
-        "NYK": "ランドリー・シャメット、31日（木）ジャズ戦は出場可能へ格上げ　右ふくらはぎの肉離れ"
-      },
-      "roomHeadsEn": {
-        "NYK": "Landry Shamet upgraded to available Wednesday at Jazz with right calf strain"
-      }
-    },
-    {
-      "id": "gh-20261231-bruce-thornton-recalled-g-league-rockets",
-      "level": "reported",
-      "teams": [
-        "HOU"
-      ],
-      "headline": "ブルース・ソーントン、Gリーグからロケッツへリコール",
-      "headlineEn": "Bruce Thornton recalled from G League by Rockets",
-      "date": "2026-12-31",
-      "time": "02:13",
-      "ts": "2026-12-31T02:13:31+09:00",
-      "sourceName": "RotoWire",
-      "url": "https://www.rotowire.com/basketball/headlines/bruce-thornton-news-recalled-from-g-league-546293",
-      "reporter": "Varun Shankar",
-      "category": "話題",
-      "top": false,
-      "minor": true,
-      "summary": "ロケッツは新人ガードのブルース・ソーントンをGリーグのリオグランデバレー・バイパーズからリコールした。ウォリアーズ戦（日本時間木曜）を前にチームへ戻るが、出場は保証されていない。今季Gリーグ9試合で平均24.7得点、5.4リバウンド、5.2アシスト、1.1スティールを記録している。",
-      "summaryEn": "The Rockets recalled rookie guard Bruce Thornton from the G League's Rio Grande Valley Vipers. He is back with the parent club ahead of Wednesday's game at Golden State, though he is not guaranteed to play. Thornton is averaging 24.7 points, 5.4 rebounds, 5.2 assists and 1.1 steals across nine G League games this season."
-    },
-    {
-      "id": "gh-20261231-rss-pelicans-dumars-worst-moves-yahoo",
-      "level": "rumor",
-      "provisional": true,
-      "teams": [
-        "NOP"
-      ],
-      "headline": "ペリカンズ、ジョー・デュマーズ体制の「最悪の5手」をYahooが検証　接戦の勝ち方以前に根深い問題と指摘",
-      "headlineEn": "Yahoo ranks the Pelicans' five worst moves of the Joe Dumars era, arguing the problems run deeper than close games",
-      "date": "2026-12-31",
-      "time": "02:05",
-      "ts": "2026-12-31T02:05:45+09:00",
-      "sourceName": "Yahoo Sports",
-      "url": "https://sports.yahoo.com/nba/article/the-pelicans-5-worst-moves-of-the-joe-dumars-era--and-what-might-be-their-greatest-sin-170627129.html",
-      "reporter": "",
-      "category": "分析",
-      "top": false,
-      "summary": "Yahoo Sportsは、ジョー・デュマーズ体制下のペリカンズについて「最悪の5手」を挙げて検証する分析記事を掲載した。デュマーズは接戦の勝ち方を学ぶ必要があると語るが、記事はチームの問題はそれよりはるかに根深いと指摘している。",
-      "summaryEn": "Yahoo Sports published an analysis ranking the five worst moves of the Pelicans' Joe Dumars era. Dumars says New Orleans just needs to learn to win close games, but the article argues the real issues run much deeper."
-    },
-    {
-      "level": "official",
-      "date": "2026-12-31",
-      "time": "02:00",
-      "ts": "2026-12-31T02:00:00+09:00",
-      "sourceName": "NBA公式レポート",
-      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_00PM.pdf",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "id": "gh-20261230-saddiq-bey-questionable-pistons-illness",
-      "teams": [
-        "NOP"
-      ],
-      "headline": "サディック・ベイ、31日（木）ピストンズ戦は体調不良で欠場確定／マイケル・ポーターJr.は出場微妙",
-      "headlineEn": "Saddiq Bey out Wednesday at Pistons with illness; Michael Porter Jr. questionable",
-      "summary": "ペリカンズのサディック・ベイは体調不良のため、米水曜（日本時間31日木曜）のピストンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日正午版）。同じく体調不良のマイケル・ポーターJr.は同戦について出場微妙として新たに掲載された。復帰の見通しはレポートに示されていない。",
-      "summaryEn": "New Orleans Pelicans forward Saddiq Bey has been downgraded from questionable to out for Wednesday's game at the Pistons (Thursday JST) due to illness, according to the NBA's official injury report (noon ET edition, Dec. 30). Michael Porter Jr. has been newly listed as questionable for the same game, also due to illness. No return timetable was given in the report.",
-      "roomHeads": {
-        "NOP": "サディック・ベイ、31日（木）ピストンズ戦は体調不良で欠場確定／マイケル・ポーターJr.は出場微妙"
-      },
-      "roomHeadsEn": {
-        "NOP": "Saddiq Bey out Wednesday at Pistons with illness; Michael Porter Jr. questionable"
-      }
-    },
-    {
-      "id": "gh-20261231-joan-beringer-close-return-nuggets",
-      "level": "reported",
-      "teams": [
-        "MIN"
-      ],
-      "headline": "ジョアン・ベリンガー、復帰接近　最速で1月1日（金）ナゲッツ戦の可能性、左膝の後方関節包捻挫",
-      "headlineEn": "Joan Beringer close to returning, could be back as soon as Thursday vs Nuggets from left knee posterior capsule sprain",
-      "date": "2026-12-31",
-      "time": "01:31",
-      "ts": "2026-12-31T01:31:22+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/northwest-notes-lillard-nuggets-beringer-alexander.html",
-      "reporter": "Jon Krawczynski",
-      "category": "怪我",
-      "top": false,
-      "minor": true,
-      "summary": "ティンバーウルブズは左膝の後方関節包捻挫について、約2週間前に7〜10日後の再評価を発表して以降、正式な更新を出していない。チーム・リーグ関係者の話ではジョアン・ベリンガーは復帰に近づいており、最速で1月1日（金、日本時間）のナゲッツ戦で戻る可能性がある。20歳にとってNBAで初めての本格的な負傷のため、球団は正確な復帰日を定めることを避けているという。",
-      "summaryEn": "The Timberwolves have not issued a formal update since announcing about two weeks ago that Joan Beringer's left knee posterior capsule sprain would be reevaluated in seven to 10 days. Team and league sources say Beringer is getting close to returning and could be back as soon as Thursday against Denver. Because it is the first real injury of the 20-year-old's NBA career, the team wants to avoid setting an exact target date."
-    },
-    {
       "id": "gh-20261231-feature-nba-private-capital-front-office-sports",
       "level": "feature",
       "teams": [
@@ -2472,126 +2282,6 @@
       "top": false,
       "summary": "Front Office Sportsの特集によると、NBAでは2025年以降に支配権の移る球団売却が6件あり、合計評価額は約390億ドルに達した。大型売却のペースが続くかは不透明でも、少数株主への競争は強まっており、プライベートエクイティやファミリーオフィスが資金と不動産開発などの知見を持ち込んでいる。球団経営がコート外の収益源やファン体験まで含む事業へ変わる中、評価額がどこまで上がるかが焦点になっている。",
       "summaryEn": "Front Office Sports reports that six change-of-control NBA team sales since 2025 have carried a combined value of nearly $39 billion. Even if blockbuster sales slow, competition for minority stakes is intensifying, with private equity firms and family offices bringing capital and expertise in areas such as real estate development. As running a team increasingly means building revenue streams and fan experiences off the court, the question is how much higher valuations can go."
-    },
-    {
-      "id": "gh-20261231-malik-beasley-sued-unpaid-debt-espn",
-      "level": "reported",
-      "teams": [],
-      "headline": "マリック・ビーズリー、未払い債務約170万ドルで提訴される　スポーツ金融会社がマイアミの民事裁判所に訴え",
-      "headlineEn": "Malik Beasley sued for nearly $1.7 million over unpaid debt",
-      "date": "2026-12-31",
-      "time": "00:55",
-      "ts": "2026-12-31T00:55:00+09:00",
-      "sourceName": "ESPN",
-      "url": "https://www.espn.com/nba/story/_/id/50920333/malik-beasley-sued-17-million-unpaid-debt",
-      "reporter": "David Purdum",
-      "category": "話題",
-      "top": false,
-      "summary": "スポーツ金融会社アリヤ・スポーツ・ファイナンス・ファンドが、未払い債務約170万ドルの支払いを求めてマリック・ビーズリーをマイアミの民事裁判所に提訴したとESPNが報じた。訴状によるとビーズリーは2022年に310万ドル、2024年に26万3000ドルを借り入れ、2025年の満期時に約169万8462ドルが未払いのままだったという。ビーズリーは12月に賭博関連事件で有罪を認めており、量刑は10月に予定されている。",
-      "summaryEn": "ESPN reported that Aliya Sports Finance Fund sued Malik Beasley in Miami civil court seeking nearly $1.7 million in unpaid debt. According to the suit, Beasley borrowed $3.1 million in 2022 and another $263,000 in 2024, leaving about $1,698,462 unpaid when the loans matured in 2025. Beasley pleaded guilty in December in a gambling-related case and is scheduled to be sentenced in October."
-    },
-    {
-      "id": "gh-20261231-lebron-draymond-green-front-office",
-      "level": "reported",
-      "teams": [
-        "PHI",
-        "WAS"
-      ],
-      "headline": "レブロン・ジェームズ、ドレイモンド・グリーン獲得は「フロントの仕事」と明言避ける　優勝を狙うチームの力になると評価",
-      "headlineEn": "LeBron James deflects Draymond Green question to 76ers front office, calls Green an asset to any contender",
-      "date": "2026-12-31",
-      "time": "00:20",
-      "ts": "2026-12-31T00:20:49+09:00",
-      "sourceName": "Hoops Rumors",
-      "url": "https://www.hoopsrumors.com/2026/12/draymond-green-notes-sixers-celtics-pelicans-warriors.html",
-      "reporter": "",
-      "category": "トレード",
-      "top": false,
-      "summary": "76ersのレブロン・ジェームズはキングス戦後の取材で、ドレイモンド・グリーンが買取でフリーエージェントになった場合に一緒にプレーしたいかという質問を予期し、「私はフロントではない。チームに合うか判断するのはフロントの仕事」と明言を避けた。そのうえで、優勝を狙うチームにとってグリーンは力になる存在で、「信じられないほどの競争者」だと評価した。グリーンをウィザーズへ送る取引はまだ公式発表されておらず、第三のチームへの再移籍や買取の可能性も残っている。",
-      "summaryEn": "After the 76ers' win over Sacramento, LeBron James anticipated the question of whether he would want to play with Draymond Green if Green is bought out, and deflected it: \"I'm not in the front office. That is the front office's job to see if it's good for our team.\" He added that Green adds value to any team striving to win a championship and called him a great ultra competitor. The trade sending Green to Washington is not yet official, and a flip to a third team or a buyout remains possible."
-    },
-    {
-      "id": "gh-20261231-gossip-sidney-kimmel-dies-98",
-      "level": "gossip",
-      "teams": [
-        "MIA"
-      ],
-      "headline": "ヒート共同オーナーのシドニー・キンメル氏が98歳で死去　生涯の慈善寄付は8億5000万ドル超",
-      "headlineEn": "Heat part-owner Sidney Kimmel dies at 98 after giving over $850M to charity",
-      "summary": "アパレル大手ジョーンズ・アパレル・グループ創業者でヒート共同オーナーのシドニー・キンメル氏が、火曜にカリフォルニア州ビバリーヒルズで死去し、水曜に広報担当が発表した。映画プロデューサーとしても知られ、がん研究への5億5000万ドル超を含め生涯で8億5000万ドル超を寄付し、遺産からの拠出を含めると10億ドルを超える見込みだという。",
-      "summaryEn": "Sidney Kimmel, founder of Jones Apparel Group and a part-owner of the Miami Heat, died Tuesday in Beverly Hills, his spokesperson said Wednesday. Also known as a film producer, he donated more than $850 million during his lifetime, including over $550 million for cancer research, with estate commitments expected to push the total past $1 billion.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T09:56:29+09:00",
-      "sourceName": "Bastille Post",
-      "url": "https://www.bastillepost.com/global/article/6496410-sidney-kimmel-fashion-mogul-hollywood-producer-and-philanthropist-dies-at-98",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-dominique-wilkins-divorce-170k",
-      "level": "gossip",
-      "teams": [
-        "ATL"
-      ],
-      "headline": "ドミニク・ウィルキンス、離婚係争で妻と17万ドル巡り対立　妻側は「共同口座」と反論",
-      "headlineEn": "Dominique Wilkins divorce turns messy over alleged $170K withdrawal",
-      "summary": "殿堂入り選手ドミニク・ウィルキンスは離婚手続きの中で、別居中の妻が個人口座から17万ドルを引き出したと主張し返還を求めた。妻側は不正を否定し、口座は共同のものだったと反論している。",
-      "summaryEn": "Hall of Famer Dominique Wilkins claims in divorce filings that his estranged wife withdrew $170,000 from his personal bank account and wants it returned. She denies wrongdoing and says the account was jointly owned.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T07:45:29+09:00",
-      "sourceName": "Sportskeeda",
-      "url": "https://www.sportskeeda.com/basketball/news-dominique-wilkins-accuses-fourth-wife-jedidia-draining-170k-hard-earned-funds-amid-messy-divorce-battle",
-      "genre": "ドロドロ",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-lebron-zhuri-shoes",
-      "level": "gossip",
-      "teams": [
-        "PHI"
-      ],
-      "headline": "レブロン・ジェームズ、42歳誕生日前夜に娘ズーリの名前入りシューズ着用　舌の裏に名前刺繍",
-      "headlineEn": "LeBron James wears daughter Zhuri tribute shoes night before turning 42",
-      "summary": "76ersのレブロン・ジェームズは42歳の誕生日前夜のキングス戦で、娘ズーリの名前が舌の裏に刺繍されたナイキ・レブロン24「ズーリ」を着用した。青とピンクのグラデーションで、一般発売は未発表となっている。",
-      "summaryEn": "76ers star LeBron James wore the Nike LeBron 24 'Zhuri' against the Kings the night before his 42nd birthday, honoring his daughter with her name embroidered inside the tongue. The blue-and-pink pair has no announced public release.",
-      "date": "2026-12-31",
-      "ts": "2026-12-31T05:09:00+09:00",
-      "sourceName": "Athlon Sports",
-      "url": "https://athlonsports.com/nba/the-night-before-his-42nd-birthday-lebron-james-wore-a-tribute-to-his-daughter",
-      "genre": "ほのぼの",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-luka-thumbs-up-reaves",
-      "level": "gossip",
-      "teams": [
-        "LAL"
-      ],
-      "headline": "ルカ・ドンチッチ、オースティン・リーブスの「中指」カメラにサムズアップで応答　リーブス「もっと期待してたのに」",
-      "headlineEn": "Luka Doncic answers Austin Reaves' viral middle finger with a thumbs up",
-      "summary": "レイカーズのルカ・ドンチッチはロケッツ戦の第3クォーター、トンネルのカメラに向かって笑顔でサムズアップした。日曜のグリズリーズ戦でオースティン・リーブスが同じカメラに中指を立ててバズった直後で、リーブスは「もっと期待してた。彼はいい奴だ」と冗談を言った。",
-      "summaryEn": "Lakers star Luka Doncic smiled and gave a thumbs up to the tunnel camera in the third quarter against the Rockets, days after Austin Reaves went viral for flipping off the same camera against the Grizzlies. Reaves joked that he had expected better from Doncic, calling him a good guy.",
-      "date": "2026-12-31",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/lakers-luka-doncic-responds-to-austin-reaves-viral-middle-finger-with-tunnel-gesture/",
-      "genre": "キラキラ",
-      "top": false
-    },
-    {
-      "id": "gh-20261231-gossip-mike-brown-ejection-dpog",
-      "level": "gossip",
-      "teams": [
-        "NYK"
-      ],
-      "headline": "マイク・ブラウン監督、ニックス初退場の夜に選手から「守備最優秀選手」表彰　ジョシュ・ハート「今日一番フィジカルだった」",
-      "headlineEn": "Mike Brown ejected for first time as Knicks coach, then named Defensive Player of the Game by players",
-      "summary": "マイク・ブラウン監督はジャズ戦115-111の第3クォーター、審判ブランドン・アデアへの抗議でテクニカル2回を受け、ニックス監督として初退場となった。ブラウンは「ヘッドコーチ人生でこんなに無礼な扱いは初めて」と語ったが、試合後は選手たちからチームの「守備最優秀選手」に選ばれ、ジョシュ・ハートは「今日一番フィジカルだったのは彼」と冗談を飛ばした。",
-      "summaryEn": "Mike Brown was ejected for the first time as Knicks head coach in the third quarter of the 115-111 win over the Jazz after two technicals for arguing with referee Brandon Adair. Brown said he had never been disrespected like that as a head coach, but players later named him Defensive Player of the Game, with Josh Hart joking he was their most physical player that day.",
-      "date": "2026-12-31",
-      "sourceName": "New York Post",
-      "url": "https://nypost.com/2026/12/30/sports/mike-brown-completely-loses-it-in-first-ejection-as-knicks-head-coach/",
-      "genre": "舞台裏",
-      "top": false
     },
     {
       "level": "official",
