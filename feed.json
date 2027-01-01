@@ -1,6 +1,26 @@
 {
   "articles": [
     {
+      "id": "gh-20270101-nets-no-dialogue-sabonis-kings-lewis",
+      "level": "rumor",
+      "teams": [
+        "BKN",
+        "SAC"
+      ],
+      "headline": "ネッツ、ドマンタス・サボニスについてキングスと協議していないと地元記者　ジュリアス・ランドルとの交換関心も進展なし",
+      "headlineEn": "Nets have had no dialogue with Kings about Domantas Sabonis, local reporter says",
+      "date": "2027-01-01",
+      "time": "23:29",
+      "ts": "2027-01-01T23:29:08+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2027/01/nets-notes-sabonis-brown-jr-poole-nelson.html",
+      "reporter": "Brian Lewis",
+      "category": "トレード",
+      "top": false,
+      "summary": "ニューヨーク・ポストのブライアン・ルイス記者によると、キングスがドマンタス・サボニスとジュリアス・ランドルの交換に関心を示しているとの報道がある一方、ネッツはサボニスについてキングスと一切協議していないという。サボニスはリバウンド力があるものの、ネッツのペイント守備の課題を解決する選手ではないとルイス記者は指摘している。サボニスの契約は来季4860万ドルが残っている。",
+      "summaryEn": "The Nets have had no dialogue with the Kings about Domantas Sabonis, according to Brian Lewis of the New York Post, despite reports that Sacramento is interested in swapping Sabonis for Julius Randle. Lewis notes that while Sabonis is a prolific rebounder, he would not solve Brooklyn's rim-protection issues. Sabonis has one more season at $48.6 million remaining on his contract."
+    },
+    {
       "id": "gh-20270101-rss-espn-seven-questions-2027",
       "level": "rumor",
       "provisional": true,
@@ -4030,6 +4050,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-01T23:23:02+09:00",
+  "updatedAt": "2027-01-01T23:45:25+09:00",
   "version": 1
 }
