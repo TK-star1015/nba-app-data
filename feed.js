@@ -1,6 +1,45 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20270102-jalen-brunson-cortisone-shot-wrist-bondy",
+   "level": "reported",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "ジェイレン・ブランソン、手術したシューティング側の手首に最近コルチゾン注射　直近2試合で肩にしびれも",
+   "headlineEn": "Jalen Brunson recently received cortisone shot in surgically repaired shooting wrist",
+   "date": "2027-01-02",
+   "time": "01:16",
+   "ts": "2027-01-02T01:16:25+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+   "reporter": "Stefan Bondy",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "summary": "ニューヨーク・ポストのステファン・ボンディ記者によると、ジェイレン・ブランソンは手術を受けたシューティング側の手首に最近コルチゾン注射を受けたという。ブランソンは直近2試合で肩にしびれを2度経験し、サンズ戦では右肩にキネシオテープを貼って出場した。サンズ戦は24得点もフィールドゴール8/23と苦しんだ。",
+   "summaryEn": "Jalen Brunson recently received a cortisone shot in his surgically repaired shooting wrist, according to Stefan Bondy of the New York Post. Brunson has also suffered a couple of stingers in the last two games and wore kinesiology tape on his right shoulder against the Suns. He scored 24 points in that game but shot just 8-of-23 from the field."
+  },
+  {
+   "id": "gh-20270102-derozan-unlikely-knicks-target-bondy",
+   "level": "rumor",
+   "teams": [
+    "NYK"
+   ],
+   "headline": "デマー・デローザン、ニックスの獲得対象になる可能性は低いと地元記者　キングス時代にブラウンHCとベンチ起用で不満",
+   "headlineEn": "DeMar DeRozan unlikely to be Knicks target, local reporter says",
+   "date": "2027-01-02",
+   "time": "01:16",
+   "ts": "2027-01-02T01:16:25+09:00",
+   "sourceName": "Hoops Rumors",
+   "url": "https://www.hoopsrumors.com/2027/01/knicks-notes-500-mark-dadiet-brunson-center-options-derozan-brooks.html",
+   "reporter": "Stefan Bondy",
+   "category": "トレード",
+   "top": false,
+   "summary": "ニューヨーク・ポストのステファン・ボンディ記者によると、ナゲッツにウェイブされたデマー・デローザンがニックスの獲得対象になる可能性は低いという。理由の一つとして、デローザンがキングス時代にマイク・ブラウンHCからベンチ起用を求められて不満を抱いた経緯が挙げられている。デローザンは優勝を狙えるチームへの加入を希望していると報じられている。",
+   "summaryEn": "DeMar DeRozan, waived by the Nuggets this week, is not a likely target for the Knicks, according to Stefan Bondy of the New York Post. Among the reasons Bondy hears is DeRozan's stint with the Kings under Mike Brown, when he got upset after Brown asked the veteran wing to come off the bench. DeRozan has been reported to want to join a contending team."
+  },
+  {
    "id": "gh-20270102-green-porzingis-moody-out-spurs-trade-pending",
    "level": "official",
    "teams": [
@@ -4076,6 +4115,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T00:14:17+09:00",
+ "updatedAt": "2027-01-02T01:25:53+09:00",
  "version": 1
 };
