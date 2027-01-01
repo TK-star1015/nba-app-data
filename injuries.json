@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T08:15:00+09:00",
- "edition": "2027-01-01_06_15PM",
+ "updatedAt": "2027-01-02T08:30:00+09:00",
+ "edition": "2027-01-01_06_30PM",
  "teams": {
   "SAS": [
    {
@@ -301,6 +301,14 @@
     "outlookEn": "Missed three straight games with a left ankle sprain and bone bruise, but was upgraded from questionable to available for Dec. 27 vs. the Clippers (NBA official injury report)"
    },
    {
+    "name": "ケンタビアス・コールドウェル＝ポープ",
+    "nameEn": "Kentavious Caldwell-Pope",
+    "status": "Out",
+    "reason": "Left Toe Sprain",
+    "reasonJa": "左つま先の捻挫",
+    "lastSeen": "2027-01-02"
+   },
+   {
     "name": "レブロン・ジェームズ",
     "nameEn": "LeBron James",
     "status": "Out",
@@ -309,17 +317,9 @@
     "lastSeen": "2026-12-31"
    },
    {
-    "name": "ケンタビアス・コールドウェル＝ポープ",
-    "nameEn": "Kentavious Caldwell-Pope",
-    "status": "Questionable",
-    "reason": "Left Toe Sprain",
-    "reasonJa": "左つま先の捻挫",
-    "lastSeen": "2027-01-02"
-   },
-   {
     "name": "VJ・エッジコム",
     "nameEn": "VJ Edgecombe",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Lumbar Spine Contusion",
     "reasonJa": "腰椎の打撲",
     "lastSeen": "2027-01-02"
