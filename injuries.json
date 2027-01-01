@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T02:15:00+09:00",
- "edition": "2027-01-01_12_15PM",
+ "updatedAt": "2027-01-02T02:30:00+09:00",
+ "edition": "2027-01-01_12_30PM",
  "teams": {
   "SAS": [
    {
@@ -313,6 +313,14 @@
     "lastSeen": "2026-12-31"
    },
    {
+    "name": "マーカス・スマート",
+    "nameEn": "Marcus Smart",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
+   },
+   {
     "name": "タリ・イーソン",
     "nameEn": "Tari Eason",
     "status": "Questionable",
@@ -370,8 +378,8 @@
     "name": "ユスフ・ヌルキッチ",
     "nameEn": "Jusuf Nurkic",
     "status": "Out",
-    "reason": "Right Foot / Heel",
-    "reasonJa": "右足／かかと",
+    "reason": "Right Foot / Heel Injury Management",
+    "reasonJa": "右足／かかとの負傷（経過観察）",
     "lastSeen": "2027-01-02"
    }
   ],
