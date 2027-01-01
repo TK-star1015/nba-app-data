@@ -105,6 +105,26 @@ window.NBA_FEED = {
    }
   },
   {
+   "id": "gh-20270102-porzingis-responds-dunleavy-high-and-dry",
+   "level": "reported",
+   "teams": [
+    "GSW",
+    "WAS"
+   ],
+   "headline": "クリスタプス・ポルジンギス、ダンリービーGMの「見捨てられた」批判に反論　「引退も考えた。健康を優先した」",
+   "headlineEn": "Kristaps Porzingis fires back at GM Dunleavy's 'high and dry' criticism, says he considered retiring",
+   "date": "2027-01-02",
+   "time": "07:47",
+   "ts": "2027-01-02T07:47:56+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/article/kristaps-porzingis-says-it-sucks-to-hear-warriors-gm-say-he-left-them-high-and-dry-amid-health-issues-224756704.html",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "ウォリアーズのマイク・ダンリービーGMは2日、2年4000万ドル契約後に一度も出場しなかったクリスタプス・ポルジンギスについて「見捨てられた。かなり品のない行為だ」と公に批判した。ポルジンギスはXで「予想もしていなかった。プレーするつもりだったが健康状態が伴わず、引退も考えて健康を優先した。マイクのあんな言い方を聞くのはつらい」と反論した。",
+   "summaryEn": "Warriors GM Mike Dunleavy publicly criticized Kristaps Porzingis on Friday for never playing after signing a two-year, $40 million deal, saying Porzingis left the team 'high and dry' in a 'pretty low-brow move.' Porzingis responded on X that he had every intention to play but his health was not where it needed to be, that he had to consider retiring and put his health first, and that it sucks to hear Dunleavy talk like that."
+  },
+  {
    "id": "gh-20270102-banchero-wagner-expected-return-next-week",
    "level": "reported",
    "teams": [
@@ -199,6 +219,26 @@ window.NBA_FEED = {
    "roomHeadsEn": {
     "WAS": "Alex Sarr available Friday vs. Spurs after right thumb sprain; Will Riley out with migraine"
    }
+  },
+  {
+   "id": "gh-20270102-moses-moody-on-court-shooting-rehab-robbins",
+   "level": "rumor",
+   "teams": [
+    "WAS"
+   ],
+   "minor": true,
+   "headline": "モーゼス・ムーディー、ウィザーズのホームコートでシュート練習　膝蓋腱断裂手術のリハビリ継続中",
+   "headlineEn": "Moses Moody puts up shots on Wizards' home court as patellar tendon rehab continues",
+   "date": "2027-01-02",
+   "time": "05:40",
+   "ts": "2027-01-02T05:40:22+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/joshrobbins.bsky.social/post/3n632n42oc22m",
+   "reporter": "Josh Robbins",
+   "category": "怪我",
+   "top": false,
+   "summary": "地元記者のジョシュ・ロビンスは、モーゼス・ムーディーがキャピタル・ワン・アリーナのコートでシュート練習をしていたと伝えた。ムーディーは2026年3月の膝蓋腱断裂の修復手術からのリハビリを続けており、ウィザーズ移籍後も回復過程にある。",
+   "summaryEn": "Local writer Josh Robbins reported that Moses Moody was on the Capital One Arena court putting up shots. Moody continues to rehab from his March 2026 surgery to repair a ruptured patellar tendon following his move to Washington."
   },
   {
    "id": "gh-20270102-rui-hachimura-quarantined-illness-adelman",
@@ -4288,6 +4328,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T08:05:55+09:00",
+ "updatedAt": "2027-01-02T08:08:13+09:00",
  "version": 1
 };
