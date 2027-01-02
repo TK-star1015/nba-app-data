@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "09:30",
+   "ts": "2027-01-02T09:30:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_07_30PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": false,
+   "teams": [
+    "DAL"
+   ],
+   "id": "gh-20270102-flagg-gafford-martin-out-rockets",
+   "headline": "クーパー・フラッグ、2日（土）ロケッツ戦は右腕打撲で欠場へ格下げ／ダニエル・ガフォードとケイレブ・マーティンも欠場",
+   "headlineEn": "Cooper Flagg downgraded to out Friday at Rockets with right arm contusion; Daniel Gafford, Caleb Martin also out",
+   "summary": "マーベリックスのクーパー・フラッグ（右腕の打撲）は、米金曜（日本時間2日土曜）のロケッツ戦について、出場困難（ダウトフル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間1月1日午後7時30分版）。ダニエル・ガフォード（左膝の捻挫）とケイレブ・マーティン（左足首の打撲）も同戦について出場困難から欠場へ格下げされた。3選手の復帰の見通しはレポートに示されていない。",
+   "summaryEn": "Dallas Mavericks forward Cooper Flagg (right arm contusion) has been downgraded from doubtful to out for Friday's game at the Rockets (Saturday JST), according to the NBA's official injury report (7:30 p.m. ET edition, Jan. 1). Daniel Gafford (left knee sprain) and Caleb Martin (left ankle contusion) were also downgraded from doubtful to out for the same game. No return outlook for any of the three was given in the report.",
+   "roomHeads": {
+    "DAL": "クーパー・フラッグ、2日（土）ロケッツ戦は右腕打撲で欠場へ格下げ／ダニエル・ガフォードとケイレブ・マーティンも欠場"
+   },
+   "roomHeadsEn": {
+    "DAL": "Cooper Flagg downgraded to out Friday at Rockets with right arm contusion; Daniel Gafford, Caleb Martin also out"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "09:15",
    "ts": "2027-01-02T09:15:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -4380,6 +4406,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T09:20:40+09:00",
+ "updatedAt": "2027-01-02T09:35:18+09:00",
  "version": 1
 }
