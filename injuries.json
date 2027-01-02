@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T10:15:00+09:00",
- "edition": "2027-01-01_08_15PM",
+ "updatedAt": "2027-01-02T11:45:00+09:00",
+ "edition": "2027-01-01_09_45PM",
  "teams": {
   "SAS": [
    {
@@ -836,8 +836,8 @@
     "name": "アーロン・ウィギンズ",
     "nameEn": "Aaron Wiggins",
     "status": "Out",
-    "reason": "Left Achilles Tendinitis / Tendinopathy",
-    "reasonJa": "左アキレス腱の腱炎・腱障害",
+    "reason": "Left Achilles Tendinitis",
+    "reasonJa": "左アキレス腱の腱炎",
     "lastSeen": "2027-01-02",
     "outlook": "左アキレス腱炎のリハビリが進み、1月4〜7日頃に再評価の見通し（12月28日報道、復帰は1月7日頃、ESPN推定）",
     "outlookEn": "Progressing in rehabilitation for left Achilles tendinitis and will be re-evaluated around Jan. 4-7 (reported Dec. 28; expected back around Jan. 7, ESPN estimate)"
