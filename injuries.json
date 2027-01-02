@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T08:45:00+09:00",
- "edition": "2027-01-01_06_45PM",
+ "updatedAt": "2027-01-02T09:15:00+09:00",
+ "edition": "2027-01-01_07_15PM",
  "teams": {
   "SAS": [
    {
@@ -469,17 +469,9 @@
    {
     "name": "マーカス・スマート",
     "nameEn": "Marcus Smart",
-    "status": "Questionable",
+    "status": "Out",
     "reason": "Illness",
     "reasonJa": "体調不良",
-    "lastSeen": "2027-01-02"
-   },
-   {
-    "name": "タリ・イーソン",
-    "nameEn": "Tari Eason",
-    "status": "Questionable",
-    "reason": "Left IT Band Strain",
-    "reasonJa": "左腸脛靭帯の肉離れ",
     "lastSeen": "2027-01-02"
    }
   ],
@@ -1021,18 +1013,6 @@
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
    }
   ],
-  "BKN": [
-   {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
-    "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2027-01-01",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   }
-  ],
   "SAC": [
    {
     "name": "ベン・シモンズ",
@@ -1040,17 +1020,9 @@
     "status": "Out",
     "reason": "Right Achilles Tendon Repair / Surgery",
     "reasonJa": "右アキレス腱の修復手術",
-    "lastSeen": "2027-01-01",
+    "lastSeen": "2027-01-02",
     "outlook": "右アキレス腱断裂の手術で今季絶望の見通し",
     "outlookEn": "Out for the season after right Achilles surgery"
-   },
-   {
-    "name": "デアンドレ・ハンター",
-    "nameEn": "De'Andre Hunter",
-    "status": "Out",
-    "reason": "Right Hip Soreness / Tightness",
-    "reasonJa": "右股関節の痛み・張り",
-    "lastSeen": "2027-01-01"
    },
    {
     "name": "ゲイブ・ビンセント",
@@ -1058,7 +1030,7 @@
     "status": "Out",
     "reason": "Right MCL Sprain",
     "reasonJa": "右内側側副靭帯の捻挫",
-    "lastSeen": "2027-01-01"
+    "lastSeen": "2027-01-02"
    },
    {
     "name": "リーキー・ブラック",
@@ -1066,7 +1038,15 @@
     "status": "Out",
     "reason": "Left Plantar Fasciitis",
     "reasonJa": "左足底筋膜炎",
-    "lastSeen": "2027-01-01"
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "デアンドレ・ハンター",
+    "nameEn": "De'Andre Hunter",
+    "status": "Questionable",
+    "reason": "Right Hip Soreness / Tightness",
+    "reasonJa": "右股関節の痛み・張り",
+    "lastSeen": "2027-01-02"
    }
   ],
   "PHX": [
@@ -1084,7 +1064,7 @@
     "status": "Out",
     "reason": "Left Knee Tendon Strain",
     "reasonJa": "左膝腱の張り",
-    "lastSeen": "2027-01-01",
+    "lastSeen": "2027-01-02",
     "outlook": "左膝腱の肉離れで週単位の離脱継続、明確な復帰時期は未定（12月29日、ジョーダン・オットHC）、復帰は1月8日頃の見通し（ESPN推定）",
     "outlookEn": "Week-to-week with a left knee tendon strain and no clear timetable to return (coach Jordan Ott, Dec. 29); expected back around Jan. 8 (ESPN estimate)"
    },
@@ -1094,7 +1074,7 @@
     "status": "Out",
     "reason": "Left Ankle Boney Edema",
     "reasonJa": "左足首の骨浮腫",
-    "lastSeen": "2027-01-01",
+    "lastSeen": "2027-01-02",
     "outlook": "左足首の骨浮腫で週単位の離脱継続、復帰は1月7日頃の見通し（ESPN推定）",
     "outlookEn": "Week-to-week with left ankle boney edema; expected back around Jan. 7 (ESPN estimate)"
    },
@@ -1104,9 +1084,21 @@
     "status": "Out",
     "reason": "Left Shoulder Surgery",
     "reasonJa": "左肩の手術",
-    "lastSeen": "2027-01-01",
+    "lastSeen": "2027-01-02",
     "outlook": "左肩の手術で長期離脱、復帰は2月3日頃の見通し（ESPN推定）",
     "outlookEn": "Out long-term after left shoulder surgery; expected back around Feb. 3 (ESPN estimate)"
+   }
+  ],
+  "BKN": [
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2027-01-01",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
    }
   ],
   "GSW": [
