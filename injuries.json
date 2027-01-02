@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T09:30:00+09:00",
- "edition": "2027-01-01_07_30PM",
+ "updatedAt": "2027-01-02T10:15:00+09:00",
+ "edition": "2027-01-01_08_15PM",
  "teams": {
   "SAS": [
    {
@@ -1013,6 +1013,90 @@
     "outlookEn": "Expected back around Jan. 31 (ESPN estimate)"
    }
   ],
+  "BKN": [
+   {
+    "name": "ノーラン・トラオレ",
+    "nameEn": "Nolan Traore",
+    "status": "Out",
+    "reason": "Right Hamstring Strain",
+    "reasonJa": "右ハムストリングの肉離れ",
+    "lastSeen": "2027-01-02",
+    "outlook": "1月27日頃に再評価の見通し",
+    "outlookEn": "To be re-evaluated around Jan. 27"
+   }
+  ],
+  "GSW": [
+   {
+    "name": "アル・ホーフォード",
+    "nameEn": "Al Horford",
+    "status": "Out",
+    "reason": "Bilateral Low Back Injury Management",
+    "reasonJa": "両側腰部の負傷（経過観察）",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "ブランディン・ポジェムスキー",
+    "nameEn": "Brandin Podziemski",
+    "status": "Out",
+    "reason": "Left Oblique Tear",
+    "reasonJa": "左腹斜筋の断裂",
+    "lastSeen": "2027-01-02",
+    "outlook": "腹斜筋損傷で最低2週間離脱し、復帰は1月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Expected to miss at least two weeks with an oblique strain; expected back around Jan. 15 (ESPN estimate)"
+   },
+   {
+    "name": "ディアンソニー・メルトン",
+    "nameEn": "De'Anthony Melton",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ドレイモンド・グリーン",
+    "nameEn": "Draymond Green",
+    "status": "Out",
+    "reason": "Bilateral Low Back Injury Management",
+    "reasonJa": "両側腰部の負傷（経過観察）",
+    "lastSeen": "2026-12-29"
+   },
+   {
+    "name": "ゲイリー・ペイトン2世",
+    "nameEn": "Gary Payton II",
+    "status": "Out",
+    "reason": "Left Knee Injury Management",
+    "reasonJa": "左膝の負傷（経過観察）",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ジミー・バトラー",
+    "nameEn": "Jimmy Butler III",
+    "status": "Out",
+    "reason": "Right ACL Repair / Surgery",
+    "reasonJa": "右前十字靭帯の修復手術",
+    "lastSeen": "2027-01-02",
+    "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Recovering from a torn right ACL; expected back around Jan. 15 (ESPN estimate)"
+   },
+   {
+    "name": "モーゼス・ムーディー",
+    "nameEn": "Moses Moody",
+    "status": "Out",
+    "reason": "Left Patellar Tendon Repair / Surgery",
+    "reasonJa": "左膝蓋腱の修復手術",
+    "lastSeen": "2026-12-29",
+    "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
+    "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
+   },
+   {
+    "name": "ステフィン・カリー",
+    "nameEn": "Stephen Curry",
+    "status": "Probable",
+    "reason": "Right Knee Contusion / Bone Bruise",
+    "reasonJa": "右膝の打撲・骨挫傷",
+    "lastSeen": "2027-01-02"
+   }
+  ],
   "SAC": [
    {
     "name": "ベン・シモンズ",
@@ -1089,78 +1173,34 @@
     "outlookEn": "Out long-term after left shoulder surgery; expected back around Feb. 3 (ESPN estimate)"
    }
   ],
-  "BKN": [
+  "POR": [
    {
-    "name": "ノーラン・トラオレ",
-    "nameEn": "Nolan Traore",
+    "name": "シェイドン・シャープ",
+    "nameEn": "Shaedon Sharpe",
     "status": "Out",
-    "reason": "Right Hamstring Strain",
-    "reasonJa": "右ハムストリングの肉離れ",
-    "lastSeen": "2027-01-01",
-    "outlook": "1月27日頃に再評価の見通し",
-    "outlookEn": "To be re-evaluated around Jan. 27"
-   }
-  ],
-  "GSW": [
-   {
-    "name": "アル・ホーフォード",
-    "nameEn": "Al Horford",
-    "status": "Out",
-    "reason": "Bilateral Low Back Injury Management",
-    "reasonJa": "両側腰部の負傷（経過観察）",
-    "lastSeen": "2026-12-29"
+    "reason": "Right Meniscus Surgery",
+    "reasonJa": "右半月板の手術",
+    "lastSeen": "2027-01-02",
+    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
+    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
    },
    {
-    "name": "ディアンソニー・メルトン",
-    "nameEn": "De'Anthony Melton",
+    "name": "ビト・クレイチ",
+    "nameEn": "Vit Krejci",
     "status": "Out",
-    "reason": "Left Knee Injury Management",
-    "reasonJa": "左膝の負傷（経過観察）",
-    "lastSeen": "2026-12-31"
+    "reason": "Left Ankle Fracture",
+    "reasonJa": "左足首の骨折",
+    "lastSeen": "2027-01-02",
+    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
+    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    },
    {
-    "name": "ドレイモンド・グリーン",
-    "nameEn": "Draymond Green",
-    "status": "Out",
-    "reason": "Bilateral Low Back Injury Management",
-    "reasonJa": "両側腰部の負傷（経過観察）",
-    "lastSeen": "2026-12-29"
-   },
-   {
-    "name": "ゲイリー・ペイトン2世",
-    "nameEn": "Gary Payton II",
-    "status": "Out",
-    "reason": "Left Knee Effusion / Swelling",
-    "reasonJa": "左膝の腫れ",
-    "lastSeen": "2026-12-31"
-   },
-   {
-    "name": "ジミー・バトラー",
-    "nameEn": "Jimmy Butler III",
-    "status": "Out",
-    "reason": "Right ACL Repair / Surgery",
-    "reasonJa": "右前十字靭帯の修復手術",
-    "lastSeen": "2026-12-31",
-    "outlook": "右膝前十字靱帯の回復中で、復帰は1月15日頃の見通し（ESPN推定）",
-    "outlookEn": "Recovering from a torn right ACL; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "モーゼス・ムーディー",
-    "nameEn": "Moses Moody",
-    "status": "Out",
-    "reason": "Left Patellar Tendon Repair / Surgery",
-    "reasonJa": "左膝蓋腱の修復手術",
-    "lastSeen": "2026-12-29",
-    "outlook": "練習での負荷を段階的に上げ、復帰は1月15日頃の見通し（ESPN推定）",
-    "outlookEn": "Gradually increasing practice workload; expected back around Jan. 15 (ESPN estimate)"
-   },
-   {
-    "name": "ステフィン・カリー",
-    "nameEn": "Stephen Curry",
-    "status": "Out",
-    "reason": "Right Knee Contusion / Bone Bruise",
-    "reasonJa": "右膝の打撲・骨挫傷",
-    "lastSeen": "2026-12-31"
+    "name": "ジャ・モラント",
+    "nameEn": "Ja Morant",
+    "status": "Questionable",
+    "reason": "Illness",
+    "reasonJa": "体調不良",
+    "lastSeen": "2027-01-02"
    }
   ],
   "MEM": [
@@ -1219,28 +1259,6 @@
     "lastSeen": "2026-12-30",
     "outlook": "中度の右ハムストリング肉離れで少なくとも3週間離脱、復帰は1月5日頃の見通し（ESPN推定）",
     "outlookEn": "Out at least three weeks with a moderate right hamstring strain; expected back around Jan. 5 (ESPN estimate)"
-   }
-  ],
-  "POR": [
-   {
-    "name": "シェイドン・シャープ",
-    "nameEn": "Shaedon Sharpe",
-    "status": "Out",
-    "reason": "Right Meniscus Surgery",
-    "reasonJa": "右半月板の手術",
-    "lastSeen": "2026-12-30",
-    "outlook": "膝半月板の負傷で約6か月の離脱、復帰は2027年3月上旬頃の見通し",
-    "outlookEn": "Expected back in early March 2027 after missing about six months with a torn meniscus"
-   },
-   {
-    "name": "ビト・クレイチ",
-    "nameEn": "Vit Krejci",
-    "status": "Out",
-    "reason": "Left Ankle Fracture",
-    "reasonJa": "左足首の骨折",
-    "lastSeen": "2026-12-30",
-    "outlook": "左足首の手術で8週間後に再評価、復帰は1月12日頃の見通し",
-    "outlookEn": "To be re-evaluated eight weeks after left ankle surgery; expected back around Jan. 12"
    }
   ]
  }
