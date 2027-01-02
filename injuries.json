@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updatedAt": "2027-01-02T09:15:00+09:00",
- "edition": "2027-01-01_07_15PM",
+ "updatedAt": "2027-01-02T09:30:00+09:00",
+ "edition": "2027-01-01_07_30PM",
  "teams": {
   "SAS": [
    {
@@ -389,6 +389,30 @@
   ],
   "DAL": [
    {
+    "name": "ケイレブ・マーティン",
+    "nameEn": "Caleb Martin",
+    "status": "Out",
+    "reason": "Left Ankle Contusion",
+    "reasonJa": "左足首の打撲",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "クーパー・フラッグ",
+    "nameEn": "Cooper Flagg",
+    "status": "Out",
+    "reason": "Right Arm Contusion",
+    "reasonJa": "右腕の打撲",
+    "lastSeen": "2027-01-02"
+   },
+   {
+    "name": "ダニエル・ガフォード",
+    "nameEn": "Daniel Gafford",
+    "status": "Out",
+    "reason": "Left Knee Sprain",
+    "reasonJa": "左膝の捻挫",
+    "lastSeen": "2027-01-02"
+   },
+   {
     "name": "デレック・ライブリー2世",
     "nameEn": "Dereck Lively II",
     "status": "Out",
@@ -430,30 +454,6 @@
     "status": "Out",
     "reason": "Right Ankle Impingement",
     "reasonJa": "右足首のインピンジメント",
-    "lastSeen": "2027-01-02"
-   },
-   {
-    "name": "ケイレブ・マーティン",
-    "nameEn": "Caleb Martin",
-    "status": "Doubtful",
-    "reason": "Left Ankle Contusion",
-    "reasonJa": "左足首の打撲",
-    "lastSeen": "2027-01-02"
-   },
-   {
-    "name": "クーパー・フラッグ",
-    "nameEn": "Cooper Flagg",
-    "status": "Doubtful",
-    "reason": "Right Arm Contusion",
-    "reasonJa": "右腕の打撲",
-    "lastSeen": "2027-01-02"
-   },
-   {
-    "name": "ダニエル・ガフォード",
-    "nameEn": "Daniel Gafford",
-    "status": "Doubtful",
-    "reason": "Left Knee Sprain",
-    "reasonJa": "左膝の捻挫",
     "lastSeen": "2027-01-02"
    }
   ],
