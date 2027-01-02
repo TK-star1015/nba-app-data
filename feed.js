@@ -1,6 +1,36 @@
 window.NBA_FEED = {
   "articles": [
     {
+      "id": "gh-20270102-kris-dunn-suspended-one-game-gobert",
+      "level": "official",
+      "teams": [
+        "DEN",
+        "MIN"
+      ],
+      "headline": "クリス・ダン、1試合の出場停止処分　ルディ・ゴベールの顔を強く押した行為で、3日（日）ニックス戦を欠場へ",
+      "headlineEn": "Kris Dunn suspended one game for forcibly shoving Rudy Gobert in the face; will miss Knicks game",
+      "date": "2027-01-02",
+      "time": "11:22",
+      "ts": "2027-01-02T11:22:15+09:00",
+      "sourceName": "NBA.com",
+      "url": "https://www.nba.com/news/nuggets-kris-dunn-suspended",
+      "reporter": "",
+      "category": "話題",
+      "top": false,
+      "summary": "NBAは、ナゲッツのクリス・ダンに無給で1試合の出場停止処分を科したと発表した。ティンバーウルブズ戦の第2クォーターにルディ・ゴベールの顔を強く押した行為が対象で、試合中はフラグラント1の判定で退場にはならなかった。ダンは3日（日）のニックス戦を欠場する。",
+      "summaryEn": "The NBA announced Nuggets guard Kris Dunn has been suspended one game without pay for forcibly shoving Timberwolves center Rudy Gobert in the face in the second quarter of Thursday's game. Dunn was assessed a flagrant 1 and was not ejected at the time. He will serve the suspension against the Knicks.",
+      "related": [
+        {
+          "label": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2027/01/nuggets-kris-dunn-suspended-one-game-by-nba.html"
+        },
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/kris-dunn-suspended-one-game-by-nba"
+        }
+      ]
+    },
+    {
       "id": "gh-20270102-lakers-spectrum-sportsnet-broadcast-continue",
       "level": "reported",
       "teams": [
@@ -4549,7 +4579,6 @@ window.NBA_FEED = {
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-02T11:23:29+09:00",
+  "updatedAt": "2027-01-02T11:26:15+09:00",
   "version": 1
-}
-;
+};
