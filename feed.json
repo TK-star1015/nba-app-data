@@ -3,6 +3,32 @@
   {
    "level": "official",
    "date": "2027-01-02",
+   "time": "09:15",
+   "ts": "2027-01-02T09:15:00+09:00",
+   "sourceName": "NBA公式レポート",
+   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_07_15PM.pdf",
+   "reporter": "",
+   "category": "怪我",
+   "top": false,
+   "minor": true,
+   "teams": [
+    "HOU"
+   ],
+   "id": "gh-20270102-marcus-smart-questionable-mavericks-illness",
+   "headline": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で欠場へ格下げ／タリ・イーソンは左腸脛靭帯の肉離れから出場可能へ格上げ",
+   "headlineEn": "Marcus Smart downgraded to out Friday vs. Mavericks with illness; Tari Eason upgraded to available with left IT band strain",
+   "summary": "ロケッツのマーカス・スマート（体調不良）は、米金曜（日本時間2日土曜）のマーベリックス戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間1月1日午後7時15分版）。一方、タリ・イーソンは左腸脛靭帯の肉離れで出場微妙とされていた同戦について、出場可能（アベイラブル）へ格上げされ、直近2試合の欠場からの復帰が見込まれる。両選手の今後の見通しはレポートに示されていない。",
+   "summaryEn": "Houston Rockets guard Marcus Smart (illness) has been downgraded from questionable to out for Friday's game against the Mavericks (Saturday JST), according to the NBA's official injury report (7:15 p.m. ET edition, Jan. 1). Forward Tari Eason, who had been questionable with a left IT band strain, has been upgraded to available for the same game and is expected to return after missing the previous two games. No further outlook for either player was given in the report.",
+   "roomHeads": {
+    "HOU": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で欠場へ格下げ／タリ・イーソンは左腸脛靭帯の肉離れから出場可能へ格上げ"
+   },
+   "roomHeadsEn": {
+    "HOU": "Marcus Smart downgraded to out Friday vs. Mavericks with illness; Tari Eason upgraded to available with left IT band strain"
+   }
+  },
+  {
+   "level": "official",
+   "date": "2027-01-02",
    "time": "08:45",
    "ts": "2027-01-02T08:45:00+09:00",
    "sourceName": "NBA公式レポート",
@@ -472,32 +498,6 @@
    },
    "roomHeadsEn": {
     "ORL": "Paolo Banchero and Franz Wagner still out Friday at Pistons; six Magic players sidelined"
-   }
-  },
-  {
-   "level": "official",
-   "date": "2027-01-02",
-   "time": "02:30",
-   "ts": "2027-01-02T02:30:00+09:00",
-   "sourceName": "NBA公式レポート",
-   "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_12_30PM.pdf",
-   "reporter": "",
-   "category": "怪我",
-   "top": false,
-   "minor": true,
-   "teams": [
-    "HOU"
-   ],
-   "id": "gh-20270102-marcus-smart-questionable-mavericks-illness",
-   "headline": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で出場微妙",
-   "headlineEn": "Marcus Smart questionable Friday vs. Mavericks with illness",
-   "summary": "ロケッツのマーカス・スマートは、体調不良のため米金曜（日本時間2日土曜）のマーベリックス戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間1月1日午後12時30分版）。復帰の見通しはレポートに示されていない。",
-   "summaryEn": "Houston Rockets guard Marcus Smart was newly listed as questionable for Friday's game against the Mavericks (Saturday JST) with an illness, according to the NBA's official injury report (12:30 p.m. ET edition, Jan. 1). The report gives no return outlook.",
-   "roomHeads": {
-    "HOU": "マーカス・スマート、2日（土）マーベリックス戦は体調不良で出場微妙"
-   },
-   "roomHeadsEn": {
-    "HOU": "Marcus Smart questionable Friday vs. Mavericks with illness"
    }
   },
   {
@@ -4380,6 +4380,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T08:50:32+09:00",
+ "updatedAt": "2027-01-02T09:20:40+09:00",
  "version": 1
 }
