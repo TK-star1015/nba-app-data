@@ -468,7 +468,7 @@ window.NBA_FEED = {
    "teams": [
     "PHX"
    ],
-   "headline": "デビン・ブッカー、12月平均30.7点で月間MVP候補に　ジャマリー・ブーイェアの起用とデジョンテ・マレーの適応も",
+   "headline": "デビン・ブッカー、12月平均30.7点で月間MVP候補に　ジャマリー・ブーイェの起用とデジョンテ・マレーの適応も",
    "headlineEn": "Devin Booker a Player of the Month candidate after averaging 30.7 in December; Bouyea's role and Dejounte Murray's adjustment also noted",
    "date": "2027-01-02",
    "time": "04:00",
@@ -478,7 +478,7 @@ window.NBA_FEED = {
    "reporter": "",
    "category": "分析",
    "top": false,
-   "summary": "デビン・ブッカーは12月に平均30.7点を記録し、直近10試合で8勝のサンズを牽引して西カンファレンス月間MVPの有力候補となっている。今季全34試合に出場し平均27.4点・5.1アシスト。ジャマリー・ブーイェアはニックス戦で19分16点とベンチから活躍し、ジョーダン・オットHCは出場時間が不安定でも準備を続ける姿勢を評価した。先月ペリカンズから加入したデジョンテ・マレーは最初の11試合で苦戦しており、新しいチームへの適応は過程だと語った。",
+   "summary": "デビン・ブッカーは12月に平均30.7点を記録し、直近10試合で8勝のサンズを牽引して西カンファレンス月間MVPの有力候補となっている。今季全34試合に出場し平均27.4点・5.1アシスト。ジャマリー・ブーイェはニックス戦で19分16点とベンチから活躍し、ジョーダン・オットHCは出場時間が不安定でも準備を続ける姿勢を評価した。先月ペリカンズから加入したデジョンテ・マレーは最初の11試合で苦戦しており、新しいチームへの適応は過程だと語った。",
    "summaryEn": "Devin Booker averaged 30.7 points in December while leading Phoenix to eight wins in its last 10 games, making him a strong Western Conference Player of the Month candidate. He has played all 34 games this season, averaging 27.4 points and 5.1 assists. Jamaree Bouyea scored 16 points in 19 minutes off the bench against New York, with coach Jordan Ott praising his readiness despite inconsistent minutes. Dejounte Murray, acquired from New Orleans last month, has struggled in his first 11 games and said adjusting to his new team is a process."
   },
   {
@@ -3008,7 +3008,7 @@ window.NBA_FEED = {
    "teams": [
     "PHI"
    ],
-   "headline": "レブロン・ジェームズとタイリース・マクシー、競合する予測市場2社の広告にクリスマス同時登場　76ersが予測市場の顔に",
+   "headline": "レブロン・ジェームズとタイリース・マキシー、競合する予測市場2社の広告にクリスマス同時登場　76ersが予測市場の顔に",
    "headlineEn": "LeBron James and Tyrese Maxey front rival prediction markets as the Sixers go all-in",
    "date": "2026-12-28",
    "time": "06:02",
@@ -3016,7 +3016,7 @@ window.NBA_FEED = {
    "sourceName": "Front Office Sports",
    "url": "https://frontofficesports.com/article/lebron-james-polymarket-maxey-kalshi/",
    "reporter": "Dennis Young",
-   "summary": "クリスマスに、レブロン・ジェームズはPolymarket、マクシーはKalshiと、競合する予測市場2社の新しい広告にそれぞれ登場した。76ersは10月にKalshiと複数年契約を結んでおり、NBA／WNBAで予測市場企業とエンドースメント契約を結んだ初のチームとされる。Front Office Sportsの報道では、レブロンのPolymarket契約は年1500万ドルで、76ersとの契約を上回るという。",
+   "summary": "クリスマスに、レブロン・ジェームズはPolymarket、マキシーはKalshiと、競合する予測市場2社の新しい広告にそれぞれ登場した。76ersは10月にKalshiと複数年契約を結んでおり、NBA／WNBAで予測市場企業とエンドースメント契約を結んだ初のチームとされる。Front Office Sportsの報道では、レブロンのPolymarket契約は年1500万ドルで、76ersとの契約を上回るという。",
    "summaryEn": "On Christmas, LeBron James and Tyrese Maxey appeared in new ads for rival prediction-market companies, Polymarket and Kalshi. The 76ers signed a multiyear Kalshi deal in October, becoming the first NBA or WNBA team to strike an endorsement deal with a prediction-market company. Front Office Sports has reported James's Polymarket deal pays $15 million per year, more than his 76ers contract.",
    "top": false
   },
