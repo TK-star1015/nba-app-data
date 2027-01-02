@@ -1,6 +1,26 @@
 window.NBA_FEED = {
  "articles": [
   {
+   "id": "gh-20270102-knicks-exploratory-talks-herb-jones-missi-matkovic-scotto",
+   "level": "rumor",
+   "teams": [
+    "NYK",
+    "NOP"
+   ],
+   "headline": "ニックス、ペリカンズのハーブ・ジョーンズ／イヴ・ミッシ／カルロ・マトコビッチを巡り予備的協議とスコット記者",
+   "headlineEn": "Knicks among teams in exploratory trade talks on Pelicans' Herb Jones, Yves Missi and Karlo Matkovic, per Scotto",
+   "date": "2027-01-02",
+   "time": "10:12",
+   "ts": "2027-01-02T10:12:41+09:00",
+   "sourceName": "Bluesky",
+   "url": "https://bsky.app/profile/mikeascotto.bsky.social/post/3n63jtzqvks2c",
+   "reporter": "Michael Scotto",
+   "category": "トレード",
+   "top": false,
+   "summary": "マイケル・スコット記者によると、ニックスはペリカンズのハーブ・ジョーンズ、イヴ・ミッシ、カルロ・マトコビッチを巡って予備的なトレード協議を行ったチームの一つだという。同記者がSiriusXM NBA Radioの番組「Deals and Dunks」で触れた内容で、具体的な条件や協議の進展は示されていない。",
+   "summaryEn": "The Knicks are among the teams that have had exploratory trade discussions around Pelicans forward Herb Jones, center Yves Missi and Karlo Matkovic, according to Michael Scotto, as noted on the \"Deals and Dunks\" SiriusXM NBA Radio show. No specific terms or progress in the talks were reported."
+  },
+  {
    "level": "official",
    "date": "2027-01-02",
    "time": "10:15",
@@ -4457,6 +4477,6 @@ window.NBA_FEED = {
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T10:21:44+09:00",
+ "updatedAt": "2027-01-02T10:26:54+09:00",
  "version": 1
 };
