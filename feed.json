@@ -1,6 +1,32 @@
 {
  "articles": [
   {
+   "id": "gh-20270102-paul-reed-head-injury-exits-magic",
+   "level": "reported",
+   "teams": [
+    "DET"
+   ],
+   "minor": true,
+   "headline": "ポール・リード、顔に肘を受けて頭部の負傷で途中退場　マジック戦前半残り2分49秒で倒れ、後半は復帰せず",
+   "headlineEn": "Paul Reed exits with head injury after elbow to face vs. Magic, does not return",
+   "date": "2027-01-02",
+   "time": "11:11",
+   "ts": "2027-01-02T11:11:00+09:00",
+   "sourceName": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/paul-reed-head-will-not-return-friday-vs-orl",
+   "reporter": "Omari Sankofa II",
+   "category": "怪我",
+   "top": false,
+   "summary": "ピストンズのポール・リードはマジック戦の前半残り2分49秒、ケビン・ポーターJr.の肘が顔に入って倒れ、ロッカールームへ下がった。ハーフタイム時点で頭部の負傷で出場微妙となり、第3クォーターにこの試合への復帰なしが決まった。離脱期間は示されていない。",
+   "summaryEn": "Paul Reed took an elbow to the face from Kevin Porter Jr. with 2:49 left in the first half against the Magic, fell to the floor and went to the locker room. He was listed as questionable at halftime with a head injury and ruled out during the third quarter. No absence timeline has been given.",
+   "related": [
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/omarisankofa.bsky.social/post/3n63n4d5rks2x"
+    }
+   ]
+  },
+  {
    "id": "gh-20270102-lebron-oldest-triple-double-record",
    "level": "reported",
    "teams": [
@@ -35,8 +61,8 @@
    "reporter": "Jack Baer",
    "category": "怪我",
    "top": false,
-   "summary": "セルティックスのポール・ジョージはジャズ戦で33得点を挙げ、チームは121-107で14連勝した。しかし第4クォーター終盤、ペイント内で回転しながら転倒して腕を痛め、ロッカールームへ下がって残り数分には復帰しなかった。診断や離脱期間はまだ示されていない。",
-   "summaryEn": "Paul George scored 33 points as the Celtics beat the Jazz 121-107 for their 14th straight win. Late in the fourth quarter, however, he fell hard while spinning in the paint, hurt his arm, was helped to the locker room and did not return for the final minutes. No diagnosis or absence timeline has been given yet.",
+   "summary": "セルティックスのポール・ジョージはジャズ戦で33得点を挙げ、チームは121-107で14連勝した。しかし第4クォーター終盤、ペイント内で回転しながら転倒して腕を痛め、ロッカールームへ下がって残り数分には復帰しなかった。試合後、腕の感覚は「大丈夫」と語ったと伝えられており、離脱期間は示されていない。",
+   "summaryEn": "Paul George scored 33 points as the Celtics beat the Jazz 121-107 for their 14th straight win. Late in the fourth quarter, however, he fell hard while spinning in the paint, hurt his arm, was helped to the locker room and did not return for the final minutes. After the game he reportedly said his arm felt fine, and no absence timeline has been given.",
    "related": [
     {
      "label": "RotoWire",
@@ -4188,6 +4214,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T14:28:07+09:00",
+ "updatedAt": "2027-01-02T15:25:37+09:00",
  "version": 1
 }
