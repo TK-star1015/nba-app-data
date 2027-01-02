@@ -75,6 +75,32 @@
       ]
     },
     {
+      "id": "gh-20270102-jalen-pickett-calf-contusion-exits-raptors",
+      "level": "reported",
+      "teams": [
+        "LAC"
+      ],
+      "minor": true,
+      "headline": "ジェイレン・ピケット、左ふくらはぎ打撲で途中退場し復帰せず　ラプターズ戦12分出場で11得点",
+      "headlineEn": "Jalen Pickett exits with left calf contusion vs. Raptors, does not return",
+      "date": "2027-01-02",
+      "time": "11:21",
+      "ts": "2027-01-02T11:21:59+09:00",
+      "sourceName": "NBC Sports",
+      "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/jalen-pickett-calf-will-not-return-vs-toronto",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "summary": "クリッパーズのジェイレン・ピケットはラプターズ戦で12分出場して11得点を挙げたが、左ふくらはぎの打撲で途中退場し、この試合には復帰しなかった。ダリアス・ガーランドも欠場していたため、キャム・クリスティーがローテーションに入った。離脱期間は示されていない。",
+      "summaryEn": "Jalen Pickett played 12 minutes and scored 11 points against the Raptors before exiting with a left calf contusion and not returning. With Darius Garland already out, Cam Christie entered the Clippers' rotation. No absence timeline has been given.",
+      "related": [
+        {
+          "label": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/630508/jalen-pickett-suffers-calf-injury-friday.php"
+        }
+      ]
+    },
+    {
       "id": "gh-20270102-paul-reed-head-injury-exits-magic",
       "level": "reported",
       "teams": [
@@ -4095,6 +4121,6 @@
     "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
     "gh-20261228-rss-anthony-davis-trade-guide-espn"
   ],
-  "updatedAt": "2027-01-02T17:23:09+09:00",
+  "updatedAt": "2027-01-02T18:06:19+09:00",
   "version": 1
 }
