@@ -1,6 +1,25 @@
 {
  "articles": [
   {
+   "id": "gh-20270102-lakers-spectrum-sportsnet-broadcast-continue",
+   "level": "reported",
+   "teams": [
+    "LAL"
+   ],
+   "headline": "レイカーズ、地元放映はSpectrum SportsNetで継続と発表　年2億ドル契約を巡る訴訟中も3日（日）ブルズ戦から通常通り",
+   "headlineEn": "Lakers say games will continue on Spectrum SportsNet amid legal fight over $200M-a-year deal",
+   "date": "2027-01-02",
+   "time": "10:53",
+   "ts": "2027-01-02T10:53:51+09:00",
+   "sourceName": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/lakers-confirm-games-will-continue-to-be-aired-on-spectrum-sportsnet-amid-legal-battle-over-200m-per-year-deal-015351070.html",
+   "reporter": "",
+   "category": "話題",
+   "top": false,
+   "summary": "レイカーズは、年2億ドルの地元放映契約を巡ってSpectrum SportsNet側と訴訟になっている間も、試合の放映は同局で継続されると発表した。日本時間3日（日）のブルズ戦も予定通りSpectrum SportsNetが制作・配信し、放映スケジュールに変更は見込まれていないという。",
+   "summaryEn": "The Lakers announced that their games will continue to air on Spectrum SportsNet even as the sides remain in a legal battle over the $200 million-a-year local TV deal. The January 2 game at Chicago is expected to be produced and distributed by Spectrum SportsNet as planned, with no changes anticipated to the broadcasting schedule."
+  },
+  {
    "id": "gh-20270102-knicks-exploratory-talks-herb-jones-missi-matkovic-scotto",
    "level": "rumor",
    "teams": [
@@ -4477,6 +4496,6 @@
   "gh-20261225-divincenzo-questionable-thunder-kuminga-questionable-hyland-out-edwards-out",
   "gh-20261228-rss-anthony-davis-trade-guide-espn"
  ],
- "updatedAt": "2027-01-02T10:26:54+09:00",
+ "updatedAt": "2027-01-02T11:06:30+09:00",
  "version": 1
 }
