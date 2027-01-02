@@ -2,6 +2,160 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261231-davis-deal-thursday-two-team-stein-suns-green",
+      "level": "rumor",
+      "teams": [
+        "GSW",
+        "WAS",
+        "PHX"
+      ],
+      "headline": "アンソニー・デイビス取引、ドレイモンド・グリーンの再移籍先がなければ米木曜（日本時間1月1日）に2チーム間で完了へとスタイン記者／サンズはグリーン獲得に注力せず",
+      "headlineEn": "Davis deal to be completed Thursday as two-team trade if no Green re-route found, Stein reports; Suns not focused on Green",
+      "date": "2026-12-31",
+      "time": "13:59",
+      "ts": "2026-12-31T13:59:57+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/more-anthony-davis-draymond-green-notes.html",
+      "reporter": "Marc Stein",
+      "category": "トレード",
+      "top": false,
+      "summary": "The Stein LineのMarc Stein記者によると、ウィザーズがドレイモンド・グリーンの再移籍先を見つけられなければ、アンソニー・デイビスのウォリアーズ移籍取引は米木曜（日本時間1月1日）に2チーム間の取引として完了する見通しだという。デイビスは米金曜のウォリアーズ練習に参加し、米土曜（日本時間1月3日）のネッツ戦で初出場する見込みとESPNのAnthony Slater記者が伝えた。一方、AZ CentralのDuane Rankin記者によると、サンズはグリーン獲得に注力しておらず、グリーンの次の行き先がフェニックスになることはない見通しだという。",
+      "summaryEn": "According to Marc Stein of The Stein Line, if the Wizards cannot find a team to re-route Draymond Green to, the Anthony Davis-to-Warriors trade will be completed Thursday as a simple two-team deal. Davis is expected to practice with Golden State on Friday ahead of an anticipated debut Saturday against the Nets, ESPN's Anthony Slater reported. Meanwhile, Duane Rankin of AZ Central reports the Suns are not focused on adding Green, and Phoenix is not expected to be his next destination."
+    },
+    {
+      "id": "gh-20261231-vj-edgecombe-exits-suns-head-fall",
+      "level": "reported",
+      "teams": [
+        "PHI"
+      ],
+      "headline": "VJ・エッジコム、サンズ戦第4クォーターに頭から着地して途中退場　試合には戻らず　診断・復帰可否は未発表",
+      "headlineEn": "VJ Edgecombe exits vs. Suns in fourth quarter after landing on his head and does not return; diagnosis not yet announced",
+      "date": "2026-12-31",
+      "time": "13:29",
+      "ts": "2026-12-31T13:29:00+09:00",
+      "sourceName": "RotoWire",
+      "url": "https://www.rotowire.com/basketball/headlines/vj-edgecombe-injury-exits-after-hard-fall-wednesday-546399",
+      "reporter": "",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "76ersのVJ・エッジコムはサンズ戦の第4クォーター、頭から着地する形で倒れて途中退場し、試合には戻らなかった。放送で伝えられた内容としてRotoWireが報じた。その後ニック・ナースHCは、背中のX線検査の結果は陰性だったと説明したとThe Philadelphia InquirerのGina Mizell記者が伝えた。復帰可否や離脱期間はまだ発表されていない。",
+      "summaryEn": "76ers guard VJ Edgecombe exited Wednesday's game against the Suns in the fourth quarter after landing on his head, according to the broadcast via RotoWire, and did not return. Head coach Nick Nurse later said an X-ray on Edgecombe's back came back negative, Gina Mizell of The Philadelphia Inquirer reported. His return status and any absence timeline have not yet been announced.",
+      "related": [
+        {
+          "label": "Bluesky",
+          "url": "https://bsky.app/profile/ginamizell.bsky.social/post/3n5wwf527cc2w"
+        }
+      ]
+    },
+    {
+      "id": "gh-20261231-rss-atlantic-notes-mcbride-raptors-bona-hoopsrumors",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "NYK",
+        "TOR",
+        "PHI"
+      ],
+      "headline": "マイルズ・マクブライド、遠征に帯同せず復帰はさらに先　ラプターズは次のトレード対象を慎重に選定、アデム・ボナへの評価も",
+      "headlineEn": "Miles McBride stays back from road trip with return still further away; Raptors selective on next trade target, Adem Bona praised",
+      "date": "2026-12-31",
+      "time": "12:04",
+      "ts": "2026-12-31T12:04:05+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/atlantic-notes-mcbride-raptors-trade-plans-clarkson-bona.html",
+      "reporter": "",
+      "category": "トレード",
+      "top": false,
+      "roomHeads": {
+        "NYK": "マイルズ・マクブライド、遠征に帯同せず復帰はさらに先",
+        "TOR": "ラプターズは次のトレード対象を慎重に選定",
+        "PHI": "アデム・ボナへの評価"
+      },
+      "roomHeadsEn": {
+        "NYK": "Miles McBride stays back from road trip, return still further away",
+        "TOR": "Raptors selective on next trade target",
+        "PHI": "Adem Bona praised"
+      },
+      "summary": "ニックスのマイルズ・マクブライドはスポーツヘルニアの不快感が続き、5連戦の遠征に帯同せずニューヨークに残った。ジョーダン・クラークソンは足底筋膜炎で約1か月欠場した後に復帰し、直近2試合に出場している。ラプターズは出せる1巡目指名権が限られるため次の対象を慎重に選んでおり、RJ・バレットらと指名権をまとめてスターを狙う道と、指名権を付けて戦力の厚みを増す道が考えられるとTSNのジョシュ・ルエンベルグ記者が伝えた。76ersではニック・ナースHCがアデム・ボナの近況を評価した。",
+      "summaryEn": "Knicks guard Miles McBride, still dealing with sports-hernia discomfort, stayed in New York rather than joining the five-game road trip. Jordan Clarkson has returned after missing nearly a month with plantar fasciitis and played the last two games. TSN's Josh Lewenberg reported the Raptors, limited in first-round picks they can send out, are being selective about their next target, weighing packaging a pick with a player such as RJ Barrett for a star against attaching a pick to improve depth. In Philadelphia, coach Nick Nurse praised Adem Bona's recent play."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "11:30",
+      "ts": "2026-12-31T11:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_09_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "HOU"
+      ],
+      "id": "gh-20261231-alperen-sengun-available-warriors-right-hand-sprain",
+      "headline": "アルペレン・シェングン、31日（木）ウォリアーズ戦は出場可能へ格上げ　右手捻挫で出場微妙から",
+      "headlineEn": "Alperen Sengun upgraded to available Wednesday at Warriors with right hand sprain",
+      "summary": "ロケッツのアルペレン・シェングン（右手捻挫）は、米水曜（日本時間31日木曜）のウォリアーズ戦について、出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後9時30分版）。同戦はケビン・デュラント（休養）、タリ・イーソン（左腸脛靭帯の張り）、フレッド・バンブリート（右膝の負傷管理）がいずれも欠場となる。",
+      "summaryEn": "Houston Rockets center Alperen Sengun (right hand sprain) has been upgraded from questionable to available for Wednesday's game at the Warriors (Thursday JST), according to the NBA's official injury report (9:30 p.m. ET edition, Dec. 30). Kevin Durant (rest), Tari Eason (left IT band tightness) and Fred VanVleet (right knee injury management) will all sit out the game.",
+      "roomHeads": {
+        "HOU": "アルペレン・シェングン、31日（木）ウォリアーズ戦は出場可能へ格上げ　右手捻挫で出場微妙から"
+      },
+      "roomHeadsEn": {
+        "HOU": "Alperen Sengun upgraded to available Wednesday at Warriors with right hand sprain"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "10:45",
+      "ts": "2026-12-31T10:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "HOU"
+      ],
+      "id": "gh-20261231-tari-eason-out-warriors-left-it-band-tightness",
+      "headline": "タリ・イーソン、31日（木）ウォリアーズ戦は欠場へ　左腸脛靭帯の張りで出場微妙から格下げ、2試合連続欠場",
+      "headlineEn": "Tari Eason downgraded to out Wednesday at Warriors with left IT band tightness, will miss second straight game",
+      "summary": "ロケッツのタリ・イーソン（左腸脛靭帯の張り）は、米水曜（日本時間31日木曜）のウォリアーズ戦について、出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後8時45分版）。イーソンは前戦のレイカーズ戦も同じ理由で欠場しており、2試合連続の欠場となる。具体的な復帰時期はレポートに示されていない。",
+      "summaryEn": "Houston Rockets forward Tari Eason (left IT band tightness) has been downgraded from questionable to out for Wednesday's game at the Warriors (Thursday JST), according to the NBA's official injury report (8:45 p.m. ET edition, Dec. 30). Eason also sat out the previous game at the Lakers for the same reason and will miss a second straight game. No specific return timetable was given in the report.",
+      "roomHeads": {
+        "HOU": "タリ・イーソン、31日（木）ウォリアーズ戦は欠場へ　左腸脛靭帯の張りで出場微妙から格下げ、2試合連続欠場"
+      },
+      "roomHeadsEn": {
+        "HOU": "Tari Eason downgraded to out Wednesday at Warriors with left IT band tightness, will miss second straight game"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "10:30",
+      "ts": "2026-12-31T10:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "BKN"
+      ],
+      "id": "gh-20261231-nolan-traore-out-kings-right-hamstring-powell-saraf-g-league",
+      "headline": "ノーラン・トラオレ、1月1日（金）キングス戦も欠場継続　右ハムストリングの肉離れ、再評価は1月中旬〜2月初旬／ドレイク・パウエルとベン・サラフはGリーグ派遣で欠場",
+      "headlineEn": "Nolan Traore remains out Thursday at Kings with right hamstring strain, re-evaluation expected mid-January to early February; Drake Powell and Ben Saraf out on G League assignment",
+      "summary": "ネッツのノーラン・トラオレ（右ハムストリングの肉離れ）は、米木曜（日本時間1月1日金曜）のキングス戦も欠場（アウト）と掲載された（NBA公式インジャリーレポート米東部時間12月30日午後8時30分版）。トラオレは11月20日の負傷以来離脱が続いており、再評価は1月中旬から2月初旬の見通しと報じられている。ドレイク・パウエルとベン・サラフはGリーグ派遣中のため同戦を欠場する。",
+      "summaryEn": "Brooklyn Nets guard Nolan Traore (right hamstring strain) remains listed as out for Thursday's game at the Kings (Friday JST), according to the NBA's official injury report (8:30 p.m. ET edition, Dec. 30). Traore has been sidelined since suffering the injury on Nov. 20, and his re-evaluation is expected sometime between mid-January and early February. Drake Powell and Ben Saraf are also out for the game while on G League assignment.",
+      "roomHeads": {
+        "BKN": "ノーラン・トラオレ、1月1日（金）キングス戦も欠場継続　右ハムストリングの肉離れ、再評価は1月中旬〜2月初旬／ドレイク・パウエルとベン・サラフはGリーグ派遣で欠場"
+      },
+      "roomHeadsEn": {
+        "BKN": "Nolan Traore remains out Thursday at Kings with right hamstring strain, re-evaluation expected mid-January to early February; Drake Powell and Ben Saraf out on G League assignment"
+      }
+    },
+    {
       "id": "gh-20261231-stephen-curry-day-to-day-could-return-nets-davis-debut",
       "level": "reported",
       "teams": [
