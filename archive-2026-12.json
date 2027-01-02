@@ -2,6 +2,464 @@
   "version": 1,
   "articles": [
     {
+      "id": "gh-20261231-stephen-curry-day-to-day-could-return-nets-davis-debut",
+      "level": "reported",
+      "teams": [
+        "GSW",
+        "BKN"
+      ],
+      "headline": "ステフィン・カリー、右膝骨挫傷はデイ・トゥ・デイ　1月3日（日）ネッツ戦で復帰の可能性、アンソニー・デイビスも同戦でウォリアーズ初出場の見通し",
+      "headlineEn": "Stephen Curry day-to-day with right knee bone bruise, could return Saturday vs. Nets; Anthony Davis could also make Warriors debut in same game",
+      "date": "2026-12-31",
+      "time": "10:26",
+      "ts": "2026-12-31T10:26:00+09:00",
+      "sourceName": "X",
+      "url": "https://twitter.com/MarcJSpears/status/2138444759593275514",
+      "reporter": "Marc J. Spears",
+      "category": "怪我",
+      "top": false,
+      "summary": "ウォリアーズのスティーブ・カーHCは、右膝の骨挫傷で欠場中のステフィン・カリーについてデイ・トゥ・デイとし、1月3日（日）のネッツ戦で復帰する可能性があると述べたとESPNのマーク・J・スピアーズ記者が伝えた。カリーは28日（月）のティンバーウルブズ戦で右膝を過伸展し、骨挫傷と診断されていた。ESPNのアンソニー・スレイター記者によると、移籍合意したアンソニー・デイビスは1月2日（土）にウォリアーズの練習へ初参加する見込みで、同ネッツ戦での初出場もあり得るという。",
+      "summaryEn": "Warriors head coach Steve Kerr said Stephen Curry, out with a right knee bone bruise, is day-to-day and could return Saturday against the Nets, according to ESPN's Marc J. Spears. Curry hyperextended his right knee against the Timberwolves and was diagnosed with a bone bruise. ESPN's Anthony Slater also reported that Anthony Davis is expected to join his first Warriors practice on Friday and could make his debut in the same game against the Nets.",
+      "related": [
+        {
+          "label": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/stephen-curry-injury-could-play-saturday-546384"
+        },
+        {
+          "label": "X（Anthony Slater）",
+          "url": "https://x.com/anthonyVslater/status/2138433574424678428"
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "10:15",
+      "ts": "2026-12-31T10:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "GSW"
+      ],
+      "id": "gh-20261231-will-richard-available-rockets-left-low-back-soreness",
+      "headline": "ウィル・リチャード、31日（木）ロケッツ戦は出場可能へ　左腰の痛みで出場微妙から格上げ",
+      "headlineEn": "Will Richard upgraded to available Wednesday vs. Rockets with left low back soreness",
+      "summary": "ウォリアーズのウィル・リチャード（左腰の痛み）は、米水曜（日本時間31日木曜）のロケッツ戦について出場微妙（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後8時15分版）。リチャードは29日のサンズ戦で腰の痛みのため途中退場していた。",
+      "summaryEn": "Golden State Warriors guard Will Richard (left low back soreness) has been upgraded from questionable to available for Wednesday's game against the Rockets (Thursday JST), according to the NBA's official injury report (8:15 p.m. ET edition, Dec. 30). Richard had exited Monday's game against the Suns with back soreness.",
+      "roomHeads": {
+        "GSW": "ウィル・リチャード、31日（木）ロケッツ戦は出場可能へ　左腰の痛みで出場微妙から格上げ"
+      },
+      "roomHeadsEn": {
+        "GSW": "Will Richard upgraded to available Wednesday vs. Rockets with left low back soreness"
+      }
+    },
+    {
+      "id": "gh-20261231-gabe-vincent-grade2-mcl-sprain-reevaluate-2-4-weeks",
+      "level": "reported",
+      "teams": [
+        "SAC"
+      ],
+      "headline": "ゲイブ・ビンセント、右膝MCLのグレード2捻挫で2〜4週間後に再評価　少なくとも2週間離脱へ",
+      "headlineEn": "Gabe Vincent out at least two weeks with grade 2 right MCL sprain, to be reevaluated in 2-4 weeks",
+      "date": "2026-12-31",
+      "time": "10:07",
+      "ts": "2026-12-31T10:07:21+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/gabe-vincent-out-at-least-two-weeks-with-mcl-sprain.html",
+      "reporter": "James Ham",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "summary": "キングスはゲイブ・ビンセントが右膝MCLのグレード2捻挫を負ったと発表したと、ESPNのジェームズ・ハムが伝えた。再評価は2〜4週間後で、少なくとも2週間の離脱が見込まれる。ビンセントは76ers戦の第2クォーターに負傷し、7分出場で退場していた。",
+      "summaryEn": "The Kings announced that Gabe Vincent sustained a grade 2 MCL sprain in his right knee, per ESPN's James Ham. He will be reevaluated in two to four weeks and is expected to miss at least two weeks. Vincent was injured in the second quarter against the Sixers and left after playing seven minutes."
+    },
+    {
+      "id": "gh-20261231-miles-mcbride-miss-entire-road-trip-sports-hernia",
+      "level": "reported",
+      "teams": [
+        "NYK"
+      ],
+      "headline": "マイルズ・マクブライド、6連戦の遠征全てを欠場へ　スポーツヘルニアから回復中でニューヨークでリハビリ、復帰はさらに先の見通し",
+      "headlineEn": "Miles McBride to miss Knicks' entire six-game road trip, and likely more, while recovering from sports hernia",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "ts": "2026-12-31T10:00:29+09:00",
+      "sourceName": "New York Post",
+      "url": "https://nypost.com/2026/12/30/sports/knicks-miles-mcbride-will-miss-entire-road-trip-and-likely-more/",
+      "reporter": "Stefan Bondy",
+      "category": "怪我",
+      "top": false,
+      "summary": "マイク・ブラウンHCによると、マクブライドはスポーツヘルニアからの回復のためニューヨークに残ってリハビリし、ジャズ戦を含む6連戦の遠征には同行しない。12月10日のホーネッツ戦以来出場しておらず、少なくとも次の5試合、実際にはそれ以上の欠場が見込まれる。",
+      "summaryEn": "Coach Mike Brown said McBride will rehab in New York while recovering from a sports hernia and will not join the Knicks for their entire six-game road trip. He has not played since Dec. 10 at Charlotte and is expected to miss at least the next five games, and probably longer.",
+      "related": [
+        {
+          "label": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/miles-mcbride-groin-to-miss-entire-road-trip"
+        }
+      ]
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "10:00",
+      "ts": "2026-12-31T10:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_08_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "UTA"
+      ],
+      "id": "gh-20261231-jaxson-hayes-out-knicks-left-knee-tendinitis",
+      "headline": "ジャクソン・ヘイズ、31日（木）ニックス戦は欠場へ　左膝の腱炎で出場微妙から格下げ",
+      "headlineEn": "Jaxson Hayes downgraded to out Wednesday vs. Knicks with left knee tendinitis",
+      "summary": "ジャズのジャクソン・ヘイズ（左膝の腱炎）は、米水曜（日本時間31日木曜）のニックス戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後8時版）。復帰時期の見通しはレポートに示されていない。",
+      "summaryEn": "Utah Jazz center Jaxson Hayes (left knee tendinitis) has been downgraded from questionable to out for Wednesday's game against the Knicks (Thursday JST), according to the NBA's official injury report (8:00 p.m. ET edition, Dec. 30). No return timetable is given in the report.",
+      "roomHeads": {
+        "UTA": "ジャクソン・ヘイズ、31日（木）ニックス戦は欠場へ　左膝の腱炎で出場微妙から格下げ"
+      },
+      "roomHeadsEn": {
+        "UTA": "Jaxson Hayes downgraded to out Wednesday vs. Knicks with left knee tendinitis"
+      }
+    },
+    {
+      "id": "gh-20261231-rss-southeast-notes-spoelstra-thompson-daniels-hoopsrumors",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [
+        "MIA",
+        "ATL"
+      ],
+      "headline": "ヒートのスポエルストラHC、ウィギンズらを後半大半ベンチに　クレイ・トンプソンとダイソン・ダニエルズへの称賛も",
+      "headlineEn": "Heat's Spoelstra benched Wiggins and others for much of second half; praise for Klay Thompson and Dyson Daniels also noted",
+      "date": "2026-12-31",
+      "time": "09:01",
+      "ts": "2026-12-31T09:01:46+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/southeast-notes-spoelstra-thompson-daniels-wizards-injuries.html",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ヒートのエリック・スポエルストラHCはマーベリックス戦の後半大半、アンドリュー・ウィギンズ、ボビー・ポーティス、ライアン・コンウェルをベンチに置き、エネルギーを変えるための判断だったと説明した。スポエルストラHCはクレイ・トンプソンについて、優勝経験による安定感と攻撃面への影響を称賛した。ホークスではキングストン・フレミングスがダイソン・ダニエルズをリーグ屈指のディフェンダーと評した。",
+      "summaryEn": "Heat coach Erik Spoelstra benched Andrew Wiggins, Bobby Portis and Ryan Conwell for much of the second half against Dallas, saying he was trying to change the game's energy. Spoelstra also praised Klay Thompson for his championship-level steadiness and impact on Dallas's offense. In Atlanta, Kingston Flemings called Dyson Daniels one of the league's top defenders."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "08:45",
+      "ts": "2026-12-31T08:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "GSW"
+      ],
+      "id": "gh-20261231-gary-payton-ii-out-rockets-left-knee-effusion",
+      "headline": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は欠場へ　左膝の腫れで出場微妙から格下げ",
+      "headlineEn": "Gary Payton II downgraded to out Wednesday vs. Rockets with left knee effusion/swelling",
+      "summary": "ウォリアーズのゲイリー・ペイトン2世（左膝の腫れ）は、米水曜（日本時間31日木曜）のロケッツ戦について出場可否未定（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時45分版）。復帰時期の見通しはレポートに示されていない。",
+      "summaryEn": "Golden State Warriors guard Gary Payton II (left knee effusion/swelling) has been downgraded from questionable to out for Wednesday's game against the Rockets (Thursday JST), according to the NBA's official injury report (6:45 p.m. ET edition, Dec. 30). No return timetable is given in the report.",
+      "roomHeads": {
+        "GSW": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は欠場へ　左膝の腫れで出場微妙から格下げ"
+      },
+      "roomHeadsEn": {
+        "GSW": "Gary Payton II downgraded to out Wednesday vs. Rockets with left knee effusion/swelling"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "08:30",
+      "ts": "2026-12-31T08:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "DET"
+      ],
+      "id": "gh-20261231-tolu-smith-available-pelicans-right-knee-sprain",
+      "headline": "トル・スミス、31日（木）ペリカンズ戦は出場可能へ　右膝の捻挫から格上げ",
+      "headlineEn": "Tolu Smith upgraded to available Wednesday vs. Pelicans after right knee sprain",
+      "summary": "ピストンズのトル・スミス（右膝の捻挫）は、米水曜（日本時間31日木曜）のペリカンズ戦について出場可否未定（クエスチョナブル）から出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時30分版）。ジェイレン・デューレン（右ハムストリングの負傷管理）も同じく出場可能へ格上げされている。",
+      "summaryEn": "Detroit Pistons forward Tolu Smith (right knee sprain) has been upgraded from questionable to available for Wednesday's game against the Pelicans (Thursday JST), according to the NBA's official injury report (6:30 p.m. ET edition, Dec. 30). Jalen Duren (right hamstring injury management) has also been upgraded to available.",
+      "roomHeads": {
+        "DET": "トル・スミス、31日（木）ペリカンズ戦は出場可能へ　右膝の捻挫から格上げ"
+      },
+      "roomHeadsEn": {
+        "DET": "Tolu Smith upgraded to available Wednesday vs. Pelicans after right knee sprain"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "08:15",
+      "ts": "2026-12-31T08:15:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_15PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "TOR"
+      ],
+      "id": "gh-20261231-immanuel-quickley-out-wizards-right-finger-sprain-nate-bittle-available",
+      "headline": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は欠場へ　右指の捻挫／ネイト・ビトルは出場可能へ",
+      "headlineEn": "Immanuel Quickley ruled out Wednesday vs. Wizards with right finger sprain; Nate Bittle available",
+      "summary": "ラプターズのイマニュエル・クイックリー（右指の捻挫）は、米水曜（日本時間31日木曜）のウィザーズ戦について出場困難（ダウトフル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時15分版）。一方、ネイト・ビトル（右すね・脛骨の炎症）は出場見込み（プロバブル）から出場可能（アベイラブル）へ格上げされた。復帰の見通しはレポートに示されていない。",
+      "summaryEn": "Toronto Raptors guard Immanuel Quickley (right finger sprain) has been downgraded from doubtful to out for Wednesday's game against the Wizards (Thursday JST), according to the NBA's official injury report (6:15 p.m. ET edition, Dec. 30). Nate Bittle (right shin/tibia inflammation) has been upgraded from probable to available. No return timetable was given in the report.",
+      "roomHeads": {
+        "TOR": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は欠場へ　右指の捻挫／ネイト・ビトルは出場可能へ"
+      },
+      "roomHeadsEn": {
+        "TOR": "Immanuel Quickley ruled out Wednesday vs. Wizards with right finger sprain; Nate Bittle available"
+      }
+    },
+    {
+      "id": "gh-20261231-jalen-duren-return-pelicans-minutes-restriction",
+      "level": "reported",
+      "teams": [
+        "DET"
+      ],
+      "headline": "ジェイレン・デューレン、31日（木）ペリカンズ戦で復帰へ　出場時間制限付き、6試合ぶり",
+      "headlineEn": "Jalen Duren to return Wednesday vs. Pelicans on minutes restriction after six-game absence",
+      "date": "2026-12-31",
+      "time": "08:10",
+      "ts": "2026-12-31T08:10:04+09:00",
+      "sourceName": "Hoops Rumors",
+      "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-holland-trade-targets.html",
+      "reporter": "Omari Sankofa II",
+      "category": "怪我",
+      "top": false,
+      "summary": "ピストンズのジェイレン・デューレンがペリカンズ戦で復帰する。ビッカースタッフHCは出場時間に制限をかけるとし、反応を見ながら増やしていく方針を示した。デューレンはハムストリングの張りと足首の捻挫で離脱が長引き、今季の出場はこれが4試合目になる。",
+      "summaryEn": "Pistons center Jalen Duren will return against the Pelicans. Head coach J.B. Bickerstaff said Duren will be on a minutes restriction, with his workload increasing based on how he responds. A hamstring strain and an ankle sprain have limited Duren to what will be just his fourth appearance of the season."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "08:00",
+      "ts": "2026-12-31T08:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_06_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "TOR"
+      ],
+      "id": "gh-20261231-immanuel-quickley-doubtful-wizards-right-finger-sprain-nate-bittle-probable",
+      "headline": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は出場困難へ格下げ　右指の捻挫／ネイト・ビトルは出場見込みへ格上げ",
+      "headlineEn": "Immanuel Quickley downgraded to doubtful Wednesday vs. Wizards with right finger sprain; Nate Bittle upgraded to probable",
+      "summary": "ラプターズのイマニュエル・クイックリー（右指の捻挫）は、米水曜（日本時間31日木曜）のウィザーズ戦について出場微妙（クエスチョナブル）から出場困難（ダウトフル）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後6時版）。一方、ネイト・ビトル（右すね・脛骨の炎症）は出場微妙から出場見込み（プロバブル）へ格上げされた。復帰の見通しはレポートに示されていない。",
+      "summaryEn": "Toronto Raptors guard Immanuel Quickley (right finger sprain) has been downgraded from questionable to doubtful for Wednesday's game against the Wizards (Thursday JST), according to the NBA's official injury report (6 p.m. ET edition, Dec. 30). Nate Bittle (right shin/tibia inflammation) has been upgraded from questionable to probable. No return timetable was given in the report.",
+      "roomHeads": {
+        "TOR": "イマニュエル・クイックリー、31日（木）ウィザーズ戦は出場困難へ格下げ　右指の捻挫／ネイト・ビトルは出場見込みへ格上げ"
+      },
+      "roomHeadsEn": {
+        "TOR": "Immanuel Quickley downgraded to doubtful Wednesday vs. Wizards with right finger sprain; Nate Bittle upgraded to probable"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "07:45",
+      "ts": "2026-12-31T07:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "CHI"
+      ],
+      "id": "gh-20261231-nic-claxton-zach-collins-available-celtics",
+      "headline": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場可能へ格上げ　左中足部の捻挫／体調不良",
+      "headlineEn": "Nic Claxton, Zach Collins upgraded to available Wednesday vs. Celtics",
+      "summary": "ブルズのニック・クラクストン（左中足部の捻挫）とザック・コリンズは、米水曜（日本時間31日木曜）のセルティックス戦について出場見込み（プロバブル）からともに出場可能（アベイラブル）へ格上げされた（NBA公式インジャリーレポート米東部時間12月30日午後5時45分版）。コリンズは体調不良で出場見込みとされていた。",
+      "summaryEn": "Chicago Bulls center Nic Claxton (left midfoot sprain) and Zach Collins have both been upgraded from probable to available for Wednesday's game against the Celtics (Thursday JST), according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 30). Collins had been listed as probable with an illness.",
+      "roomHeads": {
+        "CHI": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場可能へ格上げ　左中足部の捻挫／体調不良"
+      },
+      "roomHeadsEn": {
+        "CHI": "Nic Claxton, Zach Collins upgraded to available Wednesday vs. Celtics"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "07:45",
+      "ts": "2026-12-31T07:45:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_45PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "DEN"
+      ],
+      "id": "gh-20261231-rui-hachimura-out-timberwolves-illness-jones-jr-brazile-spencer-jones-out",
+      "headline": "八村塁、1月1日（金）ティンバーウルブズ戦も体調不良で欠場　4試合連続欠場へ／デリック・ジョーンズJr.、トレボン・ブラジール、スペンサー・ジョーンズも欠場",
+      "headlineEn": "Rui Hachimura out Thursday at Timberwolves with illness, to miss 4th straight game; Derrick Jones Jr., Trevon Brazile and Spencer Jones also out",
+      "summary": "ナゲッツの八村塁は、体調不良のため米木曜（日本時間1月1日金曜）のティンバーウルブズ戦も欠場（アウト）と掲載された（NBA公式インジャリーレポート米東部時間12月30日午後5時45分版）。アデルマンHCが復帰に期待を示していた同戦を欠場し、4試合連続欠場となる。デリック・ジョーンズJr.（右内転筋の肉離れ）、トレボン・ブラジール（右親指の捻挫）、スペンサー・ジョーンズ（左親指の捻挫）も同戦を欠場する。復帰の見通しはレポートに示されていない。",
+      "summaryEn": "Denver Nuggets forward Rui Hachimura has been listed as out for Thursday's game at the Timberwolves (Friday JST) due to illness, according to the NBA's official injury report (5:45 p.m. ET edition, Dec. 30). He will miss a fourth straight game after head coach David Adelman had hoped he could return for this game. Derrick Jones Jr. (right adductor strain), Trevon Brazile (right thumb sprain) and Spencer Jones (left thumb sprain) are also out. No return timetable was given in the report.",
+      "roomHeads": {
+        "DEN": "八村塁、1月1日（金）ティンバーウルブズ戦も体調不良で欠場　4試合連続欠場へ／デリック・ジョーンズJr.、トレボン・ブラジール、スペンサー・ジョーンズも欠場"
+      },
+      "roomHeadsEn": {
+        "DEN": "Rui Hachimura out Thursday at Timberwolves with illness, to miss 4th straight game; Derrick Jones Jr., Trevon Brazile and Spencer Jones also out"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "ts": "2026-12-31T07:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "NOP"
+      ],
+      "id": "gh-20261231-michael-porter-jr-out-pistons-illness-bey-out",
+      "headline": "マイケル・ポーターJr.、31日（木）ピストンズ戦は体調不良で欠場確定へ格下げ／サディック・ベイも欠場",
+      "headlineEn": "Michael Porter Jr. downgraded to out Wednesday at Pistons with illness; Saddiq Bey also out",
+      "summary": "ペリカンズのマイケル・ポーターJr.は、体調不良のため米水曜（日本時間31日木曜）のピストンズ戦について出場微妙（クエスチョナブル）から欠場（アウト）へ格下げされた（NBA公式インジャリーレポート米東部時間12月30日午後5時版）。同じく体調不良のサディック・ベイも同戦を欠場する。復帰の見通しはレポートに示されていない。",
+      "summaryEn": "New Orleans Pelicans forward Michael Porter Jr. has been downgraded from questionable to out for Wednesday's game at the Pistons (Thursday JST) due to illness, according to the NBA's official injury report (5 p.m. ET edition, Dec. 30). Saddiq Bey is also out for the same game with an illness. No return timetable was given in the report.",
+      "roomHeads": {
+        "NOP": "マイケル・ポーターJr.、31日（木）ピストンズ戦は体調不良で欠場確定へ格下げ／サディック・ベイも欠場"
+      },
+      "roomHeadsEn": {
+        "NOP": "Michael Porter Jr. downgraded to out Wednesday at Pistons with illness; Saddiq Bey also out"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "07:00",
+      "ts": "2026-12-31T07:00:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_00PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "teams": [
+        "IND"
+      ],
+      "id": "gh-20261231-tj-mcconnell-questionable-magic-hamstring-haliburton-jackson-sheppard-out",
+      "headline": "T.J.・マコネル、1日（金）マジック戦は左ハムストリングの負傷管理で出場微妙／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続",
+      "headlineEn": "T.J. McConnell questionable Thursday vs. Magic for left hamstring injury management; Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out",
+      "summary": "ペイサーズのT.J.・マコネルは、左ハムストリングの負傷管理のため米木曜（日本時間1月1日金曜）のマジック戦について出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後5時版）。タイリース・ハリバートン（左ハムストリングの肉離れ）、クエントン・ジャクソン（左第5中足骨骨折）、ベン・シェパード（左半月板手術）は同戦も欠場継続となる。復帰の見通しはレポートに示されていない。",
+      "summaryEn": "Indiana Pacers guard T.J. McConnell has been newly listed as questionable for Thursday's game against the Magic (Friday JST) for left hamstring injury management, according to the NBA's official injury report (5 p.m. ET edition, Dec. 30). Tyrese Haliburton (left hamstring strain), Quenton Jackson (left fifth metatarsal fracture) and Ben Sheppard (left meniscus surgery) remain out for the same game. No return timetable was given in the report.",
+      "roomHeads": {
+        "IND": "T.J.・マコネル、1日（金）マジック戦は左ハムストリングの負傷管理で出場微妙／タイリース・ハリバートン、クエントン・ジャクソン、ベン・シェパードは欠場継続"
+      },
+      "roomHeadsEn": {
+        "IND": "T.J. McConnell questionable Thursday vs. Magic for left hamstring injury management; Tyrese Haliburton, Quenton Jackson and Ben Sheppard remain out"
+      }
+    },
+    {
+      "id": "gh-20261231-rss-espn-power-rankings-entering-2027",
+      "level": "rumor",
+      "provisional": true,
+      "teams": [],
+      "headline": "ESPNパワーランキング、2027年入り時点の全30チーム順位を発表　デイビスとグリーンの大型トレード後",
+      "headlineEn": "ESPN Power Rankings: where all 30 teams stand entering 2027 after the Davis-Green blockbuster",
+      "date": "2026-12-31",
+      "time": "06:31",
+      "ts": "2026-12-31T06:31:57+09:00",
+      "sourceName": "ESPN",
+      "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
+      "reporter": "",
+      "category": "分析",
+      "top": false,
+      "summary": "ESPNは、2027年入り時点の全30チームのパワーランキングを発表した。アンソニー・デイビスとドレイモンド・グリーンの大型トレードの余波が落ち着きつつある中で、今週の各チームの位置づけをまとめている。",
+      "summaryEn": "ESPN published its Power Rankings of all 30 teams entering 2027. With the dust settling on the Anthony Davis-Draymond Green blockbuster trade, it lays out where every team stacks up this week."
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "05:30",
+      "ts": "2026-12-31T05:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261231-gary-payton-ii-questionable-rockets-left-knee-effusion",
+      "teams": [
+        "GSW"
+      ],
+      "headline": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は出場微妙　左膝の腫れ",
+      "headlineEn": "Gary Payton II questionable Wednesday vs. Rockets with left knee effusion/swelling",
+      "summary": "ウォリアーズのゲイリー・ペイトン2世は、米水曜（日本時間31日木曜）のロケッツ戦について、左膝の腫れ（関節液貯留）で出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後3時30分版）。出場可否は試合当日の判断となる見通しだ。",
+      "summaryEn": "Golden State Warriors guard Gary Payton II has been newly listed as questionable for Wednesday's game against the Rockets (Thursday JST) with left knee effusion/swelling, according to the NBA's official injury report (3:30 p.m. ET edition, Dec. 30). His availability will be decided closer to game time.",
+      "roomHeads": {
+        "GSW": "ゲイリー・ペイトン2世、31日（木）ロケッツ戦は出場微妙　左膝の腫れ"
+      },
+      "roomHeadsEn": {
+        "GSW": "Gary Payton II questionable Wednesday vs. Rockets with left knee effusion/swelling"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "03:30",
+      "ts": "2026-12-31T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261231-claxton-collins-probable-smith-out-celtics",
+      "teams": [
+        "CHI"
+      ],
+      "headline": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場見込み　左中足部の捻挫／体調不良、ジェイレン・スミスは左ふくらはぎの張りで欠場",
+      "headlineEn": "Nic Claxton, Zach Collins probable Wednesday vs. Celtics; Jalen Smith out with left calf strain",
+      "summary": "ブルズのニック・クラクストン（左中足部の捻挫）とザック・コリンズ（体調不良）は、米水曜（日本時間31日木曜）のセルティックス戦についてともに出場見込み（プロバブル）で新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後1時30分版）。一方、ジェイレン・スミスは左ふくらはぎの張りで欠場（アウト）と掲載され、同戦を欠場する。",
+      "summaryEn": "Chicago Bulls center Nic Claxton (left midfoot sprain) and Zach Collins (illness) have both been newly listed as probable for Wednesday's game against the Celtics (Thursday JST), according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 30). Jalen Smith, meanwhile, is listed as out with a left calf strain and will miss the game.",
+      "roomHeads": {
+        "CHI": "ニック・クラクストンとザック・コリンズ、31日（木）セルティックス戦はともに出場見込み　左中足部の捻挫／体調不良、ジェイレン・スミスは左ふくらはぎの張りで欠場"
+      },
+      "roomHeadsEn": {
+        "CHI": "Nic Claxton, Zach Collins probable Wednesday vs. Celtics; Jalen Smith out with left calf strain"
+      }
+    },
+    {
+      "level": "official",
+      "date": "2026-12-31",
+      "time": "03:30",
+      "ts": "2026-12-31T03:30:00+09:00",
+      "sourceName": "NBA公式レポート",
+      "url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_01_30PM.pdf",
+      "category": "怪我",
+      "top": false,
+      "minor": true,
+      "id": "gh-20261231-jaxson-hayes-questionable-knicks-left-knee-tendinitis",
+      "teams": [
+        "UTA"
+      ],
+      "headline": "ジャクソン・ヘイズ、31日（木）ニックス戦は出場微妙　左膝の腱炎",
+      "headlineEn": "Jaxson Hayes questionable Wednesday vs. Knicks with left knee tendinitis",
+      "summary": "ジャズのジャクソン・ヘイズは、米水曜（日本時間31日木曜）のニックス戦について、左膝の腱炎で出場微妙（クエスチョナブル）として新たに掲載された（NBA公式インジャリーレポート米東部時間12月30日午後1時30分版）。出場可否は試合当日の判断となる見通しだ。",
+      "summaryEn": "Utah Jazz center Jaxson Hayes has been newly listed as questionable for Wednesday's game against the Knicks (Thursday JST) with left knee tendinitis, according to the NBA's official injury report (1:30 p.m. ET edition, Dec. 30). His availability will be decided closer to game time.",
+      "roomHeads": {
+        "UTA": "ジャクソン・ヘイズ、31日（木）ニックス戦は出場微妙　左膝の腱炎"
+      },
+      "roomHeadsEn": {
+        "UTA": "Jaxson Hayes questionable Wednesday vs. Knicks with left knee tendinitis"
+      }
+    },
+    {
       "level": "official",
       "date": "2026-12-31",
       "time": "03:15",
